@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "charter_id": "p5-pilot-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "framework_version": "0.5.0",
+  "goal": {
+    "question": "Planning draft: test whether paired PIMA/XRD and property value of information improves terminal property regret at a matched budget; do not approve until method and P4 replay are implemented.",
+    "objective": {"name": "terminal_regret", "direction": "minimize"}
+  },
+  "inputs": {"candidate_index": [0.0, 1.0]},
+  "observations": ["terminal_regret"],
+  "initial_dataset": null,
+  "budget": {"max_total_measurements": 20, "max_new_measurements": 20},
+  "policy": {"type": "pima_paired_value_of_information_PENDING_IMPLEMENTATION", "seed": 7},
+  "authority": {
+    "execution": "local",
+    "network_access": false,
+    "remote_execution": false,
+    "source_changes": false,
+    "github_writes": false
+  }
+}

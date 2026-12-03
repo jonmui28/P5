@@ -25,7 +25,7 @@ The reviewed decision carries kernel ridge forward. See the
 [Experiment 02 results](experiments/p5-exp02-fresh-forecast-results.md) and
 [program ledger](experiments/p5-follow-up-program.md).
 
-The [eight-slot structure program](programs/p5-structure-eight.md) is configured for one approval per experiment. The factory first plans and reviews the acquisition-policy comparison. Its result informs the next draft under the eight-slot remaining budget.
+The [eight-slot structure program](programs/p5-structure-eight.md) uses one budget approval and carries the reviewed acquisition-policy comparison as its first experiment. Its result informs the next draft under the eight-slot remaining budget.
 
 ## Required record for each future run
 

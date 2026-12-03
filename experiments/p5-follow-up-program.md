@@ -38,4 +38,4 @@ optimization comparisons depend on evidence from the preceding experiments.
 
 **Started under the new cap:** 2 of 10.
 
-The [reviewed catalog](../programs/p5-structure-eight.md) supplies candidate comparisons for the eight remaining slots. Experiment 03 is planned first. The factory requests approval for one reviewed experiment at a time, analyzes each completed run, and uses its evidence to select the next comparison. A reviewer revision returns to the proposer and designer for up to three planning passes.
+The [acquisition program](../programs/p5-structure-eight.md) covers eight remaining slots under one budget approval. The factory starts with the independently reviewed Experiment 03 and designs each subsequent comparison after analyzing the previous run. Reviewer revisions go back to the proposer and designer for up to three total planning passes per experiment.

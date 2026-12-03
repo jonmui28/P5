@@ -1,8 +1,8 @@
 # P5 eight-slot XRD acquisition program
 
 P5 has completed two of its ten follow-up experiments. This prospective
-program sets a ceiling of eight new starts. Each experiment receives its
-own approval after scientific review. It studies how to learn an XRD
+program sets a ceiling of eight new starts under one budget approval.
+It studies how to learn an XRD
 surface with fewer simulated observations. The [accepted factory review](p5-structure-eight-review.json)
 records the comparisons, margins and stopping rules.
 
@@ -26,24 +26,23 @@ The program uses simulations and carries forward the earlier decisions
 on peak shifting and PIMA. The unstarted standalone Experiment 03 charter
 is outside this program and the two routes share the same overall cap.
 
-The first candidate is Experiment 03. Its verified results unlock the other
-options for evidence-based planning. Before each run, the analyst reviews the
-available evidence, the proposer selects a comparison, the designer writes the
-plan, and the reviewer checks it. A request for revisions returns to the
-proposer and designer, with up to three total planning passes. The factory
-pauses for researcher feedback if review remains unresolved.
+Experiment 03 has a passing independent review. The factory runs it first.
+After each completed run, the analyst receives the verified results. The
+proposer and designer then use that evidence to prepare one next experiment.
+The catalog provides registered options for that next decision. The factory chooses the order and reviews each future experiment from its own evidence.
 
-A passing review opens a separate Codex confirmation for that experiment.
-The approval binds the chosen worker and proposal. The factory runs one
-comparison, analyzes it, and proposes a new comparison before asking again.
-Work stops at the overall ten-experiment budget or an evidence-based stop
-decision. Use the original P4 generator and common archive, pinned by SHA-256.
+A request for revisions returns to the proposer and designer, with up to
+three total planning passes for that experiment. The factory pauses if
+review remains unresolved or an executable comparison falls outside the
+authorized scope. It runs only one comparison at a time and reviews the
+program at the overall ten-experiment cap or an evidence-based stop.
+Use the original P4 generator and common archive, pinned by SHA-256.
 
 ## Work from Codex
 
-With the local P5 MCP server enabled, ask Codex to plan and run the next
-P5 experiment. Review the proposed comparison and confirm its Codex form.
-At a planning checkpoint, give feedback in Codex for another planning cycle.
+With the local P5 MCP server enabled, ask Codex to start the P5 program.
+The confirmation form authorizes the program budget and scope once.
+The factory then completes the run, analysis and design cycle in order.
 
 The manifest points to generated local replay bundles. In a fresh checkout,
 an operator can stage these using the archived P4 fixture and the factory

@@ -4,7 +4,7 @@
   "experiment_id": "p5-pima-voi-bo",
   "question": "Which acquisition strategies reduce the number of XRD measurements needed to learn the Synthetic D surface?",
   "max_experiments": 8,
-  "review_every": 1,
+  "review_every": 8,
   "planning_iterations": 3,
   "prior_evidence": "programs/p5-structure-prior-evidence.json",
   "candidates": [
@@ -70,6 +70,6 @@
       ]
     }
   ],
-  "approval_scope": "experiment",
+  "approval_scope": "program",
   "previous_experiments": 2
 }

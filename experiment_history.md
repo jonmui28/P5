@@ -25,6 +25,8 @@ The reviewed decision carries kernel ridge forward. See the
 [Experiment 02 results](experiments/p5-exp02-fresh-forecast-results.md) and
 [program ledger](experiments/p5-follow-up-program.md).
 
+The [eight-slot structure program](programs/p5-structure-eight.md) is staged for researcher approval. Its first comparison evaluates XRD acquisition policies. The program uses the eight unspent follow-up slots.
+
 ## Required record for each future run
 
 Record the issue number, UTC start/completion, immutable P4 data and source revisions, artifact hashes, plan ID, MLflow run ID if applicable, Git revisions, exact method/configuration, seeds/starts, observed results, uncertainty intervals, interpretation limits, deviations, and rationale for the next method change. Link to the approval-gated charter and preserve all arms including controls.

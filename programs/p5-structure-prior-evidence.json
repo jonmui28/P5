@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "source": "replay",
+  "question": "Which measurement policy learns XRD spectra fastest?",
+  "remaining_measurements": 8,
+  "context": {},
+  "evidence": [
+    {
+      "id": "p5-phase1-reconstruction",
+      "kind": "comparison",
+      "details": {
+        "report": "experiments/p5-phase1-structure-results.md",
+        "judgment": "168 successful pipelines, 320 distinct virtual training pairs and 176 held-out spectra, no property input. Four softened maps, two disjoint training histories, shared 44 held-out rows per map. Relative-to-measured-norm NRMSE, lower better. Averages are descriptive.",
+        "nrmse": [
+          [
+            10,
+            0.302,
+            0.2042,
+            0.2065
+          ],
+          [
+            20,
+            0.1607,
+            0.134,
+            0.1345
+          ],
+          [
+            40,
+            0.0795,
+            0.1067,
+            0.1068
+          ]
+        ],
+        "columns": [
+          "pairs",
+          "PCA+ridge",
+          "PIMA K=1",
+          "PIMA K=3"
+        ]
+      }
+    },
+    {
+      "id": "p5-phase1-gates",
+      "kind": "diagnostic",
+      "details": {
+        "votes": {
+          "k3_prediction": "0/4",
+          "k3_clustering": "0/4",
+          "k1_prediction": "0/4",
+          "k1_geometry": "0/4",
+          "harder_benchmark": "4/4"
+        },
+        "criteria": "Approved Phase 1 rule recommends PCA plus ridge as reference and a composition-dependent peak-shift counterfactual, calibrated to original widths/grid resolution and checked to depart materially from rank two. Min external ARI across six K3 partitions on each map: 0.223–0.397 versus 0.50 criterion. K3 occupancy alone does not show useful clusters.",
+        "limitation": "These already used maps are a descriptive screen. A fresh split or independent seeded maps is needed to support generalization."
+      }
+    },
+    {
+      "id": "p4-generator",
+      "kind": "initial",
+      "details": {
+        "model": "177-point composition grid, 281-channel diffraction grid, three fixed normalized phase fingerprints, smooth phase fractions, noiseless linear spectral mixture.",
+        "reference": "https://github.com/jonmui28/P4/blob/13ab5eca18ebfe835e36b4794f54b9be352ddb00/benchmarks/synthetic-d-transfer/generate.py",
+        "oracle": "P4 #37 found that two PCs recover simulated phase fractions to numerical precision. Phase truth belongs to the generator/evaluator only."
+      }
+    },
+    {
+      "id": "exp01-strength-and-votes",
+      "kind": "diagnostic",
+      "details": {
+        "rules": "Tail variance beyond PC 2 at least 5% in the same three maps that satisfy 10% shifted gain and at least +5 pp shifted-minus-zero gain against both PCA ranks. Overall benchmark strength passed in three maps. The full gate passed in only one, so stop peak-shift line.",
+        "rank_tail_by_map": {
+          "719031": 0.062478402374008694,
+          "1849067": 0.1550832260160128,
+          "3940219": 0.05808483408934679,
+          "6077381": 0.03482758367983786
+        },
+        "decision": {
+          "votes": [
+            {
+              "map": 719031,
+              "strength_pass": true,
+              "comparisons": [
+                {
+                  "reference": "pca2",
+                  "zero_gain": -0.277480880594585,
+                  "shifted_gain": 0.3354198282204447,
+                  "increase_percentage_points": 61.29007088150297,
+                  "pass": true
+                },
+                {
+                  "reference": "pca8",
+                  "zero_gain": -0.2774808805945854,
+                  "shifted_gain": -0.13027925316718592,
+                  "increase_percentage_points": 14.720162742739952,
+                  "pass": false
+                }
+              ],
+              "pass": false
+            },
+            {
+              "map": 1849067,
+              "strength_pass": true,
+              "comparisons": [
+                {
+                  "reference": "pca2",
+                  "zero_gain": 0.07095120532936872,
+                  "shifted_gain": 0.391083556200837,
+                  "increase_percentage_points": 32.01323508714683,
+                  "pass": true
+                },
+                {
+                  "reference": "pca8",
+                  "zero_gain": 0.07095120532936883,
+                  "shifted_gain": 0.24647566436723778,
+                  "increase_percentage_points": 17.552445903786897,
+                  "pass": true
+                }
+              ],
+              "pass": true
+            },
+            {
+              "map": 3940219,
+              "strength_pass": true,
+              "comparisons": [
+                {
+                  "reference": "pca2",
+                  "zero_gain": 0.1988238140728077,
+                  "shifted_gain": 0.373229875416915,
+                  "increase_percentage_points": 17.44060613441073,
+                  "pass": true
+                },
+                {
+                  "reference": "pca8",
+                  "zero_gain": 0.19882381407280791,
+                  "shifted_gain": 0.14273554604182637,
+                  "increase_percentage_points": -5.608826803098155,
+                  "pass": false
+                }
+              ],
+              "pass": false
+            },
+            {
+              "map": 6077381,
+              "strength_pass": false,
+              "comparisons": [
+                {
+                  "reference": "pca2",
+                  "zero_gain": 0.16203126454657235,
+                  "shifted_gain": 0.44676914570409343,
+                  "increase_percentage_points": 28.473788115752107,
+                  "pass": true
+                },
+                {
+                  "reference": "pca8",
+                  "zero_gain": 0.1620312645465728,
+                  "shifted_gain": 0.2298017640823674,
+                  "increase_percentage_points": 6.7770499535794615,
+                  "pass": true
+                }
+              ],
+              "pass": false
+            }
+          ],
+          "passing_maps": 1,
+          "advance": false
+        }
+      }
+    },
+    {
+      "id": "exp02-forecast-results",
+      "kind": "comparison",
+      "details": {
+        "metric": "Per-row spectrum L2 error divided by true spectrum L2 norm, average over 44 rows per history and then the two histories per map. Not the pooled NRMSE used in Experiment 01.",
+        "equal_map_means": {
+          "10": {
+            "pca": 0.22965721215947443,
+            "pima_k1": 0.16808629455342025,
+            "kernel_ridge": 0.11458144055221496
+          },
+          "20": {
+            "pca": 0.09130202519083992,
+            "pima_k1": 0.09380607383941543,
+            "kernel_ridge": 0.05110518368637127
+          }
+        },
+        "map_results_and_gains": [
+          {
+            "map": 8202601,
+            "budgets": {
+              "10": {
+                "mean_errors": {
+                  "pima_k1": 0.0916996244306258,
+                  "pca": 0.15699323091205222,
+                  "kernel_ridge": 0.07961732199200112
+                },
+                "pima_vs_pca_gain": 0.41590077547995663,
+                "pima_vs_kernel_gain": -0.15175469528902963,
+                "kernel_vs_pca_gain": 0.4928614340283064
+              },
+              "20": {
+                "mean_errors": {
+                  "pima_k1": 0.07149397773627836,
+                  "pca": 0.07013972892224438,
+                  "kernel_ridge": 0.04938473780287812
+                },
+                "pima_vs_pca_gain": -0.019307870658229698,
+                "pima_vs_kernel_gain": -0.44769377984045344,
+                "kernel_vs_pca_gain": 0.2959092006525269
+              }
+            },
+            "pima_pass": false,
+            "kernel_pass": true
+          },
+          {
+            "map": 8202602,
+            "budgets": {
+              "10": {
+                "mean_errors": {
+                  "pima_k1": 0.26947258526489,
+                  "pca": 0.3156336088432756,
+                  "kernel_ridge": 0.15557951884887702
+                },
+                "pima_vs_pca_gain": 0.14624875895680167,
+                "pima_vs_kernel_gain": -0.7320569394911394,
+                "kernel_vs_pca_gain": 0.5070882362019682
+              },
+              "20": {
+                "mean_errors": {
+                  "pima_k1": 0.1312476798098046,
+                  "pca": 0.09424272945447976,
+                  "kernel_ridge": 0.0281680137124234
+                },
+                "pima_vs_pca_gain": -0.39265575784494455,
+                "pima_vs_kernel_gain": -3.659458105557449,
+                "kernel_vs_pca_gain": 0.7011120764914938
+              }
+            },
+            "pima_pass": false,
+            "kernel_pass": true
+          },
+          {
+            "map": 8202603,
+            "budgets": {
+              "10": {
+                "mean_errors": {
+                  "pima_k1": 0.09606930511416358,
+                  "pca": 0.1869906627989149,
+                  "kernel_ridge": 0.06280252540334903
+                },
+                "pima_vs_pca_gain": 0.48623474736022454,
+                "pima_vs_kernel_gain": -0.5297044903395007,
+                "kernel_vs_pca_gain": 0.6641408481936593
+              },
+              "20": {
+                "mean_errors": {
+                  "pima_k1": 0.06569535984287897,
+                  "pca": 0.06807924604377665,
+                  "kernel_ridge": 0.031096527776030496
+                },
+                "pima_vs_pca_gain": 0.03501634256297104,
+                "pima_vs_kernel_gain": -1.1126268603376865,
+                "kernel_vs_pca_gain": 0.5432304324281932
+              }
+            },
+            "pima_pass": false,
+            "kernel_pass": true
+          },
+          {
+            "map": 8202604,
+            "budgets": {
+              "10": {
+                "mean_errors": {
+                  "pima_k1": 0.2151036634040016,
+                  "pca": 0.25901134608365495,
+                  "kernel_ridge": 0.16032639596463266
+                },
+                "pima_vs_pca_gain": 0.1695203061315782,
+                "pima_vs_kernel_gain": -0.3416609417918468,
+                "kernel_vs_pca_gain": 0.38100628258635905
+              },
+              "20": {
+                "mean_errors": {
+                  "pima_k1": 0.10678727796869979,
+                  "pca": 0.13274639634285892,
+                  "kernel_ridge": 0.09577145545415307
+                },
+                "pima_vs_pca_gain": 0.19555422285898916,
+                "pima_vs_kernel_gain": -0.11502198084292581,
+                "kernel_vs_pca_gain": 0.27853818941499964
+              }
+            },
+            "pima_pass": false,
+            "kernel_pass": true
+          }
+        ],
+        "limits": "Single PIMA initialization; train-only KRR bandwidth and penalty tuning, frozen Phase 1 PCA+ridge; smooth fixed fingerprints reused across maps. Passive histories. No acquisition or property claim."
+      }
+    },
+    {
+      "id": "exp02-gate-decision",
+      "kind": "diagnostic",
+      "details": {
+        "decision": "carry_forward_direct_kernel_ridge",
+        "pima_passing_maps": 0,
+        "kernel_passing_maps": 4,
+        "rule": "At least 3 same maps at both 10 and 20 pairs with >=5% relative gain. PIMA needed both references, direct kernel ridge needed frozen PCA+ridge. Direct kernel ridge also beat PIMA on all map/budget combinations. Do not schedule the gated neural ablation or reopen Experiment 01."
+      }
+    },
+    {
+      "id": "p5-portfolio-review",
+      "kind": "diagnostic",
+      "details": {
+        "record": "programs/p5-structure-eight-review.json",
+        "constraints": "Program starts with the registered lead comparison. Apply the reviewed priority rules after the lead. Each optional factor comparison can change a choice about noise, prediction emphasis, kernel updates, restricted sampling, starting coverage or surface sharpness. Use additional slots for unresolved registered decisions while available. The standalone Experiment 03 is outside this program.",
+        "decision": "Begin with slot 1 under the prospective program approval. After an ALC lead, prioritize slot 2 to ask whether integrating variance across the surface earns the gain over marginal selection. After a control lead, prioritize slot 3 to ask whether that control retains its advantage from a spread start. Use the registered direct spread-start intervals to answer persistence. After an inconclusive lead comparison, use slot 3 if its intervals still allow a meaningful advantage and start geometry could change the choice. After practical equivalence, continue only if a registered operating condition matters to the intended use and its result could change a decision. Before each remaining slot, record one unresolved question, the evidence from completed slots that leaves it open, and the result that would change the acquisition or fitting choice. Select the unused comparison that directly answers it, using numerical order to break ties. Use all eight slots while such questions remain. Stay stopped when no unused comparison can change a decision, when the only informative comparison lacks a verified prerequisite, or at eight new slots. Keep peak shift stopped and PIMA closed under every outcome. The factory handles setup and the researcher reviews at the cap or before any route outside the approved program."
+      }
+    }
+  ],
+  "actions": []
+}

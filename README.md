@@ -12,6 +12,7 @@ Property optimization is still in planning.
 - [Experiment 01 peak-shift results](experiments/p5-exp01-peak-shift-results.md)
 - [Experiment 02 fresh-map forecast results](experiments/p5-exp02-fresh-forecast-results.md)
 - [Follow-up program ledger](experiments/p5-follow-up-program.md)
+- [Reviewed eight-slot acquisition program](programs/p5-structure-eight.md)
 
 Follow the public [P5 proposal and discussion](https://github.com/jonmui28/P5/issues/1).
 

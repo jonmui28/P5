@@ -34,6 +34,8 @@ optimization comparisons depend on evidence from the preceding experiments.
 | Phase 1 (prior work) | Complete | [Property-free results](p5-phase1-structure-results.md) |
 | 01 | Complete. Full advancement gate missed. | [Peak-shift results](p5-exp01-peak-shift-results.md) |
 | 02 | Complete. Carry forward direct kernel ridge. | [Fresh-map forecast results](p5-exp02-fresh-forecast-results.md) |
-| 03 | Awaiting charter approval | [Variance-based acquisition comparison](p5-exp03-variance-acquisition.md) |
+| 03 (standalone fork) | Outside the prospective program. Zero starts. | [Variance-based acquisition design](p5-exp03-variance-acquisition.md) |
 
 **Started under the new cap:** 2 of 10.
+
+The [reviewed eight-slot catalog](../programs/p5-structure-eight.md) is staged for one interactive program approval. It starts with the acquisition-policy comparison and uses evidence to select later experiments.

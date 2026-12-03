@@ -4,7 +4,14 @@ P5 asks whether measurements that improve the PIMA representation can also impro
 
 ## Status
 
-**Research plan only.** Campaign execution and measurements are pending implementation and charter approval. The generic campaign charter is intentionally marked with a not-yet-supported policy identifier, so campaign validation must fail until the acquisition policy, data interface, and replay protocol are implemented and reviewed. The generated measurement.py remains a refusing stub.
+**Two of ten follow-up experiments are complete.** The prior property-free
+Phase 1 screen and the completed follow-ups used local Synthetic D replay.
+Property optimization is still in planning.
+
+- [Phase 1 results](experiments/p5-phase1-structure-results.md)
+- [Experiment 01 peak-shift results](experiments/p5-exp01-peak-shift-results.md)
+- [Experiment 02 fresh-map forecast results](experiments/p5-exp02-fresh-forecast-results.md)
+- [Follow-up program ledger](experiments/p5-follow-up-program.md)
 
 Follow the public [P5 proposal and discussion](https://github.com/jonmui28/P5/issues/1).
 
@@ -15,7 +22,7 @@ Follow the public [P5 proposal and discussion](https://github.com/jonmui28/P5/is
 - [Research request](requests/request.md): handoff request to Agentic Research Factory.
 - [Agent guidance](agent_instructions.md): constraints for subsequent research work.
 - [Draft charter](campaigns/charter.json): non-executable draft metadata, not an approval.
-- [Experiment history](experiment_history.md): currently records that no experiment has run.
+- [Experiment history](experiment_history.md): records the completed structure studies and their decisions.
 
 ## P4 references
 

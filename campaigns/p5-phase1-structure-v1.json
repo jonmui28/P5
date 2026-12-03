@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "charter_id": "p5-phase1-structure-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "framework_version": "0.5.0",
+  "measurement_unit": "replay_block",
+  "goal": {
+    "question": "How well do PCA plus ridge and property-free PIMA with one or three prior components recover held-out XRD and continuous phase geometry from 10, 20, or 40 Synthetic D composition and XRD pairs?",
+    "objective": {
+      "name": "completed_pipelines",
+      "direction": "maximize"
+    }
+  },
+  "inputs": {
+    "block": [
+      0,
+      7
+    ]
+  },
+  "observations": [
+    "completed_pipelines",
+    "failed_pipelines",
+    "virtual_training_spectra",
+    "physical_measurements"
+  ],
+  "initial_dataset": null,
+  "budget": {
+    "max_total_measurements": 8,
+    "max_new_measurements": 8
+  },
+  "policy": {
+    "type": "fixed_schedule",
+    "seed": 701,
+    "schedule": [
+      {
+        "block": 0
+      },
+      {
+        "block": 1
+      },
+      {
+        "block": 2
+      },
+      {
+        "block": 3
+      },
+      {
+        "block": 4
+      },
+      {
+        "block": 5
+      },
+      {
+        "block": 6
+      },
+      {
+        "block": 7
+      }
+    ]
+  },
+  "authority": {
+    "execution": "local",
+    "network_access": false,
+    "remote_execution": false,
+    "source_changes": false,
+    "github_writes": false
+  }
+}

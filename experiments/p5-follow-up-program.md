@@ -38,4 +38,4 @@ optimization comparisons depend on evidence from the preceding experiments.
 
 **Started under the new cap:** 2 of 10.
 
-The [reviewed eight-slot catalog](../programs/p5-structure-eight.md) is staged for one interactive program approval. It starts with the acquisition-policy comparison and uses evidence to select later experiments.
+The [reviewed catalog](../programs/p5-structure-eight.md) supplies candidate comparisons for the eight remaining slots. Experiment 03 is planned first. The factory requests approval for one reviewed experiment at a time, analyzes each completed run, and uses its evidence to select the next comparison. A reviewer revision returns to the proposer and designer for up to three planning passes.

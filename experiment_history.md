@@ -25,7 +25,7 @@ The reviewed decision carries kernel ridge forward. See the
 [Experiment 02 results](experiments/p5-exp02-fresh-forecast-results.md) and
 [program ledger](experiments/p5-follow-up-program.md).
 
-The [eight-slot structure program](programs/p5-structure-eight.md) is staged for researcher approval. Its first comparison evaluates XRD acquisition policies. The program uses the eight unspent follow-up slots.
+The [eight-slot structure program](programs/p5-structure-eight.md) is configured for one approval per experiment. The factory first plans and reviews the acquisition-policy comparison. Its result informs the next draft under the eight-slot remaining budget.
 
 ## Required record for each future run
 

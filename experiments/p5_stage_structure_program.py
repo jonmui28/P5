@@ -123,7 +123,8 @@ experiment_name = "P5"
     write_json(PUBLIC_MANIFEST, {
         "schema_version": 1, "program_id": PROGRAM, "experiment_id": "p5-pima-voi-bo",
         "question": "Which acquisition strategies reduce the number of XRD measurements needed to learn the Synthetic D surface?",
-        "max_experiments": 8, "review_every": 8, "planning_iterations": 3,
+        "max_experiments": 8, "previous_experiments": 2, "approval_scope": "experiment",
+        "review_every": 1, "planning_iterations": 3,
         "prior_evidence": evidence.relative_to(ROOT).as_posix(), "candidates": candidates,
     })
     print(PUBLIC_MANIFEST)

@@ -2,7 +2,7 @@
 
 ## Current state
 
-No optimization campaign or physical measurement has run. P5 has a research definition, a proposed protocol, and a factory handoff request. The charter is intentionally not accepted by the generic runner because the proposed paired value-of-information policy and P4 replay interface are not implemented.
+Multiple synthetic optimization studies have completed; they have not established a reliable general advantage on measured materials. No physical measurement has run. The latest revised planning validation completed on 2026-12-05 and stopped before its scientific comparison. See reports/current-state-2026-12-05.md and the dated records below. Earlier proposed protocols are retained as history.
 
 ## Property-free Synthetic D pilot
 
@@ -32,10 +32,21 @@ The [eight-slot structure program](programs/p5-structure-eight.md) uses one budg
 Record the issue number, UTC start/completion, immutable P4 data and source revisions, artifact hashes, plan ID, MLflow run ID if applicable, Git revisions, exact method/configuration, seeds/starts, observed results, uncertainty intervals, interpretation limits, deviations, and rationale for the next method change. Link to the approval-gated charter and preserve all arms including controls.
 
 
-## Current controlled studies and revised validation — 2026-12-05
+## Current controlled studies and revised validation â€” 2026-12-05
 
 Historical numbered programs through Experiment55 are preserved and are not reopened. Subsequent custom blocks include realistic synthetic generation, representation diagnostics, repeated full-budget KG, fixed synthesis-count comparisons, controlled structural-information conditions and information-location comparisons. Current summaries, exact source snapshots and verified standalone archives are indexed in reports/current-state-2026-12-05.md and artifacts/manifest.json.
 
 The conditions study verified that correlation can be redundant and that nonredundant structure can change predictive posteriors without an established terminal20-experiment gain. The information-location study completed256episodes across64independent generated worlds; Near mean regret0.3169 versus composition0.4001 and Far0.3539, while both simultaneous intervals crossedzero. Its scientific claim remains unresolved. The initial planning attempt stopped before scientific execution because numerical precision upper0.0281 exceeded0.01; preserve that failed gate and zero-science status.
 
-The researcher now authorized revised streamed numerical validation followed, if it passes reviewed numerical/resource requirements, by a fresh full four-arm EI/rollout with/without structure comparison. New study studies/p5-planning-validation-v2. Current status: implementation and review, no revised job yet submitted. The fixed twenty-synthesis/property-experiment endpoint, characterization-after-selection rule and no-economics priority remain. New outcomes will be appended after independent verification.
+The researcher now authorized revised streamed numerical validation followed, if it passes reviewed numerical/resource requirements, by a fresh full four-arm EI/rollout with/without structure comparison. New study studies/p5-planning-validation-v2. At authorization the status was implementation and review. The completed result is recorded below. The fixed twenty-synthesis/property-experiment endpoint, characterization-after-selection rule and no-economics priority remain. New outcomes will be appended after independent verification.
+
+
+## Revised planning validation completed; scientific comparison not launched — 2026-12-05
+
+Locust job183012 completed0:0 in8m15s, with8CPUs/16GiB and aggregate process-group peak2641289216bytes. Formal validation approval passed on review2/3;48 source-bound implementation/audit fixtures passed. FreezeSHA c313703e880e90db1a308423433b079b1a6687aad4cc40a49cbb9867297aeb61. Collection/finalization passed392 artifact, source, process-group, storage and scheduler checks. Independent frozen-verifier audit reproduced the protocol stop with evidence integrity verified.
+
+Composition development certified F64/256/1024. Near development certified only F1024; final reference-minus-production loss at F64 was0.0313563 (adjusted upper0.0341936), F2560.0289848 (upper0.0318419), exceeding tolerance0.01. F1024 passed this development case (first-look upper0.00228542), but the prospectively source-bound local full20 timing excluded it: completed-arm lower-bound projection2420.97s for32libraries exceeds2000s. Both local and Locust profiles admitted onlyF64/256 at32. No fidelity met both accuracy and resource conditions. No selected fidelity, held-out state access, scientific field generation or scientific comparison job followed.
+
+This is a numerical-approximation/resource feasibility stop, not scientific evidence against structural information, planning or a generally useful optimizer. The low-fidelity mean loss near0.03 is not merely insufficient uncertainty precision on this context; the finite approximate reference and untested held-out/full-episode behavior still limit inference. No economic investigation, isolated-step performance endpoint, threshold relaxation, replacement run or old-grant reset follows. This bounded workflow is closed with zero scientific comparison episodes and no active stage job.
+
+Readable reports: studies/p5-planning-validation-v2/FINDINGS.md, VALIDATION_FINDINGS.md, POST_RUN_REVIEW.md. Complete exact-source/evidence delivery is indexed by artifacts/manifest.json and the study delivery receipt. Publication covers current source, reviewed configuration, retained pair losses, audited branches, complete Locust outputs and preserved resource attempts; no scientific results were regenerated.

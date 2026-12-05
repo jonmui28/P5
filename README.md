@@ -1,4 +1,4 @@
-# P5 — Structural information for Bayesian optimization
+# P5 â€” Structural information for Bayesian optimization
 
 P5 asks when structural characterization improves sequential property
 optimization, beyond composition-only models and matched controls.
@@ -10,7 +10,7 @@ are preserved. A reliable general optimization advantage on measured materials
 has not been established. Current work tests whether finite-horizon planning
 can exploit structural information more effectively than EI.
 
-**validation_state.json: submitted (job 183012).**
+**No planning fidelity met both registered numerical accuracy and resource requirements; no scientific comparison was launched. Validation job 183012.**
 
 - [Current conclusions and workflow](reports/current-state-2026-12-05.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
@@ -37,3 +37,9 @@ Archives under artifacts/ are standalone byte-preserved evidence bundles.
 Their SHA256 values are verified locally before commit and against GitHub Git
 objects after push. Local-only runs/ and caches are not required to read the
 published bundles.
+
+## Latest revised workflow result
+
+No planning fidelity met both registered numerical accuracy and resource requirements; no scientific comparison was launched.
+
+[Final findings and validation outcome](studies/p5-planning-validation-v2/FINDINGS.md).

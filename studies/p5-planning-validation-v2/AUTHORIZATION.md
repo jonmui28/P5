@@ -8,12 +8,21 @@ Preserve the earlier preflight failure and every completed scientific study.
 
 This bounded workflow permits at most ONE Locust numerical-validation job,
 followed by at most ONE fresh scientific comparison job if the numerical,
-resource and independent review requirements pass. Each job is limited to
-8CPUs,16GiB RAM,45Slurm minutes and2400worker seconds. Permit at most three
+resource and independent review requirements pass. Both jobs use at most
+8CPUs and16GiB RAM. Numerical validation has a135Slurm-minute/7200worker-second
+limit; the scientific comparison has a45Slurm-minute/2400worker-second limit.
+Permit at most three
 formal independent review passes for each stage. A submitted or uncertain
 start consumes that stage; no automatic replacement, extra job or scientific
 cohort enlargement is authorized. If a stage fails, preserve its evidence and
 report the actual result rather than manufacture a pass.
+
+Measured eight-process scaling and the full profiling/held-out workload motivate
+the phase-specific compute allocations, fixed before DEV/held-out outcomes or
+formal review. No additional starts or changed precision/effect thresholds
+follow. Require conservative validation work projection at most6600seconds,
+including its full profiling workload, and scientific full-rehearsal wall time at most2000seconds,
+with aggregate parent-plus-worker RSS at most12GiB before freezing execution.
 
 The validation revision may stream/batch hypothetical worlds, parallelize
 independent blocks, improve integration variance and prospectively choose

@@ -11,7 +11,8 @@ not current research objectives.
 
 implementation and independent review in progress; no revised validation or scientific job has been submitted. The researcher authorized revised streamed numerical validation
 followed by the reviewed four-arm comparison if validation/resource gates pass.
-Each stage is bounded by8CPUs,16GiB,45Slurm minutes and2400worker seconds. This
+Each stage uses8CPUs and16GiB. Validation is bounded by135Slurm minutes and7200
+worker seconds; the scientific comparison by45Slurm minutes and2400seconds. This
 is not a restart of old numbered-program budgets.
 
 See [authorization](../studies/p5-planning-validation-v2/AUTHORIZATION.md) and

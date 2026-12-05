@@ -1,63 +1,357 @@
 {
   "verified": true,
-  "commit": "4f870971ca2d4e488a3ff178467bd6e0a428b44a",
-  "remote_tree_sha": "4f870971ca2d4e488a3ff178467bd6e0a428b44a",
+  "repository": "https://github.com/jonmui28/P5",
+  "verified_commit": "ca6b9ec07bca09c286d26fd2cb037b4f5eaffecf",
+  "remote_tree_sha": "ca6b9ec07bca09c286d26fd2cb037b4f5eaffecf",
   "archives": [
     {
       "path": "artifacts/p5-experiment-count-v1.zip",
+      "git_blob_sha": "8108974580ba6424e4ab11fdbc231ebeed16e583",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
-      "git_blob_sha": "8108974580ba6424e4ab11fdbc231ebeed16e583",
-      "remote_git_blob_sha": "8108974580ba6424e4ab11fdbc231ebeed16e583",
       "verified": true
     },
     {
       "path": "artifacts/p5-experimental-style-synthetic-v1.zip",
+      "git_blob_sha": "574d96cc274c57b832441980481e119a6e296de9",
       "bytes": 30452127,
       "sha256": "fc673e370d6ce2a79191384b1265ef8a4d860dc4b0cc3b0c1abf6f4333e83556",
-      "git_blob_sha": "574d96cc274c57b832441980481e119a6e296de9",
-      "remote_git_blob_sha": "574d96cc274c57b832441980481e119a6e296de9",
       "verified": true
     },
     {
       "path": "artifacts/p5-information-location-v1.zip",
+      "git_blob_sha": "6fce8c9949b8e354b8d448ec1ecd677c0018b666",
       "bytes": 32116864,
       "sha256": "afac928b6b117f9df8809864ce7fd78c0af01ff110d0268094f0c446f9cd32c4",
-      "git_blob_sha": "6fce8c9949b8e354b8d448ec1ecd677c0018b666",
-      "remote_git_blob_sha": "6fce8c9949b8e354b8d448ec1ecd677c0018b666",
+      "verified": true
+    },
+    {
+      "path": "artifacts/p5-planning-validation-v2-part-01.zip",
+      "git_blob_sha": "d43db12bd9b7143854425dbdaf4079ae767864ca",
+      "bytes": 31736065,
+      "sha256": "c858d35afc7534a93b00c6f1b00c59a25676828a12416913ce575e5a68fb818b",
       "verified": true
     },
     {
       "path": "artifacts/p5-policy-planning-preflight-v1.zip",
+      "git_blob_sha": "f7b36a11a349d1395458a080b3c3aebb3f63fed5",
       "bytes": 6002497,
       "sha256": "736e630d9643d6673a2772b2962d6b9fd676731cffe225aba6c088c6c8bae87b",
-      "git_blob_sha": "f7b36a11a349d1395458a080b3c3aebb3f63fed5",
-      "remote_git_blob_sha": "f7b36a11a349d1395458a080b3c3aebb3f63fed5",
       "verified": true
     },
     {
       "path": "artifacts/p5-repeated-kg-full-budget-v1.zip",
+      "git_blob_sha": "23c67f95c0699ef01a6039645b0dd168e6b6912c",
       "bytes": 7667535,
       "sha256": "63fa96a71a2b21b58213418c5cc4506e1e3e4bb5c8f015c24e1af5e779949556",
-      "git_blob_sha": "23c67f95c0699ef01a6039645b0dd168e6b6912c",
-      "remote_git_blob_sha": "23c67f95c0699ef01a6039645b0dd168e6b6912c",
       "verified": true
     },
     {
       "path": "artifacts/p5-representation-diagnostic-v1.zip",
+      "git_blob_sha": "5350f465332b406153293982bd449c8593e8832e",
       "bytes": 43784995,
       "sha256": "daf5f0ffd02bfe984ffbe34408c661677047cb68661b80b83c237ffc1fc9a16d",
-      "git_blob_sha": "5350f465332b406153293982bd449c8593e8832e",
-      "remote_git_blob_sha": "5350f465332b406153293982bd449c8593e8832e",
       "verified": true
     },
     {
       "path": "artifacts/p5-structure-conditions-v1.zip",
+      "git_blob_sha": "de676d05ea191c6576f1c12dcba6ddc3ee1665db",
       "bytes": 36698352,
       "sha256": "3835d45b0e3e5e55f61c268fd958ca8e6aefdac8b78f1967506409a544bbce7e",
-      "git_blob_sha": "de676d05ea191c6576f1c12dcba6ddc3ee1665db",
-      "remote_git_blob_sha": "de676d05ea191c6576f1c12dcba6ddc3ee1665db",
       "verified": true
     }
-  ]
+  ],
+  "reviewed_study_and_status_files": [
+    {
+      "path": "README.md",
+      "git_blob_sha": "8263171d006e7415b32ac86524d60cf34fd2733b",
+      "bytes": 2409
+    },
+    {
+      "path": "agent_instructions.md",
+      "git_blob_sha": "2dddaf5bc3737dbf367f2242705a477b252c9ba1",
+      "bytes": 58397
+    },
+    {
+      "path": "artifacts/github-backup-verification.json",
+      "git_blob_sha": "2553b3bd6a861f3db9406ecbc1a5199d8012988e",
+      "bytes": 2572
+    },
+    {
+      "path": "artifacts/manifest.json",
+      "git_blob_sha": "cbd8a924e592e71b8b0a2f1d51f945569f81db7a",
+      "bytes": 65968
+    },
+    {
+      "path": "experiment_history.md",
+      "git_blob_sha": "1e67262901cc0f0e047a73f608dae493f63a27a6",
+      "bytes": 6740
+    },
+    {
+      "path": "reports/current-state-2026-12-05.md",
+      "git_blob_sha": "8dc79312dc272ae85efc672949ae2228af07294b",
+      "bytes": 4832
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/AUTHORIZATION.md",
+      "git_blob_sha": "0d03ae60f104aa58202b0da07b6cc3a01c77f4b1",
+      "bytes": 5204
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/DELIVERY_MANIFEST.json",
+      "git_blob_sha": "6851c060d8812847e22a237f26bb8ca766a0885c",
+      "bytes": 138480
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/DESIGN.md",
+      "git_blob_sha": "3d6055c24a615d7639bbdf9a227df4123a70dbce",
+      "bytes": 28046
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/FINDINGS.md",
+      "git_blob_sha": "262db28b16d04328a5ac5be52eed14af5ac69406",
+      "bytes": 1635
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/PACKAGE_NOTES.md",
+      "git_blob_sha": "480bf6dd9f56e4822511c6aa3e0f66e7b210db0d",
+      "bytes": 1582
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/POST_RUN_REVIEW.md",
+      "git_blob_sha": "5ad424e6ffc0ba63472f6594f84b7a067a9e16da",
+      "bytes": 4758
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/REVIEW.md",
+      "git_blob_sha": "1f07e3d2d41ec6592dbec4dbe10321d506b23246",
+      "bytes": 11975
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/SCIENTIFIC_SPEC.json",
+      "git_blob_sha": "c13c408fc6dca12130df4e74f0af774a63ccf6b8",
+      "bytes": 20102
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/STORAGE_PROFILE.json",
+      "git_blob_sha": "c8edb505a00a4a9f1a18081903fb43acbf359ab3",
+      "bytes": 647
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/VALIDATION_FINDINGS.md",
+      "git_blob_sha": "3a5c6f8440d25e5116af179ecf1d47e9f3c58013",
+      "bytes": 2539
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/build_validation_profile.py",
+      "git_blob_sha": "6117bb564a3dc58739373f3d33b07fec9c4eca4e",
+      "bytes": 6710
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/controller.py",
+      "git_blob_sha": "af0d558dde563fe5c638e14187e6ccddf60da69b",
+      "bytes": 7000
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/delivery_receipt.json",
+      "git_blob_sha": "4085ef79c42981dbfbef15a693eba211b6fbdd27",
+      "bytes": 578
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/dispatch.py",
+      "git_blob_sha": "202ce8329cb2fbed5aa980b81ae30f59a901dfac",
+      "bytes": 14948
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/generator.py",
+      "git_blob_sha": "8983281d7841acb8b4b2ed49cd86f4b6ed268fef",
+      "bytes": 2066
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/joint_gp.py",
+      "git_blob_sha": "ec6da2200485d9945b86b6d7d5d12c320e543448",
+      "bytes": 6263
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/layout_benchmark.py",
+      "git_blob_sha": "ac93464b66d52e5801de8b9b1f3186a44c12d059",
+      "bytes": 2463
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/layout_benchmark_first.py",
+      "git_blob_sha": "ac48eebbfa453aa00cfab1a69dc96dadf4c0bf36",
+      "bytes": 2088
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/layout_benchmark_result.json",
+      "git_blob_sha": "5f16b20aee7a525be3062a4a534347005681f2df",
+      "bytes": 7112
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/layout_benchmark_result_first.json",
+      "git_blob_sha": "9c4fe97ca739e2f40abcd558319066f11d4d59bc",
+      "bytes": 2333
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/layout_equivalence.py",
+      "git_blob_sha": "59efb8888e7bbc5c2499151d46a6c59ca1693486",
+      "bytes": 2176
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/layout_equivalence_result.json",
+      "git_blob_sha": "223fbbb4fb59787705cc8a8093e25ab88c10092e",
+      "bytes": 1968
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/make_configs.py",
+      "git_blob_sha": "ebad87d394c2e1bec3a21072fd379fb47610f743",
+      "bytes": 3158
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/package_results.py",
+      "git_blob_sha": "743c54255c601ea79fa404b9c41fdc91891420dd",
+      "bytes": 6729
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/public_summary.json",
+      "git_blob_sha": "86e886e2e2ef1a7500fa90c09c1a00a36e24ff31",
+      "bytes": 1799
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/readiness.json",
+      "git_blob_sha": "9a4c08268657762b87c0def5521f8de340e52023",
+      "bytes": 992
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/remote_dependency_check.json",
+      "git_blob_sha": "a9fb248820ea54fc6c2d3db90499752c05dfed2b",
+      "bytes": 312
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/remote_entry.py",
+      "git_blob_sha": "a497c17f364d03a767d8b9a942194a2f85184649",
+      "bytes": 10258
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/report_saved.py",
+      "git_blob_sha": "63ac0cb1608f46d09625125a446d8f707649d95d",
+      "bytes": 15201
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/resource_benchmark.json",
+      "git_blob_sha": "73b965677565fb7f9e854321589dcf2ddd0442d9",
+      "bytes": 5158
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/resource_benchmark_partial_stop.json",
+      "git_blob_sha": "0d4b320e3ffacbe21f5d8f15e97e50f6456539d5",
+      "bytes": 5881
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/resource_benchmark_rb.json",
+      "git_blob_sha": "e50e2a105eff9622671cdc0a27da4ecb38fa59eb",
+      "bytes": 5864
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/resource_benchmark_rb_pre_audit_pair.json",
+      "git_blob_sha": "29f3adc728d00a6cd7a7f82959a8823756306b71",
+      "bytes": 5866
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/resource_fixture.py",
+      "git_blob_sha": "70b0332f498bf17af2129891fe46bdcfe3c83a07",
+      "bytes": 16779
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/rollout.py",
+      "git_blob_sha": "866e77f13d036622d5a98e1bc896c4d291ccede7",
+      "bytes": 17276
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/storage_profile.py",
+      "git_blob_sha": "dc51994617b10841d463df353531df937d403d49",
+      "bytes": 4371
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/test_dispatch.py",
+      "git_blob_sha": "f34bba23226aa68f783ca9ed9116327107c165b8",
+      "bytes": 6417
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/test_planning.py",
+      "git_blob_sha": "8d511565c3245b236747270339efa4e85af743ef",
+      "bytes": 9654
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/test_remote_entry.py",
+      "git_blob_sha": "f2e7f334b9014d9c06a5923d24bf4d2400715fa0",
+      "bytes": 5088
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/test_review_result.json",
+      "git_blob_sha": "aeec2800fda96a828efa04d70fe1e0b03309b17a",
+      "bytes": 12580
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/test_storage_profile.py",
+      "git_blob_sha": "696e240cbb1c81a2b0298c984ec86ccb2042a984",
+      "bytes": 4270
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/test_trajectory_verifier.py",
+      "git_blob_sha": "caba862eefe13055ab5ef1273ac5b36fdb573435",
+      "bytes": 18730
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/trajectory_verifier.py",
+      "git_blob_sha": "273acb9ef62dc6510d4edd0a9b7e8d18b4ca653a",
+      "bytes": 61764
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/validation_audit.json",
+      "git_blob_sha": "2117e61c7d152092d7211a736ae2ad09f56b4377",
+      "bytes": 10798
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/validation_config.json",
+      "git_blob_sha": "9bdd8422b2d7e57f08a7acc4c15105d5271ccc8e",
+      "bytes": 2442
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/validation_final_audit.json",
+      "git_blob_sha": "96136253240a6bd748ebf3715a2d95a4b50e9c91",
+      "bytes": 46516
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/validation_quota_preflight.json",
+      "git_blob_sha": "c9dbbb28665e7601a3ea09269e2afe03618632dc",
+      "bytes": 986
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/validation_resource_profile.json",
+      "git_blob_sha": "825a963ee7b648b20d0c3752a40e9c96df21ea98",
+      "bytes": 13115
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/validation_review_approval.json",
+      "git_blob_sha": "a4f27ca8524e9f6488e6b883ad477f711ca7ff3d",
+      "bytes": 3004
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/validation_state.json",
+      "git_blob_sha": "e82544b218284cf6e9d0541efa4c3fba61ce0f11",
+      "bytes": 954
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/validation_worker.py",
+      "git_blob_sha": "3cd97906d855c29bc898a02bd63b1551645f3fea",
+      "bytes": 20689
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/worker.py",
+      "git_blob_sha": "0a2f00b7e83b28795f23b3ab75ccdd59af4fd0be",
+      "bytes": 18522
+    }
+  ],
+  "method": "GitHub recursive Git-tree blob SHA and size compared with local committed Git objects; archive SHA256 and CRC verified locally"
 }

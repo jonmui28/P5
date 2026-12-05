@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-nonlinear-kg-e44-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "question": "Does a six-pair initialization let conditional function-network KG repay its spectral costs against a property-only policy, despite having less training information?",
+  "max_experiments": 1,
+  "previous_experiments": 43,
+  "approval_scope": "experiment",
+  "review_every": 1,
+  "planning_iterations": 3,
+  "prior_evidence": "programs/p5-nonlinear-kg-e44-v1-evidence.json",
+  "ssh_profile": "programs/locust-worker.json",
+  "candidates": [
+    {
+      "directory": "runs/_program_pool/p5-nonlinear-kg-e44-v1/p5-nonlinear-kg-e44-v1-block",
+      "charter": "charter.json",
+      "protocol": "protocol.md"
+    }
+  ]
+}

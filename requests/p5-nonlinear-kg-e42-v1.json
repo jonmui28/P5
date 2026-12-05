@@ -1,0 +1,61 @@
+{
+  "number": 42,
+  "title": "Conditional nonlinear-network quadrature reference and approximation audit",
+  "question": "Does the frozen local-mixture approximation distort spectral information relative to direct nonlinear conditional-GP integration under the same paid initial data and common scans?",
+  "why": "E41 gave stable Sobol choices without reliable native benefit;64particles remain uncertain and cannot remove local-Jacobian error. Preserve the fullBO stop. Compare the approximation against tensor quadrature for the tractable paired-initial\u2192oneXRD\u2192terminalproperty horizon before spending on another adaptive efficacy test.",
+  "worker": "network_audit.py",
+  "protocol_file": "e42_protocol.md",
+  "library_count": 32,
+  "sources": [
+    "common.py",
+    "diagnostic.py",
+    "nonlinear.py",
+    "posterior_audit.py",
+    "opportunity_audit.py",
+    "lookahead.py",
+    "continuation_audit.py",
+    "conditional_network.py",
+    "network_audit.py",
+    "test_diagnostic.py",
+    "test_nonlinear.py",
+    "test_conditional_network.py",
+    "test_network_audit.py",
+    "kg_materials.py",
+    "transfer_models.py",
+    "cost_aware_kg.py",
+    "kg_precision.py",
+    "kg_mixture.py",
+    "kg_fitted.py"
+  ],
+  "tests": [
+    "test_nonlinear.py",
+    "test_conditional_network.py",
+    "test_network_audit.py"
+  ],
+  "literature": [
+    "https://proceedings.mlr.press/v235/buathong24a.html"
+  ],
+  "parameters": {
+    "pool_size": 49,
+    "conditions": [
+      "native",
+      "null"
+    ],
+    "initial_pairs": 12,
+    "starts": 1,
+    "within_fraction": 0.35,
+    "xrd_price": 0.25,
+    "decision_budget": 1.5,
+    "particle_counts": [
+      16,
+      64
+    ],
+    "quadrature_orders": [
+      16,
+      32,
+      48
+    ],
+    "primary_order": 48,
+    "audit_order": 32
+  }
+}

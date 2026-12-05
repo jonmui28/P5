@@ -1,0 +1,113 @@
+{
+  "number": 55,
+  "title": "Final charged EI versus posterior-mean controller comparison",
+  "question": "On the exact E52 native FeCoNi coercivity cases, how does EI compare with posterior-mean greedy selection for composition-only and paired models over ten charged property observations?",
+  "why": "Official E54 found that unpaid actual spectral parents improved mean held-out RMSE but worsened mixed-model one-step regret by0.4261mT, with a similar mismatch in the nonlinear-only diagnostic. Improved average prediction therefore did not establish decision value. Compare two predeclared acquisition criteria under BOTH feasible original models, without oracle spectra, shuffles, hyperparameter retuning or extra property counts. All32 reused cases are descriptive. E54 independent audit now passes after an auditor normalization-order correction with a Fortran-layout regression fixture; no scientific artifact changed. This is the final authorized E46\u201355 start.",
+  "worker": "acquisition_criterion_worker.py",
+  "protocol_file": "e55_protocol.md",
+  "cohort_kind": "measured_materials",
+  "include_synthetic_grid": false,
+  "library_count": 1,
+  "sources": [
+    "acquisition_criterion_worker.py",
+    "test_acquisition_criterion_worker.py",
+    "measured_materials_data.py",
+    "measured_materials_worker.py",
+    "test_measured_materials_data.py",
+    "test_measured_materials_worker.py",
+    "common.py",
+    "kg_materials.py",
+    "transfer_models.py",
+    "function_network_audit.py",
+    "nonlinear.py",
+    "diagnostic.py",
+    "posterior_audit.py",
+    "parent_known_network.py",
+    "conditional_network.py",
+    "cost_aware_kg.py",
+    "kg_precision.py",
+    "kg_mixture.py",
+    "kg_fitted.py"
+  ],
+  "tests": [
+    "test_measured_materials_data.py",
+    "test_acquisition_criterion_worker.py"
+  ],
+  "data_artifacts": [
+    {
+      "source": "data/FeCoNi_coercivity_921.npz",
+      "destination": "data/FeCoNi_coercivity_921.npz",
+      "sha256": "868eb94a5e7a55be736e30076217c8b0d06a455068a95c2233860d9a8131cf16"
+    },
+    {
+      "source": "data/e52_geometry_and_pairing_plan.json",
+      "destination": "data/e52_geometry_and_pairing_plan.json",
+      "sha256": "32058d7922c1feef843d1e71df6ffad8b9f81e97a46fe120cedf067af41a667f"
+    },
+    {
+      "source": "data/e52_native_first_choice_commitments.json",
+      "destination": "data/e52_native_first_choice_commitments.json",
+      "sha256": "af68bd38dfa95b8b082a1a97bb37afeec7787e5436b43dc47368122d5d621a64"
+    }
+  ],
+  "parameters": {
+    "dataset_key": "feco_coercivity",
+    "data_path": "data/FeCoNi_coercivity_921.npz",
+    "conditions": [
+      "native"
+    ],
+    "starts": 32,
+    "initial_pairs": 6,
+    "xrd_price": 0.01,
+    "total_budget": 10.5,
+    "incremental_budget": 4.44,
+    "ei_order": 32,
+    "minimum_home_headroom_mib": 384,
+    "storage_profile": "measured_materials_acquisition_32x10",
+    "storage_headroom_evidence": {
+      "measured_e50_directory_kib": 80008
+    },
+    "arms": [
+      "composition_ei",
+      "composition_mean",
+      "paired_ei",
+      "paired_mean"
+    ],
+    "case_schedule_path": "data/e52_geometry_and_pairing_plan.json",
+    "case_schedule_sha256": "32058d7922c1feef843d1e71df6ffad8b9f81e97a46fe120cedf067af41a667f",
+    "case_schedule_experiment": 52,
+    "first_choice_reference_path": "data/e52_native_first_choice_commitments.json",
+    "first_choice_reference_sha256": "af68bd38dfa95b8b082a1a97bb37afeec7787e5436b43dc47368122d5d621a64",
+    "reference_ei_relative_tolerance": 1e-12,
+    "oracle_access": false
+  },
+  "extra_evidence": [
+    {
+      "id": "coercivity-archive-schema-and-units-eligibility",
+      "path": "C:/Users/jonmu/Documents/Agentic-Research-Factory-v2/tmp/p5-spectral-replication/coercivity_archive_eligibility.json",
+      "keys": [
+        "sha256",
+        "bytes",
+        "checks",
+        "all_checks_pass",
+        "metadata",
+        "array_shapes",
+        "identifier_kind",
+        "limits"
+      ]
+    },
+    {
+      "id": "available-measured-archive-metadata-inventory",
+      "path": "C:/Users/jonmu/Documents/Agentic-Research-Factory-v2/tmp/p5-spectral-replication/additional_archive_inventory.json",
+      "keys": [
+        "created_at_utc",
+        "directory",
+        "counts",
+        "all_archive_hashes_match_existing_P4_settings",
+        "FeCoNi_shared_npy_member_bytes",
+        "P4_local_references",
+        "limits"
+      ]
+    }
+  ]
+}

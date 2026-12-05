@@ -1,0 +1,58 @@
+{
+  "number": 40,
+  "title": "Larger-cohort replication of prospective continuation-ratio value and null harm",
+  "question": "Do fixed or initial-evidence-weighted continuation-ratio selectors reliably improve the next confirmed property outcome on fresh native libraries without material null-spectrum harm?",
+  "why": "E39 did not pass readiness: native ratio benefits were uncertain and null penalties remained. Preserve the fullBO stop. Replicate only the two ratio variants with identical algorithms on64 fresh libraries, a focused six-contrast family, explicit predicted-versus-realized increments and exact memory-bounded reconstruction. This resolves precision and calibration before spending on a full campaign.",
+  "worker": "continuation_audit.py",
+  "protocol_file": "e40_protocol.md",
+  "library_count": 64,
+  "sources": [
+    "common.py",
+    "diagnostic.py",
+    "nonlinear.py",
+    "posterior_audit.py",
+    "opportunity_audit.py",
+    "lookahead.py",
+    "continuation_audit.py",
+    "test_diagnostic.py",
+    "test_nonlinear.py",
+    "test_posterior_audit.py",
+    "test_opportunity.py",
+    "test_kg_control_variate.py",
+    "test_kg_mixture.py",
+    "test_lookahead.py",
+    "test_continuation_audit.py",
+    "kg_sequential_worker.py",
+    "kg_materials.py",
+    "transfer_models.py",
+    "cost_aware_kg.py",
+    "kg_precision.py",
+    "kg_mixture.py",
+    "kg_fitted.py"
+  ],
+  "tests": [
+    "test_diagnostic.py",
+    "test_nonlinear.py",
+    "test_kg_control_variate.py",
+    "test_kg_mixture.py",
+    "test_lookahead.py",
+    "test_continuation_audit.py"
+  ],
+  "parameters": {
+    "pool_size": 49,
+    "conditions": [
+      "native",
+      "null"
+    ],
+    "initial_pairs": 12,
+    "starts": 3,
+    "particles": 16,
+    "within_fraction": 0.35,
+    "xrd_price": 0.25,
+    "decision_budget": 1.5,
+    "fantasies": 128,
+    "audit_fantasies": 512,
+    "ratio_only": true,
+    "stream_models": true
+  }
+}

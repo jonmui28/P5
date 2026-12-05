@@ -1,0 +1,97 @@
+{
+  "number": 34,
+  "slug": "adaptive-initial-modalities",
+  "title": "Property-start KG versus forced paired warm-up at matched total cost",
+  "question": "Does letting KG decide whether to buy XRD from a property-only start avoid the cost penalty of forced paired initialization under a finite joint-model prior?",
+  "why": "Experiment33 improved initial coverage from about35-40% to84% on nonlinear Synthetic D, but composition-only EI still beat fitted KG in all4cells. Its comparison changes both the initial spectral information and affordable property count. In the earlier finite-Gaussian early-window test31, forced-paired KG also lost to composition-only EI at XRD price1. Use a declared-prior setting where an encoder is already available to isolate the initialization policy before interpreting that penalty as intrinsic to KG.",
+  "design": "Use32 fresh25-candidate Gaussian libraries,3 maximin starting coordinates, informative/null true loadings and5 equally weighted loading hypotheses. Four main policies and composition-only EI buy ONLY the3 initial properties. Add a matched forced_paired_kg control that buys3 initial pairs and then uses the SAME full-mixture cost-aware acquisition. Every policy has totalcap3*(1+XRDprice)+3 including confirmation; property-start KG may buy any affordable property/XRD/paired action, including missing XRD at initially property-measured points. UseXRDprices0.25/1,F512 and independent2048-fantasy all-step audits. Primary contrasts are adaptive-start KG minus forced-paired KG and composition-only EI, within the20-contrast family; separate exploratory recommendation family20. Same-model EI and composition-only EI should now have identical inputs and decisions, providing a matching check. This assumes known direct score coordinates and component means/scales/kernels; it does not demonstrate learning a PCA encoder from zero spectra or isolate information while holding spending fixed. Report initial spending, later assay choices, both regret endpoints and ranking/fallback uncertainty.",
+  "library_count": 32,
+  "parameters": {
+    "grid_side": 5,
+    "conditions": {
+      "informative": {
+        "loadings": [
+          0.8,
+          0.4
+        ],
+        "private_variance": 0.5
+      },
+      "null": {
+        "loadings": [
+          0.0,
+          0.0
+        ],
+        "private_variance": 0.5
+      }
+    },
+    "initial_pairs": 3,
+    "initial_mode": "property",
+    "fit_mode": "finite_mixture",
+    "mixture_hypotheses": [
+      {
+        "id": "null",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            0.0,
+            0.0
+          ],
+          "private_variance": 0.5
+        }
+      },
+      {
+        "id": "informative",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            0.8,
+            0.4
+          ],
+          "private_variance": 0.5
+        }
+      },
+      {
+        "id": "weak",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            0.4,
+            0.2
+          ],
+          "private_variance": 0.5
+        }
+      },
+      {
+        "id": "strong",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            1.6,
+            0.8
+          ],
+          "private_variance": 0.5
+        }
+      },
+      {
+        "id": "negative",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            -0.8,
+            -0.4
+          ],
+          "private_variance": 0.5
+        }
+      }
+    ],
+    "include_composition_ei": true,
+    "include_map_kg": false,
+    "include_forced_paired_kg": true,
+    "xrd_prices": [
+      0.25,
+      1.0
+    ],
+    "post_initial_budget": 3.0,
+    "fantasies": 512
+  }
+}

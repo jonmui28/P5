@@ -1,0 +1,675 @@
+{
+  "status": "complete",
+  "used_starts": 10,
+  "remaining": 0,
+  "verified_completed": 9,
+  "verified_failed_starts": 1,
+  "all_checks_pass": true,
+  "distinct_scientific_library_seed_pairs": true,
+  "registered_library_count": 4224,
+  "no_seed_pair_reuse_from_experiments_36_through_45": true,
+  "previous_library_pairs_checked": 296,
+  "records": [
+    {
+      "number": 46,
+      "checks": {
+        "all_source_pins": true,
+        "manifest_pin": true,
+        "proposal_pin": true,
+        "response_pin": true,
+        "result_pin": true,
+        "factory_analysis": true,
+        "one_completed_run": true,
+        "archived_coordinator": true,
+        "acquisition_commit": true,
+        "history_commit": true,
+        "decision_commit": true,
+        "evaluator_commit": true,
+        "registered_library_metadata_matches": true,
+        "kg_registered_prefix_matches": true,
+        "registered_state_count_matches": true,
+        "acquisition_commit_constituents": true,
+        "history_commit_constituents": true,
+        "decision_commit_constituents": true,
+        "evaluator_commit_constituents": true,
+        "adaptive_queries_match_history_receipts": true
+      },
+      "source_files": 18,
+      "library_origin": {
+        "kind": "fresh_program_seed_cohort"
+      },
+      "slurm_job_id": "181355",
+      "completed_evaluations": 768,
+      "elapsed_worker_seconds": 367.08158730715513,
+      "physical_measurements": 0
+    },
+    {
+      "number": 47,
+      "checks": {
+        "all_source_pins": true,
+        "manifest_pin": true,
+        "proposal_pin": true,
+        "response_pin": true,
+        "result_pin": true,
+        "factory_analysis": true,
+        "one_completed_run": true,
+        "archived_coordinator": true,
+        "acquisition_commit": true,
+        "history_commit": true,
+        "decision_commit": true,
+        "evaluator_commit": true,
+        "registered_library_metadata_matches": true,
+        "kg_registered_prefix_matches": true,
+        "registered_state_count_matches": true,
+        "acquisition_commit_constituents": true,
+        "history_commit_constituents": true,
+        "decision_commit_constituents": true,
+        "evaluator_commit_constituents": true,
+        "adaptive_queries_match_history_receipts": true
+      },
+      "source_files": 18,
+      "library_origin": {
+        "kind": "fresh_program_seed_cohort"
+      },
+      "slurm_job_id": "181366",
+      "completed_evaluations": 14080,
+      "elapsed_worker_seconds": 1740.9550891602412,
+      "physical_measurements": 0
+    },
+    {
+      "number": 49,
+      "checks": {
+        "all_source_pins": true,
+        "manifest_pin": true,
+        "proposal_pin": true,
+        "response_pin": true,
+        "result_pin": true,
+        "factory_analysis": true,
+        "one_completed_run": true,
+        "archived_coordinator": true,
+        "acquisition_commit": true,
+        "history_commit": true,
+        "decision_commit": true,
+        "evaluator_commit": true,
+        "metadata_commit": true,
+        "registered_library_metadata_matches": true,
+        "kg_registered_prefix_matches": true,
+        "registered_state_count_matches": true,
+        "primary_metadata_reference_matches": true,
+        "acquisition_commit_constituents": true,
+        "history_commit_constituents": true,
+        "decision_commit_constituents": true,
+        "evaluator_commit_constituents": true,
+        "adaptive_queries_match_history_receipts": true
+      },
+      "source_files": 19,
+      "library_origin": {
+        "partial_outcomes_pooled": false,
+        "kind": "manual_reviewed_restart_of_failed_cohort",
+        "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_program_pool\\p5-spectral-replication-e48-v1\\p5-spectral-replication-e48-v1-block\\manifest.json",
+        "independent_of_failed_partial_attempt": false,
+        "failed_experiment": 48,
+        "sha256": "5f30a67a687f771f7f0ce69e5d9cbfa156901322990af001b4fd02e38bcec344"
+      },
+      "slurm_job_id": "181471",
+      "completed_evaluations": 3072,
+      "elapsed_worker_seconds": 547.8735323743895,
+      "physical_measurements": 0
+    },
+    {
+      "number": 50,
+      "checks": {
+        "all_source_pins": true,
+        "manifest_pin": true,
+        "proposal_pin": true,
+        "response_pin": true,
+        "result_pin": true,
+        "factory_analysis": true,
+        "one_completed_run": true,
+        "archived_coordinator": true,
+        "acquisition_commit": true,
+        "history_commit": true,
+        "decision_commit": true,
+        "evaluator_commit": true,
+        "metadata_commit": true,
+        "single_archive_not_synthetic_replications": true,
+        "archived_library_origin_disclosed": true,
+        "acquisition_commit_constituents": true,
+        "history_commit_constituents": true,
+        "decision_commit_constituents": true,
+        "evaluator_commit_constituents": true,
+        "no_new_physical_measurements": true
+      },
+      "source_files": 20,
+      "library_origin": {
+        "kind": "reused_single_archived_measured_library",
+        "independent_replications": false
+      },
+      "slurm_job_id": "181491",
+      "completed_evaluations": 256,
+      "elapsed_worker_seconds": 91.38232447300106,
+      "physical_measurements": 0
+    },
+    {
+      "number": 51,
+      "checks": {
+        "all_source_pins": true,
+        "manifest_pin": true,
+        "proposal_pin": true,
+        "response_pin": true,
+        "result_pin": true,
+        "factory_analysis": true,
+        "one_completed_run": true,
+        "archived_coordinator": true,
+        "acquisition_commit": true,
+        "history_commit": true,
+        "decision_commit": true,
+        "evaluator_commit": true,
+        "metadata_commit": true,
+        "single_archive_not_synthetic_replications": true,
+        "archived_library_origin_disclosed": true,
+        "acquisition_commit_constituents": true,
+        "history_commit_constituents": true,
+        "decision_commit_constituents": true,
+        "evaluator_commit_constituents": true,
+        "no_new_physical_measurements": true
+      },
+      "source_files": 22,
+      "library_origin": {
+        "kind": "reused_single_archived_measured_library",
+        "independent_replications": false,
+        "case_schedule_origin": {
+          "manifest": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/runs/_program_pool/p5-spectral-replication-e50-v1/p5-spectral-replication-e50-v1-block/manifest.json",
+          "sha256": "43f1f71fec91ce7fac277ed43d969cd45749c76c29b8079f5feabac0b515a82e"
+        }
+      },
+      "slurm_job_id": "181500",
+      "completed_evaluations": 512,
+      "elapsed_worker_seconds": 358.17515646945685,
+      "physical_measurements": 0
+    },
+    {
+      "number": 52,
+      "checks": {
+        "all_source_pins": true,
+        "manifest_pin": true,
+        "proposal_pin": true,
+        "response_pin": true,
+        "result_pin": true,
+        "factory_analysis": true,
+        "one_completed_run": true,
+        "archived_coordinator": true,
+        "acquisition_commit": true,
+        "history_commit": true,
+        "decision_commit": true,
+        "evaluator_commit": true,
+        "metadata_commit": true,
+        "single_archive_not_synthetic_replications": true,
+        "archived_library_origin_disclosed": true,
+        "acquisition_commit_constituents": true,
+        "history_commit_constituents": true,
+        "decision_commit_constituents": true,
+        "evaluator_commit_constituents": true,
+        "no_new_physical_measurements": true
+      },
+      "source_files": 20,
+      "library_origin": {
+        "kind": "reused_single_archived_measured_library",
+        "independent_replications": false,
+        "case_schedule_origin": null
+      },
+      "slurm_job_id": "181522",
+      "completed_evaluations": 128,
+      "elapsed_worker_seconds": 287.9597570532933,
+      "physical_measurements": 0
+    },
+    {
+      "number": 53,
+      "checks": {
+        "all_source_pins": true,
+        "manifest_pin": true,
+        "proposal_pin": true,
+        "response_pin": true,
+        "result_pin": true,
+        "factory_analysis": true,
+        "one_completed_run": true,
+        "archived_coordinator": true,
+        "acquisition_commit": true,
+        "history_commit": true,
+        "decision_commit": true,
+        "evaluator_commit": true,
+        "metadata_commit": true,
+        "single_archive_not_synthetic_replications": true,
+        "archived_library_origin_disclosed": true,
+        "acquisition_commit_constituents": true,
+        "history_commit_constituents": true,
+        "decision_commit_constituents": true,
+        "evaluator_commit_constituents": true,
+        "no_new_physical_measurements": true
+      },
+      "source_files": 20,
+      "library_origin": {
+        "kind": "reused_single_archived_measured_library",
+        "independent_replications": false,
+        "case_schedule_origin": null
+      },
+      "slurm_job_id": "181542",
+      "completed_evaluations": 256,
+      "elapsed_worker_seconds": 79.03250077553093,
+      "physical_measurements": 0
+    },
+    {
+      "number": 54,
+      "checks": {
+        "all_source_pins": true,
+        "manifest_pin": true,
+        "proposal_pin": true,
+        "response_pin": true,
+        "result_pin": true,
+        "factory_analysis": true,
+        "one_completed_run": true,
+        "archived_coordinator": true,
+        "acquisition_commit": true,
+        "history_commit": true,
+        "prediction_commit": true,
+        "decision_commit": true,
+        "metadata_commit": true,
+        "single_archive_not_synthetic_replications": true,
+        "archived_library_origin_disclosed": true,
+        "acquisition_commit_constituents": true,
+        "history_commit_constituents": true,
+        "decision_commit_constituents": true,
+        "no_new_physical_measurements": true
+      },
+      "source_files": 24,
+      "library_origin": {
+        "kind": "reused_single_archived_measured_library",
+        "independent_replications": false,
+        "case_schedule_origin": null
+      },
+      "slurm_job_id": "181575",
+      "completed_evaluations": 160,
+      "elapsed_worker_seconds": 29.036586354486644,
+      "physical_measurements": 0
+    },
+    {
+      "number": 55,
+      "checks": {
+        "all_source_pins": true,
+        "manifest_pin": true,
+        "proposal_pin": true,
+        "response_pin": true,
+        "result_pin": true,
+        "factory_analysis": true,
+        "one_completed_run": true,
+        "archived_coordinator": true,
+        "acquisition_commit": true,
+        "initial_model_commit": true,
+        "history_commit": true,
+        "decision_commit": true,
+        "evaluator_commit": true,
+        "metadata_commit": true,
+        "single_archive_not_synthetic_replications": true,
+        "archived_library_origin_disclosed": true,
+        "acquisition_commit_constituents": true,
+        "initial_model_commit_constituents": true,
+        "history_commit_constituents": true,
+        "decision_commit_constituents": true,
+        "evaluator_commit_constituents": true,
+        "no_new_physical_measurements": true
+      },
+      "source_files": 24,
+      "library_origin": {
+        "kind": "reused_single_archived_measured_library",
+        "independent_replications": false,
+        "case_schedule_origin": null
+      },
+      "slurm_job_id": "181597",
+      "completed_evaluations": 128,
+      "elapsed_worker_seconds": 267.9092749534175,
+      "physical_measurements": 0
+    }
+  ],
+  "failed_records": [
+    {
+      "number": 48,
+      "slurm_job_id": "181417",
+      "failure_kind": "locust_disk_quota",
+      "checks": {
+        "one_consumed_failed_run": true,
+        "failure_analysis": true,
+        "failed_manifest_pin": true,
+        "failure_backup": true,
+        "failed_start_not_marked_complete": true
+      },
+      "no_aggregate_outcome_claimed": true
+    }
+  ],
+  "limits": "Artifact/provenance verification only; not statistical adoption evidence. Distinct seed pairs refer to completed cohorts; a disclosed restart can reuse a failed partial cohort without pooling it. Failed starts remain consumed, not complete. E37 historical24 reference reconstructions remain unresolved.",
+  "final_runtime_audit": {
+    "checked_at_utc": "2026-12-04T07:38:36.032251+00:00",
+    "recorded_job_outcomes_match": true,
+    "failed_start_48_remains_consumed": true,
+    "used_starts": 10,
+    "max_starts": 10,
+    "completed_starts": 9,
+    "failed_starts": 1,
+    "active_program_jobs": [],
+    "remaining_locks": [],
+    "slurm_accounting": [
+      {
+        "job_id": "181355",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:06:20",
+        "max_rss": "",
+        "requested_memory": "2G",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181355.batch",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:06:20",
+        "max_rss": "351512K",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181355.extern",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:06:21",
+        "max_rss": "",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181366",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:30:22",
+        "max_rss": "",
+        "requested_memory": "2G",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181366.batch",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:30:22",
+        "max_rss": "2084848K",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181366.extern",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:30:22",
+        "max_rss": "",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181417",
+        "state": "FAILED",
+        "exit_code": "1:0",
+        "elapsed": "00:04:38",
+        "max_rss": "",
+        "requested_memory": "2G",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181417.batch",
+        "state": "FAILED",
+        "exit_code": "1:0",
+        "elapsed": "00:04:38",
+        "max_rss": "361952K",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181417.extern",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:04:38",
+        "max_rss": "",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181471",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:09:31",
+        "max_rss": "",
+        "requested_memory": "2G",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181471.batch",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:09:31",
+        "max_rss": "499172K",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181471.extern",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:09:31",
+        "max_rss": "",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181491",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:01:45",
+        "max_rss": "",
+        "requested_memory": "2G",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181491.batch",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:01:45",
+        "max_rss": "353776K",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181491.extern",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:01:45",
+        "max_rss": "",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181500",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:06:19",
+        "max_rss": "",
+        "requested_memory": "2G",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181500.batch",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:06:19",
+        "max_rss": "426436K",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181500.extern",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:06:19",
+        "max_rss": "",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181522",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:05:01",
+        "max_rss": "",
+        "requested_memory": "2G",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181522.batch",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:05:01",
+        "max_rss": "636724K",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181522.extern",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:05:01",
+        "max_rss": "",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181542",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:01:30",
+        "max_rss": "",
+        "requested_memory": "2G",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181542.batch",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:01:30",
+        "max_rss": "306712K",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181542.extern",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:01:30",
+        "max_rss": "",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181575",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:00:41",
+        "max_rss": "",
+        "requested_memory": "2G",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181575.batch",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:00:41",
+        "max_rss": "386100K",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181575.extern",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:00:41",
+        "max_rss": "",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181597",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:04:39",
+        "max_rss": "",
+        "requested_memory": "2G",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181597.batch",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:04:39",
+        "max_rss": "660676K",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      },
+      {
+        "job_id": "181597.extern",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "00:04:39",
+        "max_rss": "",
+        "requested_memory": "",
+        "allocated_cpus": "1"
+      }
+    ],
+    "expected_parent_outcomes": {
+      "181355": [
+        "COMPLETED",
+        "0:0"
+      ],
+      "181366": [
+        "COMPLETED",
+        "0:0"
+      ],
+      "181471": [
+        "COMPLETED",
+        "0:0"
+      ],
+      "181491": [
+        "COMPLETED",
+        "0:0"
+      ],
+      "181500": [
+        "COMPLETED",
+        "0:0"
+      ],
+      "181522": [
+        "COMPLETED",
+        "0:0"
+      ],
+      "181542": [
+        "COMPLETED",
+        "0:0"
+      ],
+      "181575": [
+        "COMPLETED",
+        "0:0"
+      ],
+      "181597": [
+        "COMPLETED",
+        "0:0"
+      ],
+      "181417": [
+        "FAILED",
+        "1:0"
+      ]
+    }
+  },
+  "all_runtime_checks_pass": true
+}

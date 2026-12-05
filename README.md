@@ -1,31 +1,39 @@
-# P5 — PIMA value of information for property optimization
+# P5 — Structural information for Bayesian optimization
 
-P5 asks whether measurements that improve the PIMA representation can also improve property optimization when the acquisition rule values their effect on the eventual property decision. The project reuses P4 results as prior evidence and, if the archived data can be recovered and audited, as a replay benchmark.
+P5 asks when structural characterization improves sequential property
+optimization, beyond composition-only models and matched controls.
 
-## Status
+## Current status
 
-**Research plan only.** Campaign execution and measurements are pending implementation and charter approval. The generic campaign charter is intentionally marked with a not-yet-supported policy identifier, so campaign validation must fail until the acquisition policy, data interface, and replay protocol are implemented and reviewed. The generated measurement.py remains a refusing stub.
+Historical numbered experiments through55 and subsequent mechanism studies
+are preserved. A reliable general optimization advantage on measured materials
+has not been established. Current work tests whether finite-horizon planning
+can exploit structural information more effectively than EI.
 
-Follow the public [P5 proposal and discussion](https://github.com/jonmui28/P5/issues/1).
+**implementation and independent review in progress; no revised validation or scientific job has been submitted.**
 
-## Start here
+- [Current conclusions and workflow](reports/current-state-2026-12-05.md)
+- [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
+- [Verified result archives and checksums](artifacts/manifest.json)
+- [Information-location findings](studies/p5-information-location/FINDINGS.md)
+- [Controlled information-condition findings](studies/p5-structure-conditions/FINDINGS.md)
+- [Preserved planning preflight stop](studies/p5-policy-planning/FINDINGS.md)
+- [Evaluation policy](docs/p5-evaluation-policy.md)
+- [Program history and provenance](docs/p5-locust-program.md)
 
-- [Problem definition](problem.md): research question, hypothesis, outcomes, and P4 evidence.
-- [Draft protocol](protocol.md): proposed matched comparison and analysis plan.
-- [Research request](requests/request.md): handoff request to Agentic Research Factory.
-- [Agent guidance](agent_instructions.md): constraints for subsequent research work.
-- [Draft charter](campaigns/charter.json): non-executable draft metadata, not an approval.
-- [Experiment history](experiment_history.md): currently records that no experiment has run.
+## Project records
 
-## P4 references
+- [Problem definition](problem.md) and [original protocol](protocol.md).
+- [Experiment history](experiment_history.md) and [agent guidance](agent_instructions.md).
+- [Historical experiment reports](reports/) and [study snapshots](studies/).
+- [Original P5 proposal](https://github.com/jonmui28/P5/issues/1).
 
-- [P4 #38 — PIMA latent calibration](https://github.com/jonmui28/P4/issues/38)
-- [P4 #39 — synthetic sequential integrated EI](https://github.com/jonmui28/P4/issues/39)
-- [P4 #40 — NbVMnO integrated EI](https://github.com/jonmui28/P4/issues/40)
-- [P4 #32 — paired versus shuffled XRD](https://github.com/jonmui28/P4/issues/32)
-- [P4 #33 — XRD placebo comparisons](https://github.com/jonmui28/P4/issues/33)
-- [P4 #16 — PIMA held-out XRD reconstruction](https://github.com/jonmui28/P4/issues/16)
-- [P4 #17 — restored PIMA reconstruction](https://github.com/jonmui28/P4/issues/17)
-- [P4 #21 — XRD loss-weight ablation](https://github.com/jonmui28/P4/issues/21)
+Historical protocols remain intact. Current evaluation uses full optimization
+episodes, terminal confirmed regret and matched synthesis/property counts;
+economics and one-additional-measurement gates are no longer research objectives.
+Structural observations become available after choosing the synthesized material.
 
-The issue reports motivate the question; they do not establish a causal mechanism or a benefit for P5. Before analysis, identify the exact P4 dataset, code revision, and run artifacts, then record immutable revisions and hashes.
+Archives under artifacts/ are standalone byte-preserved evidence bundles.
+Their SHA256 values are verified locally before commit and against GitHub Git
+objects after push. Local-only runs/ and caches are not required to read the
+published bundles.

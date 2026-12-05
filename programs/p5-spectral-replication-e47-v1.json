@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-spectral-replication-e47-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "question": "Does a large independent paired-EI cohort resolve the null-spectrum harm margin while retaining native benefit, and does a matched KG subset rule in or out a meaningful incremental gain?",
+  "max_experiments": 1,
+  "previous_experiments": 46,
+  "approval_scope": "experiment",
+  "review_every": 1,
+  "planning_iterations": 3,
+  "prior_evidence": "programs/p5-spectral-replication-e47-v1-evidence.json",
+  "ssh_profile": "programs/locust-worker.json",
+  "candidates": [
+    {
+      "directory": "runs/_program_pool/p5-spectral-replication-e47-v1/p5-spectral-replication-e47-v1-block",
+      "charter": "charter.json",
+      "protocol": "protocol.md"
+    }
+  ]
+}

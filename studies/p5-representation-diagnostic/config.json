@@ -1,0 +1,56 @@
+{
+  "schema_version": "p5_representation_diagnostic_v1",
+  "inputs_sha256": {
+    "data/candidates.npz": "6c4dd1188e18b11c2d37d0d353766d908c871cae25a023c458beb69dd966df05",
+    "data/artifact_manifest.json": "44c2c79a0f00d46a6d723d915e1d04abc181a40f58524f6ccd277dce2a30780b",
+    "data/seed-61001/clean/assay_store.npz": "bf3673c4032db36762b6089b29a6bb51452023a5ed2d5fd19e55c6a582046d8c",
+    "data/seed-61001/leading_signal/assay_store.npz": "10392c53914cccf3fe2c71072fd11ee6c221474bf9bc51e2daa890ef4b74ced1",
+    "data/seed-61002/clean/assay_store.npz": "aeb775694c2a1b264e6f92fc8566aeb3345a819b049b2c340baa4e2b8c5fdc81",
+    "data/seed-61002/leading_signal/assay_store.npz": "ca30d7a8c95f8c5e631b1ea83675b862d66ad10dc57262b9b112fa654dfbb59e",
+    "data/seed-61003/clean/assay_store.npz": "6d0c1df948bc1004c36f652923359193569937d5ac681ba0197d926b4eac9932",
+    "data/seed-61003/leading_signal/assay_store.npz": "be0f60ed8d9ed9f70f1be8c16c4cdb219b47567b86707cf1058cb5795a54f134",
+    "data/FeCoNi_coercivity_921.npz": "868eb94a5e7a55be736e30076217c8b0d06a455068a95c2233860d9a8131cf16",
+    "data/e52_geometry_and_pairing_plan.json": "32058d7922c1feef843d1e71df6ffad8b9f81e97a46fe120cedf067af41a667f"
+  },
+  "schedule_path": "data/e52_geometry_and_pairing_plan.json",
+  "training_counts": [
+    6,
+    10
+  ],
+  "models": [
+    "composition",
+    "pca2",
+    "full_spectrum"
+  ],
+  "grid": {
+    "composition_lengths": [
+      0.15,
+      0.35
+    ],
+    "spectral_length_multipliers": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "spectral_weights": [
+      0.0,
+      0.25,
+      1.0
+    ],
+    "nugget_variances": [
+      0.01,
+      0.1
+    ]
+  },
+  "decision_gate": {
+    "training_count": 10,
+    "normalized_selection_gap_delta_at_most": -0.01,
+    "mean_realized_improvement_gain_strictly_above": 0.0,
+    "clean_seed_direction_minimum": 2,
+    "automatic_bo_escalation": false
+  },
+  "implementation_sha256": {
+    "predictor.py": "e9e6a3dca7bcf20b8a7ff0af7afc9327c7aedb7607b49d5efe192e14acb058d0",
+    "worker.py": "6e4fa3f034519cd6b4d4c92ade546122556e1e2a6b1b1b0a94d1d90c7862a24f"
+  }
+}

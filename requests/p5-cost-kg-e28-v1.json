@@ -1,0 +1,35 @@
+{
+  "number": 28,
+  "slug": "precision-replication",
+  "title": "Fresh-library short-budget replication with effective-rank integration",
+  "question": "Does the cheap informative-XRD advantage over property-only policies reproduce on fresh libraries with higher numerical precision?",
+  "why": "Experiment27 showed cheap informative cost-aware KG mean confirmed regret0.00237 versus0.03264 property-only KG and0.03269 EI. The simultaneous primary interval excluded zero against property-only KG but included zero against EI; exploratory recommendation contrasts favored KG against all controls. All costs reconciled and no EI fallbacks occurred. Cost-aware ranking agreement was93.6%, cost-blind62.9%; mixing exact scalar and MC nuisance-paired values can perturb raw-KG ties under the null. This next independent cohort uses effective property-mean rank for exact integration, larger fantasy counts otherwise, and32 libraries to test reproducibility without reusing the development outcomes.",
+  "design": "Keep the25-point grid, known informative/null covariance,6-unit post-initial budget,3 prices and4 arms. Freeze32 new libraries. Correct precision for multichannel actions whose property-mean update is effectively rank one: null paired and informative two-score XRD then use analytic integration. Higher-rank paired actions retain8192 antithetic fantasies and independent32768-fantasy all-step diagnostics. This is a precision-corrected replication, not a claim of bit-identical replication of Experiment27. Prespecified success requires cheap-informative primary regret intervals below zero against BOTH property-only KG and EI; report all contrasts regardless.",
+  "library_count": 32,
+  "parameters": {
+    "grid_side": 5,
+    "conditions": {
+      "informative": {
+        "loadings": [
+          0.8,
+          0.4
+        ],
+        "private_variance": 0.5
+      },
+      "null": {
+        "loadings": [
+          0.0,
+          0.0
+        ],
+        "private_variance": 0.5
+      }
+    },
+    "xrd_prices": [
+      0.25,
+      1.0,
+      4.0
+    ],
+    "post_initial_budget": 6.0,
+    "fantasies": 8192
+  }
+}

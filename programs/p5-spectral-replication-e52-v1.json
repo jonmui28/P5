@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-spectral-replication-e52-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "question": "On one reused 921-material FeCoNi coercivity archive, how does the frozen paired-EI policy compare with composition EI under original versus shuffled spectral pairing at the declared near-free sensitivity cost?",
+  "max_experiments": 1,
+  "previous_experiments": 51,
+  "approval_scope": "experiment",
+  "review_every": 1,
+  "planning_iterations": 3,
+  "prior_evidence": "programs/p5-spectral-replication-e52-v1-evidence.json",
+  "ssh_profile": "programs/locust-worker.json",
+  "candidates": [
+    {
+      "directory": "runs/_program_pool/p5-spectral-replication-e52-v1/p5-spectral-replication-e52-v1-block",
+      "charter": "charter.json",
+      "protocol": "protocol.md"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "number": 33,
+  "slug": "synthetic-d-covariance-fit",
+  "title": "Covariance-aware joint fitting versus legacy KG on nonlinear Synthetic D",
+  "question": "Does initial-data-only covariance-aware fitting improve property calibration and the cost-aware KG policy relative to the legacy joint fit and property-only EI?",
+  "why": "Experiment32 completed960 trajectories with all costs/query receipts reconciled. Native cheap-XRD KG confirmed regret0.1841 versus0.1096 same-model EI and0.0917 composition-only EI, with primary intervals including zero. Null cheap-XRD KG was worse than same-model EI by0.0914,[0.0199,0.1742]. At price1 composition-only EI won in both conditions. The joint model's nominal90% property coverage was36.0% native and41.4%null. Test the model-fitting failure directly rather than assume accurate KG fantasies: the old ordinary residual variance ignored spatial covariance, and all kernel lengths were fixed.",
+  "design": "Use32 fresh native/null Synthetic D libraries, the SAME geometry-only25-point pool,6 initial paired measurements,6 post-initial cost units andprices0.25/1. Compare4 main policies using covariance-aware GLS-ridge/kernel-grid fitting, matched legacy-fit cost-aware KG, and composition-only EI with its own initial-property-only kernel fit. All use identical starting coordinates, truth, total allowance and terminal rule. Select score RBF lengths and private Matern length from[0.1,0.2,0.35,0.7] on initial observations ONLY; use covariance-whitened residual energy for private variance. The paired new-versus-legacy KG comparison isolates fitting within the cohort. Report initial90% coverage, predictive NLPD/RMSE, fitted parameters, null purchases, confirmed regret and recommendation regret. Calibration improvement alone is insufficient: efficacy requires confirmed-regret evidence against same-model EI and the strengthened composition-only EI baseline. The quadratic/nonlinear property remains potentially misspecified; no full parameter/encoder integration or PIMA claim. Primary family20 contrasts, separate exploratory family20.",
+  "library_count": 32,
+  "parameters": {
+    "truth_mode": "synthetic_d",
+    "pool_size": 25,
+    "conditions": {
+      "native": {
+        "case": "native"
+      },
+      "null": {
+        "case": "null"
+      }
+    },
+    "initial_pairs": 6,
+    "fit_mode": "initial_plugin",
+    "fit_style": "gls_grid",
+    "include_composition_ei": true,
+    "include_map_kg": false,
+    "include_legacy_kg": true,
+    "xrd_prices": [
+      0.25,
+      1.0
+    ],
+    "post_initial_budget": 6.0,
+    "fantasies": 2048
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "number": 49,
+  "title": "Separately reviewed quota-cleared restart of the full177 cohort",
+  "question": "After verified quota repair, does a complete restart of the original E48 cohort establish full177-candidate paired-EI robustness without dropping or redrawing failed cases?",
+  "why": "E48 remains a failed consumed start due verified Locust HOME quota exhaustion, not a completed scientific aggregate. All partial artifacts were preserved, the redundant E47 stage was fully backed up and removed, quota headroom is restored, and explicit manual planning clearance is recorded. Use the SAME768 E48 seeds, bootstrap, source files, geometry, parameters and primary rules for this NEW reviewed fourth start under the original10-start standing grant. No partial outcomes are pooled and no independence from the prior partial computation is claimed.",
+  "worker": "replication_worker.py",
+  "protocol_file": "e49_protocol.md",
+  "library_count": 768,
+  "sources": [
+    "common.py",
+    "diagnostic.py",
+    "nonlinear.py",
+    "posterior_audit.py",
+    "conditional_network.py",
+    "parent_known_network.py",
+    "function_network_audit.py",
+    "replication_worker.py",
+    "test_replication_worker.py",
+    "kg_materials.py",
+    "transfer_models.py",
+    "cost_aware_kg.py",
+    "kg_precision.py",
+    "kg_mixture.py",
+    "kg_fitted.py",
+    "test_resource_177.py"
+  ],
+  "tests": [
+    "test_replication_worker.py",
+    "test_resource_177.py"
+  ],
+  "parameters": {
+    "pool_size": 177,
+    "conditions": [
+      "native",
+      "null"
+    ],
+    "initial_pairs": 6,
+    "starts": 1,
+    "xrd_price": 0.01,
+    "total_budget": 10.5,
+    "incremental_budget": 4.44,
+    "fantasies": 256,
+    "audit_fantasies": 1024,
+    "ei_order": 32,
+    "kg_library_count": 0,
+    "save_evaluator_truth": true,
+    "readiness_thresholds": {
+      "native_improvement": 0.01,
+      "null_harm_upper": 0.02,
+      "kg_meaningful_increment": 0.01,
+      "min_action_agreement_each_condition": 0.8
+    },
+    "evaluator_storage": "observed_only"
+  },
+  "extra_evidence": [
+    {
+      "path": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e47-planning-summary.json",
+      "id": "e47-completed-runtime-and-primary-evidence",
+      "keys": [
+        "observations",
+        "paired_ei_difference_planning",
+        "primary_contrasts",
+        "secondary_contrasts",
+        "paired_ei_readiness_gate_passes",
+        "kg_practical_futility_at_registered_margin",
+        "timing_by_kg_inclusion",
+        "limits"
+      ]
+    },
+    {
+      "path": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e47-verification-snapshot.json",
+      "keys": [
+        "verified_completed",
+        "all_checks_pass",
+        "distinct_scientific_library_seed_pairs",
+        "registered_library_count",
+        "no_seed_pair_reuse_from_experiments_36_through_45",
+        "records",
+        "limits"
+      ],
+      "id": "e47-independent-artifact-and-cohort-verification"
+    },
+    {
+      "keys": [
+        "failed_experiment",
+        "failed_job",
+        "failed_start_remains_consumed",
+        "allows_next_reviewed_planning_only",
+        "automatic_retry",
+        "review_pass_limit",
+        "all_failure_backup_hashes_match",
+        "all_stage_backup_coverage_checks_pass",
+        "no_active_program_jobs_or_locks",
+        "quota_free_mib",
+        "minimum_quota_free_mib",
+        "failed_factory_analysis",
+        "next_design",
+        "limits"
+      ],
+      "path": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e48-quota-clearance.json",
+      "id": "e48-manual-quota-clearance-with-preserved-failure"
+    }
+  ],
+  "reuse_libraries_from": {
+    "partial_outcomes_pooled": false,
+    "kind": "manual_reviewed_restart_of_failed_cohort",
+    "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_program_pool\\p5-spectral-replication-e48-v1\\p5-spectral-replication-e48-v1-block\\manifest.json",
+    "independent_of_failed_partial_attempt": false,
+    "failed_experiment": 48,
+    "sha256": "5f30a67a687f771f7f0ce69e5d9cbfa156901322990af001b4fd02e38bcec344"
+  }
+}

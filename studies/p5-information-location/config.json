@@ -1,0 +1,49 @@
+{
+  "schema_version": "p5_information_location_v1",
+  "inputs_sha256": {},
+  "implementation_sha256": {
+    "generator.py": "7f5e480b4128b0690795f828070c0175abba1543d3fbd487e0324f18e12bbfba",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "controller.py": "4e6818166d51f4f5c25c79416ac150987301f9dfcd60a6ff636c1be50dca6eee",
+    "worker.py": "79c9d6e753ff4e7592bee0e0f2f5a91e8e4aadc83587e36e1154903dbfaf590e"
+  },
+  "pool_size": 702,
+  "starts": 1,
+  "library_count": 64,
+  "expected_episodes": 256,
+  "settings": {
+    "geometry_denominator": 25,
+    "independent_identical_regions": 2,
+    "kernel": {
+      "kernel": "matern52",
+      "z_length": 0.12,
+      "u_length": 0.45,
+      "component_variance": 1.0,
+      "latent_diagonal_residual": 1e-10,
+      "observation_noise_variance": 0.0
+    },
+    "known_mean_A": 1.0,
+    "known_mean_B": 0.0,
+    "arms": [
+      "composition_ei",
+      "joint_near",
+      "joint_far",
+      "joint_null"
+    ],
+    "experiment_budget": 20,
+    "initial_experiments": 6,
+    "scientific_master_seed": 2026120508,
+    "scientific_library_seed_base": 202612050200,
+    "start_seed": 2026120509,
+    "bootstrap_seed": 2026120510,
+    "bootstrap_replicates": 20000,
+    "primary_interval_quantiles": [
+      0.0125,
+      0.9875
+    ],
+    "rng_bit_generator": "PCG64",
+    "bootstrap_resample_dtype": "int64",
+    "quantile_method": "linear",
+    "forecast_storage": "content_addressed_float64_exact_prequery_row_hashes"
+  }
+}

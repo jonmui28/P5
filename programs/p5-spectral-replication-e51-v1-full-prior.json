@@ -1,0 +1,1911 @@
+{
+  "schema_version": 1,
+  "source": "replay",
+  "question": "How does the frozen paired-EI policy compare with composition EI on one reused 300-material measured Nb\u2013V\u2013Mn\u2013O archive, under original versus shuffled spectral pairing and a declared near-free sensitivity cost?",
+  "remaining_measurements": 0,
+  "context": {
+    "program_id": "p5-spectral-replication-e50-v1",
+    "approval_scope": "experiment",
+    "program_slots_remaining": 0,
+    "order": "Review the latest verified result and design only the next comparison. Consider later experiments after the next result is analyzed.",
+    "scope": "One slot per registered replay. Select an existing candidate unchanged. Numerical execution runs on the pinned SSH/Slurm target. Design and review only the next comparison using the latest results. Execution requires approval of this single reviewed experiment.",
+    "authorization": "The researcher approves one reviewed experiment at a time. This planning call grants no execution authority.",
+    "user_review_note": null
+  },
+  "evidence": [
+    {
+      "id": "program:p5-nonlinear-kg-e45-v1-block",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does conditional function-network KG improve confirmed outcomes when XRD is cheap enough to preserve the property-assay count, on the same libraries and total budget as the price0.25 comparison?",
+        "status": "complete",
+        "response_sha256": "4a3c7d42830e7d164cc89e838252f5c66884e14109a4fdba01f8629c3f88b74b",
+        "result_sha256": "32ba4475bad9283c08bb3a8727f2c74eb2f4cebda2b907e58c559dce9d14575f",
+        "mlflow_run_id": "5bc4e227081649bea944e6bbf9fbc221",
+        "observations": {
+          "completed_trajectories": 1024,
+          "independent_libraries": 64,
+          "assay_actions": 9476,
+          "physical_measurements": 0,
+          "elapsed_seconds": 534.1010320521891
+        },
+        "primary_decision": {
+          "experiment_kind": "matched_price_boundary_function_network_kg",
+          "means": {
+            "native/price-0.25": {
+              "network_kg": {
+                "confirmed_regret": 0.35817916558655993,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 8.0,
+                "xrd_count": 8.0,
+                "initial_cost": 7.5,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 64
+                }
+              },
+              "paired_kg": {
+                "confirmed_regret": 0.35817916558655993,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 8.0,
+                "xrd_count": 8.0,
+                "initial_cost": 7.5,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 64
+                }
+              },
+              "paired_ei": {
+                "confirmed_regret": 0.3540918088090348,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 8.0,
+                "xrd_count": 8.0,
+                "initial_cost": 7.5,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 64
+                }
+              },
+              "composition_ei": {
+                "confirmed_regret": 0.3019248895922396,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 10.0,
+                "xrd_count": 0.0,
+                "initial_cost": 6.0,
+                "first_mode_counts": {
+                  "property": 64,
+                  "xrd": 0,
+                  "paired": 0
+                }
+              }
+            },
+            "null/price-0.25": {
+              "network_kg": {
+                "confirmed_regret": 0.39167353821026446,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 8.0,
+                "xrd_count": 8.0,
+                "initial_cost": 7.5,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 64
+                }
+              },
+              "paired_kg": {
+                "confirmed_regret": 0.39167353821026446,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 8.0,
+                "xrd_count": 8.0,
+                "initial_cost": 7.5,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 64
+                }
+              },
+              "paired_ei": {
+                "confirmed_regret": 0.3938777686350471,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 8.0,
+                "xrd_count": 8.0,
+                "initial_cost": 7.5,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 64
+                }
+              },
+              "composition_ei": {
+                "confirmed_regret": 0.3019248895922396,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 10.0,
+                "xrd_count": 0.0,
+                "initial_cost": 6.0,
+                "first_mode_counts": {
+                  "property": 64,
+                  "xrd": 0,
+                  "paired": 0
+                }
+              }
+            },
+            "native/price-0.01": {
+              "network_kg": {
+                "confirmed_regret": 0.23550359409474794,
+                "spent": 10.1,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 1,
+                  "paired": 63
+                }
+              },
+              "paired_kg": {
+                "confirmed_regret": 0.23446013475004313,
+                "spent": 10.1,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 64
+                }
+              },
+              "paired_ei": {
+                "confirmed_regret": 0.2368938178306868,
+                "spent": 10.1,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 64
+                }
+              },
+              "composition_ei": {
+                "confirmed_regret": 0.3019248895922396,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 10.0,
+                "xrd_count": 0.0,
+                "initial_cost": 6.0,
+                "first_mode_counts": {
+                  "property": 64,
+                  "xrd": 0,
+                  "paired": 0
+                }
+              }
+            },
+            "null/price-0.01": {
+              "network_kg": {
+                "confirmed_regret": 0.30384887862990106,
+                "spent": 10.1,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 3,
+                  "paired": 61
+                }
+              },
+              "paired_kg": {
+                "confirmed_regret": 0.31100894460528417,
+                "spent": 10.1,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 64
+                }
+              },
+              "paired_ei": {
+                "confirmed_regret": 0.3132909232827082,
+                "spent": 10.1,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 64
+                }
+              },
+              "composition_ei": {
+                "confirmed_regret": 0.3019248895922396,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 10.0,
+                "xrd_count": 0.0,
+                "initial_cost": 6.0,
+                "first_mode_counts": {
+                  "property": 64,
+                  "xrd": 0,
+                  "paired": 0
+                }
+              }
+            }
+          },
+          "contrasts": {
+            "native/price-0.25/network_kg-minus-composition_ei": {
+              "mean": 0.0562542759943203,
+              "simultaneous_interval": [
+                -0.009845982145761207,
+                0.13064194732313925
+              ]
+            },
+            "native/price-0.25/network_kg-minus-paired_ei": {
+              "mean": 0.004087356777525178,
+              "simultaneous_interval": [
+                -0.01243144811116852,
+                0.03252157510185521
+              ]
+            },
+            "null/price-0.25/network_kg-minus-composition_ei": {
+              "mean": 0.08974864861802481,
+              "simultaneous_interval": [
+                0.02927043862049503,
+                0.1638687238509051
+              ]
+            },
+            "null/price-0.25/network_kg-minus-paired_ei": {
+              "mean": -0.002204230424782642,
+              "simultaneous_interval": [
+                -0.011332145134478652,
+                0.00031099301056544335
+              ]
+            },
+            "native/price-0.01/network_kg-minus-composition_ei": {
+              "mean": -0.06642129549749166,
+              "simultaneous_interval": [
+                -0.12719242158562866,
+                -0.014763657344340032
+              ]
+            },
+            "native/price-0.01/network_kg-minus-paired_ei": {
+              "mean": -0.0013902237359388414,
+              "simultaneous_interval": [
+                -0.0072621116902596506,
+                0.00031099301056544335
+              ]
+            },
+            "null/price-0.01/network_kg-minus-composition_ei": {
+              "mean": 0.00192398903766148,
+              "simultaneous_interval": [
+                -0.03558226140769135,
+                0.04291122660971509
+              ]
+            },
+            "null/price-0.01/network_kg-minus-paired_ei": {
+              "mean": -0.009442044652807086,
+              "simultaneous_interval": [
+                -0.036189071140122216,
+                0.00031099301056544335
+              ]
+            },
+            "native/low-minus-high/economic_effect": {
+              "mean": -0.12267557149181195,
+              "simultaneous_interval": [
+                -0.2026942243354781,
+                -0.05476395248045223
+              ]
+            },
+            "null/low-minus-high/economic_effect": {
+              "mean": -0.08782465958036334,
+              "simultaneous_interval": [
+                -0.1575060443808719,
+                -0.03360968415042981
+              ]
+            },
+            "low-price/native-minus-null/economic_effect": {
+              "mean": -0.06834528453515314,
+              "simultaneous_interval": [
+                -0.13482731449195026,
+                -0.008925802853702283
+              ]
+            }
+          },
+          "primary_family_size": 11,
+          "low_price_readiness_gate_passes": false,
+          "independent_action_agreement_by_price": {
+            "0.25": {
+              "native": 0.9375,
+              "null": 0.921875
+            },
+            "0.01": {
+              "native": 0.9375,
+              "null": 0.90625
+            }
+          },
+          "all_property_only_paths_identical_across_prices": true,
+          "all_subrun_receipts_reconciled": true,
+          "identical_initial_data_and_model_fits_across_prices": true,
+          "identical_raw_kg_gains_across_prices": true,
+          "seed_registry": [
+            {
+              "id": "e45-synthetic-d-01",
+              "phase_seed": 1883150884142540614,
+              "property_seed": 17230316875644510235,
+              "spectra_null_seed": 10658263005371952007,
+              "start_seed": 6974936755961505269,
+              "control_seed": 15378647198312515972
+            },
+            {
+              "id": "e45-synthetic-d-02",
+              "phase_seed": 11711118401790237715,
+              "property_seed": 11242197735214652726,
+              "spectra_null_seed": 10649801349715796446,
+              "start_seed": 6759296048196296524,
+              "control_seed": 4337519385445384502
+            },
+            {
+              "id": "e45-synthetic-d-03",
+              "phase_seed": 12695359742053739307,
+              "property_seed": 2184357941227459002,
+              "spectra_null_seed": 18342206451377927150,
+              "start_seed": 1051966856103601066,
+              "control_seed": 5079630219253791541
+            },
+            {
+              "id": "e45-synthetic-d-04",
+              "phase_seed": 8286590593106794146,
+              "property_seed": 12496589408932434340,
+              "spectra_null_seed": 12762123824114304188,
+              "start_seed": 15301877403867470459,
+              "control_seed": 13028955297508325454
+            },
+            {
+              "id": "e45-synthetic-d-05",
+              "phase_seed": 917607717786634556,
+              "property_seed": 13930726990805406749,
+              "spectra_null_seed": 17552657379990257904,
+              "start_seed": 5245648953932535420,
+              "control_seed": 13799885783737126764
+            },
+            {
+              "id": "e45-synthetic-d-06",
+              "phase_seed": 9536099727705812047,
+              "property_seed": 11472800454119073470,
+              "spectra_null_seed": 1761952139745834985,
+              "start_seed": 15845100962012604442,
+              "control_seed": 10267836515151821419
+            },
+            {
+              "id": "e45-synthetic-d-07",
+              "phase_seed": 2504418102609504096,
+              "property_seed": 15046157899290994479,
+              "spectra_null_seed": 2052381349262093779,
+              "start_seed": 1582812901043589180,
+              "control_seed": 9128884767785324164
+            },
+            {
+              "id": "e45-synthetic-d-08",
+              "phase_seed": 4520019589573759328,
+              "property_seed": 12526625529113539583,
+              "spectra_null_seed": 14684292397434527401,
+              "start_seed": 597892917797382858,
+              "control_seed": 17258050900913674130
+            },
+            {
+              "id": "e45-synthetic-d-09",
+              "phase_seed": 15321503545821504070,
+              "property_seed": 16271752678922828172,
+              "spectra_null_seed": 8832129754790670649,
+              "start_seed": 17854532748266395066,
+              "control_seed": 17866382071325214535
+            },
+            {
+              "id": "e45-synthetic-d-10",
+              "phase_seed": 1970247701936547573,
+              "property_seed": 6868783618354821186,
+              "spectra_null_seed": 11063869893926540772,
+              "start_seed": 11128804648918432297,
+              "control_seed": 432115344302809486
+            },
+            {
+              "id": "e45-synthetic-d-11",
+              "phase_seed": 16660663607888914777,
+              "property_seed": 17671443853864266913,
+              "spectra_null_seed": 8503824812847845680,
+              "start_seed": 14288024055093048705,
+              "control_seed": 2433687629159968351
+            },
+            {
+              "id": "e45-synthetic-d-12",
+              "phase_seed": 12442334421866135838,
+              "property_seed": 1240174343911735316,
+              "spectra_null_seed": 1041668803410878165,
+              "start_seed": 18076565596809360214,
+              "control_seed": 13449702384477302906
+            },
+            {
+              "id": "e45-synthetic-d-13",
+              "phase_seed": 16769350004146562899,
+              "property_seed": 13549892603235090310,
+              "spectra_null_seed": 11806271360888111810,
+              "start_seed": 12860459423273270657,
+              "control_seed": 5991567533062146643
+            },
+            {
+              "id": "e45-synthetic-d-14",
+              "phase_seed": 13636646089609164317,
+              "property_seed": 1577972644203854997,
+              "spectra_null_seed": 8248328501996675724,
+              "start_seed": 11834896801160157272,
+              "control_seed": 9230474883671294508
+            },
+            {
+              "id": "e45-synthetic-d-15",
+              "phase_seed": 5441879232477384196,
+              "property_seed": 11839020058249092618,
+              "spectra_null_seed": 7669679834162539101,
+              "start_seed": 10847412811672464258,
+              "control_seed": 9472062930731632089
+            },
+            {
+              "id": "e45-synthetic-d-16",
+              "phase_seed": 2088704111312571543,
+              "property_seed": 359596915906032037,
+              "spectra_null_seed": 10767308005876052586,
+              "start_seed": 3068830525037176283,
+              "control_seed": 10451088037288700396
+            },
+            {
+              "id": "e45-synthetic-d-17",
+              "phase_seed": 9406851502445595920,
+              "property_seed": 1729261222602734952,
+              "spectra_null_seed": 6116720417006130953,
+              "start_seed": 14059374943805787629,
+              "control_seed": 2110360421281437723
+            },
+            {
+              "id": "e45-synthetic-d-18",
+              "phase_seed": 8151069945775794845,
+              "property_seed": 8709201974745206564,
+              "spectra_null_seed": 8322495302886410916,
+              "start_seed": 14722028030266947628,
+              "control_seed": 1977366532953936957
+            },
+            {
+              "id": "e45-synthetic-d-19",
+              "phase_seed": 6504304600420623814,
+              "property_seed": 4803825753958270873,
+              "spectra_null_seed": 6088730949170271975,
+              "start_seed": 3291830539756831120,
+              "control_seed": 8454914808376087812
+            },
+            {
+              "id": "e45-synthetic-d-20",
+              "phase_seed": 3156182376465108717,
+              "property_seed": 6454114871024711464,
+              "spectra_null_seed": 12281460874145128438,
+              "start_seed": 11305691927390008491,
+              "control_seed": 3250194066483598106
+            },
+            {
+              "id": "e45-synthetic-d-21",
+              "phase_seed": 15242583752136506019,
+              "property_seed": 5139642001639328730,
+              "spectra_null_seed": 5313058663774784413,
+              "start_seed": 2541720813256979808,
+              "control_seed": 5564025221207933753
+            },
+            {
+              "id": "e45-synthetic-d-22",
+              "phase_seed": 11817945941968081256,
+              "property_seed": 12510140991016791821,
+              "spectra_null_seed": 9737099065592286950,
+              "start_seed": 17048678841839437521,
+              "control_seed": 17041043621515541424
+            },
+            {
+              "id": "e45-synthetic-d-23",
+              "phase_seed": 1582093201949479400,
+              "property_seed": 8203867076106991605,
+              "spectra_null_seed": 3252998893594123693,
+              "start_seed": 17816018288654832402,
+              "control_seed": 11191197346460765685
+            },
+            {
+              "id": "e45-synthetic-d-24",
+              "phase_seed": 10063671859998252421,
+              "property_seed": 13331533364830055285,
+              "spectra_null_seed": 16277811600413448481,
+              "start_seed": 17203418374420940312,
+              "control_seed": 13764340978607955534
+            },
+            {
+              "id": "e45-synthetic-d-25",
+              "phase_seed": 7142541735422228024,
+              "property_seed": 18437767493643750450,
+              "spectra_null_seed": 13924576318538207842,
+              "start_seed": 15891455265330218458,
+              "control_seed": 3701331427898922086
+            },
+            {
+              "id": "e45-synthetic-d-26",
+              "phase_seed": 1623969896034685637,
+              "property_seed": 7267997240152157002,
+              "spectra_null_seed": 6165793706097953875,
+              "start_seed": 13100674226709314438,
+              "control_seed": 17878580784858813041
+            },
+            {
+              "id": "e45-synthetic-d-27",
+              "phase_seed": 10794119924334809879,
+              "property_seed": 8355333461424752162,
+              "spectra_null_seed": 9772682724603512706,
+              "start_seed": 14530787010022959408,
+              "control_seed": 17400035198532686807
+            },
+            {
+              "id": "e45-synthetic-d-28",
+              "phase_seed": 9822835586274371398,
+              "property_seed": 18133760554004635721,
+              "spectra_null_seed": 5870751366319508794,
+              "start_seed": 5828820614810519154,
+              "control_seed": 5958092612299009108
+            },
+            {
+              "id": "e45-synthetic-d-29",
+              "phase_seed": 4299391086935067680,
+              "property_seed": 4250650909783796530,
+              "spectra_null_seed": 816171044136096956,
+              "start_seed": 15588081645073546638,
+              "control_seed": 4196083403842088736
+            },
+            {
+              "id": "e45-synthetic-d-30",
+              "phase_seed": 4245963959830819923,
+              "property_seed": 10673667634297069148,
+              "spectra_null_seed": 15083522362096076125,
+              "start_seed": 1731947787623001854,
+              "control_seed": 661701066537288120
+            },
+            {
+              "id": "e45-synthetic-d-31",
+              "phase_seed": 3476872447825179171,
+              "property_seed": 3476986099103798964,
+              "spectra_null_seed": 8663063653593806532,
+              "start_seed": 2423317980852162669,
+              "control_seed": 12129919306425804008
+            },
+            {
+              "id": "e45-synthetic-d-32",
+              "phase_seed": 16469404626669463819,
+              "property_seed": 6045228815974014582,
+              "spectra_null_seed": 9621711876963997297,
+              "start_seed": 14413542629653616495,
+              "control_seed": 502952391524792149
+            },
+            {
+              "id": "e45-synthetic-d-33",
+              "phase_seed": 1507739580666096319,
+              "property_seed": 3610250590353479592,
+              "spectra_null_seed": 6086375426280721852,
+              "start_seed": 13923567377839847659,
+              "control_seed": 15264734257025428165
+            },
+            {
+              "id": "e45-synthetic-d-34",
+              "phase_seed": 16000935729157841617,
+              "property_seed": 11640299185131424705,
+              "spectra_null_seed": 3379383924647161502,
+              "start_seed": 9753398705410544582,
+              "control_seed": 4141398643443668270
+            },
+            {
+              "id": "e45-synthetic-d-35",
+              "phase_seed": 12159937607266379926,
+              "property_seed": 5418746879464954302,
+              "spectra_null_seed": 1438057323748581861,
+              "start_seed": 15105987010166079534,
+              "control_seed": 11488400927945986654
+            },
+            {
+              "id": "e45-synthetic-d-36",
+              "phase_seed": 13851462780773006216,
+              "property_seed": 2692942588454807513,
+              "spectra_null_seed": 12932980537622040885,
+              "start_seed": 13006928199710564043,
+              "control_seed": 7324460508742774886
+            },
+            {
+              "id": "e45-synthetic-d-37",
+              "phase_seed": 16700852061858888559,
+              "property_seed": 16754982500372853267,
+              "spectra_null_seed": 17569764270036716514,
+              "start_seed": 10919547907401904695,
+              "control_seed": 15520020143928979698
+            },
+            {
+              "id": "e45-synthetic-d-38",
+              "phase_seed": 1360372284956161971,
+              "property_seed": 1308547770397799002,
+              "spectra_null_seed": 12956233713127408329,
+              "start_seed": 11847052769696565159,
+              "control_seed": 1726368708427253969
+            },
+            {
+              "id": "e45-synthetic-d-39",
+              "phase_seed": 9311565212156700587,
+              "property_seed": 14820925815154890900,
+              "spectra_null_seed": 4626464692595911187,
+              "start_seed": 10024262019039079097,
+              "control_seed": 4649261444577248947
+            },
+            {
+              "id": "e45-synthetic-d-40",
+              "phase_seed": 10597596514824404921,
+              "property_seed": 17330734748928360060,
+              "spectra_null_seed": 2682171212481721736,
+              "start_seed": 12348919185701060595,
+              "control_seed": 17301507687130962746
+            },
+            {
+              "id": "e45-synthetic-d-41",
+              "phase_seed": 3165008268508880644,
+              "property_seed": 2846357586512072718,
+              "spectra_null_seed": 3556041659767440134,
+              "start_seed": 12461293835368246815,
+              "control_seed": 13044091054338011096
+            },
+            {
+              "id": "e45-synthetic-d-42",
+              "phase_seed": 14801176740342956616,
+              "property_seed": 16429496083719664501,
+              "spectra_null_seed": 18205048252472580743,
+              "start_seed": 911273116804542399,
+              "control_seed": 15936958598224272918
+            },
+            {
+              "id": "e45-synthetic-d-43",
+              "phase_seed": 11205463853197527417,
+              "property_seed": 13917080780242714530,
+              "spectra_null_seed": 11104985578353818456,
+              "start_seed": 7050179665151707702,
+              "control_seed": 4735954480809069154
+            },
+            {
+              "id": "e45-synthetic-d-44",
+              "phase_seed": 10220620327039111202,
+              "property_seed": 15829799299884652813,
+              "spectra_null_seed": 4489837001259702068,
+              "start_seed": 9116653737458618294,
+              "control_seed": 7345181245940747513
+            },
+            {
+              "id": "e45-synthetic-d-45",
+              "phase_seed": 17323623359274000119,
+              "property_seed": 12784456075850305443,
+              "spectra_null_seed": 717638578003916709,
+              "start_seed": 6356396867506813122,
+              "control_seed": 9098121280229589370
+            },
+            {
+              "id": "e45-synthetic-d-46",
+              "phase_seed": 8589546398131103769,
+              "property_seed": 9308214008226922752,
+              "spectra_null_seed": 6163325622576672552,
+              "start_seed": 14168656273000564966,
+              "control_seed": 5806289794659769862
+            },
+            {
+              "id": "e45-synthetic-d-47",
+              "phase_seed": 13334752203058326884,
+              "property_seed": 17277992698403913619,
+              "spectra_null_seed": 11063453151594844941,
+              "start_seed": 15190940683408405945,
+              "control_seed": 5297723034172681409
+            },
+            {
+              "id": "e45-synthetic-d-48",
+              "phase_seed": 6257393229911671120,
+              "property_seed": 11905372947742615920,
+              "spectra_null_seed": 12727222707011322976,
+              "start_seed": 7271590756697200400,
+              "control_seed": 5672996079324833811
+            },
+            {
+              "id": "e45-synthetic-d-49",
+              "phase_seed": 1530606351997902215,
+              "property_seed": 2841283727299353694,
+              "spectra_null_seed": 4318487928640862103,
+              "start_seed": 5389053960642099669,
+              "control_seed": 17282789765337380683
+            },
+            {
+              "id": "e45-synthetic-d-50",
+              "phase_seed": 1680412748746083825,
+              "property_seed": 17928491028820358170,
+              "spectra_null_seed": 2147251556788675546,
+              "start_seed": 9927361933075164872,
+              "control_seed": 17683092166026709827
+            },
+            {
+              "id": "e45-synthetic-d-51",
+              "phase_seed": 7922737895138115869,
+              "property_seed": 11330478467536020048,
+              "spectra_null_seed": 16448303987554833801,
+              "start_seed": 397400459719968215,
+              "control_seed": 5428121300368876938
+            },
+            {
+              "id": "e45-synthetic-d-52",
+              "phase_seed": 10783918970880270859,
+              "property_seed": 5198413450573291799,
+              "spectra_null_seed": 12345429759146562257,
+              "start_seed": 528222098563181306,
+              "control_seed": 10204201684651825704
+            },
+            {
+              "id": "e45-synthetic-d-53",
+              "phase_seed": 1888853870494974019,
+              "property_seed": 5320618132465184243,
+              "spectra_null_seed": 12606241154074787274,
+              "start_seed": 5992022030623301114,
+              "control_seed": 9125894294587681948
+            },
+            {
+              "id": "e45-synthetic-d-54",
+              "phase_seed": 17434936281287456610,
+              "property_seed": 3571767490450393786,
+              "spectra_null_seed": 15002972478287371079,
+              "start_seed": 14582633493152237574,
+              "control_seed": 16059949942615671761
+            },
+            {
+              "id": "e45-synthetic-d-55",
+              "phase_seed": 17895897838864717847,
+              "property_seed": 8654620926999216155,
+              "spectra_null_seed": 12768631132355988139,
+              "start_seed": 5205972307021903389,
+              "control_seed": 3043152361140923956
+            },
+            {
+              "id": "e45-synthetic-d-56",
+              "phase_seed": 8956796945596463646,
+              "property_seed": 6122270973367533183,
+              "spectra_null_seed": 13160385367947976219,
+              "start_seed": 2871554645677730135,
+              "control_seed": 17321423529083117976
+            },
+            {
+              "id": "e45-synthetic-d-57",
+              "phase_seed": 14317009933947889860,
+              "property_seed": 3401831906041205954,
+              "spectra_null_seed": 5767002857203705010,
+              "start_seed": 13902125501102925122,
+              "control_seed": 17263608300465086169
+            },
+            {
+              "id": "e45-synthetic-d-58",
+              "phase_seed": 2668526304072876675,
+              "property_seed": 6872743560503958,
+              "spectra_null_seed": 15899312138425441618,
+              "start_seed": 3004086490964242278,
+              "control_seed": 16495506670079253653
+            },
+            {
+              "id": "e45-synthetic-d-59",
+              "phase_seed": 3222422253722253823,
+              "property_seed": 1777962014848604618,
+              "spectra_null_seed": 3707783668472681938,
+              "start_seed": 16600665938735549470,
+              "control_seed": 5649892041339482512
+            },
+            {
+              "id": "e45-synthetic-d-60",
+              "phase_seed": 9321580758345035736,
+              "property_seed": 14877492662863294409,
+              "spectra_null_seed": 10622814498408470673,
+              "start_seed": 4118175101635747944,
+              "control_seed": 138457034835819119
+            },
+            {
+              "id": "e45-synthetic-d-61",
+              "phase_seed": 338846132940992384,
+              "property_seed": 3097471404738362952,
+              "spectra_null_seed": 14126272745893288298,
+              "start_seed": 18045865722497592594,
+              "control_seed": 9613379526756687058
+            },
+            {
+              "id": "e45-synthetic-d-62",
+              "phase_seed": 3333882631978124023,
+              "property_seed": 3702527341122456614,
+              "spectra_null_seed": 9704970160995458139,
+              "start_seed": 12429767264416711782,
+              "control_seed": 3647734657265487976
+            },
+            {
+              "id": "e45-synthetic-d-63",
+              "phase_seed": 1325524235836613366,
+              "property_seed": 11514953634905834377,
+              "spectra_null_seed": 5140011870646038868,
+              "start_seed": 2086081483744320978,
+              "control_seed": 8396281231371643007
+            },
+            {
+              "id": "e45-synthetic-d-64",
+              "phase_seed": 11842064104740261823,
+              "property_seed": 8490346768095622045,
+              "spectra_null_seed": 9894028827088866435,
+              "start_seed": 10714442419884186918,
+              "control_seed": 14946145058968113273
+            }
+          ],
+          "independent_libraries": 64,
+          "starts_per_library": 1,
+          "common_total_budget": 10.5,
+          "xrd_prices": [
+            0.25,
+            0.01
+          ],
+          "readiness_thresholds": {
+            "native_improvement": 0.01,
+            "null_harm_upper": 0.02,
+            "min_action_agreement_each_condition": 0.8
+          },
+          "limits": "One optimized KG action, confirmation and remaining EI funds at each price; not fully repeated KG or physical efficacy. Exactly the same libraries/starts/model fits and common TOTAL budget across prices; lower prices can afford more properties. Each subrun preserved pre-assay decisions/pre-scoring histories. The aggregate row file is postscoring and makes no pretruth claim. Only this11-contrast family governs price-study inference; subrun7-contrast intervals are not combined for adoption. Favorable near-free-XRD results would require independent confirmation and do not establish benefit at price.25."
+        }
+      }
+    },
+    {
+      "id": "program:p5-spectral-replication-e46-v2-block",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does nonlinear paired EI reproducibly improve confirmed native outcomes over composition EI at equal total budget, and can null-spectrum harm be bounded while testing KG's meaningful incremental value separately?",
+        "status": "complete",
+        "response_sha256": "e914abde3136e52fb01b2c98627af5cbc4f9cebb5cbaabfb398ba487a0b2d620",
+        "result_sha256": "5dab8fab1368bed52d010ad28fd96ce7fcdf6329b228e37ec6b34d85fabeb106",
+        "mlflow_run_id": "7e3270e078a84b3ab2ccfffca485c2ba",
+        "observations": {
+          "completed_trajectories": 768,
+          "independent_libraries": 128,
+          "assay_actions": 7684,
+          "physical_measurements": 0,
+          "elapsed_seconds": 367.08158730715513
+        },
+        "primary_decision": {
+          "experiment_kind": "independent_spectral_policy_replication",
+          "means": {
+            "native": {
+              "composition_ei": {
+                "confirmed_regret": 0.27773388461216897,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 10.0,
+                "xrd_count": 0.0,
+                "initial_cost": 6.0,
+                "independent_libraries": 128,
+                "first_mode_counts": {
+                  "property": 128,
+                  "xrd": 0,
+                  "paired": 0
+                }
+              },
+              "paired_ei": {
+                "confirmed_regret": 0.22660464945136605,
+                "spent": 10.099999999999998,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "independent_libraries": 128,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 128
+                }
+              },
+              "network_kg": {
+                "confirmed_regret": 0.22806137921476738,
+                "spent": 10.099999999999998,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "independent_libraries": 128,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 2,
+                  "paired": 126
+                }
+              }
+            },
+            "null": {
+              "composition_ei": {
+                "confirmed_regret": 0.27773388461216897,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 10.0,
+                "xrd_count": 0.0,
+                "initial_cost": 6.0,
+                "independent_libraries": 128,
+                "first_mode_counts": {
+                  "property": 128,
+                  "xrd": 0,
+                  "paired": 0
+                }
+              },
+              "paired_ei": {
+                "confirmed_regret": 0.3002313592137599,
+                "spent": 10.099999999999998,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "independent_libraries": 128,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 128
+                }
+              },
+              "network_kg": {
+                "confirmed_regret": 0.3034758701281906,
+                "spent": 10.100078124999998,
+                "unused": 0.39992187500000037,
+                "property_count": 10.0,
+                "xrd_count": 10.0078125,
+                "initial_cost": 6.060000000000001,
+                "independent_libraries": 128,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 2,
+                  "paired": 126
+                }
+              }
+            }
+          },
+          "contrasts": {
+            "native/paired_ei-minus-composition_ei": {
+              "mean": -0.05112923516080297,
+              "simultaneous_interval": [
+                -0.09618782532796366,
+                -0.008359068009243431
+              ],
+              "independent_libraries": 128
+            },
+            "null/paired_ei-minus-composition_ei": {
+              "mean": 0.02249747460159083,
+              "simultaneous_interval": [
+                -0.010961743617403175,
+                0.05961004394359406
+              ],
+              "independent_libraries": 128
+            },
+            "native-minus-null/paired_ei-economic": {
+              "mean": -0.0736267097623938,
+              "simultaneous_interval": [
+                -0.12170052946149235,
+                -0.028752916574419182
+              ],
+              "independent_libraries": 128
+            }
+          },
+          "secondary_contrasts": {
+            "native/network_kg-minus-paired_ei": {
+              "mean": 0.001456729763401339,
+              "simultaneous_interval": [
+                -0.011945317535151519,
+                0.017772236588756877
+              ],
+              "independent_libraries": 128
+            },
+            "null/network_kg-minus-paired_ei": {
+              "mean": 0.003244510914430769,
+              "simultaneous_interval": [
+                0.0,
+                0.012031943633685496
+              ],
+              "independent_libraries": 128
+            }
+          },
+          "primary_family_size": 3,
+          "secondary_family_size": 2,
+          "paired_ei_readiness_gate_passes": false,
+          "kg_meaningful_advantage_gate_passes": false,
+          "kg_practical_futility_at_registered_margin": false,
+          "kg_secondary_gate_is_incremental_diagnostic_only": true,
+          "independent_network_action_agreement": {
+            "native": 0.9453125,
+            "null": 0.9609375
+          },
+          "all_receipts_and_costs_reconciled": true,
+          "property_landscape_matched_across_conditions": true,
+          "independent_libraries": 128,
+          "kg_independent_libraries": 128,
+          "starts_per_library": 1,
+          "readiness_thresholds": {
+            "native_improvement": 0.01,
+            "null_harm_upper": 0.02,
+            "kg_meaningful_increment": 0.01,
+            "min_action_agreement_each_condition": 0.8
+          },
+          "interval_method": "20000 paired whole-library percentile bootstrap; Bonferroni primary family3 and separately labeled secondary family2. No finite-sample or adaptive-program coverage guarantee.",
+          "limits": "Same encoder, fitting and controller branches as E45. Paired EI primary; KG secondary on registered deterministic library prefix, never pooled as extra independent libraries. The secondary meaningful-advantage diagnostic alone does not authorize deployment or override primary/null-harm requirements. Practical futility excludes the registered .01 improvement only for this one-information-action controller, not repeated KG generally. All initial XRD, assay and confirmation costs charged. Network property-only actions require observed parents. KG takes one optimized information action then confirmation/remainder EI, not repeated KG. Aggregate indexes written after scoring only reference constituent files pinned before their assays/scoring. No physical measurements; empirical kernels and frozen PCA are not full Bayesian uncertainty.",
+          "timing_by_kg_inclusion": {
+            "True": {
+              "generation_seconds": 0.00027158607917954214,
+              "preparation_seconds": 1.312581450376456,
+              "branch_seconds": 0.09669151018169941,
+              "scoring_seconds": 0.000518449698574841,
+              "fit_and_ei_seconds": 0.01478975255304249,
+              "kg_ranking_seconds": 1.2975896233219828,
+              "composition_ei_branch_seconds": 0.0059894608639297076,
+              "paired_ei_branch_seconds": 0.04400864765921142,
+              "network_kg_branch_seconds": 0.042953277439664816
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "program:p5-spectral-replication-e47-v1-block",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does a large independent paired-EI cohort resolve the null-spectrum harm margin while retaining native benefit, and does a matched KG subset rule in or out a meaningful incremental gain?",
+        "status": "complete",
+        "response_sha256": "e539d50efed2f62f5c5e3c59e699d84a888f9e150c3cf4891d8baa93a8996a98",
+        "result_sha256": "f78e45344fe0801ac52980875153823bd5a9dedcac47eccf5bdaff2a948b3e40",
+        "mlflow_run_id": "1107187cbdbd4c6498d1665a367cc9df",
+        "observations": {
+          "completed_trajectories": 14080,
+          "independent_libraries": 3328,
+          "assay_actions": 140813,
+          "physical_measurements": 0,
+          "elapsed_seconds": 1740.9550891602412
+        },
+        "primary_decision": {
+          "experiment_kind": "independent_spectral_policy_replication",
+          "means": {
+            "native": {
+              "composition_ei": {
+                "confirmed_regret": 0.2604135115814581,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 10.0,
+                "xrd_count": 0.0,
+                "initial_cost": 6.0,
+                "independent_libraries": 3328,
+                "first_mode_counts": {
+                  "property": 3328,
+                  "xrd": 0,
+                  "paired": 0
+                }
+              },
+              "paired_ei": {
+                "confirmed_regret": 0.1983195722390693,
+                "spent": 10.099999999999998,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "independent_libraries": 3328,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 3328
+                }
+              },
+              "network_kg": {
+                "confirmed_regret": 0.18023906882070717,
+                "spent": 10.099999999999998,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "independent_libraries": 384,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 4,
+                  "paired": 380
+                }
+              }
+            },
+            "null": {
+              "composition_ei": {
+                "confirmed_regret": 0.2604135115814581,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 10.0,
+                "xrd_count": 0.0,
+                "initial_cost": 6.0,
+                "independent_libraries": 3328,
+                "first_mode_counts": {
+                  "property": 3328,
+                  "xrd": 0,
+                  "paired": 0
+                }
+              },
+              "paired_ei": {
+                "confirmed_regret": 0.263771186241725,
+                "spent": 10.099999999999998,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "independent_libraries": 3328,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 3328
+                }
+              },
+              "network_kg": {
+                "confirmed_regret": 0.26035702957861057,
+                "spent": 10.100130208333331,
+                "unused": 0.399869791666667,
+                "property_count": 10.0,
+                "xrd_count": 10.013020833333334,
+                "initial_cost": 6.060000000000001,
+                "independent_libraries": 384,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 9,
+                  "paired": 375
+                }
+              }
+            }
+          },
+          "contrasts": {
+            "native/paired_ei-minus-composition_ei": {
+              "mean": -0.06209393934238882,
+              "simultaneous_interval": [
+                -0.07055066404968365,
+                -0.05368302053006645
+              ],
+              "independent_libraries": 3328
+            },
+            "null/paired_ei-minus-composition_ei": {
+              "mean": 0.0033576746602669507,
+              "simultaneous_interval": [
+                -0.0017863466065386646,
+                0.008460145154546576
+              ],
+              "independent_libraries": 3328
+            },
+            "native-minus-null/paired_ei-economic": {
+              "mean": -0.06545161400265577,
+              "simultaneous_interval": [
+                -0.07403988073334986,
+                -0.05682070915838626
+              ],
+              "independent_libraries": 3328
+            }
+          },
+          "secondary_contrasts": {
+            "native/network_kg-minus-paired_ei": {
+              "mean": -0.0012183634353109905,
+              "simultaneous_interval": [
+                -0.005627793662343874,
+                0.002276788884071783
+              ],
+              "independent_libraries": 384
+            },
+            "null/network_kg-minus-paired_ei": {
+              "mean": -0.0010016829599323997,
+              "simultaneous_interval": [
+                -0.004252603956152845,
+                0.001892471629174805
+              ],
+              "independent_libraries": 384
+            }
+          },
+          "primary_family_size": 3,
+          "secondary_family_size": 2,
+          "paired_ei_readiness_gate_passes": true,
+          "kg_meaningful_advantage_gate_passes": false,
+          "kg_practical_futility_at_registered_margin": true,
+          "kg_secondary_gate_is_incremental_diagnostic_only": true,
+          "independent_network_action_agreement": {
+            "native": 0.9375,
+            "null": 0.953125
+          },
+          "all_receipts_and_costs_reconciled": true,
+          "property_landscape_matched_across_conditions": true,
+          "independent_libraries": 3328,
+          "kg_independent_libraries": 384,
+          "starts_per_library": 1,
+          "readiness_thresholds": {
+            "native_improvement": 0.01,
+            "null_harm_upper": 0.02,
+            "kg_meaningful_increment": 0.01,
+            "min_action_agreement_each_condition": 0.8
+          },
+          "interval_method": "20000 paired whole-library percentile bootstrap; Bonferroni primary family3 and separately labeled secondary family2. No finite-sample or adaptive-program coverage guarantee.",
+          "limits": "Same encoder, fitting and controller branches as E45. Paired EI primary; KG secondary on registered deterministic library prefix, never pooled as extra independent libraries. The secondary meaningful-advantage diagnostic alone does not authorize deployment or override primary/null-harm requirements. Practical futility excludes the registered .01 improvement only for this one-information-action controller, not repeated KG generally. All initial XRD, assay and confirmation costs charged. Network property-only actions require observed parents. KG takes one optimized information action then confirmation/remainder EI, not repeated KG. Aggregate indexes written after scoring only reference constituent files pinned before their assays/scoring. No physical measurements; empirical kernels and frozen PCA are not full Bayesian uncertainty.",
+          "timing_by_kg_inclusion": {
+            "False": {
+              "generation_seconds": 0.0002462791867994541,
+              "preparation_seconds": 0.01484020963234007,
+              "branch_seconds": 0.05602585935538746,
+              "scoring_seconds": 0.0003148519192662839,
+              "fit_and_ei_seconds": 0.014681481134650076,
+              "kg_ranking_seconds": 0.0,
+              "composition_ei_branch_seconds": 0.005872836723859148,
+              "paired_ei_branch_seconds": 0.043663185244677945,
+              "network_kg_branch_seconds": 0.0
+            },
+            "True": {
+              "generation_seconds": 0.00025973932739968103,
+              "preparation_seconds": 1.3233750503641204,
+              "branch_seconds": 0.09763155219964877,
+              "scoring_seconds": 0.0005132504860133243,
+              "fit_and_ei_seconds": 0.014586077253625263,
+              "kg_ranking_seconds": 1.3085878810100742,
+              "composition_ei_branch_seconds": 0.005908607034749973,
+              "paired_ei_branch_seconds": 0.04384480442604399,
+              "network_kg_branch_seconds": 0.042547344923756704
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "program:p5-spectral-replication-e48-v1-block",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does nonlinear paired EI retain native benefit and bounded null-spectrum harm across the full177-candidate pool at matched total cost?",
+        "status": "failed",
+        "error": "Slurm job 181417 ended without a result archive (FAILED).\ncpu-bind=MASK - node11, task  0  0 [1748978]: mask 0x40000000000000000000000040 set\n2026/12/03 23:08:03 INFO mlflow.store.db.utils: Creating initial MLflow database tables...\n2026/12/03 23:08:03 INFO mlflow.store.db.utils: Updating database tables\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e48-v1-block-61f9c69526b9/stage/source/research_factory/ssh_campaign.py\", line 324, in <module>\n    _worker(Path(sys.argv[1]).resolve())\n  File \"/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e48-v1-block-61f9c69526b9/stage/source/research_factory/ssh_campaign.py\", line 130, in _worker\n    status = campaign.run_campaign(path, root, charter[\"budget\"][\"max_new_measurements\"], remote_worker=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e48-v1-block-61f9c69526b9/stage/source/research_factory/generic_campaign.py\", line 561, in run_campaign\n    (work / \"stderr.log\").write_text(result.stderr[-10000:], encoding=\"utf-8\")\n  File \"/home/jonmui28/research-factory-workers/conda-worker/lib/python3.11/pathlib.py\", line 1078, in write_text\n    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:\nOSError: [Errno 122] Disk quota exceeded\n"
+      }
+    },
+    {
+      "id": "program:p5-spectral-replication-e49-v1-block",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "After verified quota repair, does a complete restart of the original E48 cohort establish full177-candidate paired-EI robustness without dropping or redrawing failed cases?",
+        "status": "complete",
+        "response_sha256": "0b98504c5d7300fcec0924cd8ddf2bd392ec243d6f2954b0a03aa418a22c0876",
+        "result_sha256": "31fad3f91086443b31e987a312e331500b742cad8ef11b6bdbc9644f2c573fc6",
+        "mlflow_run_id": "f58a373aef3141d98ec01df9936efb60",
+        "observations": {
+          "completed_trajectories": 3072,
+          "independent_libraries": 768,
+          "assay_actions": 30720,
+          "physical_measurements": 0,
+          "elapsed_seconds": 547.8735323743895
+        },
+        "primary_decision": {
+          "experiment_kind": "independent_spectral_policy_replication",
+          "means": {
+            "native": {
+              "composition_ei": {
+                "confirmed_regret": 0.4383973393619193,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 10.0,
+                "xrd_count": 0.0,
+                "initial_cost": 6.0,
+                "independent_libraries": 768,
+                "first_mode_counts": {
+                  "property": 768,
+                  "xrd": 0,
+                  "paired": 0
+                }
+              },
+              "paired_ei": {
+                "confirmed_regret": 0.380006843703683,
+                "spent": 10.099999999999998,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "independent_libraries": 768,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 768
+                }
+              }
+            },
+            "null": {
+              "composition_ei": {
+                "confirmed_regret": 0.4383973393619193,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 10.0,
+                "xrd_count": 0.0,
+                "initial_cost": 6.0,
+                "independent_libraries": 768,
+                "first_mode_counts": {
+                  "property": 768,
+                  "xrd": 0,
+                  "paired": 0
+                }
+              },
+              "paired_ei": {
+                "confirmed_regret": 0.44383147360907005,
+                "spent": 10.099999999999998,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001,
+                "independent_libraries": 768,
+                "first_mode_counts": {
+                  "property": 0,
+                  "xrd": 0,
+                  "paired": 768
+                }
+              }
+            }
+          },
+          "contrasts": {
+            "native/paired_ei-minus-composition_ei": {
+              "mean": -0.05839049565823634,
+              "simultaneous_interval": [
+                -0.07571007886700268,
+                -0.04133289131961511
+              ],
+              "independent_libraries": 768
+            },
+            "null/paired_ei-minus-composition_ei": {
+              "mean": 0.005434134247150645,
+              "simultaneous_interval": [
+                -0.005974622847671907,
+                0.016819563406099528
+              ],
+              "independent_libraries": 768
+            },
+            "native-minus-null/paired_ei-economic": {
+              "mean": -0.063824629905387,
+              "simultaneous_interval": [
+                -0.08125475756282202,
+                -0.04661949953545841
+              ],
+              "independent_libraries": 768
+            }
+          },
+          "secondary_contrasts": {},
+          "primary_family_size": 3,
+          "secondary_family_size": 0,
+          "paired_ei_readiness_gate_passes": true,
+          "kg_meaningful_advantage_gate_passes": false,
+          "kg_practical_futility_at_registered_margin": false,
+          "kg_secondary_gate_is_incremental_diagnostic_only": true,
+          "independent_network_action_agreement": {},
+          "all_receipts_and_costs_reconciled": true,
+          "property_landscape_matched_across_conditions": true,
+          "independent_libraries": 768,
+          "kg_independent_libraries": 0,
+          "starts_per_library": 1,
+          "readiness_thresholds": {
+            "native_improvement": 0.01,
+            "null_harm_upper": 0.02,
+            "kg_meaningful_increment": 0.01,
+            "min_action_agreement_each_condition": 0.8
+          },
+          "interval_method": "20000 paired whole-library percentile bootstrap; Bonferroni primary family3 and separately labeled secondary family2. No finite-sample or adaptive-program coverage guarantee.",
+          "limits": "Same encoder, fitting and controller branches as E45. Paired EI primary; KG secondary on registered deterministic library prefix, never pooled as extra independent libraries. The secondary meaningful-advantage diagnostic alone does not authorize deployment or override primary/null-harm requirements. Practical futility excludes the registered .01 improvement only for this one-information-action controller, not repeated KG generally. All initial XRD, assay and confirmation costs charged. Network property-only actions require observed parents. KG takes one optimized information action then confirmation/remainder EI, not repeated KG. Aggregate indexes written after scoring only reference constituent files pinned before their assays/scoring. No physical measurements; empirical kernels and frozen PCA are not full Bayesian uncertainty.",
+          "metadata_artifact": {
+            "file": "replication_metadata.json",
+            "sha256": "89554f2e2b8331d674864a806562457af400a56af58f0e207d296423af6cd93a"
+          },
+          "timing_by_kg_inclusion": {
+            "False": {
+              "generation_seconds": 0.0003422459291565853,
+              "preparation_seconds": 0.059991612575686304,
+              "branch_seconds": 0.24755854625436768,
+              "scoring_seconds": 0.0003073253543940761,
+              "fit_and_ei_seconds": 0.05947044152768891,
+              "kg_ranking_seconds": 0.0,
+              "composition_ei_branch_seconds": 0.05433965599149815,
+              "paired_ei_branch_seconds": 0.17395908769807042,
+              "network_kg_branch_seconds": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "spectral-replication-e50-readiness",
+      "kind": "diagnostic",
+      "details": {
+        "why_next": "E49 reproduced the near-free paired-EI native benefit and bounded mean null harm on the full 177-candidate synthetic pool. E47 found no meaningful 0.01 increment for its one-action KG controller. Recorded paired-EI costed prefixes already diagnose property-count displacement, so E50 changes domain instead of repeating a synthetic price replay. This archive has measured UV-vis-derived labels and more complex XRD, but is a single heavily reused P4 library; 64 anchors are dependent descriptive cases, not independent validation. No actual laboratory cost ratio is known.",
+        "tests_passed": [
+          "test_archived_bandgap_data.py",
+          "test_archived_bandgap_worker.py"
+        ],
+        "scientific_data_generated_during_staging": false,
+        "literature_adaptation": [],
+        "authorization": "Researcher explicitly authorized in this Codex chat on 2026-12-03: \"tell the agents to do this please, with a budget of 10 experiments\". This NEW grant covers at most ten fresh sequential Locust starts, Experiments 46 through 55, to replicate cheap-XRD nonlinear paired-EI benefit over composition EI, assess null-spectrum harm, measure KG incremental value with a meaningful margin, and evaluate cost sensitivity and modeling/measurement-policy safeguards as prior results justify. Designer/reviewer maximum three passes, Locust execution, analysis, then next design. Standing approval applies without further per-experiment confirmation. Stop at ten starts, three failed review passes, scientific futility or execution failure/blocker. A failed scientific call consumes a start and has no automatic replacement. One CPU, 2048 MB, 45-minute Slurm ceiling and 2400-second worker ceiling. No physical measurements or external publication.",
+        "registered_protocol": "# Descriptive transfer to the reused measured Nb\u2013V\u2013Mn\u2013O archive\n\nE49 completed the full 177-candidate synthetic comparison and passed its three\nregistered primary criteria. E47 separately ruled out the registered 0.01\nincrement for its one-action KG controller. Continue with the paired-EI model\nand measurement policy. Do not spend this start repeating a higher-price\nsynthetic replay: the separately frozen recorded-prefix analysis already\ndescribes property-count displacement for that fixed EI sequence.\n\nThis experiment asks whether the frozen policy's behavior transfers to a\nmeasured, higher-dimensional spectral archive. It is a descriptive closed-pool\nreplay, not fresh physical validation or another independent synthetic cohort.\n\n## Archive, objective and provenance\n\nUse only `data/Nb_V_Mn_O_bandgap_exact300.npz`, SHA-256\n`ee15f4ae8ca27ed8ce104c7d21b3256fc839c4a2343b6618969d40d266f1ff62`.\nValidate bytes before loading arrays and enforce the dedicated loader schema:\n300 unique sample IDs, three normalized cation fractions in exactly Nb/V/Mn\norder, 2,082 nonnegative XRD channels, an increasing spectral axis, finite\npaired `DA_bg_0_eV` labels and objective `maximize`. Oxygen is not a fourth\ncomposition column. Preserve the prepared archive's exact row/sample pairing.\nThe objective is the archived UV\u2013vis-derived direct-allowed optical band-gap\nestimate in eV, not latent noise-free physical truth. Replicate-based label\nnoise and laboratory assay costs are unknown. Do not generate synthetic labels,\nreplace missing observations or redraw cases.\n\nP4 previously examined this same physical library, including its experimental\nstructure replay and actual-XRD additive-kernel analyses. The archive and domain\nare therefore reused. New anchor cases do not make it an untouched test set.\nThe frozen P5 policy has not been selected or retuned using E50 outcomes.\nThis protocol follows the archive identity, units and row-sum preprocessing\nverified in P4's `experimental-structure-replay/experimental_data.py` and\n`settings.py`; it does not reproduce P4's different policy or 60-query budget.\n\n## Fixed cases and observations\n\nThere is ONE physical library. Select 64 distinct anchor IDs by the registered\n`start_seed` permutation of the 300 candidate IDs, before accessing property\nlabels or spectra for planning. Starting from each anchor, use the existing\ncomposition-only maximin `initial_set` rule to choose six initial materials.\nShare each ordered initial set across methods and spectral conditions. Map\nthe three cation fractions through the existing ternary `SIMPLEX` projection.\nKeep all 300 candidates eligible; no outcome-based pool reduction is allowed.\nRecord the anchor/initial schedules, overlaps and distinct initial-set count.\nAn anchor is a dependent sensitivity case on the same library, not an\nindependent material or experimental replicate.\n\nUse two spectral conditions: original row pairing (`native`) and a single\nfixed whole-archive derangement (`shuffled`) drawn from the registered\n`spectra_null_seed`, committed before queries and shared by all anchor cases.\nThe shuffled condition preserves the measured spectral collection but changes\nwhich spectrum is associated with a queried material. It is a pairing-placebo\ncounterfactual, not a guaranteed independent or physically uninformative null\npopulation. Do not redraw the permutation based on performance. Preserve both\nthe queried sample ID and the actual spectral-source sample ID in receipts.\n\nAn evaluator-only observation service may hold the full archive. Policies may\nreceive known candidate compositions and only their committed measured subsets.\nNormalize each revealed spectrum by its OWN summed intensity after the query.\nFit the two-component PCA, its centering/scaling and all initial GP settings\nonly on the six revealed initial pairs for that case/condition. Freeze the\nencoder afterward. No unselected spectrum or property may enter a fit, model\nchoice, acquisition score, gate or query. A shuffled receipt must never be\nrepresented as the queried material's original paired scan.\n\n## Policies and charged budget\n\nCompare the unchanged parent-observed conditional-network paired EI with\ncomposition-only EI. Use the same initial kernel grids, empirical initial\nclass weighting, frozen initial hyperparameters and exact known-parent updates\nas the reviewed P5 policy. Use EI quadrature order 32. There are no KG\ntrajectories, fantasy rankings, posterior-mean confirmation detours or new\nproperty-only missing-parent approximations. A network property assay at an\nunscanned material is paired; composition EI may physically assay a property\nwithout XRD. Both controllers finish by reporting their best observed label.\n\nRetain the original raw-label location/scale convention. The inherited scale\nfloor 0.05 is now numerically 0.05 eV; it is a transferred algorithm parameter,\nnot a calibrated measurement-noise assumption or meaningful physical margin.\nRecord any case in which this floor binds. New archived observations are\ntreated as exact within the frozen replay calculation; this does not assert\nthat the measured band-gap estimates are noise-free.\n\nProperty cost is normalized to 1 and XRD cost to 0.01, with total cap 10.5 per\ncase, method and condition. These are synthetic sensitivity costs, not measured\nlaboratory economics. Six paired initial measurements cost 6.06 and leave 4.44;\npaired EI can buy four further pairs, totaling ten properties and ten spectra\nat cost 10.1. Composition EI pays six initial properties plus four further\nproperties, totaling ten properties at cost 10.0. Charge every modality and\nretain unused funds. Verify that composition-EI queries and results are\nidentical between the native and shuffled conditions. Do not claim physical\ncost-effectiveness from equal replay property counts.\n\nUnsupported numerical channels, invalid archives or rank-deficient encoders\nmust fail explicitly without dropping the case or selecting another anchor.\nPreserve the failed start if such a failure occurs. Do not silently change\nPCA dimensions, regularization or model settings to obtain a completed result.\n\n## Descriptive endpoints and limits\n\nPrimary endpoint: confirmed BEST-OBSERVED simple regret in eV, equal to the\nmaximum archived label over all 300 candidates minus the largest label across\nALL charged property observations, including initialization and adaptive EI.\nIt is not regret of a posterior-mean recommendation. Initial target hits and\nall exact ties remain in the analysis; do not exclude easy or unfavorable cases.\n\nFor each anchor report paired EI minus composition EI under native and shuffled\nspectra, plus their within-anchor native-minus-shuffled difference. Positive\nvalues indicate higher regret for the first method/condition. Report the mean,\nmedian, quartiles, minimum/maximum, win/tie/loss counts, every anchor effect,\nand absolute regret/cost/property/scan counts. Normalize regret by the full\narchive label range only as an evaluator-side descriptive secondary outcome;\nnever use that range to fit the policy. Retain the primary eV units.\n\nThe 64 anchors overlap in observations, use the same 300 labels and share one\nshuffled assignment. They are NOT 64 independent libraries or 64 independent\nnull permutations. Report one archived physical library, 64 dependent anchor\ncases and 256 model/condition/anchor replay paths. Do not produce independent-\nlibrary bootstrap intervals, p-values, a population effect, formal null-harm\nassurance, or a statistical readiness/adoption gate. In particular, do not\ntransfer Synthetic D's 0.01 benefit and 0.02 harm margins into eV.\n\nThis descriptive result may motivate another separately reviewed domain or\ncost investigation. A favorable result does not establish physical efficacy,\nunseen-library generalization, calibrated uncertainty or a real 0.01 cost\nratio. An unfavorable result is evidence about this frozen representation,\nsmall initial sample and reused archive, not a general refutation of XRD.\nDo not choose a subsequent design until factory analysis of E50 is complete.\n\n## Commitment, resource and budget safeguards\n\nPin the archive, source files, case schedule, permutation and initial decisions.\nCommit each adaptive query before its observation. Preserve raw-count and\nnormalized-scan hashes, spectral-source IDs, frozen encoder parameters and\nobserved property values. Seal complete histories before evaluator regret\nscoring; derived aggregate indexes must be labeled postscoring. Retain enough\nobserved raw spectra and the sealed property vector to independently verify\nevery assay receipt and the best-observed endpoint. Do not mutate P4 archives.\n\nStaging/unit tests may use fabricated arrays only and must forbid archive BO,\nsynthetic phase/property generation and KG ranking. A fabricated 300-candidate\nresource fixture may assess feasibility before staging. Scientific execution\nrequires the ordinary factory designer/reviewer workflow, at most three passes.\nUse one CPU, 2,048 MB, a 45-minute Slurm limit and a 2,400-second worker timeout.\nRequire current quota headroom before reserving the start. This is the fifth\nstart of the standing ten-start E46\u201355 grant if dispatched; failed E48 remains\nconsumed. Failures stop without automatic replacement. No physical assays,\nexternal publication or future batch of experiments is authorized by this plan.\n"
+      }
+    },
+    {
+      "id": "e49-completed-full177-paired-ei-robustness",
+      "kind": "diagnostic",
+      "details": {
+        "artifact": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e49-planning-summary.json",
+        "sha256": "f9c22403b7bea73edb05f25fe1dbab43c4071691a8a25bd8c349897e046d8bad",
+        "observations": {
+          "completed_trajectories": 3072,
+          "independent_libraries": 768,
+          "assay_actions": 30720,
+          "physical_measurements": 0,
+          "elapsed_seconds": 547.8735323743895
+        },
+        "primary_contrasts": {
+          "native/paired_ei-minus-composition_ei": {
+            "mean": -0.05839049565823634,
+            "simultaneous_interval": [
+              -0.07571007886700268,
+              -0.04133289131961511
+            ],
+            "independent_libraries": 768
+          },
+          "null/paired_ei-minus-composition_ei": {
+            "mean": 0.005434134247150645,
+            "simultaneous_interval": [
+              -0.005974622847671907,
+              0.016819563406099528
+            ],
+            "independent_libraries": 768
+          },
+          "native-minus-null/paired_ei-economic": {
+            "mean": -0.063824629905387,
+            "simultaneous_interval": [
+              -0.08125475756282202,
+              -0.04661949953545841
+            ],
+            "independent_libraries": 768
+          }
+        },
+        "paired_ei_readiness_gate_passes": true,
+        "timing_by_kg_inclusion": {
+          "False": {
+            "generation_seconds": 0.0003422459291565853,
+            "preparation_seconds": 0.059991612575686304,
+            "branch_seconds": 0.24755854625436768,
+            "scoring_seconds": 0.0003073253543940761,
+            "fit_and_ei_seconds": 0.05947044152768891,
+            "kg_ranking_seconds": 0.0,
+            "composition_ei_branch_seconds": 0.05433965599149815,
+            "paired_ei_branch_seconds": 0.17395908769807042,
+            "network_kg_branch_seconds": 0.0
+          }
+        },
+        "limits": "Approximate normal power planning based only on completed saved data; not a new scientific experiment or adoption test. Primary3-family threshold and .02 null margin; gap<=0 cannot be resolved as safe merely by increasing n."
+      }
+    },
+    {
+      "id": "program:p5-spectral-replication-e50-v1-block",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "How does the frozen paired-EI policy compare with composition EI on one reused 300-material measured Nb\u2013V\u2013Mn\u2013O archive, under original versus shuffled spectral pairing and a declared near-free sensitivity cost?",
+        "status": "complete",
+        "response_sha256": "000e6a315cd5beff22ead5f53b6fb285511a4091d839be6fe491c4a56d36e687",
+        "result_sha256": "2a8ca81e1a87b8e865012b7e40509b59f8624ea70acbd208ade826ffdef35f47",
+        "mlflow_run_id": "b47da8b2ca2343e0974c0ff3861d3822",
+        "observations": {
+          "completed_trajectories": 256,
+          "independent_libraries": 0,
+          "archived_libraries": 1,
+          "dependent_starting_cases": 64,
+          "assay_actions": 2560,
+          "physical_measurements": 0,
+          "elapsed_seconds": 91.38232447300106
+        },
+        "primary_decision": {
+          "experiment_kind": "archived_bandgap_descriptive_replay",
+          "means": {
+            "native": {
+              "composition_ei": {
+                "confirmed_regret_ev": 0.18956343750000015,
+                "confirmed_regret_percent_archive_range": 22.64498542604916,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 10.0,
+                "xrd_count": 0.0,
+                "initial_cost": 6.0
+              },
+              "paired_ei": {
+                "confirmed_regret_ev": 0.19927671875000014,
+                "confirmed_regret_percent_archive_range": 23.80532053732486,
+                "spent": 10.1,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001
+              }
+            },
+            "shuffled": {
+              "composition_ei": {
+                "confirmed_regret_ev": 0.18956343750000015,
+                "confirmed_regret_percent_archive_range": 22.64498542604916,
+                "spent": 10.0,
+                "unused": 0.5,
+                "property_count": 10.0,
+                "xrd_count": 0.0,
+                "initial_cost": 6.0
+              },
+              "paired_ei": {
+                "confirmed_regret_ev": 0.20195437500000013,
+                "confirmed_regret_percent_archive_range": 24.125189640549046,
+                "spent": 10.1,
+                "unused": 0.40000000000000036,
+                "property_count": 10.0,
+                "xrd_count": 10.0,
+                "initial_cost": 6.060000000000001
+              }
+            }
+          },
+          "contrasts": {
+            "native/paired_ei-minus-composition_ei": {
+              "mean_ev": 0.009713281249999997,
+              "median_ev": 0.0,
+              "min_ev": -0.3801700000000001,
+              "max_ev": 0.45394000000000023,
+              "quartiles_ev": {
+                "q25": 0.0,
+                "q50": 0.0,
+                "q75": 0.0
+              },
+              "mean_percent_archive_range": 1.160335111275698,
+              "median_percent_archive_range": 0.0,
+              "better_starting_cases": 4,
+              "worse_starting_cases": 9,
+              "tied_starting_cases": 51,
+              "dependent_starting_cases": 64,
+              "paired_case_differences_ev": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.07782,
+                0.0,
+                0.3564700000000003,
+                0.0,
+                0.0,
+                -0.10806000000000004,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.45394000000000023,
+                0.024270000000000014,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.007839999999999847,
+                0.0,
+                0.0110800000000002,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.17111999999999972,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -0.05621000000000009,
+                -0.05621000000000009,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.02228999999999992,
+                0.0,
+                0.09746999999999995,
+                -0.3801700000000001,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "shuffled/paired_ei-minus-composition_ei": {
+              "mean_ev": 0.012390937499999994,
+              "median_ev": 0.0,
+              "min_ev": -0.3564700000000003,
+              "max_ev": 0.36815,
+              "quartiles_ev": {
+                "q25": 0.0,
+                "q50": 0.0,
+                "q75": 0.0
+              },
+              "mean_percent_archive_range": 1.4802042144998857,
+              "median_percent_archive_range": 0.0,
+              "better_starting_cases": 7,
+              "worse_starting_cases": 7,
+              "tied_starting_cases": 50,
+              "dependent_starting_cases": 64,
+              "paired_case_differences_ev": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.07782,
+                0.0,
+                0.33846,
+                0.0,
+                -0.05184999999999995,
+                0.36815,
+                0.0,
+                0.0,
+                0.14189000000000007,
+                0.0,
+                0.0,
+                0.0,
+                0.3564700000000003,
+                -0.005870000000000042,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -0.07156999999999991,
+                0.0,
+                0.0,
+                0.0,
+                -0.3564700000000003,
+                0.0,
+                -0.10552000000000028,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.07826000000000022,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -0.05621000000000009,
+                -0.018010000000000304,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.09746999999999995,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "native-minus-shuffled/paired_ei-effect": {
+              "mean_ev": -0.002677656249999997,
+              "median_ev": 0.0,
+              "min_ev": -0.47621,
+              "max_ev": 0.3564700000000003,
+              "quartiles_ev": {
+                "q25": 0.0,
+                "q50": 0.0,
+                "q75": 0.0
+              },
+              "mean_percent_archive_range": -0.3198691032241876,
+              "median_percent_archive_range": 0.0,
+              "better_starting_cases": 5,
+              "worse_starting_cases": 12,
+              "tied_starting_cases": 47,
+              "dependent_starting_cases": 64,
+              "paired_case_differences_ev": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.018010000000000304,
+                0.0,
+                0.05184999999999995,
+                -0.47621,
+                0.0,
+                0.0,
+                -0.14189000000000007,
+                0.0,
+                0.0,
+                0.0,
+                0.09746999999999995,
+                0.030140000000000056,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.07940999999999976,
+                0.0,
+                0.0110800000000002,
+                0.0,
+                0.3564700000000003,
+                0.0,
+                0.10552000000000028,
+                0.0,
+                0.0,
+                0.17111999999999972,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -0.1344700000000003,
+                -0.05621000000000009,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.05621000000000009,
+                0.018010000000000304,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.02228999999999992,
+                0.0,
+                0.0,
+                -0.3801700000000001,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "target_units": "eV",
+          "archive_property_range_ev": 0.83711,
+          "source_archive_sha256": "ee15f4ae8ca27ed8ce104c7d21b3256fc839c4a2343b6618969d40d266f1ff62",
+          "independent_libraries": 0,
+          "archived_libraries": 1,
+          "dependent_starting_cases": 64,
+          "anchors": [
+            98,
+            237,
+            294,
+            286,
+            58,
+            205,
+            96,
+            165,
+            186,
+            41,
+            94,
+            263,
+            229,
+            281,
+            171,
+            196,
+            203,
+            220,
+            272,
+            221,
+            67,
+            115,
+            269,
+            0,
+            235,
+            225,
+            285,
+            247,
+            15,
+            206,
+            18,
+            52,
+            245,
+            19,
+            54,
+            158,
+            73,
+            181,
+            68,
+            296,
+            129,
+            30,
+            270,
+            69,
+            295,
+            257,
+            218,
+            24,
+            102,
+            152,
+            111,
+            212,
+            55,
+            198,
+            275,
+            192,
+            97,
+            120,
+            199,
+            66,
+            50,
+            90,
+            79,
+            297
+          ],
+          "all_receipts_and_costs_reconciled": true,
+          "property_landscape_matched_across_conditions": true,
+          "composition_paths_identical_across_conditions": true,
+          "costs_are_counterfactual_normalized_assumptions": true,
+          "null_control_semantics": "One fixed seeded full-archive spectral derangement; pairing placebo, not guaranteed uninformative population null",
+          "inference": "None: dependent paired starting-case sensitivity on one heavily reused archive; no confidence intervals or adoption gate",
+          "encoder_policy": "Two initial-only PCs of row-sum-normalized observed spectra, frozen for each branch; omitted spectral dimensions remain an approximation",
+          "frozen_numeric_transfer": "Same initial-only GP kernel selection and target standard-deviation floor 0.05, now numerically in eV; not calibrated physical label noise",
+          "limits": "No independent-library replication, fresh physical validation, calibrated laboratory cost ratio or latent physical band-gap truth. Archived UV-vis-derived direct-allowed labels have unknown measurement noise. Existing measured data were heavily reused in P4. No KG evaluated. Same parent-observed nonlinear paired-EI and composition-EI algorithms; no synthetic regret/effect margins transferred to eV. No adoption decision is inferred from descriptive start-case averages.",
+          "metadata_artifact": {
+            "file": "archive_metadata.json",
+            "sha256": "ebc9804872613d3554d33281dc3447846e5833dade2ee6476cd5c3da600204fe"
+          },
+          "geometry_diagnostics": {
+            "distinct_anchors": 64,
+            "distinct_unordered_initial_sets": 64,
+            "pairwise_initial_set_overlap_summary": {
+              "pairs": 2016,
+              "min": 0,
+              "max": 5,
+              "mean": 1.3055555555555556,
+              "median": 1.0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "actions": []
+}

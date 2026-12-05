@@ -1,0 +1,51 @@
+{
+  "antithetic_order": "F/2 independent standardnormal vectors then their negatives;pairjwithj+F/2",
+  "chunk_size": 128,
+  "completion": "firstcandidate plus all-domainEI through totalcount20",
+  "fixture_library_seed": 902612050300,
+  "fixture_master_seed": 9026120511,
+  "maximum_reference_minus_production_loss_upper": 0.01,
+  "nomination_fantasies": 512,
+  "phase_keys": [
+    "production",
+    "nomination",
+    "validation"
+  ],
+  "planner_master_seed": 2026120512,
+  "production_choice": "maximumF64meanterminalobservedbest;exacttieslowestID;noEItestorfallback",
+  "production_fantasies": 64,
+  "production_shortlist": "8globalEI+4variance/region+4totalYreceiptIVR/region;dedup;fillglobalEI;sortedIDs",
+  "reference_candidates": "ALLcurrentlyunobserved702domaincandidates",
+  "scope": "finite-state numerical fidelity;notuniformbound;F512referenceisapproximate;notoptimizerperformance",
+  "seed_derivation": "little-endian uint64 of first8 SHA256 bytes of UTF8 planning|master|library|model|observed_count|phase",
+  "state_order": [
+    {
+      "model": "composition",
+      "observed_count": 6
+    },
+    {
+      "model": "near",
+      "observed_count": 6
+    },
+    {
+      "model": "composition",
+      "observed_count": 12
+    },
+    {
+      "model": "near",
+      "observed_count": 12
+    },
+    {
+      "model": "composition",
+      "observed_count": 18
+    },
+    {
+      "model": "near",
+      "observed_count": 18
+    }
+  ],
+  "stop_on_first_failure": true,
+  "totalYreceiptIVR_scope": "all702Y;observedYhavezerocovariance",
+  "validation_fantasies": 4096,
+  "validation_uncertainty": "mean over F/2 independent antitheticPAIRaverages;Studentt one-sided1-.05/6"
+}

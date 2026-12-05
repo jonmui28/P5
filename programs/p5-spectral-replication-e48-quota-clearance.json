@@ -1,0 +1,66 @@
+{
+  "grant_id": "p5-spectral-replication-ten-v1",
+  "failed_experiment": 48,
+  "failed_job": "181417",
+  "cleared_at_utc": "2026-12-04T04:46:14.243907+00:00",
+  "manual_operator": "Codex coordinating agent",
+  "standing_researcher_authorization": "Researcher explicitly authorized in this Codex chat on 2026-12-03: \"tell the agents to do this please, with a budget of 10 experiments\". This NEW grant covers at most ten fresh sequential Locust starts, Experiments 46 through 55, to replicate cheap-XRD nonlinear paired-EI benefit over composition EI, assess null-spectrum harm, measure KG incremental value with a meaningful margin, and evaluate cost sensitivity and modeling/measurement-policy safeguards as prior results justify. Designer/reviewer maximum three passes, Locust execution, analysis, then next design. Standing approval applies without further per-experiment confirmation. Stop at ten starts, three failed review passes, scientific futility or execution failure/blocker. A failed scientific call consumes a start and has no automatic replacement. One CPU, 2048 MB, 45-minute Slurm ceiling and 2400-second worker ceiling. No physical measurements or external publication.",
+  "failed_start_remains_consumed": true,
+  "allows_next_reviewed_planning_only": true,
+  "automatic_retry": false,
+  "review_pass_limit": 3,
+  "all_failure_backup_hashes_match": true,
+  "all_stage_backup_coverage_checks_pass": true,
+  "no_active_program_jobs_or_locks": true,
+  "operator_metadata_lock_only": true,
+  "quota_free_mib": 1178.33984375,
+  "minimum_quota_free_mib": 768,
+  "quota_preflight": {
+    "filesystem": "head:/home",
+    "units": "KiB as reported by quota without -s",
+    "used_kib": 52270756,
+    "soft_limit_kib": 52428800,
+    "hard_limit_kib": 53477376,
+    "free_mib": 1178.33984375,
+    "minimum_free_mib": 768,
+    "headroom_passes": true,
+    "raw": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 52270756  52428800 53477376          555212       0       0        \n",
+    "checked_at_utc": "2026-12-04T04:46:14.226337+00:00"
+  },
+  "failure_backup_verification": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\failure-preservation\\failure-backup-verification.json",
+  "failure_backup_verification_sha256": "b4b44e1c180a97aa6526955a44b6ee57982d2217ca6dae21c85f4b566865819c",
+  "coverage_certificate": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e47-staging-cleanup-coverage.json",
+  "coverage_certificate_sha256": "0ad14bb06146ae46de8f2bc130a0f012ac6208a854e53d1acbdeacec642053e5",
+  "cleanup_receipt": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e47-staging-cleanup-receipt.json",
+  "cleanup_receipt_sha256": "8fc6cea8252cb7e66435196205c2c0d12581321f0660fc652b2328be779aad36",
+  "failed_slurm_accounting": "181417|FAILED|1:0\n181417.batch|FAILED|1:0\n181417.extern|COMPLETED|0:0\n",
+  "controller_files": {
+    "clear_e48_quota_block.py": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\manual-quota-clearance\\1e6ec8a68a3a6e39f2df12cbda4144da09f35252c33f61c61f1f7b86bac4680e-clear_e48_quota_block.py",
+      "sha256": "1e6ec8a68a3a6e39f2df12cbda4144da09f35252c33f61c61f1f7b86bac4680e"
+    },
+    "continuation_guard.py": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\manual-quota-clearance\\9a20e847d0055f1eb91d4b01e02190dfafe7e4ea67cbaab3f9d7c2a1ba44eaf1-continuation_guard.py",
+      "sha256": "9a20e847d0055f1eb91d4b01e02190dfafe7e4ea67cbaab3f9d7c2a1ba44eaf1"
+    },
+    "sequence.py": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\manual-quota-clearance\\b3b1978c679923aa53aaffb548e5d664ae46ccffbf91ffd300aca54e0543a33b-sequence.py",
+      "sha256": "b3b1978c679923aa53aaffb548e5d664ae46ccffbf91ffd300aca54e0543a33b"
+    },
+    "stage.py": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\manual-quota-clearance\\1eee7cdd88240960d0307d34f40fb0f9f99974ff6bb8f9d8415f6a6ae4fe9ea0-stage.py",
+      "sha256": "1eee7cdd88240960d0307d34f40fb0f9f99974ff6bb8f9d8415f6a6ae4fe9ea0"
+    },
+    "quota_preflight.py": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\manual-quota-clearance\\957cdb09923487a9cd0d9ea5653e071fc8d6d7a62b793ba585e5adaa91b5bd9f-quota_preflight.py",
+      "sha256": "957cdb09923487a9cd0d9ea5653e071fc8d6d7a62b793ba585e5adaa91b5bd9f"
+    }
+  },
+  "failed_factory_analysis": {
+    "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\reviews\\0001-0000.json",
+    "sha256": "347e7611f0b3ab1bb8e2842e2362010fffeafd5f43eab022e49b47a3c6e3f076",
+    "archived_copy": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\manual-quota-clearance\\failed-factory-analysis.json"
+  },
+  "next_design": "A separately reviewed E49 may restart the same registered E48 cohort, explicitly disclosing partial prior computation. No partial E48 data may be pooled into inference or called independent validation. A new start consumes the next remaining slot.",
+  "limits": "Not a new researcher approval or a scientific execution. The existing ten-start standing grant persists. Default stop on any future failure remains. Scientific settings, failure evidence, three-pass review limit and total start count are not bypassed."
+}

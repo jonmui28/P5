@@ -1,0 +1,5 @@
+# Structural information location and optimization
+
+Start with FINDINGS.md and POST_RUN_REVIEW.md. Full observations, pre-query decisions, exact float64 forecast snapshots, count curves and sealed field-generation records are under result/output/. Exact reviewed sources/configuration are under frozen/. There are no external numeric inputs: scientific fields were generated on Locust.
+
+The controlled two-region model shares its realized property landscape across every arm. Known prior mean makes region A more promising before field generation; characterization information is assigned to A, B or neither region with the same structural marginal law. Initial global information is balanced, without assuming equality after adaptive paths diverge. All actual B-optimum cases are retained. This is a scalar known-prior mechanism benchmark, not calibrated XRD or physical validation. The single scientific-start authorization is consumed; no automatic repeat, replacement or further study follows.

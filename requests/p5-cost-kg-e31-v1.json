@@ -1,0 +1,96 @@
+{
+  "number": 31,
+  "revision": 1,
+  "slug": "finite-model-early-window",
+  "title": "Early-budget finite-model KG with higher precision",
+  "question": "Does retaining finite loading uncertainty help at an early charged budget before MAP KG and EI reach the regret floor?",
+  "why": "Experiment30 completed1152 trajectories with reconciled costs. All6 methods achieved zero confirmed regret under informative truth at both prices, so efficacy was unresolved. Full-mixture90% predictive coverage was90.5% informative and95.6% null; cheap-informative ranking agreement was81.3% and36 decisions used EI fallbacks. Test a smaller3-pair initialization and3-unit follow-up budget with1024 base fantasies and4096-fantasy independent all-step audits on fresh libraries. This changes cohort, horizon and precision together; do not attribute between-experiment changes to one factor.",
+  "design": "Keep the25-point grid,5 equally weighted loading hypotheses, informative/null truth,prices0.25/1 and6 policies. Use only3 initial pairs and3 units afterward including terminal reserve. Property-only composition EI buys only the3 initial properties at the same total cap and retains saved XRD cost. The four main policies share the full initial finite posterior; MAP collapses after those3 pairs. Primary20-contrast family and separate exploratory recommendation family20. Prespecified decision contrasts are full-mixture KG minus initial-MAP KG, same-mixture property EI, and composition-only EI in the cheap informative cell; all intervals and null effects must be reported. Declare model-learning value unresolved if the controls again hit zero or if rankings/fallbacks dominate. No continuous hyperparameter or PIMA claim.",
+  "library_count": 16,
+  "parameters": {
+    "grid_side": 5,
+    "conditions": {
+      "informative": {
+        "loadings": [
+          0.8,
+          0.4
+        ],
+        "private_variance": 0.5
+      },
+      "null": {
+        "loadings": [
+          0.0,
+          0.0
+        ],
+        "private_variance": 0.5
+      }
+    },
+    "initial_pairs": 3,
+    "fit_mode": "finite_mixture",
+    "mixture_hypotheses": [
+      {
+        "id": "null",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            0.0,
+            0.0
+          ],
+          "private_variance": 0.5
+        }
+      },
+      {
+        "id": "informative",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            0.8,
+            0.4
+          ],
+          "private_variance": 0.5
+        }
+      },
+      {
+        "id": "weak",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            0.4,
+            0.2
+          ],
+          "private_variance": 0.5
+        }
+      },
+      {
+        "id": "strong",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            1.6,
+            0.8
+          ],
+          "private_variance": 0.5
+        }
+      },
+      {
+        "id": "negative",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            -0.8,
+            -0.4
+          ],
+          "private_variance": 0.5
+        }
+      }
+    ],
+    "include_composition_ei": true,
+    "include_map_kg": true,
+    "xrd_prices": [
+      0.25,
+      1.0
+    ],
+    "post_initial_budget": 3.0,
+    "fantasies": 1024
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "number": 52,
+  "title": "Unit-native descriptive paired-EI transfer to FeCoNi coercivity",
+  "question": "On one reused 921-material FeCoNi coercivity archive, how does the frozen paired-EI policy compare with composition EI under original versus shuffled spectral pairing at the declared near-free sensitivity cost?",
+  "why": "Official E51 analysis found that twelve initial observations did not rescue measured Nb\u2013V\u2013Mn\u2013O outcomes: both absolute controllers worsened, and the larger relative change occurred with shuffled spectra. Move to a distinct available chemical pool rather than continue tuning that archive. Metadata verify FeCoNi coercivity as an unmodified measured target with explicit mT units. Preserve the core policy and compare dependent starting cases descriptively; this is reused P4 evidence, not a fresh physical holdout or a calibrated laboratory-cost claim.",
+  "worker": "measured_materials_worker.py",
+  "protocol_file": "e52_protocol.md",
+  "cohort_kind": "measured_materials",
+  "include_synthetic_grid": false,
+  "library_count": 1,
+  "sources": [
+    "measured_materials_data.py",
+    "measured_materials_worker.py",
+    "test_measured_materials_data.py",
+    "test_measured_materials_worker.py",
+    "common.py",
+    "kg_materials.py",
+    "transfer_models.py",
+    "function_network_audit.py",
+    "nonlinear.py",
+    "diagnostic.py",
+    "posterior_audit.py",
+    "parent_known_network.py",
+    "conditional_network.py",
+    "cost_aware_kg.py",
+    "kg_precision.py",
+    "kg_mixture.py",
+    "kg_fitted.py"
+  ],
+  "tests": [
+    "test_measured_materials_data.py",
+    "test_measured_materials_worker.py"
+  ],
+  "data_artifacts": [
+    {
+      "source": "data/FeCoNi_coercivity_921.npz",
+      "destination": "data/FeCoNi_coercivity_921.npz",
+      "sha256": "868eb94a5e7a55be736e30076217c8b0d06a455068a95c2233860d9a8131cf16"
+    }
+  ],
+  "parameters": {
+    "dataset_key": "feco_coercivity",
+    "data_path": "data/FeCoNi_coercivity_921.npz",
+    "conditions": [
+      "native",
+      "shuffled"
+    ],
+    "starts": 32,
+    "initial_pairs": 6,
+    "xrd_price": 0.01,
+    "total_budget": 10.5,
+    "incremental_budget": 4.44,
+    "ei_order": 32,
+    "minimum_home_headroom_mib": 384,
+    "storage_profile": "measured_materials_observed_only_32x10",
+    "storage_headroom_evidence": {
+      "measured_e50_directory_kib": 80008
+    }
+  },
+  "extra_evidence": [
+    {
+      "id": "coercivity-archive-schema-and-units-eligibility",
+      "path": "C:/Users/jonmu/Documents/Agentic-Research-Factory-v2/tmp/p5-spectral-replication/coercivity_archive_eligibility.json",
+      "keys": [
+        "sha256",
+        "bytes",
+        "checks",
+        "all_checks_pass",
+        "metadata",
+        "array_shapes",
+        "identifier_kind",
+        "limits"
+      ]
+    },
+    {
+      "id": "available-measured-archive-metadata-inventory",
+      "path": "C:/Users/jonmu/Documents/Agentic-Research-Factory-v2/tmp/p5-spectral-replication/additional_archive_inventory.json",
+      "keys": [
+        "created_at_utc",
+        "directory",
+        "counts",
+        "all_archive_hashes_match_existing_P4_settings",
+        "FeCoNi_shared_npy_member_bytes",
+        "P4_local_references",
+        "limits"
+      ]
+    }
+  ]
+}

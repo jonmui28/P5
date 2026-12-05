@@ -1,0 +1,398 @@
+{
+  "status": "pass",
+  "checked_at_utc": "2026-12-04T21:53:33.973132+00:00",
+  "verifier_sha256": "3e8426470fb9fb1f6788e5d8e30e981995b748f283a3ccb4858605f82a11bdd5",
+  "verified_full_episodes": 140,
+  "verified_paid_receipts": 3781,
+  "verified_adaptive_decisions": 2941,
+  "model_refits": 0,
+  "pca_refits": 0,
+  "primary_endpoint": "Terminal confirmed finite-pool simple regret at matched total cost",
+  "config_sha256": "3bdc63c966079176b6143174340932b404f5dcb82b91f642d5dee37bcc578cd8",
+  "episode_index_sha256": "a66abf43a7a90e746583c89535954d354d64669bbb6ceb84f7805fe924d88e45",
+  "evaluator_pool_ranges": {
+    "synthetic-61001-clean": {
+      "minimum": -2.3044764061258465,
+      "maximum": 3.684280739350051,
+      "range": 5.988757145475898
+    },
+    "synthetic-61001-leading_signal": {
+      "minimum": -3.0697292474363964,
+      "maximum": 4.137341995106511,
+      "range": 7.2070712425429075
+    },
+    "synthetic-61002-clean": {
+      "minimum": -4.116353729659463,
+      "maximum": 2.4409112028267965,
+      "range": 6.557264932486259
+    },
+    "synthetic-61002-leading_signal": {
+      "minimum": -3.263622069534927,
+      "maximum": 3.6238800685408155,
+      "range": 6.887502138075742
+    },
+    "synthetic-61003-clean": {
+      "minimum": -3.2889096386118,
+      "maximum": 3.933102474750407,
+      "range": 7.222012113362207
+    },
+    "synthetic-61003-leading_signal": {
+      "minimum": -2.0248892194296046,
+      "maximum": 4.684335250763623,
+      "range": 6.709224470193227
+    },
+    "measured-feco-coercivity": {
+      "minimum": 1.2791000000000001,
+      "maximum": 10.056000000000001,
+      "range": 8.776900000000001
+    }
+  },
+  "kg_numerical_diagnostics_by_episode": {
+    "measured-feco-coercivity--case-00--price-01--repeated_kg_intact": {
+      "decisions": 44,
+      "all_action_gains_exact_zero": 31,
+      "selected_score_exact_ties": 30,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "measured-feco-coercivity--case-00--price-01--repeated_kg_shuffled": {
+      "decisions": 45,
+      "all_action_gains_exact_zero": 32,
+      "selected_score_exact_ties": 31,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "measured-feco-coercivity--case-00--price-25--repeated_kg_intact": {
+      "decisions": 12,
+      "all_action_gains_exact_zero": 3,
+      "selected_score_exact_ties": 3,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "measured-feco-coercivity--case-00--price-25--repeated_kg_shuffled": {
+      "decisions": 15,
+      "all_action_gains_exact_zero": 7,
+      "selected_score_exact_ties": 7,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "measured-feco-coercivity--case-01--price-01--repeated_kg_intact": {
+      "decisions": 43,
+      "all_action_gains_exact_zero": 30,
+      "selected_score_exact_ties": 29,
+      "first_larger_fantasy_audit_agreement": false
+    },
+    "measured-feco-coercivity--case-01--price-01--repeated_kg_shuffled": {
+      "decisions": 43,
+      "all_action_gains_exact_zero": 30,
+      "selected_score_exact_ties": 29,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "measured-feco-coercivity--case-01--price-25--repeated_kg_intact": {
+      "decisions": 11,
+      "all_action_gains_exact_zero": 2,
+      "selected_score_exact_ties": 2,
+      "first_larger_fantasy_audit_agreement": false
+    },
+    "measured-feco-coercivity--case-01--price-25--repeated_kg_shuffled": {
+      "decisions": 11,
+      "all_action_gains_exact_zero": 2,
+      "selected_score_exact_ties": 2,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-clean--case-00--price-01--repeated_kg_intact": {
+      "decisions": 43,
+      "all_action_gains_exact_zero": 30,
+      "selected_score_exact_ties": 29,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-clean--case-00--price-01--repeated_kg_shuffled": {
+      "decisions": 43,
+      "all_action_gains_exact_zero": 30,
+      "selected_score_exact_ties": 29,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-clean--case-00--price-25--repeated_kg_intact": {
+      "decisions": 11,
+      "all_action_gains_exact_zero": 2,
+      "selected_score_exact_ties": 2,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-clean--case-00--price-25--repeated_kg_shuffled": {
+      "decisions": 11,
+      "all_action_gains_exact_zero": 2,
+      "selected_score_exact_ties": 2,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-clean--case-01--price-01--repeated_kg_intact": {
+      "decisions": 43,
+      "all_action_gains_exact_zero": 30,
+      "selected_score_exact_ties": 29,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-clean--case-01--price-01--repeated_kg_shuffled": {
+      "decisions": 43,
+      "all_action_gains_exact_zero": 30,
+      "selected_score_exact_ties": 29,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-clean--case-01--price-25--repeated_kg_intact": {
+      "decisions": 11,
+      "all_action_gains_exact_zero": 2,
+      "selected_score_exact_ties": 2,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-clean--case-01--price-25--repeated_kg_shuffled": {
+      "decisions": 11,
+      "all_action_gains_exact_zero": 2,
+      "selected_score_exact_ties": 2,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-leading_signal--case-00--price-01--repeated_kg_intact": {
+      "decisions": 49,
+      "all_action_gains_exact_zero": 42,
+      "selected_score_exact_ties": 42,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-leading_signal--case-00--price-01--repeated_kg_shuffled": {
+      "decisions": 53,
+      "all_action_gains_exact_zero": 50,
+      "selected_score_exact_ties": 50,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-leading_signal--case-00--price-25--repeated_kg_intact": {
+      "decisions": 19,
+      "all_action_gains_exact_zero": 12,
+      "selected_score_exact_ties": 12,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-leading_signal--case-00--price-25--repeated_kg_shuffled": {
+      "decisions": 31,
+      "all_action_gains_exact_zero": 27,
+      "selected_score_exact_ties": 27,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-leading_signal--case-01--price-01--repeated_kg_intact": {
+      "decisions": 46,
+      "all_action_gains_exact_zero": 33,
+      "selected_score_exact_ties": 32,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-leading_signal--case-01--price-01--repeated_kg_shuffled": {
+      "decisions": 44,
+      "all_action_gains_exact_zero": 31,
+      "selected_score_exact_ties": 30,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-leading_signal--case-01--price-25--repeated_kg_intact": {
+      "decisions": 17,
+      "all_action_gains_exact_zero": 9,
+      "selected_score_exact_ties": 9,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61001-leading_signal--case-01--price-25--repeated_kg_shuffled": {
+      "decisions": 16,
+      "all_action_gains_exact_zero": 8,
+      "selected_score_exact_ties": 8,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-clean--case-00--price-01--repeated_kg_intact": {
+      "decisions": 53,
+      "all_action_gains_exact_zero": 44,
+      "selected_score_exact_ties": 44,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-clean--case-00--price-01--repeated_kg_shuffled": {
+      "decisions": 54,
+      "all_action_gains_exact_zero": 37,
+      "selected_score_exact_ties": 37,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-clean--case-00--price-25--repeated_kg_intact": {
+      "decisions": 31,
+      "all_action_gains_exact_zero": 23,
+      "selected_score_exact_ties": 23,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-clean--case-00--price-25--repeated_kg_shuffled": {
+      "decisions": 33,
+      "all_action_gains_exact_zero": 16,
+      "selected_score_exact_ties": 16,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-clean--case-01--price-01--repeated_kg_intact": {
+      "decisions": 54,
+      "all_action_gains_exact_zero": 51,
+      "selected_score_exact_ties": 51,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-clean--case-01--price-01--repeated_kg_shuffled": {
+      "decisions": 48,
+      "all_action_gains_exact_zero": 38,
+      "selected_score_exact_ties": 38,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-clean--case-01--price-25--repeated_kg_intact": {
+      "decisions": 28,
+      "all_action_gains_exact_zero": 23,
+      "selected_score_exact_ties": 23,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-clean--case-01--price-25--repeated_kg_shuffled": {
+      "decisions": 24,
+      "all_action_gains_exact_zero": 18,
+      "selected_score_exact_ties": 18,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-leading_signal--case-00--price-01--repeated_kg_intact": {
+      "decisions": 45,
+      "all_action_gains_exact_zero": 24,
+      "selected_score_exact_ties": 23,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-leading_signal--case-00--price-01--repeated_kg_shuffled": {
+      "decisions": 50,
+      "all_action_gains_exact_zero": 34,
+      "selected_score_exact_ties": 34,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-leading_signal--case-00--price-25--repeated_kg_intact": {
+      "decisions": 16,
+      "all_action_gains_exact_zero": 4,
+      "selected_score_exact_ties": 4,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-leading_signal--case-00--price-25--repeated_kg_shuffled": {
+      "decisions": 24,
+      "all_action_gains_exact_zero": 15,
+      "selected_score_exact_ties": 15,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-leading_signal--case-01--price-01--repeated_kg_intact": {
+      "decisions": 45,
+      "all_action_gains_exact_zero": 22,
+      "selected_score_exact_ties": 21,
+      "first_larger_fantasy_audit_agreement": false
+    },
+    "synthetic-61002-leading_signal--case-01--price-01--repeated_kg_shuffled": {
+      "decisions": 54,
+      "all_action_gains_exact_zero": 44,
+      "selected_score_exact_ties": 44,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-leading_signal--case-01--price-25--repeated_kg_intact": {
+      "decisions": 20,
+      "all_action_gains_exact_zero": 6,
+      "selected_score_exact_ties": 6,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61002-leading_signal--case-01--price-25--repeated_kg_shuffled": {
+      "decisions": 27,
+      "all_action_gains_exact_zero": 19,
+      "selected_score_exact_ties": 19,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-clean--case-00--price-01--repeated_kg_intact": {
+      "decisions": 43,
+      "all_action_gains_exact_zero": 30,
+      "selected_score_exact_ties": 29,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-clean--case-00--price-01--repeated_kg_shuffled": {
+      "decisions": 43,
+      "all_action_gains_exact_zero": 30,
+      "selected_score_exact_ties": 29,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-clean--case-00--price-25--repeated_kg_intact": {
+      "decisions": 11,
+      "all_action_gains_exact_zero": 2,
+      "selected_score_exact_ties": 2,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-clean--case-00--price-25--repeated_kg_shuffled": {
+      "decisions": 11,
+      "all_action_gains_exact_zero": 2,
+      "selected_score_exact_ties": 2,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-clean--case-01--price-01--repeated_kg_intact": {
+      "decisions": 43,
+      "all_action_gains_exact_zero": 30,
+      "selected_score_exact_ties": 29,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-clean--case-01--price-01--repeated_kg_shuffled": {
+      "decisions": 43,
+      "all_action_gains_exact_zero": 30,
+      "selected_score_exact_ties": 29,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-clean--case-01--price-25--repeated_kg_intact": {
+      "decisions": 11,
+      "all_action_gains_exact_zero": 2,
+      "selected_score_exact_ties": 2,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-clean--case-01--price-25--repeated_kg_shuffled": {
+      "decisions": 11,
+      "all_action_gains_exact_zero": 2,
+      "selected_score_exact_ties": 2,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-leading_signal--case-00--price-01--repeated_kg_intact": {
+      "decisions": 45,
+      "all_action_gains_exact_zero": 33,
+      "selected_score_exact_ties": 33,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-leading_signal--case-00--price-01--repeated_kg_shuffled": {
+      "decisions": 48,
+      "all_action_gains_exact_zero": 38,
+      "selected_score_exact_ties": 38,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-leading_signal--case-00--price-25--repeated_kg_intact": {
+      "decisions": 15,
+      "all_action_gains_exact_zero": 6,
+      "selected_score_exact_ties": 6,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-leading_signal--case-00--price-25--repeated_kg_shuffled": {
+      "decisions": 27,
+      "all_action_gains_exact_zero": 22,
+      "selected_score_exact_ties": 22,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-leading_signal--case-01--price-01--repeated_kg_intact": {
+      "decisions": 47,
+      "all_action_gains_exact_zero": 38,
+      "selected_score_exact_ties": 38,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-leading_signal--case-01--price-01--repeated_kg_shuffled": {
+      "decisions": 52,
+      "all_action_gains_exact_zero": 46,
+      "selected_score_exact_ties": 46,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-leading_signal--case-01--price-25--repeated_kg_intact": {
+      "decisions": 15,
+      "all_action_gains_exact_zero": 7,
+      "selected_score_exact_ties": 7,
+      "first_larger_fantasy_audit_agreement": true
+    },
+    "synthetic-61003-leading_signal--case-01--price-25--repeated_kg_shuffled": {
+      "decisions": 35,
+      "all_action_gains_exact_zero": 32,
+      "selected_score_exact_ties": 32,
+      "first_larger_fantasy_audit_agreement": true
+    }
+  },
+  "checks": [
+    "source/pool/shuffle/schedule",
+    "paid raw/normalized/encoded receipts",
+    "integer cost/legal actions/reserve/closing",
+    "complete KG reranking/EI argmax/state chains",
+    "initial model matching",
+    "confirmed best/terminal regret/cost curves",
+    "primary and structural/cost contrasts"
+  ],
+  "limits": "No GP/PCA refits or independent KG integration; validates saved decisions, receipt/source algebra, state commitments and full-episode outcomes. No isolated-next-action performance metric."
+}

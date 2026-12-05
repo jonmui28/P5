@@ -1,0 +1,1247 @@
+{
+  "schema_version": 1,
+  "source": "replay",
+  "question": "Which acquisition strategies reduce the number of XRD measurements needed to learn the Synthetic D surface?",
+  "remaining_measurements": 5,
+  "context": {
+    "parent_program": "p5-structure-locust-v1"
+  },
+  "evidence": [
+    {
+      "id": "p5-phase1-reconstruction",
+      "kind": "comparison",
+      "details": {
+        "report": "experiments/p5-phase1-structure-results.md",
+        "judgment": "168 successful pipelines, 320 distinct virtual training pairs and 176 held-out spectra, no property input. Four softened maps, two disjoint training histories, shared 44 held-out rows per map. Relative-to-measured-norm NRMSE, lower better. Averages are descriptive.",
+        "nrmse": [
+          [
+            10,
+            0.302,
+            0.2042,
+            0.2065
+          ],
+          [
+            20,
+            0.1607,
+            0.134,
+            0.1345
+          ],
+          [
+            40,
+            0.0795,
+            0.1067,
+            0.1068
+          ]
+        ],
+        "columns": [
+          "pairs",
+          "PCA+ridge",
+          "PIMA K=1",
+          "PIMA K=3"
+        ]
+      }
+    },
+    {
+      "id": "p5-phase1-gates",
+      "kind": "diagnostic",
+      "details": {
+        "votes": {
+          "k3_prediction": "0/4",
+          "k3_clustering": "0/4",
+          "k1_prediction": "0/4",
+          "k1_geometry": "0/4",
+          "harder_benchmark": "4/4"
+        },
+        "criteria": "Approved Phase 1 rule recommends PCA plus ridge as reference and a composition-dependent peak-shift counterfactual, calibrated to original widths/grid resolution and checked to depart materially from rank two. Min external ARI across six K3 partitions on each map: 0.223\u20130.397 versus 0.50 criterion. K3 occupancy alone does not show useful clusters.",
+        "limitation": "These already used maps are a descriptive screen. A fresh split or independent seeded maps is needed to support generalization."
+      }
+    },
+    {
+      "id": "p4-generator",
+      "kind": "initial",
+      "details": {
+        "model": "177-point composition grid, 281-channel diffraction grid, three fixed normalized phase fingerprints, smooth phase fractions, noiseless linear spectral mixture.",
+        "reference": "https://github.com/jonmui28/P4/blob/13ab5eca18ebfe835e36b4794f54b9be352ddb00/benchmarks/synthetic-d-transfer/generate.py",
+        "oracle": "P4 #37 found that two PCs recover simulated phase fractions to numerical precision. Phase truth belongs to the generator/evaluator only."
+      }
+    },
+    {
+      "id": "exp01-strength-and-votes",
+      "kind": "diagnostic",
+      "details": {
+        "rules": "Tail variance beyond PC 2 at least 5% in the same three maps that satisfy 10% shifted gain and at least +5 pp shifted-minus-zero gain against both PCA ranks. Overall benchmark strength passed in three maps. The full gate passed in only one, so stop peak-shift line.",
+        "rank_tail_by_map": {
+          "719031": 0.062478402374008694,
+          "1849067": 0.1550832260160128,
+          "3940219": 0.05808483408934679,
+          "6077381": 0.03482758367983786
+        },
+        "decision": {
+          "votes": [
+            {
+              "map": 719031,
+              "strength_pass": true,
+              "comparisons": [
+                {
+                  "reference": "pca2",
+                  "zero_gain": -0.277480880594585,
+                  "shifted_gain": 0.3354198282204447,
+                  "increase_percentage_points": 61.29007088150297,
+                  "pass": true
+                },
+                {
+                  "reference": "pca8",
+                  "zero_gain": -0.2774808805945854,
+                  "shifted_gain": -0.13027925316718592,
+                  "increase_percentage_points": 14.720162742739952,
+                  "pass": false
+                }
+              ],
+              "pass": false
+            },
+            {
+              "map": 1849067,
+              "strength_pass": true,
+              "comparisons": [
+                {
+                  "reference": "pca2",
+                  "zero_gain": 0.07095120532936872,
+                  "shifted_gain": 0.391083556200837,
+                  "increase_percentage_points": 32.01323508714683,
+                  "pass": true
+                },
+                {
+                  "reference": "pca8",
+                  "zero_gain": 0.07095120532936883,
+                  "shifted_gain": 0.24647566436723778,
+                  "increase_percentage_points": 17.552445903786897,
+                  "pass": true
+                }
+              ],
+              "pass": true
+            },
+            {
+              "map": 3940219,
+              "strength_pass": true,
+              "comparisons": [
+                {
+                  "reference": "pca2",
+                  "zero_gain": 0.1988238140728077,
+                  "shifted_gain": 0.373229875416915,
+                  "increase_percentage_points": 17.44060613441073,
+                  "pass": true
+                },
+                {
+                  "reference": "pca8",
+                  "zero_gain": 0.19882381407280791,
+                  "shifted_gain": 0.14273554604182637,
+                  "increase_percentage_points": -5.608826803098155,
+                  "pass": false
+                }
+              ],
+              "pass": false
+            },
+            {
+              "map": 6077381,
+              "strength_pass": false,
+              "comparisons": [
+                {
+                  "reference": "pca2",
+                  "zero_gain": 0.16203126454657235,
+                  "shifted_gain": 0.44676914570409343,
+                  "increase_percentage_points": 28.473788115752107,
+                  "pass": true
+                },
+                {
+                  "reference": "pca8",
+                  "zero_gain": 0.1620312645465728,
+                  "shifted_gain": 0.2298017640823674,
+                  "increase_percentage_points": 6.7770499535794615,
+                  "pass": true
+                }
+              ],
+              "pass": false
+            }
+          ],
+          "passing_maps": 1,
+          "advance": false
+        }
+      }
+    },
+    {
+      "id": "exp02-forecast-results",
+      "kind": "comparison",
+      "details": {
+        "metric": "Per-row spectrum L2 error divided by true spectrum L2 norm, average over 44 rows per history and then the two histories per map. Not the pooled NRMSE used in Experiment 01.",
+        "equal_map_means": {
+          "10": {
+            "pca": 0.22965721215947443,
+            "pima_k1": 0.16808629455342025,
+            "kernel_ridge": 0.11458144055221496
+          },
+          "20": {
+            "pca": 0.09130202519083992,
+            "pima_k1": 0.09380607383941543,
+            "kernel_ridge": 0.05110518368637127
+          }
+        },
+        "map_results_and_gains": [
+          {
+            "map": 8202601,
+            "budgets": {
+              "10": {
+                "mean_errors": {
+                  "pima_k1": 0.0916996244306258,
+                  "pca": 0.15699323091205222,
+                  "kernel_ridge": 0.07961732199200112
+                },
+                "pima_vs_pca_gain": 0.41590077547995663,
+                "pima_vs_kernel_gain": -0.15175469528902963,
+                "kernel_vs_pca_gain": 0.4928614340283064
+              },
+              "20": {
+                "mean_errors": {
+                  "pima_k1": 0.07149397773627836,
+                  "pca": 0.07013972892224438,
+                  "kernel_ridge": 0.04938473780287812
+                },
+                "pima_vs_pca_gain": -0.019307870658229698,
+                "pima_vs_kernel_gain": -0.44769377984045344,
+                "kernel_vs_pca_gain": 0.2959092006525269
+              }
+            },
+            "pima_pass": false,
+            "kernel_pass": true
+          },
+          {
+            "map": 8202602,
+            "budgets": {
+              "10": {
+                "mean_errors": {
+                  "pima_k1": 0.26947258526489,
+                  "pca": 0.3156336088432756,
+                  "kernel_ridge": 0.15557951884887702
+                },
+                "pima_vs_pca_gain": 0.14624875895680167,
+                "pima_vs_kernel_gain": -0.7320569394911394,
+                "kernel_vs_pca_gain": 0.5070882362019682
+              },
+              "20": {
+                "mean_errors": {
+                  "pima_k1": 0.1312476798098046,
+                  "pca": 0.09424272945447976,
+                  "kernel_ridge": 0.0281680137124234
+                },
+                "pima_vs_pca_gain": -0.39265575784494455,
+                "pima_vs_kernel_gain": -3.659458105557449,
+                "kernel_vs_pca_gain": 0.7011120764914938
+              }
+            },
+            "pima_pass": false,
+            "kernel_pass": true
+          },
+          {
+            "map": 8202603,
+            "budgets": {
+              "10": {
+                "mean_errors": {
+                  "pima_k1": 0.09606930511416358,
+                  "pca": 0.1869906627989149,
+                  "kernel_ridge": 0.06280252540334903
+                },
+                "pima_vs_pca_gain": 0.48623474736022454,
+                "pima_vs_kernel_gain": -0.5297044903395007,
+                "kernel_vs_pca_gain": 0.6641408481936593
+              },
+              "20": {
+                "mean_errors": {
+                  "pima_k1": 0.06569535984287897,
+                  "pca": 0.06807924604377665,
+                  "kernel_ridge": 0.031096527776030496
+                },
+                "pima_vs_pca_gain": 0.03501634256297104,
+                "pima_vs_kernel_gain": -1.1126268603376865,
+                "kernel_vs_pca_gain": 0.5432304324281932
+              }
+            },
+            "pima_pass": false,
+            "kernel_pass": true
+          },
+          {
+            "map": 8202604,
+            "budgets": {
+              "10": {
+                "mean_errors": {
+                  "pima_k1": 0.2151036634040016,
+                  "pca": 0.25901134608365495,
+                  "kernel_ridge": 0.16032639596463266
+                },
+                "pima_vs_pca_gain": 0.1695203061315782,
+                "pima_vs_kernel_gain": -0.3416609417918468,
+                "kernel_vs_pca_gain": 0.38100628258635905
+              },
+              "20": {
+                "mean_errors": {
+                  "pima_k1": 0.10678727796869979,
+                  "pca": 0.13274639634285892,
+                  "kernel_ridge": 0.09577145545415307
+                },
+                "pima_vs_pca_gain": 0.19555422285898916,
+                "pima_vs_kernel_gain": -0.11502198084292581,
+                "kernel_vs_pca_gain": 0.27853818941499964
+              }
+            },
+            "pima_pass": false,
+            "kernel_pass": true
+          }
+        ],
+        "limits": "Single PIMA initialization; train-only KRR bandwidth and penalty tuning, frozen Phase 1 PCA+ridge; smooth fixed fingerprints reused across maps. Passive histories. No acquisition or property claim."
+      }
+    },
+    {
+      "id": "exp02-gate-decision",
+      "kind": "diagnostic",
+      "details": {
+        "decision": "carry_forward_direct_kernel_ridge",
+        "pima_passing_maps": 0,
+        "kernel_passing_maps": 4,
+        "rule": "At least 3 same maps at both 10 and 20 pairs with >=5% relative gain. PIMA needed both references, direct kernel ridge needed frozen PCA+ridge. Direct kernel ridge also beat PIMA on all map/budget combinations. Do not schedule the gated neural ablation or reopen Experiment 01."
+      }
+    },
+    {
+      "id": "p5-portfolio-review",
+      "kind": "diagnostic",
+      "details": {
+        "record": "programs/p5-structure-eight-review.json",
+        "constraints": "Program starts with the registered lead comparison. Apply the reviewed priority rules after the lead. Each optional factor comparison can change a choice about noise, prediction emphasis, kernel updates, restricted sampling, starting coverage or surface sharpness. Use additional slots for unresolved registered decisions while available. The standalone Experiment 03 is outside this program.",
+        "decision": "Begin with slot 1 under the prospective program approval. After an ALC lead, prioritize slot 2 to ask whether integrating variance across the surface earns the gain over marginal selection. After a control lead, prioritize slot 3 to ask whether that control retains its advantage from a spread start. Use the registered direct spread-start intervals to answer persistence. After an inconclusive lead comparison, use slot 3 if its intervals still allow a meaningful advantage and start geometry could change the choice. After practical equivalence, continue only if a registered operating condition matters to the intended use and its result could change a decision. Before each remaining slot, record one unresolved question, the evidence from completed slots that leaves it open, and the result that would change the acquisition or fitting choice. Select the unused comparison that directly answers it, using numerical order to break ties. Use all eight slots while such questions remain. Stay stopped when no unused comparison can change a decision, when the only informative comparison lacks a verified prerequisite, or at eight new slots. Keep peak shift stopped and PIMA closed under every outcome. The factory handles setup and the researcher reviews at the cap or before any route outside the approved program."
+      }
+    },
+    {
+      "id": "program:p5-structure-01-policy-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Can integrated variance reduction outperform maximin and random selection across the XRD learning curve?",
+        "status": "complete",
+        "response_sha256": "1c8ed831b507439827b00193947a7994de4d9c3dd802f2bcce254dbd1badfbc4",
+        "result_sha256": "9f5054729c2a8bf56d5e4209c3555727aab8f052a65aee0c321a39dcf1919f2a",
+        "mlflow_run_id": "3dc4c34d2c9c45209e5f7cb0b30f7e5d",
+        "observations": {
+          "completed_trajectories": 216,
+          "validation_fits": 2592,
+          "regression_fits": 4536,
+          "virtual_training_events": 4608,
+          "unique_training_spectra_by_condition": 2466,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "alc_vs_maximin": {
+              "ratio": 1.037708956137937,
+              "simultaneous_interval": [
+                1.014996735432921,
+                1.0607741532626862
+              ],
+              "result": "inconclusive"
+            },
+            "alc_vs_random": {
+              "ratio": 0.7097256380381409,
+              "simultaneous_interval": [
+                0.6513087246999479,
+                0.765458660954429
+              ],
+              "result": "numerator_advantage"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.7777777777777777,
+              "interval": [
+                0.2777777777777778,
+                1.3333333333333333
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -3.055555555555556,
+              "interval": [
+                -4.277777777777778,
+                -1.9444444444444446
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9444444444444444
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.06709868389520045,
+            "native/maximin": 0.06466040742765006,
+            "native/random": 0.09454172189788435
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/maximin": 1.0,
+            "native/random": 0.9444444444444444
+          },
+          "lead": "inconclusive",
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-03-start-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "How does clustered versus spread-out initial coverage change the ranking of ALC and coverage controls?",
+        "status": "complete",
+        "response_sha256": "991a20af0a3e193c231bca6c6c7a5d94ab3f31a068bcb346e2e381b178e9c933",
+        "result_sha256": "64d8ccb322fc52f4c4c89c6f9b902bf23aeceeb4d934a108357012b59738e3bc",
+        "mlflow_run_id": "0ef5b6a7da9f4f96aa612cae4c91d5e1",
+        "observations": {
+          "completed_trajectories": 432,
+          "validation_fits": 5184,
+          "regression_fits": 9072,
+          "virtual_training_events": 9216,
+          "unique_training_spectra_by_condition": 2903,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "spread_vs_clustered_relative_to_maximin": {
+              "ratio": 0.8980066428337331,
+              "simultaneous_interval": [
+                0.8585707375727353,
+                0.9415028915105953
+              ],
+              "result": "numerator_advantage"
+            },
+            "spread_vs_clustered_relative_to_random": {
+              "ratio": 1.0435857153423942,
+              "simultaneous_interval": [
+                0.9307322782289557,
+                1.1691527593889128
+              ],
+              "result": "inconclusive"
+            },
+            "spread_alc_vs_maximin": {
+              "ratio": 1.0204996920526175,
+              "simultaneous_interval": [
+                0.9892150495265986,
+                1.0456601908477663
+              ],
+              "result": "practical_equivalence"
+            },
+            "spread_alc_vs_random": {
+              "ratio": 0.7142756943962091,
+              "simultaneous_interval": [
+                0.6245608418815881,
+                0.7934489159219882
+              ],
+              "result": "numerator_advantage"
+            }
+          },
+          "threshold": {
+            "clustered/alc_vs_maximin": {
+              "mean_capped_count_difference": 1.1666666666666667,
+              "interval": [
+                0.6111111111111112,
+                1.833333333333333
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "clustered/alc_vs_random": {
+              "mean_capped_count_difference": -5.0,
+              "interval": [
+                -6.333333333333333,
+                -3.7222222222222228
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9583333333333334
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "spread/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.11111111111111109,
+              "interval": [
+                0.0,
+                0.27777777777777773
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "spread/alc_vs_random": {
+              "mean_capped_count_difference": -1.4444444444444444,
+              "interval": [
+                -2.555555555555556,
+                -0.5000000000000001
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "clustered/alc": 0.08071091949328761,
+            "clustered/maximin": 0.07102299238171046,
+            "clustered/random": 0.11792192190796179,
+            "spread/alc": 0.0516861727481104,
+            "spread/maximin": 0.05064790626653656,
+            "spread/random": 0.07236165692548409
+          },
+          "attainment_by_24": {
+            "clustered/alc": 1.0,
+            "clustered/maximin": 1.0,
+            "clustered/random": 0.9583333333333334,
+            "spread/alc": 1.0,
+            "spread/maximin": 1.0,
+            "spread/random": 0.9722222222222222
+          },
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-02-integration-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does integration over the XRD surface improve on selecting the largest marginal variance?",
+        "status": "complete",
+        "response_sha256": "0ed60eed06a9f371fa420a9b348bfea6df6076ad5210ac6bc9c2f03ed7f0f149",
+        "result_sha256": "1f90939c6a5038121a019cbd24169c66a941a66aff33d25e3c0e96a11e96ccff",
+        "mlflow_run_id": "b6112f97626346d1b31fc99324098160",
+        "observations": {
+          "completed_trajectories": 288,
+          "validation_fits": 2592,
+          "regression_fits": 6048,
+          "virtual_training_events": 6048,
+          "unique_training_spectra_by_condition": 2531,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "alc_vs_marginal": {
+              "ratio": 1.0401382148737837,
+              "simultaneous_interval": [
+                1.01816169613955,
+                1.063082833954883
+              ],
+              "result": "inconclusive"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.33333333333333326,
+              "interval": [
+                -0.38888888888888906,
+                0.9999999999999999
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9861111111111112
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -4.833333333333333,
+              "interval": [
+                -6.222222222222221,
+                -3.3888888888888893
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.8472222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/marginal_vs_maximin": {
+              "mean_capped_count_difference": -0.27777777777777773,
+              "interval": [
+                -0.7222222222222222,
+                0.05555555555555558
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9861111111111112
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/marginal_vs_random": {
+              "mean_capped_count_difference": -5.444444444444444,
+              "interval": [
+                -7.0,
+                -3.888888888888889
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.8472222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/alc_vs_marginal": {
+              "mean_capped_count_difference": 0.611111111111111,
+              "interval": [
+                -1.1102230246251565e-16,
+                1.222222222222222
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.06824706833171233,
+            "native/marginal": 0.06561346113025356,
+            "native/maximin": 0.06619076510584838,
+            "native/random": 0.10286196054947365
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/marginal": 1.0,
+            "native/maximin": 0.9861111111111112,
+            "native/random": 0.8472222222222222
+          },
+          "fraction_first_choices_differ": 1.0,
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-04-sharpness-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "How does sharper phase variation change the relative value of variance-based measurements?",
+        "status": "complete",
+        "response_sha256": "25c1e6962c9eb26935400511c3bcb2a1ce61356f89958df1bf911dde244432c6",
+        "result_sha256": "96ec96c6dc3136eb56a9fd3584bfd59da47450087b517d7306c0bb42f461f65a",
+        "mlflow_run_id": "42de7f62cc9246bb9300ac5306762c9c",
+        "observations": {
+          "completed_trajectories": 432,
+          "validation_fits": 5184,
+          "regression_fits": 9072,
+          "virtual_training_events": 9216,
+          "unique_training_spectra_by_condition": 4934,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "sharp_vs_native_relative_to_maximin": {
+              "ratio": 0.9863596848645377,
+              "simultaneous_interval": [
+                0.9520905482693277,
+                1.0202914395667078
+              ],
+              "result": "practical_equivalence"
+            },
+            "sharp_vs_native_relative_to_random": {
+              "ratio": 1.0420450603156406,
+              "simultaneous_interval": [
+                0.986222202061435,
+                1.1063311067693795
+              ],
+              "result": "inconclusive"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.9444444444444443,
+              "interval": [
+                0.38888888888888884,
+                1.6666666666666667
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -2.9999999999999996,
+              "interval": [
+                -4.166666666666667,
+                -1.944444444444444
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9305555555555556
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "sharp/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.2777777777777776,
+              "interval": [
+                -0.6111111111111109,
+                1.222222222222222
+              ],
+              "attainment_by_24": [
+                0.8194444444444444,
+                0.8472222222222222
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "sharp/alc_vs_random": {
+              "mean_capped_count_difference": -5.777777777777779,
+              "interval": [
+                -7.5,
+                -4.111111111111112
+              ],
+              "attainment_by_24": [
+                0.8194444444444444,
+                0.3611111111111111
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.06341253951787162,
+            "native/maximin": 0.060025774771954477,
+            "native/random": 0.09574815042414735,
+            "sharp/alc": 0.11765492779953067,
+            "sharp/maximin": 0.112911307588076,
+            "sharp/random": 0.1704821327809983
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/maximin": 1.0,
+            "native/random": 0.9305555555555556,
+            "sharp/alc": 0.8194444444444444,
+            "sharp/maximin": 0.8472222222222222,
+            "sharp/random": 0.3611111111111111
+          },
+          "sharpness": {
+            "slope_ratios": [
+              1.732844595878047,
+              1.712867619826466,
+              1.698793517023228,
+              1.7940207754819486,
+              1.8077579520924276,
+              1.8031016754761797,
+              1.6051448099353782,
+              1.7785868345373004,
+              1.53986069467238,
+              1.7238464160797309,
+              1.7403825516859577,
+              1.7332609408382693,
+              1.7119398210075596,
+              1.7126630782016778,
+              1.6930269624505538,
+              1.7904629698016297,
+              1.7047103123390817,
+              1.8110046303904221,
+              1.6070685131569216,
+              1.7972959359716683,
+              1.5652371375985656,
+              1.5972125260081558,
+              1.85482538592273,
+              1.677087380859165
+            ],
+            "median_ratio": 1.7183570179530985,
+            "manipulation_passed": true
+          },
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-05-noise-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does deterministic observation noise change ALC's advantage over coverage controls?",
+        "status": "complete",
+        "response_sha256": "8e6d3b0af162fd36da44a51e6e60c0cd73915a61e305cfad046c9883f4612fb0",
+        "result_sha256": "e881abec391f17bb8174da7dc378c0a2e2987eabef8e14d59899da922e05a665",
+        "mlflow_run_id": "5d876ef248a541b8a86f009491994650",
+        "observations": {
+          "completed_trajectories": 432,
+          "validation_fits": 5184,
+          "regression_fits": 9072,
+          "virtual_training_events": 9216,
+          "unique_training_spectra_by_condition": 4844,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "noisy_vs_native_relative_to_maximin": {
+              "ratio": 1.011224951467771,
+              "simultaneous_interval": [
+                0.9958774271861902,
+                1.027534088182802
+              ],
+              "result": "practical_equivalence"
+            },
+            "noisy_vs_native_relative_to_random": {
+              "ratio": 0.9905859664713765,
+              "simultaneous_interval": [
+                0.9555652775038871,
+                1.0308727874634516
+              ],
+              "result": "practical_equivalence"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.11111111111111116,
+              "interval": [
+                -0.16666666666666674,
+                0.38888888888888906
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -3.777777777777778,
+              "interval": [
+                -5.222222222222222,
+                -2.4444444444444446
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9166666666666666
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "noisy/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.2222222222222223,
+              "interval": [
+                -3.700743415417188e-17,
+                0.5000000000000001
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "noisy/alc_vs_random": {
+              "mean_capped_count_difference": -4.888888888888888,
+              "interval": [
+                -6.222222222222221,
+                -3.6111111111111107
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9027777777777778
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.061688359250742064,
+            "native/maximin": 0.060125290965367374,
+            "native/random": 0.09228050490103638,
+            "noisy/alc": 0.06807021271038653,
+            "noisy/maximin": 0.06560898248411894,
+            "noisy/random": 0.10279492627099353
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/maximin": 1.0,
+            "native/random": 0.9166666666666666,
+            "noisy/alc": 1.0,
+            "noisy/maximin": 1.0,
+            "noisy/random": 0.9027777777777778
+          },
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-06-kernel-updates-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does retuning the kernel on already observed samples change the ranking of acquisition policies?",
+        "status": "complete",
+        "response_sha256": "ef3366af00303cb6c2b9c95b4a5b8efc5e86a97778356445b5558f2137123adc",
+        "result_sha256": "0e65399622bb6393c348737aa62c5036be95237bf51fbd59fc111432ef9bb362",
+        "mlflow_run_id": "f75764d19e474a10accfc3a32465dcbb",
+        "observations": {
+          "completed_trajectories": 432,
+          "validation_fits": 75168,
+          "regression_fits": 9072,
+          "virtual_training_events": 9216,
+          "unique_training_spectra_by_condition": 2582,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "retune_vs_native_relative_to_maximin": {
+              "ratio": 0.953619245550722,
+              "simultaneous_interval": [
+                0.9087527483527397,
+                0.9989925073944765
+              ],
+              "result": "inconclusive"
+            },
+            "retune_vs_native_relative_to_random": {
+              "ratio": 1.1153580519806547,
+              "simultaneous_interval": [
+                1.0573055388343502,
+                1.1771850911014778
+              ],
+              "result": "denominator_advantage"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.8888888888888888,
+              "interval": [
+                0.44444444444444436,
+                1.3888888888888886
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -5.166666666666667,
+              "interval": [
+                -6.666666666666667,
+                -3.7777777777777772
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.8333333333333334
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "retune/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.38888888888888884,
+              "interval": [
+                0.055555555555555323,
+                0.7777777777777777
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "retune/alc_vs_random": {
+              "mean_capped_count_difference": -4.055555555555555,
+              "interval": [
+                -5.666666666666667,
+                -2.6666666666666665
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9583333333333334
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.07361408070700527,
+            "native/maximin": 0.0699328540707918,
+            "native/random": 0.11419026714625298,
+            "retune/alc": 0.07074849264181861,
+            "retune/maximin": 0.07047945609929902,
+            "retune/random": 0.09839455827778305
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/maximin": 1.0,
+            "native/random": 0.8333333333333334,
+            "retune/alc": 1.0,
+            "retune/maximin": 1.0,
+            "retune/random": 0.9583333333333334
+          },
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-07-gradient-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does weighting ALC by predicted spectral gradients improve whole-surface forecasting?",
+        "status": "complete",
+        "response_sha256": "77a938aa63e96b4a560c642bab39c109aae12fb3af3c7c6708606efe0e9ebac6",
+        "result_sha256": "933a1f72742ae96c7c5ae90f318d4a45537c7fbe0a8326a3a4b6f02eb2bcddba",
+        "mlflow_run_id": "fa505d91c7a04f639f63e04d751a360e",
+        "observations": {
+          "completed_trajectories": 288,
+          "validation_fits": 2592,
+          "regression_fits": 6048,
+          "virtual_training_events": 6048,
+          "unique_training_spectra_by_condition": 2602,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "weighted_vs_uniform": {
+              "ratio": 1.0056940846712128,
+              "simultaneous_interval": [
+                0.992089001935026,
+                1.0193790552881128
+              ],
+              "result": "practical_equivalence"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.16666666666666666,
+              "interval": [
+                -0.2222222222222221,
+                0.7222222222222222
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -4.888888888888888,
+              "interval": [
+                -6.111111111111111,
+                -3.722222222222222
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9027777777777778
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/weighted_vs_maximin": {
+              "mean_capped_count_difference": 0.4444444444444445,
+              "interval": [
+                0.11111111111111094,
+                0.8888888888888888
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "native/weighted_vs_random": {
+              "mean_capped_count_difference": -4.611111111111111,
+              "interval": [
+                -5.777777777777778,
+                -3.5
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9027777777777778
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/weighted_vs_alc": {
+              "mean_capped_count_difference": 0.2777777777777778,
+              "interval": [
+                -0.05555555555555536,
+                0.6111111111111107
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.06260747841355789,
+            "native/weighted": 0.06296397069669582,
+            "native/maximin": 0.06137855585116083,
+            "native/random": 0.09865331287512014
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/weighted": 1.0,
+            "native/maximin": 1.0,
+            "native/random": 0.9027777777777778
+          },
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-08-availability-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does a restricted acquisition pool change ALC's advantage over coverage controls?",
+        "status": "complete",
+        "response_sha256": "fc682470017713ef3067b8ed2a541e38c2a33130c481caab046c33d7b44f1f16",
+        "result_sha256": "f40e8f72090a871e37c1e04ffb93c76368d185d89ba94e6aaeb7c3cbdf2e9ef3",
+        "mlflow_run_id": "beebdd3ddfe84c6f9a4e2c963f6ff9ae",
+        "observations": {
+          "completed_trajectories": 432,
+          "validation_fits": 5184,
+          "regression_fits": 9072,
+          "virtual_training_events": 9216,
+          "unique_training_spectra_by_condition": 2929,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "restricted_vs_native_relative_to_maximin": {
+              "ratio": 0.9945879986154601,
+              "simultaneous_interval": [
+                0.969881964395643,
+                1.0229458957920021
+              ],
+              "result": "practical_equivalence"
+            },
+            "restricted_vs_native_relative_to_random": {
+              "ratio": 1.0129243960610022,
+              "simultaneous_interval": [
+                0.9601663310665569,
+                1.06499709532686
+              ],
+              "result": "inconclusive"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.22222222222222224,
+              "interval": [
+                -0.11111111111111123,
+                0.6111111111111112
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -2.8333333333333335,
+              "interval": [
+                -4.055555555555556,
+                -1.722222222222222
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9583333333333334
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "restricted/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.4444444444444445,
+              "interval": [
+                0.05555555555555558,
+                0.8333333333333335
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "restricted/alc_vs_random": {
+              "mean_capped_count_difference": -2.6666666666666665,
+              "interval": [
+                -3.722222222222222,
+                -1.6666666666666667
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.062354982949946125,
+            "native/maximin": 0.06097856801806709,
+            "native/random": 0.09059754131143323,
+            "restricted/alc": 0.06382906581473714,
+            "restricted/maximin": 0.0627597681416342,
+            "restricted/random": 0.09155597755322355
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/maximin": 1.0,
+            "native/random": 0.9583333333333334,
+            "restricted/alc": 1.0,
+            "restricted/maximin": 1.0,
+            "restricted/random": 0.9722222222222222
+          },
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "p5-five-experiment-extension",
+      "kind": "diagnostic",
+      "details": {
+        "authorization": "The researcher requested in the Codex chat on 2026-12-03: 'continue with the next 5 experiments, I give approval'. This extends the approved total from Experiment 10 to Experiment 15. Use Locust, analyze results before the next design, and allow at most three designer/reviewer passes per experiment. Five replay jobs maximum. No physical measurements or publication.",
+        "question": "Resolve marginal-variance versus maximin under matched conditions and denser, longer observation histories.",
+        "parent_review": "# p5-structure-locust-v1 review\n\nWhich acquisition strategies reduce the number of XRD measurements needed to learn the Synthetic D surface?\n\nUsed 8 of 8 experiment slots.\n\nExperiment budget reached.\n\n- **p5-structure-01-policy-locust-v1** (complete). [Proposal and review](../proposals/726729ecb9fe4660ae032be9a22ce675/proposal.md).\n- **p5-structure-03-start-locust-v1** (complete). [Proposal and review](../proposals/7fbc13778bb14e3f82e695e5db27fcc2/proposal.md).\n- **p5-structure-02-integration-locust-v1** (complete). [Proposal and review](../proposals/e3087d8305d740548e35f800921d24e5/proposal.md).\n- **p5-structure-04-sharpness-locust-v1** (complete). [Proposal and review](../proposals/a4375cd39c1f431c8b7f230aa05c1c89/proposal.md).\n- **p5-structure-05-noise-locust-v1** (complete). [Proposal and review](../proposals/c1054823b07b40b0823d2450e4b2d787/proposal.md).\n- **p5-structure-06-kernel-updates-locust-v1** (complete). [Proposal and review](../proposals/e182b8c92e764bc2be3be17cc846d8d3/proposal.md).\n- **p5-structure-07-gradient-locust-v1** (complete). [Proposal and review](../proposals/3708e77d068e4668bfb29e378722b70b/proposal.md).\n- **p5-structure-08-availability-locust-v1** (complete). [Proposal and review](../proposals/77dd8bfab48d403bbe6dd6b099332eb6/proposal.md).\n\n## Findings\n\n- Integrated variance reduction (ALC) consistently reached the forecast-error target with fewer virtual XRD measurements than random sampling. In the lead comparison, ALC used 3.06 fewer measurements on average with counts capped at 24 (simultaneous interval 1.94\u20134.28 fewer). By measurement 24, 100% of ALC trajectories and 94.4% of random trajectories had reached the target. Every other registered replay also reported a saving for ALC over random. (program:p5-structure-01-policy-locust-v1, program:p5-structure-02-integration-locust-v1, program:p5-structure-03-start-locust-v1, program:p5-structure-04-sharpness-locust-v1, program:p5-structure-05-noise-locust-v1, program:p5-structure-06-kernel-updates-locust-v1, program:p5-structure-07-gradient-locust-v1, program:p5-structure-08-availability-locust-v1)\n- Maximin coverage sometimes reached the target sooner than ALC. It saved 0.78 measurements on average in the lead replay (interval 0.28\u20131.33) and 1.17 from clustered starts (0.61\u20131.83). From spread starts, both policies reached the target by 24 in every trajectory, the mean difference was 0.11 measurements in maximin\u2019s favor (0.00\u20130.28), and their learning curves met the practical-equivalence criterion. (program:p5-structure-01-policy-locust-v1, program:p5-structure-03-start-locust-v1)\n- Selecting the point of greatest marginal variance saved 5.44 measurements versus random in its replay (interval 3.89\u20137.00 fewer). Gradient-weighted ALC saved 4.61 versus random in its replay (3.50\u20135.78 fewer). Neither direct comparison established a measurement saving over uniform ALC. The weighted and uniform learning curves met the practical-equivalence criterion, while the marginal-versus-integrated curve comparison remained inconclusive. (program:p5-structure-02-integration-locust-v1, program:p5-structure-07-gradient-locust-v1)\n- In the latest replay, restricting the acquisition pool had little effect on ALC\u2019s learning-curve performance relative to maximin. The restricted-to-native ratio of their error ratios was 0.995 (interval 0.970\u20131.023), within the practical-equivalence band. Within the restricted pool, maximin reached the target 0.44 measurements sooner than ALC on average (0.06\u20130.83), and ALC reached it 2.67 sooner than random (1.67\u20133.72). The effect of restriction on the ALC-versus-random curve remained inconclusive. (program:p5-structure-08-availability-locust-v1)\n- The approved program reached its eight-replay cap. Stopping follows the registered budget rule even though some policy comparisons remain inconclusive. (p5-portfolio-review, program:p5-structure-01-policy-locust-v1, program:p5-structure-02-integration-locust-v1, program:p5-structure-03-start-locust-v1, program:p5-structure-04-sharpness-locust-v1, program:p5-structure-05-noise-locust-v1, program:p5-structure-06-kernel-updates-locust-v1, program:p5-structure-07-gradient-locust-v1, program:p5-structure-08-availability-locust-v1)\n\n## Remaining uncertainties\n\n- The replays report 24 maps, 840 held-out rows per condition, a common 24-measurement endpoint and zero physical measurements. The summaries omit the starting-row identities, seed assignments and per-trajectory budget histories needed to verify exact matching across policies. The reported within-replay contrasts support the comparisons above. Raw means from different replays cannot establish a head-to-head ranking.\n- The main unresolved choice is between maximin and marginal-variance sampling for the starting coverage expected in use. Their direct native-condition count interval included zero, and the clustered-versus-spread replay omitted marginal sampling. Paired threshold counts and attainment rates for both policies on identical starts, map seeds, held-out rows and budgets would show whether either saves measurements under that starting geometry.\n- Counts capped at 24 leave the eventual time to target unknown for trajectories that missed it. This matters most on sharp surfaces, where 81.9% of ALC trajectories and 36.1% of random trajectories reached the target by 24. Physical XRD measurement savings also remain unverified.\n\n[Latest proposal](../proposals/77dd8bfab48d403bbe6dd6b099332eb6/proposal.md)\n\n[Evidence and run records](0001.json)\n",
+        "parent_state_sha256": "25651e8989b645199fa9f031851fbf05d84606989868fcd800b2c65ff2830013",
+        "original_budget_stop_superseded_by": "Five additional approved experiments, numbered 11 through 15; prior caps remain historical."
+      }
+    }
+  ],
+  "actions": []
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-cost-kg-e29-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "question": "Does cost-aware KG still improve charged confirmed property regret when the joint Gaussian relationship is estimated from revealed pairs?",
+  "max_experiments": 1,
+  "previous_experiments": 28,
+  "approval_scope": "experiment",
+  "review_every": 1,
+  "planning_iterations": 3,
+  "prior_evidence": "programs/p5-cost-kg-e29-v1-evidence.json",
+  "ssh_profile": "programs/locust-worker.json",
+  "candidates": [
+    {
+      "directory": "runs/_program_pool/p5-cost-kg-e29-v1/p5-cost-kg-learned-joint-model-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md"
+    }
+  ]
+}

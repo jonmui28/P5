@@ -1,0 +1,696 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-spectral-replication-ten-v1",
+  "authorized_at": "2026-12-04T02:39:23.732746+00:00",
+  "authorization": "Researcher explicitly authorized in this Codex chat on 2026-12-03: \"tell the agents to do this please, with a budget of 10 experiments\". This NEW grant covers at most ten fresh sequential Locust starts, Experiments 46 through 55, to replicate cheap-XRD nonlinear paired-EI benefit over composition EI, assess null-spectrum harm, measure KG incremental value with a meaningful margin, and evaluate cost sensitivity and modeling/measurement-policy safeguards as prior results justify. Designer/reviewer maximum three passes, Locust execution, analysis, then next design. Standing approval applies without further per-experiment confirmation. Stop at ten starts, three failed review passes, scientific futility or execution failure/blocker. A failed scientific call consumes a start and has no automatic replacement. One CPU, 2048 MB, 45-minute Slurm ceiling and 2400-second worker ceiling. No physical measurements or external publication.",
+  "max_starts": 10,
+  "previous_experiments": 45,
+  "target": {
+    "minutes": 45,
+    "memory_mb": 2048,
+    "cpus": 1
+  },
+  "status": "complete",
+  "experiments": [
+    {
+      "number": 46,
+      "program_id": "p5-spectral-replication-e46-v2",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e46-v2.json",
+      "manifest_sha256": "eeddac29045e493a46436e66122c41120e7c18159bf7922c98a2f93216e712f2",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e46-v2\\proposals\\784fddd14e68436d996502d73bcd1e49\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-04T02:52:07.703876+00:00",
+      "completed_at": "2026-12-04T02:59:22.531531+00:00",
+      "result": {
+        "program_id": "p5-spectral-replication-e46-v2",
+        "question": "Does nonlinear paired EI reproducibly improve confirmed native outcomes over composition EI at equal total budget, and can null-spectrum harm be bounded while testing KG's meaningful incremental value separately?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 46,
+        "total_cap": 46,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 46,
+            "charter_id": "p5-spectral-replication-e46-v2-block",
+            "status": "complete",
+            "reserved_at": "2026-12-04T02:52:07.878108+00:00",
+            "proposal": "proposals/784fddd14e68436d996502d73bcd1e49/proposal.json",
+            "proposal_sha256": "46cd5467170c67c30f412d49b21a6def1bc6dc7472a8a53923ea01696c35f2b6",
+            "approval": {
+              "charter_id": "p5-spectral-replication-e46-v2-block",
+              "charter_sha256": "98755dba4d4b73ace360d2635859cfb10906e9a049d6ff89986051b9cdfa5828",
+              "proposal_sha256": "46cd5467170c67c30f412d49b21a6def1bc6dc7472a8a53923ea01696c35f2b6",
+              "account": "jonmu",
+              "at": "2026-12-04T02:52:07.800391+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "e914abde3136e52fb01b2c98627af5cbc4f9cebb5cbaabfb398ba487a0b2d620",
+              "result_sha256": "5dab8fab1368bed52d010ad28fd96ce7fcdf6329b228e37ec6b34d85fabeb106",
+              "mlflow_run_id": "7e3270e078a84b3ab2ccfffca485c2ba"
+            },
+            "completed_at": "2026-12-04T02:58:49.796182+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e46-v2\\proposals\\784fddd14e68436d996502d73bcd1e49\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e46-v2\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e46-v2\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 47,
+      "program_id": "p5-spectral-replication-e47-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e47-v1.json",
+      "manifest_sha256": "e76b84888981739fb356aba4aee359d30fbd0f7b91a0db5a5d14c6dee5537a7b",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e47-v1\\proposals\\680922ae2a994f60b5b7e9a96b7d45a7\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-04T03:06:08.757811+00:00",
+      "stopped_at": "2026-12-04T03:38:33.708163+00:00",
+      "collected_at": "2026-12-04T03:50:33.074479+00:00",
+      "result": {
+        "program_id": "p5-spectral-replication-e47-v1",
+        "question": "Does a large independent paired-EI cohort resolve the null-spectrum harm margin while retaining native benefit, and does a matched KG subset rule in or out a meaningful incremental gain?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 47,
+        "total_cap": 47,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached; existing completed Slurm result collected after transport timeout.",
+        "runs": [
+          {
+            "number": 47,
+            "charter_id": "p5-spectral-replication-e47-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-04T03:06:08.938559+00:00",
+            "proposal": "proposals/680922ae2a994f60b5b7e9a96b7d45a7/proposal.json",
+            "proposal_sha256": "d5c27cdd44b0079a6b33da0e45c1d756bc6d2d3f1e4a2607fc325f70309fa66b",
+            "approval": {
+              "charter_id": "p5-spectral-replication-e47-v1-block",
+              "charter_sha256": "8cae21215e6696babe652e185a76398bed2b1d40c3dd596e62eea35b4e061fe1",
+              "proposal_sha256": "d5c27cdd44b0079a6b33da0e45c1d756bc6d2d3f1e4a2607fc325f70309fa66b",
+              "account": "jonmu",
+              "at": "2026-12-04T03:06:08.850931+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "e539d50efed2f62f5c5e3c59e699d84a888f9e150c3cf4891d8baa93a8996a98",
+              "result_sha256": "f78e45344fe0801ac52980875153823bd5a9dedcac47eccf5bdaff2a948b3e40",
+              "mlflow_run_id": "1107187cbdbd4c6498d1665a367cc9df"
+            },
+            "collected_at": "2026-12-04T03:50:28.875330+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e47-v1\\proposals\\680922ae2a994f60b5b7e9a96b7d45a7\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e47-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e47-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      },
+      "collection_recovery": {
+        "at": "2026-12-04T03:50:28.875330+00:00",
+        "kind": "existing_completed_slurm_archive_collection_only",
+        "original_error": "Command '['ssh', '-T', '-a', '-i', 'C:\\\\Users\\\\jonmu\\\\.ssh\\\\id_ed25519', '-o', 'IdentitiesOnly=yes', '-o', 'BatchMode=yes', '-o', 'StrictHostKeyChecking=yes', '-o', 'ConnectTimeout=10', 'jonmui28@locust-login.seas.upenn.edu', 'cd \"$HOME\"/research-factory-workers/campaigns/p5-spectral-replication-e47-v1-block-9e0898739d77 && cat result.zip']' timed out after 120 seconds",
+        "archive_sha256": "c8a43d8cb769795bbcc8fed3fc212c3427a0ea714e8841f9b4798dd16742f2bf",
+        "slurm_job_id": "181366",
+        "audit_directory": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e47-v1\\collection-recovery\\20261204T034608Z",
+        "scientific_starts_added": 0,
+        "limits": "Original job and measurement only; no approval, submission, assay or replacement."
+      },
+      "analysis_context_repairs": [
+        {
+          "at": "2026-12-04T03:52:07.808867+00:00",
+          "old_analysis_error": "Evidence for results_analyst exceeds the role input limit.",
+          "archive": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e47-v1\\analysis-context-repairs\\20261204T035130Z",
+          "canonical_review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e47-v1\\reviews\\0001-0000.json",
+          "canonical_review_sha256": "a68fa44707b4982a8a22cabf59a20f222ca06b12fea33920821cebce46f67273",
+          "scientific_starts_added": 0,
+          "analyst_input_compacted": true
+        }
+      ],
+      "analysis_completed_at": "2026-12-04T03:52:07.822907+00:00"
+    },
+    {
+      "number": 48,
+      "program_id": "p5-spectral-replication-e48-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e48-v1.json",
+      "manifest_sha256": "89a9452e5eaecc1aa69a1f74fa33cf794f39ef66dfd6b3c777bf8290ba5e8cca",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\proposals\\54ccfbf92a8d4f7a812df8c6c8c29abf\\proposal.md",
+      "status": "failed",
+      "at": "2026-12-04T04:07:59.645870+00:00",
+      "completed_at": "2026-12-04T04:13:13.264528+00:00",
+      "result": {
+        "program_id": "p5-spectral-replication-e48-v1",
+        "question": "Does nonlinear paired EI retain native benefit and bounded null-spectrum harm across the full177-candidate pool at matched total cost?",
+        "status": "review_required",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 48,
+        "total_cap": 48,
+        "reviewed_through": 0,
+        "reason": "Slurm job 181417 ended without a result archive (FAILED).\ncpu-bind=MASK - node11, task  0  0 [1748978]: mask 0x40000000000000000000000040 set\n2026/12/03 23:08:03 INFO mlflow.store.db.utils: Creating initial MLflow database tables...\n2026/12/03 23:08:03 INFO mlflow.store.db.utils: Updating database tables\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e48-v1-block-61f9c69526b9/stage/source/research_factory/ssh_campaign.py\", line 324, in <module>\n    _worker(Path(sys.argv[1]).resolve())\n  File \"/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e48-v1-block-61f9c69526b9/stage/source/research_factory/ssh_campaign.py\", line 130, in _worker\n    status = campaign.run_campaign(path, root, charter[\"budget\"][\"max_new_measurements\"], remote_worker=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e48-v1-block-61f9c69526b9/stage/source/research_factory/generic_campaign.py\", line 561, in run_campaign\n    (work / \"stderr.log\").write_text(result.stderr[-10000:], encoding=\"utf-8\")\n  File \"/home/jonmui28/research-factory-workers/conda-worker/lib/python3.11/pathlib.py\", line 1078, in write_text\n    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:\nOSError: [Errno 122] Disk quota exceeded\n",
+        "runs": [
+          {
+            "number": 48,
+            "charter_id": "p5-spectral-replication-e48-v1-block",
+            "status": "reserved",
+            "reserved_at": "2026-12-04T04:08:00.055848+00:00",
+            "proposal": "proposals/54ccfbf92a8d4f7a812df8c6c8c29abf/proposal.json",
+            "proposal_sha256": "a2fac3ae1424402d1fd8617253001bde1f14995eb134d9fec7f887be7452d6fd",
+            "approval": {
+              "charter_id": "p5-spectral-replication-e48-v1-block",
+              "charter_sha256": "3b996d2bea0a1cd4bc6a7bb0636af2906ca89ffefaa84111bed8e93ca0cdc3f5",
+              "proposal_sha256": "a2fac3ae1424402d1fd8617253001bde1f14995eb134d9fec7f887be7452d6fd",
+              "account": "jonmu",
+              "at": "2026-12-04T04:07:59.853937+00:00",
+              "channel": "cli_standing"
+            },
+            "error": "Slurm job 181417 ended without a result archive (FAILED).\ncpu-bind=MASK - node11, task  0  0 [1748978]: mask 0x40000000000000000000000040 set\n2026/12/03 23:08:03 INFO mlflow.store.db.utils: Creating initial MLflow database tables...\n2026/12/03 23:08:03 INFO mlflow.store.db.utils: Updating database tables\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e48-v1-block-61f9c69526b9/stage/source/research_factory/ssh_campaign.py\", line 324, in <module>\n    _worker(Path(sys.argv[1]).resolve())\n  File \"/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e48-v1-block-61f9c69526b9/stage/source/research_factory/ssh_campaign.py\", line 130, in _worker\n    status = campaign.run_campaign(path, root, charter[\"budget\"][\"max_new_measurements\"], remote_worker=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e48-v1-block-61f9c69526b9/stage/source/research_factory/generic_campaign.py\", line 561, in run_campaign\n    (work / \"stderr.log\").write_text(result.stderr[-10000:], encoding=\"utf-8\")\n  File \"/home/jonmui28/research-factory-workers/conda-worker/lib/python3.11/pathlib.py\", line 1078, in write_text\n    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:\nOSError: [Errno 122] Disk quota exceeded\n"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\proposals\\54ccfbf92a8d4f7a812df8c6c8c29abf\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      },
+      "failure_kind": "locust_disk_quota",
+      "slurm_job_id": "181417",
+      "failure_backup": {
+        "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\failure-preservation\\failed-worker.tar.gz",
+        "sha256": "f1778bbde76d724fe3bbdb7b6dd42e38aced2238b4bc76f9228ab82118d24662"
+      },
+      "manual_infrastructure_clearance": {
+        "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e48-quota-clearance.json",
+        "sha256": "c4797e6b31006fdddbf8a40abe8c2dd417e1e2c6f8377ea350b52c42d7f45d0c"
+      }
+    },
+    {
+      "number": 49,
+      "program_id": "p5-spectral-replication-e49-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e49-v1.json",
+      "manifest_sha256": "100c6dce6954a91eb29d009633ff4bd02aa7019530829c2f4a77b5a14a0d5150",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e49-v1\\proposals\\68723a7930684610a1fcd34b50d94adc\\proposal.md",
+      "quota_preflight": {
+        "filesystem": "head:/home",
+        "units": "KiB as reported by quota without -s",
+        "used_kib": 52270756,
+        "soft_limit_kib": 52428800,
+        "hard_limit_kib": 53477376,
+        "free_mib": 1178.33984375,
+        "minimum_free_mib": 768,
+        "headroom_passes": true,
+        "raw": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 52270756  52428800 53477376          555212       0       0        \n",
+        "checked_at_utc": "2026-12-04T04:50:17.328962+00:00"
+      },
+      "status": "complete",
+      "at": "2026-12-04T04:50:17.329961+00:00",
+      "completed_at": "2026-12-04T05:01:25.136412+00:00",
+      "result": {
+        "program_id": "p5-spectral-replication-e49-v1",
+        "question": "After verified quota repair, does a complete restart of the original E48 cohort establish full177-candidate paired-EI robustness without dropping or redrawing failed cases?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 49,
+        "total_cap": 49,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 49,
+            "charter_id": "p5-spectral-replication-e49-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-04T04:50:17.604980+00:00",
+            "proposal": "proposals/68723a7930684610a1fcd34b50d94adc/proposal.json",
+            "proposal_sha256": "fccdd5662c1833d9915da9c378be3db5239818413eeae39ebcdb4c2ce7d0a861",
+            "approval": {
+              "charter_id": "p5-spectral-replication-e49-v1-block",
+              "charter_sha256": "65dd57342e08773b3281c206375204a5413b94f562e6f814a490dd5397d55bd5",
+              "proposal_sha256": "fccdd5662c1833d9915da9c378be3db5239818413eeae39ebcdb4c2ce7d0a861",
+              "account": "jonmu",
+              "at": "2026-12-04T04:50:17.465065+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "0b98504c5d7300fcec0924cd8ddf2bd392ec243d6f2954b0a03aa418a22c0876",
+              "result_sha256": "31fad3f91086443b31e987a312e331500b742cad8ef11b6bdbc9644f2c573fc6",
+              "mlflow_run_id": "f58a373aef3141d98ec01df9936efb60"
+            },
+            "completed_at": "2026-12-04T05:00:59.680589+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e49-v1\\proposals\\68723a7930684610a1fcd34b50d94adc\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e49-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e49-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 50,
+      "program_id": "p5-spectral-replication-e50-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e50-v1.json",
+      "manifest_sha256": "8f003e6865f667eead40a7d8d07f8e89cfa4b59dc0e0e9fb2f45b249c2447fcd",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e50-v1\\proposals\\8337613942e74b20a4cfd88798b42194\\proposal.md",
+      "quota_preflight": {
+        "filesystem": "head:/home",
+        "units": "KiB as reported by quota without -s",
+        "used_kib": 52491580,
+        "soft_limit_kib": 52428800,
+        "hard_limit_kib": 53477376,
+        "free_mib": 962.69140625,
+        "minimum_free_mib": 768,
+        "headroom_passes": true,
+        "raw": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 52491580* 52428800 53477376   3days  563005       0       0        \n",
+        "checked_at_utc": "2026-12-04T05:17:12.337418+00:00"
+      },
+      "status": "complete",
+      "at": "2026-12-04T05:17:12.338426+00:00",
+      "completed_at": "2026-12-04T05:19:45.353955+00:00",
+      "result": {
+        "program_id": "p5-spectral-replication-e50-v1",
+        "question": "How does the frozen paired-EI policy compare with composition EI on one reused 300-material measured Nb\u2013V\u2013Mn\u2013O archive, under original versus shuffled spectral pairing and a declared near-free sensitivity cost?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 50,
+        "total_cap": 50,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 50,
+            "charter_id": "p5-spectral-replication-e50-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-04T05:17:12.675240+00:00",
+            "proposal": "proposals/8337613942e74b20a4cfd88798b42194/proposal.json",
+            "proposal_sha256": "444dfc14fcbb272b93b2ad4921d75e304e7c5e035bf145c428f337c7312e619a",
+            "approval": {
+              "charter_id": "p5-spectral-replication-e50-v1-block",
+              "charter_sha256": "0514b00845b57ad73c052ed74b28e2e37da18e7c60ce6f4361cd4281a34b78d5",
+              "proposal_sha256": "444dfc14fcbb272b93b2ad4921d75e304e7c5e035bf145c428f337c7312e619a",
+              "account": "jonmu",
+              "at": "2026-12-04T05:17:12.517565+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "000e6a315cd5beff22ead5f53b6fb285511a4091d839be6fe491c4a56d36e687",
+              "result_sha256": "2a8ca81e1a87b8e865012b7e40509b59f8624ea70acbd208ade826ffdef35f47",
+              "mlflow_run_id": "b47da8b2ca2343e0974c0ff3861d3822"
+            },
+            "completed_at": "2026-12-04T05:19:23.691595+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e50-v1\\proposals\\8337613942e74b20a4cfd88798b42194\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e50-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e50-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 51,
+      "program_id": "p5-spectral-replication-e51-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e51-v1.json",
+      "manifest_sha256": "cd021be63e7083ff88377efcf9c5df2923aa1d66742e5cc81a75ec327bd850e2",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\proposals\\f7160692e9124173834eed7613bacad9\\proposal.md",
+      "quota_preflight": {
+        "filesystem": "head:/home",
+        "units": "KiB as reported by quota without -s",
+        "used_kib": 52571588,
+        "soft_limit_kib": 52428800,
+        "hard_limit_kib": 53477376,
+        "free_mib": 884.55859375,
+        "minimum_free_mib": 768,
+        "reviewed_small_archive_profile": false,
+        "headroom_passes": true,
+        "raw": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 52571588* 52428800 53477376   3days  563890       0       0        \n",
+        "checked_at_utc": "2026-12-04T05:39:17.786009+00:00"
+      },
+      "status": "complete",
+      "at": "2026-12-04T05:39:17.787009+00:00",
+      "completed_at": "2026-12-04T05:46:46.408119+00:00",
+      "result": {
+        "program_id": "p5-spectral-replication-e51-v1",
+        "question": "At a common total budget of 16.5 on the same reused measured archive and E50 cases, how does allocating twelve rather than six initial observations change paired EI relative to composition EI?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 51,
+        "total_cap": 51,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 51,
+            "charter_id": "p5-spectral-replication-e51-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-04T05:39:18.204233+00:00",
+            "proposal": "proposals/f7160692e9124173834eed7613bacad9/proposal.json",
+            "proposal_sha256": "95e02001d52167c0616eceda79197ddc1aac6d8cbcecb7c4abe73f8f9c94ee3c",
+            "approval": {
+              "charter_id": "p5-spectral-replication-e51-v1-block",
+              "charter_sha256": "4b8c59730c84301fbdab5327b952e249f832b6f197ee8c7ef51c4346a2592683",
+              "proposal_sha256": "95e02001d52167c0616eceda79197ddc1aac6d8cbcecb7c4abe73f8f9c94ee3c",
+              "account": "jonmu",
+              "at": "2026-12-04T05:39:17.996902+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "797ad25abd7a5585374e6b3dda9b91c09ef92c0fcee447d87a59f24792d5f092",
+              "result_sha256": "ccf66a86b55febb23b96599fe0ac274363f30f6b350dff4e971aed4c695202e4",
+              "mlflow_run_id": "54d198f9348c4fdb98e1d08befd93a2e"
+            },
+            "completed_at": "2026-12-04T05:46:23.570977+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\proposals\\f7160692e9124173834eed7613bacad9\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 52,
+      "program_id": "p5-spectral-replication-e52-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e52-v1.json",
+      "manifest_sha256": "9881b17b328e68a744fba85ffba99adfa9f0a5af7d8e994df659b65b6cefc2fc",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e52-v1\\proposals\\485d0149ccde41fc92c14dffe31bee61\\proposal.md",
+      "quota_preflight": {
+        "filesystem": "head:/home",
+        "units": "KiB as reported by quota without -s",
+        "used_kib": 52772644,
+        "soft_limit_kib": 52428800,
+        "hard_limit_kib": 53477376,
+        "free_mib": 688.21484375,
+        "minimum_free_mib": 384,
+        "reviewed_small_archive_profile": true,
+        "headroom_passes": true,
+        "raw": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 52772644* 52428800 53477376   3days  565564       0       0        \n",
+        "checked_at_utc": "2026-12-04T06:05:23.624667+00:00"
+      },
+      "status": "complete",
+      "at": "2026-12-04T06:05:23.625174+00:00",
+      "completed_at": "2026-12-04T06:11:00.251800+00:00",
+      "result": {
+        "program_id": "p5-spectral-replication-e52-v1",
+        "question": "On one reused 921-material FeCoNi coercivity archive, how does the frozen paired-EI policy compare with composition EI under original versus shuffled spectral pairing at the declared near-free sensitivity cost?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 52,
+        "total_cap": 52,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 52,
+            "charter_id": "p5-spectral-replication-e52-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-04T06:05:24.121886+00:00",
+            "proposal": "proposals/485d0149ccde41fc92c14dffe31bee61/proposal.json",
+            "proposal_sha256": "ed91468e3b1132dd73087f804d8fb0795144e062808684123be18c42a43219a2",
+            "approval": {
+              "charter_id": "p5-spectral-replication-e52-v1-block",
+              "charter_sha256": "7dbe4463008be4ccc33271c3515d209dc924f78ed82fc1d91b01cb61c3587010",
+              "proposal_sha256": "ed91468e3b1132dd73087f804d8fb0795144e062808684123be18c42a43219a2",
+              "account": "jonmu",
+              "at": "2026-12-04T06:05:23.896781+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "1f8433cee34c6e46f22de90a767cf46b8ac20cd10ddbca9c8ec8d3d06c77f015",
+              "result_sha256": "a9567a8cd3b35d0ea80e4cbdb4bcf50bd26ad881a745ea3c2bad520b0158877b",
+              "mlflow_run_id": "a7f8304ea01246d39323d0d3eabd8c3d"
+            },
+            "completed_at": "2026-12-04T06:10:38.839764+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e52-v1\\proposals\\485d0149ccde41fc92c14dffe31bee61\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e52-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e52-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 53,
+      "program_id": "p5-spectral-replication-e53-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e53-v1.json",
+      "manifest_sha256": "d13ffa020ded9d658fb9e8b3dbc9243267b559c588fde30acb4943e0c7aae698",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e53-v1\\proposals\\22fef045bcd4493eb77e4a4ddd7940aa\\proposal.md",
+      "quota_preflight": {
+        "filesystem": "head:/home",
+        "units": "KiB as reported by quota without -s",
+        "used_kib": 52784768,
+        "soft_limit_kib": 52428800,
+        "hard_limit_kib": 53477376,
+        "free_mib": 676.375,
+        "minimum_free_mib": 384,
+        "reviewed_small_archive_profile": true,
+        "headroom_passes": true,
+        "raw": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 52784768* 52428800 53477376   3days  566065       0       0        \n",
+        "checked_at_utc": "2026-12-04T06:33:35.536788+00:00"
+      },
+      "status": "complete",
+      "at": "2026-12-04T06:33:35.537789+00:00",
+      "completed_at": "2026-12-04T06:35:45.341485+00:00",
+      "result": {
+        "program_id": "p5-spectral-replication-e53-v1",
+        "question": "On the distinct reused 278-material FeGaPd pool, does unchanged paired EI improve best-observed raw archived SQUID response over composition EI, and does native pairing differ descriptively from one fixed shuffled pairing?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 53,
+        "total_cap": 53,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 53,
+            "charter_id": "p5-spectral-replication-e53-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-04T06:33:35.898470+00:00",
+            "proposal": "proposals/22fef045bcd4493eb77e4a4ddd7940aa/proposal.json",
+            "proposal_sha256": "5eded3c738925bf5b73580bbade7e84da4e355545f861ef188edebf8959c009c",
+            "approval": {
+              "charter_id": "p5-spectral-replication-e53-v1-block",
+              "charter_sha256": "046b02743676135d5d959920b8dc15086352cbb0373a0dcc91149448aa3b8993",
+              "proposal_sha256": "5eded3c738925bf5b73580bbade7e84da4e355545f861ef188edebf8959c009c",
+              "account": "jonmu",
+              "at": "2026-12-04T06:33:35.728314+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "c1a6545b08675983e3f7d2a8876200f1d21b3fffdde5334f7b1636fdf8dd527c",
+              "result_sha256": "9d31966dd4ed64cff2fd6a6eb36cbe86d7955185591eec403a16f9a8dce70817",
+              "mlflow_run_id": "70dd3004ef194a62b0f4bb300f6703de"
+            },
+            "completed_at": "2026-12-04T06:35:20.655402+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e53-v1\\proposals\\22fef045bcd4493eb77e4a4ddd7940aa\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e53-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e53-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 54,
+      "program_id": "p5-spectral-replication-e54-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e54-v1.json",
+      "manifest_sha256": "03b312bd9835f51a383050c45695fe71bf01974f240c815694b004a9739c604a",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e54-v1\\proposals\\137de64b5c354a6e91f35d485c6c3b9a\\proposal.md",
+      "quota_preflight": {
+        "filesystem": "head:/home",
+        "units": "KiB as reported by quota without -s",
+        "used_kib": 52816472,
+        "soft_limit_kib": 52428800,
+        "hard_limit_kib": 53477376,
+        "free_mib": 645.4140625,
+        "minimum_free_mib": 384,
+        "reviewed_small_archive_profile": true,
+        "headroom_passes": true,
+        "raw": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 52816472* 52428800 53477376   3days  566950       0       0        \n",
+        "checked_at_utc": "2026-12-04T07:12:37.668494+00:00"
+      },
+      "status": "complete",
+      "at": "2026-12-04T07:12:37.669494+00:00",
+      "completed_at": "2026-12-04T07:13:57.937388+00:00",
+      "result": {
+        "program_id": "p5-spectral-replication-e54-v1",
+        "question": "At the exact six-observation FeCoNi coercivity starting states from E52, does granting actual candidate-parent scores improve the frozen mixed-model EI forecasts and one-step choices relative to forecasting those scores?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 54,
+        "total_cap": 54,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 54,
+            "charter_id": "p5-spectral-replication-e54-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-04T07:12:37.932605+00:00",
+            "proposal": "proposals/137de64b5c354a6e91f35d485c6c3b9a/proposal.json",
+            "proposal_sha256": "a39fa0d4c5b332e003718a7dc17a7b91abffc80dc3ebbb43c7324088ac05f75d",
+            "approval": {
+              "charter_id": "p5-spectral-replication-e54-v1-block",
+              "charter_sha256": "54c780dfd5ed45659896f1853d8f090ee611dc7038037fe1c0f4eb473c750600",
+              "proposal_sha256": "a39fa0d4c5b332e003718a7dc17a7b91abffc80dc3ebbb43c7324088ac05f75d",
+              "account": "jonmu",
+              "at": "2026-12-04T07:12:37.801838+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "5137d0fdd8641da3920c8db7c910b795a7bccd0a6c10aee81bcafd25f674d1ad",
+              "result_sha256": "981dbc7100412af4b6abe44ec2a516cd2ae8ef8c53e992162eeea023667511d1",
+              "mlflow_run_id": "18b0bbf94891402ab576b88b17e4f058"
+            },
+            "completed_at": "2026-12-04T07:13:30.042035+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e54-v1\\proposals\\137de64b5c354a6e91f35d485c6c3b9a\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e54-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e54-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 55,
+      "program_id": "p5-spectral-replication-e55-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e55-v1.json",
+      "manifest_sha256": "88369107cd54003586a427aaa6a799b20079a606c875ee55b332e67d855959c3",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e55-v1\\proposals\\7fc8152152ee4132b68b0ef859357b46\\proposal.md",
+      "quota_preflight": {
+        "filesystem": "head:/home",
+        "units": "KiB as reported by quota without -s",
+        "used_kib": 52843644,
+        "soft_limit_kib": 52428800,
+        "hard_limit_kib": 53477376,
+        "free_mib": 618.87890625,
+        "minimum_free_mib": 384,
+        "reviewed_small_archive_profile": true,
+        "headroom_passes": true,
+        "raw": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 52843644* 52428800 53477376   3days  567198       0       0        \n",
+        "checked_at_utc": "2026-12-04T07:30:57.100341+00:00"
+      },
+      "status": "complete",
+      "at": "2026-12-04T07:30:57.100341+00:00",
+      "completed_at": "2026-12-04T07:36:18.349299+00:00",
+      "result": {
+        "program_id": "p5-spectral-replication-e55-v1",
+        "question": "On the exact E52 native FeCoNi coercivity cases, how does EI compare with posterior-mean greedy selection for composition-only and paired models over ten charged property observations?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 55,
+        "total_cap": 55,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 55,
+            "charter_id": "p5-spectral-replication-e55-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-04T07:30:57.394803+00:00",
+            "proposal": "proposals/7fc8152152ee4132b68b0ef859357b46/proposal.json",
+            "proposal_sha256": "469887535feac3079461fd1d30539d20ac2fadee3fa02281328fe4c78f004169",
+            "approval": {
+              "charter_id": "p5-spectral-replication-e55-v1-block",
+              "charter_sha256": "07a854e5a4751afe7d0587e2e480e30bd37da1a729227c3dfb43c40d38efd302",
+              "proposal_sha256": "469887535feac3079461fd1d30539d20ac2fadee3fa02281328fe4c78f004169",
+              "account": "jonmu",
+              "at": "2026-12-04T07:30:57.244973+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "07e5ae11f97ccde8f620479aad3f1fc5bf33688e50118be1bae6193543172fd2",
+              "result_sha256": "a8e813bce7b4e5a3c0c005efdf6d493852804d75649d44a06295a441e3361a57",
+              "mlflow_run_id": "6953176a41d04bd2b0de4ecff21657e3"
+            },
+            "completed_at": "2026-12-04T07:35:48.888414+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e55-v1\\proposals\\7fc8152152ee4132b68b0ef859357b46\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e55-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e55-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    }
+  ],
+  "planning_infrastructure_history": [
+    {
+      "at": "2026-12-04T02:50:01.096396+00:00",
+      "failed_attempt": {
+        "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e46-v1.json",
+        "status": {
+          "program_id": "p5-spectral-replication-e46-v1",
+          "question": "Does nonlinear paired EI reproducibly improve confirmed native outcomes over composition EI at equal total budget, and can null-spectrum harm be bounded while testing KG's meaningful incremental value separately?",
+          "status": "review_required",
+          "approval_scope": "experiment",
+          "budget": 1,
+          "review_every": 1,
+          "used": 0,
+          "remaining": 1,
+          "total_started": 45,
+          "total_cap": 46,
+          "reviewed_through": 0,
+          "reason": "The proposal needs researcher input or a newly staged experiment.",
+          "runs": [],
+          "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e46-v1\\proposals\\bc43cb39e48640f09f34be4243cf2102\\proposal.json",
+          "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e46-v1\\reviews\\0000-0000.json",
+          "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e46-v1\\reviews\\0000-0000.md",
+          "next_experiment": null
+        }
+      },
+      "proposal_error": "Codex role results_analyst timed out.",
+      "scientific_starts_consumed": 0,
+      "completed_designer_reviewer_passes": 0,
+      "repair": "Preserve failed v1; stage identical scientific design as v2 with redundant historical context removed. Standing researcher grant unchanged."
+    }
+  ],
+  "manual_infrastructure_continuations": [
+    {
+      "at": "2026-12-04T04:46:14.243907+00:00",
+      "failed_experiment": 48,
+      "clearance": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e48-quota-clearance.json",
+      "sha256": "c4797e6b31006fdddbf8a40abe8c2dd417e1e2c6f8377ea350b52c42d7f45d0c",
+      "starts_before": 3,
+      "starts_after": 3,
+      "remaining": 7,
+      "automatic_retry": false
+    }
+  ]
+}

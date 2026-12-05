@@ -1,0 +1,50 @@
+{
+  "schema_version": "p5_known_gaussian_structure_conditions_v1",
+  "inputs_sha256": {},
+  "implementation_sha256": {
+    "generator.py": "3fcd052a5ef3e0c2bf47f3d5a45dff37c3d74ea892f624306fea42dbac33b1a9",
+    "joint_gp.py": "382e48af189bd75ac2b997e5076deb69970685166801e36662c5bd9077945ac2",
+    "controller.py": "9f4d8aa216d365d3176ff1e3e9ec10be7651cb958c929b24d588adf78f3d748c",
+    "worker.py": "be8e19a64aaf5b24e4ff5b6314ded2613b60fa1d531b8707e9bb5948f49fb8ec"
+  },
+  "pool_size": 351,
+  "starts": 2,
+  "library_count": 32,
+  "expected_episodes": 768,
+  "settings": {
+    "geometry_denominator": 25,
+    "kernel": {
+      "kernel": "matern52",
+      "z_length": 0.12,
+      "u_proportional_length": 0.12,
+      "u_distinct_length": 0.45,
+      "component_variance": 1.0,
+      "latent_diagonal_residual": 1e-10,
+      "observation_noise_variance": 0.0
+    },
+    "regimes": [
+      "proportional",
+      "distinct_scales"
+    ],
+    "rhos": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "experiment_budget": 20,
+    "initial_experiments": 6,
+    "scientific_master_seed": 2026120506,
+    "scientific_library_seed_base": 202612050100,
+    "start_seed": 2026120502,
+    "bootstrap_seed": 2026120507,
+    "bootstrap_replicates": 20000,
+    "primary_interval_quantiles": [
+      0.0125,
+      0.9875
+    ],
+    "rng_bit_generator": "PCG64",
+    "bootstrap_resample_dtype": "int64",
+    "quantile_method": "linear",
+    "forecast_storage": "content_addressed_float64_exact_prequery_row_hashes"
+  }
+}

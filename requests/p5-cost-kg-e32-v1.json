@@ -1,0 +1,31 @@
+{
+  "number": 32,
+  "slug": "synthetic-d-readiness",
+  "title": "Nonlinear Synthetic D with observed-only PCA and total-cost EI control",
+  "question": "Can a conditional fitted joint-Gaussian cost-aware KG policy improve nonlinear Synthetic D property optimization after all initial and follow-up XRD costs are charged?",
+  "why": "Known-Gaussian cheap-XRD gains reproduced in Experiment28, but the six-pair plug-in fit in29 lost its clear advantage and harmed null truth. Finite-model tests30/31 did not establish an advantage over MAP or EI; in31 cheap informative mixture-minus-EI was-0.0675 with interval[-0.2025,0.0702], while composition-only EI won at XRD price1 by avoiding initial spectral costs. The remaining practical gap is the original nonlinear materials generator and an actually learned spectral representation. The initial-PCA/materials adapter passed observed-only, terminal-cost and fixed-mock-generator integration tests plus read-only provenance review; no real Synthetic D KG library has run yet.",
+  "design": "Use16 fresh Synthetic D libraries and a geometry-only25-candidate subset of the preserved177-row composition grid, with original nonlinear property and281-channel spectra. Native/null share property and phase seeds; null uses independent IID spectral fractions. For each3-start fixed maximin initial set, fit PCA only on6 scheduled initial scans, normalize/freeze it, and fit the joint Gaussian model from revealed property/PCA-score pairs. Four main policies share those paid initial pairs and fitted posterior; a fifth composition-only EI baseline buys only properties and can spend saved initial XRD cost at the SAME total allowance. XRD prices0.25/1,6 units after paired initialization including final property reserve. This is a surrogate-misspecification/readiness test, not fully integrated PIMA or a known-model efficacy claim. Report initial predictive90% coverage/NLPD/RMSE, mode spending, null harm, encoder fallback and ranking uncertainty. Primary16-contrast family, separate exploratory family16. A favorable conditional result must later reproduce before adoption; a negative result cannot refute correctly modeled cost-aware KG.",
+  "library_count": 16,
+  "parameters": {
+    "truth_mode": "synthetic_d",
+    "pool_size": 25,
+    "conditions": {
+      "native": {
+        "case": "native"
+      },
+      "null": {
+        "case": "null"
+      }
+    },
+    "initial_pairs": 6,
+    "fit_mode": "initial_plugin",
+    "include_composition_ei": true,
+    "include_map_kg": false,
+    "xrd_prices": [
+      0.25,
+      1.0
+    ],
+    "post_initial_budget": 6.0,
+    "fantasies": 2048
+  }
+}

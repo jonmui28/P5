@@ -1,0 +1,37 @@
+{
+  "number": 29,
+  "slug": "learned-joint-model",
+  "title": "Observed-initial-pair joint fitting and property calibration",
+  "question": "Does cost-aware KG still improve charged confirmed property regret when the joint Gaussian relationship is estimated from revealed pairs?",
+  "why": "Experiment28 completed2304 trajectories on32 fresh libraries. Cheap informative known-model cost-aware KG achieved confirmed regret0.00218 versus0.04316 EI and0.04979 property-only KG; simultaneous primary intervals favored KG against both. No extra XRD was bought at prices1/4 or under the null, and cost-aware ranking agreement was99.27% in the cheap informative cell. The key untested step is fitting the relationship and checking its calibration. Scalar/nuisance-paired raw-score ties also exposed roundoff-level ordering in the cost-blind null arm; a declared1e-12 score tie rule now favors cheaper assays, without using MC error as a tie threshold.",
+  "design": "Use32 fresh libraries from the same25-point informative/null generators, but withhold true loadings and variances from every policy. Pay for6 geometry-only initial paired points, then fit means/scales, ridge loadings and residual private variance only from those observations; freeze during acquisition. Give all4 policies the SAME fitted posterior,6 cost units after initialization, and matched terminal rule. Report held-out initial property90% coverage, NLPD and RMSE after histories are committed. Kernel lengths remain declared fixed assumptions. This plug-in diagnostic omits fitted-parameter uncertainty and does not claim fully Bayesian KG or PIMA. Gaussian-truth success cannot establish nonlinear-material utility; poor calibration is a model-learning limitation rather than a general refutation of KG.",
+  "library_count": 32,
+  "parameters": {
+    "grid_side": 5,
+    "conditions": {
+      "informative": {
+        "loadings": [
+          0.8,
+          0.4
+        ],
+        "private_variance": 0.5
+      },
+      "null": {
+        "loadings": [
+          0.0,
+          0.0
+        ],
+        "private_variance": 0.5
+      }
+    },
+    "initial_pairs": 6,
+    "fit_mode": "initial_plugin",
+    "xrd_prices": [
+      0.25,
+      1.0,
+      4.0
+    ],
+    "post_initial_budget": 6.0,
+    "fantasies": 2048
+  }
+}

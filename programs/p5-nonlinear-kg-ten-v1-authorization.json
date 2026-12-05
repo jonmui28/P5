@@ -1,0 +1,536 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-nonlinear-kg-ten-v1",
+  "authorized_at": "2026-12-03T21:56:43.943053+00:00",
+  "authorization": "Researcher explicitly authorized in this Codex chat on 2026-12-03: \"with a budget of 10 experiments, have the factory do this\" for nonlinear information diagnostics, uncertainty-aware auxiliary modeling and gated matched-cost KG. This covers Experiments 36 through 45, at most ten starts, sequential designer/reviewer (maximum three passes), Locust execution, analysis, then next design. No further per-experiment confirmation is required. Stop at budget exhaustion, three unsuccessful review passes, or an execution failure/blocker. Physical measurements and publication are not authorized.",
+  "max_starts": 10,
+  "previous_experiments": 35,
+  "target": {
+    "minutes": 45,
+    "memory_mb": 2048,
+    "cpus": 1
+  },
+  "status": "complete",
+  "experiments": [
+    {
+      "number": 36,
+      "program_id": "p5-nonlinear-kg-e36-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-nonlinear-kg-e36-v1.json",
+      "manifest_sha256": "49129efdf06cec61555719d6ce2055127d9dd388909a5ddb464acc03c753c4c6",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e36-v1\\proposals\\471699fd5907417eabb99df5c710990c\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T21:58:29.699600+00:00",
+      "completed_at": "2026-12-03T21:59:35.398522+00:00",
+      "result": {
+        "program_id": "p5-nonlinear-kg-e36-v1",
+        "question": "Can native XRD improve held-out material recommendations under a flexible nonlinear model, and how much is lost when missing spectra are predicted from composition?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 36,
+        "total_cap": 36,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 36,
+            "charter_id": "p5-nonlinear-kg-e36-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-03T21:58:29.994888+00:00",
+            "proposal": "proposals/471699fd5907417eabb99df5c710990c/proposal.json",
+            "proposal_sha256": "ab257b7666d9ae92dc45a8dbfa0946a6ac7079826b180179349674a3009fc478",
+            "approval": {
+              "charter_id": "p5-nonlinear-kg-e36-v1-block",
+              "charter_sha256": "9415dbdfdeaf4cad066666db011b58a14d9652abdd6273dab65a2a2e4aaef9ec",
+              "proposal_sha256": "ab257b7666d9ae92dc45a8dbfa0946a6ac7079826b180179349674a3009fc478",
+              "account": "jonmu",
+              "at": "2026-12-03T21:58:29.844025+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "2b4270981ee6d0a16ded53349a0381bf33e88d22fc3c38eee01cb12338e0f50d",
+              "result_sha256": "cce9ea0e1a55e78c1a00f1a186d48333b566ccaef6f819cce485c1f54390e8d3",
+              "mlflow_run_id": "bbb2e0916a0b4e37ada4e4c19c9c0bc6"
+            },
+            "completed_at": "2026-12-03T21:59:05.387484+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e36-v1\\proposals\\471699fd5907417eabb99df5c710990c\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e36-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e36-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 37,
+      "program_id": "p5-nonlinear-kg-e37-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-nonlinear-kg-e37-v1.json",
+      "manifest_sha256": "74e85582664acf6922b2f1fdf9363e6b47982840eb2a7d0053425515a6b1d09d",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e37-v1\\proposals\\df87926790b6458a9d47812dd3e2a79b\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T22:10:43.936086+00:00",
+      "completed_at": "2026-12-03T22:12:47.621518+00:00",
+      "result": {
+        "program_id": "p5-nonlinear-kg-e37-v1",
+        "question": "Does a finite nonlinear joint approximation translate E36's spectral information into better recommendations after actual XRD observations while correctly integrating property-only observations?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 37,
+        "total_cap": 37,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 37,
+            "charter_id": "p5-nonlinear-kg-e37-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-03T22:10:44.239116+00:00",
+            "proposal": "proposals/df87926790b6458a9d47812dd3e2a79b/proposal.json",
+            "proposal_sha256": "a63e67ea2a8414e061950662c4f693bedb3a774993bf91558b398b93ace3d759",
+            "approval": {
+              "charter_id": "p5-nonlinear-kg-e37-v1-block",
+              "charter_sha256": "9df08437269b5e89fd61a29e31617f91a948211d804ed57cab2ecdf1e816332b",
+              "proposal_sha256": "a63e67ea2a8414e061950662c4f693bedb3a774993bf91558b398b93ace3d759",
+              "account": "jonmu",
+              "at": "2026-12-03T22:10:44.093121+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "e52c8811c4fd737c3ec79f9d1b221a326fd15ce9e55cae9fc2ac16cc314afa3c",
+              "result_sha256": "f01bb3f377548848a837b8f74e54d429f3e8aab5b69e03db94c305bfbb488bff",
+              "mlflow_run_id": "8193d06cab674ba5a6289cfa36e78125"
+            },
+            "completed_at": "2026-12-03T22:12:16.511810+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e37-v1\\proposals\\df87926790b6458a9d47812dd3e2a79b\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e37-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e37-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 38,
+      "program_id": "p5-nonlinear-kg-e38-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-nonlinear-kg-e38-v1.json",
+      "manifest_sha256": "6aa60343054457c4fb8044628947002650ad3fba45b0f497057872add5933480",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e38-v1\\proposals\\6e6aa34f2de64329a3b707b6c7213b5a\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T22:23:36.525559+00:00",
+      "completed_at": "2026-12-03T22:27:53.338279+00:00",
+      "result": {
+        "program_id": "p5-nonlinear-kg-e38-v1",
+        "question": "Does the nonlinear model miss useful single-scan opportunities because of KG estimation, or do spectra mainly help select a subsequent property assay rather than change the current recommendation?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 38,
+        "total_cap": 38,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 38,
+            "charter_id": "p5-nonlinear-kg-e38-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-03T22:23:36.826477+00:00",
+            "proposal": "proposals/6e6aa34f2de64329a3b707b6c7213b5a/proposal.json",
+            "proposal_sha256": "d822576aba26150972d13f70e82c00c7a0434ea88823d9432a2e39175f993034",
+            "approval": {
+              "charter_id": "p5-nonlinear-kg-e38-v1-block",
+              "charter_sha256": "6bfed37adeca35a27afdcfee82fc3bac6a48918307733f756c118ea8590e0f14",
+              "proposal_sha256": "d822576aba26150972d13f70e82c00c7a0434ea88823d9432a2e39175f993034",
+              "account": "jonmu",
+              "at": "2026-12-03T22:23:36.681546+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "c2bc7c4919e7b0905959db0f42dc371367991ccc96d1ee816e6b69bd2699cdf8",
+              "result_sha256": "55f230b78199a0237071b3a664b1d1d2a1c06c9eeea336b5a1e03b563bcaa7ff",
+              "mlflow_run_id": "22549c3f816044488a7ebe6c357a86ed"
+            },
+            "completed_at": "2026-12-03T22:27:19.494712+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e38-v1\\proposals\\6e6aa34f2de64329a3b707b6c7213b5a\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e38-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e38-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 39,
+      "program_id": "p5-nonlinear-kg-e39-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-nonlinear-kg-e39-v1.json",
+      "manifest_sha256": "dd7cdf906615f3151301644888f390245cf749274b8747118e414b8e61446d48",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e39-v1\\proposals\\6a19c8fb36e242498e4e913ab2082913\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T22:37:27.404402+00:00",
+      "completed_at": "2026-12-03T22:41:22.052074+00:00",
+      "result": {
+        "program_id": "p5-nonlinear-kg-e39-v1",
+        "question": "Can a two-step scan-then-property selector prospectively improve the next confirmed property outcome, and can initial-only relationship weighting suppress null-spectrum harm?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 39,
+        "total_cap": 39,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 39,
+            "charter_id": "p5-nonlinear-kg-e39-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-03T22:37:27.735344+00:00",
+            "proposal": "proposals/6a19c8fb36e242498e4e913ab2082913/proposal.json",
+            "proposal_sha256": "168ad2b868dd12677c766961c277413741d3fa2141e2fcf6a961a75477ab6a1a",
+            "approval": {
+              "charter_id": "p5-nonlinear-kg-e39-v1-block",
+              "charter_sha256": "2f8e5c9d80cacc5782b98fda114d6be080507358d53eb909912965383d8a70b4",
+              "proposal_sha256": "168ad2b868dd12677c766961c277413741d3fa2141e2fcf6a961a75477ab6a1a",
+              "account": "jonmu",
+              "at": "2026-12-03T22:37:27.581176+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "76508a029afb19e4d2ef768ce59c25fad4f33da92594678acb133ae240351138",
+              "result_sha256": "3277a85527db909a6189b412684bea6887ba54c69b9bd4eb8bb65abdd6c55c1f",
+              "mlflow_run_id": "2bdd32c9975f4072a8d6b5512e2c042b"
+            },
+            "completed_at": "2026-12-03T22:40:53.479190+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e39-v1\\proposals\\6a19c8fb36e242498e4e913ab2082913\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e39-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e39-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 40,
+      "program_id": "p5-nonlinear-kg-e40-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-nonlinear-kg-e40-v1.json",
+      "manifest_sha256": "2db98069a9c7029e01cb169055e908c474d159d090625b68c2f83df1911d4daa",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e40-v1\\proposals\\cddab607003f4de4882e62a06ccf7dfe\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T22:47:28.626364+00:00",
+      "completed_at": "2026-12-03T23:00:22.468887+00:00",
+      "result": {
+        "program_id": "p5-nonlinear-kg-e40-v1",
+        "question": "Do fixed or initial-evidence-weighted continuation-ratio selectors reliably improve the next confirmed property outcome on fresh native libraries without material null-spectrum harm?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 40,
+        "total_cap": 40,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 40,
+            "charter_id": "p5-nonlinear-kg-e40-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-03T22:47:28.997547+00:00",
+            "proposal": "proposals/cddab607003f4de4882e62a06ccf7dfe/proposal.json",
+            "proposal_sha256": "32d4a535a124af38b5ba4646cf8d545f632cf3a2ae8fb59f43ac22543464e446",
+            "approval": {
+              "charter_id": "p5-nonlinear-kg-e40-v1-block",
+              "charter_sha256": "3a5856b6944f989cd85b6ce98b742ca47c2775a2651fb24b0908301c0dd32626",
+              "proposal_sha256": "32d4a535a124af38b5ba4646cf8d545f632cf3a2ae8fb59f43ac22543464e446",
+              "account": "jonmu",
+              "at": "2026-12-03T22:47:28.838294+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "0344281e14cf34ab0568c93dc258a9b88f1b58db309569e0c62ec44db9f56d64",
+              "result_sha256": "18dad760f9536001049ed5d503f787847760d97635180de5e6b4064274fde027",
+              "mlflow_run_id": "4ec815d4de604ee7836557cae48e4283"
+            },
+            "completed_at": "2026-12-03T22:59:48.923271+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e40-v1\\proposals\\cddab607003f4de4882e62a06ccf7dfe\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e40-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e40-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 41,
+      "program_id": "p5-nonlinear-kg-e41-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-nonlinear-kg-e41-v1.json",
+      "manifest_sha256": "3ba15882509931263a4305778c7378f0524f1467d02ce87727b49cfe26761db8",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e41-v1\\proposals\\940f66f934d242ad997b9d91c7700b6f\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T23:11:52.270440+00:00",
+      "completed_at": "2026-12-03T23:21:32.930061+00:00",
+      "result": {
+        "program_id": "p5-nonlinear-kg-e41-v1",
+        "question": "Does stable, higher-precision integration or a larger latent-function mixture recover prospective native scan value that the E40 approximation missed?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 41,
+        "total_cap": 41,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 41,
+            "charter_id": "p5-nonlinear-kg-e41-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-03T23:11:52.567244+00:00",
+            "proposal": "proposals/940f66f934d242ad997b9d91c7700b6f/proposal.json",
+            "proposal_sha256": "f164c5e7c5272bfb7aad957518aeefc679342518487be16a5b134a1c1e7b6ba5",
+            "approval": {
+              "charter_id": "p5-nonlinear-kg-e41-v1-block",
+              "charter_sha256": "e7bcb017a6ace0d846608a7c87ab8b9a03d082def5fa1312b071b6df87dadcc1",
+              "proposal_sha256": "f164c5e7c5272bfb7aad957518aeefc679342518487be16a5b134a1c1e7b6ba5",
+              "account": "jonmu",
+              "at": "2026-12-03T23:11:52.429259+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "2a38a769090e1f4cb8e0497fe4eef8392a40d001cd4e3137a62f53d50e9f7901",
+              "result_sha256": "c42e118e37858427ecbf57f3f547af43d7fba0989dd141569ce2674e6ea71e8e",
+              "mlflow_run_id": "0a23859712b84fcbb521c071ae1eb406"
+            },
+            "completed_at": "2026-12-03T23:21:04.146881+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e41-v1\\proposals\\940f66f934d242ad997b9d91c7700b6f\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e41-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e41-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 42,
+      "program_id": "p5-nonlinear-kg-e42-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-nonlinear-kg-e42-v1.json",
+      "manifest_sha256": "8daa4e5520b8efc537f07739596d124209439b570106d2cb6a2046818bea9bc9",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e42-v1\\proposals\\308f70ce2fa74ab39a51a7a15e279439\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T23:33:01.636321+00:00",
+      "completed_at": "2026-12-03T23:35:09.809968+00:00",
+      "result": {
+        "program_id": "p5-nonlinear-kg-e42-v1",
+        "question": "Does the frozen local-mixture approximation distort spectral information relative to direct nonlinear conditional-GP integration under the same paid initial data and common scans?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 42,
+        "total_cap": 42,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 42,
+            "charter_id": "p5-nonlinear-kg-e42-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-03T23:33:01.935451+00:00",
+            "proposal": "proposals/308f70ce2fa74ab39a51a7a15e279439/proposal.json",
+            "proposal_sha256": "310780e2e981c1fd4d550ea68b34e2b60ba15b5a66892b2a25621712aa8b98df",
+            "approval": {
+              "charter_id": "p5-nonlinear-kg-e42-v1-block",
+              "charter_sha256": "bdcde83582463e3f57869444c0f233993782a7ab5511b78ef99ba5aeeb66ffb5",
+              "proposal_sha256": "310780e2e981c1fd4d550ea68b34e2b60ba15b5a66892b2a25621712aa8b98df",
+              "account": "jonmu",
+              "at": "2026-12-03T23:33:01.800703+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "7129735d1a3e20ccc027c34d58bde03cffd7f0659c35b473c8b88b450500b634",
+              "result_sha256": "435018c875b96a81df6002c14cf223fd1f8e82f8a20b57ad46ba9453995534e8",
+              "mlflow_run_id": "25202db9a71244058b3c12c4106b392d"
+            },
+            "completed_at": "2026-12-03T23:34:46.237496+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e42-v1\\proposals\\308f70ce2fa74ab39a51a7a15e279439\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e42-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e42-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 43,
+      "program_id": "p5-nonlinear-kg-e43-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-nonlinear-kg-e43-v1.json",
+      "manifest_sha256": "36bc45c347090720e35d247d78b67027989e1f97bd7eb7814b4665fcad29b6b5",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e43-v1\\proposals\\734dfbcce9b64535b2694d9fe153a57c\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T23:58:57.265502+00:00",
+      "completed_at": "2026-12-04T00:01:28.980996+00:00",
+      "result": {
+        "program_id": "p5-nonlinear-kg-e43-v1",
+        "question": "Can analytic conditional-network KG choose useful information at matched total cost when every network property assay has an observed spectral parent?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 43,
+        "total_cap": 43,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 43,
+            "charter_id": "p5-nonlinear-kg-e43-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-03T23:58:57.536422+00:00",
+            "proposal": "proposals/734dfbcce9b64535b2694d9fe153a57c/proposal.json",
+            "proposal_sha256": "6f2e0a737be65a7088c48bb164d9f92b16477bcd7741be959bd77b4dcd1c5bad",
+            "approval": {
+              "charter_id": "p5-nonlinear-kg-e43-v1-block",
+              "charter_sha256": "6195f82be22cd0e96472afff1c76e8dd8175b7ba7c3a38a71175070934f58ef6",
+              "proposal_sha256": "6f2e0a737be65a7088c48bb164d9f92b16477bcd7741be959bd77b4dcd1c5bad",
+              "account": "jonmu",
+              "at": "2026-12-03T23:58:57.406135+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "b943d8b8a743014532705776df93608272172e7d4c96a81c40213ecb970f8d10",
+              "result_sha256": "d378783bb133a8cdc8af6662b2da6736a512818112f0494350ed6bb9ac444cfe",
+              "mlflow_run_id": "9c2ac24895cc44dd9057651ca9f83edc"
+            },
+            "completed_at": "2026-12-04T00:00:58.500490+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e43-v1\\proposals\\734dfbcce9b64535b2694d9fe153a57c\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e43-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e43-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 44,
+      "program_id": "p5-nonlinear-kg-e44-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-nonlinear-kg-e44-v1.json",
+      "manifest_sha256": "1faa96d5669741f7d13e00d5e51f0acd37e7890592d78a4314c93e37506decdb",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e44-v1\\proposals\\a660142a47a440bb984ad4b5afeb2471\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-04T00:08:06.658321+00:00",
+      "completed_at": "2026-12-04T00:11:08.597498+00:00",
+      "result": {
+        "program_id": "p5-nonlinear-kg-e44-v1",
+        "question": "Does a six-pair initialization let conditional function-network KG repay its spectral costs against a property-only policy, despite having less training information?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 44,
+        "total_cap": 44,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 44,
+            "charter_id": "p5-nonlinear-kg-e44-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-04T00:08:06.943493+00:00",
+            "proposal": "proposals/a660142a47a440bb984ad4b5afeb2471/proposal.json",
+            "proposal_sha256": "3dca68b0f4c8ad8f04b7aa8a2eb9a31896302cad04544dce6b6fea5762980412",
+            "approval": {
+              "charter_id": "p5-nonlinear-kg-e44-v1-block",
+              "charter_sha256": "fc8ce07d7a141662a0be09e21a9c3449d16f7cddf86fb92b996fde17c21bd468",
+              "proposal_sha256": "3dca68b0f4c8ad8f04b7aa8a2eb9a31896302cad04544dce6b6fea5762980412",
+              "account": "jonmu",
+              "at": "2026-12-04T00:08:06.813403+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "5c0eb4f14fa496a726ddf5709ad592fdb64daa5bedfe193907affa4887d43f09",
+              "result_sha256": "0caad531e470f0e7cd40f855c6db501eda044aa9c74e4a9f4619443515d9251d",
+              "mlflow_run_id": "7a64be2c68b44470b49a1e6816a13523"
+            },
+            "completed_at": "2026-12-04T00:10:42.405783+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e44-v1\\proposals\\a660142a47a440bb984ad4b5afeb2471\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e44-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e44-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 45,
+      "program_id": "p5-nonlinear-kg-e45-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-nonlinear-kg-e45-v1.json",
+      "manifest_sha256": "dc4c4f0d0cdae2c38826c06ec15e17965f7efa7bc10c1d990b11fc6ebcfda11d",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e45-v1\\proposals\\d0ddde6d964f4bcab324a78150678d81\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-04T00:14:52.136366+00:00",
+      "completed_at": "2026-12-04T00:24:41.228688+00:00",
+      "result": {
+        "program_id": "p5-nonlinear-kg-e45-v1",
+        "question": "Does conditional function-network KG improve confirmed outcomes when XRD is cheap enough to preserve the property-assay count, on the same libraries and total budget as the price0.25 comparison?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 45,
+        "total_cap": 45,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 45,
+            "charter_id": "p5-nonlinear-kg-e45-v1-block",
+            "status": "complete",
+            "reserved_at": "2026-12-04T00:14:52.409779+00:00",
+            "proposal": "proposals/d0ddde6d964f4bcab324a78150678d81/proposal.json",
+            "proposal_sha256": "0b3ea716795939bd581c966d077aa6825615ee4a36c1635fedd0dfc547301dde",
+            "approval": {
+              "charter_id": "p5-nonlinear-kg-e45-v1-block",
+              "charter_sha256": "83931074dde39b0f7f1168fcc392e31fe3bf6ebb98cbb32312d893d281e9a4f5",
+              "proposal_sha256": "0b3ea716795939bd581c966d077aa6825615ee4a36c1635fedd0dfc547301dde",
+              "account": "jonmu",
+              "at": "2026-12-04T00:14:52.277320+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "4a3c7d42830e7d164cc89e838252f5c66884e14109a4fdba01f8629c3f88b74b",
+              "result_sha256": "32ba4475bad9283c08bb3a8727f2c74eb2f4cebda2b907e58c559dce9d14575f",
+              "mlflow_run_id": "5bc4e227081649bea944e6bbf9fbc221"
+            },
+            "completed_at": "2026-12-04T00:24:13.771235+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e45-v1\\proposals\\d0ddde6d964f4bcab324a78150678d81\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e45-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-nonlinear-kg-e45-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    }
+  ]
+}

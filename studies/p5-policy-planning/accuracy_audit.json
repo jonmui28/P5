@@ -1,0 +1,75 @@
+{
+  "status": "verified",
+  "screen_passed": false,
+  "scientific_start_permitted": false,
+  "completed_states": 1,
+  "unrun_states": [
+    {
+      "observed_count": 6,
+      "model": "near"
+    },
+    {
+      "observed_count": 12,
+      "model": "composition"
+    },
+    {
+      "observed_count": 12,
+      "model": "near"
+    },
+    {
+      "observed_count": 18,
+      "model": "composition"
+    },
+    {
+      "observed_count": 18,
+      "model": "near"
+    }
+  ],
+  "states": [
+    {
+      "observed_count": 6,
+      "model": "composition",
+      "loss_recomputed": {
+        "mean": 0.007199665428936424,
+        "standard_error": 0.0087136865194427,
+        "critical": 2.3959493694882776,
+        "upper": 0.028077217151113665,
+        "pairs": 2048
+      },
+      "status": "failed",
+      "phases": {
+        "production": {
+          "hypothetical_EI_choices_checked": 0,
+          "hypothetical_experiments_checked": 21504,
+          "maximum_reconstructed_EI_choice_gap": 0.0,
+          "independent_full_block_spot_choices": 78
+        },
+        "nomination": {
+          "hypothetical_EI_choices_checked": 0,
+          "hypothetical_experiments_checked": 4988928,
+          "maximum_reconstructed_EI_choice_gap": 0.0,
+          "independent_full_block_spot_choices": 78
+        },
+        "validation": {
+          "hypothetical_EI_choices_checked": 0,
+          "hypothetical_experiments_checked": 114688,
+          "maximum_reconstructed_EI_choice_gap": 0.0,
+          "independent_full_block_spot_choices": 52
+        }
+      }
+    }
+  ],
+  "all_candidate_paths_and_terminal_returns_verified": true,
+  "hypothetical_experiments_checked": 5125120,
+  "independent_full_block_EI_choices_checked": 208,
+  "full_block_every_phantom_step": false,
+  "bounded_spot_rule": "first/middle/last action, world0 andits antithetic mate, everytailstep",
+  "algorithmic_fantasy_replay": true,
+  "scientific_gp_redraws": 0,
+  "hyperparameter_fits": 0,
+  "plan_sha256": "8627a666f6fc9dcbb40d7cc5aa6a7b7c7b238dcf994c81d319a48d9f2a6f1e93",
+  "result_sha256": "573f61409f7c02d414e0c50e9e7e60f2d89ca5925f9b97ddea2d6d1f281bd391",
+  "verifier_sha256": "9216c69f3b059f0f24a6bc53441af3b4b86ed6c0ff99bbc9b11d3d1fec7ef926",
+  "formal_review_passes": 0,
+  "scope": "Saved preflight arithmetic/construction audit; numerical-screen pass alone is not scientific dispatch approval or optimizer efficacy"
+}

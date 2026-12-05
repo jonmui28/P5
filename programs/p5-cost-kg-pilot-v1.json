@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-cost-kg-pilot-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "question": "Does the conditional cost-aware joint KG implementation correctly value property/XRD/paired assays and preserve cost and endpoint accounting in a model-correct Gaussian pilot?",
+  "max_experiments": 1,
+  "previous_experiments": 25,
+  "approval_scope": "experiment",
+  "review_every": 1,
+  "planning_iterations": 3,
+  "prior_evidence": "programs/p5-cost-kg-pilot-v1-evidence.json",
+  "ssh_profile": "programs/locust-worker.json",
+  "candidates": [
+    {
+      "directory": "runs/_program_pool/p5-cost-kg-pilot-v1/p5-cost-kg-readiness-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md"
+    }
+  ]
+}

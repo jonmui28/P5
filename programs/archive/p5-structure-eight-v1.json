@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-structure-eight-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "question": "Which acquisition strategies reduce the number of XRD measurements needed to learn the Synthetic D surface?",
+  "max_experiments": 8,
+  "review_every": 8,
+  "planning_iterations": 3,
+  "prior_evidence": "programs/p5-structure-prior-evidence.json",
+  "candidates": [
+    {
+      "directory": "runs/_program_pool/p5-structure-eight-v1/p5-structure-01-policy-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md"
+    },
+    {
+      "directory": "runs/_program_pool/p5-structure-eight-v1/p5-structure-02-integration-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-structure-01-policy-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-structure-eight-v1/p5-structure-03-start-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-structure-01-policy-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-structure-eight-v1/p5-structure-04-sharpness-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-structure-01-policy-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-structure-eight-v1/p5-structure-05-noise-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-structure-01-policy-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-structure-eight-v1/p5-structure-06-kernel-updates-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-structure-01-policy-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-structure-eight-v1/p5-structure-07-gradient-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-structure-01-policy-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-structure-eight-v1/p5-structure-08-availability-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-structure-01-policy-v1"
+      ]
+    }
+  ],
+  "approval_scope": "program",
+  "previous_experiments": 2
+}

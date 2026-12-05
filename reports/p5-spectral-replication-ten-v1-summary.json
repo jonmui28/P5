@@ -1,0 +1,2130 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-04T07:43:07.173579+00:00",
+  "status": "complete",
+  "authorized_starts": 10,
+  "used_starts": 10,
+  "remaining_starts": 0,
+  "completed_experiments": 9,
+  "failed_starts": 1,
+  "completed_and_analyzed_experiments": 9,
+  "supported_completed_experiments": 9,
+  "supported_synthetic_completed_experiments": 3,
+  "supported_archived_descriptive_experiments": 6,
+  "dependent_archived_starting_case_evaluations": 288,
+  "completed_evaluations": 19360,
+  "fresh_library_registrations": 4224,
+  "planning_infrastructure_history": [
+    {
+      "at": "2026-12-04T02:50:01.096396+00:00",
+      "failed_attempt": {
+        "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e46-v1.json",
+        "status": {
+          "program_id": "p5-spectral-replication-e46-v1",
+          "question": "Does nonlinear paired EI reproducibly improve confirmed native outcomes over composition EI at equal total budget, and can null-spectrum harm be bounded while testing KG's meaningful incremental value separately?",
+          "status": "review_required",
+          "approval_scope": "experiment",
+          "budget": 1,
+          "review_every": 1,
+          "used": 0,
+          "remaining": 1,
+          "total_started": 45,
+          "total_cap": 46,
+          "reviewed_through": 0,
+          "reason": "The proposal needs researcher input or a newly staged experiment.",
+          "runs": [],
+          "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e46-v1\\proposals\\bc43cb39e48640f09f34be4243cf2102\\proposal.json",
+          "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e46-v1\\reviews\\0000-0000.json",
+          "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e46-v1\\reviews\\0000-0000.md",
+          "next_experiment": null
+        }
+      },
+      "proposal_error": "Codex role results_analyst timed out.",
+      "scientific_starts_consumed": 0,
+      "completed_designer_reviewer_passes": 0,
+      "repair": "Preserve failed v1; stage identical scientific design as v2 with redundant historical context removed. Standing researcher grant unchanged."
+    }
+  ],
+  "records": [
+    {
+      "number": 46,
+      "program_id": "p5-spectral-replication-e46-v2",
+      "status": "complete",
+      "response_path": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/runs/_program_pool/p5-spectral-replication-e46-v2/p5-spectral-replication-e46-v2-block/runs/_campaigns/p5-spectral-replication-e46-v2-block/steps/0001/response.json",
+      "response_sha256": "e914abde3136e52fb01b2c98627af5cbc4f9cebb5cbaabfb398ba487a0b2d620",
+      "library_origin": {
+        "kind": "fresh_program_seed_cohort"
+      },
+      "factory_review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e46-v2\\reviews\\0001-0000.json",
+      "factory_analysis_recorded": true,
+      "experiment_kind": "independent_spectral_policy_replication",
+      "slurm_job_id": "181355",
+      "completed_evaluations": 768,
+      "worker_elapsed_seconds": 367.08158730715513,
+      "independent_libraries": 128,
+      "physical_measurements": 0,
+      "archived_libraries": 0,
+      "dependent_starting_cases": 0,
+      "registered_settings": {
+        "pool_size": 49,
+        "initial_pairs": 6,
+        "starts": 1,
+        "xrd_price": 0.01,
+        "total_budget": 10.5,
+        "fantasies": 256,
+        "audit_fantasies": 1024,
+        "ei_order": 32,
+        "kg_library_count": 128
+      },
+      "reporting_status": "supported",
+      "kg_independent_libraries": 128,
+      "primary_family_size": 3,
+      "secondary_family_size": 2,
+      "primary_contrasts": {
+        "native/paired_ei-minus-composition_ei": {
+          "mean": -0.05112923516080297,
+          "simultaneous_interval": [
+            -0.09618782532796366,
+            -0.008359068009243431
+          ],
+          "independent_libraries": 128
+        },
+        "null/paired_ei-minus-composition_ei": {
+          "mean": 0.02249747460159083,
+          "simultaneous_interval": [
+            -0.010961743617403175,
+            0.05961004394359406
+          ],
+          "independent_libraries": 128
+        },
+        "native-minus-null/paired_ei-economic": {
+          "mean": -0.0736267097623938,
+          "simultaneous_interval": [
+            -0.12170052946149235,
+            -0.028752916574419182
+          ],
+          "independent_libraries": 128
+        }
+      },
+      "secondary_contrasts": {
+        "native/network_kg-minus-paired_ei": {
+          "mean": 0.001456729763401339,
+          "simultaneous_interval": [
+            -0.011945317535151519,
+            0.017772236588756877
+          ],
+          "independent_libraries": 128
+        },
+        "null/network_kg-minus-paired_ei": {
+          "mean": 0.003244510914430769,
+          "simultaneous_interval": [
+            0.0,
+            0.012031943633685496
+          ],
+          "independent_libraries": 128
+        }
+      },
+      "means_by_condition_and_arm": {
+        "native": {
+          "composition_ei": {
+            "confirmed_regret": 0.27773388461216897,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0,
+            "independent_libraries": 128,
+            "first_mode_counts": {
+              "property": 128,
+              "xrd": 0,
+              "paired": 0
+            }
+          },
+          "paired_ei": {
+            "confirmed_regret": 0.22660464945136605,
+            "spent": 10.099999999999998,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.060000000000001,
+            "independent_libraries": 128,
+            "first_mode_counts": {
+              "property": 0,
+              "xrd": 0,
+              "paired": 128
+            }
+          },
+          "network_kg": {
+            "confirmed_regret": 0.22806137921476738,
+            "spent": 10.099999999999998,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.060000000000001,
+            "independent_libraries": 128,
+            "first_mode_counts": {
+              "property": 0,
+              "xrd": 2,
+              "paired": 126
+            }
+          }
+        },
+        "null": {
+          "composition_ei": {
+            "confirmed_regret": 0.27773388461216897,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0,
+            "independent_libraries": 128,
+            "first_mode_counts": {
+              "property": 128,
+              "xrd": 0,
+              "paired": 0
+            }
+          },
+          "paired_ei": {
+            "confirmed_regret": 0.3002313592137599,
+            "spent": 10.099999999999998,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.060000000000001,
+            "independent_libraries": 128,
+            "first_mode_counts": {
+              "property": 0,
+              "xrd": 0,
+              "paired": 128
+            }
+          },
+          "network_kg": {
+            "confirmed_regret": 0.3034758701281906,
+            "spent": 10.100078124999998,
+            "unused": 0.39992187500000037,
+            "property_count": 10.0,
+            "xrd_count": 10.0078125,
+            "initial_cost": 6.060000000000001,
+            "independent_libraries": 128,
+            "first_mode_counts": {
+              "property": 0,
+              "xrd": 2,
+              "paired": 126
+            }
+          }
+        }
+      },
+      "readiness_thresholds": {
+        "native_improvement": 0.01,
+        "null_harm_upper": 0.02,
+        "kg_meaningful_increment": 0.01,
+        "min_action_agreement_each_condition": 0.8
+      },
+      "paired_ei_readiness_gate_passes": false,
+      "kg_meaningful_advantage_gate_passes": false,
+      "kg_practical_futility_at_registered_margin": false,
+      "independent_network_action_agreement": {
+        "native": 0.9453125,
+        "null": 0.9609375
+      }
+    },
+    {
+      "number": 47,
+      "program_id": "p5-spectral-replication-e47-v1",
+      "status": "complete",
+      "response_path": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/runs/_program_pool/p5-spectral-replication-e47-v1/p5-spectral-replication-e47-v1-block/runs/_campaigns/p5-spectral-replication-e47-v1-block/steps/0001/response.json",
+      "response_sha256": "e539d50efed2f62f5c5e3c59e699d84a888f9e150c3cf4891d8baa93a8996a98",
+      "library_origin": {
+        "kind": "fresh_program_seed_cohort"
+      },
+      "factory_review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e47-v1\\reviews\\0001-0000.json",
+      "factory_analysis_recorded": true,
+      "experiment_kind": "independent_spectral_policy_replication",
+      "slurm_job_id": "181366",
+      "completed_evaluations": 14080,
+      "worker_elapsed_seconds": 1740.9550891602412,
+      "independent_libraries": 3328,
+      "physical_measurements": 0,
+      "archived_libraries": 0,
+      "dependent_starting_cases": 0,
+      "registered_settings": {
+        "pool_size": 49,
+        "initial_pairs": 6,
+        "starts": 1,
+        "xrd_price": 0.01,
+        "total_budget": 10.5,
+        "fantasies": 256,
+        "audit_fantasies": 1024,
+        "ei_order": 32,
+        "kg_library_count": 384
+      },
+      "reporting_status": "supported",
+      "kg_independent_libraries": 384,
+      "primary_family_size": 3,
+      "secondary_family_size": 2,
+      "primary_contrasts": {
+        "native/paired_ei-minus-composition_ei": {
+          "mean": -0.06209393934238882,
+          "simultaneous_interval": [
+            -0.07055066404968365,
+            -0.05368302053006645
+          ],
+          "independent_libraries": 3328
+        },
+        "null/paired_ei-minus-composition_ei": {
+          "mean": 0.0033576746602669507,
+          "simultaneous_interval": [
+            -0.0017863466065386646,
+            0.008460145154546576
+          ],
+          "independent_libraries": 3328
+        },
+        "native-minus-null/paired_ei-economic": {
+          "mean": -0.06545161400265577,
+          "simultaneous_interval": [
+            -0.07403988073334986,
+            -0.05682070915838626
+          ],
+          "independent_libraries": 3328
+        }
+      },
+      "secondary_contrasts": {
+        "native/network_kg-minus-paired_ei": {
+          "mean": -0.0012183634353109905,
+          "simultaneous_interval": [
+            -0.005627793662343874,
+            0.002276788884071783
+          ],
+          "independent_libraries": 384
+        },
+        "null/network_kg-minus-paired_ei": {
+          "mean": -0.0010016829599323997,
+          "simultaneous_interval": [
+            -0.004252603956152845,
+            0.001892471629174805
+          ],
+          "independent_libraries": 384
+        }
+      },
+      "means_by_condition_and_arm": {
+        "native": {
+          "composition_ei": {
+            "confirmed_regret": 0.2604135115814581,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0,
+            "independent_libraries": 3328,
+            "first_mode_counts": {
+              "property": 3328,
+              "xrd": 0,
+              "paired": 0
+            }
+          },
+          "paired_ei": {
+            "confirmed_regret": 0.1983195722390693,
+            "spent": 10.099999999999998,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.060000000000001,
+            "independent_libraries": 3328,
+            "first_mode_counts": {
+              "property": 0,
+              "xrd": 0,
+              "paired": 3328
+            }
+          },
+          "network_kg": {
+            "confirmed_regret": 0.18023906882070717,
+            "spent": 10.099999999999998,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.060000000000001,
+            "independent_libraries": 384,
+            "first_mode_counts": {
+              "property": 0,
+              "xrd": 4,
+              "paired": 380
+            }
+          }
+        },
+        "null": {
+          "composition_ei": {
+            "confirmed_regret": 0.2604135115814581,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0,
+            "independent_libraries": 3328,
+            "first_mode_counts": {
+              "property": 3328,
+              "xrd": 0,
+              "paired": 0
+            }
+          },
+          "paired_ei": {
+            "confirmed_regret": 0.263771186241725,
+            "spent": 10.099999999999998,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.060000000000001,
+            "independent_libraries": 3328,
+            "first_mode_counts": {
+              "property": 0,
+              "xrd": 0,
+              "paired": 3328
+            }
+          },
+          "network_kg": {
+            "confirmed_regret": 0.26035702957861057,
+            "spent": 10.100130208333331,
+            "unused": 0.399869791666667,
+            "property_count": 10.0,
+            "xrd_count": 10.013020833333334,
+            "initial_cost": 6.060000000000001,
+            "independent_libraries": 384,
+            "first_mode_counts": {
+              "property": 0,
+              "xrd": 9,
+              "paired": 375
+            }
+          }
+        }
+      },
+      "readiness_thresholds": {
+        "native_improvement": 0.01,
+        "null_harm_upper": 0.02,
+        "kg_meaningful_increment": 0.01,
+        "min_action_agreement_each_condition": 0.8
+      },
+      "paired_ei_readiness_gate_passes": true,
+      "kg_meaningful_advantage_gate_passes": false,
+      "kg_practical_futility_at_registered_margin": true,
+      "independent_network_action_agreement": {
+        "native": 0.9375,
+        "null": 0.953125
+      }
+    },
+    {
+      "number": 48,
+      "program_id": "p5-spectral-replication-e48-v1",
+      "status": "failed",
+      "reporting_status": "failed",
+      "reason": "locust_disk_quota",
+      "slurm_job_id": "181417",
+      "failure_backup": {
+        "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\failure-preservation\\failed-worker.tar.gz",
+        "sha256": "f1778bbde76d724fe3bbdb7b6dd42e38aced2238b4bc76f9228ab82118d24662"
+      },
+      "manual_infrastructure_clearance": {
+        "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e48-quota-clearance.json",
+        "sha256": "c4797e6b31006fdddbf8a40abe8c2dd417e1e2c6f8377ea350b52c42d7f45d0c"
+      }
+    },
+    {
+      "number": 49,
+      "program_id": "p5-spectral-replication-e49-v1",
+      "status": "complete",
+      "response_path": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/runs/_program_pool/p5-spectral-replication-e49-v1/p5-spectral-replication-e49-v1-block/runs/_campaigns/p5-spectral-replication-e49-v1-block/steps/0001/response.json",
+      "response_sha256": "0b98504c5d7300fcec0924cd8ddf2bd392ec243d6f2954b0a03aa418a22c0876",
+      "library_origin": {
+        "partial_outcomes_pooled": false,
+        "kind": "manual_reviewed_restart_of_failed_cohort",
+        "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_program_pool\\p5-spectral-replication-e48-v1\\p5-spectral-replication-e48-v1-block\\manifest.json",
+        "independent_of_failed_partial_attempt": false,
+        "failed_experiment": 48,
+        "sha256": "5f30a67a687f771f7f0ce69e5d9cbfa156901322990af001b4fd02e38bcec344"
+      },
+      "factory_review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e49-v1\\reviews\\0001-0000.json",
+      "factory_analysis_recorded": true,
+      "experiment_kind": "independent_spectral_policy_replication",
+      "slurm_job_id": "181471",
+      "completed_evaluations": 3072,
+      "worker_elapsed_seconds": 547.8735323743895,
+      "independent_libraries": 768,
+      "physical_measurements": 0,
+      "archived_libraries": 0,
+      "dependent_starting_cases": 0,
+      "registered_settings": {
+        "pool_size": 177,
+        "initial_pairs": 6,
+        "starts": 1,
+        "xrd_price": 0.01,
+        "total_budget": 10.5,
+        "fantasies": 256,
+        "audit_fantasies": 1024,
+        "ei_order": 32,
+        "kg_library_count": 0
+      },
+      "reporting_status": "supported",
+      "kg_independent_libraries": 0,
+      "primary_family_size": 3,
+      "secondary_family_size": 0,
+      "primary_contrasts": {
+        "native/paired_ei-minus-composition_ei": {
+          "mean": -0.05839049565823634,
+          "simultaneous_interval": [
+            -0.07571007886700268,
+            -0.04133289131961511
+          ],
+          "independent_libraries": 768
+        },
+        "null/paired_ei-minus-composition_ei": {
+          "mean": 0.005434134247150645,
+          "simultaneous_interval": [
+            -0.005974622847671907,
+            0.016819563406099528
+          ],
+          "independent_libraries": 768
+        },
+        "native-minus-null/paired_ei-economic": {
+          "mean": -0.063824629905387,
+          "simultaneous_interval": [
+            -0.08125475756282202,
+            -0.04661949953545841
+          ],
+          "independent_libraries": 768
+        }
+      },
+      "secondary_contrasts": {},
+      "means_by_condition_and_arm": {
+        "native": {
+          "composition_ei": {
+            "confirmed_regret": 0.4383973393619193,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0,
+            "independent_libraries": 768,
+            "first_mode_counts": {
+              "property": 768,
+              "xrd": 0,
+              "paired": 0
+            }
+          },
+          "paired_ei": {
+            "confirmed_regret": 0.380006843703683,
+            "spent": 10.099999999999998,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.060000000000001,
+            "independent_libraries": 768,
+            "first_mode_counts": {
+              "property": 0,
+              "xrd": 0,
+              "paired": 768
+            }
+          }
+        },
+        "null": {
+          "composition_ei": {
+            "confirmed_regret": 0.4383973393619193,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0,
+            "independent_libraries": 768,
+            "first_mode_counts": {
+              "property": 768,
+              "xrd": 0,
+              "paired": 0
+            }
+          },
+          "paired_ei": {
+            "confirmed_regret": 0.44383147360907005,
+            "spent": 10.099999999999998,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.060000000000001,
+            "independent_libraries": 768,
+            "first_mode_counts": {
+              "property": 0,
+              "xrd": 0,
+              "paired": 768
+            }
+          }
+        }
+      },
+      "readiness_thresholds": {
+        "native_improvement": 0.01,
+        "null_harm_upper": 0.02,
+        "kg_meaningful_increment": 0.01,
+        "min_action_agreement_each_condition": 0.8
+      },
+      "paired_ei_readiness_gate_passes": true,
+      "kg_meaningful_advantage_gate_passes": false,
+      "kg_practical_futility_at_registered_margin": false,
+      "independent_network_action_agreement": {}
+    },
+    {
+      "number": 50,
+      "program_id": "p5-spectral-replication-e50-v1",
+      "status": "complete",
+      "response_path": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/runs/_program_pool/p5-spectral-replication-e50-v1/p5-spectral-replication-e50-v1-block/runs/_campaigns/p5-spectral-replication-e50-v1-block/steps/0001/response.json",
+      "response_sha256": "000e6a315cd5beff22ead5f53b6fb285511a4091d839be6fe491c4a56d36e687",
+      "library_origin": {
+        "kind": "reused_single_archived_measured_library",
+        "independent_replications": false
+      },
+      "factory_review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e50-v1\\reviews\\0001-0000.json",
+      "factory_analysis_recorded": true,
+      "experiment_kind": "archived_bandgap_descriptive_replay",
+      "slurm_job_id": "181491",
+      "completed_evaluations": 256,
+      "worker_elapsed_seconds": 91.38232447300106,
+      "independent_libraries": 0,
+      "physical_measurements": 0,
+      "archived_libraries": 1,
+      "dependent_starting_cases": 64,
+      "registered_settings": {
+        "starts": 64,
+        "initial_pairs": 6,
+        "xrd_price": 0.01,
+        "total_budget": 10.5,
+        "ei_order": 32
+      },
+      "reporting_status": "descriptive_archived",
+      "target_units": "eV",
+      "native_property_suffix": "ev",
+      "target_name": "Archived direct-allowed band gap",
+      "dataset_key": null,
+      "physical_pool": null,
+      "selected_property_array_key": null,
+      "raw_target_selection_semantics": null,
+      "archive_ceiling": null,
+      "source_archive_sha256": "ee15f4ae8ca27ed8ce104c7d21b3256fc839c4a2343b6618969d40d266f1ff62",
+      "geometry_diagnostics": {
+        "distinct_anchors": 64,
+        "distinct_unordered_initial_sets": 64,
+        "pairwise_initial_set_overlap_summary": {
+          "pairs": 2016,
+          "min": 0,
+          "max": 5,
+          "mean": 1.3055555555555556,
+          "median": 1.0
+        }
+      },
+      "descriptive_limits": "No independent-library replication, fresh physical validation, calibrated laboratory cost ratio or latent physical band-gap truth. Archived UV-vis-derived direct-allowed labels have unknown measurement noise. Existing measured data were heavily reused in P4. No KG evaluated. Same parent-observed nonlinear paired-EI and composition-EI algorithms; no synthetic regret/effect margins transferred to eV. No adoption decision is inferred from descriptive start-case averages.",
+      "encoder_policy": "Two initial-only PCs of row-sum-normalized observed spectra, frozen for each branch; omitted spectral dimensions remain an approximation",
+      "frozen_numeric_transfer": "Same initial-only GP kernel selection and target standard-deviation floor 0.05, now numerically in eV; not calibrated physical label noise",
+      "archive_property_range_ev": 0.83711,
+      "inference": "None: dependent paired starting-case sensitivity on one heavily reused archive; no confidence intervals or adoption gate",
+      "descriptive_means_by_condition_and_arm": {
+        "native": {
+          "composition_ei": {
+            "confirmed_regret_ev": 0.18956343750000015,
+            "confirmed_regret_percent_archive_range": 22.64498542604916,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0
+          },
+          "paired_ei": {
+            "confirmed_regret_ev": 0.19927671875000014,
+            "confirmed_regret_percent_archive_range": 23.80532053732486,
+            "spent": 10.1,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.060000000000001
+          }
+        },
+        "shuffled": {
+          "composition_ei": {
+            "confirmed_regret_ev": 0.18956343750000015,
+            "confirmed_regret_percent_archive_range": 22.64498542604916,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0
+          },
+          "paired_ei": {
+            "confirmed_regret_ev": 0.20195437500000013,
+            "confirmed_regret_percent_archive_range": 24.125189640549046,
+            "spent": 10.1,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.060000000000001
+          }
+        }
+      },
+      "descriptive_contrasts": {
+        "native/paired_ei-minus-composition_ei": {
+          "mean_ev": 0.009713281249999997,
+          "median_ev": 0.0,
+          "min_ev": -0.3801700000000001,
+          "max_ev": 0.45394000000000023,
+          "quartiles_ev": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          },
+          "mean_percent_archive_range": 1.160335111275698,
+          "median_percent_archive_range": 0.0,
+          "better_starting_cases": 4,
+          "worse_starting_cases": 9,
+          "tied_starting_cases": 51,
+          "dependent_starting_cases": 64
+        },
+        "shuffled/paired_ei-minus-composition_ei": {
+          "mean_ev": 0.012390937499999994,
+          "median_ev": 0.0,
+          "min_ev": -0.3564700000000003,
+          "max_ev": 0.36815,
+          "quartiles_ev": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          },
+          "mean_percent_archive_range": 1.4802042144998857,
+          "median_percent_archive_range": 0.0,
+          "better_starting_cases": 7,
+          "worse_starting_cases": 7,
+          "tied_starting_cases": 50,
+          "dependent_starting_cases": 64
+        },
+        "native-minus-shuffled/paired_ei-effect": {
+          "mean_ev": -0.002677656249999997,
+          "median_ev": 0.0,
+          "min_ev": -0.47621,
+          "max_ev": 0.3564700000000003,
+          "quartiles_ev": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          },
+          "mean_percent_archive_range": -0.3198691032241876,
+          "median_percent_archive_range": 0.0,
+          "better_starting_cases": 5,
+          "worse_starting_cases": 12,
+          "tied_starting_cases": 47,
+          "dependent_starting_cases": 64
+        }
+      }
+    },
+    {
+      "number": 51,
+      "program_id": "p5-spectral-replication-e51-v1",
+      "status": "complete",
+      "response_path": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/runs/_program_pool/p5-spectral-replication-e51-v1/p5-spectral-replication-e51-v1-block/runs/_campaigns/p5-spectral-replication-e51-v1-block/steps/0001/response.json",
+      "response_sha256": "797ad25abd7a5585374e6b3dda9b91c09ef92c0fcee447d87a59f24792d5f092",
+      "library_origin": {
+        "kind": "reused_single_archived_measured_library",
+        "independent_replications": false,
+        "case_schedule_origin": {
+          "manifest": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/runs/_program_pool/p5-spectral-replication-e50-v1/p5-spectral-replication-e50-v1-block/manifest.json",
+          "sha256": "43f1f71fec91ce7fac277ed43d969cd45749c76c29b8079f5feabac0b515a82e"
+        }
+      },
+      "factory_review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\reviews\\0001-0000.json",
+      "factory_analysis_recorded": true,
+      "experiment_kind": "archived_bandgap_initialization_allocation",
+      "slurm_job_id": "181500",
+      "completed_evaluations": 512,
+      "worker_elapsed_seconds": 358.17515646945685,
+      "independent_libraries": 0,
+      "physical_measurements": 0,
+      "archived_libraries": 1,
+      "dependent_starting_cases": 64,
+      "registered_settings": {
+        "starts": 64,
+        "allocation_initial_pairs": [
+          6,
+          12
+        ],
+        "xrd_price": 0.01,
+        "total_budget": 16.5,
+        "ei_order": 32
+      },
+      "reporting_status": "descriptive_archived_allocation",
+      "target_units": "eV",
+      "source_archive_sha256": "ee15f4ae8ca27ed8ce104c7d21b3256fc839c4a2343b6618969d40d266f1ff62",
+      "archive_property_range_ev": 0.83711,
+      "initialization_allocations": 2,
+      "means_by_initial_pairs": {
+        "6": {
+          "native": {
+            "composition_ei": {
+              "confirmed_regret_ev": 0.10838390625000008,
+              "confirmed_regret_percent_archive_range": 12.947391173203052,
+              "spent": 16.0,
+              "unused": 0.5,
+              "property_count": 16.0,
+              "xrd_count": 0.0,
+              "initial_cost": 6.0
+            },
+            "paired_ei": {
+              "confirmed_regret_ev": 0.11908203125000011,
+              "confirmed_regret_percent_archive_range": 14.225374353430265,
+              "spent": 16.16,
+              "unused": 0.33999999999999986,
+              "property_count": 16.0,
+              "xrd_count": 16.0,
+              "initial_cost": 6.060000000000001
+            }
+          },
+          "shuffled": {
+            "composition_ei": {
+              "confirmed_regret_ev": 0.10838390625000008,
+              "confirmed_regret_percent_archive_range": 12.947391173203052,
+              "spent": 16.0,
+              "unused": 0.5,
+              "property_count": 16.0,
+              "xrd_count": 0.0,
+              "initial_cost": 6.0
+            },
+            "paired_ei": {
+              "confirmed_regret_ev": 0.1457929687500001,
+              "confirmed_regret_percent_archive_range": 17.416225914157053,
+              "spent": 16.16,
+              "unused": 0.33999999999999986,
+              "property_count": 16.0,
+              "xrd_count": 16.0,
+              "initial_cost": 6.060000000000001
+            }
+          }
+        },
+        "12": {
+          "native": {
+            "composition_ei": {
+              "confirmed_regret_ev": 0.2197254687500001,
+              "confirmed_regret_percent_archive_range": 26.248099861428017,
+              "spent": 16.0,
+              "unused": 0.5,
+              "property_count": 16.0,
+              "xrd_count": 0.0,
+              "initial_cost": 12.0
+            },
+            "paired_ei": {
+              "confirmed_regret_ev": 0.21822281250000009,
+              "confirmed_regret_percent_archive_range": 26.06859462914074,
+              "spent": 16.16,
+              "unused": 0.33999999999999986,
+              "property_count": 16.0,
+              "xrd_count": 16.0,
+              "initial_cost": 12.120000000000003
+            }
+          },
+          "shuffled": {
+            "composition_ei": {
+              "confirmed_regret_ev": 0.2197254687500001,
+              "confirmed_regret_percent_archive_range": 26.248099861428017,
+              "spent": 16.0,
+              "unused": 0.5,
+              "property_count": 16.0,
+              "xrd_count": 0.0,
+              "initial_cost": 12.0
+            },
+            "paired_ei": {
+              "confirmed_regret_ev": 0.20321671875000008,
+              "confirmed_regret_percent_archive_range": 24.275987474764374,
+              "spent": 16.16,
+              "unused": 0.33999999999999986,
+              "property_count": 16.0,
+              "xrd_count": 16.0,
+              "initial_cost": 12.120000000000003
+            }
+          }
+        }
+      },
+      "descriptive_contrasts_by_initial_pairs": {
+        "6": {
+          "native/paired_ei-minus-composition_ei": {
+            "mean_ev": 0.010698125000000013,
+            "median_ev": 0.0,
+            "min_ev": -0.29776000000000025,
+            "max_ev": 0.3564700000000003,
+            "quartiles_ev": {
+              "q25": 0.0,
+              "q50": 0.0,
+              "q75": 0.0
+            },
+            "mean_percent_archive_range": 1.277983180227212,
+            "median_percent_archive_range": 0.0,
+            "better_starting_cases": 10,
+            "worse_starting_cases": 9,
+            "tied_starting_cases": 45,
+            "dependent_starting_cases": 64
+          },
+          "shuffled/paired_ei-minus-composition_ei": {
+            "mean_ev": 0.03740906250000002,
+            "median_ev": 0.0,
+            "min_ev": -0.34278999999999993,
+            "max_ev": 0.43954000000000004,
+            "quartiles_ev": {
+              "q25": 0.0,
+              "q50": 0.0,
+              "q75": 0.05621000000000009
+            },
+            "mean_percent_archive_range": 4.468834740953999,
+            "median_percent_archive_range": 0.0,
+            "better_starting_cases": 13,
+            "worse_starting_cases": 17,
+            "tied_starting_cases": 34,
+            "dependent_starting_cases": 64
+          },
+          "native-minus-shuffled/paired_ei-effect": {
+            "mean_ev": -0.026710937500000004,
+            "median_ev": 0.0,
+            "min_ev": -0.43954000000000004,
+            "max_ev": 0.3564700000000003,
+            "quartiles_ev": {
+              "q25": -0.03370249999999986,
+              "q50": 0.0,
+              "q75": 0.0
+            },
+            "mean_percent_archive_range": -3.1908515607267867,
+            "median_percent_archive_range": 0.0,
+            "better_starting_cases": 18,
+            "worse_starting_cases": 13,
+            "tied_starting_cases": 33,
+            "dependent_starting_cases": 64
+          }
+        },
+        "12": {
+          "native/paired_ei-minus-composition_ei": {
+            "mean_ev": -0.001502656249999998,
+            "median_ev": 0.0,
+            "min_ev": -0.09183999999999992,
+            "max_ev": 0.05621000000000009,
+            "quartiles_ev": {
+              "q25": 0.0,
+              "q50": 0.0,
+              "q75": 0.0
+            },
+            "mean_percent_archive_range": -0.17950523228727383,
+            "median_percent_archive_range": 0.0,
+            "better_starting_cases": 3,
+            "worse_starting_cases": 1,
+            "tied_starting_cases": 60,
+            "dependent_starting_cases": 64
+          },
+          "shuffled/paired_ei-minus-composition_ei": {
+            "mean_ev": -0.01650875000000001,
+            "median_ev": 0.0,
+            "min_ev": -0.3801700000000001,
+            "max_ev": 0.10806000000000004,
+            "quartiles_ev": {
+              "q25": 0.0,
+              "q50": 0.0,
+              "q75": 0.0
+            },
+            "mean_percent_archive_range": -1.9721123866636414,
+            "median_percent_archive_range": 0.0,
+            "better_starting_cases": 9,
+            "worse_starting_cases": 8,
+            "tied_starting_cases": 47,
+            "dependent_starting_cases": 64
+          },
+          "native-minus-shuffled/paired_ei-effect": {
+            "mean_ev": 0.015006093750000012,
+            "median_ev": 0.0,
+            "min_ev": -0.09183999999999992,
+            "max_ev": 0.3801700000000001,
+            "quartiles_ev": {
+              "q25": 0.0,
+              "q50": 0.0,
+              "q75": 0.0
+            },
+            "mean_percent_archive_range": 1.7926071543763675,
+            "median_percent_archive_range": 0.0,
+            "better_starting_cases": 11,
+            "worse_starting_cases": 9,
+            "tied_starting_cases": 44,
+            "dependent_starting_cases": 64
+          }
+        }
+      },
+      "allocation_contrasts": {
+        "native": {
+          "mean_ev": -0.012200781250000011,
+          "median_ev": 0.0,
+          "min_ev": -0.44581000000000026,
+          "max_ev": 0.29776000000000025,
+          "quartiles_ev": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          },
+          "mean_percent_archive_range": -1.4574884125144856,
+          "median_percent_archive_range": 0.0,
+          "better_starting_cases": 11,
+          "worse_starting_cases": 11,
+          "tied_starting_cases": 42,
+          "dependent_starting_cases": 64
+        },
+        "shuffled": {
+          "mean_ev": -0.05391781250000002,
+          "median_ev": 0.0,
+          "min_ev": -0.6522800000000002,
+          "max_ev": 0.10806000000000004,
+          "quartiles_ev": {
+            "q25": -0.061722500000000124,
+            "q50": 0.0,
+            "q75": 0.0
+          },
+          "mean_percent_archive_range": -6.440947127617639,
+          "median_percent_archive_range": 0.0,
+          "better_starting_cases": 19,
+          "worse_starting_cases": 15,
+          "tied_starting_cases": 30,
+          "dependent_starting_cases": 64
+        },
+        "native-minus-shuffled/allocation-policy-effect": {
+          "mean_ev": 0.041717031250000015,
+          "median_ev": 0.0,
+          "min_ev": -0.35397000000000034,
+          "max_ev": 0.6522800000000002,
+          "quartiles_ev": {
+            "q25": -0.01921499999999976,
+            "q50": 0.0,
+            "q75": 0.03656000000000026
+          },
+          "mean_percent_archive_range": 4.983458715103154,
+          "median_percent_archive_range": 0.0,
+          "better_starting_cases": 18,
+          "worse_starting_cases": 19,
+          "tied_starting_cases": 27,
+          "dependent_starting_cases": 64
+        }
+      },
+      "absolute_allocation_contrasts": {
+        "native/composition_ei": {
+          "mean_ev": 0.11134156250000002,
+          "median_ev": 0.018690000000000095,
+          "min_ev": -0.29776000000000025,
+          "max_ev": 0.3801700000000001,
+          "quartiles_ev": {
+            "q25": 0.0,
+            "q50": 0.018690000000000095,
+            "q75": 0.28657999999999983
+          },
+          "mean_percent_archive_range": 13.300708688224967,
+          "median_percent_archive_range": 2.2326814874986676,
+          "better_starting_cases": 13,
+          "worse_starting_cases": 33,
+          "tied_starting_cases": 18,
+          "dependent_starting_cases": 64
+        },
+        "native/paired_ei": {
+          "mean_ev": 0.09914078125,
+          "median_ev": 0.01309999999999989,
+          "min_ev": -0.29776000000000025,
+          "max_ev": 0.3801700000000001,
+          "quartiles_ev": {
+            "q25": 0.0,
+            "q50": 0.01309999999999989,
+            "q75": 0.25095
+          },
+          "mean_percent_archive_range": 11.843220275710479,
+          "median_percent_archive_range": 1.5649078376796226,
+          "better_starting_cases": 14,
+          "worse_starting_cases": 32,
+          "tied_starting_cases": 18,
+          "dependent_starting_cases": 64
+        },
+        "shuffled/composition_ei": {
+          "mean_ev": 0.11134156250000002,
+          "median_ev": 0.018690000000000095,
+          "min_ev": -0.29776000000000025,
+          "max_ev": 0.3801700000000001,
+          "quartiles_ev": {
+            "q25": 0.0,
+            "q50": 0.018690000000000095,
+            "q75": 0.28657999999999983
+          },
+          "mean_percent_archive_range": 13.300708688224967,
+          "median_percent_archive_range": 2.2326814874986676,
+          "better_starting_cases": 13,
+          "worse_starting_cases": 33,
+          "tied_starting_cases": 18,
+          "dependent_starting_cases": 64
+        },
+        "shuffled/paired_ei": {
+          "mean_ev": 0.05742374999999998,
+          "median_ev": 0.0,
+          "min_ev": -0.34278999999999993,
+          "max_ev": 0.3801700000000001,
+          "quartiles_ev": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.11016499999999996
+          },
+          "mean_percent_archive_range": 6.859761560607326,
+          "median_percent_archive_range": 0.0,
+          "better_starting_cases": 12,
+          "worse_starting_cases": 29,
+          "tied_starting_cases": 23,
+          "dependent_starting_cases": 64
+        }
+      },
+      "inference": "None: matched dependent starting-case sensitivity on one heavily reused archive; no confidence intervals or adoption gate",
+      "descriptive_limits": "Each allocation invokes the unchanged archived paired-EI/composition-EI controller. More initialization changes scheduled observations, encoder/hyperparameter fitting, which observations retain the initial GP nugget versus noiseless adaptive updates, and the number of adaptive assays together; this is not an isolated causal encoder-quality test. Both arms assay sixteen properties at one common counterfactual total cap. Native/shuffled, allocations, policies and anchors are dependent cases on one existing material library, not independent replication. Archived labels have unknown noise; no physical measurements, calibrated laboratory prices or KG efficacy are established. Aggregate artifacts are postscoring references; constituent commitments retain their own timing."
+    },
+    {
+      "number": 52,
+      "program_id": "p5-spectral-replication-e52-v1",
+      "status": "complete",
+      "response_path": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/runs/_program_pool/p5-spectral-replication-e52-v1/p5-spectral-replication-e52-v1-block/runs/_campaigns/p5-spectral-replication-e52-v1-block/steps/0001/response.json",
+      "response_sha256": "1f8433cee34c6e46f22de90a767cf46b8ac20cd10ddbca9c8ec8d3d06c77f015",
+      "library_origin": {
+        "kind": "reused_single_archived_measured_library",
+        "independent_replications": false,
+        "case_schedule_origin": null
+      },
+      "factory_review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e52-v1\\reviews\\0001-0000.json",
+      "factory_analysis_recorded": true,
+      "experiment_kind": "measured_materials_descriptive_replay",
+      "slurm_job_id": "181522",
+      "completed_evaluations": 128,
+      "worker_elapsed_seconds": 287.9597570532933,
+      "independent_libraries": 0,
+      "physical_measurements": 0,
+      "archived_libraries": 1,
+      "dependent_starting_cases": 32,
+      "registered_settings": {
+        "starts": 32,
+        "initial_pairs": 6,
+        "xrd_price": 0.01,
+        "total_budget": 10.5,
+        "ei_order": 32
+      },
+      "reporting_status": "descriptive_measured_materials",
+      "target_units": "mT",
+      "native_property_suffix": "property_units",
+      "target_name": "Coercivity",
+      "dataset_key": "feco_coercivity",
+      "physical_pool": "FeCoNi_921_shared_pool",
+      "selected_property_array_key": null,
+      "raw_target_selection_semantics": null,
+      "archive_ceiling": null,
+      "source_archive_sha256": "868eb94a5e7a55be736e30076217c8b0d06a455068a95c2233860d9a8131cf16",
+      "geometry_diagnostics": {
+        "distinct_anchors": 32,
+        "distinct_unordered_initial_sets": 32,
+        "pairwise_initial_set_overlap_summary": {
+          "pairs": 496,
+          "min": 1,
+          "max": 5,
+          "mean": 2.243951612903226,
+          "median": 2.0
+        }
+      },
+      "descriptive_limits": "No independent-library replication, fresh physical validation, calibrated laboratory cost ratio or latent physical-property truth. Archived measured coercivity labels have unknown measurement noise. This chemical pool was previously studied in P4; other objectives on the same FeCoNi rows would not be independent physical libraries. No KG evaluated. Same parent-observed nonlinear paired-EI and composition-EI algorithms; no synthetic regret/effect margins transferred to mT. Original archive rows are stable identifiers, not physical sample numbers. No adoption decision is inferred from descriptive start-case averages.",
+      "encoder_policy": "Two initial-only PCs of row-sum-normalized observed spectra, frozen for each branch; omitted spectral dimensions remain an approximation",
+      "frozen_numeric_transfer": "Same initial-only GP kernel selection and target standard-deviation floor 0.05, now numerically in original mT units; not calibrated physical label noise",
+      "archive_property_range_property_units": 9.654900000000001,
+      "inference": "None: dependent paired starting-case sensitivity on one heavily reused archive; no confidence intervals or adoption gate",
+      "descriptive_means_by_condition_and_arm": {
+        "native": {
+          "composition_ei": {
+            "confirmed_regret_property_units": 2.389975000000001,
+            "confirmed_regret_percent_archive_range": 24.754010916736586,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0
+          },
+          "paired_ei": {
+            "confirmed_regret_property_units": 2.4365343750000013,
+            "confirmed_regret_percent_archive_range": 25.23624662088681,
+            "spent": 10.1,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.0600000000000005
+          }
+        },
+        "shuffled": {
+          "composition_ei": {
+            "confirmed_regret_property_units": 2.389975000000001,
+            "confirmed_regret_percent_archive_range": 24.754010916736586,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0
+          },
+          "paired_ei": {
+            "confirmed_regret_property_units": 2.446443750000001,
+            "confirmed_regret_percent_archive_range": 25.338882329180013,
+            "spent": 10.1,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.0600000000000005
+          }
+        }
+      },
+      "descriptive_contrasts": {
+        "native/paired_ei-minus-composition_ei": {
+          "mean_property_units": 0.04655937500000004,
+          "median_property_units": 0.0,
+          "min_property_units": -1.0101000000000013,
+          "max_property_units": 1.0101000000000013,
+          "quartiles_property_units": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.005675000000000097
+          },
+          "mean_percent_archive_range": 0.48223570415022454,
+          "median_percent_archive_range": 0.0,
+          "better_starting_cases": 4,
+          "worse_starting_cases": 8,
+          "tied_starting_cases": 20,
+          "dependent_starting_cases": 32
+        },
+        "shuffled/paired_ei-minus-composition_ei": {
+          "mean_property_units": 0.05646875000000004,
+          "median_property_units": 0.0,
+          "min_property_units": -1.0101000000000013,
+          "max_property_units": 1.0901000000000014,
+          "quartiles_property_units": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          },
+          "mean_percent_archive_range": 0.5848714124434229,
+          "median_percent_archive_range": 0.0,
+          "better_starting_cases": 4,
+          "worse_starting_cases": 6,
+          "tied_starting_cases": 22,
+          "dependent_starting_cases": 32
+        },
+        "native-minus-shuffled/paired_ei-effect": {
+          "mean_property_units": -0.009909374999999998,
+          "median_property_units": 0.0,
+          "min_property_units": -1.0901000000000014,
+          "max_property_units": 1.0101000000000013,
+          "quartiles_property_units": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          },
+          "mean_percent_archive_range": -0.10263570829319824,
+          "median_percent_archive_range": 0.0,
+          "better_starting_cases": 5,
+          "worse_starting_cases": 7,
+          "tied_starting_cases": 20,
+          "dependent_starting_cases": 32
+        }
+      }
+    },
+    {
+      "number": 53,
+      "program_id": "p5-spectral-replication-e53-v1",
+      "status": "complete",
+      "response_path": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/runs/_program_pool/p5-spectral-replication-e53-v1/p5-spectral-replication-e53-v1-block/runs/_campaigns/p5-spectral-replication-e53-v1-block/steps/0001/response.json",
+      "response_sha256": "c1a6545b08675983e3f7d2a8876200f1d21b3fffdde5334f7b1636fdf8dd527c",
+      "library_origin": {
+        "kind": "reused_single_archived_measured_library",
+        "independent_replications": false,
+        "case_schedule_origin": null
+      },
+      "factory_review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e53-v1\\reviews\\0001-0000.json",
+      "factory_analysis_recorded": true,
+      "experiment_kind": "measured_materials_descriptive_replay",
+      "slurm_job_id": "181542",
+      "completed_evaluations": 256,
+      "worker_elapsed_seconds": 79.03250077553093,
+      "independent_libraries": 0,
+      "physical_measurements": 0,
+      "archived_libraries": 1,
+      "dependent_starting_cases": 64,
+      "registered_settings": {
+        "starts": 64,
+        "initial_pairs": 6,
+        "xrd_price": 0.01,
+        "total_budget": 10.5,
+        "ei_order": 32
+      },
+      "reporting_status": "descriptive_measured_materials",
+      "target_units": "archived_SQUID_response_units",
+      "native_property_suffix": "property_units",
+      "target_name": "raw_scanning_SQUID_response",
+      "dataset_key": "fegapd_raw_squid",
+      "physical_pool": "FeGaPd_278_pool",
+      "selected_property_array_key": "y_raw_scanning_SQUID",
+      "raw_target_selection_semantics": "Select only y_raw_scanning_SQUID; modified default y and all boost/released/exact target arrays are excluded from policy inputs and scoring",
+      "archive_ceiling": {
+        "value_property_units": 10.0,
+        "tied_candidates": 19,
+        "all_ties_and_initial_ceiling_cases_retained": true,
+        "hit_definition": "Exact equality to the maximum selected archived response, not a claim of latent physical truth"
+      },
+      "source_archive_sha256": "0bc9206cb677c22578099c18fc7f56fdbdc31dbbc04a020935750c89f58218a6",
+      "geometry_diagnostics": {
+        "distinct_anchors": 64,
+        "distinct_unordered_initial_sets": 63,
+        "pairwise_initial_set_overlap_summary": {
+          "pairs": 2016,
+          "min": 0,
+          "max": 6,
+          "mean": 1.6884920634920635,
+          "median": 2.0
+        }
+      },
+      "descriptive_limits": "No independent-library replication, fresh physical validation, calibrated laboratory cost ratio or latent physical-property truth. Selected archived labels have unknown measurement noise. This chemical pool was previously studied in P4; other objectives on the same rows would not be independent physical libraries. No KG evaluated. Same parent-observed nonlinear paired-EI and composition-EI algorithms; no synthetic regret/effect margins transferred to native response units. Original archive rows are stable identifiers, not physical sample numbers. Saturation ties and initial/final ceiling cases are all retained; no modified default/boost target is substituted for a selected raw response. No adoption decision is inferred from descriptive start-case averages.",
+      "encoder_policy": "Two initial-only PCs of row-sum-normalized observed spectra, frozen for each branch; omitted spectral dimensions remain an approximation",
+      "frozen_numeric_transfer": "Same initial-only GP kernel selection and target standard-deviation floor 0.05 in archived_SQUID_response_units; not calibrated physical label noise",
+      "archive_property_range_property_units": 10.0,
+      "inference": "None: dependent paired starting-case sensitivity on one heavily reused archive; no confidence intervals or adoption gate",
+      "descriptive_means_by_condition_and_arm": {
+        "native": {
+          "composition_ei": {
+            "confirmed_regret_property_units": 0.07921875,
+            "confirmed_regret_percent_archive_range": 0.7921875,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0,
+            "initial_archive_ceiling_hit_count": 3,
+            "initial_archive_ceiling_hit_fraction": 0.046875,
+            "final_archive_ceiling_hit_count": 54,
+            "final_archive_ceiling_hit_fraction": 0.84375
+          },
+          "paired_ei": {
+            "confirmed_regret_property_units": 0.15609375,
+            "confirmed_regret_percent_archive_range": 1.5609375,
+            "spent": 10.1,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.060000000000001,
+            "initial_archive_ceiling_hit_count": 3,
+            "initial_archive_ceiling_hit_fraction": 0.046875,
+            "final_archive_ceiling_hit_count": 52,
+            "final_archive_ceiling_hit_fraction": 0.8125
+          }
+        },
+        "shuffled": {
+          "composition_ei": {
+            "confirmed_regret_property_units": 0.07921875,
+            "confirmed_regret_percent_archive_range": 0.7921875,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0,
+            "initial_archive_ceiling_hit_count": 3,
+            "initial_archive_ceiling_hit_fraction": 0.046875,
+            "final_archive_ceiling_hit_count": 54,
+            "final_archive_ceiling_hit_fraction": 0.84375
+          },
+          "paired_ei": {
+            "confirmed_regret_property_units": 0.10484374999999996,
+            "confirmed_regret_percent_archive_range": 1.0484374999999997,
+            "spent": 10.1,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.060000000000001,
+            "initial_archive_ceiling_hit_count": 3,
+            "initial_archive_ceiling_hit_fraction": 0.046875,
+            "final_archive_ceiling_hit_count": 51,
+            "final_archive_ceiling_hit_fraction": 0.796875
+          }
+        }
+      },
+      "descriptive_contrasts": {
+        "native/paired_ei-minus-composition_ei": {
+          "mean_property_units": 0.076875,
+          "median_property_units": 0.0,
+          "min_property_units": -0.5800000000000001,
+          "max_property_units": 2.17,
+          "quartiles_property_units": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          },
+          "mean_percent_archive_range": 0.76875,
+          "median_percent_archive_range": 0.0,
+          "better_starting_cases": 5,
+          "worse_starting_cases": 8,
+          "tied_starting_cases": 51,
+          "dependent_starting_cases": 64
+        },
+        "shuffled/paired_ei-minus-composition_ei": {
+          "mean_property_units": 0.025624999999999953,
+          "median_property_units": 0.0,
+          "min_property_units": -0.6300000000000008,
+          "max_property_units": 0.6799999999999997,
+          "quartiles_property_units": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          },
+          "mean_percent_archive_range": 0.25624999999999953,
+          "median_percent_archive_range": 0.0,
+          "better_starting_cases": 6,
+          "worse_starting_cases": 7,
+          "tied_starting_cases": 51,
+          "dependent_starting_cases": 64
+        },
+        "native-minus-shuffled/paired_ei-effect": {
+          "mean_property_units": 0.051250000000000046,
+          "median_property_units": 0.0,
+          "min_property_units": -0.6799999999999997,
+          "max_property_units": 1.5899999999999999,
+          "quartiles_property_units": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          },
+          "mean_percent_archive_range": 0.5125000000000004,
+          "median_percent_archive_range": 0.0,
+          "better_starting_cases": 7,
+          "worse_starting_cases": 8,
+          "tied_starting_cases": 49,
+          "dependent_starting_cases": 64
+        }
+      }
+    },
+    {
+      "number": 54,
+      "program_id": "p5-spectral-replication-e54-v1",
+      "status": "complete",
+      "response_path": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/runs/_program_pool/p5-spectral-replication-e54-v1/p5-spectral-replication-e54-v1-block/runs/_campaigns/p5-spectral-replication-e54-v1-block/steps/0001/response.json",
+      "response_sha256": "5137d0fdd8641da3920c8db7c910b795a7bccd0a6c10aee81bcafd25f674d1ad",
+      "library_origin": {
+        "kind": "reused_single_archived_measured_library",
+        "independent_replications": false,
+        "case_schedule_origin": null
+      },
+      "factory_review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e54-v1\\reviews\\0001-0000.json",
+      "factory_analysis_recorded": true,
+      "experiment_kind": "measured_spectral_mechanism_diagnostic",
+      "slurm_job_id": "181575",
+      "completed_evaluations": 160,
+      "worker_elapsed_seconds": 29.036586354486644,
+      "independent_libraries": 0,
+      "physical_measurements": 0,
+      "archived_libraries": 1,
+      "dependent_starting_cases": 32,
+      "registered_settings": {
+        "starts": 32,
+        "initial_pairs": 6,
+        "xrd_price": 0.01,
+        "total_budget": 7.5,
+        "ei_order": 32
+      },
+      "reporting_status": "descriptive_mechanism",
+      "target_units": "mT",
+      "target_name": "Coercivity",
+      "source_archive_sha256": "868eb94a5e7a55be736e30076217c8b0d06a455068a95c2233860d9a8131cf16",
+      "selectors": [
+        "composition_ei",
+        "mixed_forecast_ei",
+        "mixed_oracle_ei",
+        "nonlinear_forecast_ei",
+        "nonlinear_oracle_ei"
+      ],
+      "means_by_selector": {
+        "composition_ei": {
+          "confirmed_regret_property_units": 2.8243718750000006,
+          "selected_value_property_units": 7.75134375,
+          "observed_improvement_property_units": 0.6842781250000004,
+          "spent": 7.0,
+          "unused": 0.5,
+          "property_count": 7.0,
+          "xrd_count": 0.0,
+          "predictive_rmse": 2.104457667722112,
+          "gaussian_moment_nlpd": 3.194603423378015,
+          "gaussian_moment_90pct_coverage": 0.8542008196721311,
+          "mean_standardized_squared_error": 3.4884097455488354,
+          "gaussian_moment_coverage_deviation": -0.045799180327868866,
+          "gaussian_moment_absolute_coverage_deviation": 0.0701844262295082,
+          "predictive_variance_floor_hit_count": 0.0,
+          "predictive_variance_floor_hit_fraction": 0.0,
+          "initial_archive_ceiling_hit_count": 0,
+          "final_archive_ceiling_hit_count": 5
+        },
+        "mixed_forecast_ei": {
+          "confirmed_regret_property_units": 2.763871875000001,
+          "selected_value_property_units": 7.861709375,
+          "observed_improvement_property_units": 0.7447781250000003,
+          "spent": 7.069999999999999,
+          "unused": 0.4300000000000006,
+          "property_count": 7.0,
+          "xrd_count": 7.0,
+          "predictive_rmse": 2.1006727864357373,
+          "gaussian_moment_nlpd": 3.0104706140025144,
+          "gaussian_moment_90pct_coverage": 0.8730874316939892,
+          "mean_standardized_squared_error": 2.9646099366439485,
+          "gaussian_moment_coverage_deviation": -0.026912568306010957,
+          "gaussian_moment_absolute_coverage_deviation": 0.07079918032786883,
+          "predictive_variance_floor_hit_count": 0.0,
+          "predictive_variance_floor_hit_fraction": 0.0,
+          "initial_archive_ceiling_hit_count": 0,
+          "final_archive_ceiling_hit_count": 4
+        },
+        "mixed_oracle_ei": {
+          "confirmed_regret_property_units": 3.189984375000001,
+          "selected_value_property_units": 7.4615156250000005,
+          "observed_improvement_property_units": 0.31866562500000006,
+          "spent": 7.069999999999999,
+          "unused": 0.4300000000000006,
+          "property_count": 7.0,
+          "xrd_count": 7.0,
+          "predictive_rmse": 2.037949885914085,
+          "gaussian_moment_nlpd": 3.1290427804776293,
+          "gaussian_moment_90pct_coverage": 0.8756830601092895,
+          "mean_standardized_squared_error": 3.250496231342144,
+          "gaussian_moment_coverage_deviation": -0.024316939890710404,
+          "gaussian_moment_absolute_coverage_deviation": 0.07633196721311475,
+          "predictive_variance_floor_hit_count": 0.0,
+          "predictive_variance_floor_hit_fraction": 0.0,
+          "initial_archive_ceiling_hit_count": 0,
+          "final_archive_ceiling_hit_count": 1
+        },
+        "nonlinear_forecast_ei": {
+          "confirmed_regret_property_units": 3.052475000000001,
+          "selected_value_property_units": 7.349215625,
+          "observed_improvement_property_units": 0.4561750000000001,
+          "spent": 7.069999999999999,
+          "unused": 0.4300000000000006,
+          "property_count": 7.0,
+          "xrd_count": 7.0,
+          "predictive_rmse": 2.101990452567841,
+          "gaussian_moment_nlpd": 3.275838734922687,
+          "gaussian_moment_90pct_coverage": 0.889139344262295,
+          "mean_standardized_squared_error": 3.3521697459027058,
+          "gaussian_moment_coverage_deviation": -0.010860655737704936,
+          "gaussian_moment_absolute_coverage_deviation": 0.07701502732240438,
+          "predictive_variance_floor_hit_count": 0.0,
+          "predictive_variance_floor_hit_fraction": 0.0,
+          "initial_archive_ceiling_hit_count": 0,
+          "final_archive_ceiling_hit_count": 2
+        },
+        "nonlinear_oracle_ei": {
+          "confirmed_regret_property_units": 3.3291812500000013,
+          "selected_value_property_units": 7.373390625,
+          "observed_improvement_property_units": 0.17946875,
+          "spent": 7.069999999999999,
+          "unused": 0.4300000000000006,
+          "property_count": 7.0,
+          "xrd_count": 7.0,
+          "predictive_rmse": 1.951771879182492,
+          "gaussian_moment_nlpd": 6.549295560739775,
+          "gaussian_moment_90pct_coverage": 0.8758196721311475,
+          "mean_standardized_squared_error": 10.138457179294033,
+          "gaussian_moment_coverage_deviation": -0.024180327868852488,
+          "gaussian_moment_absolute_coverage_deviation": 0.11065573770491804,
+          "predictive_variance_floor_hit_count": 0.0,
+          "predictive_variance_floor_hit_fraction": 0.0,
+          "initial_archive_ceiling_hit_count": 0,
+          "final_archive_ceiling_hit_count": 0
+        }
+      },
+      "regret_contrasts": {
+        "main/oracle-minus-forecast": {
+          "units": "mT",
+          "mean": 0.42611250000000017,
+          "median": 0.0,
+          "min": -1.0663999999999998,
+          "max": 2.3347000000000016,
+          "quartiles": {
+            "q25": -0.0132000000000001,
+            "q50": 0.0,
+            "q75": 1.165700000000001
+          },
+          "better_cases": 8,
+          "worse_cases": 13,
+          "tied_cases": 11,
+          "dependent_starting_cases": 32
+        },
+        "secondary_masking/oracle-minus-forecast": {
+          "units": "mT",
+          "mean": 0.27670625000000015,
+          "median": 0.0,
+          "min": -1.0663999999999998,
+          "max": 2.9620000000000015,
+          "quartiles": {
+            "q25": -0.20552500000000062,
+            "q50": 0.0,
+            "q75": 0.6655249999999997
+          },
+          "better_cases": 11,
+          "worse_cases": 15,
+          "tied_cases": 6,
+          "dependent_starting_cases": 32
+        },
+        "composition_context/mixed_forecast_ei-minus-composition_ei": {
+          "units": "mT",
+          "mean": -0.06049999999999986,
+          "median": 0.0,
+          "min": -1.309899999999999,
+          "max": 1.0101000000000013,
+          "quartiles": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          },
+          "better_cases": 5,
+          "worse_cases": 5,
+          "tied_cases": 22,
+          "dependent_starting_cases": 32
+        },
+        "composition_context/mixed_oracle_ei-minus-composition_ei": {
+          "units": "mT",
+          "mean": 0.36561250000000034,
+          "median": 0.0,
+          "min": -1.0663999999999998,
+          "max": 2.3347000000000016,
+          "quartiles": {
+            "q25": -0.007349999999999968,
+            "q50": 0.0,
+            "q75": 0.4567250000000007
+          },
+          "better_cases": 8,
+          "worse_cases": 11,
+          "tied_cases": 13,
+          "dependent_starting_cases": 32
+        },
+        "composition_context/nonlinear_forecast_ei-minus-composition_ei": {
+          "units": "mT",
+          "mean": 0.22810312500000027,
+          "median": 0.0,
+          "min": -1.309899999999999,
+          "max": 2.9620000000000015,
+          "quartiles": {
+            "q25": -0.0020000000000000018,
+            "q50": 0.0,
+            "q75": 0.08502500000000035
+          },
+          "better_cases": 8,
+          "worse_cases": 10,
+          "tied_cases": 14,
+          "dependent_starting_cases": 32
+        },
+        "composition_context/nonlinear_oracle_ei-minus-composition_ei": {
+          "units": "mT",
+          "mean": 0.5048093750000004,
+          "median": 0.0,
+          "min": -1.0663999999999998,
+          "max": 2.9620000000000015,
+          "quartiles": {
+            "q25": -0.007349999999999968,
+            "q50": 0.0,
+            "q75": 1.2707250000000008
+          },
+          "better_cases": 8,
+          "worse_cases": 13,
+          "tied_cases": 11,
+          "dependent_starting_cases": 32
+        }
+      },
+      "calibration_contrasts": {
+        "main/predictive_rmse": {
+          "units": "mT",
+          "mean": -0.06272290052165252,
+          "median": -0.09123757217542183,
+          "min": -0.1442471939787522,
+          "max": 0.07680908355078087,
+          "quartiles": {
+            "q25": -0.12265736279076672,
+            "q50": -0.09123757217542183,
+            "q75": -0.0009250891001027495
+          },
+          "better_cases": 24,
+          "worse_cases": 8,
+          "tied_cases": 0,
+          "dependent_starting_cases": 32,
+          "lower_is_better": true
+        },
+        "main/gaussian_moment_nlpd": {
+          "units": "diagnostic score difference",
+          "mean": 0.11857216647511538,
+          "median": -0.03140116824111949,
+          "min": -0.05800755152170067,
+          "max": 2.1189664228816305,
+          "quartiles": {
+            "q25": -0.042029621466606604,
+            "q50": -0.03140116824111949,
+            "q75": -0.0006477651080509794
+          },
+          "better_cases": 24,
+          "worse_cases": 8,
+          "tied_cases": 0,
+          "dependent_starting_cases": 32,
+          "lower_is_better": true
+        },
+        "main/gaussian_moment_90pct_coverage": {
+          "units": "diagnostic score difference",
+          "mean": 0.0025956284153005535,
+          "median": 0.00437158469945359,
+          "min": -0.020765027322404372,
+          "max": 0.013114754098360715,
+          "quartiles": {
+            "q25": 0.0,
+            "q50": 0.00437158469945359,
+            "q75": 0.007650273224043769
+          },
+          "dependent_starting_cases": 32,
+          "lower_is_better": null,
+          "negative_cases": 7,
+          "positive_cases": 22,
+          "zero_cases": 3,
+          "interpretation": "Compare with nominal coverage0.90 or standardized squared error1; a signed difference alone does not prove better calibration."
+        },
+        "main/mean_standardized_squared_error": {
+          "units": "diagnostic score difference",
+          "mean": 0.2858862946981961,
+          "median": -0.03772000182114027,
+          "min": -0.07464852585395654,
+          "max": 4.377666135914868,
+          "quartiles": {
+            "q25": -0.052844976361610924,
+            "q50": -0.03772000182114027,
+            "q75": 0.08911354015013834
+          },
+          "dependent_starting_cases": 32,
+          "lower_is_better": null,
+          "negative_cases": 21,
+          "positive_cases": 11,
+          "zero_cases": 0,
+          "interpretation": "Compare with nominal coverage0.90 or standardized squared error1; a signed difference alone does not prove better calibration."
+        },
+        "secondary_masking/predictive_rmse": {
+          "units": "mT",
+          "mean": -0.15021857338534902,
+          "median": -0.23109947550200471,
+          "min": -0.3448075870559757,
+          "max": 0.233863510840425,
+          "quartiles": {
+            "q25": -0.2994183515830194,
+            "q50": -0.23109947550200471,
+            "q75": -0.010899494918560793
+          },
+          "better_cases": 25,
+          "worse_cases": 7,
+          "tied_cases": 0,
+          "dependent_starting_cases": 32,
+          "lower_is_better": true
+        },
+        "secondary_masking/gaussian_moment_nlpd": {
+          "units": "diagnostic score difference",
+          "mean": 3.273456825817088,
+          "median": -0.06259991917623009,
+          "min": -0.10981607309338282,
+          "max": 45.386890900494365,
+          "quartiles": {
+            "q25": -0.08200662055738916,
+            "q50": -0.06259991917623009,
+            "q75": -0.0033942417482428766
+          },
+          "better_cases": 25,
+          "worse_cases": 7,
+          "tied_cases": 0,
+          "dependent_starting_cases": 32,
+          "lower_is_better": true
+        },
+        "secondary_masking/gaussian_moment_90pct_coverage": {
+          "units": "diagnostic score difference",
+          "mean": -0.013319672131147554,
+          "median": 0.010382513661202186,
+          "min": -0.22295081967213115,
+          "max": 0.02622950819672132,
+          "quartiles": {
+            "q25": -0.0027322404371585007,
+            "q50": 0.010382513661202186,
+            "q75": 0.018852459016393486
+          },
+          "dependent_starting_cases": 32,
+          "lower_is_better": null,
+          "negative_cases": 11,
+          "positive_cases": 20,
+          "zero_cases": 1,
+          "interpretation": "Compare with nominal coverage0.90 or standardized squared error1; a signed difference alone does not prove better calibration."
+        },
+        "secondary_masking/mean_standardized_squared_error": {
+          "units": "diagnostic score difference",
+          "mean": 6.786287433391326,
+          "median": -0.07505185529572542,
+          "min": -0.11997797903838175,
+          "max": 92.39054746170166,
+          "quartiles": {
+            "q25": -0.09116487247072945,
+            "q50": -0.07505185529572542,
+            "q75": 0.17227607849653576
+          },
+          "dependent_starting_cases": 32,
+          "lower_is_better": null,
+          "negative_cases": 21,
+          "positive_cases": 11,
+          "zero_cases": 0,
+          "interpretation": "Compare with nominal coverage0.90 or standardized squared error1; a signed difference alone does not prove better calibration."
+        }
+      },
+      "selected_candidate_agreement": {
+        "main": {
+          "matching_cases": 5,
+          "dependent_starting_cases": 32,
+          "fraction": 0.15625
+        },
+        "secondary_masking": {
+          "matching_cases": 0,
+          "dependent_starting_cases": 32,
+          "fraction": 0.0
+        }
+      },
+      "source_forecast_diagnostics": {
+        "pc1": {
+          "rmse": 0.6835935313872099,
+          "gaussian_moment_nlpd": 1.0246327711773833,
+          "gaussian_moment_90pct_coverage": 0.9853483606557377,
+          "mean_standardized_squared_error": 0.6088818634643358,
+          "coverage_deviation_from_nominal": 0.08534836065573768,
+          "absolute_coverage_deviation_from_nominal": 0.09088114754098359,
+          "variance_floor_hit_count": 0.0,
+          "variance_floor_hit_fraction": 0.0,
+          "mean_predicted_variance": 0.7733423549804164
+        },
+        "pc2": {
+          "rmse": 0.7610301545539198,
+          "gaussian_moment_nlpd": 1.6877187156349924,
+          "gaussian_moment_90pct_coverage": 0.8813183060109289,
+          "mean_standardized_squared_error": 2.2871028390018493,
+          "coverage_deviation_from_nominal": -0.01868169398907106,
+          "absolute_coverage_deviation_from_nominal": 0.1198087431693989,
+          "variance_floor_hit_count": 0.0,
+          "variance_floor_hit_fraction": 0.0,
+          "mean_predicted_variance": 0.7036365673968967
+        }
+      },
+      "variance_floor_for_diagnostics": 1e-12,
+      "oracle_information_grant": {
+        "full_pool_spectra_per_case": 921,
+        "already_paid_initial_spectra": 6,
+        "additional_unpaid_candidate_spectra_per_case": 915,
+        "cost_excluded": true
+      },
+      "archive_ceiling": {
+        "value_property_units": 10.934000000000001,
+        "tied_candidates": 1
+      },
+      "e52_reference_check_passes": true,
+      "e52_reference_exact_match_count": 64,
+      "e52_reference_numerical_tie_count": 0,
+      "descriptive_limits": "One initial-only posterior and one paid property per cloned branch. Oracle scores use unpaid full XRD and do not define a physical/economic policy or universal information bound. No GP/PCA/kernel/class refits or adaptive updates; secondary class-zero masking does not replace the main original-mixture comparison. Gaussian-moment error scores/coverage are approximations, not exact mixture calibration. One reused archive and dependent starting cases; no confidence intervals, adoption gates, physical validation or calibrated costs."
+    },
+    {
+      "number": 55,
+      "program_id": "p5-spectral-replication-e55-v1",
+      "status": "complete",
+      "response_path": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/runs/_program_pool/p5-spectral-replication-e55-v1/p5-spectral-replication-e55-v1-block/runs/_campaigns/p5-spectral-replication-e55-v1-block/steps/0001/response.json",
+      "response_sha256": "07e5ae11f97ccde8f620479aad3f1fc5bf33688e50118be1bae6193543172fd2",
+      "library_origin": {
+        "kind": "reused_single_archived_measured_library",
+        "independent_replications": false,
+        "case_schedule_origin": null
+      },
+      "factory_review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e55-v1\\reviews\\0001-0000.json",
+      "factory_analysis_recorded": true,
+      "experiment_kind": "measured_acquisition_criterion_descriptive_replay",
+      "slurm_job_id": "181597",
+      "completed_evaluations": 128,
+      "worker_elapsed_seconds": 267.9092749534175,
+      "independent_libraries": 0,
+      "physical_measurements": 0,
+      "archived_libraries": 1,
+      "dependent_starting_cases": 32,
+      "registered_settings": {
+        "starts": 32,
+        "initial_pairs": 6,
+        "xrd_price": 0.01,
+        "total_budget": 10.5,
+        "ei_order": 32
+      },
+      "reporting_status": "descriptive_acquisition_criterion",
+      "target_units": "mT",
+      "target_name": "Coercivity",
+      "source_archive_sha256": "868eb94a5e7a55be736e30076217c8b0d06a455068a95c2233860d9a8131cf16",
+      "arms": [
+        "composition_ei",
+        "composition_mean",
+        "paired_ei",
+        "paired_mean"
+      ],
+      "archive_property_range_property_units": 9.654900000000001,
+      "archive_ceiling": {
+        "value_property_units": 10.934000000000001,
+        "tied_candidates": 1,
+        "all_ties_and_initial_ceiling_cases_retained": true
+      },
+      "means_by_condition_and_arm": {
+        "native": {
+          "composition_ei": {
+            "confirmed_regret_property_units": 2.389975000000001,
+            "confirmed_regret_percent_archive_range": 24.754010916736586,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0,
+            "elapsed_seconds": 2.8487302222347353,
+            "initial_archive_ceiling_hit_count": 0,
+            "final_archive_ceiling_hit_count": 5
+          },
+          "composition_mean": {
+            "confirmed_regret_property_units": 2.7427937500000015,
+            "confirmed_regret_percent_archive_range": 28.40830821655326,
+            "spent": 10.0,
+            "unused": 0.5,
+            "property_count": 10.0,
+            "xrd_count": 0.0,
+            "initial_cost": 6.0,
+            "elapsed_seconds": 2.881901435146574,
+            "initial_archive_ceiling_hit_count": 0,
+            "final_archive_ceiling_hit_count": 3
+          },
+          "paired_ei": {
+            "confirmed_regret_property_units": 2.4365343750000013,
+            "confirmed_regret_percent_archive_range": 25.23624662088681,
+            "spent": 10.1,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.0600000000000005,
+            "elapsed_seconds": 1.3047855240001809,
+            "initial_archive_ceiling_hit_count": 0,
+            "final_archive_ceiling_hit_count": 4
+          },
+          "paired_mean": {
+            "confirmed_regret_property_units": 2.760118750000001,
+            "confirmed_regret_percent_archive_range": 28.587750779397002,
+            "spent": 10.1,
+            "unused": 0.40000000000000036,
+            "property_count": 10.0,
+            "xrd_count": 10.0,
+            "initial_cost": 6.0600000000000005,
+            "elapsed_seconds": 1.2988146369170863,
+            "initial_archive_ceiling_hit_count": 0,
+            "final_archive_ceiling_hit_count": 4
+          }
+        }
+      },
+      "main_contrast": "native/paired_ei-minus-paired_mean",
+      "descriptive_contrasts": {
+        "native/paired_ei-minus-paired_mean": {
+          "mean_property_units": -0.32358437500000015,
+          "median_property_units": -0.019099999999999895,
+          "min_property_units": -2.0767000000000024,
+          "max_property_units": 1.5359000000000016,
+          "quartiles_property_units": {
+            "q25": -0.7688249999999999,
+            "q50": -0.019099999999999895,
+            "q75": 0.0492750000000004
+          },
+          "mean_percent_archive_range": -3.3515041585101875,
+          "better_starting_cases": 16,
+          "worse_starting_cases": 9,
+          "tied_starting_cases": 7,
+          "dependent_starting_cases": 32
+        },
+        "native/composition_ei-minus-composition_mean": {
+          "mean_property_units": -0.35281875000000007,
+          "median_property_units": -0.025399999999999867,
+          "min_property_units": -2.0767000000000024,
+          "max_property_units": 0.7540000000000013,
+          "quartiles_property_units": {
+            "q25": -0.6112000000000004,
+            "q50": -0.025399999999999867,
+            "q75": 0.0
+          },
+          "mean_percent_archive_range": -3.6542972998166734,
+          "better_starting_cases": 16,
+          "worse_starting_cases": 4,
+          "tied_starting_cases": 12,
+          "dependent_starting_cases": 32
+        },
+        "native/paired_mean-minus-composition_mean": {
+          "mean_property_units": 0.01732500000000009,
+          "median_property_units": 0.0,
+          "min_property_units": -1.8411000000000008,
+          "max_property_units": 2.0767000000000024,
+          "quartiles_property_units": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          },
+          "mean_percent_archive_range": 0.17944256284373827,
+          "better_starting_cases": 5,
+          "worse_starting_cases": 6,
+          "tied_starting_cases": 21,
+          "dependent_starting_cases": 32
+        },
+        "native/paired_ei-minus-composition_ei": {
+          "mean_property_units": 0.04655937500000004,
+          "median_property_units": 0.0,
+          "min_property_units": -1.0101000000000013,
+          "max_property_units": 1.0101000000000013,
+          "quartiles_property_units": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.005675000000000097
+          },
+          "mean_percent_archive_range": 0.48223570415022454,
+          "better_starting_cases": 4,
+          "worse_starting_cases": 8,
+          "tied_starting_cases": 20,
+          "dependent_starting_cases": 32
+        },
+        "native/criteria-effect-interaction": {
+          "mean_property_units": 0.02923437499999995,
+          "median_property_units": 0.0,
+          "min_property_units": -2.0767000000000024,
+          "max_property_units": 1.8411000000000008,
+          "quartiles_property_units": {
+            "q25": -0.07210000000000027,
+            "q50": 0.0,
+            "q75": 0.04835000000000056
+          },
+          "mean_percent_archive_range": 0.3027931413064863,
+          "better_starting_cases": 9,
+          "worse_starting_cases": 10,
+          "tied_starting_cases": 13,
+          "dependent_starting_cases": 32
+        }
+      },
+      "same_history_ei_mean_candidate_agreement": {
+        "composition_ei": {
+          "matching_actions": 35,
+          "adaptive_actions": 128,
+          "fraction": 0.2734375,
+          "by_query_ordinal": {
+            "6": {
+              "matching_cases": 0,
+              "dependent_starting_cases": 32,
+              "fraction": 0.0
+            },
+            "7": {
+              "matching_cases": 5,
+              "dependent_starting_cases": 32,
+              "fraction": 0.15625
+            },
+            "8": {
+              "matching_cases": 14,
+              "dependent_starting_cases": 32,
+              "fraction": 0.4375
+            },
+            "9": {
+              "matching_cases": 16,
+              "dependent_starting_cases": 32,
+              "fraction": 0.5
+            }
+          },
+          "semantics": "EI and posterior-mean argmax on this arm own identical pre-query history, regardless of which criterion controls it"
+        },
+        "composition_mean": {
+          "matching_actions": 25,
+          "adaptive_actions": 128,
+          "fraction": 0.1953125,
+          "by_query_ordinal": {
+            "6": {
+              "matching_cases": 0,
+              "dependent_starting_cases": 32,
+              "fraction": 0.0
+            },
+            "7": {
+              "matching_cases": 4,
+              "dependent_starting_cases": 32,
+              "fraction": 0.125
+            },
+            "8": {
+              "matching_cases": 9,
+              "dependent_starting_cases": 32,
+              "fraction": 0.28125
+            },
+            "9": {
+              "matching_cases": 12,
+              "dependent_starting_cases": 32,
+              "fraction": 0.375
+            }
+          },
+          "semantics": "EI and posterior-mean argmax on this arm own identical pre-query history, regardless of which criterion controls it"
+        },
+        "paired_ei": {
+          "matching_actions": 34,
+          "adaptive_actions": 128,
+          "fraction": 0.265625,
+          "by_query_ordinal": {
+            "6": {
+              "matching_cases": 0,
+              "dependent_starting_cases": 32,
+              "fraction": 0.0
+            },
+            "7": {
+              "matching_cases": 9,
+              "dependent_starting_cases": 32,
+              "fraction": 0.28125
+            },
+            "8": {
+              "matching_cases": 15,
+              "dependent_starting_cases": 32,
+              "fraction": 0.46875
+            },
+            "9": {
+              "matching_cases": 10,
+              "dependent_starting_cases": 32,
+              "fraction": 0.3125
+            }
+          },
+          "semantics": "EI and posterior-mean argmax on this arm own identical pre-query history, regardless of which criterion controls it"
+        },
+        "paired_mean": {
+          "matching_actions": 22,
+          "adaptive_actions": 128,
+          "fraction": 0.171875,
+          "by_query_ordinal": {
+            "6": {
+              "matching_cases": 0,
+              "dependent_starting_cases": 32,
+              "fraction": 0.0
+            },
+            "7": {
+              "matching_cases": 4,
+              "dependent_starting_cases": 32,
+              "fraction": 0.125
+            },
+            "8": {
+              "matching_cases": 9,
+              "dependent_starting_cases": 32,
+              "fraction": 0.28125
+            },
+            "9": {
+              "matching_cases": 9,
+              "dependent_starting_cases": 32,
+              "fraction": 0.28125
+            }
+          },
+          "semantics": "EI and posterior-mean argmax on this arm own identical pre-query history, regardless of which criterion controls it"
+        }
+      },
+      "e52_reference_check_passes": true,
+      "e52_reference_exact_match_count": 64,
+      "e52_reference_numerical_tie_count": 0,
+      "original_posterior_updates_preserved": true,
+      "paired_likelihood_class_weight_updates_preserved": true,
+      "inference": "None: one reused chemical pool with dependent geometry cases; no confidence intervals, adoption gate or physical validation",
+      "descriptive_limits": "Whole paid sequential controllers with divergent own histories; no oracle, shuffle, retuning or causal attribution to uncertainty alone. Unknown label noise and uncalibrated costs. No further experiment or replacement is authorized."
+    }
+  ],
+  "limits": "Descriptive synthesis of saved outcomes, not new experiments or an adoption test. Primary and secondary interval families stay separate within each experiment; no pooling across adaptive experiments, no program-wide coverage guarantee, no subtraction of means from unmatched cohorts. Confirmed regret uses the best actually observed property, not necessarily the earlier KG mean-confirmation target. Network property-only actions require observed spectral parents; KG makes one optimized information action then charged confirmation/remainder EI. Its comparison with paired EI measures the net controller increment, including the different first action and the mean-confirmation detour, not an isolated acquisition-only causal effect. Normalized XRD/property prices are synthetic assumptions without laboratory calibration.",
+  "figure_png": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/reports/figures/spectral-replication-running-evidence.png",
+  "figure_svg": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/reports/figures/spectral-replication-running-evidence.svg"
+}

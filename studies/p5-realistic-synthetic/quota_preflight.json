@@ -1,0 +1,13 @@
+{
+  "filesystem": "head:/home",
+  "units": "KiB as reported by quota without -s",
+  "used_kib": 52878492,
+  "soft_limit_kib": 52428800,
+  "hard_limit_kib": 53477376,
+  "free_mib": 584.84765625,
+  "minimum_free_mib": 384,
+  "reviewed_small_archive_profile": true,
+  "headroom_passes": true,
+  "raw": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 52878492* 52428800 53477376   3days  568085       0       0        \n",
+  "checked_at_utc": "2026-12-04T15:57:59.304450+00:00"
+}

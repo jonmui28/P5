@@ -1,0 +1,25 @@
+{
+  "prepared_at_utc": "2026-12-04T04:22:41.344550+00:00",
+  "failed_job": "181417",
+  "failed_job_directory": "/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e48-v1-block-61f9c69526b9",
+  "failed_local_archive": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\failure-preservation\\failed-worker.tar.gz",
+  "failed_archive_sha256": "f1778bbde76d724fe3bbdb7b6dd42e38aced2238b4bc76f9228ab82118d24662",
+  "failed_files_manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e48-v1\\failure-preservation\\remote-files-before-copy.json",
+  "failed_files_manifest_sha256": "cc5f276abfeb5c2db06fe52fd10fa6dae776fc1a93315c9462d59940d47028a2",
+  "completed_job": "181366",
+  "cleanup_only_generated_stage": "/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e47-v1-block-9e0898739d77/stage",
+  "completed_job_directory": "/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e47-v1-block-9e0898739d77",
+  "keep_remote_files": [
+    "input.zip",
+    "result.zip",
+    "slurm.log"
+  ],
+  "local_result_archive": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_program_pool\\p5-spectral-replication-e47-v1\\p5-spectral-replication-e47-v1-block\\runs\\_campaigns\\p5-spectral-replication-e47-v1-block\\result.zip",
+  "local_result_sha256": "c8a43d8cb769795bbcc8fed3fc212c3427a0ea714e8841f9b4798dd16742f2bf",
+  "local_input_archive": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e47-v1\\collection-recovery\\remote-input.zip",
+  "local_input_sha256": "b479c7590d595662908d60400464c422bae7db9e9d034b48f113beb007007445",
+  "remote_result_sha256": "c8a43d8cb769795bbcc8fed3fc212c3427a0ea714e8841f9b4798dd16742f2bf",
+  "remote_input_sha256": "b479c7590d595662908d60400464c422bae7db9e9d034b48f113beb007007445",
+  "scientific_starts_added": 0,
+  "limits": "Only a redundant generated unpacked E47 staging copy is a cleanup candidate. Original compressed input/result archives remain on Locust and verified copies remain locally. Failed E48 remains failed, its complete partial working directory is archived without interpreting it as a completed result."
+}

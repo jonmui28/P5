@@ -1,0 +1,55 @@
+{
+  "status": "approved",
+  "formal_review_pass": 1,
+  "maximum_formal_review_passes": 3,
+  "reviewer": "independent scientific and implementation reviewer",
+  "approved_at_utc": "2026-12-05T12:22:59.720966+00:00",
+  "authorized_scientific_study_blocks": 1,
+  "maximum_submitted_or_uncertain_jobs": 1,
+  "resolved_cohort": {
+    "pool_size": 351,
+    "library_count": 32,
+    "starts": 2,
+    "full_budget_episodes": 768,
+    "experiments_per_episode": 20
+  },
+  "scientific_draws_or_fits_locally": 0,
+  "tests": {
+    "status": "pass",
+    "count": 33,
+    "source_bound_evidence": "test_review_result.json"
+  },
+  "conditions": [
+    "Fresh declared storage headroom check before reserving the one job",
+    "No automatic replacement/follow-up after any submitted or uncertain start",
+    "Frozen independent saved-source/trajectory audit before scientific interpretation",
+    "No economics, retrospective horizon/seed/endpoint changes, or one-step performance gate"
+  ],
+  "sha256": {
+    "generator.py": "3fcd052a5ef3e0c2bf47f3d5a45dff37c3d74ea892f624306fea42dbac33b1a9",
+    "joint_gp.py": "382e48af189bd75ac2b997e5076deb69970685166801e36662c5bd9077945ac2",
+    "controller.py": "9f4d8aa216d365d3176ff1e3e9ec10be7651cb958c929b24d588adf78f3d748c",
+    "worker.py": "be8e19a64aaf5b24e4ff5b6314ded2613b60fa1d531b8707e9bb5948f49fb8ec",
+    "config.json": "1925f62d734e544b1a309782fd4809c196bc44955cb55d35cd28eb711be84e1f",
+    "DESIGN.md": "a9303b4c43e50f6041703b482bc75759af7048081ca528870c3d340b09d3741b",
+    "SCIENTIFIC_SPEC.json": "31a220c2228fe64d905fa55047a672fca4dccd42d94eb9fcbada2583d67250ab",
+    "AUTHORIZATION.md": "57b0f3cb156fe83988bea50d23280ead7cf17168ebe7cbf8bdd36593ee4e29d1",
+    "EVALUATION_POLICY.md": "bbb23dccdd67a127345541494037ac0604fbcfed49d9376055d4b18b0949b424",
+    "trajectory_verifier.py": "369fb593cb826f7ab4b1cc044d3042f944977109f3f8f6d90840f7302834efa8",
+    "test_trajectory_verifier.py": "66b38e4b352449caa6ee21cb2bd42253219de22bcbe132de9e0d5054712ad6e0",
+    "test_bridge.py": "b8b10eab816d756d831048e9728f8f30e375acc884b3a90fd7eec91a15d4386b",
+    "dispatch.py": "fb84977dfec08a0a06c4cb2c9c9cc5e14ae6fce38112f9117a99c5873b2cbb6f",
+    "remote_entry.py": "49a0d8c50072c7bcc0d01806951f0a136b5eab29d5004bcbded964877a93676e",
+    "remote_inputs.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+    "remote_input_verification.json": "8658d529567f043fc8805f1c4541685a51afea53a6ea47665ba5ee1b122cff9a",
+    "test_dispatch.py": "1df7f0f014853c48bbd462976154d96b1241e800213071f148afc208b30248ef",
+    "storage_profile.py": "f2114723c74b2cd2c0cf98b7c4d994a7d7addf35030220c462594e974e62b01f",
+    "STORAGE_PROFILE.json": "8e166949f38ce1163ba8c2155898317108e7515a020f8921420b2fa17877107f",
+    "test_storage_profile.py": "1e4cab979c49c6409c450afb1eb392046e8c3247d4f36e6cbf2f6ee83f1b98df",
+    "resource_fixture.py": "f3ef09ae4f43852ca7aebf3b943867ba1efcda08f5edc56a7f4e31904f3d2ea8",
+    "resource_fixture_result.json": "5d77f456cea9dd5820dfd8b84e819049de1591b5caf0393384f17356a9fe20d7",
+    "resource_source_continuity.json": "150cc68eaf912fc4e877c07e7d63d262b67d19210916f5dcd0f05036bb60171d",
+    "test_review_result.json": "c4271e23a7968a37f68c455ace2a23f81ec7aefb249f44ded23485a233976f3f",
+    "progress.py": "7e04bd314d0e2d90d865b5080b68cf779408ae9907007df33955a057d0673765"
+  }
+}

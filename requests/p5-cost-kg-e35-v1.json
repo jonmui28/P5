@@ -1,0 +1,32 @@
+{
+  "number": 35,
+  "slug": "synthetic-d-update-audit",
+  "title": "One-action recommendation-value and fantasy-calibration audit",
+  "question": "Do the fitted KG model's expected XRD update values correspond to realized recommendation improvements on fresh nonlinear Synthetic D libraries?",
+  "why": "Experiment33 improved initial marginal coverage to84-85% but composition-only EI still beat KG in all4SyntheticD cells. Experiment34 showed that optional rather than forced spectral initialization can avoid a major Gaussian cost penalty at price1, while cheap null XRD still harmed property-start KG versus EI(+0.0286,[0.0071,0.0602]) and cheap informative improvement remained uncertain. Initialization economics alone therefore does not validate auxiliary value predictions. The last diagnostic directly tests predicted versus realized updates on fresh nonlinear materials states, using independent score estimates and selections frozen before branch truth. Read-only scientific/code review found no material blocker; a mocked-generator integration fixture verifies commitments, isolated branch costs, confirmation and gain calculations.",
+  "design": "Use32 fresh native/null Synthetic D libraries,3starts,25geometry-selected candidates and6 paid initial pairs with frozen PCA/GLS. Freeze4selected actions perstate/price before any branchtruth:jointcostKG,propertyKG,propertyEI,pureXRD-KG. Clone the same posterior, reveal exactlyone action perbranch, optionallyconfirm its recommendation but OMIT extraEI reserve spending. PrimaryG=[trueproperty(newrecommendation)-trueproperty(oldrecommendation)]/actioncost; positivejoint-minus-control favorsKG. Two contrasts per4cells give8primaryfamily. Independent highprecision modelKG minus realizedmodelmaxchange and minus realizedtruegain forms separate32calibrationfamily. All realizedchanges can be negative and are not 'true KG'. Same rawKG estimates acrossprices; F4096base/F16384independent audit.1536counterfactual one-action branches in one replay, NOT fullBOefficacy. Stop at10totalstarts after this call.",
+  "worker": "kg_voi_audit.py",
+  "protocol_file": "e35_protocol.md",
+  "library_count": 32,
+  "parameters": {
+    "truth_mode": "synthetic_d",
+    "pool_size": 25,
+    "conditions": {
+      "native": {
+        "case": "native"
+      },
+      "null": {
+        "case": "null"
+      }
+    },
+    "initial_pairs": 6,
+    "fit_mode": "initial_plugin",
+    "fit_style": "gls_grid",
+    "xrd_prices": [
+      0.25,
+      1.0
+    ],
+    "fantasies": 4096,
+    "audit_fantasies": 16384
+  }
+}

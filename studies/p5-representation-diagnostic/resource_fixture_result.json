@@ -1,0 +1,28 @@
+{
+  "scope": "Full-size FABRICATED fixture only; no actual scientific input opened",
+  "rows": 921,
+  "channels": 89,
+  "datasets": 7,
+  "cases": 32,
+  "training_counts": [
+    6,
+    10
+  ],
+  "models": [
+    "composition",
+    "pca2",
+    "full_spectrum"
+  ],
+  "model_predictions": 1344,
+  "elapsed_seconds": 60.90470719999939,
+  "peak_working_set_bytes_windows": 148709376,
+  "output_bytes": 69676898,
+  "output_files": 901,
+  "all_structural_checks_pass": true,
+  "implementation_sha256": {
+    "predictor.py": "e9e6a3dca7bcf20b8a7ff0af7afc9327c7aedb7607b49d5efe192e14acb058d0",
+    "worker.py": "6e4fa3f034519cd6b4d4c92ade546122556e1e2a6b1b1b0a94d1d90c7862a24f"
+  },
+  "platform": "Windows-10-10.0.26300-SP0",
+  "limit": "Planning estimate on fabricated data, not a resource guarantee; reviewed Locust ceilings remain mandatory"
+}

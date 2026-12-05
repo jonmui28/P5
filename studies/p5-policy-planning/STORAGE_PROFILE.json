@@ -1,0 +1,15 @@
+{
+  "profile": "p5_policy_planning_scratch_trace_v1",
+  "minimum_free_mib": 128,
+  "maximum_fabricated_output_mib": 64,
+  "stage_output_and_result_archive_allowance_mib": 64,
+  "copied_source_input_allowance_mib": 0,
+  "uploaded_and_extracted_code_allowance_mib": 16,
+  "logs_and_metadata_allowance_mib": 8,
+  "additional_reserve_mib": 40,
+  "evidence": "resource_fixture_result.json",
+  "preserve_historical_files": true,
+  "scope": "New prospectively reviewed scratch-worker profile. Raw scientific output stays in private compute-node scratch; only code and returned ZIP use HOME. Require complete fabricated raw output and returned ZIP each <=64MiB, fresh per-user HOME hard-quota headroom >=128MiB and compute scratch >=1GiB before fields. Home allowances:64MiBZIP+16code+8logs+40reserve. No historical files/guards changed.",
+  "minimum_compute_scratch_free_mib": 1024,
+  "raw_outputs_in_private_compute_scratch": true
+}

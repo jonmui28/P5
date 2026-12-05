@@ -1,0 +1,53 @@
+{
+  "number": 46,
+  "title": "Independent cheap-XRD paired-EI replication and resource pilot",
+  "question": "Does nonlinear paired EI reproducibly improve confirmed native outcomes over composition EI at equal total budget, and can null-spectrum harm be bounded while testing KG's meaningful incremental value separately?",
+  "why": "E45 found a cheap-XRD native gain but essentially the same outcomes for KG and paired EI; null harm remained uncertain. Both the final analyst and independent design reviewer prioritize fresh replication and null assurance. Begin with a128-library independent replication/resourcepilot, then use analyzed variance and measured timings to size any larger trial. Practical cost ratio remains uncalibrated because P5's target property is synthetic.",
+  "worker": "replication_worker.py",
+  "protocol_file": "e46_protocol.md",
+  "library_count": 128,
+  "sources": [
+    "common.py",
+    "diagnostic.py",
+    "nonlinear.py",
+    "posterior_audit.py",
+    "conditional_network.py",
+    "parent_known_network.py",
+    "function_network_audit.py",
+    "replication_worker.py",
+    "test_replication_worker.py",
+    "kg_materials.py",
+    "transfer_models.py",
+    "cost_aware_kg.py",
+    "kg_precision.py",
+    "kg_mixture.py",
+    "kg_fitted.py"
+  ],
+  "tests": [
+    "test_replication_worker.py"
+  ],
+  "parameters": {
+    "pool_size": 49,
+    "conditions": [
+      "native",
+      "null"
+    ],
+    "initial_pairs": 6,
+    "starts": 1,
+    "xrd_price": 0.01,
+    "total_budget": 10.5,
+    "incremental_budget": 4.44,
+    "fantasies": 256,
+    "audit_fantasies": 1024,
+    "ei_order": 32,
+    "kg_library_count": 128,
+    "save_evaluator_truth": true,
+    "readiness_thresholds": {
+      "native_improvement": 0.01,
+      "null_harm_upper": 0.02,
+      "kg_meaningful_increment": 0.01,
+      "min_action_agreement_each_condition": 0.8
+    }
+  },
+  "revision": 2
+}

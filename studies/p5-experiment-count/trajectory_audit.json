@@ -1,0 +1,294 @@
+{
+  "status": "pass",
+  "checked_at_utc": "2026-12-05T09:40:05.565266+00:00",
+  "verifier_sha256": "ac021cee3c8e1e885d7259504036a9575adf7d49c71ad8c3d5e470dd6bdb5ff9",
+  "config_sha256": "94be964d799abd4c478598931cd77333b3498afecab54e890bd3de9bfd1ee681",
+  "episode_index_sha256": "6a3f6fdb2f1f42f03e2389df92825f19f404f813b365c962b2a3e8fa6d550f07",
+  "verified_full_episodes": 70,
+  "verified_expensive_experiments": 1400,
+  "verified_adaptive_decisions": 980,
+  "model_refits": 0,
+  "pca_refits": 0,
+  "primary_endpoint": "Terminal confirmed finite-pool simple regret after exactly20 synthesis/property experiments",
+  "economic_advantage_studied": false,
+  "evaluator_pool_ranges": {
+    "synthetic-61001-clean": {
+      "minimum": -2.8130362837611558,
+      "maximum": 3.684280739350051,
+      "range": 6.497317023111207
+    },
+    "synthetic-61001-leading_signal": {
+      "minimum": -3.0697292474363964,
+      "maximum": 4.137341995106511,
+      "range": 7.2070712425429075
+    },
+    "synthetic-61002-clean": {
+      "minimum": -4.116353729659463,
+      "maximum": 3.0483928782212057,
+      "range": 7.1647466078806685
+    },
+    "synthetic-61002-leading_signal": {
+      "minimum": -3.263622069534927,
+      "maximum": 3.6238800685408155,
+      "range": 6.887502138075742
+    },
+    "synthetic-61003-clean": {
+      "minimum": -3.2889096386118,
+      "maximum": 3.9863441803944255,
+      "range": 7.275253819006226
+    },
+    "synthetic-61003-leading_signal": {
+      "minimum": -2.0248892194296046,
+      "maximum": 4.684335250763623,
+      "range": 6.709224470193227
+    },
+    "measured-feco-coercivity": {
+      "minimum": 1.2791000000000001,
+      "maximum": 10.056000000000001,
+      "range": 8.776900000000001
+    }
+  },
+  "initial_pool_optimum_by_episode": {
+    "measured-feco-coercivity--case-00--composition_ei": false,
+    "measured-feco-coercivity--case-00--paired_ei_intact": false,
+    "measured-feco-coercivity--case-00--paired_ei_shuffled": false,
+    "measured-feco-coercivity--case-00--paired_kg_intact": false,
+    "measured-feco-coercivity--case-00--paired_kg_shuffled": false,
+    "measured-feco-coercivity--case-01--composition_ei": false,
+    "measured-feco-coercivity--case-01--paired_ei_intact": false,
+    "measured-feco-coercivity--case-01--paired_ei_shuffled": false,
+    "measured-feco-coercivity--case-01--paired_kg_intact": false,
+    "measured-feco-coercivity--case-01--paired_kg_shuffled": false,
+    "synthetic-61001-clean--case-00--composition_ei": false,
+    "synthetic-61001-clean--case-00--paired_ei_intact": false,
+    "synthetic-61001-clean--case-00--paired_ei_shuffled": false,
+    "synthetic-61001-clean--case-00--paired_kg_intact": false,
+    "synthetic-61001-clean--case-00--paired_kg_shuffled": false,
+    "synthetic-61001-clean--case-01--composition_ei": false,
+    "synthetic-61001-clean--case-01--paired_ei_intact": false,
+    "synthetic-61001-clean--case-01--paired_ei_shuffled": false,
+    "synthetic-61001-clean--case-01--paired_kg_intact": false,
+    "synthetic-61001-clean--case-01--paired_kg_shuffled": false,
+    "synthetic-61001-leading_signal--case-00--composition_ei": false,
+    "synthetic-61001-leading_signal--case-00--paired_ei_intact": false,
+    "synthetic-61001-leading_signal--case-00--paired_ei_shuffled": false,
+    "synthetic-61001-leading_signal--case-00--paired_kg_intact": false,
+    "synthetic-61001-leading_signal--case-00--paired_kg_shuffled": false,
+    "synthetic-61001-leading_signal--case-01--composition_ei": false,
+    "synthetic-61001-leading_signal--case-01--paired_ei_intact": false,
+    "synthetic-61001-leading_signal--case-01--paired_ei_shuffled": false,
+    "synthetic-61001-leading_signal--case-01--paired_kg_intact": false,
+    "synthetic-61001-leading_signal--case-01--paired_kg_shuffled": false,
+    "synthetic-61002-clean--case-00--composition_ei": false,
+    "synthetic-61002-clean--case-00--paired_ei_intact": false,
+    "synthetic-61002-clean--case-00--paired_ei_shuffled": false,
+    "synthetic-61002-clean--case-00--paired_kg_intact": false,
+    "synthetic-61002-clean--case-00--paired_kg_shuffled": false,
+    "synthetic-61002-clean--case-01--composition_ei": false,
+    "synthetic-61002-clean--case-01--paired_ei_intact": false,
+    "synthetic-61002-clean--case-01--paired_ei_shuffled": false,
+    "synthetic-61002-clean--case-01--paired_kg_intact": false,
+    "synthetic-61002-clean--case-01--paired_kg_shuffled": false,
+    "synthetic-61002-leading_signal--case-00--composition_ei": false,
+    "synthetic-61002-leading_signal--case-00--paired_ei_intact": false,
+    "synthetic-61002-leading_signal--case-00--paired_ei_shuffled": false,
+    "synthetic-61002-leading_signal--case-00--paired_kg_intact": false,
+    "synthetic-61002-leading_signal--case-00--paired_kg_shuffled": false,
+    "synthetic-61002-leading_signal--case-01--composition_ei": false,
+    "synthetic-61002-leading_signal--case-01--paired_ei_intact": false,
+    "synthetic-61002-leading_signal--case-01--paired_ei_shuffled": false,
+    "synthetic-61002-leading_signal--case-01--paired_kg_intact": false,
+    "synthetic-61002-leading_signal--case-01--paired_kg_shuffled": false,
+    "synthetic-61003-clean--case-00--composition_ei": false,
+    "synthetic-61003-clean--case-00--paired_ei_intact": false,
+    "synthetic-61003-clean--case-00--paired_ei_shuffled": false,
+    "synthetic-61003-clean--case-00--paired_kg_intact": false,
+    "synthetic-61003-clean--case-00--paired_kg_shuffled": false,
+    "synthetic-61003-clean--case-01--composition_ei": false,
+    "synthetic-61003-clean--case-01--paired_ei_intact": false,
+    "synthetic-61003-clean--case-01--paired_ei_shuffled": false,
+    "synthetic-61003-clean--case-01--paired_kg_intact": false,
+    "synthetic-61003-clean--case-01--paired_kg_shuffled": false,
+    "synthetic-61003-leading_signal--case-00--composition_ei": false,
+    "synthetic-61003-leading_signal--case-00--paired_ei_intact": false,
+    "synthetic-61003-leading_signal--case-00--paired_ei_shuffled": false,
+    "synthetic-61003-leading_signal--case-00--paired_kg_intact": false,
+    "synthetic-61003-leading_signal--case-00--paired_kg_shuffled": false,
+    "synthetic-61003-leading_signal--case-01--composition_ei": false,
+    "synthetic-61003-leading_signal--case-01--paired_ei_intact": false,
+    "synthetic-61003-leading_signal--case-01--paired_ei_shuffled": false,
+    "synthetic-61003-leading_signal--case-01--paired_kg_intact": false,
+    "synthetic-61003-leading_signal--case-01--paired_kg_shuffled": false
+  },
+  "numerical_kg_diagnostics_by_episode": {
+    "measured-feco-coercivity--case-00--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 3,
+      "leading_exact_ties": 3,
+      "first_64_128_agreement": true
+    },
+    "measured-feco-coercivity--case-00--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "measured-feco-coercivity--case-01--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 1,
+      "leading_exact_ties": 1,
+      "first_64_128_agreement": true
+    },
+    "measured-feco-coercivity--case-01--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61001-clean--case-00--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 4,
+      "leading_exact_ties": 4,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61001-clean--case-00--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61001-clean--case-01--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61001-clean--case-01--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61001-leading_signal--case-00--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 3,
+      "leading_exact_ties": 3,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61001-leading_signal--case-00--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 1,
+      "leading_exact_ties": 1,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61001-leading_signal--case-01--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 2,
+      "leading_exact_ties": 2,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61001-leading_signal--case-01--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 3,
+      "leading_exact_ties": 3,
+      "first_64_128_agreement": false
+    },
+    "synthetic-61002-clean--case-00--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": false
+    },
+    "synthetic-61002-clean--case-00--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61002-clean--case-01--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61002-clean--case-01--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61002-leading_signal--case-00--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61002-leading_signal--case-00--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61002-leading_signal--case-01--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 2,
+      "leading_exact_ties": 2,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61002-leading_signal--case-01--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": false
+    },
+    "synthetic-61003-clean--case-00--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61003-clean--case-00--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": false
+    },
+    "synthetic-61003-clean--case-01--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61003-clean--case-01--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61003-leading_signal--case-00--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 4,
+      "leading_exact_ties": 4,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61003-leading_signal--case-00--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 0,
+      "leading_exact_ties": 0,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61003-leading_signal--case-01--paired_kg_intact": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 5,
+      "leading_exact_ties": 5,
+      "first_64_128_agreement": true
+    },
+    "synthetic-61003-leading_signal--case-01--paired_kg_shuffled": {
+      "kg_decisions": 13,
+      "all_gains_exact_zero": 1,
+      "leading_exact_ties": 1,
+      "first_64_128_agreement": true
+    }
+  },
+  "limits": "No GP/PCA or KG re-integration. Verifies saved source/encoder algebra, full count/availability/action/state commitments, terminal outcomes and curves; no one-step performance gate or independent physical-population claim."
+}

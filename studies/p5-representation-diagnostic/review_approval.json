@@ -1,0 +1,45 @@
+{
+  "status": "approved",
+  "reviewer": "/root/realistic_synthetic_review",
+  "formal_review_pass": 2,
+  "maximum_review_passes": 3,
+  "prior_pass": "Corrections requested for aggregate decision gate, tie/selection diagnostics and finalizer input inventory; all corrected before approval",
+  "approved_at_utc": "2026-12-04T17:51:48.955018+00:00",
+  "scope": "One source-bound Locust representation and one-candidate-selection diagnostic; no BO escalation or automatic retry",
+  "sha256": {
+    "predictor.py": "e9e6a3dca7bcf20b8a7ff0af7afc9327c7aedb7607b49d5efe192e14acb058d0",
+    "worker.py": "6e4fa3f034519cd6b4d4c92ade546122556e1e2a6b1b1b0a94d1d90c7862a24f",
+    "config.json": "8d33131ecb3bd1bc54c707399c5b7e4ec255cb942540081c637703833e2716bb",
+    "DESIGN.md": "0e2bf55abdefc88d88edc98aeed9a47a52e880f6331d304bce6c6ce366351894",
+    "dispatch.py": "7f8bd51a2e4981b8edbdf46e755ddfb14d740b808cc2462ce72bcbff1a25ae86",
+    "remote_entry.py": "3fe561f932388616efe44f38466365259c9113107ce44e062826fb74b9b7c068",
+    "remote_inputs.json": "d4b5f669e525eab1b20b9b16f457b94bf8ef985a74f5279f1cd6e6e863ba2005",
+    "AUTHORIZATION.md": "f894bd8bbc116b2fb5048afa4c3f3bfa8e639d65104345596d10f0e9ee8a3e10",
+    "data/e52_geometry_and_pairing_plan.json": "32058d7922c1feef843d1e71df6ffad8b9f81e97a46fe120cedf067af41a667f",
+    "audit_saved_e54.py": "cc1bf5b6f477476737b8922bcb2bb8ef04b42b2d8ee37ff3a9eeb8935f857647",
+    "test_audit_saved_e54.py": "5237f607068f17bc3ba32028ab45600fd3a20c08e999ea4ee72a4baf1bf3e317",
+    "e54-saved-audit/audit.json": "014178c06a740529439ec80255223afe3d18e2489c90e989298391e8dbb0d351",
+    "e54-saved-audit/E54_RANKING_AUDIT.md": "a882f0901ff148e55aa27bf58ef0fc4dd8d70be2a28629d0b4447b2ab9af631f",
+    "test_predictor.py": "0ab884e1c9c74ab7fc4bf012c824d6d0275f7bb9de5f53a3e502d73ded1fd023",
+    "test_dispatch.py": "d0cb59f54c1ee1097ea70846b3e421bc55c84d700454d3ba1fd1978a392e03f6",
+    "resource_fixture.py": "fba4be9e0dca76c885e1ec13f469d43ccc79029e3f6e379eda8d8d3f23fab113",
+    "resource_fixture_result.json": "344963305f65302269f067255a97e5be103ea8f7cbb24d3fc0ffce5d875484a7",
+    "saved_results_verifier.py": "4c7c2296e540823c797ac2152c711e8370d33b486be0812626c8bc0951579ca7",
+    "test_saved_results_verifier.py": "2dea878a7a5ee16914e4036709c0e46a4d990f380df3513c81ed735d0c783b42",
+    "verify_remote_inputs.py": "a81e54232307324f3fb992fc5c780a89f01ed13fa7c6a54dd3625f833bbc96d0",
+    "remote_input_verification.json": "2d9d4b18ff1b6db0ba77d46f233f8d65fdd90cd580b184f330e2dd4c79f2bc89"
+  },
+  "validation": {
+    "independently_passed_fabricated_tests": 24,
+    "actual_data_gp_or_pca_fits_locally": 0,
+    "saved_E54_audit_refits": 0
+  },
+  "post_run_requirement": "Independent saved_results_verifier certificate plus final terminal Slurm/source/resource/output audit",
+  "qualifications": [
+    "Oracle candidate spectra are unpaid and infeasible for operational cost claims",
+    "The common GP family is new, not the historical P5 mixture reproduction",
+    "Source-conditioned seeds and reused measured starts are dependent; no independent physical population claims",
+    "Only selected-one decision gain can satisfy primary engineering gates; RMSE/top-decile gains cannot rescue them",
+    "Positive gates recommend considering a future paid BO grant but never authorize execution"
+  ]
+}

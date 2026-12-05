@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-cost-kg-e33-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "question": "Does initial-data-only covariance-aware fitting improve property calibration and the cost-aware KG policy relative to the legacy joint fit and property-only EI?",
+  "max_experiments": 1,
+  "previous_experiments": 32,
+  "approval_scope": "experiment",
+  "review_every": 1,
+  "planning_iterations": 3,
+  "prior_evidence": "programs/p5-cost-kg-e33-v1-evidence.json",
+  "ssh_profile": "programs/locust-worker.json",
+  "candidates": [
+    {
+      "directory": "runs/_program_pool/p5-cost-kg-e33-v1/p5-cost-kg-synthetic-d-covariance-fit-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md"
+    }
+  ]
+}

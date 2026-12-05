@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-cost-kg-e28-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "question": "Does the cheap informative-XRD advantage over property-only policies reproduce on fresh libraries with higher numerical precision?",
+  "max_experiments": 1,
+  "previous_experiments": 27,
+  "approval_scope": "experiment",
+  "review_every": 1,
+  "planning_iterations": 3,
+  "prior_evidence": "programs/p5-cost-kg-e28-v1-evidence.json",
+  "ssh_profile": "programs/locust-worker.json",
+  "candidates": [
+    {
+      "directory": "runs/_program_pool/p5-cost-kg-e28-v1/p5-cost-kg-precision-replication-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md"
+    }
+  ]
+}

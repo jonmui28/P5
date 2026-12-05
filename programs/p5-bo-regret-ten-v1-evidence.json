@@ -1,0 +1,4478 @@
+{
+  "schema_version": 1,
+  "source": "replay",
+  "question": "Does fixed alternating structure-informed EI/ALC reduce property simple regret at matched total cost, beyond strong BO baselines and spectrum controls?",
+  "remaining_measurements": 10,
+  "context": {
+    "scope": "Prior spectral learning is not evidence of BO improvement."
+  },
+  "evidence": [
+    {
+      "id": "p5-phase1-reconstruction",
+      "kind": "comparison",
+      "details": {
+        "report": "experiments/p5-phase1-structure-results.md",
+        "judgment": "168 successful pipelines, 320 distinct virtual training pairs and 176 held-out spectra, no property input. Four softened maps, two disjoint training histories, shared 44 held-out rows per map. Relative-to-measured-norm NRMSE, lower better. Averages are descriptive.",
+        "nrmse": [
+          [
+            10,
+            0.302,
+            0.2042,
+            0.2065
+          ],
+          [
+            20,
+            0.1607,
+            0.134,
+            0.1345
+          ],
+          [
+            40,
+            0.0795,
+            0.1067,
+            0.1068
+          ]
+        ],
+        "columns": [
+          "pairs",
+          "PCA+ridge",
+          "PIMA K=1",
+          "PIMA K=3"
+        ]
+      }
+    },
+    {
+      "id": "p5-phase1-gates",
+      "kind": "diagnostic",
+      "details": {
+        "votes": {
+          "k3_prediction": "0/4",
+          "k3_clustering": "0/4",
+          "k1_prediction": "0/4",
+          "k1_geometry": "0/4",
+          "harder_benchmark": "4/4"
+        },
+        "criteria": "Approved Phase 1 rule recommends PCA plus ridge as reference and a composition-dependent peak-shift counterfactual, calibrated to original widths/grid resolution and checked to depart materially from rank two. Min external ARI across six K3 partitions on each map: 0.223\u20130.397 versus 0.50 criterion. K3 occupancy alone does not show useful clusters.",
+        "limitation": "These already used maps are a descriptive screen. A fresh split or independent seeded maps is needed to support generalization."
+      }
+    },
+    {
+      "id": "p4-generator",
+      "kind": "initial",
+      "details": {
+        "model": "177-point composition grid, 281-channel diffraction grid, three fixed normalized phase fingerprints, smooth phase fractions, noiseless linear spectral mixture.",
+        "reference": "https://github.com/jonmui28/P4/blob/13ab5eca18ebfe835e36b4794f54b9be352ddb00/benchmarks/synthetic-d-transfer/generate.py",
+        "oracle": "P4 #37 found that two PCs recover simulated phase fractions to numerical precision. Phase truth belongs to the generator/evaluator only."
+      }
+    },
+    {
+      "id": "exp01-strength-and-votes",
+      "kind": "diagnostic",
+      "details": {
+        "rules": "Tail variance beyond PC 2 at least 5% in the same three maps that satisfy 10% shifted gain and at least +5 pp shifted-minus-zero gain against both PCA ranks. Overall benchmark strength passed in three maps. The full gate passed in only one, so stop peak-shift line.",
+        "rank_tail_by_map": {
+          "719031": 0.062478402374008694,
+          "1849067": 0.1550832260160128,
+          "3940219": 0.05808483408934679,
+          "6077381": 0.03482758367983786
+        },
+        "decision": {
+          "votes": [
+            {
+              "map": 719031,
+              "strength_pass": true,
+              "comparisons": [
+                {
+                  "reference": "pca2",
+                  "zero_gain": -0.277480880594585,
+                  "shifted_gain": 0.3354198282204447,
+                  "increase_percentage_points": 61.29007088150297,
+                  "pass": true
+                },
+                {
+                  "reference": "pca8",
+                  "zero_gain": -0.2774808805945854,
+                  "shifted_gain": -0.13027925316718592,
+                  "increase_percentage_points": 14.720162742739952,
+                  "pass": false
+                }
+              ],
+              "pass": false
+            },
+            {
+              "map": 1849067,
+              "strength_pass": true,
+              "comparisons": [
+                {
+                  "reference": "pca2",
+                  "zero_gain": 0.07095120532936872,
+                  "shifted_gain": 0.391083556200837,
+                  "increase_percentage_points": 32.01323508714683,
+                  "pass": true
+                },
+                {
+                  "reference": "pca8",
+                  "zero_gain": 0.07095120532936883,
+                  "shifted_gain": 0.24647566436723778,
+                  "increase_percentage_points": 17.552445903786897,
+                  "pass": true
+                }
+              ],
+              "pass": true
+            },
+            {
+              "map": 3940219,
+              "strength_pass": true,
+              "comparisons": [
+                {
+                  "reference": "pca2",
+                  "zero_gain": 0.1988238140728077,
+                  "shifted_gain": 0.373229875416915,
+                  "increase_percentage_points": 17.44060613441073,
+                  "pass": true
+                },
+                {
+                  "reference": "pca8",
+                  "zero_gain": 0.19882381407280791,
+                  "shifted_gain": 0.14273554604182637,
+                  "increase_percentage_points": -5.608826803098155,
+                  "pass": false
+                }
+              ],
+              "pass": false
+            },
+            {
+              "map": 6077381,
+              "strength_pass": false,
+              "comparisons": [
+                {
+                  "reference": "pca2",
+                  "zero_gain": 0.16203126454657235,
+                  "shifted_gain": 0.44676914570409343,
+                  "increase_percentage_points": 28.473788115752107,
+                  "pass": true
+                },
+                {
+                  "reference": "pca8",
+                  "zero_gain": 0.1620312645465728,
+                  "shifted_gain": 0.2298017640823674,
+                  "increase_percentage_points": 6.7770499535794615,
+                  "pass": true
+                }
+              ],
+              "pass": false
+            }
+          ],
+          "passing_maps": 1,
+          "advance": false
+        }
+      }
+    },
+    {
+      "id": "exp02-forecast-results",
+      "kind": "comparison",
+      "details": {
+        "metric": "Per-row spectrum L2 error divided by true spectrum L2 norm, average over 44 rows per history and then the two histories per map. Not the pooled NRMSE used in Experiment 01.",
+        "equal_map_means": {
+          "10": {
+            "pca": 0.22965721215947443,
+            "pima_k1": 0.16808629455342025,
+            "kernel_ridge": 0.11458144055221496
+          },
+          "20": {
+            "pca": 0.09130202519083992,
+            "pima_k1": 0.09380607383941543,
+            "kernel_ridge": 0.05110518368637127
+          }
+        },
+        "map_results_and_gains": [
+          {
+            "map": 8202601,
+            "budgets": {
+              "10": {
+                "mean_errors": {
+                  "pima_k1": 0.0916996244306258,
+                  "pca": 0.15699323091205222,
+                  "kernel_ridge": 0.07961732199200112
+                },
+                "pima_vs_pca_gain": 0.41590077547995663,
+                "pima_vs_kernel_gain": -0.15175469528902963,
+                "kernel_vs_pca_gain": 0.4928614340283064
+              },
+              "20": {
+                "mean_errors": {
+                  "pima_k1": 0.07149397773627836,
+                  "pca": 0.07013972892224438,
+                  "kernel_ridge": 0.04938473780287812
+                },
+                "pima_vs_pca_gain": -0.019307870658229698,
+                "pima_vs_kernel_gain": -0.44769377984045344,
+                "kernel_vs_pca_gain": 0.2959092006525269
+              }
+            },
+            "pima_pass": false,
+            "kernel_pass": true
+          },
+          {
+            "map": 8202602,
+            "budgets": {
+              "10": {
+                "mean_errors": {
+                  "pima_k1": 0.26947258526489,
+                  "pca": 0.3156336088432756,
+                  "kernel_ridge": 0.15557951884887702
+                },
+                "pima_vs_pca_gain": 0.14624875895680167,
+                "pima_vs_kernel_gain": -0.7320569394911394,
+                "kernel_vs_pca_gain": 0.5070882362019682
+              },
+              "20": {
+                "mean_errors": {
+                  "pima_k1": 0.1312476798098046,
+                  "pca": 0.09424272945447976,
+                  "kernel_ridge": 0.0281680137124234
+                },
+                "pima_vs_pca_gain": -0.39265575784494455,
+                "pima_vs_kernel_gain": -3.659458105557449,
+                "kernel_vs_pca_gain": 0.7011120764914938
+              }
+            },
+            "pima_pass": false,
+            "kernel_pass": true
+          },
+          {
+            "map": 8202603,
+            "budgets": {
+              "10": {
+                "mean_errors": {
+                  "pima_k1": 0.09606930511416358,
+                  "pca": 0.1869906627989149,
+                  "kernel_ridge": 0.06280252540334903
+                },
+                "pima_vs_pca_gain": 0.48623474736022454,
+                "pima_vs_kernel_gain": -0.5297044903395007,
+                "kernel_vs_pca_gain": 0.6641408481936593
+              },
+              "20": {
+                "mean_errors": {
+                  "pima_k1": 0.06569535984287897,
+                  "pca": 0.06807924604377665,
+                  "kernel_ridge": 0.031096527776030496
+                },
+                "pima_vs_pca_gain": 0.03501634256297104,
+                "pima_vs_kernel_gain": -1.1126268603376865,
+                "kernel_vs_pca_gain": 0.5432304324281932
+              }
+            },
+            "pima_pass": false,
+            "kernel_pass": true
+          },
+          {
+            "map": 8202604,
+            "budgets": {
+              "10": {
+                "mean_errors": {
+                  "pima_k1": 0.2151036634040016,
+                  "pca": 0.25901134608365495,
+                  "kernel_ridge": 0.16032639596463266
+                },
+                "pima_vs_pca_gain": 0.1695203061315782,
+                "pima_vs_kernel_gain": -0.3416609417918468,
+                "kernel_vs_pca_gain": 0.38100628258635905
+              },
+              "20": {
+                "mean_errors": {
+                  "pima_k1": 0.10678727796869979,
+                  "pca": 0.13274639634285892,
+                  "kernel_ridge": 0.09577145545415307
+                },
+                "pima_vs_pca_gain": 0.19555422285898916,
+                "pima_vs_kernel_gain": -0.11502198084292581,
+                "kernel_vs_pca_gain": 0.27853818941499964
+              }
+            },
+            "pima_pass": false,
+            "kernel_pass": true
+          }
+        ],
+        "limits": "Single PIMA initialization; train-only KRR bandwidth and penalty tuning, frozen Phase 1 PCA+ridge; smooth fixed fingerprints reused across maps. Passive histories. No acquisition or property claim."
+      }
+    },
+    {
+      "id": "exp02-gate-decision",
+      "kind": "diagnostic",
+      "details": {
+        "decision": "carry_forward_direct_kernel_ridge",
+        "pima_passing_maps": 0,
+        "kernel_passing_maps": 4,
+        "rule": "At least 3 same maps at both 10 and 20 pairs with >=5% relative gain. PIMA needed both references, direct kernel ridge needed frozen PCA+ridge. Direct kernel ridge also beat PIMA on all map/budget combinations. Do not schedule the gated neural ablation or reopen Experiment 01."
+      }
+    },
+    {
+      "id": "p5-portfolio-review",
+      "kind": "diagnostic",
+      "details": {
+        "record": "programs/p5-structure-eight-review.json",
+        "constraints": "Program starts with the registered lead comparison. Apply the reviewed priority rules after the lead. Each optional factor comparison can change a choice about noise, prediction emphasis, kernel updates, restricted sampling, starting coverage or surface sharpness. Use additional slots for unresolved registered decisions while available. The standalone Experiment 03 is outside this program.",
+        "decision": "Begin with slot 1 under the prospective program approval. After an ALC lead, prioritize slot 2 to ask whether integrating variance across the surface earns the gain over marginal selection. After a control lead, prioritize slot 3 to ask whether that control retains its advantage from a spread start. Use the registered direct spread-start intervals to answer persistence. After an inconclusive lead comparison, use slot 3 if its intervals still allow a meaningful advantage and start geometry could change the choice. After practical equivalence, continue only if a registered operating condition matters to the intended use and its result could change a decision. Before each remaining slot, record one unresolved question, the evidence from completed slots that leaves it open, and the result that would change the acquisition or fitting choice. Select the unused comparison that directly answers it, using numerical order to break ties. Use all eight slots while such questions remain. Stay stopped when no unused comparison can change a decision, when the only informative comparison lacks a verified prerequisite, or at eight new slots. Keep peak shift stopped and PIMA closed under every outcome. The factory handles setup and the researcher reviews at the cap or before any route outside the approved program."
+      }
+    },
+    {
+      "id": "program:p5-structure-01-policy-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Can integrated variance reduction outperform maximin and random selection across the XRD learning curve?",
+        "status": "complete",
+        "response_sha256": "1c8ed831b507439827b00193947a7994de4d9c3dd802f2bcce254dbd1badfbc4",
+        "result_sha256": "9f5054729c2a8bf56d5e4209c3555727aab8f052a65aee0c321a39dcf1919f2a",
+        "mlflow_run_id": "3dc4c34d2c9c45209e5f7cb0b30f7e5d",
+        "observations": {
+          "completed_trajectories": 216,
+          "validation_fits": 2592,
+          "regression_fits": 4536,
+          "virtual_training_events": 4608,
+          "unique_training_spectra_by_condition": 2466,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "alc_vs_maximin": {
+              "ratio": 1.037708956137937,
+              "simultaneous_interval": [
+                1.014996735432921,
+                1.0607741532626862
+              ],
+              "result": "inconclusive"
+            },
+            "alc_vs_random": {
+              "ratio": 0.7097256380381409,
+              "simultaneous_interval": [
+                0.6513087246999479,
+                0.765458660954429
+              ],
+              "result": "numerator_advantage"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.7777777777777777,
+              "interval": [
+                0.2777777777777778,
+                1.3333333333333333
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -3.055555555555556,
+              "interval": [
+                -4.277777777777778,
+                -1.9444444444444446
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9444444444444444
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.06709868389520045,
+            "native/maximin": 0.06466040742765006,
+            "native/random": 0.09454172189788435
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/maximin": 1.0,
+            "native/random": 0.9444444444444444
+          },
+          "lead": "inconclusive",
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-03-start-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "How does clustered versus spread-out initial coverage change the ranking of ALC and coverage controls?",
+        "status": "complete",
+        "response_sha256": "991a20af0a3e193c231bca6c6c7a5d94ab3f31a068bcb346e2e381b178e9c933",
+        "result_sha256": "64d8ccb322fc52f4c4c89c6f9b902bf23aeceeb4d934a108357012b59738e3bc",
+        "mlflow_run_id": "0ef5b6a7da9f4f96aa612cae4c91d5e1",
+        "observations": {
+          "completed_trajectories": 432,
+          "validation_fits": 5184,
+          "regression_fits": 9072,
+          "virtual_training_events": 9216,
+          "unique_training_spectra_by_condition": 2903,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "spread_vs_clustered_relative_to_maximin": {
+              "ratio": 0.8980066428337331,
+              "simultaneous_interval": [
+                0.8585707375727353,
+                0.9415028915105953
+              ],
+              "result": "numerator_advantage"
+            },
+            "spread_vs_clustered_relative_to_random": {
+              "ratio": 1.0435857153423942,
+              "simultaneous_interval": [
+                0.9307322782289557,
+                1.1691527593889128
+              ],
+              "result": "inconclusive"
+            },
+            "spread_alc_vs_maximin": {
+              "ratio": 1.0204996920526175,
+              "simultaneous_interval": [
+                0.9892150495265986,
+                1.0456601908477663
+              ],
+              "result": "practical_equivalence"
+            },
+            "spread_alc_vs_random": {
+              "ratio": 0.7142756943962091,
+              "simultaneous_interval": [
+                0.6245608418815881,
+                0.7934489159219882
+              ],
+              "result": "numerator_advantage"
+            }
+          },
+          "threshold": {
+            "clustered/alc_vs_maximin": {
+              "mean_capped_count_difference": 1.1666666666666667,
+              "interval": [
+                0.6111111111111112,
+                1.833333333333333
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "clustered/alc_vs_random": {
+              "mean_capped_count_difference": -5.0,
+              "interval": [
+                -6.333333333333333,
+                -3.7222222222222228
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9583333333333334
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "spread/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.11111111111111109,
+              "interval": [
+                0.0,
+                0.27777777777777773
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "spread/alc_vs_random": {
+              "mean_capped_count_difference": -1.4444444444444444,
+              "interval": [
+                -2.555555555555556,
+                -0.5000000000000001
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "clustered/alc": 0.08071091949328761,
+            "clustered/maximin": 0.07102299238171046,
+            "clustered/random": 0.11792192190796179,
+            "spread/alc": 0.0516861727481104,
+            "spread/maximin": 0.05064790626653656,
+            "spread/random": 0.07236165692548409
+          },
+          "attainment_by_24": {
+            "clustered/alc": 1.0,
+            "clustered/maximin": 1.0,
+            "clustered/random": 0.9583333333333334,
+            "spread/alc": 1.0,
+            "spread/maximin": 1.0,
+            "spread/random": 0.9722222222222222
+          },
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-02-integration-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does integration over the XRD surface improve on selecting the largest marginal variance?",
+        "status": "complete",
+        "response_sha256": "0ed60eed06a9f371fa420a9b348bfea6df6076ad5210ac6bc9c2f03ed7f0f149",
+        "result_sha256": "1f90939c6a5038121a019cbd24169c66a941a66aff33d25e3c0e96a11e96ccff",
+        "mlflow_run_id": "b6112f97626346d1b31fc99324098160",
+        "observations": {
+          "completed_trajectories": 288,
+          "validation_fits": 2592,
+          "regression_fits": 6048,
+          "virtual_training_events": 6048,
+          "unique_training_spectra_by_condition": 2531,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "alc_vs_marginal": {
+              "ratio": 1.0401382148737837,
+              "simultaneous_interval": [
+                1.01816169613955,
+                1.063082833954883
+              ],
+              "result": "inconclusive"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.33333333333333326,
+              "interval": [
+                -0.38888888888888906,
+                0.9999999999999999
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9861111111111112
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -4.833333333333333,
+              "interval": [
+                -6.222222222222221,
+                -3.3888888888888893
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.8472222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/marginal_vs_maximin": {
+              "mean_capped_count_difference": -0.27777777777777773,
+              "interval": [
+                -0.7222222222222222,
+                0.05555555555555558
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9861111111111112
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/marginal_vs_random": {
+              "mean_capped_count_difference": -5.444444444444444,
+              "interval": [
+                -7.0,
+                -3.888888888888889
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.8472222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/alc_vs_marginal": {
+              "mean_capped_count_difference": 0.611111111111111,
+              "interval": [
+                -1.1102230246251565e-16,
+                1.222222222222222
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.06824706833171233,
+            "native/marginal": 0.06561346113025356,
+            "native/maximin": 0.06619076510584838,
+            "native/random": 0.10286196054947365
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/marginal": 1.0,
+            "native/maximin": 0.9861111111111112,
+            "native/random": 0.8472222222222222
+          },
+          "fraction_first_choices_differ": 1.0,
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-04-sharpness-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "How does sharper phase variation change the relative value of variance-based measurements?",
+        "status": "complete",
+        "response_sha256": "25c1e6962c9eb26935400511c3bcb2a1ce61356f89958df1bf911dde244432c6",
+        "result_sha256": "96ec96c6dc3136eb56a9fd3584bfd59da47450087b517d7306c0bb42f461f65a",
+        "mlflow_run_id": "42de7f62cc9246bb9300ac5306762c9c",
+        "observations": {
+          "completed_trajectories": 432,
+          "validation_fits": 5184,
+          "regression_fits": 9072,
+          "virtual_training_events": 9216,
+          "unique_training_spectra_by_condition": 4934,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "sharp_vs_native_relative_to_maximin": {
+              "ratio": 0.9863596848645377,
+              "simultaneous_interval": [
+                0.9520905482693277,
+                1.0202914395667078
+              ],
+              "result": "practical_equivalence"
+            },
+            "sharp_vs_native_relative_to_random": {
+              "ratio": 1.0420450603156406,
+              "simultaneous_interval": [
+                0.986222202061435,
+                1.1063311067693795
+              ],
+              "result": "inconclusive"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.9444444444444443,
+              "interval": [
+                0.38888888888888884,
+                1.6666666666666667
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -2.9999999999999996,
+              "interval": [
+                -4.166666666666667,
+                -1.944444444444444
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9305555555555556
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "sharp/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.2777777777777776,
+              "interval": [
+                -0.6111111111111109,
+                1.222222222222222
+              ],
+              "attainment_by_24": [
+                0.8194444444444444,
+                0.8472222222222222
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "sharp/alc_vs_random": {
+              "mean_capped_count_difference": -5.777777777777779,
+              "interval": [
+                -7.5,
+                -4.111111111111112
+              ],
+              "attainment_by_24": [
+                0.8194444444444444,
+                0.3611111111111111
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.06341253951787162,
+            "native/maximin": 0.060025774771954477,
+            "native/random": 0.09574815042414735,
+            "sharp/alc": 0.11765492779953067,
+            "sharp/maximin": 0.112911307588076,
+            "sharp/random": 0.1704821327809983
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/maximin": 1.0,
+            "native/random": 0.9305555555555556,
+            "sharp/alc": 0.8194444444444444,
+            "sharp/maximin": 0.8472222222222222,
+            "sharp/random": 0.3611111111111111
+          },
+          "sharpness": {
+            "slope_ratios": [
+              1.732844595878047,
+              1.712867619826466,
+              1.698793517023228,
+              1.7940207754819486,
+              1.8077579520924276,
+              1.8031016754761797,
+              1.6051448099353782,
+              1.7785868345373004,
+              1.53986069467238,
+              1.7238464160797309,
+              1.7403825516859577,
+              1.7332609408382693,
+              1.7119398210075596,
+              1.7126630782016778,
+              1.6930269624505538,
+              1.7904629698016297,
+              1.7047103123390817,
+              1.8110046303904221,
+              1.6070685131569216,
+              1.7972959359716683,
+              1.5652371375985656,
+              1.5972125260081558,
+              1.85482538592273,
+              1.677087380859165
+            ],
+            "median_ratio": 1.7183570179530985,
+            "manipulation_passed": true
+          },
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-05-noise-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does deterministic observation noise change ALC's advantage over coverage controls?",
+        "status": "complete",
+        "response_sha256": "8e6d3b0af162fd36da44a51e6e60c0cd73915a61e305cfad046c9883f4612fb0",
+        "result_sha256": "e881abec391f17bb8174da7dc378c0a2e2987eabef8e14d59899da922e05a665",
+        "mlflow_run_id": "5d876ef248a541b8a86f009491994650",
+        "observations": {
+          "completed_trajectories": 432,
+          "validation_fits": 5184,
+          "regression_fits": 9072,
+          "virtual_training_events": 9216,
+          "unique_training_spectra_by_condition": 4844,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "noisy_vs_native_relative_to_maximin": {
+              "ratio": 1.011224951467771,
+              "simultaneous_interval": [
+                0.9958774271861902,
+                1.027534088182802
+              ],
+              "result": "practical_equivalence"
+            },
+            "noisy_vs_native_relative_to_random": {
+              "ratio": 0.9905859664713765,
+              "simultaneous_interval": [
+                0.9555652775038871,
+                1.0308727874634516
+              ],
+              "result": "practical_equivalence"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.11111111111111116,
+              "interval": [
+                -0.16666666666666674,
+                0.38888888888888906
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -3.777777777777778,
+              "interval": [
+                -5.222222222222222,
+                -2.4444444444444446
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9166666666666666
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "noisy/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.2222222222222223,
+              "interval": [
+                -3.700743415417188e-17,
+                0.5000000000000001
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "noisy/alc_vs_random": {
+              "mean_capped_count_difference": -4.888888888888888,
+              "interval": [
+                -6.222222222222221,
+                -3.6111111111111107
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9027777777777778
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.061688359250742064,
+            "native/maximin": 0.060125290965367374,
+            "native/random": 0.09228050490103638,
+            "noisy/alc": 0.06807021271038653,
+            "noisy/maximin": 0.06560898248411894,
+            "noisy/random": 0.10279492627099353
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/maximin": 1.0,
+            "native/random": 0.9166666666666666,
+            "noisy/alc": 1.0,
+            "noisy/maximin": 1.0,
+            "noisy/random": 0.9027777777777778
+          },
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-06-kernel-updates-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does retuning the kernel on already observed samples change the ranking of acquisition policies?",
+        "status": "complete",
+        "response_sha256": "ef3366af00303cb6c2b9c95b4a5b8efc5e86a97778356445b5558f2137123adc",
+        "result_sha256": "0e65399622bb6393c348737aa62c5036be95237bf51fbd59fc111432ef9bb362",
+        "mlflow_run_id": "f75764d19e474a10accfc3a32465dcbb",
+        "observations": {
+          "completed_trajectories": 432,
+          "validation_fits": 75168,
+          "regression_fits": 9072,
+          "virtual_training_events": 9216,
+          "unique_training_spectra_by_condition": 2582,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "retune_vs_native_relative_to_maximin": {
+              "ratio": 0.953619245550722,
+              "simultaneous_interval": [
+                0.9087527483527397,
+                0.9989925073944765
+              ],
+              "result": "inconclusive"
+            },
+            "retune_vs_native_relative_to_random": {
+              "ratio": 1.1153580519806547,
+              "simultaneous_interval": [
+                1.0573055388343502,
+                1.1771850911014778
+              ],
+              "result": "denominator_advantage"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.8888888888888888,
+              "interval": [
+                0.44444444444444436,
+                1.3888888888888886
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -5.166666666666667,
+              "interval": [
+                -6.666666666666667,
+                -3.7777777777777772
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.8333333333333334
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "retune/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.38888888888888884,
+              "interval": [
+                0.055555555555555323,
+                0.7777777777777777
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "retune/alc_vs_random": {
+              "mean_capped_count_difference": -4.055555555555555,
+              "interval": [
+                -5.666666666666667,
+                -2.6666666666666665
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9583333333333334
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.07361408070700527,
+            "native/maximin": 0.0699328540707918,
+            "native/random": 0.11419026714625298,
+            "retune/alc": 0.07074849264181861,
+            "retune/maximin": 0.07047945609929902,
+            "retune/random": 0.09839455827778305
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/maximin": 1.0,
+            "native/random": 0.8333333333333334,
+            "retune/alc": 1.0,
+            "retune/maximin": 1.0,
+            "retune/random": 0.9583333333333334
+          },
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-07-gradient-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does weighting ALC by predicted spectral gradients improve whole-surface forecasting?",
+        "status": "complete",
+        "response_sha256": "77a938aa63e96b4a560c642bab39c109aae12fb3af3c7c6708606efe0e9ebac6",
+        "result_sha256": "933a1f72742ae96c7c5ae90f318d4a45537c7fbe0a8326a3a4b6f02eb2bcddba",
+        "mlflow_run_id": "fa505d91c7a04f639f63e04d751a360e",
+        "observations": {
+          "completed_trajectories": 288,
+          "validation_fits": 2592,
+          "regression_fits": 6048,
+          "virtual_training_events": 6048,
+          "unique_training_spectra_by_condition": 2602,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "weighted_vs_uniform": {
+              "ratio": 1.0056940846712128,
+              "simultaneous_interval": [
+                0.992089001935026,
+                1.0193790552881128
+              ],
+              "result": "practical_equivalence"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.16666666666666666,
+              "interval": [
+                -0.2222222222222221,
+                0.7222222222222222
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -4.888888888888888,
+              "interval": [
+                -6.111111111111111,
+                -3.722222222222222
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9027777777777778
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/weighted_vs_maximin": {
+              "mean_capped_count_difference": 0.4444444444444445,
+              "interval": [
+                0.11111111111111094,
+                0.8888888888888888
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "native/weighted_vs_random": {
+              "mean_capped_count_difference": -4.611111111111111,
+              "interval": [
+                -5.777777777777778,
+                -3.5
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9027777777777778
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/weighted_vs_alc": {
+              "mean_capped_count_difference": 0.2777777777777778,
+              "interval": [
+                -0.05555555555555536,
+                0.6111111111111107
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.06260747841355789,
+            "native/weighted": 0.06296397069669582,
+            "native/maximin": 0.06137855585116083,
+            "native/random": 0.09865331287512014
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/weighted": 1.0,
+            "native/maximin": 1.0,
+            "native/random": 0.9027777777777778
+          },
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "program:p5-structure-08-availability-locust-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does a restricted acquisition pool change ALC's advantage over coverage controls?",
+        "status": "complete",
+        "response_sha256": "fc682470017713ef3067b8ed2a541e38c2a33130c481caab046c33d7b44f1f16",
+        "result_sha256": "f40e8f72090a871e37c1e04ffb93c76368d185d89ba94e6aaeb7c3cbdf2e9ef3",
+        "mlflow_run_id": "beebdd3ddfe84c6f9a4e2c963f6ff9ae",
+        "observations": {
+          "completed_trajectories": 432,
+          "validation_fits": 5184,
+          "regression_fits": 9072,
+          "virtual_training_events": 9216,
+          "unique_training_spectra_by_condition": 2929,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "curves": {
+            "restricted_vs_native_relative_to_maximin": {
+              "ratio": 0.9945879986154601,
+              "simultaneous_interval": [
+                0.969881964395643,
+                1.0229458957920021
+              ],
+              "result": "practical_equivalence"
+            },
+            "restricted_vs_native_relative_to_random": {
+              "ratio": 1.0129243960610022,
+              "simultaneous_interval": [
+                0.9601663310665569,
+                1.06499709532686
+              ],
+              "result": "inconclusive"
+            }
+          },
+          "threshold": {
+            "native/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.22222222222222224,
+              "interval": [
+                -0.11111111111111123,
+                0.6111111111111112
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -2.8333333333333335,
+              "interval": [
+                -4.055555555555556,
+                -1.722222222222222
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9583333333333334
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "restricted/alc_vs_maximin": {
+              "mean_capped_count_difference": 0.4444444444444445,
+              "interval": [
+                0.05555555555555558,
+                0.8333333333333335
+              ],
+              "attainment_by_24": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": true
+            },
+            "restricted/alc_vs_random": {
+              "mean_capped_count_difference": -2.6666666666666665,
+              "interval": [
+                -3.722222222222222,
+                -1.6666666666666667
+              ],
+              "attainment_by_24": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "mean_error": {
+            "native/alc": 0.062354982949946125,
+            "native/maximin": 0.06097856801806709,
+            "native/random": 0.09059754131143323,
+            "restricted/alc": 0.06382906581473714,
+            "restricted/maximin": 0.0627597681416342,
+            "restricted/random": 0.09155597755322355
+          },
+          "attainment_by_24": {
+            "native/alc": 1.0,
+            "native/maximin": 1.0,
+            "native/random": 0.9583333333333334,
+            "restricted/alc": 1.0,
+            "restricted/maximin": 1.0,
+            "restricted/random": 0.9722222222222222
+          },
+          "normalization_scale": 0.011811093149015659
+        }
+      }
+    },
+    {
+      "id": "p5-five-experiment-extension",
+      "kind": "diagnostic",
+      "details": {
+        "authorization": "The researcher requested in the Codex chat on 2026-12-03: 'continue with the next 5 experiments, I give approval'. This extends the approved total from Experiment 10 to Experiment 15. Use Locust, analyze results before the next design, and allow at most three designer/reviewer passes per experiment. Five replay jobs maximum. No physical measurements or publication.",
+        "question": "Resolve marginal-variance versus maximin under matched conditions and denser, longer observation histories.",
+        "parent_review": "# p5-structure-locust-v1 review\n\nWhich acquisition strategies reduce the number of XRD measurements needed to learn the Synthetic D surface?\n\nUsed 8 of 8 experiment slots.\n\nExperiment budget reached.\n\n- **p5-structure-01-policy-locust-v1** (complete). [Proposal and review](../proposals/726729ecb9fe4660ae032be9a22ce675/proposal.md).\n- **p5-structure-03-start-locust-v1** (complete). [Proposal and review](../proposals/7fbc13778bb14e3f82e695e5db27fcc2/proposal.md).\n- **p5-structure-02-integration-locust-v1** (complete). [Proposal and review](../proposals/e3087d8305d740548e35f800921d24e5/proposal.md).\n- **p5-structure-04-sharpness-locust-v1** (complete). [Proposal and review](../proposals/a4375cd39c1f431c8b7f230aa05c1c89/proposal.md).\n- **p5-structure-05-noise-locust-v1** (complete). [Proposal and review](../proposals/c1054823b07b40b0823d2450e4b2d787/proposal.md).\n- **p5-structure-06-kernel-updates-locust-v1** (complete). [Proposal and review](../proposals/e182b8c92e764bc2be3be17cc846d8d3/proposal.md).\n- **p5-structure-07-gradient-locust-v1** (complete). [Proposal and review](../proposals/3708e77d068e4668bfb29e378722b70b/proposal.md).\n- **p5-structure-08-availability-locust-v1** (complete). [Proposal and review](../proposals/77dd8bfab48d403bbe6dd6b099332eb6/proposal.md).\n\n## Findings\n\n- Integrated variance reduction (ALC) consistently reached the forecast-error target with fewer virtual XRD measurements than random sampling. In the lead comparison, ALC used 3.06 fewer measurements on average with counts capped at 24 (simultaneous interval 1.94\u20134.28 fewer). By measurement 24, 100% of ALC trajectories and 94.4% of random trajectories had reached the target. Every other registered replay also reported a saving for ALC over random. (program:p5-structure-01-policy-locust-v1, program:p5-structure-02-integration-locust-v1, program:p5-structure-03-start-locust-v1, program:p5-structure-04-sharpness-locust-v1, program:p5-structure-05-noise-locust-v1, program:p5-structure-06-kernel-updates-locust-v1, program:p5-structure-07-gradient-locust-v1, program:p5-structure-08-availability-locust-v1)\n- Maximin coverage sometimes reached the target sooner than ALC. It saved 0.78 measurements on average in the lead replay (interval 0.28\u20131.33) and 1.17 from clustered starts (0.61\u20131.83). From spread starts, both policies reached the target by 24 in every trajectory, the mean difference was 0.11 measurements in maximin\u2019s favor (0.00\u20130.28), and their learning curves met the practical-equivalence criterion. (program:p5-structure-01-policy-locust-v1, program:p5-structure-03-start-locust-v1)\n- Selecting the point of greatest marginal variance saved 5.44 measurements versus random in its replay (interval 3.89\u20137.00 fewer). Gradient-weighted ALC saved 4.61 versus random in its replay (3.50\u20135.78 fewer). Neither direct comparison established a measurement saving over uniform ALC. The weighted and uniform learning curves met the practical-equivalence criterion, while the marginal-versus-integrated curve comparison remained inconclusive. (program:p5-structure-02-integration-locust-v1, program:p5-structure-07-gradient-locust-v1)\n- In the latest replay, restricting the acquisition pool had little effect on ALC\u2019s learning-curve performance relative to maximin. The restricted-to-native ratio of their error ratios was 0.995 (interval 0.970\u20131.023), within the practical-equivalence band. Within the restricted pool, maximin reached the target 0.44 measurements sooner than ALC on average (0.06\u20130.83), and ALC reached it 2.67 sooner than random (1.67\u20133.72). The effect of restriction on the ALC-versus-random curve remained inconclusive. (program:p5-structure-08-availability-locust-v1)\n- The approved program reached its eight-replay cap. Stopping follows the registered budget rule even though some policy comparisons remain inconclusive. (p5-portfolio-review, program:p5-structure-01-policy-locust-v1, program:p5-structure-02-integration-locust-v1, program:p5-structure-03-start-locust-v1, program:p5-structure-04-sharpness-locust-v1, program:p5-structure-05-noise-locust-v1, program:p5-structure-06-kernel-updates-locust-v1, program:p5-structure-07-gradient-locust-v1, program:p5-structure-08-availability-locust-v1)\n\n## Remaining uncertainties\n\n- The replays report 24 maps, 840 held-out rows per condition, a common 24-measurement endpoint and zero physical measurements. The summaries omit the starting-row identities, seed assignments and per-trajectory budget histories needed to verify exact matching across policies. The reported within-replay contrasts support the comparisons above. Raw means from different replays cannot establish a head-to-head ranking.\n- The main unresolved choice is between maximin and marginal-variance sampling for the starting coverage expected in use. Their direct native-condition count interval included zero, and the clustered-versus-spread replay omitted marginal sampling. Paired threshold counts and attainment rates for both policies on identical starts, map seeds, held-out rows and budgets would show whether either saves measurements under that starting geometry.\n- Counts capped at 24 leave the eventual time to target unknown for trajectories that missed it. This matters most on sharp surfaces, where 81.9% of ALC trajectories and 36.1% of random trajectories reached the target by 24. Physical XRD measurement savings also remain unverified.\n\n[Latest proposal](../proposals/77dd8bfab48d403bbe6dd6b099332eb6/proposal.md)\n\n[Evidence and run records](0001.json)\n",
+        "parent_state_sha256": "25651e8989b645199fa9f031851fbf05d84606989868fcd800b2c65ff2830013",
+        "original_budget_stop_superseded_by": "Five additional approved experiments, numbered 11 through 15; prior caps remain historical."
+      }
+    },
+    {
+      "id": "program:p5-followup-coverage-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Which of marginal-variance sampling and maximin saves simulated XRD observations from clustered versus spread starts?",
+        "status": "complete",
+        "response_sha256": "3f6ea3472567a904257166d07df8246228dddef0e59c9e3ccbaf4e9bfd13f518",
+        "result_sha256": "56acab87c17668a484017e07246f66558ae4bdb3b1eb3718d9b3c7ccc7b85d39",
+        "mlflow_run_id": "315aefa7c3444a9c85d5572fa88ba14a",
+        "observations": {
+          "completed_trajectories": 576,
+          "validation_fits": 5184,
+          "regression_fits": 21312,
+          "evaluator_fits": 21312,
+          "virtual_training_events": 23040,
+          "unique_training_spectra_by_condition": 6253,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "primary": {
+            "clustered": {
+              "mean_capped_count_difference_marginal_minus_maximin": 0.08333333333333333,
+              "simultaneous_interval": [
+                -0.06944444444444446,
+                0.2638888888888889
+              ],
+              "attainment_by_40_marginal_maximin": [
+                1.0,
+                1.0
+              ],
+              "marginal_saving": false,
+              "maximin_saving": false
+            },
+            "spread": {
+              "mean_capped_count_difference_marginal_minus_maximin": 0.388888888888889,
+              "simultaneous_interval": [
+                -0.11111111111111109,
+                1.2222222222222223
+              ],
+              "attainment_by_40_marginal_maximin": [
+                1.0,
+                1.0
+              ],
+              "marginal_saving": false,
+              "maximin_saving": false
+            },
+            "condition_interaction": {
+              "definition": "(spread marginal-minus-maximin) minus (clustered marginal-minus-maximin)",
+              "difference": 0.30555555555555564,
+              "simultaneous_interval": [
+                -0.20833333333333337,
+                1.0416666666666667
+              ]
+            }
+          },
+          "primary_family_size": 3,
+          "secondary_family_size": 12,
+          "threshold": {
+            "clustered/marginal_vs_maximin": {
+              "mean_capped_count_difference": 0.08333333333333333,
+              "simultaneous_interval": [
+                -0.09722222222222217,
+                0.30555555555555564
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "clustered/marginal_vs_alc": {
+              "mean_capped_count_difference": -1.638888888888889,
+              "simultaneous_interval": [
+                -2.513888888888889,
+                -0.8611111111111113
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "clustered/marginal_vs_random": {
+              "mean_capped_count_difference": -6.902777777777779,
+              "simultaneous_interval": [
+                -9.777777777777777,
+                -4.407349537036984
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "clustered/maximin_vs_alc": {
+              "mean_capped_count_difference": -1.722222222222222,
+              "simultaneous_interval": [
+                -2.587991898148148,
+                -0.9444444444444443
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "clustered/maximin_vs_random": {
+              "mean_capped_count_difference": -6.986111111111112,
+              "simultaneous_interval": [
+                -9.833333333333334,
+                -4.5
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "clustered/alc_vs_random": {
+              "mean_capped_count_difference": -5.263888888888888,
+              "simultaneous_interval": [
+                -7.657436342592593,
+                -3.319444444444444
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "spread/marginal_vs_maximin": {
+              "mean_capped_count_difference": 0.388888888888889,
+              "simultaneous_interval": [
+                -0.15277777777777768,
+                1.3888888888888893
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "spread/marginal_vs_alc": {
+              "mean_capped_count_difference": 1.1102230246251565e-16,
+              "simultaneous_interval": [
+                -0.47222222222222204,
+                0.6388888888888893
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "spread/marginal_vs_random": {
+              "mean_capped_count_difference": -0.9444444444444445,
+              "simultaneous_interval": [
+                -1.879658564814815,
+                -0.19444444444444453
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "spread/maximin_vs_alc": {
+              "mean_capped_count_difference": -0.38888888888888884,
+              "simultaneous_interval": [
+                -1.3194444444444444,
+                0.08333333333333334
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "spread/maximin_vs_random": {
+              "mean_capped_count_difference": -1.3333333333333333,
+              "simultaneous_interval": [
+                -2.986111111111112,
+                -0.2222222222222222
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "spread/alc_vs_random": {
+              "mean_capped_count_difference": -0.9444444444444445,
+              "simultaneous_interval": [
+                -2.291666666666667,
+                -0.08333333333333337
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "curves": {
+            "clustered/marginal_vs_maximin": {
+              "ratio": 0.9754637273444177,
+              "simultaneous_interval": [
+                0.9510668896230693,
+                0.9980261366558004
+              ],
+              "result": "practical_equivalence"
+            },
+            "clustered/marginal_vs_alc": {
+              "ratio": 0.8548894746619752,
+              "simultaneous_interval": [
+                0.8067029231567001,
+                0.9052641976278272
+              ],
+              "result": "numerator_advantage"
+            },
+            "clustered/marginal_vs_random": {
+              "ratio": 0.49167052834094566,
+              "simultaneous_interval": [
+                0.45551559540888287,
+                0.5435716416555701
+              ],
+              "result": "numerator_advantage"
+            },
+            "clustered/maximin_vs_alc": {
+              "ratio": 0.8763928895534728,
+              "simultaneous_interval": [
+                0.8307902544799131,
+                0.9223378207902101
+              ],
+              "result": "numerator_advantage"
+            },
+            "clustered/maximin_vs_random": {
+              "ratio": 0.5040377356515955,
+              "simultaneous_interval": [
+                0.46671243121717276,
+                0.5529020859010283
+              ],
+              "result": "numerator_advantage"
+            },
+            "clustered/alc_vs_random": {
+              "ratio": 0.5751275959215114,
+              "simultaneous_interval": [
+                0.5384999923942988,
+                0.6170569079905657
+              ],
+              "result": "numerator_advantage"
+            },
+            "spread/marginal_vs_maximin": {
+              "ratio": 1.0136580897169325,
+              "simultaneous_interval": [
+                0.9828836723302145,
+                1.045290380820723
+              ],
+              "result": "practical_equivalence"
+            },
+            "spread/marginal_vs_alc": {
+              "ratio": 0.9892189514050083,
+              "simultaneous_interval": [
+                0.9643091077366638,
+                1.0104775939230939
+              ],
+              "result": "practical_equivalence"
+            },
+            "spread/marginal_vs_random": {
+              "ratio": 0.7288088859500202,
+              "simultaneous_interval": [
+                0.6664085372932811,
+                0.7887560342475869
+              ],
+              "result": "numerator_advantage"
+            },
+            "spread/maximin_vs_alc": {
+              "ratio": 0.975890156099135,
+              "simultaneous_interval": [
+                0.9542351126777955,
+                0.9967450460480657
+              ],
+              "result": "practical_equivalence"
+            },
+            "spread/maximin_vs_random": {
+              "ratio": 0.718988871438438,
+              "simultaneous_interval": [
+                0.6587079479412213,
+                0.7725224010789
+              ],
+              "result": "numerator_advantage"
+            },
+            "spread/alc_vs_random": {
+              "ratio": 0.7367518433759057,
+              "simultaneous_interval": [
+                0.6773208399884348,
+                0.795497627972047
+              ],
+              "result": "numerator_advantage"
+            }
+          },
+          "attainment_by_40": {
+            "clustered/marginal": 1.0,
+            "clustered/maximin": 1.0,
+            "clustered/alc": 1.0,
+            "clustered/random": 0.9722222222222222,
+            "spread/marginal": 1.0,
+            "spread/maximin": 1.0,
+            "spread/alc": 1.0,
+            "spread/random": 0.9722222222222222
+          },
+          "attainment_by_24": {
+            "clustered/marginal": 1.0,
+            "clustered/maximin": 1.0,
+            "clustered/alc": 1.0,
+            "clustered/random": 0.8888888888888888,
+            "spread/marginal": 0.9722222222222222,
+            "spread/maximin": 0.9722222222222222,
+            "spread/alc": 0.9722222222222222,
+            "spread/random": 0.9722222222222222
+          },
+          "mean_error": {
+            "clustered/marginal": 0.04622826494098298,
+            "clustered/maximin": 0.04739106503409804,
+            "clustered/alc": 0.05407513639030556,
+            "clustered/random": 0.09402285123123405,
+            "spread/marginal": 0.04914881189541808,
+            "spread/maximin": 0.048486577864872614,
+            "spread/alc": 0.049684462500047134,
+            "spread/random": 0.067437174330485
+          },
+          "count_cap": 40,
+          "target": 0.1,
+          "evaluation_counts": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "interpretation": "Capped first-crossing cost and attainment within the simulated horizon only; misses beyond the cap remain censored. Separate simultaneous interval families apply within this experiment, not across five experiments.",
+          "condition_audit": {
+            "mean_initial_covering_radius": {
+              "clustered": 1.0010822790458378,
+              "spread": 0.5473237166249842
+            },
+            "eligible_pool_sizes": {
+              "clustered": [
+                142
+              ],
+              "spread": [
+                142
+              ]
+            },
+            "noise_standard_deviation_relative_to_scale": 0,
+            "retuning_counts": []
+          },
+          "normalization_scale": 0.011811093149015659,
+          "pairing_audit": {
+            "verified": true,
+            "phase_seeds": [
+              661001,
+              661002,
+              661003,
+              661004,
+              661005,
+              661006,
+              661007,
+              661008,
+              661009,
+              661010,
+              661011,
+              661012,
+              661013,
+              661014,
+              661015,
+              661016,
+              661017,
+              661018,
+              661019,
+              661020,
+              661021,
+              661022,
+              661023,
+              661024
+            ],
+            "starts_per_map": 3,
+            "arms": [
+              "marginal",
+              "maximin",
+              "alc",
+              "random"
+            ],
+            "conditions": [
+              "clustered",
+              "spread"
+            ],
+            "trajectories": 576,
+            "heldout_ids": [
+              102,
+              63,
+              115,
+              61,
+              168,
+              17,
+              129,
+              22,
+              128,
+              71,
+              36,
+              127,
+              160,
+              126,
+              140,
+              66,
+              2,
+              137,
+              155,
+              35,
+              18,
+              23,
+              96,
+              11,
+              55,
+              145,
+              4,
+              16,
+              162,
+              117,
+              174,
+              49,
+              98,
+              88,
+              142
+            ],
+            "candidate_pool_ids": [
+              0,
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12,
+              13,
+              14,
+              15,
+              19,
+              20,
+              21,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              50,
+              51,
+              52,
+              53,
+              54,
+              56,
+              57,
+              58,
+              59,
+              60,
+              62,
+              64,
+              65,
+              67,
+              68,
+              69,
+              70,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              97,
+              99,
+              100,
+              101,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              116,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              138,
+              139,
+              141,
+              143,
+              144,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              154,
+              156,
+              157,
+              158,
+              159,
+              161,
+              163,
+              164,
+              165,
+              166,
+              167,
+              169,
+              170,
+              171,
+              172,
+              173,
+              175,
+              176
+            ],
+            "commit_sha256": "b5f3e0ca04f45048fa73625740c947d38077313440ece150813381527bddecc2",
+            "verified_invariants": [
+              "same map seeds, initial rows, initial tuning and eligible pool across arms within each condition",
+              "unique query rows; heldout rows never acquired; identical 40-observation budgets",
+              "all acquisition histories committed before heldout evaluation",
+              "dense evaluation refits use only recorded prefixes and query-time kernel settings"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "program:p5-followup-sharp-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "On native versus sharper phase maps, which policy reaches the forecast target sooner within 40 observations?",
+        "status": "complete",
+        "response_sha256": "29f370716c6d1a1850bdb149cf6232b4493d34dd48c093b175edde79a95de843",
+        "result_sha256": "ff4af4b291fea37dd0188686cb79953f431c2c416f91c8983c75d5d3ac700ad5",
+        "mlflow_run_id": "1b146230b55640d49d0bbae069e7d751",
+        "observations": {
+          "completed_trajectories": 576,
+          "validation_fits": 5184,
+          "regression_fits": 21312,
+          "evaluator_fits": 21312,
+          "virtual_training_events": 23040,
+          "unique_training_spectra_by_condition": 6189,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "primary": {
+            "native": {
+              "mean_capped_count_difference_marginal_minus_maximin": 0.5277777777777778,
+              "simultaneous_interval": [
+                7.401486830834377e-17,
+                1.3888888888888888
+              ],
+              "attainment_by_40_marginal_maximin": [
+                0.9722222222222222,
+                1.0
+              ],
+              "marginal_saving": false,
+              "maximin_saving": true
+            },
+            "sharp": {
+              "mean_capped_count_difference_marginal_minus_maximin": 0.8194444444444446,
+              "simultaneous_interval": [
+                -0.6527777777777778,
+                2.4027777777777777
+              ],
+              "attainment_by_40_marginal_maximin": [
+                0.8333333333333334,
+                0.8611111111111112
+              ],
+              "marginal_saving": false,
+              "maximin_saving": false
+            },
+            "condition_interaction": {
+              "definition": "(sharp marginal-minus-maximin) minus (native marginal-minus-maximin)",
+              "difference": 0.2916666666666668,
+              "simultaneous_interval": [
+                -0.9166666666666665,
+                1.513888888888889
+              ]
+            }
+          },
+          "primary_family_size": 3,
+          "secondary_family_size": 12,
+          "threshold": {
+            "native/marginal_vs_maximin": {
+              "mean_capped_count_difference": 0.5277777777777778,
+              "simultaneous_interval": [
+                -0.041666666666666595,
+                1.587991898148175
+              ],
+              "attainment_by_40": [
+                0.9722222222222222,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/marginal_vs_alc": {
+              "mean_capped_count_difference": 0.20833333333333326,
+              "simultaneous_interval": [
+                -0.31021412037037055,
+                0.8888888888888888
+              ],
+              "attainment_by_40": [
+                0.9722222222222222,
+                0.9861111111111112
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/marginal_vs_random": {
+              "mean_capped_count_difference": -3.5416666666666665,
+              "simultaneous_interval": [
+                -5.990769675925925,
+                -1.7638888888888886
+              ],
+              "attainment_by_40": [
+                0.9722222222222222,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/maximin_vs_alc": {
+              "mean_capped_count_difference": -0.3194444444444445,
+              "simultaneous_interval": [
+                -0.9213252314814816,
+                0.0833333333333331
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9861111111111112
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/maximin_vs_random": {
+              "mean_capped_count_difference": -4.069444444444444,
+              "simultaneous_interval": [
+                -6.888888888888888,
+                -2.097222222222222
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -3.75,
+              "simultaneous_interval": [
+                -6.574103009259258,
+                -1.981452546296269
+              ],
+              "attainment_by_40": [
+                0.9861111111111112,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "sharp/marginal_vs_maximin": {
+              "mean_capped_count_difference": 0.8194444444444446,
+              "simultaneous_interval": [
+                -0.9444444444444443,
+                2.712991898148175
+              ],
+              "attainment_by_40": [
+                0.8333333333333334,
+                0.8611111111111112
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "sharp/marginal_vs_alc": {
+              "mean_capped_count_difference": -0.5833333333333333,
+              "simultaneous_interval": [
+                -2.138888888888889,
+                0.8611111111111112
+              ],
+              "attainment_by_40": [
+                0.8333333333333334,
+                0.8194444444444444
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "sharp/marginal_vs_random": {
+              "mean_capped_count_difference": -8.972222222222223,
+              "simultaneous_interval": [
+                -13.0,
+                -5.439785879629603
+              ],
+              "attainment_by_40": [
+                0.8333333333333334,
+                0.7361111111111112
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "sharp/maximin_vs_alc": {
+              "mean_capped_count_difference": -1.402777777777778,
+              "simultaneous_interval": [
+                -3.3333333333333326,
+                0.40743634259261924
+              ],
+              "attainment_by_40": [
+                0.8611111111111112,
+                0.8194444444444444
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "sharp/maximin_vs_random": {
+              "mean_capped_count_difference": -9.791666666666666,
+              "simultaneous_interval": [
+                -13.157436342592593,
+                -6.597222222222223
+              ],
+              "attainment_by_40": [
+                0.8611111111111112,
+                0.7361111111111112
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "sharp/alc_vs_random": {
+              "mean_capped_count_difference": -8.388888888888888,
+              "simultaneous_interval": [
+                -12.736197916666665,
+                -5.0231192129629365
+              ],
+              "attainment_by_40": [
+                0.8194444444444444,
+                0.7361111111111112
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "curves": {
+            "native/marginal_vs_maximin": {
+              "ratio": 1.0221088062029478,
+              "simultaneous_interval": [
+                0.9894284039115016,
+                1.0510316675813476
+              ],
+              "result": "practical_equivalence"
+            },
+            "native/marginal_vs_alc": {
+              "ratio": 0.991571893825318,
+              "simultaneous_interval": [
+                0.9637316855332384,
+                1.0162429640575936
+              ],
+              "result": "practical_equivalence"
+            },
+            "native/marginal_vs_random": {
+              "ratio": 0.6380633457252393,
+              "simultaneous_interval": [
+                0.570636302493603,
+                0.7044640116086228
+              ],
+              "result": "numerator_advantage"
+            },
+            "native/maximin_vs_alc": {
+              "ratio": 0.97012361874557,
+              "simultaneous_interval": [
+                0.9483796051695572,
+                0.9941016389742192
+              ],
+              "result": "inconclusive"
+            },
+            "native/maximin_vs_random": {
+              "ratio": 0.6242616655418453,
+              "simultaneous_interval": [
+                0.566970489763866,
+                0.6802983111114971
+              ],
+              "result": "numerator_advantage"
+            },
+            "native/alc_vs_random": {
+              "ratio": 0.643486720124446,
+              "simultaneous_interval": [
+                0.5827074038333004,
+                0.7004917279511884
+              ],
+              "result": "numerator_advantage"
+            },
+            "sharp/marginal_vs_maximin": {
+              "ratio": 1.021773731465549,
+              "simultaneous_interval": [
+                0.9887329439050153,
+                1.0580607389929337
+              ],
+              "result": "inconclusive"
+            },
+            "sharp/marginal_vs_alc": {
+              "ratio": 0.9799225852472913,
+              "simultaneous_interval": [
+                0.940871642074231,
+                1.0182879357177639
+              ],
+              "result": "inconclusive"
+            },
+            "sharp/marginal_vs_random": {
+              "ratio": 0.6367540595830203,
+              "simultaneous_interval": [
+                0.5692122569573757,
+                0.7120594274152064
+              ],
+              "result": "numerator_advantage"
+            },
+            "sharp/maximin_vs_alc": {
+              "ratio": 0.9590406907816764,
+              "simultaneous_interval": [
+                0.9283746249430543,
+                0.9894753956613371
+              ],
+              "result": "inconclusive"
+            },
+            "sharp/maximin_vs_random": {
+              "ratio": 0.6231849968091392,
+              "simultaneous_interval": [
+                0.5702486137920059,
+                0.6798785838076777
+              ],
+              "result": "numerator_advantage"
+            },
+            "sharp/alc_vs_random": {
+              "ratio": 0.6498003711408799,
+              "simultaneous_interval": [
+                0.5907046483604352,
+                0.707658920023162
+              ],
+              "result": "numerator_advantage"
+            }
+          },
+          "attainment_by_40": {
+            "native/marginal": 0.9722222222222222,
+            "native/maximin": 1.0,
+            "native/alc": 0.9861111111111112,
+            "native/random": 0.9722222222222222,
+            "sharp/marginal": 0.8333333333333334,
+            "sharp/maximin": 0.8611111111111112,
+            "sharp/alc": 0.8194444444444444,
+            "sharp/random": 0.7361111111111112
+          },
+          "attainment_by_24": {
+            "native/marginal": 0.9722222222222222,
+            "native/maximin": 0.9861111111111112,
+            "native/alc": 0.9722222222222222,
+            "native/random": 0.9305555555555556,
+            "sharp/marginal": 0.8055555555555556,
+            "sharp/maximin": 0.8333333333333334,
+            "sharp/alc": 0.7916666666666666,
+            "sharp/random": 0.5138888888888888
+          },
+          "mean_error": {
+            "native/marginal": 0.04910343021288762,
+            "native/maximin": 0.048041294542117224,
+            "native/alc": 0.049520796745715356,
+            "native/random": 0.07695698325544056,
+            "sharp/marginal": 0.09222686581348527,
+            "sharp/maximin": 0.09026153538044335,
+            "sharp/alc": 0.09411648144655334,
+            "sharp/random": 0.14483907000746915
+          },
+          "count_cap": 40,
+          "target": 0.1,
+          "evaluation_counts": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "interpretation": "Capped first-crossing cost and attainment within the simulated horizon only; misses beyond the cap remain censored. Separate simultaneous interval families apply within this experiment, not across five experiments.",
+          "condition_audit": {
+            "mean_initial_covering_radius": {
+              "native": 0.7201693161769439,
+              "sharp": 0.7201693161769439
+            },
+            "eligible_pool_sizes": {
+              "native": [
+                142
+              ],
+              "sharp": [
+                142
+              ]
+            },
+            "noise_standard_deviation_relative_to_scale": 0,
+            "retuning_counts": [],
+            "sharpness": {
+              "slope_ratios": [
+                1.7414635641355363,
+                1.80013862646677,
+                1.6917160060586,
+                1.6799292124259662,
+                1.5707330776266675,
+                1.5690088690022823,
+                1.7981049306220374,
+                1.7602268964742531,
+                1.706896558026317,
+                1.777153252433997,
+                1.7799766143369435,
+                1.683455628060537,
+                1.7505686368842464,
+                1.8696334411689666,
+                1.7822686508114354,
+                1.6470166530291395,
+                1.8643895209036054,
+                1.5850780626661687,
+                1.688969625412382,
+                1.54878744677811,
+                1.7445946766502634,
+                1.662890524154251,
+                1.7667379982114297,
+                1.7815429504680718
+              ],
+              "median_ratio": 1.7430291203928998,
+              "manipulation_passed": true,
+              "interpretation": "Do not attribute a contrast to increased sharpness unless this manipulation check passes."
+            }
+          },
+          "normalization_scale": 0.011811093149015659,
+          "pairing_audit": {
+            "verified": true,
+            "phase_seeds": [
+              662001,
+              662002,
+              662003,
+              662004,
+              662005,
+              662006,
+              662007,
+              662008,
+              662009,
+              662010,
+              662011,
+              662012,
+              662013,
+              662014,
+              662015,
+              662016,
+              662017,
+              662018,
+              662019,
+              662020,
+              662021,
+              662022,
+              662023,
+              662024
+            ],
+            "starts_per_map": 3,
+            "arms": [
+              "marginal",
+              "maximin",
+              "alc",
+              "random"
+            ],
+            "conditions": [
+              "native",
+              "sharp"
+            ],
+            "trajectories": 576,
+            "heldout_ids": [
+              102,
+              63,
+              115,
+              61,
+              168,
+              17,
+              129,
+              22,
+              128,
+              71,
+              36,
+              127,
+              160,
+              126,
+              140,
+              66,
+              2,
+              137,
+              155,
+              35,
+              18,
+              23,
+              96,
+              11,
+              55,
+              145,
+              4,
+              16,
+              162,
+              117,
+              174,
+              49,
+              98,
+              88,
+              142
+            ],
+            "candidate_pool_ids": [
+              0,
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12,
+              13,
+              14,
+              15,
+              19,
+              20,
+              21,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              50,
+              51,
+              52,
+              53,
+              54,
+              56,
+              57,
+              58,
+              59,
+              60,
+              62,
+              64,
+              65,
+              67,
+              68,
+              69,
+              70,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              97,
+              99,
+              100,
+              101,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              116,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              138,
+              139,
+              141,
+              143,
+              144,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              154,
+              156,
+              157,
+              158,
+              159,
+              161,
+              163,
+              164,
+              165,
+              166,
+              167,
+              169,
+              170,
+              171,
+              172,
+              173,
+              175,
+              176
+            ],
+            "commit_sha256": "4c33fcf575a6dcabdd5b9b3877bb5f0f7708a8af6440910a988889c4eb81d7d6",
+            "verified_invariants": [
+              "same map seeds, initial rows, initial tuning and eligible pool across arms within each condition",
+              "unique query rows; heldout rows never acquired; identical 40-observation budgets",
+              "all acquisition histories committed before heldout evaluation",
+              "dense evaluation refits use only recorded prefixes and query-time kernel settings"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "program:p5-followup-noise-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does deterministic observation noise change marginal-variance sampling's measurement cost relative to maximin?",
+        "status": "complete",
+        "response_sha256": "78b63b57e1452c543f26e0bcfba7b391a85abc6572442d6e87942dda24a3f723",
+        "result_sha256": "ec3a2dacf3d2e8655b5159fc0b1e5fc57603af02119e20a3520756e40c17f204",
+        "mlflow_run_id": "f291e9ab85e9426a868ccfdb7234f54f",
+        "observations": {
+          "completed_trajectories": 576,
+          "validation_fits": 5184,
+          "regression_fits": 21312,
+          "evaluator_fits": 21312,
+          "virtual_training_events": 23040,
+          "unique_training_spectra_by_condition": 6170,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "primary": {
+            "native": {
+              "mean_capped_count_difference_marginal_minus_maximin": 0.01388888888888884,
+              "simultaneous_interval": [
+                -0.20833333333333334,
+                0.26388888888888884
+              ],
+              "attainment_by_40_marginal_maximin": [
+                1.0,
+                1.0
+              ],
+              "marginal_saving": false,
+              "maximin_saving": false
+            },
+            "noisy": {
+              "mean_capped_count_difference_marginal_minus_maximin": 0.15277777777777768,
+              "simultaneous_interval": [
+                -0.013888888888889062,
+                0.375
+              ],
+              "attainment_by_40_marginal_maximin": [
+                1.0,
+                1.0
+              ],
+              "marginal_saving": false,
+              "maximin_saving": false
+            },
+            "condition_interaction": {
+              "definition": "(noisy marginal-minus-maximin) minus (native marginal-minus-maximin)",
+              "difference": 0.13888888888888884,
+              "simultaneous_interval": [
+                -7.401486830834377e-17,
+                0.29166666666666674
+              ]
+            }
+          },
+          "primary_family_size": 3,
+          "secondary_family_size": 12,
+          "threshold": {
+            "native/marginal_vs_maximin": {
+              "mean_capped_count_difference": 0.01388888888888884,
+              "simultaneous_interval": [
+                -0.23611111111111116,
+                0.31944444444444436
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/marginal_vs_alc": {
+              "mean_capped_count_difference": -0.6250000000000001,
+              "simultaneous_interval": [
+                -1.240769675925926,
+                -0.16666666666666674
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/marginal_vs_random": {
+              "mean_capped_count_difference": -4.875000000000001,
+              "simultaneous_interval": [
+                -7.0046585648148145,
+                -3.0694444444444446
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/maximin_vs_alc": {
+              "mean_capped_count_difference": -0.6388888888888888,
+              "simultaneous_interval": [
+                -1.3194444444444444,
+                -0.13888888888888898
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/maximin_vs_random": {
+              "mean_capped_count_difference": -4.888888888888889,
+              "simultaneous_interval": [
+                -7.050983796296296,
+                -3.0138888888888893
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -4.25,
+              "simultaneous_interval": [
+                -6.138888888888888,
+                -2.611111111111111
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "noisy/marginal_vs_maximin": {
+              "mean_capped_count_difference": 0.15277777777777768,
+              "simultaneous_interval": [
+                -0.05555555555555567,
+                0.4305555555555555
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "noisy/marginal_vs_alc": {
+              "mean_capped_count_difference": -0.6527777777777778,
+              "simultaneous_interval": [
+                -1.3611111111111114,
+                -0.11111111111111105
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "noisy/marginal_vs_random": {
+              "mean_capped_count_difference": -6.125,
+              "simultaneous_interval": [
+                -8.629658564814815,
+                -3.787008101851825
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "noisy/maximin_vs_alc": {
+              "mean_capped_count_difference": -0.8055555555555557,
+              "simultaneous_interval": [
+                -1.5833333333333337,
+                -0.20833333333333318
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "noisy/maximin_vs_random": {
+              "mean_capped_count_difference": -6.277777777777779,
+              "simultaneous_interval": [
+                -8.865769675925925,
+                -3.861111111111111
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "noisy/alc_vs_random": {
+              "mean_capped_count_difference": -5.472222222222221,
+              "simultaneous_interval": [
+                -7.726880787037036,
+                -3.3472222222222223
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "curves": {
+            "native/marginal_vs_maximin": {
+              "ratio": 0.9879205101843517,
+              "simultaneous_interval": [
+                0.9588471421308745,
+                1.0171728698473141
+              ],
+              "result": "practical_equivalence"
+            },
+            "native/marginal_vs_alc": {
+              "ratio": 0.9345468230969451,
+              "simultaneous_interval": [
+                0.9012958437881945,
+                0.967514640075941
+              ],
+              "result": "inconclusive"
+            },
+            "native/marginal_vs_random": {
+              "ratio": 0.5824750531932174,
+              "simultaneous_interval": [
+                0.5158733540958375,
+                0.6573622701665327
+              ],
+              "result": "numerator_advantage"
+            },
+            "native/maximin_vs_alc": {
+              "ratio": 0.9459737028058597,
+              "simultaneous_interval": [
+                0.9093372192820903,
+                0.983378128237366
+              ],
+              "result": "inconclusive"
+            },
+            "native/maximin_vs_random": {
+              "ratio": 0.5895970851789727,
+              "simultaneous_interval": [
+                0.5307245167105558,
+                0.654021937086998
+              ],
+              "result": "numerator_advantage"
+            },
+            "native/alc_vs_random": {
+              "ratio": 0.6232700585969402,
+              "simultaneous_interval": [
+                0.553322584233946,
+                0.6986644975864156
+              ],
+              "result": "numerator_advantage"
+            },
+            "noisy/marginal_vs_maximin": {
+              "ratio": 0.9842590875285862,
+              "simultaneous_interval": [
+                0.9561912656423045,
+                1.0121246669861128
+              ],
+              "result": "practical_equivalence"
+            },
+            "noisy/marginal_vs_alc": {
+              "ratio": 0.9264291712941773,
+              "simultaneous_interval": [
+                0.8890298934543366,
+                0.9590577350771339
+              ],
+              "result": "inconclusive"
+            },
+            "noisy/marginal_vs_random": {
+              "ratio": 0.5661546685656361,
+              "simultaneous_interval": [
+                0.5039306347079908,
+                0.6362614905997696
+              ],
+              "result": "numerator_advantage"
+            },
+            "noisy/maximin_vs_alc": {
+              "ratio": 0.9412452300749224,
+              "simultaneous_interval": [
+                0.9002884321465696,
+                0.9798208014519846
+              ],
+              "result": "inconclusive"
+            },
+            "noisy/maximin_vs_random": {
+              "ratio": 0.5752089828169283,
+              "simultaneous_interval": [
+                0.5211406059284787,
+                0.6351227830112808
+              ],
+              "result": "numerator_advantage"
+            },
+            "noisy/alc_vs_random": {
+              "ratio": 0.611114898049621,
+              "simultaneous_interval": [
+                0.5452635119897012,
+                0.6783482539721427
+              ],
+              "result": "numerator_advantage"
+            }
+          },
+          "attainment_by_40": {
+            "native/marginal": 1.0,
+            "native/maximin": 1.0,
+            "native/alc": 1.0,
+            "native/random": 1.0,
+            "noisy/marginal": 1.0,
+            "noisy/maximin": 1.0,
+            "noisy/alc": 1.0,
+            "noisy/random": 0.9722222222222222
+          },
+          "attainment_by_24": {
+            "native/marginal": 1.0,
+            "native/maximin": 1.0,
+            "native/alc": 1.0,
+            "native/random": 0.9583333333333334,
+            "noisy/marginal": 1.0,
+            "noisy/maximin": 1.0,
+            "noisy/alc": 1.0,
+            "noisy/random": 0.9166666666666666
+          },
+          "mean_error": {
+            "native/marginal": 0.04461737061023415,
+            "native/maximin": 0.04516291558913813,
+            "native/alc": 0.04774225272349545,
+            "native/random": 0.07659962493781476,
+            "noisy/marginal": 0.0486829825577507,
+            "noisy/maximin": 0.0494615525267749,
+            "noisy/alc": 0.05254906048537191,
+            "noisy/random": 0.0859888388469709
+          },
+          "count_cap": 40,
+          "target": 0.1,
+          "evaluation_counts": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "interpretation": "Capped first-crossing cost and attainment within the simulated horizon only; misses beyond the cap remain censored. Separate simultaneous interval families apply within this experiment, not across five experiments.",
+          "condition_audit": {
+            "mean_initial_covering_radius": {
+              "native": 0.7384954691581609,
+              "noisy": 0.7384954691581609
+            },
+            "eligible_pool_sizes": {
+              "native": [
+                142
+              ],
+              "noisy": [
+                142
+              ]
+            },
+            "noise_standard_deviation_relative_to_scale": 0.02,
+            "retuning_counts": []
+          },
+          "normalization_scale": 0.011811093149015659,
+          "pairing_audit": {
+            "verified": true,
+            "phase_seeds": [
+              663001,
+              663002,
+              663003,
+              663004,
+              663005,
+              663006,
+              663007,
+              663008,
+              663009,
+              663010,
+              663011,
+              663012,
+              663013,
+              663014,
+              663015,
+              663016,
+              663017,
+              663018,
+              663019,
+              663020,
+              663021,
+              663022,
+              663023,
+              663024
+            ],
+            "starts_per_map": 3,
+            "arms": [
+              "marginal",
+              "maximin",
+              "alc",
+              "random"
+            ],
+            "conditions": [
+              "native",
+              "noisy"
+            ],
+            "trajectories": 576,
+            "heldout_ids": [
+              102,
+              63,
+              115,
+              61,
+              168,
+              17,
+              129,
+              22,
+              128,
+              71,
+              36,
+              127,
+              160,
+              126,
+              140,
+              66,
+              2,
+              137,
+              155,
+              35,
+              18,
+              23,
+              96,
+              11,
+              55,
+              145,
+              4,
+              16,
+              162,
+              117,
+              174,
+              49,
+              98,
+              88,
+              142
+            ],
+            "candidate_pool_ids": [
+              0,
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12,
+              13,
+              14,
+              15,
+              19,
+              20,
+              21,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              50,
+              51,
+              52,
+              53,
+              54,
+              56,
+              57,
+              58,
+              59,
+              60,
+              62,
+              64,
+              65,
+              67,
+              68,
+              69,
+              70,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              97,
+              99,
+              100,
+              101,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              116,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              138,
+              139,
+              141,
+              143,
+              144,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              154,
+              156,
+              157,
+              158,
+              159,
+              161,
+              163,
+              164,
+              165,
+              166,
+              167,
+              169,
+              170,
+              171,
+              172,
+              173,
+              175,
+              176
+            ],
+            "commit_sha256": "96d5f29ffb968913df7dd08c357cb2d9748b54bc49a9ed2ef2641ac603b7f3e6",
+            "verified_invariants": [
+              "same map seeds, initial rows, initial tuning and eligible pool across arms within each condition",
+              "unique query rows; heldout rows never acquired; identical 40-observation budgets",
+              "all acquisition histories committed before heldout evaluation",
+              "dense evaluation refits use only recorded prefixes and query-time kernel settings"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "program:p5-followup-retuning-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does observed-data kernel retuning change marginal-variance sampling's measurement cost relative to maximin?",
+        "status": "complete",
+        "response_sha256": "f662a8d5d7a46362a5c9bb54515df79183d3a445fb87ed1d7933f137e850e761",
+        "result_sha256": "1b1f48e7ceb6d023b5ba7d52862b697a5a99ad02a18d1be7c6bff935d7245ada",
+        "mlflow_run_id": "473871d3104a473d999890cb018e9453",
+        "observations": {
+          "completed_trajectories": 576,
+          "validation_fits": 243648,
+          "regression_fits": 21312,
+          "evaluator_fits": 21312,
+          "virtual_training_events": 23040,
+          "unique_training_spectra_by_condition": 6271,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "primary": {
+            "native": {
+              "mean_capped_count_difference_marginal_minus_maximin": 0.05555555555555558,
+              "simultaneous_interval": [
+                -0.13888888888888884,
+                0.3055555555555554
+              ],
+              "attainment_by_40_marginal_maximin": [
+                1.0,
+                1.0
+              ],
+              "marginal_saving": false,
+              "maximin_saving": false
+            },
+            "retune": {
+              "mean_capped_count_difference_marginal_minus_maximin": 0.06944444444444453,
+              "simultaneous_interval": [
+                -0.05555555555555547,
+                0.2083333333333334
+              ],
+              "attainment_by_40_marginal_maximin": [
+                1.0,
+                1.0
+              ],
+              "marginal_saving": false,
+              "maximin_saving": false
+            },
+            "condition_interaction": {
+              "definition": "(retune marginal-minus-maximin) minus (native marginal-minus-maximin)",
+              "difference": 0.01388888888888895,
+              "simultaneous_interval": [
+                -0.12499999999999989,
+                0.16666666666666666
+              ]
+            }
+          },
+          "primary_family_size": 3,
+          "secondary_family_size": 12,
+          "threshold": {
+            "native/marginal_vs_maximin": {
+              "mean_capped_count_difference": 0.05555555555555558,
+              "simultaneous_interval": [
+                -0.1805555555555554,
+                0.34722222222222215
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/marginal_vs_alc": {
+              "mean_capped_count_difference": -0.18055555555555566,
+              "simultaneous_interval": [
+                -0.513888888888889,
+                0.11111111111111101
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/marginal_vs_random": {
+              "mean_capped_count_difference": -4.166666666666667,
+              "simultaneous_interval": [
+                -7.115769675925925,
+                -1.791666666666667
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/maximin_vs_alc": {
+              "mean_capped_count_difference": -0.23611111111111124,
+              "simultaneous_interval": [
+                -0.6111111111111113,
+                0.06944444444444432
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/maximin_vs_random": {
+              "mean_capped_count_difference": -4.222222222222222,
+              "simultaneous_interval": [
+                -7.083333333333333,
+                -1.8888888888888888
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -3.9861111111111107,
+              "simultaneous_interval": [
+                -6.837991898148148,
+                -1.694444444444444
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9722222222222222
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "retune/marginal_vs_maximin": {
+              "mean_capped_count_difference": 0.06944444444444453,
+              "simultaneous_interval": [
+                -0.08333333333333326,
+                0.2361111111111112
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "retune/marginal_vs_alc": {
+              "mean_capped_count_difference": -0.055555555555555504,
+              "simultaneous_interval": [
+                -0.34722222222222215,
+                0.22222222222222232
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "retune/marginal_vs_random": {
+              "mean_capped_count_difference": -2.263888888888889,
+              "simultaneous_interval": [
+                -3.611111111111111,
+                -1.1342303240740472
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "retune/maximin_vs_alc": {
+              "mean_capped_count_difference": -0.12500000000000003,
+              "simultaneous_interval": [
+                -0.375,
+                0.09722222222222199
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "retune/maximin_vs_random": {
+              "mean_capped_count_difference": -2.3333333333333335,
+              "simultaneous_interval": [
+                -3.625,
+                -1.1944444444444446
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "retune/alc_vs_random": {
+              "mean_capped_count_difference": -2.2083333333333335,
+              "simultaneous_interval": [
+                -3.5185474537037043,
+                -1.0555555555555558
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "curves": {
+            "native/marginal_vs_maximin": {
+              "ratio": 1.0024337421722995,
+              "simultaneous_interval": [
+                0.9539019255518847,
+                1.0454083991430414
+              ],
+              "result": "practical_equivalence"
+            },
+            "native/marginal_vs_alc": {
+              "ratio": 0.9804213153459171,
+              "simultaneous_interval": [
+                0.9510949254676001,
+                1.0096137525114626
+              ],
+              "result": "practical_equivalence"
+            },
+            "native/marginal_vs_random": {
+              "ratio": 0.6133658454674585,
+              "simultaneous_interval": [
+                0.5609874824339757,
+                0.6671455867340494
+              ],
+              "result": "numerator_advantage"
+            },
+            "native/maximin_vs_alc": {
+              "ratio": 0.9780410156798186,
+              "simultaneous_interval": [
+                0.9500385668897569,
+                1.0166749715618295
+              ],
+              "result": "practical_equivalence"
+            },
+            "native/maximin_vs_random": {
+              "ratio": 0.6118766953497387,
+              "simultaneous_interval": [
+                0.5692145374322314,
+                0.6576634167662867
+              ],
+              "result": "numerator_advantage"
+            },
+            "native/alc_vs_random": {
+              "ratio": 0.6256145555658872,
+              "simultaneous_interval": [
+                0.5768148847800169,
+                0.6762010811288657
+              ],
+              "result": "numerator_advantage"
+            },
+            "retune/marginal_vs_maximin": {
+              "ratio": 0.9376263437223004,
+              "simultaneous_interval": [
+                0.8903418472508597,
+                0.9741286336546516
+              ],
+              "result": "inconclusive"
+            },
+            "retune/marginal_vs_alc": {
+              "ratio": 0.9601144945901423,
+              "simultaneous_interval": [
+                0.919144107540108,
+                1.003496846426121
+              ],
+              "result": "inconclusive"
+            },
+            "retune/marginal_vs_random": {
+              "ratio": 0.5794549113422391,
+              "simultaneous_interval": [
+                0.5361664455080452,
+                0.6262834168665952
+              ],
+              "result": "numerator_advantage"
+            },
+            "retune/maximin_vs_alc": {
+              "ratio": 1.0239841286653337,
+              "simultaneous_interval": [
+                0.9696144332979426,
+                1.0764861026711834
+              ],
+              "result": "inconclusive"
+            },
+            "retune/maximin_vs_random": {
+              "ratio": 0.6180019527201532,
+              "simultaneous_interval": [
+                0.5732820432611689,
+                0.6677829715710027
+              ],
+              "result": "numerator_advantage"
+            },
+            "retune/alc_vs_random": {
+              "ratio": 0.6035268862278756,
+              "simultaneous_interval": [
+                0.5629997358524347,
+                0.6482822995442715
+              ],
+              "result": "numerator_advantage"
+            }
+          },
+          "attainment_by_40": {
+            "native/marginal": 1.0,
+            "native/maximin": 1.0,
+            "native/alc": 1.0,
+            "native/random": 0.9722222222222222,
+            "retune/marginal": 1.0,
+            "retune/maximin": 1.0,
+            "retune/alc": 1.0,
+            "retune/random": 1.0
+          },
+          "attainment_by_24": {
+            "native/marginal": 1.0,
+            "native/maximin": 1.0,
+            "native/alc": 1.0,
+            "native/random": 0.9305555555555556,
+            "retune/marginal": 1.0,
+            "retune/maximin": 1.0,
+            "retune/alc": 1.0,
+            "retune/random": 1.0
+          },
+          "mean_error": {
+            "native/marginal": 0.04718992979730998,
+            "native/maximin": 0.047075360507167485,
+            "native/alc": 0.04813229685919282,
+            "native/random": 0.07693602463525757,
+            "retune/marginal": 0.037053438738986304,
+            "retune/maximin": 0.03951834223416459,
+            "retune/alc": 0.0385927292502795,
+            "retune/random": 0.06394533554501483
+          },
+          "count_cap": 40,
+          "target": 0.1,
+          "evaluation_counts": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "interpretation": "Capped first-crossing cost and attainment within the simulated horizon only; misses beyond the cap remain censored. Separate simultaneous interval families apply within this experiment, not across five experiments.",
+          "condition_audit": {
+            "mean_initial_covering_radius": {
+              "native": 0.6966254838784933,
+              "retune": 0.6966254838784933
+            },
+            "eligible_pool_sizes": {
+              "native": [
+                142
+              ],
+              "retune": [
+                142
+              ]
+            },
+            "noise_standard_deviation_relative_to_scale": 0,
+            "retuning_counts": [
+              8,
+              12,
+              16,
+              24,
+              32
+            ]
+          },
+          "normalization_scale": 0.011811093149015659,
+          "pairing_audit": {
+            "verified": true,
+            "phase_seeds": [
+              664001,
+              664002,
+              664003,
+              664004,
+              664005,
+              664006,
+              664007,
+              664008,
+              664009,
+              664010,
+              664011,
+              664012,
+              664013,
+              664014,
+              664015,
+              664016,
+              664017,
+              664018,
+              664019,
+              664020,
+              664021,
+              664022,
+              664023,
+              664024
+            ],
+            "starts_per_map": 3,
+            "arms": [
+              "marginal",
+              "maximin",
+              "alc",
+              "random"
+            ],
+            "conditions": [
+              "native",
+              "retune"
+            ],
+            "trajectories": 576,
+            "heldout_ids": [
+              102,
+              63,
+              115,
+              61,
+              168,
+              17,
+              129,
+              22,
+              128,
+              71,
+              36,
+              127,
+              160,
+              126,
+              140,
+              66,
+              2,
+              137,
+              155,
+              35,
+              18,
+              23,
+              96,
+              11,
+              55,
+              145,
+              4,
+              16,
+              162,
+              117,
+              174,
+              49,
+              98,
+              88,
+              142
+            ],
+            "candidate_pool_ids": [
+              0,
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12,
+              13,
+              14,
+              15,
+              19,
+              20,
+              21,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              50,
+              51,
+              52,
+              53,
+              54,
+              56,
+              57,
+              58,
+              59,
+              60,
+              62,
+              64,
+              65,
+              67,
+              68,
+              69,
+              70,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              97,
+              99,
+              100,
+              101,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              116,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              138,
+              139,
+              141,
+              143,
+              144,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              154,
+              156,
+              157,
+              158,
+              159,
+              161,
+              163,
+              164,
+              165,
+              166,
+              167,
+              169,
+              170,
+              171,
+              172,
+              173,
+              175,
+              176
+            ],
+            "commit_sha256": "b8967723e66c4dde73301a1e3d2b2245d70f347a18cef2811ca6a88665aabe61",
+            "verified_invariants": [
+              "same map seeds, initial rows, initial tuning and eligible pool across arms within each condition",
+              "unique query rows; heldout rows never acquired; identical 40-observation budgets",
+              "all acquisition histories committed before heldout evaluation",
+              "dense evaluation refits use only recorded prefixes and query-time kernel settings"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "program:p5-followup-restricted-v1",
+      "kind": "diagnostic",
+      "details": {
+        "goal": "Does restricting the candidate pool change marginal-variance sampling's measurement cost relative to maximin?",
+        "status": "complete",
+        "response_sha256": "4dd49e19a07a772a82df33611406615c68aa6309a2f9c048c26fae59f94fa7fe",
+        "result_sha256": "19bc54ba7e334c25a530742565c2377d8dea6873c8af122d90f71f13c8c09af5",
+        "mlflow_run_id": "79a649f0be4243d5a80131bd68305d47",
+        "observations": {
+          "completed_trajectories": 576,
+          "validation_fits": 5184,
+          "regression_fits": 21312,
+          "evaluator_fits": 21312,
+          "virtual_training_events": 23040,
+          "unique_training_spectra_by_condition": 5962,
+          "heldout_rows_per_condition": 840,
+          "physical_measurements": 0
+        },
+        "primary_decision": {
+          "maps": 24,
+          "primary": {
+            "native": {
+              "mean_capped_count_difference_marginal_minus_maximin": -0.04166666666666663,
+              "simultaneous_interval": [
+                -0.19444444444444442,
+                0.06944444444444457
+              ],
+              "attainment_by_40_marginal_maximin": [
+                1.0,
+                1.0
+              ],
+              "marginal_saving": false,
+              "maximin_saving": false
+            },
+            "restricted": {
+              "mean_capped_count_difference_marginal_minus_maximin": -0.5138888888888888,
+              "simultaneous_interval": [
+                -1.8055555555555554,
+                0.09722222222222217
+              ],
+              "attainment_by_40_marginal_maximin": [
+                1.0,
+                0.9861111111111112
+              ],
+              "marginal_saving": false,
+              "maximin_saving": false
+            },
+            "condition_interaction": {
+              "definition": "(restricted marginal-minus-maximin) minus (native marginal-minus-maximin)",
+              "difference": -0.47222222222222204,
+              "simultaneous_interval": [
+                -1.7638888888888886,
+                0.12499999999999996
+              ]
+            }
+          },
+          "primary_family_size": 3,
+          "secondary_family_size": 12,
+          "threshold": {
+            "native/marginal_vs_maximin": {
+              "mean_capped_count_difference": -0.04166666666666663,
+              "simultaneous_interval": [
+                -0.22222222222222227,
+                0.09722222222222228
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/marginal_vs_alc": {
+              "mean_capped_count_difference": -0.5,
+              "simultaneous_interval": [
+                -1.097222222222222,
+                -0.05555555555555553
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/marginal_vs_random": {
+              "mean_capped_count_difference": -4.333333333333333,
+              "simultaneous_interval": [
+                -6.875,
+                -2.2777777777777777
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9861111111111112
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/maximin_vs_alc": {
+              "mean_capped_count_difference": -0.4583333333333333,
+              "simultaneous_interval": [
+                -1.115769675925926,
+                1.4802973661668753e-16
+              ],
+              "attainment_by_40": [
+                1.0,
+                1.0
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "native/maximin_vs_random": {
+              "mean_capped_count_difference": -4.291666666666667,
+              "simultaneous_interval": [
+                -6.861111111111111,
+                -2.194444444444444
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9861111111111112
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "native/alc_vs_random": {
+              "mean_capped_count_difference": -3.8333333333333335,
+              "simultaneous_interval": [
+                -5.856539351851851,
+                -2.1527777777777777
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9861111111111112
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "restricted/marginal_vs_maximin": {
+              "mean_capped_count_difference": -0.5138888888888888,
+              "simultaneous_interval": [
+                -2.1527777777777772,
+                0.13888888888888895
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9861111111111112
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "restricted/marginal_vs_alc": {
+              "mean_capped_count_difference": -0.875,
+              "simultaneous_interval": [
+                -2.6991030092592596,
+                -0.027777777777777776
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9861111111111112
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "restricted/marginal_vs_random": {
+              "mean_capped_count_difference": -3.9305555555555554,
+              "simultaneous_interval": [
+                -6.138888888888888,
+                -2.125
+              ],
+              "attainment_by_40": [
+                1.0,
+                0.9861111111111112
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "restricted/maximin_vs_alc": {
+              "mean_capped_count_difference": -0.3611111111111113,
+              "simultaneous_interval": [
+                -1.0694444444444446,
+                0.11111111111111112
+              ],
+              "attainment_by_40": [
+                0.9861111111111112,
+                0.9861111111111112
+              ],
+              "proposed_saving": false,
+              "comparator_saving": false
+            },
+            "restricted/maximin_vs_random": {
+              "mean_capped_count_difference": -3.4166666666666665,
+              "simultaneous_interval": [
+                -5.601880787037037,
+                -1.7777777777777777
+              ],
+              "attainment_by_40": [
+                0.9861111111111112,
+                0.9861111111111112
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            },
+            "restricted/alc_vs_random": {
+              "mean_capped_count_difference": -3.0555555555555554,
+              "simultaneous_interval": [
+                -4.972222222222222,
+                -1.5555555555555554
+              ],
+              "attainment_by_40": [
+                0.9861111111111112,
+                0.9861111111111112
+              ],
+              "proposed_saving": true,
+              "comparator_saving": false
+            }
+          },
+          "curves": {
+            "native/marginal_vs_maximin": {
+              "ratio": 0.992621765156882,
+              "simultaneous_interval": [
+                0.9495607969199032,
+                1.0241040691577885
+              ],
+              "result": "inconclusive"
+            },
+            "native/marginal_vs_alc": {
+              "ratio": 0.9676304834803484,
+              "simultaneous_interval": [
+                0.9291175565760174,
+                1.0013080140665302
+              ],
+              "result": "inconclusive"
+            },
+            "native/marginal_vs_random": {
+              "ratio": 0.6073270658596182,
+              "simultaneous_interval": [
+                0.5497101221145219,
+                0.6736470301821895
+              ],
+              "result": "numerator_advantage"
+            },
+            "native/maximin_vs_alc": {
+              "ratio": 0.974822956181518,
+              "simultaneous_interval": [
+                0.9491080221187738,
+                1.0029991841609902
+              ],
+              "result": "inconclusive"
+            },
+            "native/maximin_vs_random": {
+              "ratio": 0.6118413752126736,
+              "simultaneous_interval": [
+                0.568590170314627,
+                0.6634343455215396
+              ],
+              "result": "numerator_advantage"
+            },
+            "native/alc_vs_random": {
+              "ratio": 0.6276435852611835,
+              "simultaneous_interval": [
+                0.5835496873943031,
+                0.6806683209030345
+              ],
+              "result": "numerator_advantage"
+            },
+            "restricted/marginal_vs_maximin": {
+              "ratio": 0.9600622469592913,
+              "simultaneous_interval": [
+                0.9121103424807617,
+                1.000109024659677
+              ],
+              "result": "inconclusive"
+            },
+            "restricted/marginal_vs_alc": {
+              "ratio": 0.9701858268343115,
+              "simultaneous_interval": [
+                0.9416407927363216,
+                0.9972401092111197
+              ],
+              "result": "inconclusive"
+            },
+            "restricted/marginal_vs_random": {
+              "ratio": 0.6576747389869649,
+              "simultaneous_interval": [
+                0.6072553132422361,
+                0.7059333302294212
+              ],
+              "result": "numerator_advantage"
+            },
+            "restricted/maximin_vs_alc": {
+              "ratio": 1.010544711977878,
+              "simultaneous_interval": [
+                0.9760823730853907,
+                1.0523355965641492
+              ],
+              "result": "practical_equivalence"
+            },
+            "restricted/maximin_vs_random": {
+              "ratio": 0.6850334351443899,
+              "simultaneous_interval": [
+                0.6245939260480675,
+                0.751839902611983
+              ],
+              "result": "numerator_advantage"
+            },
+            "restricted/alc_vs_random": {
+              "ratio": 0.677885329589836,
+              "simultaneous_interval": [
+                0.6247347997167269,
+                0.7270726252830474
+              ],
+              "result": "numerator_advantage"
+            }
+          },
+          "attainment_by_40": {
+            "native/marginal": 1.0,
+            "native/maximin": 1.0,
+            "native/alc": 1.0,
+            "native/random": 0.9861111111111112,
+            "restricted/marginal": 1.0,
+            "restricted/maximin": 0.9861111111111112,
+            "restricted/alc": 0.9861111111111112,
+            "restricted/random": 0.9861111111111112
+          },
+          "attainment_by_24": {
+            "native/marginal": 1.0,
+            "native/maximin": 1.0,
+            "native/alc": 1.0,
+            "native/random": 0.9722222222222222,
+            "restricted/marginal": 1.0,
+            "restricted/maximin": 0.9861111111111112,
+            "restricted/alc": 0.9861111111111112,
+            "restricted/random": 0.9583333333333334
+          },
+          "mean_error": {
+            "native/marginal": 0.046762077832176625,
+            "native/maximin": 0.04710966399652335,
+            "native/alc": 0.048326379367446125,
+            "native/random": 0.07699653195266212,
+            "restricted/marginal": 0.04999449955786956,
+            "restricted/maximin": 0.052074227182885395,
+            "restricted/alc": 0.05153084921988623,
+            "restricted/random": 0.0760170591847233
+          },
+          "count_cap": 40,
+          "target": 0.1,
+          "evaluation_counts": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "interpretation": "Capped first-crossing cost and attainment within the simulated horizon only; misses beyond the cap remain censored. Separate simultaneous interval families apply within this experiment, not across five experiments.",
+          "condition_audit": {
+            "mean_initial_covering_radius": {
+              "native": 0.6957350435802064,
+              "restricted": 0.6957350435802064
+            },
+            "eligible_pool_sizes": {
+              "native": [
+                142
+              ],
+              "restricted": [
+                73
+              ]
+            },
+            "noise_standard_deviation_relative_to_scale": 0,
+            "retuning_counts": []
+          },
+          "normalization_scale": 0.011811093149015659,
+          "pairing_audit": {
+            "verified": true,
+            "phase_seeds": [
+              665001,
+              665002,
+              665003,
+              665004,
+              665005,
+              665006,
+              665007,
+              665008,
+              665009,
+              665010,
+              665011,
+              665012,
+              665013,
+              665014,
+              665015,
+              665016,
+              665017,
+              665018,
+              665019,
+              665020,
+              665021,
+              665022,
+              665023,
+              665024
+            ],
+            "starts_per_map": 3,
+            "arms": [
+              "marginal",
+              "maximin",
+              "alc",
+              "random"
+            ],
+            "conditions": [
+              "native",
+              "restricted"
+            ],
+            "trajectories": 576,
+            "heldout_ids": [
+              102,
+              63,
+              115,
+              61,
+              168,
+              17,
+              129,
+              22,
+              128,
+              71,
+              36,
+              127,
+              160,
+              126,
+              140,
+              66,
+              2,
+              137,
+              155,
+              35,
+              18,
+              23,
+              96,
+              11,
+              55,
+              145,
+              4,
+              16,
+              162,
+              117,
+              174,
+              49,
+              98,
+              88,
+              142
+            ],
+            "candidate_pool_ids": [
+              0,
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12,
+              13,
+              14,
+              15,
+              19,
+              20,
+              21,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              50,
+              51,
+              52,
+              53,
+              54,
+              56,
+              57,
+              58,
+              59,
+              60,
+              62,
+              64,
+              65,
+              67,
+              68,
+              69,
+              70,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              97,
+              99,
+              100,
+              101,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              116,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              138,
+              139,
+              141,
+              143,
+              144,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              154,
+              156,
+              157,
+              158,
+              159,
+              161,
+              163,
+              164,
+              165,
+              166,
+              167,
+              169,
+              170,
+              171,
+              172,
+              173,
+              175,
+              176
+            ],
+            "commit_sha256": "3d6ba7056ea0c4ca457f97b55b2abe67daa6ebf24a2a5e390e184217941a92d9",
+            "verified_invariants": [
+              "same map seeds, initial rows, initial tuning and eligible pool across arms within each condition",
+              "unique query rows; heldout rows never acquired; identical 40-observation budgets",
+              "all acquisition histories committed before heldout evaluation",
+              "dense evaluation refits use only recorded prefixes and query-time kernel settings"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "p5-direct-bo-authorized-pivot",
+      "kind": "diagnostic",
+      "details": {
+        "authorization": "The researcher asked in this Codex chat on 2026-12-03: 'tell the agent to do this please, with an authorized budget of 10 experiments'. The referent is direct BO outcome testing: matched property optimization against composition EI, maximin and spectrum controls, with terminal simple regret and total measurement cost primary. Authorize at most ten new Locust replay-block starts, numbered Experiments 16\u201325. Preserve the designer/reviewer loop with at most three passes, analyze before each next design, and monitor through completion or a stop. No physical measurements or external publication.",
+        "study_goal": "Does fixed alternating structure-informed EI/ALC reduce property simple regret at matched total cost, beyond strong BO baselines and spectrum controls?",
+        "design_agent_recommendation": "Test the alternating heuristic on property regret with same-surrogate EI and observed-only spectrum controls; do not label it paired KG or PIMA.",
+        "primary_raw_margin": 0.02,
+        "native_replication_required": true,
+        "parent_state_sha256": "40241ffa120f8e2ca2ad5c4925c2d00b855ba0d4361a389a55efb7951214cec2",
+        "all_parameters_frozen_before_first_bo_result": true,
+        "past_budget_stop": "Historical; superseded by this new ten-experiment authorization."
+      }
+    }
+  ],
+  "actions": []
+}

@@ -1,0 +1,536 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-cost-kg-ten-v1",
+  "authorized_at": "2026-12-03T18:41:44.109982+00:00",
+  "authorization": "Researcher explicitly authorized in this Codex chat on 2026-12-03: \"I approve 10 sequential experiments\" for cost-aware knowledge gradient. This covers Experiments 26 through 35, at most ten starts, sequential designer/reviewer (maximum three passes), Locust execution, analysis, then next design. No further per-experiment confirmation is required. Stop at budget exhaustion, three unsuccessful review passes, or an execution failure/blocker. Physical measurements and publication are not authorized.",
+  "max_starts": 10,
+  "previous_experiments": 25,
+  "target": {
+    "minutes": 45,
+    "memory_mb": 2048,
+    "cpus": 1
+  },
+  "status": "complete",
+  "experiments": [
+    {
+      "number": 26,
+      "program_id": "p5-cost-kg-pilot-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-cost-kg-pilot-v1.json",
+      "manifest_sha256": "39b9da2f36b29cce263e82c517bf8a18c7219bf158fb74fa73a3e01848e760d9",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-pilot-v1\\proposals\\733a224520c941baaa67f16dde1534c9\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T18:41:59.298062+00:00",
+      "completed_at": "2026-12-03T18:43:59.916786+00:00",
+      "result": {
+        "program_id": "p5-cost-kg-pilot-v1",
+        "question": "Does the conditional cost-aware joint KG implementation correctly value property/XRD/paired assays and preserve cost and endpoint accounting in a model-correct Gaussian pilot?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 26,
+        "total_cap": 26,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 26,
+            "charter_id": "p5-cost-kg-readiness-v1",
+            "status": "complete",
+            "reserved_at": "2026-12-03T18:41:59.453115+00:00",
+            "proposal": "proposals/733a224520c941baaa67f16dde1534c9/proposal.json",
+            "proposal_sha256": "b30766d4c5d3d499751bc68dbeef6bc8cc7dd928f5cd4b3f107246b29b2466fc",
+            "approval": {
+              "charter_id": "p5-cost-kg-readiness-v1",
+              "charter_sha256": "9971d294bdf31ca2a7a226b7fa05fae91c1204d0435bf81afa281be27aa896bf",
+              "proposal_sha256": "b30766d4c5d3d499751bc68dbeef6bc8cc7dd928f5cd4b3f107246b29b2466fc",
+              "account": "jonmu",
+              "at": "2026-12-03T18:41:59.374401+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "644124da679b629f2896ccc39b6dbb37f72587ff19cbd42e55a41f2f4733aac4",
+              "result_sha256": "42f267a145b74110d2ac467d0ba0187309147d4e5a75f4b15d668a0dfc96a142",
+              "mlflow_run_id": "95d114bc22ca4c9c9cb2f656bdefd2c3"
+            },
+            "completed_at": "2026-12-03T18:43:25.435115+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-pilot-v1\\proposals\\733a224520c941baaa67f16dde1534c9\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-pilot-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-pilot-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 27,
+      "program_id": "p5-cost-kg-e27-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-cost-kg-e27-v1.json",
+      "manifest_sha256": "14118887f3ff05b91ce7a88395b0f82c8c1394da94038900573b18ab9d3ef7ca",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e27-v1\\proposals\\f281cbea7d084ce199fa8c285de58811\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T18:51:49.587310+00:00",
+      "completed_at": "2026-12-03T18:54:08.005144+00:00",
+      "result": {
+        "program_id": "p5-cost-kg-e27-v1",
+        "question": "Does cheap informative XRD improve KG recommendation or confirmed regret before property-only methods reach the zero-regret floor?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 27,
+        "total_cap": 27,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 27,
+            "charter_id": "p5-cost-kg-short-budget-v1",
+            "status": "complete",
+            "reserved_at": "2026-12-03T18:51:49.806239+00:00",
+            "proposal": "proposals/f281cbea7d084ce199fa8c285de58811/proposal.json",
+            "proposal_sha256": "e5ba85468c68d342a59011e13e160e1a0379e813f9a65ae410df7f18970d7f37",
+            "approval": {
+              "charter_id": "p5-cost-kg-short-budget-v1",
+              "charter_sha256": "a76f6b66696c34c5c41c17b77dea366592ca9fecbc6939e6cc76cad76ef4987e",
+              "proposal_sha256": "e5ba85468c68d342a59011e13e160e1a0379e813f9a65ae410df7f18970d7f37",
+              "account": "jonmu",
+              "at": "2026-12-03T18:51:49.700047+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "8c810db24fe5b49f49047bfdecb1c65ccc623a998a0c9202cb4c090fa46cf926",
+              "result_sha256": "c8adc07ac4b61f18a807b39bd8609410a148272efb049fa2cafe34fe2f5b3a35",
+              "mlflow_run_id": "e91a1f559e4a44ab97360f85b206045a"
+            },
+            "completed_at": "2026-12-03T18:53:39.458214+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e27-v1\\proposals\\f281cbea7d084ce199fa8c285de58811\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e27-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e27-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 28,
+      "program_id": "p5-cost-kg-e28-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-cost-kg-e28-v1.json",
+      "manifest_sha256": "80a76b2f6b63368bc1158ed0d167279a46fa05ce037538e2fe10b9e3230f7788",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e28-v1\\proposals\\6ad4c158a76948e2b35863cf423b8864\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T18:57:56.309227+00:00",
+      "completed_at": "2026-12-03T19:02:42.248150+00:00",
+      "result": {
+        "program_id": "p5-cost-kg-e28-v1",
+        "question": "Does the cheap informative-XRD advantage over property-only policies reproduce on fresh libraries with higher numerical precision?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 28,
+        "total_cap": 28,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 28,
+            "charter_id": "p5-cost-kg-precision-replication-v1",
+            "status": "complete",
+            "reserved_at": "2026-12-03T18:57:56.510508+00:00",
+            "proposal": "proposals/6ad4c158a76948e2b35863cf423b8864/proposal.json",
+            "proposal_sha256": "f776d8dfe49fa3664c368f3e7bea8fbd116d2416251e46291ad3b1959a977417",
+            "approval": {
+              "charter_id": "p5-cost-kg-precision-replication-v1",
+              "charter_sha256": "a3361aaeb76ba14700d4bdc3c6e54311ed08b3499af0a7122bfdb897d918c9ee",
+              "proposal_sha256": "f776d8dfe49fa3664c368f3e7bea8fbd116d2416251e46291ad3b1959a977417",
+              "account": "jonmu",
+              "at": "2026-12-03T18:57:56.415628+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "e3a80fe83ef7c75764b11dbce471aa84077c94419273375045df6c24c3ba4e20",
+              "result_sha256": "433364dae83da50aa5df2b372e2774210130b0ecfbe799dd47576d44dbf86e79",
+              "mlflow_run_id": "89612aa039f24405b977fb8539187663"
+            },
+            "completed_at": "2026-12-03T19:02:13.805897+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e28-v1\\proposals\\6ad4c158a76948e2b35863cf423b8864\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e28-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e28-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 29,
+      "program_id": "p5-cost-kg-e29-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-cost-kg-e29-v1.json",
+      "manifest_sha256": "c193bc68b29429aea3784bc87669e331cc255a7612bcbd9328dfad9494598814",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e29-v1\\proposals\\3024f10d5b824f5eb22ebd2802c83587\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T19:06:40.255186+00:00",
+      "completed_at": "2026-12-03T19:09:35.425471+00:00",
+      "result": {
+        "program_id": "p5-cost-kg-e29-v1",
+        "question": "Does cost-aware KG still improve charged confirmed property regret when the joint Gaussian relationship is estimated from revealed pairs?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 29,
+        "total_cap": 29,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 29,
+            "charter_id": "p5-cost-kg-learned-joint-model-v1",
+            "status": "complete",
+            "reserved_at": "2026-12-03T19:06:40.494468+00:00",
+            "proposal": "proposals/3024f10d5b824f5eb22ebd2802c83587/proposal.json",
+            "proposal_sha256": "29c60bdc9f08f2cf14b01003ebea4d43fccb41dbed7b20b4d293ebbf4bb4fe84",
+            "approval": {
+              "charter_id": "p5-cost-kg-learned-joint-model-v1",
+              "charter_sha256": "e189d8a06630aa271ebe5ec3fb7c408001b4d9882432f4e90aa043d61139a802",
+              "proposal_sha256": "29c60bdc9f08f2cf14b01003ebea4d43fccb41dbed7b20b4d293ebbf4bb4fe84",
+              "account": "jonmu",
+              "at": "2026-12-03T19:06:40.388326+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "b0269119b70def47eca8cfb0ddd89a20805bf4bc91869737081dc7f25568f202",
+              "result_sha256": "3c2c270dfde05cb9a79602e35e3e13f35abdf8c52521b021edb51bb80d947bcf",
+              "mlflow_run_id": "0eb63b5578b34111aec43cee0578b72b"
+            },
+            "completed_at": "2026-12-03T19:09:04.356944+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e29-v1\\proposals\\3024f10d5b824f5eb22ebd2802c83587\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e29-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e29-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 30,
+      "program_id": "p5-cost-kg-e30-v2",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-cost-kg-e30-v2.json",
+      "manifest_sha256": "deb72d01db453af50ece119d05e21627eaa5ad526e251475940a9dc240f64ae2",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e30-v2\\proposals\\41f967bf9ee14299a537f61c0934a0b0\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T19:25:53.878061+00:00",
+      "completed_at": "2026-12-03T19:30:28.925797+00:00",
+      "result": {
+        "program_id": "p5-cost-kg-e30-v2",
+        "question": "Does integrating uncertainty over a declared finite joint-model prior improve KG decisions relative to collapsing that posterior or using property-only EI?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 30,
+        "total_cap": 30,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 30,
+            "charter_id": "p5-cost-kg-finite-model-kg-v2",
+            "status": "complete",
+            "reserved_at": "2026-12-03T19:25:54.158976+00:00",
+            "proposal": "proposals/41f967bf9ee14299a537f61c0934a0b0/proposal.json",
+            "proposal_sha256": "2f8e700bc305f622bd45867291eba505947272df77a430ad899aca6e122a93b0",
+            "approval": {
+              "charter_id": "p5-cost-kg-finite-model-kg-v2",
+              "charter_sha256": "666def733aa658d04d6a635864d9cec688091f07106662209e415affa0bea45e",
+              "proposal_sha256": "2f8e700bc305f622bd45867291eba505947272df77a430ad899aca6e122a93b0",
+              "account": "jonmu",
+              "at": "2026-12-03T19:25:54.033224+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "bd24e6a75bb94104796a2ad90fca3667b007e84c316e5fbdb3a3056c110223ef",
+              "result_sha256": "b8914d3b0fd42f90ab8c24d589ac41df2200a825066aec7079bd317fbc040b51",
+              "mlflow_run_id": "377860beb4774d209ba313542f15de0f"
+            },
+            "completed_at": "2026-12-03T19:29:57.933932+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e30-v2\\proposals\\41f967bf9ee14299a537f61c0934a0b0\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e30-v2\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e30-v2\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 31,
+      "program_id": "p5-cost-kg-e31-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-cost-kg-e31-v1.json",
+      "manifest_sha256": "2c41ef9e94513406d0c9ebbc16628142c7d6cf9a9ef99e3a1f8001163b98cb7c",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e31-v1\\proposals\\94717d9d98c245ce8ec4c0a2876ac74a\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T19:36:52.739487+00:00",
+      "completed_at": "2026-12-03T19:42:53.472928+00:00",
+      "result": {
+        "program_id": "p5-cost-kg-e31-v1",
+        "question": "Does retaining finite loading uncertainty help at an early charged budget before MAP KG and EI reach the regret floor?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 31,
+        "total_cap": 31,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 31,
+            "charter_id": "p5-cost-kg-finite-model-early-window-v1",
+            "status": "complete",
+            "reserved_at": "2026-12-03T19:36:53.039216+00:00",
+            "proposal": "proposals/94717d9d98c245ce8ec4c0a2876ac74a/proposal.json",
+            "proposal_sha256": "91b997f76ee5d3ebfcc1689660f19236aa6cc5b2daadba49ac5b25f1c98379f3",
+            "approval": {
+              "charter_id": "p5-cost-kg-finite-model-early-window-v1",
+              "charter_sha256": "f5cf3542f1c379656f8fcb9927ad3139c9c88bc7915772f200b5747f49d662eb",
+              "proposal_sha256": "91b997f76ee5d3ebfcc1689660f19236aa6cc5b2daadba49ac5b25f1c98379f3",
+              "account": "jonmu",
+              "at": "2026-12-03T19:36:52.898524+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "2006bcf906ccea2d2ca75146cbd8ae65f6ca3c9a129d1ef6f6578ed50328ddf1",
+              "result_sha256": "17a5a267d24f74e5395d90ecc05f1b40ed061b987d10833e3fe1248fe8a7b29e",
+              "mlflow_run_id": "fa5edb9fb868432fa301971f6569eb26"
+            },
+            "completed_at": "2026-12-03T19:42:20.102878+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e31-v1\\proposals\\94717d9d98c245ce8ec4c0a2876ac74a\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e31-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e31-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 32,
+      "program_id": "p5-cost-kg-e32-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-cost-kg-e32-v1.json",
+      "manifest_sha256": "7716b2a2dbc1105652e8963ce0b8beb95abb7caf2745ed6801c101f44368d154",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e32-v1\\proposals\\c9d2bdac8c754da4baa814cb43331ba9\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T19:47:38.231214+00:00",
+      "completed_at": "2026-12-03T19:49:18.052151+00:00",
+      "result": {
+        "program_id": "p5-cost-kg-e32-v1",
+        "question": "Can a conditional fitted joint-Gaussian cost-aware KG policy improve nonlinear Synthetic D property optimization after all initial and follow-up XRD costs are charged?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 32,
+        "total_cap": 32,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 32,
+            "charter_id": "p5-cost-kg-synthetic-d-readiness-v1",
+            "status": "complete",
+            "reserved_at": "2026-12-03T19:47:38.481076+00:00",
+            "proposal": "proposals/c9d2bdac8c754da4baa814cb43331ba9/proposal.json",
+            "proposal_sha256": "ecdf1c14b6786a5f5d8c9ba1084ea3af7c5b1482b23c56062c4b0dd1b784a459",
+            "approval": {
+              "charter_id": "p5-cost-kg-synthetic-d-readiness-v1",
+              "charter_sha256": "fb7d58c64a9a020bc66df46de25a7b6d615fda8fa87fa4fac92c380914a7320a",
+              "proposal_sha256": "ecdf1c14b6786a5f5d8c9ba1084ea3af7c5b1482b23c56062c4b0dd1b784a459",
+              "account": "jonmu",
+              "at": "2026-12-03T19:47:38.365166+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "079496303bf62e598c10a3b92fd78b70489374c94495d5040eb9cfe5734e85a1",
+              "result_sha256": "751b617c5ac49664781b29f4789523c3fbe69f5fed10429338a35a0b89094e09",
+              "mlflow_run_id": "4cc940f1339545f1a950e8efb3444fbe"
+            },
+            "completed_at": "2026-12-03T19:48:42.445577+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e32-v1\\proposals\\c9d2bdac8c754da4baa814cb43331ba9\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e32-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e32-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 33,
+      "program_id": "p5-cost-kg-e33-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-cost-kg-e33-v1.json",
+      "manifest_sha256": "67133c4769cc19597252700254a89ba19e51eebbf222943c48f4bcfc49487899",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e33-v1\\proposals\\1fd06d80043c4f1e808533696e580a3e\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T20:00:33.305435+00:00",
+      "completed_at": "2026-12-03T20:04:09.471370+00:00",
+      "result": {
+        "program_id": "p5-cost-kg-e33-v1",
+        "question": "Does initial-data-only covariance-aware fitting improve property calibration and the cost-aware KG policy relative to the legacy joint fit and property-only EI?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 33,
+        "total_cap": 33,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 33,
+            "charter_id": "p5-cost-kg-synthetic-d-covariance-fit-v1",
+            "status": "complete",
+            "reserved_at": "2026-12-03T20:00:33.504426+00:00",
+            "proposal": "proposals/1fd06d80043c4f1e808533696e580a3e/proposal.json",
+            "proposal_sha256": "38b760d4c0a0a5e695666260ac1065b3fb94544fe5011ed0d330b9f6f6420aa9",
+            "approval": {
+              "charter_id": "p5-cost-kg-synthetic-d-covariance-fit-v1",
+              "charter_sha256": "98ce8c3fba62126d96e4006881e69f975d46eac0f0295d99379206e0f3723cb3",
+              "proposal_sha256": "38b760d4c0a0a5e695666260ac1065b3fb94544fe5011ed0d330b9f6f6420aa9",
+              "account": "jonmu",
+              "at": "2026-12-03T20:00:33.418703+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "d34c7c69ad2e32a2ab19c5199cd3f840ccdf85a80e4a8176eabb3e7beca9d22d",
+              "result_sha256": "73607a6707dc126864351f2493c31dd3e4fcb3f7fdf5a886905bc99aadf98031",
+              "mlflow_run_id": "f1c54fcf32364fc1856c6db73579a197"
+            },
+            "completed_at": "2026-12-03T20:03:37.654435+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e33-v1\\proposals\\1fd06d80043c4f1e808533696e580a3e\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e33-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e33-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 34,
+      "program_id": "p5-cost-kg-e34-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-cost-kg-e34-v1.json",
+      "manifest_sha256": "ed70b54587d8d4088f45b32b90891802e930a663bc5304d41550092d1dc8326b",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e34-v1\\proposals\\58727efd55c64698be31219c19b94284\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T20:11:17.253050+00:00",
+      "completed_at": "2026-12-03T20:25:35.300394+00:00",
+      "result": {
+        "program_id": "p5-cost-kg-e34-v1",
+        "question": "Does letting KG decide whether to buy XRD from a property-only start avoid the cost penalty of forced paired initialization under a finite joint-model prior?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 34,
+        "total_cap": 34,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 34,
+            "charter_id": "p5-cost-kg-adaptive-initial-modalities-v1",
+            "status": "complete",
+            "reserved_at": "2026-12-03T20:11:17.561844+00:00",
+            "proposal": "proposals/58727efd55c64698be31219c19b94284/proposal.json",
+            "proposal_sha256": "6b56d9c0f4ce0a97d1799ca5caf6b94ee2647f74c8c52064a7b6b2f33058eb68",
+            "approval": {
+              "charter_id": "p5-cost-kg-adaptive-initial-modalities-v1",
+              "charter_sha256": "a84f42f472af4e001390dd5f69b8882d5a6e7b4b10ed65edda7cdab399dc5f48",
+              "proposal_sha256": "6b56d9c0f4ce0a97d1799ca5caf6b94ee2647f74c8c52064a7b6b2f33058eb68",
+              "account": "jonmu",
+              "at": "2026-12-03T20:11:17.422981+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "9b3ce4193e01bde2f0ce2b2a5512ce476df9d3cc9629cd6986c64d2edd4c4eba",
+              "result_sha256": "72596877f7143d40bc07724d88ee15e9d0e58e15f58dababe591dcf4f9f239ea",
+              "mlflow_run_id": "e19d9f067f704d2182076dd705640139"
+            },
+            "completed_at": "2026-12-03T20:25:04.317208+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e34-v1\\proposals\\58727efd55c64698be31219c19b94284\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e34-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e34-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    },
+    {
+      "number": 35,
+      "program_id": "p5-cost-kg-e35-v1",
+      "manifest": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-cost-kg-e35-v1.json",
+      "manifest_sha256": "65c12edde13795faba3e4553f9812bdd6a0a7c8a8c3dc3426e038e5ca20acd8d",
+      "reviewed_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e35-v1\\proposals\\e2aa24c262404f3bb54b44a9220f0d45\\proposal.md",
+      "status": "complete",
+      "at": "2026-12-03T20:30:34.288357+00:00",
+      "completed_at": "2026-12-03T20:31:50.846245+00:00",
+      "result": {
+        "program_id": "p5-cost-kg-e35-v1",
+        "question": "Do the fitted KG model's expected XRD update values correspond to realized recommendation improvements on fresh nonlinear Synthetic D libraries?",
+        "status": "complete",
+        "approval_scope": "experiment",
+        "budget": 1,
+        "review_every": 1,
+        "used": 1,
+        "remaining": 0,
+        "total_started": 35,
+        "total_cap": 35,
+        "reviewed_through": 0,
+        "reason": "Experiment budget reached.",
+        "runs": [
+          {
+            "number": 35,
+            "charter_id": "p5-cost-kg-synthetic-d-update-audit-v1",
+            "status": "complete",
+            "reserved_at": "2026-12-03T20:30:34.607950+00:00",
+            "proposal": "proposals/e2aa24c262404f3bb54b44a9220f0d45/proposal.json",
+            "proposal_sha256": "4f87a4f129eb17eca9e6889b539c4001db298d1edfd9967b7909a8e3a34eb03e",
+            "approval": {
+              "charter_id": "p5-cost-kg-synthetic-d-update-audit-v1",
+              "charter_sha256": "a180b6b1b7e257c57504054b9e581b16c9721bf6eaed59746e30634de3d5529f",
+              "proposal_sha256": "4f87a4f129eb17eca9e6889b539c4001db298d1edfd9967b7909a8e3a34eb03e",
+              "account": "jonmu",
+              "at": "2026-12-03T20:30:34.460278+00:00",
+              "channel": "cli_standing"
+            },
+            "result": {
+              "response_sha256": "dc9451992728167f243f00085d01609f9e8296134fe47562c7265a8e44b5e64b",
+              "result_sha256": "ddf3fe26d156b708e027d85095b1062448e8b2a5520df1e76e06092bc32daf80",
+              "mlflow_run_id": "d86d8e43671f4641aa72c9df4578a27d"
+            },
+            "completed_at": "2026-12-03T20:31:11.270691+00:00"
+          }
+        ],
+        "last_proposal": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e35-v1\\proposals\\e2aa24c262404f3bb54b44a9220f0d45\\proposal.json",
+        "review": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e35-v1\\reviews\\0001-0000.json",
+        "review_markdown": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-cost-kg-e35-v1\\reviews\\0001-0000.md",
+        "next_experiment": null
+      }
+    }
+  ]
+}

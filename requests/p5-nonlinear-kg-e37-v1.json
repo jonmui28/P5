@@ -1,0 +1,49 @@
+{
+  "number": 37,
+  "title": "Nonlinear joint posterior, missing-parent conditioning and isolated XRD update audit",
+  "question": "Does a finite nonlinear joint approximation translate E36's spectral information into better recommendations after actual XRD observations while correctly integrating property-only observations?",
+  "why": "E36 passed the prespecified native information gate: nonlinear oracle regret improved by .2019 at12 labels, while linear spectral access and null spectra did not reproduce the benefit. Predicted scores retained less than half the mean oracle gain. A joint model must now propagate missing-score uncertainty rather than claim efficacy from oracle spectra.",
+  "worker": "posterior_audit.py",
+  "protocol_file": "e37_protocol.md",
+  "library_count": 16,
+  "sources": [
+    "common.py",
+    "diagnostic.py",
+    "nonlinear.py",
+    "posterior_audit.py",
+    "test_diagnostic.py",
+    "test_nonlinear.py",
+    "test_posterior_audit.py",
+    "kg_materials.py",
+    "transfer_models.py",
+    "cost_aware_kg.py",
+    "kg_precision.py",
+    "kg_mixture.py",
+    "kg_fitted.py"
+  ],
+  "tests": [
+    "test_diagnostic.py",
+    "test_nonlinear.py",
+    "test_posterior_audit.py"
+  ],
+  "literature": [
+    "https://proceedings.mlr.press/v235/buathong24a.html",
+    "https://doi.org/10.1098/rspa.2016.0751"
+  ],
+  "parameters": {
+    "pool_size": 49,
+    "conditions": [
+      "native",
+      "null"
+    ],
+    "initial_pairs": 12,
+    "starts": 3,
+    "particles": 16,
+    "small_particles": 4,
+    "within_fraction": 0.35,
+    "independence_mass": 0.5,
+    "shrinkage": "fixed",
+    "fantasies": 512,
+    "audit_fantasies": 2048
+  }
+}

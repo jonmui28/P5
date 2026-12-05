@@ -1,0 +1,23 @@
+{
+  "profile": "p5_structural_information_conditions_bounded_trace_v1",
+  "minimum_free_mib": 256,
+  "free_mib": 323.66015625,
+  "headroom_passes": true,
+  "generic_384mib_guard_passes": false,
+  "fabricated_output_bytes": 53628233,
+  "resource_evidence_sha256": "5d77f456cea9dd5820dfd8b84e819049de1591b5caf0393384f17356a9fe20d7",
+  "historical_files_deleted_or_moved": false,
+  "quota_observation": {
+    "filesystem": "head:/home",
+    "units": "KiB as reported by quota without -s",
+    "used_kib": 53145948,
+    "soft_limit_kib": 52428800,
+    "hard_limit_kib": 53477376,
+    "free_mib": 323.66015625,
+    "minimum_free_mib": 384,
+    "reviewed_small_archive_profile": true,
+    "headroom_passes": false,
+    "raw": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 53145948* 52428800 53477376   2days  570822       0       0        \n",
+    "checked_at_utc": "2026-12-05T12:23:25.662924+00:00"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "number": 36,
+  "title": "Nonlinear spectral information and held-out recommendation diagnostic",
+  "question": "Can native XRD improve held-out material recommendations under a flexible nonlinear model, and how much is lost when missing spectra are predicted from composition?",
+  "why": "E33 improved marginal calibration without beating composition EI; E35 observed no native spectral recommendation gain. The factory analyst requested decision-relevant XRD evidence. Test the information/model bottleneck on the full pool before another cost-aware BO sweep.",
+  "worker": "diagnostic.py",
+  "protocol_file": "e36_protocol.md",
+  "library_count": 32,
+  "sources": [
+    "common.py",
+    "diagnostic.py",
+    "test_diagnostic.py",
+    "kg_materials.py",
+    "transfer_models.py"
+  ],
+  "tests": [
+    "test_diagnostic.py"
+  ],
+  "literature": [
+    "https://proceedings.mlr.press/v235/buathong24a.html",
+    "https://doi.org/10.1098/rspa.2016.0751"
+  ],
+  "parameters": {
+    "pool_size": 177,
+    "conditions": [
+      "native",
+      "null"
+    ],
+    "label_counts": [
+      6,
+      12,
+      24
+    ],
+    "gate_labels": 12,
+    "starts": 3
+  }
+}

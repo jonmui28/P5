@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-nonlinear-kg-e45-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "question": "Does conditional function-network KG improve confirmed outcomes when XRD is cheap enough to preserve the property-assay count, on the same libraries and total budget as the price0.25 comparison?",
+  "max_experiments": 1,
+  "previous_experiments": 44,
+  "approval_scope": "experiment",
+  "review_every": 1,
+  "planning_iterations": 3,
+  "prior_evidence": "programs/p5-nonlinear-kg-e45-v1-evidence.json",
+  "ssh_profile": "programs/locust-worker.json",
+  "candidates": [
+    {
+      "directory": "runs/_program_pool/p5-nonlinear-kg-e45-v1/p5-nonlinear-kg-e45-v1-block",
+      "charter": "charter.json",
+      "protocol": "protocol.md"
+    }
+  ]
+}

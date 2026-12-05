@@ -1,0 +1,65 @@
+{
+  "status": "pass",
+  "checked_at_utc": "2026-12-05T09:18:55.794637+00:00",
+  "test_count": 30,
+  "elapsed_seconds": 19.181137699997635,
+  "fabricated_only": true,
+  "actual_archive_model_fits": 0,
+  "source_and_test_sha256": {
+    "parent_known_network.py": "86a7d5f9403357ac5f8c9cd17c31da9c118b0408522a87c29f98f398da903d22",
+    "conditional_network.py": "db6ee87b09b41c31078618eacc189caeca43c6a1b2674ac4e2fda0319b1a8881",
+    "nonlinear.py": "1f5341dfd47d46b40cc063a9412e6c219062cd2ceadc709d2c838be01e370890",
+    "diagnostic.py": "5d611237e3b1e4e5e349a6745a70a6af92529f282d9d3d2874bf13089e1b8a5f",
+    "common.py": "413602aba8a5bb1af704103fc63e855ce47c1780169f02fd7c90f66b39fc776d",
+    "kg_materials.py": "44e62323450f1f6083a059278075d5d0867cebf89161d51c25f8fd43402bd990",
+    "transfer_models.py": "cd7471c44f73a03550923b5897034be767f5f6b2d56ff824ade2ed2e031994dd",
+    "kg_precision.py": "aae82dc865be0fb78e29e94b7409e2326fe43ec47561b78855ad27a0a86f8c3a",
+    "cost_aware_kg.py": "8fba6a2561119e5965db4d2391f6fa5987069dbdd2538065e1a071300d10f2bb",
+    "kg_mixture.py": "3b71c3b731b6fb6f0ff5c5ffb61f34e929d67032161980aaffdd3f8cf3d774cb",
+    "controller.py": "71681dc9dbeaa2a30fea653f409ec1d30b45d442f88e79d296a1995451e5459b",
+    "worker.py": "9081e19d8be56c0b7757df0b3e81e2e2db76ad84b7f98ee7a583c5d38aa714be",
+    "trajectory_verifier.py": "ac021cee3c8e1e885d7259504036a9575adf7d49c71ad8c3d5e470dd6bdb5ff9",
+    "storage_profile.py": "f1a6880c5cebe51ecde89d303fc349753b939c7fbb69288a290f28d3ed7c56fd",
+    "STORAGE_PROFILE.json": "115b6448c7839f127dad99ef55c54f62f7701152ecbb66d5b36b581da0d44c7a",
+    "dispatch.py": "084b895f2019984777c87d950d2458b78f56a66e39ce8b376a9c82080889156a",
+    "test_controller.py": "ece6b9b4973478818fe100865a1f631a36245967e46e6191eb84898554db5de3",
+    "test_dispatch.py": "1df7f0f014853c48bbd462976154d96b1241e800213071f148afc208b30248ef",
+    "test_storage_profile.py": "2a9e4fdc2b0cc7e5604317c8e34c4bd6536e0960f09b52b9cb199ebf3d12233f",
+    "test_trajectory_verifier.py": "e38b1c64de9e520269a6e16c2970418cdc962384c4989f1705f78a546901a63f",
+    "test_worker.py": "d5d4ccf62a0f9363733e28115dfa3b2e4bdae0806a2ef7aeb13f38ba9c6e3a88"
+  },
+  "one_thread_blas_verified": true,
+  "blas_pools_before_tests": [
+    {
+      "internal_api": "openblas",
+      "prefix": "libscipy_openblas",
+      "num_threads": 1
+    },
+    {
+      "internal_api": "openblas",
+      "prefix": "libscipy_openblas",
+      "num_threads": 1
+    }
+  ],
+  "blas_pools_after_tests": [
+    {
+      "internal_api": "openblas",
+      "prefix": "libscipy_openblas",
+      "num_threads": 1
+    },
+    {
+      "internal_api": "openblas",
+      "prefix": "libscipy_openblas",
+      "num_threads": 1
+    }
+  ],
+  "invocation": "Preload numpy and scipy.linalg; with threadpool_limits(limits=1): pytest.main([study_folder,\"-q\"])",
+  "earlier_run": {
+    "test_count": 30,
+    "pytest_reported_seconds": 20.15,
+    "status": "pass",
+    "blas_limit_requested": 1,
+    "blas_limit_fully_verified": false,
+    "qualification": "Outer context preceded NumPy/SciPy loading; source tests passed but this record uses corrected preloaded-library verification"
+  }
+}

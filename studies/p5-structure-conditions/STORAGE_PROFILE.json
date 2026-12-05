@@ -1,0 +1,13 @@
+{
+  "profile": "p5_structural_information_conditions_bounded_trace_v1",
+  "minimum_free_mib": 256,
+  "maximum_fabricated_output_mib": 80,
+  "stage_output_and_result_archive_allowance_mib": 160,
+  "copied_source_input_allowance_mib": 16,
+  "uploaded_and_extracted_code_allowance_mib": 16,
+  "logs_and_metadata_allowance_mib": 16,
+  "additional_reserve_mib": 48,
+  "evidence": "resource_fixture_result.json",
+  "preserve_historical_files": true,
+  "scope": "Prospective new controlled-information study storage planning. Require complete source/settings/cohort-matched fabricated output below80MiB and fresh per-user hard-quota headroom256MiB. No historical changes."
+}

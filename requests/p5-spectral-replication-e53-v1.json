@@ -1,0 +1,100 @@
+{
+  "number": 53,
+  "title": "Descriptive frozen-policy transfer to raw FeGaPd SQUID response",
+  "question": "On the distinct reused 278-material FeGaPd pool, does unchanged paired EI improve best-observed raw archived SQUID response over composition EI, and does native pairing differ descriptively from one fixed shuffled pairing?",
+  "why": "Official E52 analysis found no paired-EI benefit on FeCoNi coercivity despite equal ten-property counts: native regret minus composition +0.0466 mT, shuffled +0.0565 mT, medians zero. E50 and E51 likewise failed to establish measured-domain benefit. Test the remaining distinct available chemical pool with unchanged acquisition/model settings rather than retune an earlier objective or search shuffles. Select ONLY the raw SQUID field; original CAMEO source explicitly adds a synthetic peak to the saturated measured response. This third reused physical pool broadens descriptive transfer evidence, not independent physical replication or a calibrated economic claim.",
+  "worker": "measured_materials_worker.py",
+  "protocol_file": "e53_protocol.md",
+  "cohort_kind": "measured_materials",
+  "include_synthetic_grid": false,
+  "library_count": 1,
+  "sources": [
+    "measured_materials_data.py",
+    "measured_materials_worker.py",
+    "test_measured_materials_data.py",
+    "test_measured_materials_worker.py",
+    "common.py",
+    "kg_materials.py",
+    "transfer_models.py",
+    "function_network_audit.py",
+    "nonlinear.py",
+    "diagnostic.py",
+    "posterior_audit.py",
+    "parent_known_network.py",
+    "conditional_network.py",
+    "cost_aware_kg.py",
+    "kg_precision.py",
+    "kg_mixture.py",
+    "kg_fitted.py"
+  ],
+  "tests": [
+    "test_measured_materials_data.py",
+    "test_measured_materials_worker.py"
+  ],
+  "data_artifacts": [
+    {
+      "source": "data/FeGaPd_CAMEO_modified_278.npz",
+      "destination": "data/FeGaPd_CAMEO_modified_278.npz",
+      "sha256": "0bc9206cb677c22578099c18fc7f56fdbdc31dbbc04a020935750c89f58218a6"
+    }
+  ],
+  "parameters": {
+    "dataset_key": "fegapd_raw_squid",
+    "data_path": "data/FeGaPd_CAMEO_modified_278.npz",
+    "conditions": [
+      "native",
+      "shuffled"
+    ],
+    "starts": 64,
+    "initial_pairs": 6,
+    "xrd_price": 0.01,
+    "total_budget": 10.5,
+    "incremental_budget": 4.44,
+    "ei_order": 32,
+    "minimum_home_headroom_mib": 384,
+    "storage_profile": "measured_materials_raw_squid_observed_only_64x10",
+    "storage_headroom_evidence": {
+      "measured_e50_directory_kib": 80008
+    }
+  },
+  "extra_evidence": [
+    {
+      "id": "fegapd-raw-archive-schema-and-provenance-eligibility",
+      "path": "C:/Users/jonmu/Documents/Agentic-Research-Factory-v2/tmp/p5-spectral-replication/fegapd_raw_archive_eligibility.json",
+      "keys": [
+        "sha256",
+        "bytes",
+        "checks",
+        "all_checks_pass",
+        "metadata",
+        "array_shapes",
+        "identifier_kind",
+        "limits",
+        "raw_source_certificate"
+      ]
+    },
+    {
+      "id": "available-measured-archive-metadata-inventory",
+      "path": "C:/Users/jonmu/Documents/Agentic-Research-Factory-v2/tmp/p5-spectral-replication/additional_archive_inventory.json",
+      "keys": [
+        "created_at_utc",
+        "directory",
+        "counts",
+        "all_archive_hashes_match_existing_P4_settings",
+        "FeCoNi_shared_npy_member_bytes",
+        "P4_local_references",
+        "limits"
+      ]
+    }
+  ],
+  "literature": [
+    {
+      "source": "https://raw.githubusercontent.com/KusneNIST/CAMEO_NComm/f4f1ef44a4f9dcb8fd8adba2edbcd91fd10feab3/shared/run_active_learning_experiment_190618a2.m",
+      "use": "Original load_FeGaPd imports FeGaPd_Mag.txt column 1 before optional Gaussian boost on saturated observations. Trace raw archive linkage; never use modified target."
+    },
+    {
+      "source": "https://raw.githubusercontent.com/KusneNIST/CAMEO_NComm/f4f1ef44a4f9dcb8fd8adba2edbcd91fd10feab3/running%20scripts/FeGaPd_ALBO_200801a.m",
+      "use": "Original benchmark enables modification of flattened saturated main peak. Treat raw sensor plateau as recorded ties; no reconstruction of latent magnetization."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "profile": "p5_fixed20_count_bounded_trace_v1",
+  "minimum_free_mib": 256,
+  "maximum_fabricated_output_mib": 80,
+  "stage_output_and_result_archive_allowance_mib": 160,
+  "copied_source_input_allowance_mib": 16,
+  "uploaded_and_extracted_code_allowance_mib": 16,
+  "logs_and_metadata_allowance_mib": 16,
+  "additional_reserve_mib": 48,
+  "evidence": "resource_fixture_result.json",
+  "preserve_historical_files": true,
+  "scope": "Prospective study-specific storage planning, not a modification of any historical quota floor. Approve only after the complete fabricated cohort output is below 80 MiB, configuration and source pins match, and current per-user hard-quota headroom is at least 256 MiB. This is a planning allowance, not a guarantee of exact scientific output size."
+}

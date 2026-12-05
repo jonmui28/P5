@@ -1,0 +1,30 @@
+{
+  "status": "approved",
+  "reviewer": "/root/realistic_synthetic_review",
+  "approved_at_utc": "2026-12-04T15:56:14.198910+00:00",
+  "scope": "One fixed-source Locust dataset-construction job; no BO campaign or automatic scientific retry",
+  "sha256": {
+    "generator.py": "ce06f7a067186883b09667539212a81238a048017859188a37972462e77f1123",
+    "worker.py": "bb201cffb600fb8d3660c11d0e46a375c8e2a84f11e1e22f802cebd93b88dbda",
+    "config.json": "1686b8be040518703728aa9f874dc24ae75eeaa0d03c0040b44ed84c303e67fa",
+    "DESIGN.md": "430a401e3fe8fdd094848bff4ee311ddf0851defaecd3dd80ec6aa68408053f9",
+    "dispatch.py": "22fef0433213e9e41eac22a0b7ba469fc6fd8054f1ec6d50cb5697339c9e50d9",
+    "remote_entry.py": "9503e0abbb86f0e9723cb9ef11cc7cd426c6c6eb44a5c7759a6e922c27712194",
+    "test_generator.py": "ccd73c70d9374a0146a74050576c2050eb282b8cbbd69fe522eaa4130cb94e2f",
+    "test_dispatch.py": "4425ad761a3c435870c59bc40007577f81044b01ad6a82e96fe8c0dd507a92b9",
+    "AUTHORIZATION.md": "035dcf16eb2e426ace07277eb293f4e353ab5c1abcd0f824284d0f79e900c0de",
+    "resource_fixture.py": "322fd382829228adf30f64873ff07a5a65e3c234fd3ad0b82dbc36c1d1959a0d",
+    "resource_fixture_result.json": "994472719b1f6c6e95a61dbef878a6d1b2284bd24c52e700d90553b3aa9e0a50"
+  },
+  "validation": {
+    "fabricated_test_count": 15,
+    "all_passed": true,
+    "measured_archive_science_performed_locally": false
+  },
+  "qualifications": [
+    "Source-conditioned semisynthetic spectra and composition geometry, not independent physical libraries",
+    "Synthetic targets, hidden fields, and added noise remain registered assumptions rather than measured physical laws",
+    "Morphology engineering flags are descriptive and all failures must be retained without tuning or redraw",
+    "Final completion requires successful source-bound output audit and terminal Locust resource/accounting receipts"
+  ]
+}

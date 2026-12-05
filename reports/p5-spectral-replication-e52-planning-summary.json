@@ -1,0 +1,1147 @@
+{
+  "number": 52,
+  "source_response": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_program_pool\\p5-spectral-replication-e52-v1\\p5-spectral-replication-e52-v1-block\\runs\\_campaigns\\p5-spectral-replication-e52-v1-block\\steps\\0001\\response.json",
+  "experiment_kind": "measured_materials_descriptive_replay",
+  "target_units": "mT",
+  "observations": {
+    "completed_trajectories": 128,
+    "independent_libraries": 0,
+    "archived_libraries": 1,
+    "dependent_starting_cases": 32,
+    "assay_actions": 1280,
+    "physical_measurements": 0,
+    "elapsed_seconds": 287.9597570532933
+  },
+  "registered_settings": {
+    "conditions": [
+      "native",
+      "shuffled"
+    ],
+    "starts": 32,
+    "initial_pairs": 6,
+    "xrd_price": 0.01,
+    "total_budget": 10.5,
+    "incremental_budget": 4.44,
+    "ei_order": 32,
+    "data_path": "data/FeCoNi_coercivity_921.npz",
+    "data_sha256": "868eb94a5e7a55be736e30076217c8b0d06a455068a95c2233860d9a8131cf16",
+    "dataset_key": "feco_coercivity"
+  },
+  "descriptive_contrasts": {
+    "native/paired_ei-minus-composition_ei": {
+      "mean_property_units": 0.04655937500000004,
+      "median_property_units": 0.0,
+      "min_property_units": -1.0101000000000013,
+      "max_property_units": 1.0101000000000013,
+      "quartiles_property_units": {
+        "q25": 0.0,
+        "q50": 0.0,
+        "q75": 0.005675000000000097
+      },
+      "mean_percent_archive_range": 0.48223570415022454,
+      "median_percent_archive_range": 0.0,
+      "better_starting_cases": 4,
+      "worse_starting_cases": 8,
+      "tied_starting_cases": 20,
+      "dependent_starting_cases": 32,
+      "paired_case_differences_property_units": [
+        0.022700000000000387,
+        1.0101000000000013,
+        0.09280000000000044,
+        1.0101000000000013,
+        0.0,
+        0.0,
+        0.0,
+        0.11710000000000065,
+        0.18739999999999846,
+        0.0,
+        0.2394999999999996,
+        0.0,
+        0.0,
+        0.0,
+        -1.0101000000000013,
+        0.0,
+        0.0,
+        0.0,
+        -0.06990000000000052,
+        -0.12710000000000043,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.12530000000000108,
+        0.0,
+        0.0,
+        -0.10799999999999965
+      ]
+    },
+    "shuffled/paired_ei-minus-composition_ei": {
+      "mean_property_units": 0.05646875000000004,
+      "median_property_units": 0.0,
+      "min_property_units": -1.0101000000000013,
+      "max_property_units": 1.0901000000000014,
+      "quartiles_property_units": {
+        "q25": 0.0,
+        "q50": 0.0,
+        "q75": 0.0
+      },
+      "mean_percent_archive_range": 0.5848714124434229,
+      "median_percent_archive_range": 0.0,
+      "better_starting_cases": 4,
+      "worse_starting_cases": 6,
+      "tied_starting_cases": 22,
+      "dependent_starting_cases": 32,
+      "paired_case_differences_property_units": [
+        0.0,
+        1.0101000000000013,
+        0.0,
+        0.0,
+        0.6894999999999989,
+        0.0,
+        0.0,
+        -0.12829999999999941,
+        0.0,
+        0.0,
+        0.21679999999999922,
+        0.0,
+        0.6756000000000011,
+        0.0,
+        -1.0101000000000013,
+        0.0,
+        0.0,
+        -0.7540000000000013,
+        0.0,
+        0.0,
+        1.0901000000000014,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.12530000000000108,
+        0.0,
+        0.0,
+        -0.10799999999999965
+      ]
+    },
+    "native-minus-shuffled/paired_ei-effect": {
+      "mean_property_units": -0.009909374999999998,
+      "median_property_units": 0.0,
+      "min_property_units": -1.0901000000000014,
+      "max_property_units": 1.0101000000000013,
+      "quartiles_property_units": {
+        "q25": 0.0,
+        "q50": 0.0,
+        "q75": 0.0
+      },
+      "mean_percent_archive_range": -0.10263570829319824,
+      "median_percent_archive_range": 0.0,
+      "better_starting_cases": 5,
+      "worse_starting_cases": 7,
+      "tied_starting_cases": 20,
+      "dependent_starting_cases": 32,
+      "paired_case_differences_property_units": [
+        0.022700000000000387,
+        0.0,
+        0.09280000000000044,
+        1.0101000000000013,
+        -0.6894999999999989,
+        0.0,
+        0.0,
+        0.24540000000000006,
+        0.18739999999999846,
+        0.0,
+        0.022700000000000387,
+        0.0,
+        -0.6756000000000011,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7540000000000013,
+        -0.06990000000000052,
+        -0.12710000000000043,
+        -1.0901000000000014,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "means": {
+    "native": {
+      "composition_ei": {
+        "confirmed_regret_property_units": 2.389975000000001,
+        "confirmed_regret_percent_archive_range": 24.754010916736586,
+        "spent": 10.0,
+        "unused": 0.5,
+        "property_count": 10.0,
+        "xrd_count": 0.0,
+        "initial_cost": 6.0
+      },
+      "paired_ei": {
+        "confirmed_regret_property_units": 2.4365343750000013,
+        "confirmed_regret_percent_archive_range": 25.23624662088681,
+        "spent": 10.1,
+        "unused": 0.40000000000000036,
+        "property_count": 10.0,
+        "xrd_count": 10.0,
+        "initial_cost": 6.0600000000000005
+      }
+    },
+    "shuffled": {
+      "composition_ei": {
+        "confirmed_regret_property_units": 2.389975000000001,
+        "confirmed_regret_percent_archive_range": 24.754010916736586,
+        "spent": 10.0,
+        "unused": 0.5,
+        "property_count": 10.0,
+        "xrd_count": 0.0,
+        "initial_cost": 6.0
+      },
+      "paired_ei": {
+        "confirmed_regret_property_units": 2.446443750000001,
+        "confirmed_regret_percent_archive_range": 25.338882329180013,
+        "spent": 10.1,
+        "unused": 0.40000000000000036,
+        "property_count": 10.0,
+        "xrd_count": 10.0,
+        "initial_cost": 6.0600000000000005
+      }
+    }
+  },
+  "initial_model_diagnostics": {
+    "native": {
+      "composition_ei": {
+        "dependent_starting_cases": 32,
+        "initial_target_standard_deviation_property_units": {
+          "cases": 32,
+          "mean": 2.0453301272264013,
+          "median": 2.2728837611716193,
+          "min": 0.7499146782949524,
+          "max": 2.7541519719729015,
+          "quartiles": {
+            "q25": 2.0318989753758308,
+            "q50": 2.2728837611716193,
+            "q75": 2.5120367933936083
+          }
+        },
+        "initial_target_scale_floor_property_units": [
+          0.05
+        ],
+        "initial_target_scale_floor_binding": {
+          "binding_cases": 0,
+          "cases": 32,
+          "fraction": 0.0
+        },
+        "initial_encoder_retained_spectral_energy_fraction": {
+          "cases": 0
+        },
+        "initial_independence_class_mass": {
+          "cases": 0
+        },
+        "final_independence_class_mass": {
+          "cases": 0
+        },
+        "saved_initial_fit_criteria": {
+          "composition_initial_loo_nlpd": {
+            "cases": 32,
+            "mean": 1.4166421603163593,
+            "median": 1.4193264582249203,
+            "min": 1.358571697668251,
+            "max": 1.421023537031429,
+            "quartiles": {
+              "q25": 1.4190713077008938,
+              "q50": 1.4193264582249203,
+              "q75": 1.419824994668935
+            }
+          },
+          "spectral_initial_loo_nlpd": {
+            "cases": 0
+          },
+          "spectral_minus_composition_initial_loo_nlpd": {
+            "cases": 0
+          }
+        },
+        "fit_criteria_limits": "Initial empirical kernel-selection diagnostics only; not a fresh held-out calibration or outcome test."
+      },
+      "paired_ei": {
+        "dependent_starting_cases": 32,
+        "initial_target_standard_deviation_property_units": {
+          "cases": 32,
+          "mean": 2.0453301272264013,
+          "median": 2.2728837611716193,
+          "min": 0.7499146782949524,
+          "max": 2.7541519719729015,
+          "quartiles": {
+            "q25": 2.0318989753758308,
+            "q50": 2.2728837611716193,
+            "q75": 2.5120367933936083
+          }
+        },
+        "initial_target_scale_floor_property_units": [
+          0.05
+        ],
+        "initial_target_scale_floor_binding": {
+          "binding_cases": 0,
+          "cases": 32,
+          "fraction": 0.0
+        },
+        "initial_encoder_retained_spectral_energy_fraction": {
+          "cases": 32,
+          "mean": 0.9171716530299173,
+          "median": 0.9207114959601801,
+          "min": 0.8489122173008682,
+          "max": 0.9635361737210814,
+          "quartiles": {
+            "q25": 0.8941947291578389,
+            "q50": 0.9207114959601801,
+            "q75": 0.9407606985457414
+          }
+        },
+        "initial_independence_class_mass": {
+          "cases": 32,
+          "mean": 0.6099290442949832,
+          "median": 0.6039646056380896,
+          "min": 0.47917828373062,
+          "max": 0.7186084399075771,
+          "quartiles": {
+            "q25": 0.5844897800028623,
+            "q50": 0.6039646056380896,
+            "q75": 0.6370445689876811
+          }
+        },
+        "final_independence_class_mass": {
+          "cases": 32,
+          "mean": 0.5165889869676719,
+          "median": 0.6029224544347966,
+          "min": 4.485450790815788e-84,
+          "max": 1.0,
+          "quartiles": {
+            "q25": 0.2470501549964626,
+            "q50": 0.6029224544347966,
+            "q75": 0.7519666118541252
+          }
+        },
+        "saved_initial_fit_criteria": {
+          "composition_initial_loo_nlpd": {
+            "cases": 32,
+            "mean": 1.4166421603163593,
+            "median": 1.4193264582249203,
+            "min": 1.358571697668251,
+            "max": 1.421023537031429,
+            "quartiles": {
+              "q25": 1.4190713077008938,
+              "q50": 1.4193264582249203,
+              "q75": 1.419824994668935
+            }
+          },
+          "spectral_initial_loo_nlpd": {
+            "cases": 32,
+            "mean": 1.4854510397131593,
+            "median": 1.515345675641723,
+            "min": 1.0432480330680725,
+            "max": 1.5850718334221883,
+            "quartiles": {
+              "q25": 1.4812175330831114,
+              "q50": 1.515345675641723,
+              "q75": 1.550860664407889
+            }
+          },
+          "spectral_minus_composition_initial_loo_nlpd": {
+            "cases": 32,
+            "mean": 0.06880887939679975,
+            "median": 0.0961992342198078,
+            "min": -0.3773185870311866,
+            "max": 0.16585433164337382,
+            "quartiles": {
+              "q25": 0.06998836973224681,
+              "q50": 0.0961992342198078,
+              "q75": 0.13127857318465908
+            }
+          }
+        },
+        "fit_criteria_limits": "Initial empirical kernel-selection diagnostics only; not a fresh held-out calibration or outcome test."
+      }
+    },
+    "shuffled": {
+      "composition_ei": {
+        "dependent_starting_cases": 32,
+        "initial_target_standard_deviation_property_units": {
+          "cases": 32,
+          "mean": 2.0453301272264013,
+          "median": 2.2728837611716193,
+          "min": 0.7499146782949524,
+          "max": 2.7541519719729015,
+          "quartiles": {
+            "q25": 2.0318989753758308,
+            "q50": 2.2728837611716193,
+            "q75": 2.5120367933936083
+          }
+        },
+        "initial_target_scale_floor_property_units": [
+          0.05
+        ],
+        "initial_target_scale_floor_binding": {
+          "binding_cases": 0,
+          "cases": 32,
+          "fraction": 0.0
+        },
+        "initial_encoder_retained_spectral_energy_fraction": {
+          "cases": 0
+        },
+        "initial_independence_class_mass": {
+          "cases": 0
+        },
+        "final_independence_class_mass": {
+          "cases": 0
+        },
+        "saved_initial_fit_criteria": {
+          "composition_initial_loo_nlpd": {
+            "cases": 32,
+            "mean": 1.4166421603163593,
+            "median": 1.4193264582249203,
+            "min": 1.358571697668251,
+            "max": 1.421023537031429,
+            "quartiles": {
+              "q25": 1.4190713077008938,
+              "q50": 1.4193264582249203,
+              "q75": 1.419824994668935
+            }
+          },
+          "spectral_initial_loo_nlpd": {
+            "cases": 0
+          },
+          "spectral_minus_composition_initial_loo_nlpd": {
+            "cases": 0
+          }
+        },
+        "fit_criteria_limits": "Initial empirical kernel-selection diagnostics only; not a fresh held-out calibration or outcome test."
+      },
+      "paired_ei": {
+        "dependent_starting_cases": 32,
+        "initial_target_standard_deviation_property_units": {
+          "cases": 32,
+          "mean": 2.0453301272264013,
+          "median": 2.2728837611716193,
+          "min": 0.7499146782949524,
+          "max": 2.7541519719729015,
+          "quartiles": {
+            "q25": 2.0318989753758308,
+            "q50": 2.2728837611716193,
+            "q75": 2.5120367933936083
+          }
+        },
+        "initial_target_scale_floor_property_units": [
+          0.05
+        ],
+        "initial_target_scale_floor_binding": {
+          "binding_cases": 0,
+          "cases": 32,
+          "fraction": 0.0
+        },
+        "initial_encoder_retained_spectral_energy_fraction": {
+          "cases": 32,
+          "mean": 0.9399674607563793,
+          "median": 0.9499143191949362,
+          "min": 0.7720325338350335,
+          "max": 0.9909621615730861,
+          "quartiles": {
+            "q25": 0.9248585407909424,
+            "q50": 0.9499143191949362,
+            "q75": 0.9658972198144058
+          }
+        },
+        "initial_independence_class_mass": {
+          "cases": 32,
+          "mean": 0.5990298392942071,
+          "median": 0.5806376177611823,
+          "min": 0.4826191522158475,
+          "max": 0.7562331399224402,
+          "quartiles": {
+            "q25": 0.5619656335591505,
+            "q50": 0.5806376177611823,
+            "q75": 0.6217933158760889
+          }
+        },
+        "final_independence_class_mass": {
+          "cases": 32,
+          "mean": 0.5852805885142766,
+          "median": 0.8010677189563764,
+          "min": 2.0542606062157766e-21,
+          "max": 0.9999999999966209,
+          "quartiles": {
+            "q25": 0.007737604999722212,
+            "q50": 0.8010677189563764,
+            "q75": 0.9528056420166982
+          }
+        },
+        "saved_initial_fit_criteria": {
+          "composition_initial_loo_nlpd": {
+            "cases": 32,
+            "mean": 1.4166421603163593,
+            "median": 1.4193264582249203,
+            "min": 1.358571697668251,
+            "max": 1.421023537031429,
+            "quartiles": {
+              "q25": 1.4190713077008938,
+              "q50": 1.4193264582249203,
+              "q75": 1.419824994668935
+            }
+          },
+          "spectral_initial_loo_nlpd": {
+            "cases": 32,
+            "mean": 1.4662698567525083,
+            "median": 1.4719464467876704,
+            "min": 1.2368636566648323,
+            "max": 1.5564975349628802,
+            "quartiles": {
+              "q25": 1.4518203886036596,
+              "q50": 1.4719464467876704,
+              "q75": 1.5179773604738933
+            }
+          },
+          "spectral_minus_composition_initial_loo_nlpd": {
+            "cases": 32,
+            "mean": 0.049627696436148894,
+            "median": 0.05242980909312134,
+            "min": -0.1681603505096989,
+            "max": 0.1373309425967515,
+            "quartiles": {
+              "q25": 0.03699836461419287,
+              "q50": 0.05242980909312134,
+              "q75": 0.09854142627743206
+            }
+          }
+        },
+        "fit_criteria_limits": "Initial empirical kernel-selection diagnostics only; not a fresh held-out calibration or outcome test."
+      }
+    }
+  },
+  "initial_to_final_best_observed": {
+    "native": {
+      "composition_ei": {
+        "initial_best_property_units": {
+          "cases": 32,
+          "mean": 7.42535,
+          "median": 8.1279,
+          "min": 3.5412999999999997,
+          "max": 9.4834,
+          "quartiles": {
+            "q25": 7.3974,
+            "q50": 8.1279,
+            "q75": 8.691975
+          }
+        },
+        "final_best_property_units": {
+          "cases": 32,
+          "mean": 8.544025,
+          "median": 9.268,
+          "min": 4.0176,
+          "max": 10.934000000000001,
+          "quartiles": {
+            "q25": 8.845825,
+            "q50": 9.268,
+            "q75": 10.164250000000001
+          }
+        },
+        "initial_regret_property_units": {
+          "cases": 32,
+          "mean": 3.508650000000001,
+          "median": 2.8061000000000007,
+          "min": 1.4506000000000014,
+          "max": 7.392700000000001,
+          "quartiles": {
+            "q25": 2.2420250000000013,
+            "q50": 2.8061000000000007,
+            "q75": 3.536600000000001
+          }
+        },
+        "final_regret_property_units": {
+          "cases": 32,
+          "mean": 2.389975000000001,
+          "median": 1.6660000000000013,
+          "min": 0.0,
+          "max": 6.916400000000001,
+          "quartiles": {
+            "q25": 0.7697500000000006,
+            "q50": 1.6660000000000013,
+            "q75": 2.088175000000002
+          }
+        },
+        "observed_improvement_property_units": {
+          "cases": 32,
+          "mean": 1.118675,
+          "median": 0.8039999999999985,
+          "min": 0.0,
+          "max": 2.9620000000000015,
+          "quartiles": {
+            "q25": 0.4646000000000001,
+            "q50": 0.8039999999999985,
+            "q75": 1.5858249999999996
+          }
+        },
+        "cases_with_observed_improvement": 30,
+        "initial_exact_archive_ceiling_hits": 0,
+        "final_exact_archive_ceiling_hits": 5
+      },
+      "paired_ei": {
+        "initial_best_property_units": {
+          "cases": 32,
+          "mean": 7.42535,
+          "median": 8.1279,
+          "min": 3.5412999999999997,
+          "max": 9.4834,
+          "quartiles": {
+            "q25": 7.3974,
+            "q50": 8.1279,
+            "q75": 8.691975
+          }
+        },
+        "final_best_property_units": {
+          "cases": 32,
+          "mean": 8.497465625,
+          "median": 9.268,
+          "min": 4.0374,
+          "max": 10.934000000000001,
+          "quartiles": {
+            "q25": 8.68205,
+            "q50": 9.268,
+            "q75": 10.159
+          }
+        },
+        "initial_regret_property_units": {
+          "cases": 32,
+          "mean": 3.508650000000001,
+          "median": 2.8061000000000007,
+          "min": 1.4506000000000014,
+          "max": 7.392700000000001,
+          "quartiles": {
+            "q25": 2.2420250000000013,
+            "q50": 2.8061000000000007,
+            "q75": 3.536600000000001
+          }
+        },
+        "final_regret_property_units": {
+          "cases": 32,
+          "mean": 2.4365343750000013,
+          "median": 1.6660000000000013,
+          "min": 0.0,
+          "max": 6.896600000000001,
+          "quartiles": {
+            "q25": 0.7750000000000004,
+            "q50": 1.6660000000000013,
+            "q75": 2.2519500000000012
+          }
+        },
+        "observed_improvement_property_units": {
+          "cases": 32,
+          "mean": 1.072115625,
+          "median": 0.8039999999999985,
+          "min": 0.0,
+          "max": 2.9620000000000015,
+          "quartiles": {
+            "q25": 0.49067499999999975,
+            "q50": 0.8039999999999985,
+            "q75": 1.3788749999999992
+          }
+        },
+        "cases_with_observed_improvement": 30,
+        "initial_exact_archive_ceiling_hits": 0,
+        "final_exact_archive_ceiling_hits": 4
+      }
+    },
+    "shuffled": {
+      "composition_ei": {
+        "initial_best_property_units": {
+          "cases": 32,
+          "mean": 7.42535,
+          "median": 8.1279,
+          "min": 3.5412999999999997,
+          "max": 9.4834,
+          "quartiles": {
+            "q25": 7.3974,
+            "q50": 8.1279,
+            "q75": 8.691975
+          }
+        },
+        "final_best_property_units": {
+          "cases": 32,
+          "mean": 8.544025,
+          "median": 9.268,
+          "min": 4.0176,
+          "max": 10.934000000000001,
+          "quartiles": {
+            "q25": 8.845825,
+            "q50": 9.268,
+            "q75": 10.164250000000001
+          }
+        },
+        "initial_regret_property_units": {
+          "cases": 32,
+          "mean": 3.508650000000001,
+          "median": 2.8061000000000007,
+          "min": 1.4506000000000014,
+          "max": 7.392700000000001,
+          "quartiles": {
+            "q25": 2.2420250000000013,
+            "q50": 2.8061000000000007,
+            "q75": 3.536600000000001
+          }
+        },
+        "final_regret_property_units": {
+          "cases": 32,
+          "mean": 2.389975000000001,
+          "median": 1.6660000000000013,
+          "min": 0.0,
+          "max": 6.916400000000001,
+          "quartiles": {
+            "q25": 0.7697500000000006,
+            "q50": 1.6660000000000013,
+            "q75": 2.088175000000002
+          }
+        },
+        "observed_improvement_property_units": {
+          "cases": 32,
+          "mean": 1.118675,
+          "median": 0.8039999999999985,
+          "min": 0.0,
+          "max": 2.9620000000000015,
+          "quartiles": {
+            "q25": 0.4646000000000001,
+            "q50": 0.8039999999999985,
+            "q75": 1.5858249999999996
+          }
+        },
+        "cases_with_observed_improvement": 30,
+        "initial_exact_archive_ceiling_hits": 0,
+        "final_exact_archive_ceiling_hits": 5
+      },
+      "paired_ei": {
+        "initial_best_property_units": {
+          "cases": 32,
+          "mean": 7.42535,
+          "median": 8.1279,
+          "min": 3.5412999999999997,
+          "max": 9.4834,
+          "quartiles": {
+            "q25": 7.3974,
+            "q50": 8.1279,
+            "q75": 8.691975
+          }
+        },
+        "final_best_property_units": {
+          "cases": 32,
+          "mean": 8.48755625,
+          "median": 9.1379,
+          "min": 4.0176,
+          "max": 10.934000000000001,
+          "quartiles": {
+            "q25": 8.814499999999999,
+            "q50": 9.1379,
+            "q75": 9.9239
+          }
+        },
+        "initial_regret_property_units": {
+          "cases": 32,
+          "mean": 3.508650000000001,
+          "median": 2.8061000000000007,
+          "min": 1.4506000000000014,
+          "max": 7.392700000000001,
+          "quartiles": {
+            "q25": 2.2420250000000013,
+            "q50": 2.8061000000000007,
+            "q75": 3.536600000000001
+          }
+        },
+        "final_regret_property_units": {
+          "cases": 32,
+          "mean": 2.446443750000001,
+          "median": 1.796100000000001,
+          "min": 0.0,
+          "max": 6.916400000000001,
+          "quartiles": {
+            "q25": 1.0101000000000013,
+            "q50": 1.796100000000001,
+            "q75": 2.119500000000002
+          }
+        },
+        "observed_improvement_property_units": {
+          "cases": 32,
+          "mean": 1.06220625,
+          "median": 0.7387499999999991,
+          "min": 0.0,
+          "max": 2.9620000000000015,
+          "quartiles": {
+            "q25": 0.4646000000000001,
+            "q50": 0.7387499999999991,
+            "q75": 1.6072999999999988
+          }
+        },
+        "cases_with_observed_improvement": 30,
+        "initial_exact_archive_ceiling_hits": 0,
+        "final_exact_archive_ceiling_hits": 6
+      }
+    }
+  },
+  "largest_regret_case_labels": {
+    "native": {
+      "composition_ei": [
+        {
+          "label": "native/composition_ei/start-0018",
+          "start": 18,
+          "geometry_anchor": 837,
+          "confirmed_regret_property_units": 6.916400000000001,
+          "confirmed_regret_percent_archive_range": 71.63616402034201,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "native/composition_ei/start-0000",
+          "start": 0,
+          "geometry_anchor": 897,
+          "confirmed_regret_property_units": 6.846500000000001,
+          "confirmed_regret_percent_archive_range": 70.91217930791619,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "native/composition_ei/start-0031",
+          "start": 31,
+          "geometry_anchor": 890,
+          "confirmed_regret_property_units": 6.814900000000001,
+          "confirmed_regret_percent_archive_range": 70.58488435923726,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "native/composition_ei/start-0007",
+          "start": 7,
+          "geometry_anchor": 418,
+          "confirmed_regret_property_units": 6.7795000000000005,
+          "confirmed_regret_percent_archive_range": 70.21823115723622,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "native/composition_ei/start-0027",
+          "start": 27,
+          "geometry_anchor": 830,
+          "confirmed_regret_property_units": 6.651200000000001,
+          "confirmed_regret_percent_archive_range": 68.88937223585951,
+          "property_count": 10,
+          "xrd_count": 0
+        }
+      ],
+      "paired_ei": [
+        {
+          "label": "native/paired_ei/start-0007",
+          "start": 7,
+          "geometry_anchor": 418,
+          "confirmed_regret_property_units": 6.896600000000001,
+          "confirmed_regret_percent_archive_range": 71.43108680566344,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "native/paired_ei/start-0000",
+          "start": 0,
+          "geometry_anchor": 897,
+          "confirmed_regret_property_units": 6.869200000000001,
+          "confirmed_regret_percent_archive_range": 71.14729308434059,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "native/paired_ei/start-0010",
+          "start": 10,
+          "geometry_anchor": 356,
+          "confirmed_regret_property_units": 6.869200000000001,
+          "confirmed_regret_percent_archive_range": 71.14729308434059,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "native/paired_ei/start-0018",
+          "start": 18,
+          "geometry_anchor": 837,
+          "confirmed_regret_property_units": 6.846500000000001,
+          "confirmed_regret_percent_archive_range": 70.91217930791619,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "native/paired_ei/start-0031",
+          "start": 31,
+          "geometry_anchor": 890,
+          "confirmed_regret_property_units": 6.706900000000001,
+          "confirmed_regret_percent_archive_range": 69.4662813700815,
+          "property_count": 10,
+          "xrd_count": 10
+        }
+      ]
+    },
+    "shuffled": {
+      "composition_ei": [
+        {
+          "label": "shuffled/composition_ei/start-0018",
+          "start": 18,
+          "geometry_anchor": 837,
+          "confirmed_regret_property_units": 6.916400000000001,
+          "confirmed_regret_percent_archive_range": 71.63616402034201,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "shuffled/composition_ei/start-0000",
+          "start": 0,
+          "geometry_anchor": 897,
+          "confirmed_regret_property_units": 6.846500000000001,
+          "confirmed_regret_percent_archive_range": 70.91217930791619,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "shuffled/composition_ei/start-0031",
+          "start": 31,
+          "geometry_anchor": 890,
+          "confirmed_regret_property_units": 6.814900000000001,
+          "confirmed_regret_percent_archive_range": 70.58488435923726,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "shuffled/composition_ei/start-0007",
+          "start": 7,
+          "geometry_anchor": 418,
+          "confirmed_regret_property_units": 6.7795000000000005,
+          "confirmed_regret_percent_archive_range": 70.21823115723622,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "shuffled/composition_ei/start-0027",
+          "start": 27,
+          "geometry_anchor": 830,
+          "confirmed_regret_property_units": 6.651200000000001,
+          "confirmed_regret_percent_archive_range": 68.88937223585951,
+          "property_count": 10,
+          "xrd_count": 0
+        }
+      ],
+      "paired_ei": [
+        {
+          "label": "shuffled/paired_ei/start-0018",
+          "start": 18,
+          "geometry_anchor": 837,
+          "confirmed_regret_property_units": 6.916400000000001,
+          "confirmed_regret_percent_archive_range": 71.63616402034201,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "shuffled/paired_ei/start-0000",
+          "start": 0,
+          "geometry_anchor": 897,
+          "confirmed_regret_property_units": 6.846500000000001,
+          "confirmed_regret_percent_archive_range": 70.91217930791619,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "shuffled/paired_ei/start-0010",
+          "start": 10,
+          "geometry_anchor": 356,
+          "confirmed_regret_property_units": 6.846500000000001,
+          "confirmed_regret_percent_archive_range": 70.91217930791619,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "shuffled/paired_ei/start-0031",
+          "start": 31,
+          "geometry_anchor": 890,
+          "confirmed_regret_property_units": 6.706900000000001,
+          "confirmed_regret_percent_archive_range": 69.4662813700815,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "shuffled/paired_ei/start-0007",
+          "start": 7,
+          "geometry_anchor": 418,
+          "confirmed_regret_property_units": 6.651200000000001,
+          "confirmed_regret_percent_archive_range": 68.88937223585951,
+          "property_count": 10,
+          "xrd_count": 10
+        }
+      ]
+    }
+  },
+  "component_elapsed_seconds": {
+    "native": {
+      "composition_ei": {
+        "cases": 32,
+        "mean": 2.8655332066409755,
+        "median": 2.863624439574778,
+        "min": 2.8081136690452695,
+        "max": 2.9593477733433247,
+        "quartiles": {
+          "q25": 2.8408047447446734,
+          "q50": 2.863624439574778,
+          "q75": 2.878167523769662
+        }
+      },
+      "paired_ei": {
+        "cases": 32,
+        "mean": 1.5929991669254377,
+        "median": 1.5626599942333996,
+        "min": 1.525756505317986,
+        "max": 1.7561400886625051,
+        "quartiles": {
+          "q25": 1.5490645200479776,
+          "q50": 1.5626599942333996,
+          "q75": 1.6210189582780004
+        }
+      }
+    },
+    "shuffled": {
+      "composition_ei": {
+        "cases": 32,
+        "mean": 2.8755940803675912,
+        "median": 2.8582364171743393,
+        "min": 2.8044618973508477,
+        "max": 3.0530687160789967,
+        "quartiles": {
+          "q25": 2.8363912790082395,
+          "q50": 2.8582364171743393,
+          "q75": 2.894846417242661
+        }
+      },
+      "paired_ei": {
+        "cases": 32,
+        "mean": 1.6015633424103726,
+        "median": 1.5748101575300097,
+        "min": 1.5090432185679674,
+        "max": 1.7559857312589884,
+        "quartiles": {
+          "q25": 1.5555844842456281,
+          "q50": 1.5748101575300097,
+          "q75": 1.6234834406059235
+        }
+      }
+    }
+  },
+  "geometry_diagnostics": {
+    "distinct_anchors": 32,
+    "distinct_unordered_initial_sets": 32,
+    "pairwise_initial_set_overlap_summary": {
+      "pairs": 496,
+      "min": 1,
+      "max": 5,
+      "mean": 2.243951612903226,
+      "median": 2.0
+    }
+  },
+  "anchors": [
+    897,
+    498,
+    234,
+    556,
+    662,
+    262,
+    527,
+    418,
+    368,
+    185,
+    356,
+    804,
+    816,
+    305,
+    433,
+    617,
+    715,
+    3,
+    837,
+    723,
+    823,
+    336,
+    429,
+    616,
+    708,
+    558,
+    522,
+    830,
+    115,
+    165,
+    79,
+    890
+  ],
+  "source_archive_sha256": "868eb94a5e7a55be736e30076217c8b0d06a455068a95c2233860d9a8131cf16",
+  "archive_metadata": {
+    "dataset_key": "feco_coercivity",
+    "dataset_name": "NIST Fe-Co-Ni benchmark dataset",
+    "source_file": "FeCoNi_benchmark_dataset_220501a(1).mat",
+    "composition_columns": [
+      "Fe",
+      "Co",
+      "Ni"
+    ],
+    "target_name": "Coercivity",
+    "target_units": "mT",
+    "objective": "maximize",
+    "target_semantics": "Original archived measured magnetic coercivity labels",
+    "property_unit_mapping": "Original archive y in mT; no global target-range normalization",
+    "identifier_kind": "stable_zero_based_archive_row_index",
+    "physical_sample_identifiers_supplied": false,
+    "pairing": "exact row-matched composition, XRD, and magnetic property",
+    "physical_pool": "FeCoNi_921_shared_pool",
+    "independent_physical_libraries": 1,
+    "archive_status": "Previously studied P4 chemical pool; cases are dependent descriptive replay",
+    "shared_pool_limit": "Other objectives on the same FeCoNi rows would not supply an independent physical library",
+    "label_noise": "Unknown; replicate-based measurement-noise calibration is not provided",
+    "latent_physical_truth": false,
+    "laboratory_cost_ratio": null,
+    "xrd_preprocessing": "Each observed spectrum divided by its own row sum",
+    "spectral_axis_units": "Not stated in this NPZ schema",
+    "upstream_raw_cleaning": "Prepared-archive checksum and row schema verified; original raw-instrument cleaning not independently reconstructed",
+    "source_path": "/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e52-v1-block-1af91c8c0f5c/stage/project/data/FeCoNi_coercivity_921.npz",
+    "source_sha256": "868eb94a5e7a55be736e30076217c8b0d06a455068a95c2233860d9a8131cf16",
+    "source_bytes": 228357
+  },
+  "dataset_key": "feco_coercivity",
+  "physical_pool": "FeCoNi_921_shared_pool",
+  "target_name": "Coercivity",
+  "identifier_kind": "stable_zero_based_archive_row_index",
+  "saved_artifact_checks": {
+    "commit_and_constituent_pins": true,
+    "referenced_constituent_files_checked": 321
+  },
+  "dependence": "One heavily reused measured archive; all anchors, arms and shuffled pairing conditions are dependent sensitivity cases, not independent physical libraries.",
+  "limits": "Saved-data-only descriptive planning support after completed factory analysis and fingerprint validation. No new experiment, data generation, encoder/GP fit, acquisition or policy calls. No bootstrap intervals, adoption thresholds, new physical measurements or laboratory-cost calibration. Largest-regret labels retain all cases and do not authorize outcome-based exclusions. Encoder energy and class mass are initial/fitted-model diagnostics, not physical mechanisms or calibrated Bayesian uncertainty.",
+  "provenance_checks": {
+    "entry_and_single_run_complete": true,
+    "factory_analysis_valid": true,
+    "registered_program_and_worker_source_pins": true,
+    "frozen_source_files_checked": 20,
+    "proposal_response_and_result_pins": true,
+    "commit_and_constituent_pins": true,
+    "referenced_constituent_files_checked": 321,
+    "factory_analysis_file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e52-v1\\reviews\\0001-0000.json",
+    "factory_analysis_snapshot_sha256": "867290e96eca7de5be501584469ce00487c33593bf907cd588c0af08ba6ed98b"
+  }
+}

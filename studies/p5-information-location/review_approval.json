@@ -1,0 +1,55 @@
+{
+  "status": "approved",
+  "formal_review_pass": 1,
+  "maximum_formal_review_passes": 3,
+  "approved_at_utc": "2026-12-05T13:27:00.023147+00:00",
+  "reviewer": "independent scientific and implementation reviewer",
+  "authorized_scientific_study_blocks": 1,
+  "maximum_submitted_or_uncertain_jobs": 1,
+  "resolved_cohort": {
+    "pool_size": 702,
+    "library_count": 64,
+    "starts": 1,
+    "full_budget_episodes": 256,
+    "experiments_per_episode": 20
+  },
+  "scientific_gp_draws_or_fits_locally": 0,
+  "tests": {
+    "count": 39,
+    "status": "pass",
+    "source_bound_evidence": "test_review_result.json"
+  },
+  "conditions": [
+    "Fresh evidence-bound192MiB storage headroom before reserving the one scientific attempt",
+    "No replacement/follow-up after submitted or uncertain start",
+    "Frozen independent saved source/trajectory/primary-bootstrap audit before interpreting outcomes",
+    "No economics, B-optimum filtering, retrospective horizon/cohort/endpoint changes or isolated-step performance gate"
+  ],
+  "sha256": {
+    "generator.py": "7f5e480b4128b0690795f828070c0175abba1543d3fbd487e0324f18e12bbfba",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "controller.py": "4e6818166d51f4f5c25c79416ac150987301f9dfcd60a6ff636c1be50dca6eee",
+    "worker.py": "79c9d6e753ff4e7592bee0e0f2f5a91e8e4aadc83587e36e1154903dbfaf590e",
+    "config.json": "1b1e4b77e9f1917a25583ddd174044db1fd78ba540c0acb30a8063f89f196c5b",
+    "DESIGN.md": "067f07ed090bda673e1ffea689b0e6aa921909d3db7d13d36a4193395ccab18d",
+    "SCIENTIFIC_SPEC.json": "bf43b0ca8abd5f7659ade855468db0e95572cd08e543f40b9a91f8e45d820fa6",
+    "AUTHORIZATION.md": "1cec05d1c1e52ff03393eaa359f855e111910a58a10f4e397023fa13368f0b80",
+    "EVALUATION_POLICY.md": "bbb23dccdd67a127345541494037ac0604fbcfed49d9376055d4b18b0949b424",
+    "trajectory_verifier.py": "43f7ec3139f2ed2e33072bf24d36f0f271c2af20ae0edae0f04dbe1e3394ce66",
+    "test_trajectory_verifier.py": "19c5081e9658f4992fbe2695105bd525d384e3a8c5cc5e78f3f19f340e05ecd8",
+    "test_location.py": "be81c95798d9b17e9321a8ed2c588c9dc16fdc69a4ea04ac51495e82356361f6",
+    "dispatch.py": "62dd0c19414064052f7b9f02a0c036ed24e66ad2159206d6a6b42fe31c3d6114",
+    "remote_entry.py": "bdb9aad2cfc5d960d91cf44d023014b64f5b07dcf6eca6674a663db78ce0398e",
+    "remote_inputs.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+    "remote_input_verification.json": "ef03840aec37644b9f1feff8abc67bff74bcab407542492a3c7f349d9af9d27d",
+    "test_dispatch.py": "1df7f0f014853c48bbd462976154d96b1241e800213071f148afc208b30248ef",
+    "storage_profile.py": "753466885c6d406e75b8aea4104c590cabb63d44a2d7589dabc6c125caabdb76",
+    "STORAGE_PROFILE.json": "65892dc73877bc43d16352b3c145b4325878aec480a06f03bd02b6f1893d1773",
+    "test_storage_profile.py": "8367db1c4e09a42ffcd70c0047e3be2148ca9eec7c7895f39ff259dfc42bbfaf",
+    "resource_fixture.py": "0513a1a91a943b0b91ac613b70dea1c4b8abb0aca174606d86c86a5eb63c852b",
+    "resource_fixture_result.json": "17c56b46c0b6d915872a2c205a093e93f41633e2e2f520eefdc0f9c0ae1356b8",
+    "resource_fixture_result_initial_four_pin.json": "ad139a364f017ce6e16593f0247fce76e89936d5fcdbaca66ffac2d270f8d1ac",
+    "test_review_result.json": "c085c8dda5b8759dcb9511af3d0d7f5af25eb65ae4fffe5f4f8b8868c53c1fa6",
+    "progress.py": "7e04bd314d0e2d90d865b5080b68cf779408ae9907007df33955a057d0673765"
+  }
+}

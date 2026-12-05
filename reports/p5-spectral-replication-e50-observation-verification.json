@@ -1,0 +1,32 @@
+{
+  "number": 50,
+  "program_id": "p5-spectral-replication-e50-v1",
+  "checked_at_utc": "2026-12-04T05:20:00.523021+00:00",
+  "source_response": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_program_pool\\p5-spectral-replication-e50-v1\\p5-spectral-replication-e50-v1-block\\runs\\_campaigns\\p5-spectral-replication-e50-v1-block\\steps\\0001\\response.json",
+  "source_response_sha256": "000e6a315cd5beff22ead5f53b6fb285511a4091d839be6fe491c4a56d36e687",
+  "auditor": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e50-v1\\observation-audit-code\\bfa7216cc6fd84945897ff886e0686fa01703da629e3281e6f1144184ea03cc6.py",
+  "auditor_sha256": "bfa7216cc6fd84945897ff886e0686fa01703da629e3281e6f1144184ea03cc6",
+  "scientific_starts_added": 0,
+  "all_checks_pass": true,
+  "checks": {
+    "archive_source_and_all_commit_pins_match": true,
+    "fixed_native_shuffled_candidate_sample_mapping_matches": true,
+    "all_initial_and_adaptive_queries_match_receipts": true,
+    "raw_and_row_normalized_xrd_hashes_match": true,
+    "initial_only_encoder_hash_center_scale_scores_match": true,
+    "property_receipts_costs_and_full_archive_regret_match": true,
+    "dependent_starting_case_descriptive_statistics_match": true,
+    "zero_new_physical_or_independent_library_claim_matches": true
+  },
+  "counts": {
+    "archived_libraries": 1,
+    "independent_libraries": 0,
+    "dependent_starting_cases": 64,
+    "state_chunks": 128,
+    "query_events": 2560,
+    "property_receipts": 2560,
+    "raw_xrd_receipts": 1280,
+    "initial_only_encoders": 128
+  },
+  "limits": "Read-only artifact audit; no GP/PCA fitting, model generation or adaptive policy execution. Stored encoder bases are checked for frozen hash, initial-only centering/scaling and orthonormality, not refit. Descriptive case statistics on one reused archive do not establish independent physical efficacy or calibrated laboratory costs."
+}

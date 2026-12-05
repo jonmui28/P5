@@ -1,0 +1,52 @@
+{
+  "number": 43,
+  "title": "Parent-observed conditional function-network KG micro-horizon readiness",
+  "question": "Can analytic conditional-network KG choose useful information at matched total cost when every network property assay has an observed spectral parent?",
+  "why": "E42 validated quadrature convergence and exposed local-mixture score approximation error, without proving useful scan selection. Keep the repeated-KG campaign stopped. Test a new analytically integrated conditional-network KG in a short information/confirmation horizon, with explicit paired-parent costs and a spectrum-avoiding compositionEI baseline. Five core fixtures verify analytic means, actual/fantasy equivalence and the paired posterior-mean martingale; a mocked worker verifies costs and parent access.",
+  "worker": "function_network_audit.py",
+  "protocol_file": "e43_protocol.md",
+  "library_count": 16,
+  "sources": [
+    "common.py",
+    "diagnostic.py",
+    "nonlinear.py",
+    "posterior_audit.py",
+    "conditional_network.py",
+    "parent_known_network.py",
+    "function_network_audit.py",
+    "test_nonlinear.py",
+    "test_conditional_network.py",
+    "test_parent_known.py",
+    "test_fnkg_audit.py",
+    "kg_materials.py",
+    "transfer_models.py",
+    "cost_aware_kg.py",
+    "kg_precision.py",
+    "kg_mixture.py",
+    "kg_fitted.py"
+  ],
+  "tests": [
+    "test_nonlinear.py",
+    "test_conditional_network.py",
+    "test_parent_known.py",
+    "test_fnkg_audit.py"
+  ],
+  "literature": [
+    "https://proceedings.mlr.press/v235/buathong24a.html"
+  ],
+  "parameters": {
+    "pool_size": 49,
+    "conditions": [
+      "native",
+      "null"
+    ],
+    "initial_pairs": 12,
+    "starts": 1,
+    "xrd_price": 0.25,
+    "incremental_budget": 2.5,
+    "total_budget": 17.5,
+    "fantasies": 256,
+    "audit_fantasies": 1024,
+    "ei_order": 32
+  }
+}

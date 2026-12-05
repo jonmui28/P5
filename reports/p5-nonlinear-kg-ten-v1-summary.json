@@ -1,0 +1,170 @@
+{
+  "status": "complete",
+  "experiments": 10,
+  "simulated_evaluations": 12256,
+  "fresh_library_registrations": 296,
+  "low_price_readiness_gate_passes": false,
+  "final_price_contrasts": {
+    "native/price-0.25/network_kg-minus-composition_ei": {
+      "mean": 0.0562542759943203,
+      "simultaneous_interval": [
+        -0.009845982145761207,
+        0.13064194732313925
+      ]
+    },
+    "native/price-0.25/network_kg-minus-paired_ei": {
+      "mean": 0.004087356777525178,
+      "simultaneous_interval": [
+        -0.01243144811116852,
+        0.03252157510185521
+      ]
+    },
+    "null/price-0.25/network_kg-minus-composition_ei": {
+      "mean": 0.08974864861802481,
+      "simultaneous_interval": [
+        0.02927043862049503,
+        0.1638687238509051
+      ]
+    },
+    "null/price-0.25/network_kg-minus-paired_ei": {
+      "mean": -0.002204230424782642,
+      "simultaneous_interval": [
+        -0.011332145134478652,
+        0.00031099301056544335
+      ]
+    },
+    "native/price-0.01/network_kg-minus-composition_ei": {
+      "mean": -0.06642129549749166,
+      "simultaneous_interval": [
+        -0.12719242158562866,
+        -0.014763657344340032
+      ]
+    },
+    "native/price-0.01/network_kg-minus-paired_ei": {
+      "mean": -0.0013902237359388414,
+      "simultaneous_interval": [
+        -0.0072621116902596506,
+        0.00031099301056544335
+      ]
+    },
+    "null/price-0.01/network_kg-minus-composition_ei": {
+      "mean": 0.00192398903766148,
+      "simultaneous_interval": [
+        -0.03558226140769135,
+        0.04291122660971509
+      ]
+    },
+    "null/price-0.01/network_kg-minus-paired_ei": {
+      "mean": -0.009442044652807086,
+      "simultaneous_interval": [
+        -0.036189071140122216,
+        0.00031099301056544335
+      ]
+    },
+    "native/low-minus-high/economic_effect": {
+      "mean": -0.12267557149181195,
+      "simultaneous_interval": [
+        -0.2026942243354781,
+        -0.05476395248045223
+      ]
+    },
+    "null/low-minus-high/economic_effect": {
+      "mean": -0.08782465958036334,
+      "simultaneous_interval": [
+        -0.1575060443808719,
+        -0.03360968415042981
+      ]
+    },
+    "low-price/native-minus-null/economic_effect": {
+      "mean": -0.06834528453515314,
+      "simultaneous_interval": [
+        -0.13482731449195026,
+        -0.008925802853702283
+      ]
+    }
+  },
+  "economic_plot_records": [
+    {
+      "experiment": 43,
+      "xrd_price": null,
+      "condition": "native",
+      "mean": 0.055350305258532295,
+      "simultaneous_interval": [
+        -0.021498898574224833,
+        0.17922748676206987
+      ]
+    },
+    {
+      "experiment": 43,
+      "xrd_price": null,
+      "condition": "null",
+      "mean": 0.07243869889582416,
+      "simultaneous_interval": [
+        0.0022862117911953833,
+        0.1966812019845897
+      ]
+    },
+    {
+      "experiment": 44,
+      "xrd_price": null,
+      "condition": "native",
+      "mean": 0.06385543169805219,
+      "simultaneous_interval": [
+        -0.0565919399767626,
+        0.18455711661246824
+      ]
+    },
+    {
+      "experiment": 44,
+      "xrd_price": null,
+      "condition": "null",
+      "mean": 0.10157963064349854,
+      "simultaneous_interval": [
+        0.02863751400048878,
+        0.1959806983429129
+      ]
+    },
+    {
+      "experiment": 45,
+      "xrd_price": 0.25,
+      "condition": "native",
+      "mean": 0.0562542759943203,
+      "simultaneous_interval": [
+        -0.009845982145761207,
+        0.13064194732313925
+      ]
+    },
+    {
+      "experiment": 45,
+      "xrd_price": 0.25,
+      "condition": "null",
+      "mean": 0.08974864861802481,
+      "simultaneous_interval": [
+        0.02927043862049503,
+        0.1638687238509051
+      ]
+    },
+    {
+      "experiment": 45,
+      "xrd_price": 0.01,
+      "condition": "native",
+      "mean": -0.06642129549749166,
+      "simultaneous_interval": [
+        -0.12719242158562866,
+        -0.014763657344340032
+      ]
+    },
+    {
+      "experiment": 45,
+      "xrd_price": 0.01,
+      "condition": "null",
+      "mean": 0.00192398903766148,
+      "simultaneous_interval": [
+        -0.03558226140769135,
+        0.04291122660971509
+      ]
+    }
+  ],
+  "figure": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\figures\\nonlinear-model-cost-evidence.png",
+  "findings": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-nonlinear-kg-ten-v1-findings.md"
+}

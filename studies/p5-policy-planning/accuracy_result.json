@@ -1,0 +1,200 @@
+{
+  "plan_sha256": "8627a666f6fc9dcbb40d7cc5aa6a7b7c7b238dcf994c81d319a48d9f2a6f1e93",
+  "plan": {
+    "fixture_library_seed": 902612050300,
+    "fixture_master_seed": 9026120511,
+    "state_order": [
+      {
+        "observed_count": 6,
+        "model": "composition"
+      },
+      {
+        "observed_count": 6,
+        "model": "near"
+      },
+      {
+        "observed_count": 12,
+        "model": "composition"
+      },
+      {
+        "observed_count": 12,
+        "model": "near"
+      },
+      {
+        "observed_count": 18,
+        "model": "composition"
+      },
+      {
+        "observed_count": 18,
+        "model": "near"
+      }
+    ],
+    "production_fantasies": 64,
+    "nomination_fantasies": 512,
+    "validation_fantasies": 4096,
+    "production_shortlist": "8globalEI+4variance/region+4totalYreceiptIVR/region;dedup;fillglobalEI;sortedIDs",
+    "totalYreceiptIVR_scope": "all702Y;observedYhavezerocovariance",
+    "production_choice": "maximumF64meanterminalobservedbest;exacttieslowestID;noEItestorfallback",
+    "phase_keys": [
+      "production",
+      "nomination",
+      "validation"
+    ],
+    "planner_master_seed": 2026120512,
+    "seed_derivation": "little-endian uint64 of first8 SHA256 bytes of UTF8 planning|master|library|model|observed_count|phase",
+    "antithetic_order": "F/2 independent standardnormal vectors then their negatives;pairjwithj+F/2",
+    "validation_uncertainty": "mean over F/2 independent antitheticPAIRaverages;Studentt one-sided1-.05/6",
+    "maximum_reference_minus_production_loss_upper": 0.01,
+    "completion": "firstcandidate plus all-domainEI through totalcount20",
+    "reference_candidates": "ALLcurrentlyunobserved702domaincandidates",
+    "chunk_size": 128,
+    "stop_on_first_failure": true,
+    "scope": "finite-state numerical fidelity;notuniformbound;F512referenceisapproximate;notoptimizerperformance"
+  },
+  "implementation_sha256_before": {
+    "generator.py": "c48f51c20a70985e74c738da294a45f62179468f59ba042a81a84cb284366ecd",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "455b3b376c2d8aacb36c1086632ff8ba0d7d18839e91cf4e0ad2a910be05eb61",
+    "prototype.py": "75bd6d72d1ea771999bc2dcdeb18e7f9b30a86a5f24e07a86a047bf22b920975",
+    "accuracy.py": "38136f707dd222f74c4129bb77fe47e5e66c289567ea2d5885ffcccc1a0f5148",
+    "test_planning.py": "0f670ee139507391a87a792daa4080c6bd3f584fe8c6db03e5d3821b3021fd7c"
+  },
+  "states": [
+    {
+      "observed_count": 6,
+      "model": "composition",
+      "selected_initial_and_EI_history": [
+        2,
+        353,
+        350,
+        701,
+        25,
+        376
+      ],
+      "observed_y": [
+        1.3488670875398923,
+        0.3116352199887158,
+        1.6576855308634952,
+        0.5046822755429026,
+        0.5350911169440015,
+        2.321136755672855
+      ],
+      "observed_s": null,
+      "status": "failed",
+      "phases": {
+        "production": {
+          "fantasy_seed": 16816650445224447177,
+          "selected_candidate": 374,
+          "action_count": 24,
+          "F": 64,
+          "seconds": 1.5816945999977179,
+          "hypothetical_experiments": 21504,
+          "worlds_sha256": "b45dcaf82928f109b53b3d19914bc6300f696d02079062819c4b801a510ad5f4"
+        },
+        "nomination": {
+          "fantasy_seed": 1780381511985454861,
+          "selected_candidate": 105,
+          "action_count": 696,
+          "F": 512,
+          "seconds": 329.71169570001075,
+          "hypothetical_experiments": 4988928,
+          "worlds_sha256": "d88d98d27bca05f19ff3d5a9ce1dce9bb3e8435dbefe7695e46229fe41f8f2ce"
+        }
+      },
+      "validation": {
+        "production_candidate": 374,
+        "reference_candidate": 105,
+        "fantasy_seed": 18072239275497875086,
+        "F": 4096,
+        "independent_antithetic_pairs": 2048,
+        "reference_minus_production_mean": 0.007199665428936424,
+        "standard_error_across_pair_averages": 0.0087136865194427,
+        "student_t_critical": 2.3959493694882776,
+        "one_sided_simultaneous_loss_upper": 0.028077217151113665,
+        "seconds": 7.524145399991539
+      }
+    }
+  ],
+  "all_numerical_checks_pass": false,
+  "completed": true,
+  "threadpool_info": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\jonmu\\miniconda3\\envs\\agentic-research-factory\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+      "version": "0.3.31.188.0",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\jonmu\\miniconda3\\envs\\agentic-research-factory\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "scientific_fields_generated": 0,
+  "implementation_sha256_after": {
+    "generator.py": "c48f51c20a70985e74c738da294a45f62179468f59ba042a81a84cb284366ecd",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "455b3b376c2d8aacb36c1086632ff8ba0d7d18839e91cf4e0ad2a910be05eb61",
+    "prototype.py": "75bd6d72d1ea771999bc2dcdeb18e7f9b30a86a5f24e07a86a047bf22b920975",
+    "accuracy.py": "38136f707dd222f74c4129bb77fe47e5e66c289567ea2d5885ffcccc1a0f5148",
+    "test_planning.py": "0f670ee139507391a87a792daa4080c6bd3f584fe8c6db03e5d3821b3021fd7c"
+  },
+  "all_source_pins_unchanged": true,
+  "elapsed_seconds": 340.6536952000024,
+  "peak_rss_bytes": 319225856,
+  "output_artifacts": {
+    "6-composition-nomination.npz": {
+      "sha256": "9c97007cf0ee42fd3a23807a09cde057bfc15a717526dbbd8ebbd697f445a520",
+      "bytes": 4300945
+    },
+    "6-composition-production.npz": {
+      "sha256": "b5ff0ae11aa1852042ec22cafd622a4a52a0c1ad3b5e45231b3da2532f53f5db",
+      "bytes": 20368
+    },
+    "6-composition-validation.npz": {
+      "sha256": "66e4d18e8ae67fa7fd903767281af4fed98f3a22e5b16c1c2d2fff2e68aacb92",
+      "bytes": 181980
+    },
+    "fixture_fields.npz": {
+      "sha256": "4f88b5018b04e34dc00f2eb2859f56b6387d4c33f3ed43fccac5f27d6c95e8a7",
+      "bytes": 57521
+    },
+    "known_prior.npz": {
+      "sha256": "8b69e123717391d98cf5226fcb84dd092d29cdf679c49703d086470595c4450c",
+      "bytes": 1613059
+    }
+  },
+  "stopped_on_first_failure": true,
+  "unrun_states": [
+    {
+      "observed_count": 6,
+      "model": "near"
+    },
+    {
+      "observed_count": 12,
+      "model": "composition"
+    },
+    {
+      "observed_count": 12,
+      "model": "near"
+    },
+    {
+      "observed_count": 18,
+      "model": "composition"
+    },
+    {
+      "observed_count": 18,
+      "model": "near"
+    }
+  ],
+  "scientific_start_permitted": false
+}

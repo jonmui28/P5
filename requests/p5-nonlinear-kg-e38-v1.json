@@ -1,0 +1,65 @@
+{
+  "number": 38,
+  "title": "All-single-scan opportunity and variance-reduced KG audit",
+  "question": "Does the nonlinear model miss useful single-scan opportunities because of KG estimation, or do spectra mainly help select a subsequent property assay rather than change the current recommendation?",
+  "why": "E37 failed its native one-scan gate and had49% independent ranking agreement. About96% of incumbents were already measured, so tiny/rare gains may dominate ranking disagreement. Test a martingale control variate without assuming it solves that floor, enumerate isolated scan opportunities, and distinguish final recommendation value from scan-then-property value. Export sufficient moments to close the24 unresolved cross-platform property checks without new unregistered assays.",
+  "worker": "opportunity_audit.py",
+  "protocol_file": "e38_protocol.md",
+  "library_count": 8,
+  "sources": [
+    "common.py",
+    "diagnostic.py",
+    "nonlinear.py",
+    "posterior_audit.py",
+    "opportunity_audit.py",
+    "test_diagnostic.py",
+    "test_nonlinear.py",
+    "test_posterior_audit.py",
+    "test_opportunity.py",
+    "test_kg_control_variate.py",
+    "test_kg_mixture.py",
+    "kg_sequential_worker.py",
+    "kg_materials.py",
+    "transfer_models.py",
+    "cost_aware_kg.py",
+    "kg_precision.py",
+    "kg_mixture.py",
+    "kg_fitted.py"
+  ],
+  "tests": [
+    "test_diagnostic.py",
+    "test_nonlinear.py",
+    "test_posterior_audit.py",
+    "test_kg_control_variate.py",
+    "test_kg_mixture.py",
+    "test_opportunity.py"
+  ],
+  "extra_evidence": [
+    {
+      "id": "e37-property-reference-verification",
+      "path": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/reports/p5-nonlinear-kg-e37-property-verification.json",
+      "keys": [
+        "counts",
+        "rules",
+        "limits"
+      ]
+    }
+  ],
+  "parameters": {
+    "pool_size": 49,
+    "conditions": [
+      "native",
+      "null"
+    ],
+    "initial_counts": [
+      6,
+      12
+    ],
+    "starts": 3,
+    "particles": 16,
+    "within_fraction": 0.35,
+    "independence_mass": 0.5,
+    "fantasies": 512,
+    "audit_fantasies": 4096
+  }
+}

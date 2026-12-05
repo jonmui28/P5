@@ -4,9 +4,17 @@ framework_version = "0.5.0"
 
 [measurement]
 command = ["{python}", "measurement.py", "{request}", "{response}"]
-timeout_seconds = 60
+timeout_seconds = 300
 # List any additional project-local code or data files imported by measurement.py.
-source_files = []
+source_files = [
+    "experiments/synthetic_d_pima_clusters.py",
+    "experiments/p5_phase1_structure.py",
+    "experiments/p5_phase1_score.py",
+    "experiments/p5-phase1-structure.md",
+    "runs/input/p5-phase1-structure-v1/manifest.json",
+    "runs/input/p5-phase1-structure-v1/training.npz",
+    "runs/input/p5-phase1-structure-v1/evaluator.npz",
+]
 
 [mlflow]
 tracking_uri = "http://127.0.0.1:5002"

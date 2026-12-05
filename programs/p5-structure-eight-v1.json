@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-bo-regret-ten-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "question": "Does fixed alternating structure-informed EI/ALC reduce property simple regret at matched total cost, beyond strong BO baselines and spectrum controls?",
+  "max_experiments": 10,
+  "previous_experiments": 15,
+  "approval_scope": "program",
+  "review_every": 10,
+  "planning_iterations": 3,
+  "prior_evidence": "programs/p5-bo-regret-ten-v1-evidence.json",
+  "ssh_profile": "programs/locust-worker.json",
+  "candidates": [
+    {
+      "directory": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-native-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": []
+    },
+    {
+      "directory": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-replication-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-bo-native-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-clustered-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-bo-replication-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-weak-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-bo-replication-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-null-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-bo-replication-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-noise-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-bo-replication-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-sharp-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-bo-replication-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-restricted-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-bo-replication-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-short-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-bo-replication-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-cost-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-bo-replication-v1"
+      ]
+    }
+  ]
+}

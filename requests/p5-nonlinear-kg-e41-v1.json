@@ -1,0 +1,99 @@
+{
+  "number": 41,
+  "title": "Randomized quasi-Monte Carlo and latent-particle convergence diagnostic",
+  "question": "Does stable, higher-precision integration or a larger latent-function mixture recover prospective native scan value that the E40 approximation missed?",
+  "why": "E40 found near-zero native gains on64libraries but native action agreement only~.72. Preserve fullBOstop. Separate fantasy-sampling convergence from finite-posterior approximation using a fresh matched cohort and directEI baselines, without claiming numerical stability proves scientific benefit.",
+  "worker": "precision_audit.py",
+  "protocol_file": "e41_protocol.md",
+  "library_count": 16,
+  "sources": [
+    "common.py",
+    "diagnostic.py",
+    "nonlinear.py",
+    "posterior_audit.py",
+    "opportunity_audit.py",
+    "lookahead.py",
+    "continuation_audit.py",
+    "precision_audit.py",
+    "test_diagnostic.py",
+    "test_nonlinear.py",
+    "test_kg_control_variate.py",
+    "test_kg_mixture.py",
+    "test_lookahead.py",
+    "test_continuation_audit.py",
+    "test_precision_audit.py",
+    "kg_sequential_worker.py",
+    "kg_materials.py",
+    "transfer_models.py",
+    "cost_aware_kg.py",
+    "kg_precision.py",
+    "kg_mixture.py",
+    "kg_fitted.py"
+  ],
+  "tests": [
+    "test_nonlinear.py",
+    "test_kg_control_variate.py",
+    "test_lookahead.py",
+    "test_precision_audit.py"
+  ],
+  "parameters": {
+    "pool_size": 49,
+    "conditions": [
+      "native",
+      "null"
+    ],
+    "initial_pairs": 12,
+    "starts": 1,
+    "within_fraction": 0.35,
+    "xrd_price": 0.25,
+    "decision_budget": 1.5,
+    "methods": [
+      {
+        "name": "mc_p16",
+        "particles": 16,
+        "sampler": "mc",
+        "fantasies": 128,
+        "audit_fantasies": 512
+      },
+      {
+        "name": "low_sobol_p16",
+        "particles": 16,
+        "sampler": "sobol",
+        "fantasies": 128,
+        "audit_fantasies": 512
+      },
+      {
+        "name": "high_sobol_p16",
+        "particles": 16,
+        "sampler": "sobol",
+        "fantasies": 512,
+        "audit_fantasies": 2048
+      },
+      {
+        "name": "high_sobol_p64",
+        "particles": 64,
+        "sampler": "sobol",
+        "fantasies": 512,
+        "audit_fantasies": 2048
+      }
+    ],
+    "paired_method_comparisons": [
+      [
+        "low_sobol_p16",
+        "mc_p16"
+      ],
+      [
+        "high_sobol_p16",
+        "low_sobol_p16"
+      ],
+      [
+        "high_sobol_p64",
+        "high_sobol_p16"
+      ]
+    ],
+    "gate_methods": [
+      "high_sobol_p16",
+      "high_sobol_p64"
+    ]
+  }
+}

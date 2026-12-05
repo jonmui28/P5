@@ -1,0 +1,202 @@
+{
+  "family_size": 9,
+  "bootstrap_resamples": 20000,
+  "bootstrap_seed": 7214613973590237516,
+  "bootstrap_batch_rows": 256,
+  "interval_method": "Paired whole-library percentile bootstrap; separate Bonferroni nine-contrast supplemental family; no finite-sample or adaptive-program coverage claim.",
+  "contrasts": {
+    "native/price-0.01/paired_prefix-minus-composition_ei": {
+      "mean": -0.06209393934238882,
+      "simultaneous_interval": [
+        -0.07182297142218871,
+        -0.05240826251157705
+      ],
+      "independent_libraries": 3328
+    },
+    "null/price-0.01/paired_prefix-minus-composition_ei": {
+      "mean": 0.0033576746602669507,
+      "simultaneous_interval": [
+        -0.002516463950684836,
+        0.00929158575327496
+      ],
+      "independent_libraries": 3328
+    },
+    "native-minus-null/price-0.01/prefix-economic": {
+      "mean": -0.06545161400265577,
+      "simultaneous_interval": [
+        -0.07573931270752755,
+        -0.055276617676690835
+      ],
+      "independent_libraries": 3328
+    },
+    "native/price-0.1/paired_prefix-minus-composition_ei": {
+      "mean": -0.005559628972107376,
+      "simultaneous_interval": [
+        -0.014540724958560614,
+        0.003404769134504071
+      ],
+      "independent_libraries": 3328
+    },
+    "null/price-0.1/paired_prefix-minus-composition_ei": {
+      "mean": 0.044617878430984935,
+      "simultaneous_interval": [
+        0.0371566208721287,
+        0.05213748358445876
+      ],
+      "independent_libraries": 3328
+    },
+    "native-minus-null/price-0.1/prefix-economic": {
+      "mean": -0.05017750740309231,
+      "simultaneous_interval": [
+        -0.059681280734038375,
+        -0.040895905865245184
+      ],
+      "independent_libraries": 3328
+    },
+    "native/price-0.25/paired_prefix-minus-composition_ei": {
+      "mean": 0.06137482702415805,
+      "simultaneous_interval": [
+        0.052292682020210896,
+        0.07083357500208846
+      ],
+      "independent_libraries": 3328
+    },
+    "null/price-0.25/paired_prefix-minus-composition_ei": {
+      "mean": 0.09321982751949963,
+      "simultaneous_interval": [
+        0.08415698766721294,
+        0.10266713643020949
+      ],
+      "independent_libraries": 3328
+    },
+    "native-minus-null/price-0.25/prefix-economic": {
+      "mean": -0.03184500049534157,
+      "simultaneous_interval": [
+        -0.039509989650716205,
+        -0.024330583056703714
+      ],
+      "independent_libraries": 3328
+    }
+  },
+  "means": {
+    "native/price-0.01": {
+      "paired_confirmed_regret": 0.1983195722390693,
+      "composition_confirmed_regret": 0.2604135115814581,
+      "paired_property_count": 10.0,
+      "paired_xrd_count": 10.0,
+      "paired_spent": 10.099999999999998,
+      "paired_unused": 0.40000000000000036,
+      "composition_property_count": 10.0,
+      "composition_xrd_count": 0.0,
+      "composition_spent": 10.0,
+      "composition_unused": 0.5
+    },
+    "null/price-0.01": {
+      "paired_confirmed_regret": 0.263771186241725,
+      "composition_confirmed_regret": 0.2604135115814581,
+      "paired_property_count": 10.0,
+      "paired_xrd_count": 10.0,
+      "paired_spent": 10.099999999999998,
+      "paired_unused": 0.40000000000000036,
+      "composition_property_count": 10.0,
+      "composition_xrd_count": 0.0,
+      "composition_spent": 10.0,
+      "composition_unused": 0.5
+    },
+    "native/price-0.1": {
+      "paired_confirmed_regret": 0.2548538826093507,
+      "composition_confirmed_regret": 0.2604135115814581,
+      "paired_property_count": 9.0,
+      "paired_xrd_count": 9.0,
+      "paired_spent": 9.900000000000002,
+      "paired_unused": 0.5999999999999996,
+      "composition_property_count": 10.0,
+      "composition_xrd_count": 0.0,
+      "composition_spent": 10.0,
+      "composition_unused": 0.5
+    },
+    "null/price-0.1": {
+      "paired_confirmed_regret": 0.30503139001244306,
+      "composition_confirmed_regret": 0.2604135115814581,
+      "paired_property_count": 9.0,
+      "paired_xrd_count": 9.0,
+      "paired_spent": 9.900000000000002,
+      "paired_unused": 0.5999999999999996,
+      "composition_property_count": 10.0,
+      "composition_xrd_count": 0.0,
+      "composition_spent": 10.0,
+      "composition_unused": 0.5
+    },
+    "native/price-0.25": {
+      "paired_confirmed_regret": 0.3217883386056162,
+      "composition_confirmed_regret": 0.2604135115814581,
+      "paired_property_count": 8.0,
+      "paired_xrd_count": 8.0,
+      "paired_spent": 10.0,
+      "paired_unused": 0.5,
+      "composition_property_count": 10.0,
+      "composition_xrd_count": 0.0,
+      "composition_spent": 10.0,
+      "composition_unused": 0.5
+    },
+    "null/price-0.25": {
+      "paired_confirmed_regret": 0.35363333910095773,
+      "composition_confirmed_regret": 0.2604135115814581,
+      "paired_property_count": 8.0,
+      "paired_xrd_count": 8.0,
+      "paired_spent": 10.0,
+      "paired_unused": 0.5,
+      "composition_property_count": 10.0,
+      "composition_xrd_count": 0.0,
+      "composition_spent": 10.0,
+      "composition_unused": 0.5
+    }
+  },
+  "independent_libraries": 3328,
+  "derived_rows": 19968,
+  "pointwise_shorter_prefix_regret_never_improves": true,
+  "composition_path_constant_across_prices": true,
+  "scope": "Recorded frozen paired-EI affordable prefixes only. These are the same E47 libraries, not new data, alternate-price policy reexecution, KG sensitivity, or empirical BO break-even estimates. Floating-point common-cost division can alter near ties in a newly executed policy. The .01 result reanalyzes original data with a different interval family and does not replace the original primary3/secondary2 families or gates. No adoption authorization or physical/laboratory-cost claim.",
+  "source_program_id": "p5-spectral-replication-e47-v1",
+  "source_response": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/runs/_program_pool/p5-spectral-replication-e47-v1/p5-spectral-replication-e47-v1-block/runs/_campaigns/p5-spectral-replication-e47-v1-block/steps/0001/response.json",
+  "source_response_sha256": "e539d50efed2f62f5c5e3c59e699d84a888f9e150c3cf4891d8baa93a8996a98",
+  "scientific_completed_at": "2026-12-04T03:35:22.970457+00:00",
+  "scientific_completion_source": {
+    "source": "original worker completion event",
+    "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_program_pool\\p5-spectral-replication-e47-v1\\p5-spectral-replication-e47-v1-block\\runs\\_campaigns\\p5-spectral-replication-e47-v1-block\\worker-events.jsonl",
+    "sha256": "9ae286c4d309fd5a3374af1b303132c5c988bed965d6de266c02c8cfb6884145"
+  },
+  "source_commit_indexes": {
+    "acquisition_commit": {
+      "file": "replication_choices_commit_index.json",
+      "sha256": "bb94ee239d59210e6a0a1b3eb229bdfbf7059c826b0266cbbe6bc835a6018eb4"
+    },
+    "history_commit": {
+      "file": "replication_histories_commit_index.json",
+      "sha256": "9887b04fbd6628487b83059b6c8c0ac55d4218b1755fb1997f38b6ab78ec4203"
+    },
+    "decision_commit": {
+      "file": "replication_queries_commit_index.json",
+      "sha256": "b3a20506363bd7e5271a5d695ba4ddf3076e5be40317bbcfe902f9faf66441c0"
+    },
+    "evaluator_commit": {
+      "file": "replication_evaluator_commit_index.json",
+      "sha256": "9b77c89ff26b678431ac47dcd04b23de60cf726634f7ea5900374f4a84d853c9"
+    }
+  },
+  "plan": {
+    "frozen_at_utc": "2026-12-04T03:21:32.114366+00:00",
+    "plan": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e47-prefix-supplement-plan.md",
+    "sha256": "4248e6c16c01688445bcc9884f92af46d15f3ecf96050e8059ffb8d7976300dd",
+    "experiment_47_status_at_freeze": "running, Slurm181366",
+    "e47_outcomes_inspected": false,
+    "scientific_starts_added": 0,
+    "scope": "Recorded frozen paired-EI sequence costed prefixes only; excludes new price-policy reexecution and KG"
+  },
+  "scientific_starts_added": 0,
+  "new_independent_libraries": 0,
+  "derived_rows_commit": {
+    "file": "C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/reports/p5-spectral-replication-e47-prefix-supplement-derived-rows.json",
+    "sha256": "332f5bcec7bff0180435fbc692a62941f41c6438f7f38a3c2a6ffc64aac218cf"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "tests_run": 33,
+  "elapsed_seconds": 2.214591500000097,
+  "fabricated_only": true,
+  "scientific_gp_draws": 0,
+  "single_thread_blas": true,
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\jonmu\\miniconda3\\envs\\agentic-research-factory\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+      "version": "0.3.31.188.0",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\jonmu\\miniconda3\\envs\\agentic-research-factory\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "tested_source_test_sha256": {
+    "generator.py": "3fcd052a5ef3e0c2bf47f3d5a45dff37c3d74ea892f624306fea42dbac33b1a9",
+    "joint_gp.py": "382e48af189bd75ac2b997e5076deb69970685166801e36662c5bd9077945ac2",
+    "controller.py": "9f4d8aa216d365d3176ff1e3e9ec10be7651cb958c929b24d588adf78f3d748c",
+    "worker.py": "be8e19a64aaf5b24e4ff5b6314ded2613b60fa1d531b8707e9bb5948f49fb8ec",
+    "trajectory_verifier.py": "369fb593cb826f7ab4b1cc044d3042f944977109f3f8f6d90840f7302834efa8",
+    "dispatch.py": "fb84977dfec08a0a06c4cb2c9c9cc5e14ae6fce38112f9117a99c5873b2cbb6f",
+    "storage_profile.py": "f2114723c74b2cd2c0cf98b7c4d994a7d7addf35030220c462594e974e62b01f",
+    "test_bridge.py": "b8b10eab816d756d831048e9728f8f30e375acc884b3a90fd7eec91a15d4386b",
+    "test_dispatch.py": "1df7f0f014853c48bbd462976154d96b1241e800213071f148afc208b30248ef",
+    "test_storage_profile.py": "1e4cab979c49c6409c450afb1eb392046e8c3247d4f36e6cbf2f6ee83f1b98df",
+    "test_trajectory_verifier.py": "66b38e4b352449caa6ee21cb2bd42253219de22bcbe132de9e0d5054712ad6e0"
+  },
+  "hashes_unchanged_through_tests": true,
+  "numpy": "2.4.6",
+  "failures": 0,
+  "errors": 0
+}

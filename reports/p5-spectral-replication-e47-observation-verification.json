@@ -1,0 +1,30 @@
+{
+  "number": 47,
+  "program_id": "p5-spectral-replication-e47-v1",
+  "checked_at_utc": "2026-12-04T04:08:58.019447+00:00",
+  "source_response": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_program_pool\\p5-spectral-replication-e47-v1\\p5-spectral-replication-e47-v1-block\\runs\\_campaigns\\p5-spectral-replication-e47-v1-block\\steps\\0001\\response.json",
+  "source_response_sha256": "e539d50efed2f62f5c5e3c59e699d84a888f9e150c3cf4891d8baa93a8996a98",
+  "auditor": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e47-v1\\observation-audit-code\\22da571ed1be6a6e866b7bc2dab0d4bbb684a7c535615b21be364f3f595d2b22.py",
+  "auditor_sha256": "22da571ed1be6a6e866b7bc2dab0d4bbb684a7c535615b21be364f3f595d2b22",
+  "scientific_starts_added": 0,
+  "all_checks_pass": true,
+  "checks": {
+    "archived_observation_artifact_pins_match": true,
+    "archived_property_receipts_match": true,
+    "archived_raw_xrd_receipts_match": true,
+    "frozen_encoder_parameters_and_scores_match": true,
+    "observed_only_scan_union_exact": true,
+    "native_null_archived_property_landscape_shared": true,
+    "confirmed_regret_matches_archived_property_vector": true,
+    "archived_observation_rows_complete": true
+  },
+  "counts": {
+    "chunks": 6656,
+    "full_archive_chunks": 6656,
+    "observed_only_archive_chunks": 0,
+    "property_receipts": 140800,
+    "xrd_receipts": 74245,
+    "unique_exported_assayed_scans": 66640
+  },
+  "limits": "Read-only evidence verification; no model fitting, scientific data generation, policy replay, or efficacy inference. Cost/query-order checks are performed separately."
+}

@@ -1,0 +1,34 @@
+{
+  "number": 27,
+  "slug": "short-budget",
+  "title": "Short-budget KG allocation with scalar integration and full ranking diagnostics",
+  "question": "Does cheap informative XRD improve KG recommendation or confirmed regret before property-only methods reach the zero-regret floor?",
+  "why": "Experiment26 completed1152 trajectories with reconciled costs and expected null/price behavior, but cost-aware KG, property-only KG and EI all achieved zero confirmed regret in every cell. It recorded5529 zero-score EI fallbacks and checked rankings only at the first step. A shorter six-unit post-initial budget, analytic scalar KG, and all-step independent ranking audits target those limitations on fresh libraries.",
+  "design": "Retain the pilot's25-point grid and known informative/null Gaussian priors; shorten acquisition budget after charged initialization to6 units including terminal reserve. Preserve all4 policies and3 prices. This is an adaptive diagnostic change after observing saturation, not an independent replication or confirmatory efficacy claim. No changes are selected using the new sealed library outcomes.",
+  "parameters": {
+    "grid_side": 5,
+    "conditions": {
+      "informative": {
+        "loadings": [
+          0.8,
+          0.4
+        ],
+        "private_variance": 0.5
+      },
+      "null": {
+        "loadings": [
+          0.0,
+          0.0
+        ],
+        "private_variance": 0.5
+      }
+    },
+    "xrd_prices": [
+      0.25,
+      1.0,
+      4.0
+    ],
+    "post_initial_budget": 6.0,
+    "fantasies": 2048
+  }
+}

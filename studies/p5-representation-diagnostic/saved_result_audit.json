@@ -1,0 +1,42 @@
+{
+  "status": "pass",
+  "checked_at_utc": "2026-12-04T17:54:18.623843+00:00",
+  "verifier_sha256": "4c7c2296e540823c797ac2152c711e8370d33b486be0812626c8bc0951579ca7",
+  "global_predictions_seal_sha256": "e1eba8080525312a11de65034b36ce222de21120102aaac3499fa8db92cbcb3b",
+  "verified_packet_count": 448,
+  "verified_model_cases": 1344,
+  "independently_recomputed_gates": {
+    "synthetic_mechanism_gate": false,
+    "measured_single_archive_engineering_gate": false,
+    "recommendation_to_consider_further_design": false,
+    "clean_direction_per_seed": {
+      "synthetic-61001-clean": false,
+      "synthetic-61002-clean": false,
+      "synthetic-61003-clean": false
+    },
+    "clean_equal_seed_contrasts": {
+      "composition": [
+        0.013208711840344606,
+        -0.00018655412593284368
+      ],
+      "pca2": [
+        0.01784883213803862,
+        -0.08252574854213097
+      ]
+    },
+    "measured_contrasts": {
+      "composition": [
+        0.010143489316305649,
+        0.03585312500000032
+      ],
+      "pca2": [
+        -0.0019371640306994446,
+        -0.08180312500000009
+      ]
+    },
+    "automatic_bo_escalation": false
+  },
+  "model_refits": 0,
+  "pca_refits": 0,
+  "limits": "Checks saved provenance, transform algebra, choices and outcomes; does not refit GP/PCA or re-estimate CV predictions. Fold-transform hashes are checked as provenance, not reconstructed fits."
+}

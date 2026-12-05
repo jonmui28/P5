@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-followup-five-locust-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "question": "Which of marginal variance and maximin saves simulated XRD measurements on matched starts, with dense evaluation through 40 observations?",
+  "max_experiments": 5,
+  "previous_experiments": 10,
+  "approval_scope": "program",
+  "review_every": 5,
+  "planning_iterations": 3,
+  "prior_evidence": "programs/p5-followup-five-locust-v1-evidence.json",
+  "ssh_profile": "programs/locust-worker.json",
+  "candidates": [
+    {
+      "directory": "runs/_program_pool/p5-followup-five-locust-v1/p5-followup-coverage-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": []
+    },
+    {
+      "directory": "runs/_program_pool/p5-followup-five-locust-v1/p5-followup-sharp-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-followup-coverage-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-followup-five-locust-v1/p5-followup-noise-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-followup-coverage-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-followup-five-locust-v1/p5-followup-retuning-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-followup-coverage-v1"
+      ]
+    },
+    {
+      "directory": "runs/_program_pool/p5-followup-five-locust-v1/p5-followup-restricted-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md",
+      "requires": [
+        "p5-followup-coverage-v1"
+      ]
+    }
+  ]
+}

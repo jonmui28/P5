@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-cost-kg-e32-v1",
+  "experiment_id": "p5-pima-voi-bo",
+  "question": "Can a conditional fitted joint-Gaussian cost-aware KG policy improve nonlinear Synthetic D property optimization after all initial and follow-up XRD costs are charged?",
+  "max_experiments": 1,
+  "previous_experiments": 31,
+  "approval_scope": "experiment",
+  "review_every": 1,
+  "planning_iterations": 3,
+  "prior_evidence": "programs/p5-cost-kg-e32-v1-evidence.json",
+  "ssh_profile": "programs/locust-worker.json",
+  "candidates": [
+    {
+      "directory": "runs/_program_pool/p5-cost-kg-e32-v1/p5-cost-kg-synthetic-d-readiness-v1",
+      "charter": "charter.json",
+      "protocol": "protocol.md"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "status": "complete",
+  "checked_at_utc": "2026-12-04T07:42:26.869512+00:00",
+  "authorized_starts": 10,
+  "used_starts": 10,
+  "remaining_starts": 0,
+  "completed_and_analyzed": 9,
+  "preserved_failed_starts": [
+    48
+  ],
+  "all_observation_audits_pass": true,
+  "all_ei_control_paths_exact": true,
+  "all_source_and_runtime_checks_pass": true,
+  "resource_caps_checked": {
+    "cpus": 1,
+    "memory_mib": 2048,
+    "slurm_minutes": 45,
+    "worker_seconds": 2400
+  },
+  "active_program_jobs": [],
+  "remaining_locks": [],
+  "ledger": {
+    "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-ten-v1-authorization.json",
+    "sha256": "f058f561e72075189d04d5f94af7e42726888cba6d4f94976a0523a379ceb512"
+  },
+  "verification": {
+    "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-ten-v1-verification.json",
+    "sha256": "e0f6257a04bdd960b42519249952c536d35d5b93b68654a47918ecbd83d94e21"
+  },
+  "observation_certificates": [
+    {
+      "number": 46,
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e46-observation-verification.json",
+      "sha256": "9ebe64ba641058771c0b134d90176b575ef9f3e24490140a3a675b721f198197"
+    },
+    {
+      "number": 47,
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e47-observation-verification.json",
+      "sha256": "444ffe39e7ed5c9125461a8835067ebf22d070dbe2efa83f23b38dea7cf9eafb"
+    },
+    {
+      "number": 49,
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e49-observation-verification.json",
+      "sha256": "d93b36f903d88a8b6a430b019641de2a70b3fe6dcae2b4857e84bf78be68bf67"
+    },
+    {
+      "number": 50,
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e50-observation-verification.json",
+      "sha256": "624d30a6830ffc6c398e553e21eb981e640c244cf1c2f2dbf3f9c95d5ba73ebc"
+    },
+    {
+      "number": 51,
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e51-observation-verification.json",
+      "sha256": "aa9c216373f1cecd213f3dc7817249752408a9e12e699cefc867c7b6ec72b8de"
+    },
+    {
+      "number": 52,
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e52-observation-verification.json",
+      "sha256": "e08ce8ba1589424e8c062cdd81a3d4b9dc346525a985da8e20e04bb1500e4e6d"
+    },
+    {
+      "number": 53,
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e53-observation-verification.json",
+      "sha256": "9409f70a587273f637ec4d251ddbf7d4eb7dcbd08c63d329f460b241354107d2"
+    },
+    {
+      "number": 54,
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e54-observation-verification.json",
+      "sha256": "0792f40592644b0cf772c77fcc23a4d7329664f82a3baa916330125cb56bcff7"
+    },
+    {
+      "number": 55,
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e55-observation-verification.json",
+      "sha256": "142ef38d70fd50b9c23c6932b0f1a8ecf4cc763accac0615cbb1fa61ea35342c"
+    }
+  ],
+  "ei_control_reproduction": {
+    "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e55-vs-e52-ei-path-comparison.json",
+    "sha256": "45e5670b68130d69877f72fd98a451e3f048c8e6c5278a180478acac7027cc75"
+  },
+  "further_execution_authorized": false,
+  "limits": "Terminal evidence binding, not scientific efficacy. E48 is a consumed preserved failure; nine completed studies do not mean ten successful studies. Archived cases remain dependent, oracle information infeasible/unpaid, real costs uncalibrated, and the older 24 E37 reconstruction issues unresolved."
+}

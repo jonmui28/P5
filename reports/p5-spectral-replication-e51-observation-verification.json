@@ -1,0 +1,115 @@
+{
+  "number": 51,
+  "program_id": "p5-spectral-replication-e51-v1",
+  "checked_at_utc": "2026-12-04T05:47:18.928772+00:00",
+  "source_response": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_program_pool\\p5-spectral-replication-e51-v1\\p5-spectral-replication-e51-v1-block\\runs\\_campaigns\\p5-spectral-replication-e51-v1-block\\steps\\0001\\response.json",
+  "source_response_sha256": "797ad25abd7a5585374e6b3dda9b91c09ef92c0fcee447d87a59f24792d5f092",
+  "auditor": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\observation-audit-code\\82e93b77fa18ce97eb2bea9bfcbf8a2417858035d33608e5d390ad8b1072ba55.py",
+  "auditor_sha256": "82e93b77fa18ce97eb2bea9bfcbf8a2417858035d33608e5d390ad8b1072ba55",
+  "scientific_starts_added": 0,
+  "auditor_sources": {
+    "archived_bandgap_observation_verifier.py": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\observation-audit-code\\bfa7216cc6fd84945897ff886e0686fa01703da629e3281e6f1144184ea03cc6.py",
+      "sha256": "bfa7216cc6fd84945897ff886e0686fa01703da629e3281e6f1144184ea03cc6"
+    },
+    "archived_observation_verifier.py": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\observation-audit-code\\22da571ed1be6a6e866b7bc2dab0d4bbb684a7c535615b21be364f3f595d2b22.py",
+      "sha256": "22da571ed1be6a6e866b7bc2dab0d4bbb684a7c535615b21be364f3f595d2b22"
+    },
+    "audit_observations.py": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\observation-audit-code\\a6a3a10a8a89fb9290a5a42ff693af8c1e01caf77afa6c71d87ed3aa7286c023.py",
+      "sha256": "a6a3a10a8a89fb9290a5a42ff693af8c1e01caf77afa6c71d87ed3aa7286c023"
+    },
+    "common.py": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\observation-audit-code\\413602aba8a5bb1af704103fc63e855ce47c1780169f02fd7c90f66b39fc776d.py",
+      "sha256": "413602aba8a5bb1af704103fc63e855ce47c1780169f02fd7c90f66b39fc776d"
+    },
+    "initialization_allocation_observation_verifier.py": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\observation-audit-code\\82e93b77fa18ce97eb2bea9bfcbf8a2417858035d33608e5d390ad8b1072ba55.py",
+      "sha256": "82e93b77fa18ce97eb2bea9bfcbf8a2417858035d33608e5d390ad8b1072ba55"
+    },
+    "test_archived_bandgap_observation_verifier.py": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\observation-audit-code\\f3084ff09f57d0f14836e32c578d07d83998dc8e77ab68ed49b3b81244d20708.py",
+      "sha256": "f3084ff09f57d0f14836e32c578d07d83998dc8e77ab68ed49b3b81244d20708"
+    },
+    "test_archived_observation_verifier.py": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\observation-audit-code\\50d1a9d03193c3a14839f0487e02a92f3df8c6840b0fc94eec9abd8e7b0f7c71.py",
+      "sha256": "50d1a9d03193c3a14839f0487e02a92f3df8c6840b0fc94eec9abd8e7b0f7c71"
+    },
+    "test_initialization_allocation_observation_verifier.py": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e51-v1\\observation-audit-code\\b8a9ef326810bb483deac4e6f268864965001a26e4fca9861139230dcb1b0bd8.py",
+      "sha256": "b8a9ef326810bb483deac4e6f268864965001a26e4fca9861139230dcb1b0bd8"
+    }
+  },
+  "all_checks_pass": true,
+  "checks": {
+    "both_subrun_archived_observation_audits_pass": true,
+    "completed_e50_cohort_source_policy_reference_matches": true,
+    "frozen_submanifests_and_all_aggregate_pins_match": true,
+    "same_anchors_shuffle_archive_and_nested_initial_coordinates": true,
+    "matched_allocation_descriptive_differences_recomputed": true,
+    "dependent_cases_not_counted_as_independent_libraries": true,
+    "common_sixteen_property_budget_verified": true
+  },
+  "counts": {
+    "state_chunks": 256,
+    "query_events": 8192,
+    "property_receipts": 8192,
+    "raw_xrd_receipts": 4096,
+    "initial_only_encoders": 256,
+    "archived_libraries": 1,
+    "independent_libraries": 0,
+    "dependent_starting_cases": 64,
+    "initialization_allocations": 2,
+    "dependent_allocation_configurations": 128
+  },
+  "subrun_audits": {
+    "6": {
+      "checks": {
+        "archive_source_and_all_commit_pins_match": true,
+        "fixed_native_shuffled_candidate_sample_mapping_matches": true,
+        "all_initial_and_adaptive_queries_match_receipts": true,
+        "raw_and_row_normalized_xrd_hashes_match": true,
+        "initial_only_encoder_hash_center_scale_scores_match": true,
+        "property_receipts_costs_and_full_archive_regret_match": true,
+        "dependent_starting_case_descriptive_statistics_match": true,
+        "zero_new_physical_or_independent_library_claim_matches": true
+      },
+      "counts": {
+        "archived_libraries": 1,
+        "independent_libraries": 0,
+        "dependent_starting_cases": 64,
+        "state_chunks": 128,
+        "query_events": 4096,
+        "property_receipts": 4096,
+        "raw_xrd_receipts": 2048,
+        "initial_only_encoders": 128
+      },
+      "limits": "Read-only artifact audit; no GP/PCA fitting, model generation or adaptive policy execution. Stored encoder bases are checked for frozen hash, initial-only centering/scaling and orthonormality, not refit. Descriptive case statistics on one reused archive do not establish independent physical efficacy or calibrated laboratory costs."
+    },
+    "12": {
+      "checks": {
+        "archive_source_and_all_commit_pins_match": true,
+        "fixed_native_shuffled_candidate_sample_mapping_matches": true,
+        "all_initial_and_adaptive_queries_match_receipts": true,
+        "raw_and_row_normalized_xrd_hashes_match": true,
+        "initial_only_encoder_hash_center_scale_scores_match": true,
+        "property_receipts_costs_and_full_archive_regret_match": true,
+        "dependent_starting_case_descriptive_statistics_match": true,
+        "zero_new_physical_or_independent_library_claim_matches": true
+      },
+      "counts": {
+        "archived_libraries": 1,
+        "independent_libraries": 0,
+        "dependent_starting_cases": 64,
+        "state_chunks": 128,
+        "query_events": 4096,
+        "property_receipts": 4096,
+        "raw_xrd_receipts": 2048,
+        "initial_only_encoders": 128
+      },
+      "limits": "Read-only artifact audit; no GP/PCA fitting, model generation or adaptive policy execution. Stored encoder bases are checked for frozen hash, initial-only centering/scaling and orthonormality, not refit. Descriptive case statistics on one reused archive do not establish independent physical efficacy or calibrated laboratory costs."
+    }
+  },
+  "limits": "Read-only post-analysis audit. Both full subrun archive auditors run before matched comparisons. The same E50 archive/case schedule is reused; two allocation settings are not independent libraries or 128 independent anchors. No fits, generators, policies, confidence intervals or adoption decisions are executed."
+}

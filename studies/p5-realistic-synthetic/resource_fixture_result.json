@@ -1,0 +1,29 @@
+{
+  "scope": "Fabricated numeric fixture only; no measured archive arrays opened",
+  "candidates": 921,
+  "channels": 89,
+  "seeds": [
+    61001,
+    61002,
+    61003
+  ],
+  "conditions": [
+    "clean",
+    "nuisance",
+    "noisy",
+    "weak",
+    "no_direct_spectral_term",
+    "leading_signal"
+  ],
+  "elapsed_seconds": 3.948679300000549,
+  "peak_memory_bytes": 86212608,
+  "memory_measurement": "Windows GetProcessMemoryInfo peak working set bytes",
+  "output_bytes": 30637429,
+  "output_files": 43,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "implementation_sha256": {
+    "generator.py": "ce06f7a067186883b09667539212a81238a048017859188a37972462e77f1123",
+    "worker.py": "bb201cffb600fb8d3660c11d0e46a375c8e2a84f11e1e22f802cebd93b88dbda"
+  },
+  "limits": "Fabricated timing/memory is a planning estimate, not a guarantee for measured reference; one Locust job retains resource ceilings"
+}

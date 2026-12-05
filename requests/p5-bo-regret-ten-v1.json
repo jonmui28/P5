@@ -1,0 +1,12 @@
+{
+  "question": "Does fixed alternating structure-informed EI/ALC reduce property simple regret at matched total cost, beyond strong BO baselines and spectrum controls?",
+  "context": "The researcher asked in this Codex chat on 2026-12-03: 'tell the agent to do this please, with an authorized budget of 10 experiments'. The referent is direct BO outcome testing: matched property optimization against composition EI, maximin and spectrum controls, with terminal simple regret and total measurement cost primary. Authorize at most ten new Locust replay-block starts, numbered Experiments 16\u201325. Preserve the designer/reviewer loop with at most three passes, analyze before each next design, and monitor through completion or a stop. No physical measurements or external publication.",
+  "constraints": [
+    "Ten new Locust experiments only; total cap25",
+    "Primary terminal property simple regret at matched total cost",
+    "Three scientific review passes maximum",
+    "Same-surrogate EI, composition EI/UCB, maximin, shuffled and random-feature controls",
+    "Observed-only selection, committed histories before evaluator access",
+    "No physical measurements or external publication"
+  ]
+}

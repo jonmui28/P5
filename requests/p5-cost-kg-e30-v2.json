@@ -1,0 +1,96 @@
+{
+  "number": 30,
+  "revision": 2,
+  "slug": "finite-model-kg",
+  "title": "Likelihood-reweighted finite-model KG and initial-MAP ablation",
+  "question": "Does integrating uncertainty over a declared finite joint-model prior improve KG decisions relative to collapsing that posterior or using property-only EI?",
+  "why": "Experiment29's six-pair plug-in model had no clear cheap-informative gain over EI (difference-0.00143, simultaneous interval[-0.01811,0.00872]); cheap null XRD was harmful versus EI(+0.01689,[0.00288,0.03715]). Initial nominal90% property coverage was75.3% informative and79.5% null. Investigate model uncertainty rather than assume fitted loadings are correct. The finite-posterior core passed Bayesian likelihood-weight and tower-identity tests and a toy case where parameter learning has positive KG although every individual component's XRD KG is zero.",
+  "design": "Use16 fresh libraries,25 candidates,6 initial paired points,6 units after initialization, and XRD prices0.25 and1. Compare the4 main policies under the same finite-model posterior, an initial-MAP joint KG ablation, and composition-only EI under the same finite population prior but without buying initial XRD. Five equally weighted loading hypotheses are frozen below. Means, component scales/private variance and kernels are supplied; only the finite loading hypothesis is unknown. This is NOT an isolated comparison with Experiment29, which also estimated means/scales/variance. Each fantasy must sample the model and joint outputs, condition all components and likelihood-reweight before computing the new mixture recommendation. Use256 fantasies with independent1024-fantasy all-step audits; report raw negative estimates, score uncertainty and fallbacks. Unstable rankings leave efficacy unresolved and motivate a separately reviewed accuracy experiment, not a winner claim. Primary family20 contrasts; separate exploratory recommendation family20. Report actual mixture predictive coverage/NLPD and total-cost composition-only EI comparison.",
+  "library_count": 16,
+  "parameters": {
+    "grid_side": 5,
+    "conditions": {
+      "informative": {
+        "loadings": [
+          0.8,
+          0.4
+        ],
+        "private_variance": 0.5
+      },
+      "null": {
+        "loadings": [
+          0.0,
+          0.0
+        ],
+        "private_variance": 0.5
+      }
+    },
+    "initial_pairs": 6,
+    "fit_mode": "finite_mixture",
+    "mixture_hypotheses": [
+      {
+        "id": "null",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            0.0,
+            0.0
+          ],
+          "private_variance": 0.5
+        }
+      },
+      {
+        "id": "informative",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            0.8,
+            0.4
+          ],
+          "private_variance": 0.5
+        }
+      },
+      {
+        "id": "weak",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            0.4,
+            0.2
+          ],
+          "private_variance": 0.5
+        }
+      },
+      {
+        "id": "strong",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            1.6,
+            0.8
+          ],
+          "private_variance": 0.5
+        }
+      },
+      {
+        "id": "negative",
+        "weight": 0.2,
+        "parameters": {
+          "loadings": [
+            -0.8,
+            -0.4
+          ],
+          "private_variance": 0.5
+        }
+      }
+    ],
+    "include_composition_ei": true,
+    "include_map_kg": true,
+    "xrd_prices": [
+      0.25,
+      1.0
+    ],
+    "post_initial_budget": 6.0,
+    "fantasies": 256
+  }
+}

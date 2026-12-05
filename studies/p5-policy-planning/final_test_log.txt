@@ -1,0 +1,51 @@
+test_changed_screen_plan_rejected (test_accuracy_gate.Gate.test_changed_screen_plan_rejected) ... ok
+test_complete_fixed_fabricated_pass_admitted (test_accuracy_gate.Gate.test_complete_fixed_fabricated_pass_admitted) ... ok
+test_failed_or_unfinished_screen_rejected (test_accuracy_gate.Gate.test_failed_or_unfinished_screen_rejected) ... ok
+test_loss_above_threshold_rejected (test_accuracy_gate.Gate.test_loss_above_threshold_rejected) ... ok
+test_missing_state_rejected (test_accuracy_gate.Gate.test_missing_state_rejected) ... ok
+test_source_change_rejected (test_accuracy_gate.Gate.test_source_change_rejected) ... ok
+test_wrong_antithetic_inference_unit_rejected (test_accuracy_gate.Gate.test_wrong_antithetic_inference_unit_rejected) ... ok
+test_collect_rejects_wrong_job_before_extracting (test_dispatch.DispatchGuards.test_collect_rejects_wrong_job_before_extracting) ... ok
+test_finalize_rejects_tampered_artifact (test_dispatch.DispatchGuards.test_finalize_rejects_tampered_artifact) ... ok
+test_finalize_requires_terminal_success_receipt (test_dispatch.DispatchGuards.test_finalize_requires_terminal_success_receipt) ... ok
+test_network_failure_after_submission_attempt_cannot_retry (test_dispatch.DispatchGuards.test_network_failure_after_submission_attempt_cannot_retry) ... ok
+test_no_second_submit_for_submitted_or_uncertain_state (test_dispatch.DispatchGuards.test_no_second_submit_for_submitted_or_uncertain_state) ... ok
+test_prepare_preserves_existing_frozen_state (test_dispatch.DispatchGuards.test_prepare_preserves_existing_frozen_state) ... ok
+test_quota_failure_does_not_reserve_a_submission (test_dispatch.DispatchGuards.test_quota_failure_does_not_reserve_a_submission) ... ok
+test_remote_input_mismatch_does_not_reserve_a_job (test_dispatch.DispatchGuards.test_remote_input_mismatch_does_not_reserve_a_job) ... ok
+test_actual_scale_headroom_admitted_by_registered_profile (test_storage_profile.Headroom.test_actual_scale_headroom_admitted_by_registered_profile) ... ok
+test_changed_floor_rejected (test_storage_profile.Headroom.test_changed_floor_rejected) ... ok
+test_insufficient_headroom_rejected (test_storage_profile.Headroom.test_insufficient_headroom_rejected) ... ok
+test_changed_library_count_rejected (test_storage_profile.StorageEvidence.test_changed_library_count_rejected) ... ok
+test_changed_numerical_settings_rejected (test_storage_profile.StorageEvidence.test_changed_numerical_settings_rejected) ... ok
+test_changed_source_rejected (test_storage_profile.StorageEvidence.test_changed_source_rejected) ... ok
+test_complete_matched_cohort_and_archive_admitted (test_storage_profile.StorageEvidence.test_complete_matched_cohort_and_archive_admitted) ... ok
+test_different_before_after_rehearsal_pins_rejected (test_storage_profile.StorageEvidence.test_different_before_after_rehearsal_pins_rejected) ... ok
+test_external_numeric_input_rejected (test_storage_profile.StorageEvidence.test_external_numeric_input_rejected) ... ok
+test_false_archive_total_rejected (test_storage_profile.StorageEvidence.test_false_archive_total_rejected) ... ok
+test_incomplete_episodes_rejected (test_storage_profile.StorageEvidence.test_incomplete_episodes_rejected) ... ok
+test_oversized_output_rejected (test_storage_profile.StorageEvidence.test_oversized_output_rejected) ... ok
+test_oversized_stage_plus_zip_rejected (test_storage_profile.StorageEvidence.test_oversized_stage_plus_zip_rejected) ... ok
+test_uncompressed_code_allowance_rejected (test_storage_profile.StorageEvidence.test_uncompressed_code_allowance_rejected) ... ok
+test_overflow_rejected_before_bytes_written (test_remote_entry.ArchiveBound.test_overflow_rejected_before_bytes_written) ... ok
+test_seek_rewrite_respects_physical_bound (test_remote_entry.ArchiveBound.test_seek_rewrite_respects_physical_bound) ... ok
+test_wrapper_failure_preserves_small_receipt (test_remote_entry.ArchiveBound.test_wrapper_failure_preserves_small_receipt) ... ok
+test_no_external_numeric_input (test_remote_entry.PrivateScratch.test_no_external_numeric_input) ... ok
+test_path_escape_rejected (test_remote_entry.PrivateScratch.test_path_escape_rejected) ... ok
+test_private_source_verified_copy (test_remote_entry.PrivateScratch.test_private_source_verified_copy) ... ok
+test_quota_checked_before_staging (test_remote_entry.PrivateScratch.test_quota_checked_before_staging) ... ok
+test_tampered_source_rejected_before_stage (test_remote_entry.PrivateScratch.test_tampered_source_rejected_before_stage) ... ok
+test_chunking_preserves_antithetic_order_and_paths (test_planning.PlanningTests.test_chunking_preserves_antithetic_order_and_paths) ... ok
+test_full_tail_independent_gaussian_replay_and_immutability (test_planning.PlanningTests.test_full_tail_independent_gaussian_replay_and_immutability) ... ok
+test_scientific_generation_guard (test_planning.PlanningTests.test_scientific_generation_guard) ... ok
+test_shortlist_b_competitive_includes_ei_and_b_variance (test_planning.PlanningTests.test_shortlist_b_competitive_includes_ei_and_b_variance) ... ok
+test_unselected_fields_cannot_change_production_planning (test_planning.PlanningTests.test_unselected_fields_cannot_change_production_planning) ... ok
+test_every_full_horizon_tail_matches_independent_block_ei_and_terminal_value (test_trajectory_verifier.PlanningAlgebraTests.test_every_full_horizon_tail_matches_independent_block_ei_and_terminal_value) ... ok
+test_matheron_worlds_known_mean_antithetic_pairs_and_no_parent_mutation (test_trajectory_verifier.PlanningAlgebraTests.test_matheron_worlds_known_mean_antithetic_pairs_and_no_parent_mutation) ... ok
+test_saved_table_all_branches_batched_independent_block_audit (test_trajectory_verifier.PlanningAlgebraTests.test_saved_table_all_branches_batched_independent_block_audit) ... ok
+test_validation_uncertainty_uses_independent_antithetic_pair_averages (test_trajectory_verifier.PlanningAlgebraTests.test_validation_uncertainty_uses_independent_antithetic_pair_averages) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 1.156s
+
+OK

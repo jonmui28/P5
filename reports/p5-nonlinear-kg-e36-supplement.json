@@ -1,0 +1,93 @@
+{
+  "source_response_sha256": "2b4270981ee6d0a16ded53349a0381bf33e88d22fc3c38eee01cb12338e0f50d",
+  "matched_label_groups_verified": 288,
+  "initial_encoder_indices_verified": true,
+  "exploratory_family_size": 12,
+  "contrasts": {
+    "native/labels-12/nonlinear_predicted-minus-nonlinear_oracle": {
+      "mean": 0.11194549440051552,
+      "exploratory_simultaneous_interval": [
+        0.035427577663554956,
+        0.19624283367438228
+      ]
+    },
+    "native/labels-12/nonlinear_oracle-minus-linear_oracle": {
+      "mean": -0.2586774631554831,
+      "exploratory_simultaneous_interval": [
+        -0.3518573046704364,
+        -0.16855482209057313
+      ]
+    },
+    "native/labels-24/nonlinear_predicted-minus-nonlinear_oracle": {
+      "mean": 0.05868212885042447,
+      "exploratory_simultaneous_interval": [
+        -0.022673746508484777,
+        0.13754169413101028
+      ]
+    },
+    "native/labels-24/nonlinear_oracle-minus-linear_oracle": {
+      "mean": -0.14293516546165147,
+      "exploratory_simultaneous_interval": [
+        -0.24916421766997982,
+        -0.04286230260866877
+      ]
+    },
+    "native/labels-6/nonlinear_predicted-minus-nonlinear_oracle": {
+      "mean": 0.07364581220362783,
+      "exploratory_simultaneous_interval": [
+        0.01264603689697542,
+        0.149679455839601
+      ]
+    },
+    "native/labels-6/nonlinear_oracle-minus-linear_oracle": {
+      "mean": -0.16775462645819955,
+      "exploratory_simultaneous_interval": [
+        -0.25531198492581314,
+        -0.08661109921027067
+      ]
+    },
+    "null/labels-12/nonlinear_predicted-minus-nonlinear_oracle": {
+      "mean": -0.020230212247554894,
+      "exploratory_simultaneous_interval": [
+        -0.10102302658056977,
+        0.06339648724399796
+      ]
+    },
+    "null/labels-12/nonlinear_oracle-minus-linear_oracle": {
+      "mean": 0.05289185572684298,
+      "exploratory_simultaneous_interval": [
+        -0.02999016997399209,
+        0.14195838112121273
+      ]
+    },
+    "null/labels-24/nonlinear_predicted-minus-nonlinear_oracle": {
+      "mean": -0.02520764295827791,
+      "exploratory_simultaneous_interval": [
+        -0.11297277893701703,
+        0.053396692899850606
+      ]
+    },
+    "null/labels-24/nonlinear_oracle-minus-linear_oracle": {
+      "mean": 0.03014327062423779,
+      "exploratory_simultaneous_interval": [
+        -0.06741898307600092,
+        0.1306935091366761
+      ]
+    },
+    "null/labels-6/nonlinear_predicted-minus-nonlinear_oracle": {
+      "mean": -0.026683486136628385,
+      "exploratory_simultaneous_interval": [
+        -0.10438064180715897,
+        0.04333135365390132
+      ]
+    },
+    "null/labels-6/nonlinear_oracle-minus-linear_oracle": {
+      "mean": -0.029661286164229722,
+      "exploratory_simultaneous_interval": [
+        -0.10051191108600488,
+        0.04873262344476468
+      ]
+    }
+  },
+  "limits": "Posthoc exploratory paired comparisons of already collected data. Does not alter the original18-contrast family, its prespecified gate, or program advancement. Oracle spectra remain unavailable to operational policies. No new libraries, assays or experiment starts."
+}

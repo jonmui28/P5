@@ -1,0 +1,60 @@
+{
+  "number": 39,
+  "title": "Prospective continuation-value selector and initial-only relationship shrinkage diagnostic",
+  "question": "Can a two-step scan-then-property selector prospectively improve the next confirmed property outcome, and can initial-only relationship weighting suppress null-spectrum harm?",
+  "why": "E38 failed the fullBO gate: feasible immediate-KG scans did not show positive utility, while hindsight scan-guided property gains were larger and also appeared for null spectra. Keep fullBO stopped. Test a new future-property continuation objective and compare fixed versus initial-data empirical relationship mass, with identical fitted components and directEI controls. Existing E37 initial-only evidence suggests different class support in native/null data, motivating fresh prospective validation rather than hindsight adoption.",
+  "worker": "continuation_audit.py",
+  "protocol_file": "e39_protocol.md",
+  "library_count": 16,
+  "sources": [
+    "common.py",
+    "diagnostic.py",
+    "nonlinear.py",
+    "posterior_audit.py",
+    "opportunity_audit.py",
+    "lookahead.py",
+    "continuation_audit.py",
+    "test_diagnostic.py",
+    "test_nonlinear.py",
+    "test_posterior_audit.py",
+    "test_opportunity.py",
+    "test_kg_control_variate.py",
+    "test_kg_mixture.py",
+    "test_lookahead.py",
+    "test_continuation_audit.py",
+    "kg_sequential_worker.py",
+    "kg_materials.py",
+    "transfer_models.py",
+    "cost_aware_kg.py",
+    "kg_precision.py",
+    "kg_mixture.py",
+    "kg_fitted.py"
+  ],
+  "tests": [
+    "test_diagnostic.py",
+    "test_nonlinear.py",
+    "test_kg_control_variate.py",
+    "test_kg_mixture.py",
+    "test_lookahead.py",
+    "test_continuation_audit.py"
+  ],
+  "literature": [
+    "https://proceedings.neurips.cc/paper_files/paper/2019/hash/2e6d9c6052e99fcdfa61d9b9da273ca2-Abstract.html",
+    "https://proceedings.neurips.cc/paper_files/paper/2021/hash/a8ecbabae151abacba7dbde04f761c37-Abstract.html"
+  ],
+  "parameters": {
+    "pool_size": 49,
+    "conditions": [
+      "native",
+      "null"
+    ],
+    "initial_pairs": 12,
+    "starts": 3,
+    "particles": 16,
+    "within_fraction": 0.35,
+    "xrd_price": 0.25,
+    "decision_budget": 1.5,
+    "fantasies": 128,
+    "audit_fantasies": 512
+  }
+}

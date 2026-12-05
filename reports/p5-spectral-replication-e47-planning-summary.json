@@ -1,0 +1,98 @@
+{
+  "number": 47,
+  "source_response": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_program_pool\\p5-spectral-replication-e47-v1\\p5-spectral-replication-e47-v1-block\\runs\\_campaigns\\p5-spectral-replication-e47-v1-block\\steps\\0001\\response.json",
+  "observations": {
+    "completed_trajectories": 14080,
+    "independent_libraries": 3328,
+    "assay_actions": 140813,
+    "physical_measurements": 0,
+    "elapsed_seconds": 1740.9550891602412
+  },
+  "paired_ei_difference_planning": {
+    "native": {
+      "mean": -0.06209393934238882,
+      "library_sd": 0.20276577890174918,
+      "independent_libraries": 3328,
+      "approximate_n_for_80pct_null_bound": null,
+      "approximate_n_for_90pct_null_bound": null
+    },
+    "null": {
+      "mean": 0.0033576746602669507,
+      "library_sd": 0.12347739293666858,
+      "independent_libraries": 3328,
+      "approximate_n_for_80pct_null_bound": 577,
+      "approximate_n_for_90pct_null_bound": 744
+    }
+  },
+  "primary_contrasts": {
+    "native/paired_ei-minus-composition_ei": {
+      "mean": -0.06209393934238882,
+      "simultaneous_interval": [
+        -0.07055066404968365,
+        -0.05368302053006645
+      ],
+      "independent_libraries": 3328
+    },
+    "null/paired_ei-minus-composition_ei": {
+      "mean": 0.0033576746602669507,
+      "simultaneous_interval": [
+        -0.0017863466065386646,
+        0.008460145154546576
+      ],
+      "independent_libraries": 3328
+    },
+    "native-minus-null/paired_ei-economic": {
+      "mean": -0.06545161400265577,
+      "simultaneous_interval": [
+        -0.07403988073334986,
+        -0.05682070915838626
+      ],
+      "independent_libraries": 3328
+    }
+  },
+  "secondary_contrasts": {
+    "native/network_kg-minus-paired_ei": {
+      "mean": -0.0012183634353109905,
+      "simultaneous_interval": [
+        -0.005627793662343874,
+        0.002276788884071783
+      ],
+      "independent_libraries": 384
+    },
+    "null/network_kg-minus-paired_ei": {
+      "mean": -0.0010016829599323997,
+      "simultaneous_interval": [
+        -0.004252603956152845,
+        0.001892471629174805
+      ],
+      "independent_libraries": 384
+    }
+  },
+  "paired_ei_readiness_gate_passes": true,
+  "kg_practical_futility_at_registered_margin": true,
+  "timing_by_kg_inclusion": {
+    "False": {
+      "generation_seconds": 0.0002462791867994541,
+      "preparation_seconds": 0.01484020963234007,
+      "branch_seconds": 0.05602585935538746,
+      "scoring_seconds": 0.0003148519192662839,
+      "fit_and_ei_seconds": 0.014681481134650076,
+      "kg_ranking_seconds": 0.0,
+      "composition_ei_branch_seconds": 0.005872836723859148,
+      "paired_ei_branch_seconds": 0.043663185244677945,
+      "network_kg_branch_seconds": 0.0
+    },
+    "True": {
+      "generation_seconds": 0.00025973932739968103,
+      "preparation_seconds": 1.3233750503641204,
+      "branch_seconds": 0.09763155219964877,
+      "scoring_seconds": 0.0005132504860133243,
+      "fit_and_ei_seconds": 0.014586077253625263,
+      "kg_ranking_seconds": 1.3085878810100742,
+      "composition_ei_branch_seconds": 0.005908607034749973,
+      "paired_ei_branch_seconds": 0.04384480442604399,
+      "network_kg_branch_seconds": 0.042547344923756704
+    }
+  },
+  "limits": "Approximate normal power planning based only on completed saved data; not a new scientific experiment or adoption test. Primary3-family threshold and .02 null margin; gap<=0 cannot be resolved as safe merely by increasing n."
+}

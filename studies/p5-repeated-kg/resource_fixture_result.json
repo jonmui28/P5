@@ -1,0 +1,63 @@
+{
+  "scope": "Full-size FABRICATED complete episodes only; no actual study data opened",
+  "resource_ladder": [
+    [
+      49,
+      2
+    ],
+    [
+      25,
+      2
+    ],
+    [
+      25,
+      1
+    ]
+  ],
+  "measurements": [
+    {
+      "pool_size": 49,
+      "starts": 2,
+      "completed_episodes": 140,
+      "elapsed_seconds": 187.4997911999999,
+      "peak_working_set_bytes_windows": 123486208,
+      "output_bytes": 29557583,
+      "output_files": 565,
+      "all_structural_checks_pass": true,
+      "max_xrd_count": 49,
+      "max_property_count": 20,
+      "max_repeated_kg_decisions": 44,
+      "twice_runtime_at_most_1800_seconds": true,
+      "peak_below_1_5_gib": true,
+      "output_below_80_mib": true
+    }
+  ],
+  "chosen_shape": {
+    "pool_size": 49,
+    "starts": 2
+  },
+  "settings": {
+    "fantasies": 64,
+    "audit_fantasies": 128,
+    "audit_first_kg_decision_only": true,
+    "ei_order": 32,
+    "source_covariance_ridge": 1e-08
+  },
+  "total_elapsed_seconds": 187.80738850000125,
+  "implementation_sha256": {
+    "parent_known_network.py": "86a7d5f9403357ac5f8c9cd17c31da9c118b0408522a87c29f98f398da903d22",
+    "conditional_network.py": "db6ee87b09b41c31078618eacc189caeca43c6a1b2674ac4e2fda0319b1a8881",
+    "nonlinear.py": "1f5341dfd47d46b40cc063a9412e6c219062cd2ceadc709d2c838be01e370890",
+    "diagnostic.py": "5d611237e3b1e4e5e349a6745a70a6af92529f282d9d3d2874bf13089e1b8a5f",
+    "common.py": "413602aba8a5bb1af704103fc63e855ce47c1780169f02fd7c90f66b39fc776d",
+    "kg_materials.py": "44e62323450f1f6083a059278075d5d0867cebf89161d51c25f8fd43402bd990",
+    "transfer_models.py": "cd7471c44f73a03550923b5897034be767f5f6b2d56ff824ade2ed2e031994dd",
+    "kg_precision.py": "aae82dc865be0fb78e29e94b7409e2326fe43ec47561b78855ad27a0a86f8c3a",
+    "cost_aware_kg.py": "8fba6a2561119e5965db4d2391f6fa5987069dbdd2538065e1a071300d10f2bb",
+    "kg_mixture.py": "3b71c3b731b6fb6f0ff5c5ffb61f34e929d67032161980aaffdd3f8cf3d774cb",
+    "controller.py": "135fded7f27adbc3492622b8d3d0784ac9d02121e48f3e8c1ab22c6a566030e2",
+    "worker.py": "aa0125d79b35b223cda74db0f317be18845838cf7e573b664d5ecb23281c00c5"
+  },
+  "platform": "Windows-10-10.0.26300-SP0",
+  "limits": "Resource planning only; actual Locust execution retains 1CPU/2GiB/45min/2400sec ceilings and no retry"
+}

@@ -1,0 +1,1369 @@
+{
+  "number": 53,
+  "source_response": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_program_pool\\p5-spectral-replication-e53-v1\\p5-spectral-replication-e53-v1-block\\runs\\_campaigns\\p5-spectral-replication-e53-v1-block\\steps\\0001\\response.json",
+  "experiment_kind": "measured_materials_descriptive_replay",
+  "target_units": "archived_SQUID_response_units",
+  "observations": {
+    "completed_trajectories": 256,
+    "independent_libraries": 0,
+    "archived_libraries": 1,
+    "dependent_starting_cases": 64,
+    "assay_actions": 2560,
+    "physical_measurements": 0,
+    "elapsed_seconds": 79.03250077553093
+  },
+  "registered_settings": {
+    "conditions": [
+      "native",
+      "shuffled"
+    ],
+    "starts": 64,
+    "initial_pairs": 6,
+    "xrd_price": 0.01,
+    "total_budget": 10.5,
+    "incremental_budget": 4.44,
+    "ei_order": 32,
+    "data_path": "data/FeGaPd_CAMEO_modified_278.npz",
+    "data_sha256": "0bc9206cb677c22578099c18fc7f56fdbdc31dbbc04a020935750c89f58218a6",
+    "dataset_key": "fegapd_raw_squid"
+  },
+  "descriptive_contrasts": {
+    "native/paired_ei-minus-composition_ei": {
+      "mean_property_units": 0.076875,
+      "median_property_units": 0.0,
+      "min_property_units": -0.5800000000000001,
+      "max_property_units": 2.17,
+      "quartiles_property_units": {
+        "q25": 0.0,
+        "q50": 0.0,
+        "q75": 0.0
+      },
+      "mean_percent_archive_range": 0.76875,
+      "median_percent_archive_range": 0.0,
+      "better_starting_cases": 5,
+      "worse_starting_cases": 8,
+      "tied_starting_cases": 51,
+      "dependent_starting_cases": 64,
+      "paired_case_differences_property_units": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.049999999999998934,
+        0.0,
+        0.0,
+        0.5199999999999996,
+        2.17,
+        -0.5800000000000001,
+        0.0,
+        -0.2599999999999998,
+        0.0,
+        0.5199999999999996,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5700000000000003,
+        0.0,
+        0.7599999999999998,
+        0.0,
+        0.7599999999999998,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5199999999999996,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.02999999999999936,
+        0.5199999999999996,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.5,
+        0.0
+      ]
+    },
+    "shuffled/paired_ei-minus-composition_ei": {
+      "mean_property_units": 0.025624999999999953,
+      "median_property_units": 0.0,
+      "min_property_units": -0.6300000000000008,
+      "max_property_units": 0.6799999999999997,
+      "quartiles_property_units": {
+        "q25": 0.0,
+        "q50": 0.0,
+        "q75": 0.0
+      },
+      "mean_percent_archive_range": 0.25624999999999953,
+      "median_percent_archive_range": 0.0,
+      "better_starting_cases": 6,
+      "worse_starting_cases": 7,
+      "tied_starting_cases": 51,
+      "dependent_starting_cases": 64,
+      "paired_case_differences_property_units": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.09999999999999964,
+        0.0,
+        0.0,
+        0.5199999999999996,
+        0.5800000000000001,
+        -0.08000000000000007,
+        0.0,
+        -0.2599999999999998,
+        0.0,
+        0.5199999999999996,
+        0.0,
+        0.6799999999999997,
+        0.6799999999999997,
+        0.2599999999999998,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.13000000000000078,
+        0.0,
+        -0.6300000000000008,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.17999999999999972,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.5800000000000001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "native-minus-shuffled/paired_ei-effect": {
+      "mean_property_units": 0.051250000000000046,
+      "median_property_units": 0.0,
+      "min_property_units": -0.6799999999999997,
+      "max_property_units": 1.5899999999999999,
+      "quartiles_property_units": {
+        "q25": 0.0,
+        "q50": 0.0,
+        "q75": 0.0
+      },
+      "mean_percent_archive_range": 0.5125000000000004,
+      "median_percent_archive_range": 0.0,
+      "better_starting_cases": 7,
+      "worse_starting_cases": 8,
+      "tied_starting_cases": 49,
+      "dependent_starting_cases": 64,
+      "paired_case_differences_property_units": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.05000000000000071,
+        0.0,
+        0.0,
+        0.0,
+        1.5899999999999999,
+        -0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.6799999999999997,
+        -0.6799999999999997,
+        -0.2599999999999998,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5700000000000003,
+        0.0,
+        0.8900000000000006,
+        0.0,
+        1.3900000000000006,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5199999999999996,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.17999999999999972,
+        0.0,
+        0.0,
+        0.0,
+        -0.02999999999999936,
+        0.5199999999999996,
+        0.0,
+        0.0,
+        0.0,
+        0.5800000000000001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.5,
+        0.0
+      ]
+    }
+  },
+  "means": {
+    "native": {
+      "composition_ei": {
+        "confirmed_regret_property_units": 0.07921875,
+        "confirmed_regret_percent_archive_range": 0.7921875,
+        "spent": 10.0,
+        "unused": 0.5,
+        "property_count": 10.0,
+        "xrd_count": 0.0,
+        "initial_cost": 6.0,
+        "initial_archive_ceiling_hit_count": 3,
+        "initial_archive_ceiling_hit_fraction": 0.046875,
+        "final_archive_ceiling_hit_count": 54,
+        "final_archive_ceiling_hit_fraction": 0.84375
+      },
+      "paired_ei": {
+        "confirmed_regret_property_units": 0.15609375,
+        "confirmed_regret_percent_archive_range": 1.5609375,
+        "spent": 10.1,
+        "unused": 0.40000000000000036,
+        "property_count": 10.0,
+        "xrd_count": 10.0,
+        "initial_cost": 6.060000000000001,
+        "initial_archive_ceiling_hit_count": 3,
+        "initial_archive_ceiling_hit_fraction": 0.046875,
+        "final_archive_ceiling_hit_count": 52,
+        "final_archive_ceiling_hit_fraction": 0.8125
+      }
+    },
+    "shuffled": {
+      "composition_ei": {
+        "confirmed_regret_property_units": 0.07921875,
+        "confirmed_regret_percent_archive_range": 0.7921875,
+        "spent": 10.0,
+        "unused": 0.5,
+        "property_count": 10.0,
+        "xrd_count": 0.0,
+        "initial_cost": 6.0,
+        "initial_archive_ceiling_hit_count": 3,
+        "initial_archive_ceiling_hit_fraction": 0.046875,
+        "final_archive_ceiling_hit_count": 54,
+        "final_archive_ceiling_hit_fraction": 0.84375
+      },
+      "paired_ei": {
+        "confirmed_regret_property_units": 0.10484374999999996,
+        "confirmed_regret_percent_archive_range": 1.0484374999999997,
+        "spent": 10.1,
+        "unused": 0.40000000000000036,
+        "property_count": 10.0,
+        "xrd_count": 10.0,
+        "initial_cost": 6.060000000000001,
+        "initial_archive_ceiling_hit_count": 3,
+        "initial_archive_ceiling_hit_fraction": 0.046875,
+        "final_archive_ceiling_hit_count": 51,
+        "final_archive_ceiling_hit_fraction": 0.796875
+      }
+    }
+  },
+  "initial_model_diagnostics": {
+    "native": {
+      "composition_ei": {
+        "dependent_starting_cases": 64,
+        "initial_target_standard_deviation_property_units": {
+          "cases": 64,
+          "mean": 2.935250273273951,
+          "median": 2.891239788813854,
+          "min": 2.4519719954898886,
+          "max": 3.781686866407048,
+          "quartiles": {
+            "q25": 2.7751558292929586,
+            "q50": 2.891239788813854,
+            "q75": 3.0624919536068527
+          }
+        },
+        "initial_target_scale_floor_property_units": [
+          0.05
+        ],
+        "initial_target_scale_floor_binding": {
+          "binding_cases": 0,
+          "cases": 64,
+          "fraction": 0.0
+        },
+        "initial_encoder_retained_spectral_energy_fraction": {
+          "cases": 0
+        },
+        "initial_independence_class_mass": {
+          "cases": 0
+        },
+        "final_independence_class_mass": {
+          "cases": 0
+        },
+        "saved_initial_fit_criteria": {
+          "composition_initial_loo_nlpd": {
+            "cases": 64,
+            "mean": 1.364094861026042,
+            "median": 1.4030263129259444,
+            "min": 1.096952244123576,
+            "max": 1.4801931628237257,
+            "quartiles": {
+              "q25": 1.3048493399783612,
+              "q50": 1.4030263129259444,
+              "q75": 1.4338856657423558
+            }
+          },
+          "spectral_initial_loo_nlpd": {
+            "cases": 0
+          },
+          "spectral_minus_composition_initial_loo_nlpd": {
+            "cases": 0
+          }
+        },
+        "fit_criteria_limits": "Initial empirical kernel-selection diagnostics only; not a fresh held-out calibration or outcome test."
+      },
+      "paired_ei": {
+        "dependent_starting_cases": 64,
+        "initial_target_standard_deviation_property_units": {
+          "cases": 64,
+          "mean": 2.935250273273951,
+          "median": 2.891239788813854,
+          "min": 2.4519719954898886,
+          "max": 3.781686866407048,
+          "quartiles": {
+            "q25": 2.7751558292929586,
+            "q50": 2.891239788813854,
+            "q75": 3.0624919536068527
+          }
+        },
+        "initial_target_scale_floor_property_units": [
+          0.05
+        ],
+        "initial_target_scale_floor_binding": {
+          "binding_cases": 0,
+          "cases": 64,
+          "fraction": 0.0
+        },
+        "initial_encoder_retained_spectral_energy_fraction": {
+          "cases": 64,
+          "mean": 0.7712792364483356,
+          "median": 0.7651592386861905,
+          "min": 0.6429851718786945,
+          "max": 0.9033379904871398,
+          "quartiles": {
+            "q25": 0.741264922036972,
+            "q50": 0.7651592386861905,
+            "q75": 0.7935452178282386
+          }
+        },
+        "initial_independence_class_mass": {
+          "cases": 64,
+          "mean": 0.468229892042547,
+          "median": 0.48917953145489124,
+          "min": 0.2772074334800683,
+          "max": 0.8081325210078938,
+          "quartiles": {
+            "q25": 0.406592836055955,
+            "q50": 0.48917953145489124,
+            "q75": 0.5345156984088685
+          }
+        },
+        "final_independence_class_mass": {
+          "cases": 64,
+          "mean": 0.5920243216898599,
+          "median": 0.7140283956728357,
+          "min": 6.866480884848748e-43,
+          "max": 1.0,
+          "quartiles": {
+            "q25": 0.20120120120802062,
+            "q50": 0.7140283956728357,
+            "q75": 0.9919643979817856
+          }
+        },
+        "saved_initial_fit_criteria": {
+          "composition_initial_loo_nlpd": {
+            "cases": 64,
+            "mean": 1.364094861026042,
+            "median": 1.4030263129259444,
+            "min": 1.096952244123576,
+            "max": 1.4801931628237257,
+            "quartiles": {
+              "q25": 1.3048493399783612,
+              "q50": 1.4030263129259444,
+              "q75": 1.4338856657423558
+            }
+          },
+          "spectral_initial_loo_nlpd": {
+            "cases": 64,
+            "mean": 1.1482094185876124,
+            "median": 1.1023860469424842,
+            "min": 0.6524387280855065,
+            "max": 1.5080123250825974,
+            "quartiles": {
+              "q25": 0.9996954884204725,
+              "q50": 1.1023860469424842,
+              "q75": 1.3854446038333756
+            }
+          },
+          "spectral_minus_composition_initial_loo_nlpd": {
+            "cases": 64,
+            "mean": -0.2158854424384294,
+            "median": -0.22138617247043035,
+            "min": -0.526539866017062,
+            "max": 0.07104402662673692,
+            "quartiles": {
+              "q25": -0.35167708565626465,
+              "q50": -0.22138617247043035,
+              "q75": -0.03332293937253428
+            }
+          }
+        },
+        "fit_criteria_limits": "Initial empirical kernel-selection diagnostics only; not a fresh held-out calibration or outcome test."
+      }
+    },
+    "shuffled": {
+      "composition_ei": {
+        "dependent_starting_cases": 64,
+        "initial_target_standard_deviation_property_units": {
+          "cases": 64,
+          "mean": 2.935250273273951,
+          "median": 2.891239788813854,
+          "min": 2.4519719954898886,
+          "max": 3.781686866407048,
+          "quartiles": {
+            "q25": 2.7751558292929586,
+            "q50": 2.891239788813854,
+            "q75": 3.0624919536068527
+          }
+        },
+        "initial_target_scale_floor_property_units": [
+          0.05
+        ],
+        "initial_target_scale_floor_binding": {
+          "binding_cases": 0,
+          "cases": 64,
+          "fraction": 0.0
+        },
+        "initial_encoder_retained_spectral_energy_fraction": {
+          "cases": 0
+        },
+        "initial_independence_class_mass": {
+          "cases": 0
+        },
+        "final_independence_class_mass": {
+          "cases": 0
+        },
+        "saved_initial_fit_criteria": {
+          "composition_initial_loo_nlpd": {
+            "cases": 64,
+            "mean": 1.364094861026042,
+            "median": 1.4030263129259444,
+            "min": 1.096952244123576,
+            "max": 1.4801931628237257,
+            "quartiles": {
+              "q25": 1.3048493399783612,
+              "q50": 1.4030263129259444,
+              "q75": 1.4338856657423558
+            }
+          },
+          "spectral_initial_loo_nlpd": {
+            "cases": 0
+          },
+          "spectral_minus_composition_initial_loo_nlpd": {
+            "cases": 0
+          }
+        },
+        "fit_criteria_limits": "Initial empirical kernel-selection diagnostics only; not a fresh held-out calibration or outcome test."
+      },
+      "paired_ei": {
+        "dependent_starting_cases": 64,
+        "initial_target_standard_deviation_property_units": {
+          "cases": 64,
+          "mean": 2.935250273273951,
+          "median": 2.891239788813854,
+          "min": 2.4519719954898886,
+          "max": 3.781686866407048,
+          "quartiles": {
+            "q25": 2.7751558292929586,
+            "q50": 2.891239788813854,
+            "q75": 3.0624919536068527
+          }
+        },
+        "initial_target_scale_floor_property_units": [
+          0.05
+        ],
+        "initial_target_scale_floor_binding": {
+          "binding_cases": 0,
+          "cases": 64,
+          "fraction": 0.0
+        },
+        "initial_encoder_retained_spectral_energy_fraction": {
+          "cases": 64,
+          "mean": 0.8547073698179968,
+          "median": 0.8601586996214654,
+          "min": 0.6877197856831632,
+          "max": 0.9707988147056222,
+          "quartiles": {
+            "q25": 0.7950254110310474,
+            "q50": 0.8601586996214654,
+            "q75": 0.9187132732833169
+          }
+        },
+        "initial_independence_class_mass": {
+          "cases": 64,
+          "mean": 0.6251584178117834,
+          "median": 0.6215794605998319,
+          "min": 0.40555527552049225,
+          "max": 0.7912695072369825,
+          "quartiles": {
+            "q25": 0.5721583978626311,
+            "q50": 0.6215794605998319,
+            "q75": 0.6590421595244519
+          }
+        },
+        "final_independence_class_mass": {
+          "cases": 64,
+          "mean": 0.6947829445161533,
+          "median": 0.8967599604137179,
+          "min": 8.96252379489144e-43,
+          "max": 1.0,
+          "quartiles": {
+            "q25": 0.5700727902897788,
+            "q50": 0.8967599604137179,
+            "q75": 0.9726889745361706
+          }
+        },
+        "saved_initial_fit_criteria": {
+          "composition_initial_loo_nlpd": {
+            "cases": 64,
+            "mean": 1.364094861026042,
+            "median": 1.4030263129259444,
+            "min": 1.096952244123576,
+            "max": 1.4801931628237257,
+            "quartiles": {
+              "q25": 1.3048493399783612,
+              "q50": 1.4030263129259444,
+              "q75": 1.4338856657423558
+            }
+          },
+          "spectral_initial_loo_nlpd": {
+            "cases": 64,
+            "mean": 1.3387782294176103,
+            "median": 1.4227840344647682,
+            "min": 0.6681142029104495,
+            "max": 1.6113796697511784,
+            "quartiles": {
+              "q25": 1.2009459022678983,
+              "q50": 1.4227840344647682,
+              "q75": 1.519720211138825
+            }
+          },
+          "spectral_minus_composition_initial_loo_nlpd": {
+            "cases": 64,
+            "mean": -0.025316631608431582,
+            "median": 0.049248873845455066,
+            "min": -0.7681177889073217,
+            "max": 0.16556344424334046,
+            "quartiles": {
+              "q25": -0.07337808406650342,
+              "q50": 0.049248873845455066,
+              "q75": 0.11008389201460683
+            }
+          }
+        },
+        "fit_criteria_limits": "Initial empirical kernel-selection diagnostics only; not a fresh held-out calibration or outcome test."
+      }
+    }
+  },
+  "initial_to_final_best_observed": {
+    "native": {
+      "composition_ei": {
+        "initial_best_property_units": {
+          "cases": 64,
+          "mean": 7.141406249999999,
+          "median": 6.85,
+          "min": 6.03,
+          "max": 10.0,
+          "quartiles": {
+            "q25": 6.68,
+            "q50": 6.85,
+            "q75": 7.305
+          }
+        },
+        "final_best_property_units": {
+          "cases": 64,
+          "mean": 9.920781250000001,
+          "median": 10.0,
+          "min": 9.32,
+          "max": 10.0,
+          "quartiles": {
+            "q25": 10.0,
+            "q50": 10.0,
+            "q75": 10.0
+          }
+        },
+        "initial_regret_property_units": {
+          "cases": 64,
+          "mean": 2.85859375,
+          "median": 3.1500000000000004,
+          "min": 0.0,
+          "max": 3.9699999999999998,
+          "quartiles": {
+            "q25": 2.6950000000000003,
+            "q50": 3.1500000000000004,
+            "q75": 3.3200000000000003
+          }
+        },
+        "final_regret_property_units": {
+          "cases": 64,
+          "mean": 0.07921875,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.6799999999999997,
+          "quartiles": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          }
+        },
+        "observed_improvement_property_units": {
+          "cases": 64,
+          "mean": 2.779375,
+          "median": 3.1500000000000004,
+          "min": 0.0,
+          "max": 3.74,
+          "quartiles": {
+            "q25": 2.6475,
+            "q50": 3.1500000000000004,
+            "q75": 3.3200000000000003
+          }
+        },
+        "cases_with_observed_improvement": 61,
+        "initial_exact_archive_ceiling_hits": 3,
+        "final_exact_archive_ceiling_hits": 54,
+        "initial_exact_archive_ceiling_hit_fraction": 0.046875,
+        "final_exact_archive_ceiling_hit_fraction": 0.84375
+      },
+      "paired_ei": {
+        "initial_best_property_units": {
+          "cases": 64,
+          "mean": 7.141406249999999,
+          "median": 6.85,
+          "min": 6.03,
+          "max": 10.0,
+          "quartiles": {
+            "q25": 6.68,
+            "q50": 6.85,
+            "q75": 7.305
+          }
+        },
+        "final_best_property_units": {
+          "cases": 64,
+          "mean": 9.84390625,
+          "median": 10.0,
+          "min": 7.83,
+          "max": 10.0,
+          "quartiles": {
+            "q25": 10.0,
+            "q50": 10.0,
+            "q75": 10.0
+          }
+        },
+        "initial_regret_property_units": {
+          "cases": 64,
+          "mean": 2.85859375,
+          "median": 3.1500000000000004,
+          "min": 0.0,
+          "max": 3.9699999999999998,
+          "quartiles": {
+            "q25": 2.6950000000000003,
+            "q50": 3.1500000000000004,
+            "q75": 3.3200000000000003
+          }
+        },
+        "final_regret_property_units": {
+          "cases": 64,
+          "mean": 0.15609375,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 2.17,
+          "quartiles": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          }
+        },
+        "observed_improvement_property_units": {
+          "cases": 64,
+          "mean": 2.7024999999999997,
+          "median": 2.9899999999999998,
+          "min": 0.0,
+          "max": 3.9699999999999998,
+          "quartiles": {
+            "q25": 2.6500000000000004,
+            "q50": 2.9899999999999998,
+            "q75": 3.3200000000000003
+          }
+        },
+        "cases_with_observed_improvement": 60,
+        "initial_exact_archive_ceiling_hits": 3,
+        "final_exact_archive_ceiling_hits": 52,
+        "initial_exact_archive_ceiling_hit_fraction": 0.046875,
+        "final_exact_archive_ceiling_hit_fraction": 0.8125
+      }
+    },
+    "shuffled": {
+      "composition_ei": {
+        "initial_best_property_units": {
+          "cases": 64,
+          "mean": 7.141406249999999,
+          "median": 6.85,
+          "min": 6.03,
+          "max": 10.0,
+          "quartiles": {
+            "q25": 6.68,
+            "q50": 6.85,
+            "q75": 7.305
+          }
+        },
+        "final_best_property_units": {
+          "cases": 64,
+          "mean": 9.920781250000001,
+          "median": 10.0,
+          "min": 9.32,
+          "max": 10.0,
+          "quartiles": {
+            "q25": 10.0,
+            "q50": 10.0,
+            "q75": 10.0
+          }
+        },
+        "initial_regret_property_units": {
+          "cases": 64,
+          "mean": 2.85859375,
+          "median": 3.1500000000000004,
+          "min": 0.0,
+          "max": 3.9699999999999998,
+          "quartiles": {
+            "q25": 2.6950000000000003,
+            "q50": 3.1500000000000004,
+            "q75": 3.3200000000000003
+          }
+        },
+        "final_regret_property_units": {
+          "cases": 64,
+          "mean": 0.07921875,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.6799999999999997,
+          "quartiles": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          }
+        },
+        "observed_improvement_property_units": {
+          "cases": 64,
+          "mean": 2.779375,
+          "median": 3.1500000000000004,
+          "min": 0.0,
+          "max": 3.74,
+          "quartiles": {
+            "q25": 2.6475,
+            "q50": 3.1500000000000004,
+            "q75": 3.3200000000000003
+          }
+        },
+        "cases_with_observed_improvement": 61,
+        "initial_exact_archive_ceiling_hits": 3,
+        "final_exact_archive_ceiling_hits": 54,
+        "initial_exact_archive_ceiling_hit_fraction": 0.046875,
+        "final_exact_archive_ceiling_hit_fraction": 0.84375
+      },
+      "paired_ei": {
+        "initial_best_property_units": {
+          "cases": 64,
+          "mean": 7.141406249999999,
+          "median": 6.85,
+          "min": 6.03,
+          "max": 10.0,
+          "quartiles": {
+            "q25": 6.68,
+            "q50": 6.85,
+            "q75": 7.305
+          }
+        },
+        "final_best_property_units": {
+          "cases": 64,
+          "mean": 9.89515625,
+          "median": 10.0,
+          "min": 9.32,
+          "max": 10.0,
+          "quartiles": {
+            "q25": 10.0,
+            "q50": 10.0,
+            "q75": 10.0
+          }
+        },
+        "initial_regret_property_units": {
+          "cases": 64,
+          "mean": 2.85859375,
+          "median": 3.1500000000000004,
+          "min": 0.0,
+          "max": 3.9699999999999998,
+          "quartiles": {
+            "q25": 2.6950000000000003,
+            "q50": 3.1500000000000004,
+            "q75": 3.3200000000000003
+          }
+        },
+        "final_regret_property_units": {
+          "cases": 64,
+          "mean": 0.10484374999999996,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.6799999999999997,
+          "quartiles": {
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0
+          }
+        },
+        "observed_improvement_property_units": {
+          "cases": 64,
+          "mean": 2.75375,
+          "median": 3.0799999999999996,
+          "min": 0.0,
+          "max": 3.8499999999999996,
+          "quartiles": {
+            "q25": 2.6500000000000004,
+            "q50": 3.0799999999999996,
+            "q75": 3.3200000000000003
+          }
+        },
+        "cases_with_observed_improvement": 61,
+        "initial_exact_archive_ceiling_hits": 3,
+        "final_exact_archive_ceiling_hits": 51,
+        "initial_exact_archive_ceiling_hit_fraction": 0.046875,
+        "final_exact_archive_ceiling_hit_fraction": 0.796875
+      }
+    }
+  },
+  "largest_regret_case_labels": {
+    "native": {
+      "composition_ei": [
+        {
+          "label": "native/composition_ei/start-0000",
+          "start": 0,
+          "geometry_anchor": 6,
+          "confirmed_regret_property_units": 0.6799999999999997,
+          "confirmed_regret_percent_archive_range": 6.799999999999997,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "native/composition_ei/start-0007",
+          "start": 7,
+          "geometry_anchor": 28,
+          "confirmed_regret_property_units": 0.6799999999999997,
+          "confirmed_regret_percent_archive_range": 6.799999999999997,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "native/composition_ei/start-0027",
+          "start": 27,
+          "geometry_anchor": 258,
+          "confirmed_regret_property_units": 0.6300000000000008,
+          "confirmed_regret_percent_archive_range": 6.300000000000008,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "native/composition_ei/start-0029",
+          "start": 29,
+          "geometry_anchor": 257,
+          "confirmed_regret_property_units": 0.6300000000000008,
+          "confirmed_regret_percent_archive_range": 6.300000000000008,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "native/composition_ei/start-0012",
+          "start": 12,
+          "geometry_anchor": 185,
+          "confirmed_regret_property_units": 0.5800000000000001,
+          "confirmed_regret_percent_archive_range": 5.800000000000001,
+          "property_count": 10,
+          "xrd_count": 0
+        }
+      ],
+      "paired_ei": [
+        {
+          "label": "native/paired_ei/start-0011",
+          "start": 11,
+          "geometry_anchor": 184,
+          "confirmed_regret_property_units": 2.17,
+          "confirmed_regret_percent_archive_range": 21.7,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "native/paired_ei/start-0027",
+          "start": 27,
+          "geometry_anchor": 258,
+          "confirmed_regret_property_units": 1.3900000000000006,
+          "confirmed_regret_percent_archive_range": 13.900000000000006,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "native/paired_ei/start-0029",
+          "start": 29,
+          "geometry_anchor": 257,
+          "confirmed_regret_property_units": 1.3900000000000006,
+          "confirmed_regret_percent_archive_range": 13.900000000000006,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "native/paired_ei/start-0000",
+          "start": 0,
+          "geometry_anchor": 6,
+          "confirmed_regret_property_units": 0.6799999999999997,
+          "confirmed_regret_percent_archive_range": 6.799999999999997,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "native/paired_ei/start-0007",
+          "start": 7,
+          "geometry_anchor": 28,
+          "confirmed_regret_property_units": 0.6300000000000008,
+          "confirmed_regret_percent_archive_range": 6.300000000000008,
+          "property_count": 10,
+          "xrd_count": 10
+        }
+      ]
+    },
+    "shuffled": {
+      "composition_ei": [
+        {
+          "label": "shuffled/composition_ei/start-0000",
+          "start": 0,
+          "geometry_anchor": 6,
+          "confirmed_regret_property_units": 0.6799999999999997,
+          "confirmed_regret_percent_archive_range": 6.799999999999997,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "shuffled/composition_ei/start-0007",
+          "start": 7,
+          "geometry_anchor": 28,
+          "confirmed_regret_property_units": 0.6799999999999997,
+          "confirmed_regret_percent_archive_range": 6.799999999999997,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "shuffled/composition_ei/start-0027",
+          "start": 27,
+          "geometry_anchor": 258,
+          "confirmed_regret_property_units": 0.6300000000000008,
+          "confirmed_regret_percent_archive_range": 6.300000000000008,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "shuffled/composition_ei/start-0029",
+          "start": 29,
+          "geometry_anchor": 257,
+          "confirmed_regret_property_units": 0.6300000000000008,
+          "confirmed_regret_percent_archive_range": 6.300000000000008,
+          "property_count": 10,
+          "xrd_count": 0
+        },
+        {
+          "label": "shuffled/composition_ei/start-0012",
+          "start": 12,
+          "geometry_anchor": 185,
+          "confirmed_regret_property_units": 0.5800000000000001,
+          "confirmed_regret_percent_archive_range": 5.800000000000001,
+          "property_count": 10,
+          "xrd_count": 0
+        }
+      ],
+      "paired_ei": [
+        {
+          "label": "shuffled/paired_ei/start-0000",
+          "start": 0,
+          "geometry_anchor": 6,
+          "confirmed_regret_property_units": 0.6799999999999997,
+          "confirmed_regret_percent_archive_range": 6.799999999999997,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "shuffled/paired_ei/start-0018",
+          "start": 18,
+          "geometry_anchor": 102,
+          "confirmed_regret_property_units": 0.6799999999999997,
+          "confirmed_regret_percent_archive_range": 6.799999999999997,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "shuffled/paired_ei/start-0019",
+          "start": 19,
+          "geometry_anchor": 101,
+          "confirmed_regret_property_units": 0.6799999999999997,
+          "confirmed_regret_percent_archive_range": 6.799999999999997,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "shuffled/paired_ei/start-0043",
+          "start": 43,
+          "geometry_anchor": 255,
+          "confirmed_regret_property_units": 0.6799999999999997,
+          "confirmed_regret_percent_archive_range": 6.799999999999997,
+          "property_count": 10,
+          "xrd_count": 10
+        },
+        {
+          "label": "shuffled/paired_ei/start-0007",
+          "start": 7,
+          "geometry_anchor": 28,
+          "confirmed_regret_property_units": 0.5800000000000001,
+          "confirmed_regret_percent_archive_range": 5.800000000000001,
+          "property_count": 10,
+          "xrd_count": 10
+        }
+      ]
+    }
+  },
+  "component_elapsed_seconds": {
+    "native": {
+      "composition_ei": {
+        "cases": 64,
+        "mean": 0.14778630156069994,
+        "median": 0.14508754061535,
+        "min": 0.14060344267636538,
+        "max": 0.20257719606161118,
+        "quartiles": {
+          "q25": 0.14338038302958012,
+          "q50": 0.14508754061535,
+          "q75": 0.14859935687854886
+        }
+      },
+      "paired_ei": {
+        "cases": 64,
+        "mean": 0.4516434172692243,
+        "median": 0.43874392565339804,
+        "min": 0.4285127306357026,
+        "max": 0.65794937312603,
+        "quartiles": {
+          "q25": 0.436452733585611,
+          "q50": 0.43874392565339804,
+          "q75": 0.4418375031091273
+        }
+      }
+    },
+    "shuffled": {
+      "composition_ei": {
+        "cases": 64,
+        "mean": 0.15071597676433157,
+        "median": 0.1450110599398613,
+        "min": 0.1395232044160366,
+        "max": 0.23109125718474388,
+        "quartiles": {
+          "q25": 0.14352893875911832,
+          "q50": 0.1450110599398613,
+          "q75": 0.1497037245426327
+        }
+      },
+      "paired_ei": {
+        "cases": 64,
+        "mean": 0.4484636262204731,
+        "median": 0.4405206833034754,
+        "min": 0.43002185970544815,
+        "max": 0.5427818177267909,
+        "quartiles": {
+          "q25": 0.43698166380636394,
+          "q50": 0.4405206833034754,
+          "q75": 0.4448038737755269
+        }
+      }
+    }
+  },
+  "geometry_diagnostics": {
+    "distinct_anchors": 64,
+    "distinct_unordered_initial_sets": 63,
+    "pairwise_initial_set_overlap_summary": {
+      "pairs": 2016,
+      "min": 0,
+      "max": 6,
+      "mean": 1.6884920634920635,
+      "median": 2.0
+    }
+  },
+  "anchors": [
+    6,
+    69,
+    213,
+    119,
+    198,
+    229,
+    223,
+    28,
+    149,
+    267,
+    247,
+    184,
+    185,
+    106,
+    132,
+    94,
+    117,
+    217,
+    102,
+    101,
+    136,
+    68,
+    11,
+    148,
+    142,
+    275,
+    158,
+    258,
+    14,
+    257,
+    57,
+    179,
+    75,
+    39,
+    47,
+    62,
+    272,
+    66,
+    176,
+    15,
+    166,
+    73,
+    177,
+    255,
+    114,
+    230,
+    231,
+    162,
+    96,
+    143,
+    129,
+    206,
+    226,
+    23,
+    140,
+    207,
+    83,
+    235,
+    157,
+    141,
+    82,
+    107,
+    98,
+    192
+  ],
+  "source_archive_sha256": "0bc9206cb677c22578099c18fc7f56fdbdc31dbbc04a020935750c89f58218a6",
+  "archive_metadata": {
+    "dataset_key": "fegapd_raw_squid",
+    "dataset_name": "Fe-Ga-Pd CAMEO benchmark",
+    "source_file": null,
+    "archive_source_metadata": {
+      "y_name": "CAMEO modified scanning SQUID objective",
+      "objective": "maximize",
+      "dataset_name": "Fe-Ga-Pd CAMEO benchmark",
+      "source": "KusneNIST/CAMEO_NComm v0.1",
+      "pairing": "exact row-matched composition, XRD, and magnetic property"
+    },
+    "composition_columns": [
+      "Fe",
+      "Ga",
+      "Pd"
+    ],
+    "target_name": "raw_scanning_SQUID_response",
+    "target_units": "archived_SQUID_response_units",
+    "objective": "maximize",
+    "target_semantics": "Unmodified archived raw scanning SQUID response; sensor saturation and all ceiling ties retained",
+    "property_unit_mapping": "Uncalibrated archive response units; no asserted voltage or magnetization conversion and no global target-range normalization",
+    "selected_property_array_key": "y_raw_scanning_SQUID",
+    "archive_default_y_name": "CAMEO modified scanning SQUID objective",
+    "ignored_modified_target_arrays": [
+      "y",
+      "y_modified_released",
+      "y_modified_exact",
+      "gaussian_boost"
+    ],
+    "raw_target_selection_semantics": "Select only y_raw_scanning_SQUID; modified default y and all boost/released/exact target arrays are excluded from policy inputs and scoring",
+    "identifier_kind": "stable_zero_based_archive_row_index",
+    "physical_sample_identifiers_supplied": false,
+    "pairing": "exact row-matched composition, XRD, and magnetic property",
+    "physical_pool": "FeGaPd_278_pool",
+    "independent_physical_libraries": 1,
+    "archive_status": "Previously studied P4 chemical pool; cases are dependent descriptive replay",
+    "shared_pool_limit": "Other objectives on the same material rows would not supply an independent physical library",
+    "label_noise": "Unknown; replicate-based measurement-noise calibration is not provided",
+    "latent_physical_truth": false,
+    "laboratory_cost_ratio": null,
+    "xrd_preprocessing": "Each observed spectrum divided by its own row sum",
+    "spectral_axis_units": "Not stated in this NPZ schema",
+    "upstream_raw_cleaning": "Prepared-archive checksum and row schema verified; original raw-instrument cleaning not independently reconstructed",
+    "source_path": "/home/jonmui28/research-factory-workers/campaigns/p5-spectral-replication-e53-v1-block-27faaadd7922/stage/project/data/FeGaPd_CAMEO_modified_278.npz",
+    "source_sha256": "0bc9206cb677c22578099c18fc7f56fdbdc31dbbc04a020935750c89f58218a6",
+    "source_bytes": 564078
+  },
+  "archive_ceiling": {
+    "value_property_units": 10.0,
+    "tied_candidates": 19,
+    "all_ties_and_initial_ceiling_cases_retained": true,
+    "hit_definition": "Exact equality to the maximum selected archived response, not a claim of latent physical truth"
+  },
+  "dataset_key": "fegapd_raw_squid",
+  "physical_pool": "FeGaPd_278_pool",
+  "target_name": "raw_scanning_SQUID_response",
+  "identifier_kind": "stable_zero_based_archive_row_index",
+  "selected_property_array_key": "y_raw_scanning_SQUID",
+  "selection_metadata_was_legacy": false,
+  "raw_target_selection_semantics": "Select only y_raw_scanning_SQUID; modified default y and all boost/released/exact target arrays are excluded from policy inputs and scoring",
+  "saved_artifact_checks": {
+    "commit_and_constituent_pins": true,
+    "referenced_constituent_files_checked": 641
+  },
+  "dependence": "One heavily reused measured archive; all anchors, arms and shuffled pairing conditions are dependent sensitivity cases, not independent physical libraries.",
+  "limits": "Saved-data-only descriptive planning support after completed factory analysis and fingerprint validation. No new experiment, data generation, encoder/GP fit, acquisition or policy calls. No bootstrap intervals, adoption thresholds, new physical measurements or laboratory-cost calibration. Largest-regret labels retain all cases and do not authorize outcome-based exclusions. Encoder energy and class mass are initial/fitted-model diagnostics, not physical mechanisms or calibrated Bayesian uncertainty.",
+  "original_source_linkage_summary": {
+    "basis": "Fingerprint-verified source audit in the registered prior-evidence snapshot; no new array comparison was executed",
+    "registered_prior_evidence": {
+      "file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\programs\\p5-spectral-replication-e53-v1-evidence.json",
+      "sha256": "9d39e9b0c1a64f1082ea027407c956ba21fe17bce007a4e6d8109ef92fdb385a"
+    },
+    "selected_npz_array_key": "y_raw_scanning_SQUID",
+    "original_file": "FeGaPd_Mag.txt",
+    "original_data_file_sha256": "b152c0bdc660b3e8ae8ef27bbf0f760d5f1853fdcc1019e7c0098ba22a325df3",
+    "original_table_shape": [
+      278,
+      2
+    ],
+    "source_column_zero_based": 0,
+    "source_column_human_number": 1,
+    "row_count": 278,
+    "row_order": "Original text row order; no sorting, filtering or row reassignment",
+    "canonical_vector_encoding": "float64 little-endian C-order vector",
+    "source_column_vector_sha256": "55917ac4d7bdd58d555fc9744b56135696e040b230b1748d69879f3e9aab94dd",
+    "selected_npz_vector_sha256": "55917ac4d7bdd58d555fc9744b56135696e040b230b1748d69879f3e9aab94dd",
+    "resolved_source_commit_sha": "f4f1ef44a4f9dcb8fd8adba2edbcd91fd10feab3",
+    "registered_exact_numeric_equality": true,
+    "source_snapshots": [
+      {
+        "file": "FeGaPd_Mag.txt",
+        "sha256": "b152c0bdc660b3e8ae8ef27bbf0f760d5f1853fdcc1019e7c0098ba22a325df3",
+        "git_blob_sha1": "9056f6abd1d0e344dcb7a8c31b6d4a672f67f4c0",
+        "immutable_url": "https://github.com/KusneNIST/CAMEO_NComm/blob/f4f1ef44a4f9dcb8fd8adba2edbcd91fd10feab3/data/FeGaPd_Mag.txt"
+      },
+      {
+        "file": "run_active_learning_experiment_190618a2.m",
+        "sha256": "62dfcf14cbabe6d146373f1e1d0be303023eb96dda6a55fdd42abe1f467a7e93",
+        "git_blob_sha1": "03f140b90420fb9c1632539506b6235bb7b4e7b3",
+        "immutable_url": "https://github.com/KusneNIST/CAMEO_NComm/blob/f4f1ef44a4f9dcb8fd8adba2edbcd91fd10feab3/shared/run_active_learning_experiment_190618a2.m"
+      },
+      {
+        "file": "FeGaPd_ALBO_200801a.m",
+        "sha256": "ec564cd8bfc65c73612287315dcf370a2874da3d012eba04356607af5117d8a0",
+        "git_blob_sha1": "fd48dc267f7894a5e8f019034b2b2152797938a9",
+        "immutable_url": "https://github.com/KusneNIST/CAMEO_NComm/blob/f4f1ef44a4f9dcb8fd8adba2edbcd91fd10feab3/running%20scripts/FeGaPd_ALBO_200801a.m"
+      }
+    ],
+    "units_limit": "Raw archive response units have no calibrated voltage or magnetization conversion; prepared-NPZ version wording is not an independently verified source-tag mapping"
+  },
+  "provenance_checks": {
+    "entry_and_single_run_complete": true,
+    "factory_analysis_valid": true,
+    "registered_program_and_worker_source_pins": true,
+    "frozen_source_files_checked": 20,
+    "proposal_response_and_result_pins": true,
+    "commit_and_constituent_pins": true,
+    "referenced_constituent_files_checked": 641,
+    "registered_prior_evidence_pin": true,
+    "factory_analysis_file": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\runs\\_programs\\p5-spectral-replication-e53-v1\\reviews\\0001-0000.json",
+    "factory_analysis_snapshot_sha256": "2e539274d65188d9c61d4ec73b775478b23b9c038fae2cee2aafba36b14b9488"
+  }
+}

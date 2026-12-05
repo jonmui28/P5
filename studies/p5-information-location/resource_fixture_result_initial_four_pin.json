@@ -1,0 +1,153 @@
+{
+  "scope": "Full toy-library20-count rehearsal; scientific seed namespaces never drawn locally",
+  "resource_ladder": [
+    {
+      "pool_size": 702,
+      "library_count": 64,
+      "starts": 2
+    },
+    {
+      "pool_size": 702,
+      "library_count": 64,
+      "starts": 1
+    },
+    {
+      "pool_size": 702,
+      "library_count": 32,
+      "starts": 1
+    }
+  ],
+  "measurements": [
+    {
+      "pool_size": 702,
+      "library_count": 64,
+      "starts": 2,
+      "completed_episodes": 512,
+      "elapsed_seconds": 17.884508200004348,
+      "peak_working_set_bytes_windows": 123629568,
+      "output_bytes": 70837887,
+      "output_files": 1997,
+      "result_zip_bytes": 58239697,
+      "stage_plus_result_bytes": 129077584,
+      "wrapper_dummy_stdout_bytes": 65536,
+      "wrapper_dummy_stderr_bytes": 65536,
+      "all_structural_checks_pass": true,
+      "unique_forecast_objects": 384,
+      "purpose": "fabricated_fixture",
+      "library_seed_base": 902612050200,
+      "master_seed": 9026120508,
+      "implementation_sha256_before": {
+        "generator.py": "7f5e480b4128b0690795f828070c0175abba1543d3fbd487e0324f18e12bbfba",
+        "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+        "controller.py": "4e6818166d51f4f5c25c79416ac150987301f9dfcd60a6ff636c1be50dca6eee",
+        "worker.py": "79c9d6e753ff4e7592bee0e0f2f5a91e8e4aadc83587e36e1154903dbfaf590e"
+      },
+      "implementation_sha256_after": {
+        "generator.py": "7f5e480b4128b0690795f828070c0175abba1543d3fbd487e0324f18e12bbfba",
+        "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+        "controller.py": "4e6818166d51f4f5c25c79416ac150987301f9dfcd60a6ff636c1be50dca6eee",
+        "worker.py": "79c9d6e753ff4e7592bee0e0f2f5a91e8e4aadc83587e36e1154903dbfaf590e"
+      },
+      "twice_runtime_at_most_1800_seconds": true,
+      "peak_below_1_5_gib": true,
+      "output_below_64_mib": false,
+      "stage_plus_result_below_128_mib": true
+    },
+    {
+      "pool_size": 702,
+      "library_count": 64,
+      "starts": 1,
+      "completed_episodes": 256,
+      "elapsed_seconds": 9.404111099996953,
+      "peak_working_set_bytes_windows": 129212416,
+      "output_bytes": 38163396,
+      "output_files": 1037,
+      "result_zip_bytes": 31757986,
+      "stage_plus_result_bytes": 69921382,
+      "wrapper_dummy_stdout_bytes": 65536,
+      "wrapper_dummy_stderr_bytes": 65536,
+      "all_structural_checks_pass": true,
+      "unique_forecast_objects": 192,
+      "purpose": "fabricated_fixture",
+      "library_seed_base": 902612050200,
+      "master_seed": 9026120508,
+      "implementation_sha256_before": {
+        "generator.py": "7f5e480b4128b0690795f828070c0175abba1543d3fbd487e0324f18e12bbfba",
+        "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+        "controller.py": "4e6818166d51f4f5c25c79416ac150987301f9dfcd60a6ff636c1be50dca6eee",
+        "worker.py": "79c9d6e753ff4e7592bee0e0f2f5a91e8e4aadc83587e36e1154903dbfaf590e"
+      },
+      "implementation_sha256_after": {
+        "generator.py": "7f5e480b4128b0690795f828070c0175abba1543d3fbd487e0324f18e12bbfba",
+        "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+        "controller.py": "4e6818166d51f4f5c25c79416ac150987301f9dfcd60a6ff636c1be50dca6eee",
+        "worker.py": "79c9d6e753ff4e7592bee0e0f2f5a91e8e4aadc83587e36e1154903dbfaf590e"
+      },
+      "twice_runtime_at_most_1800_seconds": true,
+      "peak_below_1_5_gib": true,
+      "output_below_64_mib": true,
+      "stage_plus_result_below_128_mib": true
+    }
+  ],
+  "chosen_shape": {
+    "pool_size": 702,
+    "library_count": 64,
+    "starts": 1
+  },
+  "settings": {
+    "geometry_denominator": 25,
+    "independent_identical_regions": 2,
+    "kernel": {
+      "kernel": "matern52",
+      "z_length": 0.12,
+      "u_length": 0.45,
+      "component_variance": 1.0,
+      "latent_diagonal_residual": 1e-10,
+      "observation_noise_variance": 0.0
+    },
+    "known_mean_A": 1.0,
+    "known_mean_B": 0.0,
+    "arms": [
+      "composition_ei",
+      "joint_near",
+      "joint_far",
+      "joint_null"
+    ],
+    "experiment_budget": 20,
+    "initial_experiments": 6,
+    "scientific_master_seed": 2026120508,
+    "scientific_library_seed_base": 202612050200,
+    "start_seed": 2026120509,
+    "bootstrap_seed": 2026120510,
+    "bootstrap_replicates": 20000,
+    "primary_interval_quantiles": [
+      0.0125,
+      0.9875
+    ],
+    "rng_bit_generator": "PCG64",
+    "bootstrap_resample_dtype": "int64",
+    "quantile_method": "linear",
+    "forecast_storage": "content_addressed_float64_exact_prequery_row_hashes"
+  },
+  "total_elapsed_seconds": 28.67503110000689,
+  "implementation_sha256": {
+    "generator.py": "7f5e480b4128b0690795f828070c0175abba1543d3fbd487e0324f18e12bbfba",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "controller.py": "4e6818166d51f4f5c25c79416ac150987301f9dfcd60a6ff636c1be50dca6eee",
+    "worker.py": "79c9d6e753ff4e7592bee0e0f2f5a91e8e4aadc83587e36e1154903dbfaf590e"
+  },
+  "implementation_sha256_before": {
+    "generator.py": "7f5e480b4128b0690795f828070c0175abba1543d3fbd487e0324f18e12bbfba",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "controller.py": "4e6818166d51f4f5c25c79416ac150987301f9dfcd60a6ff636c1be50dca6eee",
+    "worker.py": "79c9d6e753ff4e7592bee0e0f2f5a91e8e4aadc83587e36e1154903dbfaf590e"
+  },
+  "implementation_sha256_after": {
+    "generator.py": "7f5e480b4128b0690795f828070c0175abba1543d3fbd487e0324f18e12bbfba",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "controller.py": "4e6818166d51f4f5c25c79416ac150987301f9dfcd60a6ff636c1be50dca6eee",
+    "worker.py": "79c9d6e753ff4e7592bee0e0f2f5a91e8e4aadc83587e36e1154903dbfaf590e"
+  },
+  "platform": "Windows-10-10.0.26300-SP0",
+  "limits": "Actual scientific run remains1CPU2GiB45min2400sec; no outcome-driven fallback or retry"
+}

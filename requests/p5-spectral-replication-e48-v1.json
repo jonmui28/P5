@@ -1,0 +1,84 @@
+{
+  "number": 48,
+  "title": "Full177-candidate paired-EI benefit and null-harm robustness",
+  "question": "Does nonlinear paired EI retain native benefit and bounded null-spectrum harm across the full177-candidate pool at matched total cost?",
+  "why": "E47 passed all primary paired-EI benefit/null-assurance criteria on3328fresh49-candidate libraries and ruled out a0.01increment from the tested one-action KG controller. The design reviewer prioritizes candidate-pool robustness before further KG engineering. Test the same scientific policies on177candidates with768fresh paired libraries; output-only metadata/observed-scan storage changes preserve all assay evidence while avoiding prior transport/input-limit failures. A fabricated177-point resource fixture measured0.904seconds per state; reducing the unstaged cohort from1024to768 leaves substantial timeout headroom without changing primary gates.",
+  "worker": "replication_worker.py",
+  "protocol_file": "e48_protocol.md",
+  "library_count": 768,
+  "sources": [
+    "common.py",
+    "diagnostic.py",
+    "nonlinear.py",
+    "posterior_audit.py",
+    "conditional_network.py",
+    "parent_known_network.py",
+    "function_network_audit.py",
+    "replication_worker.py",
+    "test_replication_worker.py",
+    "kg_materials.py",
+    "transfer_models.py",
+    "cost_aware_kg.py",
+    "kg_precision.py",
+    "kg_mixture.py",
+    "kg_fitted.py",
+    "test_resource_177.py"
+  ],
+  "tests": [
+    "test_replication_worker.py",
+    "test_resource_177.py"
+  ],
+  "parameters": {
+    "pool_size": 177,
+    "conditions": [
+      "native",
+      "null"
+    ],
+    "initial_pairs": 6,
+    "starts": 1,
+    "xrd_price": 0.01,
+    "total_budget": 10.5,
+    "incremental_budget": 4.44,
+    "fantasies": 256,
+    "audit_fantasies": 1024,
+    "ei_order": 32,
+    "kg_library_count": 0,
+    "save_evaluator_truth": true,
+    "readiness_thresholds": {
+      "native_improvement": 0.01,
+      "null_harm_upper": 0.02,
+      "kg_meaningful_increment": 0.01,
+      "min_action_agreement_each_condition": 0.8
+    },
+    "evaluator_storage": "observed_only"
+  },
+  "extra_evidence": [
+    {
+      "path": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e47-planning-summary.json",
+      "id": "e47-completed-runtime-and-primary-evidence",
+      "keys": [
+        "observations",
+        "paired_ei_difference_planning",
+        "primary_contrasts",
+        "secondary_contrasts",
+        "paired_ei_readiness_gate_passes",
+        "kg_practical_futility_at_registered_margin",
+        "timing_by_kg_inclusion",
+        "limits"
+      ]
+    },
+    {
+      "path": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Workspace\\P5\\reports\\p5-spectral-replication-e47-verification-snapshot.json",
+      "keys": [
+        "verified_completed",
+        "all_checks_pass",
+        "distinct_scientific_library_seed_pairs",
+        "registered_library_count",
+        "no_seed_pair_reuse_from_experiments_36_through_45",
+        "records",
+        "limits"
+      ],
+      "id": "e47-independent-artifact-and-cohort-verification"
+    }
+  ]
+}

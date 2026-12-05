@@ -32,7 +32,7 @@ The [eight-slot structure program](programs/p5-structure-eight.md) uses one budg
 Record the issue number, UTC start/completion, immutable P4 data and source revisions, artifact hashes, plan ID, MLflow run ID if applicable, Git revisions, exact method/configuration, seeds/starts, observed results, uncertainty intervals, interpretation limits, deviations, and rationale for the next method change. Link to the approval-gated charter and preserve all arms including controls.
 
 
-## Current controlled studies and revised validation â€” 2026-12-05
+## Current controlled studies and revised validation — 2026-12-05
 
 Historical numbered programs through Experiment55 are preserved and are not reopened. Subsequent custom blocks include realistic synthetic generation, representation diagnostics, repeated full-budget KG, fixed synthesis-count comparisons, controlled structural-information conditions and information-location comparisons. Current summaries, exact source snapshots and verified standalone archives are indexed in reports/current-state-2026-12-05.md and artifacts/manifest.json.
 

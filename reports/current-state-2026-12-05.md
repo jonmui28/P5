@@ -1,4 +1,4 @@
-# P5 current state â€” 2026-12-05
+# P5 current state — 2026-12-05
 
 P5 investigates when structural characterization improves complete sequential
 property optimization. Current evaluation uses terminal confirmed best-observed

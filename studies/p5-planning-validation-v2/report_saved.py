@@ -95,8 +95,8 @@ def science_report(validation,validation_audit,validation_final):
         '| Policy | Mean terminal confirmed simple regret | Finite-pool optima found |',
         '|---|---:|---:|',*arm_table,'',
         'The two primary differences below favor structured rollout when negative. '
-        'The registered worthwhile threshold isÃ¢Ë†â€™0.05 native GP-property units. Both adjusted '
-        'upper endpoints must be strictly belowÃ¢Ë†â€™0.05 for the combined claim. Whole-library '
+        'The registered worthwhile threshold is−0.05 native GP-property units. Both adjusted '
+        'upper endpoints must be strictly below−0.05 for the combined claim. Whole-library '
         'paired bootstrap intervals use20000shared resamples and Bonferroni percentile '
         'limits0.0125/0.9875, with approximate simultaneous95%coverage.','',
         '| Primary difference | Mean | Approximate simultaneous interval | Worthwhile gain supported |',
@@ -136,12 +136,12 @@ def science_report(validation,validation_audit,validation_final):
         axes[0].plot(np.arange(1,21),np.mean(curves[arm],axis=0),label=label,color=color,lw=2)
     axes[0].set(xlabel='Synthesis/property experiment count',ylabel='Mean confirmed simple regret',xlim=(1,20),title='Complete optimization episodes')
     axes[0].legend(fontsize=8);axes[0].grid(alpha=.2)
-    axes[1].axvline(0,color='black',lw=1);axes[1].axvline(-.05,color='#aa3333',ls='--',label='Worthwhile threshold Ã¢Ë†â€™0.05')
+    axes[1].axvline(0,color='black',lw=1);axes[1].axvline(-.05,color='#aa3333',ls='--',label='Worthwhile threshold −0.05')
     names=[]
     for index,(key,row) in enumerate(primary['contrasts'].items()):
         lo,hi=row['approximate_simultaneous_interval'];mean=row['mean']
         axes[1].hlines(index,lo,hi,color='#2474b5',lw=2);axes[1].plot(mean,index,'o',color='#2474b5')
-        names.append('Near rollout Ã¢Ë†â€™ '+('composition rollout' if key.endswith('composition_rollout') else 'Near EI'))
+        names.append('Near rollout − '+('composition rollout' if key.endswith('composition_rollout') else 'Near EI'))
     axes[1].set(yticks=list(range(len(names))),yticklabels=names,xlabel='Terminal regret difference',title='Registered count20 comparisons')
     axes[1].legend(fontsize=8);axes[1].grid(alpha=.2);fig.savefig(HERE/'planning_results.png',dpi=170);plt.close(fig)
     public={'status':'science_complete','validation_job_id':validation_final['job_id'],'science_job_id':final['job_id'],

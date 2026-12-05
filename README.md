@@ -1,4 +1,4 @@
-# P5 â€” Structural information for Bayesian optimization
+# P5 — Structural information for Bayesian optimization
 
 P5 asks when structural characterization improves sequential property
 optimization, beyond composition-only models and matched controls.

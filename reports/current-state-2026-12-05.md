@@ -9,7 +9,7 @@ not current research objectives.
 
 ## Current workflow
 
-validation_state.json: prepared (job None). The researcher authorized revised streamed numerical validation
+validation_state.json: submitted (job 183012). The researcher authorized revised streamed numerical validation
 followed by the reviewed four-arm comparison if validation/resource gates pass.
 Each stage uses8CPUs and16GiB. Validation is bounded by135Slurm minutes and7200
 worker seconds; the scientific comparison by45Slurm minutes and2400seconds. This

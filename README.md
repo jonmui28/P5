@@ -10,7 +10,7 @@ are preserved. A reliable general optimization advantage on measured materials
 has not been established. Current work tests whether finite-horizon planning
 can exploit structural information more effectively than EI.
 
-**validation_state.json: prepared (job None).**
+**validation_state.json: submitted (job 183012).**
 
 - [Current conclusions and workflow](reports/current-state-2026-12-05.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)

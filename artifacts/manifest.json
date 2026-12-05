@@ -1514,16 +1514,213 @@
       "sha256": "0f89d662307b76a82ae30219cb17b20d2a9cb8071b7912f4da567254ba5b2b8c"
     },
     {
+      "path": "studies/p5-planning-validation-v2/build_validation_profile.py",
+      "bytes": 6710,
+      "sha256": "214cd4e96a54bf09f60746ecb51708d451da56e2db4fc7f5c02766133349c070"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/controller.py",
+      "bytes": 7000,
+      "sha256": "391047fa059b0aa8ce7ba63fdf71e51180d66cbee01deece5bf2630d3b9a7d2b"
+    },
+    {
       "path": "studies/p5-planning-validation-v2/DESIGN.md",
-      "bytes": 21577,
-      "sha256": "c937aedc563a4a125ce2f486ec3262622e9266e3a211ad3bc2ae3deabfc05fa2"
+      "bytes": 28046,
+      "sha256": "5c7f7720369fad5db1f2e67f59da25836075f563cfaccf235b8cdf2857c6c220"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/dispatch.py",
+      "bytes": 14948,
+      "sha256": "b5d4142dc62489f970c92dfcd98a9c816cf5682f63e9a70dce636eb599d6e98a"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/generator.py",
+      "bytes": 2066,
+      "sha256": "2d4892dd7ee1ac4c26929fa5310e9c04603a1ee5265227d0f2e102f92a9a48ee"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/joint_gp.py",
+      "bytes": 6263,
+      "sha256": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/layout_benchmark.py",
+      "bytes": 2463,
+      "sha256": "7608d395770dbcd27dca98990c3718c33ced05e38d3ccdc7c1a1b7e6a29c5894"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/layout_benchmark_first.py",
+      "bytes": 2088,
+      "sha256": "0cf1e2cc5c23b828c3ca46a04b0a38b9dac01157ddef5580933dea0bdd9de682"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/layout_benchmark_result.json",
+      "bytes": 7112,
+      "sha256": "da855ed3b9ce153e084a829194052cb6d883cd246325e346f1c18acdc0dcf0d9"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/layout_benchmark_result_first.json",
+      "bytes": 2333,
+      "sha256": "98f7c304fa8d516683881a4918f85331be72d682db04f450cdec70f01446a2bc"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/layout_equivalence.py",
+      "bytes": 2176,
+      "sha256": "4a710073fa7ad2d135df9b85c996e854c05eb1446a39c872d0cd54fe2904d2fd"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/layout_equivalence_result.json",
+      "bytes": 1968,
+      "sha256": "397ef9a4eda4017160798ff8cd580cb1716aa27771ea790128f3b2669db63e33"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/make_configs.py",
+      "bytes": 3158,
+      "sha256": "a70223efb99836138e16a9b946f9b34c0c2ba167d2e926f3d176b1c67b8a8841"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/package_results.py",
+      "bytes": 6729,
+      "sha256": "3ad79bc918d82aebb0866e4366f9d6bf282b744d8379542d092fe0a37865b12e"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/readiness.json",
+      "bytes": 992,
+      "sha256": "5e0a05fdfefdc0270c86d7583ed407d69d6da6ff49bdfe54cedad9d207c7c1ae"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/remote_dependency_check.json",
+      "bytes": 312,
+      "sha256": "78bdae751b11cf1455f8e27cfc8d67f7cc8540fbc6742fb6bc3ab0641c1f149b"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/remote_entry.py",
+      "bytes": 10258,
+      "sha256": "d754e07f03d8cb667c19e9bcdfc6050dc67e17afffca4cdce1863619c59f862c"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/report_saved.py",
+      "bytes": 13037,
+      "sha256": "98fa6146684d3683a371d98347576b45e4cd2a9a44a979ec70e16d63b4f02899"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/resource_benchmark.json",
+      "bytes": 5158,
+      "sha256": "076c71414a19145b4722f2926ddbd9b069d134e4287b85a506438887fabc6900"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/resource_benchmark_partial_stop.json",
+      "bytes": 5881,
+      "sha256": "cb1933fdc31bb39329aed8fb94aeaaeeb745f4ead88db6f09c42075ae17ce260"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/resource_benchmark_rb.json",
+      "bytes": 5864,
+      "sha256": "8e27907a8c942ba7bcca9d3854852533dda5e2f377bafead9c04e66ccf1b7a5b"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/resource_benchmark_rb_pre_audit_pair.json",
+      "bytes": 5866,
+      "sha256": "c8d23c400ef504e0577b73473887415047e7366cce3cc2ed1be8fa236bdaaeea"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/resource_fixture.py",
+      "bytes": 16779,
+      "sha256": "9fd8fb0ed61c60865b24b00e3d54a472d26a6af7b994c51da6d43afce72ce433"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/REVIEW.md",
+      "bytes": 11975,
+      "sha256": "cc915c3c4ae458a0491eaa88265d90d48dfcb58e39328d1cf9e54c99ea1b24cd"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/rollout.py",
+      "bytes": 17276,
+      "sha256": "0830d8db3ac430a7737795b3b1c10c4521ff0025cacad975f86cf430273a74ab"
     },
     {
       "path": "studies/p5-planning-validation-v2/SCIENTIFIC_SPEC.json",
-      "bytes": 13174,
-      "sha256": "7a60d01da6eb4d744b674edf50e0c7f7096c59790bc2f780d4d9dc6fbfe9885f"
+      "bytes": 20102,
+      "sha256": "8a180b32f3ebfb705e006e612c37afaff68dee2f0617c644d3c3ca8a9e923337"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/STORAGE_PROFILE.json",
+      "bytes": 647,
+      "sha256": "f860873423f4e909fe3a3dac01cf41fbe1933bf76cef62ad503663dcf6cac63f"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/storage_profile.py",
+      "bytes": 4371,
+      "sha256": "11c6748a73df9c020dbb3072308c7fbb537c0ceaa7b9b4d468862b353fd2fa6b"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/test_dispatch.py",
+      "bytes": 6417,
+      "sha256": "1605c4b359d3ce452134b42b8828bc228da39eaafdba6092e7cf5c00328f4a44"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/test_planning.py",
+      "bytes": 9654,
+      "sha256": "8e0be548a39242b8e3d7430f1db40cd434c27c48368138d89db0240f5cbe23a2"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/test_remote_entry.py",
+      "bytes": 5088,
+      "sha256": "91d466278d5b7f713842038a4f7326830a4c930b2fb75c2a8cf063c28108bc03"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/test_review_result.json",
+      "bytes": 12580,
+      "sha256": "d68dbf395152c38e6fbe21216307684fde3edae5b53e72e4f9e69181ff420e0b"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/test_storage_profile.py",
+      "bytes": 4270,
+      "sha256": "d3f617c89ff6e4a156854a3b6f9b945701776feeb93c173baad9d34408f8fc19"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/test_trajectory_verifier.py",
+      "bytes": 18730,
+      "sha256": "c22f0072ad648f1cc9c46f9521d043633ed72e02d700a5238d3474aebbefaa46"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/trajectory_verifier.py",
+      "bytes": 61764,
+      "sha256": "1a19f198be4cc69df5d2899f209657e8155e1a43348f756bc2b5dc758d0d2387"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/validation_config.json",
+      "bytes": 2442,
+      "sha256": "fceba370c39d31377dcc5ede63c846bfe51cff3dc4ac581edcff5ff476bf59ce"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/validation_resource_profile.json",
+      "bytes": 13115,
+      "sha256": "49255185aed8ce9a04f473d08be9181a46e4b80111f467657b827fc2fe0ecec5"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/validation_review_approval.json",
+      "bytes": 3004,
+      "sha256": "48bcf729e48a91d6acf4b5f22458168f2923abaada148271ecfc2fbf904f826e"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/validation_state.json",
+      "bytes": 547,
+      "sha256": "6bdfa1948d1480d289feaeb8bc689c4fb29e9b9923eab1c3f7115218830a23aa"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/validation_worker.py",
+      "bytes": 20689,
+      "sha256": "bea89180e6886835a82551c37543e5b6bb8df351c008f790d7e629449ffc6f51"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/worker.py",
+      "bytes": 18522,
+      "sha256": "bc19be2179a5abd22e7197e5778ea853f8a7da1cd36747dc086c49a89ebb5c43"
     }
   ],
   "archive_hash_algorithm": "sha256",
-  "status": "archive objects verified against GitHub; see github-backup-verification.json"
+  "verified_remote_archives": 7,
+  "remote_verification_file": "github-backup-verification.json",
+  "status": "7/7 archive objects covered by the recorded GitHub verification; all local CRC/SHA256 checks pass"
 }

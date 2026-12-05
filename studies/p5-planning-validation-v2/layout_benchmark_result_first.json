@@ -1,0 +1,73 @@
+{
+  "purpose": "Pure fabricated Gaussian-algebra operands; no field generation or fidelity selection",
+  "source_sha256_before": "0cf1e2cc5c23b828c3ca46a04b0a38b9dac01157ddef5580933dea0bdd9de682",
+  "source_sha256_after": "0cf1e2cc5c23b828c3ca46a04b0a38b9dac01157ddef5580933dea0bdd9de682",
+  "threadpool_info": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\jonmu\\miniconda3\\envs\\agentic-research-factory\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+      "version": "0.3.31.188.0",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "measurements": [
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 8,
+      "old_seconds": 0.007864540000082344,
+      "transposed_seconds": 0.0029081324999424398,
+      "speedup": 2.7043265739226134,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 16,
+      "old_seconds": 0.011671284999829367,
+      "transposed_seconds": 0.006494764999661129,
+      "speedup": 1.7970296077592227,
+      "maximum_absolute_difference": 7.105427357601002e-15
+    },
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 26,
+      "old_seconds": 0.005750174999775481,
+      "transposed_seconds": 0.009619647500221618,
+      "speedup": 0.5977531920627038,
+      "maximum_absolute_difference": 1.0658141036401503e-14
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 8,
+      "old_seconds": 0.030473217499820748,
+      "transposed_seconds": 0.014011759999993956,
+      "speedup": 2.1748315343564184,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 16,
+      "old_seconds": 0.04372861749980075,
+      "transposed_seconds": 0.024727057500058436,
+      "speedup": 1.7684521298054734,
+      "maximum_absolute_difference": 7.105427357601002e-15
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 26,
+      "old_seconds": 0.025035719999868887,
+      "transposed_seconds": 0.038957209999716726,
+      "speedup": 0.642646637170653,
+      "maximum_absolute_difference": 1.4210854715202004e-14
+    }
+  ]
+}

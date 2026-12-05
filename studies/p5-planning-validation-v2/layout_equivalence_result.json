@@ -1,0 +1,40 @@
+{
+  "source_before": {
+    "generator.py": "2d4892dd7ee1ac4c26929fa5310e9c04603a1ee5265227d0f2e102f92a9a48ee",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "0830d8db3ac430a7737795b3b1c10c4521ff0025cacad975f86cf430273a74ab",
+    "controller.py": "391047fa059b0aa8ce7ba63fdf71e51180d66cbee01deece5bf2630d3b9a7d2b",
+    "worker.py": "bc19be2179a5abd22e7197e5778ea853f8a7da1cd36747dc086c49a89ebb5c43",
+    "validation_worker.py": "2c5689e3fd86369f4c19b22fc785268563d2d1f487622ab57f5a73f39f0de0b6",
+    "resource_fixture.py": "78cc2e9f30e2de393e2e68fcf82c8cec1cf6d3f28f6e7a13de15c4022b78603e"
+  },
+  "source_after": {
+    "generator.py": "2d4892dd7ee1ac4c26929fa5310e9c04603a1ee5265227d0f2e102f92a9a48ee",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "0830d8db3ac430a7737795b3b1c10c4521ff0025cacad975f86cf430273a74ab",
+    "controller.py": "391047fa059b0aa8ce7ba63fdf71e51180d66cbee01deece5bf2630d3b9a7d2b",
+    "worker.py": "bc19be2179a5abd22e7197e5778ea853f8a7da1cd36747dc086c49a89ebb5c43",
+    "validation_worker.py": "2c5689e3fd86369f4c19b22fc785268563d2d1f487622ab57f5a73f39f0de0b6",
+    "resource_fixture.py": "78cc2e9f30e2de393e2e68fcf82c8cec1cf6d3f28f6e7a13de15c4022b78603e"
+  },
+  "old_rollout_sha256": "32fcb135c22bd31ad8035ccb4797dc4162bfdb70d728ab6ed6bc0bad0f8852f8",
+  "measurements": [
+    {
+      "paired": false,
+      "worlds": 64,
+      "first_candidates": 24,
+      "horizon": 14,
+      "all_full_domain_paths_identical": true,
+      "maximum_absolute_RB_utility_difference": 2.220446049250313e-15
+    },
+    {
+      "paired": true,
+      "worlds": 64,
+      "first_candidates": 24,
+      "horizon": 14,
+      "all_full_domain_paths_identical": true,
+      "maximum_absolute_RB_utility_difference": 0.0
+    }
+  ],
+  "scope": "Known-prior mean-valued fabricated receipts; no field generation"
+}

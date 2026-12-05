@@ -1,6 +1,6 @@
 {
   "schema_version": "p5_planning_validation_v2_scientific_spec_v1",
-  "status": "draft_no_submission_before_source_bound_review",
+  "status": "ready_for_formal_validation_review_not_execution_approved",
   "authorization": "AUTHORIZATION.md: new bounded revised numerical validation and conditional scientific comparison; GitHub synchronization owned by root",
   "maximum_locust_validation_jobs": 1,
   "maximum_locust_scientific_comparison_jobs": 1,
@@ -8,10 +8,36 @@
   "historical_failed_screen_preserved": true,
   "economic_investigation": false,
   "isolated_next_action_performance_gate": false,
-  "geometry": {"regional_ternary_denominator": 25, "regional_candidates": 351, "regions": ["A", "B"], "total_candidates": 702, "cross_region_covariance": "exactly zero independent blocks"},
-  "known_means": {"A": 1.0, "B": 0.0, "same_all_arms": true},
-  "kernel": {"family": "matern52", "z_length": 0.12, "u_length": 0.45, "component_variance": 1.0, "latent_diagonal_delta": 1e-10, "observation_noise_variance": 0.0},
-  "fields": {"target": "[1+z_A+u_A,z_B+u_B]", "near_structure": "[z_A,v_B]", "v_law": "independent copy of z", "independent_regional_component_streams": true, "Y_exactly_fixed_across_arms": true},
+  "geometry": {
+    "regional_ternary_denominator": 25,
+    "regional_candidates": 351,
+    "regions": [
+      "A",
+      "B"
+    ],
+    "total_candidates": 702,
+    "cross_region_covariance": "exactly zero independent blocks"
+  },
+  "known_means": {
+    "A": 1.0,
+    "B": 0.0,
+    "same_all_arms": true
+  },
+  "kernel": {
+    "family": "matern52",
+    "z_length": 0.12,
+    "u_length": 0.45,
+    "component_variance": 1.0,
+    "latent_diagonal_delta": 1e-10,
+    "observation_noise_variance": 0.0
+  },
+  "fields": {
+    "target": "[1+z_A+u_A,z_B+u_B]",
+    "near_structure": "[z_A,v_B]",
+    "v_law": "independent copy of z",
+    "independent_regional_component_streams": true,
+    "Y_exactly_fixed_across_arms": true
+  },
   "property_prior": "known mean and Ky=blockdiag(Kz+Ku,Kz+Ku), identical all arms",
   "near_joint_prior": "Ks=blockdiag(Kz,Kz), Kys=blockdiag(Kz,0)",
   "hyperparameter_fitting_or_empirical_scaling": false,
@@ -23,9 +49,41 @@
   "actual_structure_availability": "only after selected counted synthesis/property experiment",
   "unselected_actual_structure_or_target_available": false,
   "extra_closing_confirmation_or_standalone_structure_actions": false,
-  "arms": ["composition_ei", "joint_near_ei", "composition_rollout", "joint_near_rollout"],
+  "arms": [
+    "composition_ei",
+    "joint_near_ei",
+    "composition_rollout",
+    "joint_near_rollout"
+  ],
   "ei": "analytic Gaussian EI, known mean restored, actual observed incumbent, exact ties lowest global ID",
-  "rollout": {"base_policy": "same legitimate EI", "simulation_horizon": "complete remaining horizon through experiment20", "recompute_after_every_actual_receipt": true, "tail_candidates": "all currently eligible702 domain", "last_experiment": "exact analytic EI", "fantasies": "conditional model only; no actual hidden fields", "production_selection": "largest estimated mean terminal confirmed best-observed property", "production_ties": "lowest global ID", "independent_EI_confirmation_or_fallback": false, "shortlist": {"count": 24, "global_top_EI": 8, "highest_target_variance_per_region": 4, "highest_total_Y_receipt_IVR_per_region": 4, "IVR": "sum target covariance reduction from Y or jointY,S legitimate receipt; all702 target rows, acquiredY zero", "duplicates": "deduplicate then fill globalEI to24", "score_ties": "lowest global ID"}, "fidelity_candidates": [64, 256, 1024], "fidelity_selection": "HIGHEST resource-feasible F at32libraries that passes BOTH development states; then64libraries if sameF resource-feasible else32", "heldout_retuning": false, "exact_policy_improvement_or_information_bound": false},
+  "rollout": {
+    "base_policy": "same legitimate EI",
+    "simulation_horizon": "complete remaining horizon through experiment20",
+    "recompute_after_every_actual_receipt": true,
+    "tail_candidates": "all currently eligible702 domain",
+    "last_experiment": "exact analytic EI",
+    "fantasies": "conditional model only; no actual hidden fields",
+    "production_selection": "largest estimated mean terminal confirmed best-observed property",
+    "production_ties": "lowest global ID",
+    "independent_EI_confirmation_or_fallback": false,
+    "shortlist": {
+      "count": 24,
+      "global_top_EI": 8,
+      "highest_target_variance_per_region": 4,
+      "highest_total_Y_receipt_IVR_per_region": 4,
+      "IVR": "sum target covariance reduction from Y or jointY,S legitimate receipt; all702 target rows, acquiredY zero",
+      "duplicates": "deduplicate then fill globalEI to24",
+      "score_ties": "lowest global ID"
+    },
+    "fidelity_candidates": [
+      64,
+      256,
+      1024
+    ],
+    "fidelity_selection": "HIGHEST F feasible in LOCAL_AND_TARGET intersection at32libraries and passing BOTHDEV; then64only if BOTH projections pass atsameF else32",
+    "heldout_retuning": false,
+    "exact_policy_improvement_or_information_bound": false
+  },
   "scientific_master_seed": 2026120520,
   "scientific_library_seed_first": 202612051000,
   "scientific_library_seed_last_maximum": 202612051063,
@@ -35,38 +93,390 @@
   "validation_fixture_library_seed_last_maximum": 902612051063,
   "field_rng": "Generator(PCG64(first8littleendianSHA256 UTF8 location|master|library|region/component)), preserve literal location| prefix",
   "planner_master_seed": 2026120521,
-  "planner_exact_stream_block_scheme": {"phase_seed_input": "planning-v2|2026120521|library_seed|model_name|observed_count|phase", "block_seed_input": "planning-v2-block|phaseSeed|block_id", "hash": "first8 SHA256 UTF8 bytes as littleendianuint64", "rng": "PCG64(blockSeed)", "models": ["composition", "near"], "exact_phase_keys": ["production", "broad", "fine", "validation"], "F_in_phase_seed": false, "DEVproduction": "oneF1024stream, nestedprefixestimates"},
-  "streaming": {"independent_pairs_per_block": 32, "worlds_per_block": 64, "worker_processes": 8, "BLAS_OpenMP_threads_per_worker": 1, "merge_order": "ascending blockID", "whole_F262144_world_bank": false, "validation_uncertainty_unit": "independent antithetic-pair averaged candidate-return difference", "pair_order": "32 independent Dnormal vectors then negatives, pairjwithj+32", "production_block_prefixes": {"64": 1, "256": 4, "1024": 16}},
-  "fantasy_terminal_estimator": {"kind": "prospectively approved final-fantasy RaoBlackwell integration", "sampled_receipts": "through totalcount19", "final_choice": "all eligible702 analyticEI argmax", "return": "incumbent19+maxEI_final", "objective": "expected confirmedbest after20 by iteratedexpectation, NOT horizonshortening", "actual_scientific_final_assay": "still performed and counted20", "paired_difference_variance_reduction_guaranteed": false},
-  "development": {"fixture_library_seed": 902612051000, "contexts": [{"model": "composition", "observed_count": 6, "history": "own analyticEI"}, {"model": "near", "observed_count": 6, "history": "own analyticEI"}], "states": 2, "fidelities_evaluated": [64, 256, 1024], "comparison_family_size": 6, "pass_for_a_fidelity": "both adjusted loss upper bounds<=0.01", "validation_common_worlds_across_nominees": true, "fidelity_choice": "highest resource-feasible passingF", "all_failures_preserved": true},
-  "heldout": {"EI_fixture_library_seed": 902612051001, "EI_observed_counts": [6, 12, 18], "EI_models": ["composition", "near"], "EI_states": 6, "rollout_fixture_library_seed": 902612051002, "rollout_observed_count": 12, "rollout_models": ["composition", "near"], "rollout_states": 2, "total_states": 8, "rollout_fidelity": "development-frozen selectedF", "alternate_fidelities_evaluated_or_inspected": false, "pass": "ALL8 adjusted loss upper bounds<=0.01", "failure": "stop; no scientific job, replacement states or retuning"},
-  "numerical_reference": {"broad_fantasies": 512, "broad_first_actions": "ALL eligible702 domain", "broad_retained": 16, "fine_fantasies": 4096, "fine_candidates_DEV": "broad top16 UNION all3 fixed production nominees", "fine_candidates_HELDOUT": "broad top16 UNION ONLY frozen selected-fidelity nominee", "fine_nominee": "argmax estimated mean terminal-best; ties lowestID", "broad_fine_validation_streams_independent": true, "finite_broad_screen_can_miss_better_action": true, "optimality_oracle_claim": false},
-  "numerical_validation": {"fantasy_looks": [16384, 65536, 262144], "independent_antithetic_pair_looks": [8192, 32768, 131072], "block_prefix_looks": [256, 1024, 4096], "maximum_fantasies": 262144, "maximum_independent_pairs": 131072, "sample_cap_fixed": true, "candidate_comparison": "FIXED fine-reference nominee minus FIXED production nominee RaoBlackwellterminalutility", "loss_tolerance_native": 0.01, "upper_bound": "mean(pairdiff)+t.ppf(1-0.05/(M*3),df=n_pairs-1)*sd(pairdiff,ddof1)/sqrt(n_pairs)", "M_DEV": 6, "M_HELDOUT": 8, "look_family_factor": 3, "early_pass": "upper<=.01 at registered complete blockprefix only", "optional_unadjusted_checks_or_sample_enlargement": false, "coverage": "approximate Student-t Bonferroni simultaneous overstatesAND3looks, not exact finite-sample guarantee", "identical_actions": "exact zero difference and uncertainty", "uniform_episode_error_bound": false, "optimizer_performance_endpoint": false},
-  "state_order": {"DEV": ["composition/EI/6", "near/EI/6"], "HELDOUT": ["composition/EI/6", "near/EI/6", "composition/EI/12", "near/EI/12", "composition/EI/18", "near/EI/18", "composition/rollout/12", "near/rollout/12"]},
-  "sequential_execution": {"newblocks_only": true, "replace_or_recompute_prior_prefix": false, "early_futility_rule": false, "early_stop_reason": "PASSonly at registered upper<=.01", "DEV_final_nonpass": "reject thatF; stage stops only if no resource-feasibleF passesBOTHstates", "HELDOUT_final_nonpass": "STOP stage, no retuning", "perlook_N_pairIDs_statistics_and_decisions_saved": true},
-  "resource_profile": {"fixture_library_seed": 902612051003, "timing_only_no_efficacy_scoring": true, "eight_worker_actual_walltimes": true, "complete20count_episodes": true, "identical_timing_copies_per_arm_F": 8, "execution": "eight full identical timing episodes concurrently; effective perarm time=batchwall/8", "EI_profile_reuse_across_F": true, "all_fidelities_and_four_arms": true, "scientific_projection_seconds": "120+1.25*L*sum(measured four-arm effective complete-episode walltimes atF)", "projection_limit_seconds": 2000, "choose_F": "highest atL32 passingDEV", "choose_L": "64 if selectedF projection passes, otherwise32", "full_selected_cohort_local_fake_rehearsal_after_validation": true, "full_rehearsal_namespace": "registered validation fake range may be reused AFTER heldoutseal; timing only, not furtherfidelitytuning", "full_rehearsal_efficacy_inspection": false, "full_rehearsal_only_fallback": "64to32 atFROZENF, never lowerF", "extra_Locust_validation_rehearsal_job": false},
-  "scientific_cohort_candidates": [{"libraries": 64, "starts": 1, "arms": 4, "complete_episodes": 256}, {"libraries": 32, "starts": 1, "arms": 4, "complete_episodes": 128}],
+  "planner_exact_stream_block_scheme": {
+    "phase_seed_input": "planning-v2|2026120521|library_seed|model_name|observed_count|phase",
+    "block_seed_input": "planning-v2-block|phaseSeed|block_id",
+    "hash": "first8 SHA256 UTF8 bytes as littleendianuint64",
+    "rng": "PCG64(blockSeed)",
+    "models": [
+      "composition",
+      "near"
+    ],
+    "exact_phase_keys": [
+      "production",
+      "broad",
+      "fine",
+      "validation"
+    ],
+    "F_in_phase_seed": false,
+    "DEVproduction": "oneF1024stream, nestedprefixestimates"
+  },
+  "streaming": {
+    "independent_pairs_per_block": 32,
+    "worlds_per_block": 64,
+    "worker_processes": 8,
+    "BLAS_OpenMP_threads_per_worker": 1,
+    "merge_order": "ascending blockID",
+    "whole_F262144_world_bank": false,
+    "validation_uncertainty_unit": "independent antithetic-pair averaged candidate-return difference",
+    "pair_order": "32 independent Dnormal vectors then negatives, pairjwithj+32",
+    "production_block_prefixes": {
+      "64": 1,
+      "256": 4,
+      "1024": 16
+    }
+  },
+  "fantasy_terminal_estimator": {
+    "kind": "prospectively approved final-fantasy RaoBlackwell integration",
+    "sampled_receipts": "through totalcount19",
+    "final_choice": "all eligible702 analyticEI argmax",
+    "return": "incumbent19+maxEI_final",
+    "objective": "expected confirmedbest after20 by iteratedexpectation, NOT horizonshortening",
+    "actual_scientific_final_assay": "still performed and counted20",
+    "paired_difference_variance_reduction_guaranteed": false
+  },
+  "development": {
+    "fixture_library_seed": 902612051000,
+    "contexts": [
+      {
+        "model": "composition",
+        "observed_count": 6,
+        "history": "own analyticEI"
+      },
+      {
+        "model": "near",
+        "observed_count": 6,
+        "history": "own analyticEI"
+      }
+    ],
+    "states": 2,
+    "fidelities_evaluated": [
+      64,
+      256,
+      1024
+    ],
+    "comparison_family_size": 6,
+    "pass_for_a_fidelity": "both adjusted loss upper bounds<=0.01",
+    "validation_common_worlds_across_nominees": true,
+    "fidelity_choice": "highest resource-feasible passingF",
+    "all_failures_preserved": true
+  },
+  "heldout": {
+    "EI_fixture_library_seed": 902612051001,
+    "EI_observed_counts": [
+      6,
+      12,
+      18
+    ],
+    "EI_models": [
+      "composition",
+      "near"
+    ],
+    "EI_states": 6,
+    "rollout_fixture_library_seed": 902612051002,
+    "rollout_observed_count": 12,
+    "rollout_models": [
+      "composition",
+      "near"
+    ],
+    "rollout_states": 2,
+    "total_states": 8,
+    "rollout_fidelity": "development-frozen selectedF",
+    "alternate_fidelities_evaluated_or_inspected": false,
+    "pass": "ALL8 adjusted loss upper bounds<=0.01",
+    "failure": "stop; no scientific job, replacement states or retuning"
+  },
+  "numerical_reference": {
+    "broad_fantasies": 512,
+    "broad_first_actions": "ALL eligible702 domain",
+    "broad_retained": 16,
+    "fine_fantasies": 4096,
+    "fine_candidates_DEV": "broad top16 UNION all3 fixed production nominees",
+    "fine_candidates_HELDOUT": "broad top16 UNION ONLY frozen selected-fidelity nominee",
+    "fine_nominee": "argmax estimated mean terminal-best; ties lowestID",
+    "broad_fine_validation_streams_independent": true,
+    "finite_broad_screen_can_miss_better_action": true,
+    "optimality_oracle_claim": false
+  },
+  "numerical_validation": {
+    "fantasy_looks": [
+      16384,
+      65536,
+      262144
+    ],
+    "independent_antithetic_pair_looks": [
+      8192,
+      32768,
+      131072
+    ],
+    "block_prefix_looks": [
+      256,
+      1024,
+      4096
+    ],
+    "maximum_fantasies": 262144,
+    "maximum_independent_pairs": 131072,
+    "sample_cap_fixed": true,
+    "candidate_comparison": "FIXED fine-reference nominee minus FIXED production nominee RaoBlackwellterminalutility",
+    "loss_tolerance_native": 0.01,
+    "upper_bound": "mean(pairdiff)+t.ppf(1-0.05/(M*3),df=n_pairs-1)*sd(pairdiff,ddof1)/sqrt(n_pairs)",
+    "M_DEV": 6,
+    "M_HELDOUT": 8,
+    "look_family_factor": 3,
+    "early_pass": "upper<=.01 at registered complete blockprefix only",
+    "optional_unadjusted_checks_or_sample_enlargement": false,
+    "coverage": "approximate Student-t Bonferroni simultaneous overstatesAND3looks, not exact finite-sample guarantee",
+    "identical_actions": "exact zero difference and uncertainty",
+    "uniform_episode_error_bound": false,
+    "optimizer_performance_endpoint": false
+  },
+  "state_order": {
+    "DEV": [
+      "composition/EI/6",
+      "near/EI/6"
+    ],
+    "HELDOUT": [
+      "composition/EI/6",
+      "near/EI/6",
+      "composition/EI/12",
+      "near/EI/12",
+      "composition/EI/18",
+      "near/EI/18",
+      "composition/rollout/12",
+      "near/rollout/12"
+    ]
+  },
+  "sequential_execution": {
+    "newblocks_only": true,
+    "replace_or_recompute_prior_prefix": false,
+    "early_futility_rule": false,
+    "early_stop_reason": "PASSonly at registered upper<=.01",
+    "DEV_final_nonpass": "reject thatF; stage stops only if no resource-feasibleF passesBOTHstates",
+    "HELDOUT_final_nonpass": "STOP stage, no retuning",
+    "perlook_N_pairIDs_statistics_and_decisions_saved": true
+  },
+  "resource_profile": {
+    "fixture_library_seed": 902612051003,
+    "timing_only_no_efficacy_scoring": true,
+    "eight_worker_actual_walltimes": true,
+    "complete20count_episodes": true,
+    "identical_timing_copies_per_arm_F": 8,
+    "execution": "eight full identical timing episodes concurrently; effective perarm time=batchwall/8",
+    "EI_profile_reuse_across_F": true,
+    "scientific_projection_seconds": "120+1.25*L*sum(measured four-arm effective complete-episode walltimes atF)",
+    "projection_limit_seconds": 2000,
+    "required_tables": [
+      "LOCAL",
+      "LOCUST_TARGET"
+    ],
+    "feasible_plan": "BOTH localANDtarget(F,L) projections<=2000",
+    "local_profile_embedding": "validation_resource_profile.json.local_production_profile",
+    "local_profile_hash_and_all7_runtime_sources_bound_before_DEV": true,
+    "target_profile_sealed_before_DEV": true,
+    "hardware_normalization": false,
+    "choose_F": "highest LOCAL_AND_TARGET feasibleF atL32 passingBOTHDEV",
+    "choose_L": "64only if selectedF passesBOTH64projections, otherwise32",
+    "full_selected_cohort_local_fake_rehearsal_after_validation": true,
+    "full_local_wall_limit_seconds": 2000,
+    "full_rehearsal_namespace": "registered validation fake range may be reused AFTER heldoutseal; timing only, not furtherfidelitytuning",
+    "full_rehearsal_efficacy_inspection": false,
+    "full_rehearsal_only_fallback": "64to32 atFROZENF, never lowerF",
+    "extra_Locust_validation_rehearsal_job": false,
+    "profile_scope": "all fidelity/arm combinations except explicit completed-arm lower-bound rejections with unrun arms"
+  },
+  "completed_arm_resource_rejection": {
+    "approved_before_DEV": true,
+    "lower_bound_seconds": "120+1.25*32*sum(COMPLETED arm batch walltimes/8)",
+    "reject_if_strictly_above": 2000,
+    "justification": "unrun arm contributions nonnegative; lower bound already fails minimum32 cohort",
+    "partial_row_status": "partial_rejected_by_completed_arm_lower_bound",
+    "unrun_arms_explicit": true,
+    "claim_full_four_arm_measurement": false,
+    "target_profiles_only_locally_eligible_F": true,
+    "target_status_for_locally_rejected_F": "unrun_not_required, not claimed target pass/failure",
+    "source_before_after_bindings_preserved": true,
+    "fresh_source_bound_wrapper_profile_required": true,
+    "motivating_completed_observation": {
+      "F": 1024,
+      "arm": "composition_rollout",
+      "copies": 8,
+      "batch_wall_seconds": 465.066,
+      "minimum_cohort_lower_bound_seconds": 2445.33,
+      "full_measurement": false
+    },
+    "numerical_fidelity_candidates_or_comparison_family_changed": false
+  },
+  "scientific_cohort_candidates": [
+    {
+      "libraries": 64,
+      "starts": 1,
+      "arms": 4,
+      "complete_episodes": 256
+    },
+    {
+      "libraries": 32,
+      "starts": 1,
+      "arms": 4,
+      "complete_episodes": 128
+    }
+  ],
   "minimum_scientific_libraries": 32,
   "resolved_fidelity_and_cohort": null,
+  "accepted_local_profile": {
+    "file": "local_production_profile_final/production_profile.json",
+    "file_sha256": "e4a5119f7d409457cc6421805a000eba9a197b7d1cde5cc4d9192c98af093a52",
+    "canonical_embedded_json_sha256": "35f5b44eb7789e4a4bdca6a8d4b72afae5a8cda68d5ea034d506a7abc561e396",
+    "canonical_hash_serialization": "Python json.dumps(profile,sort_keys=True,allow_nan=False).encode()",
+    "elapsed_seconds": 863.6486569999979,
+    "aggregate_peak_rss_bytes": 2013437952,
+    "output_bytes": 31025000,
+    "completed_eight_copy_batches": 7,
+    "complete_timing_episodes": 56,
+    "all7_before_after_current_sources_match": true,
+    "profile_workflow_complete": true,
+    "F1024_all_arms_measured": false,
+    "projections_seconds": {
+      "64": {
+        "32": 338.7993594999716,
+        "64": 557.5987189999432,
+        "full_four_arm_measurement": true
+      },
+      "256": {
+        "32": 1946.7429089999496,
+        "64": 3773.485817999899,
+        "full_four_arm_measurement": true
+      },
+      "1024": {
+        "32_lower_bound": 2420.965628000049,
+        "64_lower_bound": 4721.931256000098,
+        "full_four_arm_measurement": false,
+        "unrun_arms": [
+          "joint_near_rollout"
+        ],
+        "resource_rejected": true
+      }
+    },
+    "local_eligible_fidelities_at32": [
+      64,
+      256
+    ],
+    "local_eligible_fidelities_at64": [
+      64
+    ],
+    "target_results_known": false,
+    "numerical_accuracy_results_known": false
+  },
   "primary_endpoint": "terminal confirmed best-observed finite-pool simple regret after20 synthesis/property experiments",
-  "primary_contrasts": ["joint_near_rollout-minus-composition_rollout", "joint_near_rollout-minus-joint_near_ei"],
+  "primary_contrasts": [
+    "joint_near_rollout-minus-composition_rollout",
+    "joint_near_rollout-minus-joint_near_ei"
+  ],
   "practical_delta_native": 0.05,
   "practical_delta_meaning": "prospectively retained abstract engineering threshold, approximately3.54percent nominal target SDsqrt2, not physical calibration",
   "worthwhile_claim": "BOTH adjusted scientific interval upper bounds strictly below-0.05",
   "scientific_inconclusive": "interval spanning-0.05 unresolved; crossingzero not equivalence; no enlargement",
   "scientific_exclusion": "lower endpoint above-0.05 excludes registered worthwhile effect at approximate interval precision; actual direction reported",
-  "bootstrap": {"seed": 2026120522, "replicates": 20000, "rng": "Generator(PCG64(seed))", "independent_unit": "whole fieldlibrary, equalweight, one globally fixed start", "library_order": "ascending scientificseed", "indices": "integers(0,L,size=(20000,L),dtype=int64), shared across contrasts", "quantile_method": "linear", "quantiles": [0.0125, 0.9875], "family_size": 2, "nominal_simultaneous_coverage": 0.95, "coverage_claim": "approximate paired-library percentile bootstrap"},
-  "secondary": ["complete count-indexed confirmed regret and best-so-far curves", "all fourarm means", "policy-by-information interaction", "composition_rollout-minus-composition_ei", "joint_near_rollout-minus-composition_ei", "all adverse, ceiling, initialoptimum and Boptimum cases"],
+  "bootstrap": {
+    "seed": 2026120522,
+    "replicates": 20000,
+    "rng": "Generator(PCG64(seed))",
+    "independent_unit": "whole fieldlibrary, equalweight, one globally fixed start",
+    "library_order": "ascending scientificseed",
+    "indices": "integers(0,L,size=(20000,L),dtype=int64), shared across contrasts",
+    "quantile_method": "linear",
+    "quantiles": [
+      0.0125,
+      0.9875
+    ],
+    "family_size": 2,
+    "nominal_simultaneous_coverage": 0.95,
+    "coverage_claim": "approximate paired-library percentile bootstrap"
+  },
+  "secondary": [
+    "complete count-indexed confirmed regret and best-so-far curves",
+    "all fourarm means",
+    "policy-by-information interaction",
+    "joint_near_ei-minus-composition_ei: descriptive informationeffect underEI, not thirdprimary",
+    "composition_rollout-minus-composition_ei",
+    "joint_near_rollout-minus-composition_ei",
+    "all adverse, ceiling, initialoptimum and Boptimum cases"
+  ],
   "interpretation": "two primary passes imply worthwhile combinedpolicy+information benefit, not unique EI-specific interaction or guaranteed bestbaseline superiority; no physical transfer or universal dataset condition",
-  "stage_execution_limits": {"validation": {"cpus": 8, "memory_mib": 16384, "slurm_minutes": 135, "worker_timeout_seconds": 7200, "reviewed_worstcase_estimate_seconds_at_most": 6600}, "scientific_comparison": {"cpus": 8, "memory_mib": 16384, "slurm_minutes": 45, "worker_timeout_seconds": 2400, "projection_and_full_fake_seconds_at_most": 2000}},
+  "stage_execution_limits": {
+    "validation": {
+      "cpus": 8,
+      "memory_mib": 16384,
+      "slurm_minutes": 135,
+      "worker_timeout_seconds": 7200,
+      "reviewed_worstcase_estimate_seconds_at_most": 6600
+    },
+    "scientific_comparison": {
+      "cpus": 8,
+      "memory_mib": 16384,
+      "slurm_minutes": 45,
+      "worker_timeout_seconds": 2400,
+      "projection_and_full_fake_seconds_at_most": 2000
+    }
+  },
   "prospective_resource_revision": "FINAL validation-only allocation8CPU16GiB135min7200sec, revised from2400through4800 BEFORE DEVfields or formalapproval using resource evidence only; no tolerance/fidelity/endpointchange or extrajob",
-  "resource_safety_bounds": {"aggregate_parent_plus_workers_peak_gib_below": 12, "parent_RSS_alone_sufficient": false, "raw_output_mib_at_most": 256, "returned_zip_mib_at_most": 128, "private_compute_scratch_free_gib_before_fields_at_least": 4, "fresh_home_quota_and_reviewed_profile_required": true, "historical_cleanup_authorized": false},
-  "evidence": {"source_config_state_seed_seals_before_stage": true, "prequery_decision_commits": true, "complete_actual_histories": true, "pairdifference_evidence_and_branch_hash_samples": true, "hidden_unselected_field_invariance": true, "whole_truth_scoring": "afterALL scientific historiessealed", "all_worlds_or_full_hypothetical_posteriors_saved": false, "exact_storage_profile": "PENDING root review"},
-  "stage_resource_budget": "PENDING measured8workerprofiling before numericalresults; validation fullprofiles+allstatefinalprefixworstcase<=6600 within7200, scienceprojection/fullfake<=2000 within2400; no assumptionofearlypass tofit",
+  "resource_safety_bounds": {
+    "aggregate_parent_plus_workers_peak_gib_below": 12,
+    "parent_RSS_alone_sufficient": false,
+    "raw_output_mib_at_most": 256,
+    "returned_zip_mib_at_most": 128,
+    "private_compute_scratch_free_gib_before_fields_at_least": 4,
+    "fresh_home_quota_and_reviewed_profile_required": true,
+    "historical_cleanup_authorized": false
+  },
+  "evidence": {
+    "source_config_state_seed_seals_before_stage": true,
+    "prequery_decision_commits": true,
+    "complete_actual_histories": true,
+    "pairdifference_evidence_and_branch_hash_samples": true,
+    "hidden_unselected_field_invariance": true,
+    "whole_truth_scoring": "afterALL scientific historiessealed",
+    "all_worlds_or_full_hypothetical_posteriors_saved": false,
+    "exact_storage_profile": {
+      "file": "STORAGE_PROFILE.json",
+      "sha256": "f860873423f4e909fe3a3dac01cf41fbe1933bf76cef62ad503663dcf6cac63f",
+      "minimum_home_free_mib": 256,
+      "fresh_guard_required": true
+    }
+  },
+  "stage_resource_budget": "SEALED phase1 estimated5564.0999103<=6600 within7200, including900reserve and ALLstate maximumvalidationprefixes; no earlyPASSdiscount; science stillLOCAL_AND_TARGETprojections plus sameF fullLOCALrehearsal<=2000 within2400",
   "numerical_stage_result": null,
   "local_full_rehearsal_result": null,
-  "source_config_pins": null,
+  "source_config_pins": {
+    "runtime_sha256": {
+      "generator.py": "2d4892dd7ee1ac4c26929fa5310e9c04603a1ee5265227d0f2e102f92a9a48ee",
+      "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+      "rollout.py": "0830d8db3ac430a7737795b3b1c10c4521ff0025cacad975f86cf430273a74ab",
+      "controller.py": "391047fa059b0aa8ce7ba63fdf71e51180d66cbee01deece5bf2630d3b9a7d2b",
+      "worker.py": "bc19be2179a5abd22e7197e5778ea853f8a7da1cd36747dc086c49a89ebb5c43",
+      "validation_worker.py": "bea89180e6886835a82551c37543e5b6bb8df351c008f790d7e629449ffc6f51",
+      "resource_fixture.py": "9fd8fb0ed61c60865b24b00e3d54a472d26a6af7b994c51da6d43afce72ce433"
+    },
+    "combined_validation_resource_profile": {
+      "file": "validation_resource_profile.json",
+      "sha256": "49255185aed8ce9a04f473d08be9181a46e4b80111f467657b827fc2fe0ecec5"
+    },
+    "validation_config": {
+      "file": "validation_config.json",
+      "sha256": "fceba370c39d31377dcc5ede63c846bfe51cff3dc4ac581edcff5ff476bf59ce"
+    },
+    "scientific_config": "notyetpermitted; requires validatedcertificate+sameFfullrehearsal+separateapproval"
+  },
   "formal_approval": null,
   "automatic_retry_enlargement_or_fidelity_relaxation": false,
-  "inference_limit": "known-prior Gaussian scalarstructure, fixed geometry/start/observationtiming/20horizon; negative approximateplanning is not information-theoretic ceiling"
+  "inference_limit": "known-prior Gaussian scalarstructure, fixed geometry/start/observationtiming/20horizon; negative approximateplanning is not information-theoretic ceiling",
+  "phase1_budget_evidence": {
+    "conservative_runtime_seconds": 5564.099910280269,
+    "constant_reserve_seconds": 900,
+    "no_early_pass_discount": true,
+    "aggregate_memory_bound_bytes": 6442450944,
+    "raw_output_bound_bytes": 230254440,
+    "zip_bound_bytes": 117440512,
+    "full_future_validation_already_run": false
+  },
+  "formal_phase1_review_readiness": "final scientific protocol, source7 pins, accepted local profile, combined budget and configuration ready; execution still requires independent approval"
 }

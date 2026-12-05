@@ -1,0 +1,16 @@
+{
+  "phase": "validation",
+  "status": "prepared",
+  "submitted_jobs": 0,
+  "job_id": null,
+  "prepared_at_utc": "2026-12-05T18:27:36.918606+00:00",
+  "freeze_sha256": "c313703e880e90db1a308423433b079b1a6687aad4cc40a49cbb9867297aeb61",
+  "input_zip_sha256": "a6bee6f2d823e53348f8a61d8370c1fe7045495869813dd7244fbaaf69a59572",
+  "limits": {
+    "cpus": 8,
+    "memory_mib": 16384,
+    "slurm_minutes": 135,
+    "worker_seconds": 7200
+  },
+  "remote_directory": "research-factory-workers/studies/p5-validation-v2-c313703e880e90db"
+}

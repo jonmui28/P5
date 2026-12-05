@@ -1,0 +1,25 @@
+{
+  "client_date": "2026-12-05",
+  "scheduler": {
+    "scheduler_admission_returncode": 0,
+    "test_only": true,
+    "stdout": "",
+    "stderr": "sbatch: Job 182934 to start at 2026-12-05T12:14:53 a using 8 processors on nodes node11 in partition ntrask\n",
+    "active_jobs": "",
+    "active_jobs_query_returncode": 0
+  },
+  "quota": {
+    "filesystem": "head:/home",
+    "units": "KiB as reported by quota without -s",
+    "used_kib": 53046580,
+    "soft_limit_kib": 52428800,
+    "hard_limit_kib": 53477376,
+    "free_mib": 420.69921875,
+    "minimum_free_mib": 384,
+    "reviewed_small_archive_profile": true,
+    "headroom_passes": true,
+    "raw": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 53046580* 52428800 53477376   2days  568419       0       0        \n",
+    "checked_at_utc": "2026-12-05T17:14:55.331297+00:00"
+  },
+  "scientific_jobs_submitted": 0
+}

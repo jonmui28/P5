@@ -1,0 +1,202 @@
+"""Freeze, dispatch and collect exactly one job for each reviewed P5 stage."""
+from datetime import datetime,timezone
+from hashlib import sha256
+from io import BytesIO
+import json
+from pathlib import Path,PurePosixPath
+import shlex
+import sys
+from zipfile import ZipFile,ZIP_DEFLATED
+
+HERE=Path(__file__).resolve().parent
+PROFILE=Path('C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/programs/locust-worker.json')
+LIMITS={'validation':{'cpus':8,'memory_mib':16384,'slurm_minutes':135,'worker_seconds':7200},
+        'science':{'cpus':8,'memory_mib':16384,'slurm_minutes':45,'worker_seconds':2400}}
+ALGORITHMS=('generator.py','joint_gp.py','rollout.py','controller.py')
+
+def digest(path):return sha256(Path(path).read_bytes()).hexdigest()
+def write(path,value):Path(path).write_text(json.dumps(value,indent=2)+'\n',encoding='utf-8')
+def utc():return datetime.now(timezone.utc).isoformat()
+def paths(phase):
+    if phase not in LIMITS:raise ValueError('Unknown phase.')
+    return HERE/(phase+'_state.json'),HERE/('frozen_'+phase),HERE/(phase+'_input.zip'),HERE/(phase+'_result')
+def network():
+    from research_factory.ssh_campaign import _ssh,read_target
+    return _ssh,read_target(PROFILE)
+
+def scientific_gate(config):
+    audit=json.loads((HERE/'validation_audit.json').read_text())
+    state=json.loads((HERE/'validation_state.json').read_text())
+    if (audit['status']!='pass' or state['status']!='complete'
+            or audit.get('all_independent_checks_pass') is not True
+            or audit.get('all_numerical_checks_pass') is not True):
+        raise ValueError('Independent validated first stage required.')
+    binding=config['stage_binding']
+    if (binding['validation_certificate_sha256']!=digest(HERE/'validation_audit.json')
+            or binding['chosen_fantasies']!=audit['chosen_fantasies']
+            or config['library_count'] not in {audit['library_count'],32}
+            or config['library_count']>audit['library_count']):
+        raise ValueError('Invalid validated fidelity/cohort lineage.')
+    output=HERE/'validation_result/output'
+    checks={'validation_manifest_sha256':output/'artifact_manifest.json',
+        'validation_summary_sha256':output/'validation_summary.json',
+        'validation_config_sha256':HERE/'frozen_validation/validation_config.json',
+        'selection_seal_sha256':output/'selection_seal_before_heldout.json'}
+    summary=json.loads((output/'validation_summary.json').read_text())
+    resource=(output/summary['resource_profile_file']).resolve()
+    if not resource.is_relative_to(output.resolve()):raise ValueError('Resource certificate path escapes result.')
+    checks['resource_profile_sha256']=resource
+    for key,path in checks.items():
+        if audit[key]!=digest(path):raise ValueError('Validation certificate does not bind saved result: '+key)
+    for name in ALGORITHMS:
+        if (digest(HERE/name)!=digest(HERE/'frozen_validation'/name)
+                or audit['validated_algorithm_sha256'][name]!=digest(HERE/name)):
+            raise ValueError('Validated production algorithm changed: '+name)
+
+def prepare(phase):
+    state_path,frozen,bundle,_=paths(phase)
+    if state_path.exists() or frozen.exists() or bundle.exists():raise ValueError('Preserve existing stage; never reset/reprepare.')
+    review_name=phase+'_review_approval.json';review=json.loads((HERE/review_name).read_text())
+    if review.get('status')!='approved' or review.get('phase')!=phase or not 1<=review['formal_review_pass']<=3:
+        raise ValueError('Independent exact-source phase approval required.')
+    required={'AUTHORIZATION.md','DESIGN.md','SCIENTIFIC_SPEC.json','STORAGE_PROFILE.json','storage_profile.py',
+        'dispatch.py','remote_entry.py','test_remote_entry.py','test_dispatch.py','test_storage_profile.py',
+        'generator.py','joint_gp.py','rollout.py','controller.py','worker.py','validation_worker.py',
+        'resource_fixture.py','trajectory_verifier.py','test_trajectory_verifier.py','test_planning.py',phase+'_config.json',
+        'validation_resource_profile.json' if phase=='validation' else 'resource_fixture_result.json'}
+    if phase=='science':required.add('validation_audit.json')
+    if not required<=set(review['sha256']):raise ValueError('Review omits mandatory source/config/resource evidence.')
+    for name,expected in review['sha256'].items():
+        path=(HERE/name).resolve()
+        if not path.is_relative_to(HERE.resolve()) or digest(path)!=expected:raise ValueError('Reviewed source changed: '+name)
+    config=json.loads((HERE/(phase+'_config.json')).read_text())
+    import worker
+    worker.validate_config(config,phase)
+    if phase=='science':scientific_gate(config)
+    from storage_profile import validate_evidence
+    validate_evidence(HERE,phase,code_only=False)
+    names=sorted(set(review['sha256'])|{review_name,'REVIEW.md'})
+    if sum((HERE/name).stat().st_size for name in names)>8*1024**2:
+        raise ValueError('Frozen code/configuration exceeds8MiB allowance.')
+    frozen.mkdir()
+    for name in names:
+        destination=frozen/name;destination.parent.mkdir(parents=True,exist_ok=True)
+        destination.write_bytes((HERE/name).read_bytes())
+    validate_evidence(frozen,phase)
+    freeze={'phase':phase,'prepared_at_utc':utc(),'limits':LIMITS[phase],'remote_inputs':{},'maximum_submitted_jobs':1,
+        'inputs_sha256':{path.relative_to(frozen).as_posix():digest(path) for path in frozen.rglob('*') if path.is_file()}}
+    write(frozen/'freeze.json',freeze)
+    freeze_sha=digest(frozen/'freeze.json')
+    with ZipFile(bundle,'x',ZIP_DEFLATED) as archive:
+        for path in sorted(frozen.rglob('*')):
+            if path.is_file():
+                if path.suffix.lower() in {'.npz','.npy','.mat','.zip'}:raise ValueError('Code/configuration upload only.')
+                archive.write(path,path.relative_to(frozen).as_posix())
+    if bundle.stat().st_size>8*1024**2:raise ValueError('Code archive exceeds8MiB allowance.')
+    state={'phase':phase,'status':'prepared','submitted_jobs':0,'job_id':None,'prepared_at_utc':utc(),
+        'freeze_sha256':freeze_sha,'input_zip_sha256':digest(bundle),'limits':LIMITS[phase],
+        'remote_directory':f'research-factory-workers/studies/p5-{phase}-v2-'+freeze_sha[:16]}
+    write(state_path,state);print(json.dumps(state))
+
+def submit(phase):
+    state_path,frozen,bundle,_=paths(phase);state=json.loads(state_path.read_text())
+    if state['status']!='prepared' or state['submitted_jobs']!=0:raise ValueError('Stage consumed/uncertain; no second submission.')
+    if digest(frozen/'freeze.json')!=state['freeze_sha256'] or digest(bundle)!=state['input_zip_sha256']:
+        raise ValueError('Frozen payload changed.')
+    from storage_profile import require_headroom
+    ssh,target=network();quota=require_headroom(target,frozen,phase);write(HERE/(phase+'_quota_preflight.json'),quota)
+    remote=shlex.quote(state['remote_directory']);python='"$HOME"/'+target['python'];limits=LIMITS[phase]
+    job=f'umask 077; {python} -m zipfile -e input.zip stage && cd stage && OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 {python} remote_entry.py'
+    args=['sbatch','--parsable',f"--account={target['account']}",f"--partition={target['partition']}",f"--qos={target['qos']}",
+        f"--time={limits['slurm_minutes']}",'--nodes=1','--ntasks=1','--cpus-per-task=8','--mem=16384M','--no-requeue',
+        f'--job-name=p5-{phase}-v2','--output=slurm.log','--wrap',job]
+    command=(f'umask 077; mkdir -p {remote} && cd {remote} || exit 1; '
+        'if test -s job-id; then cat job-id; exit; fi; '
+        'if ! mkdir submitting 2>/dev/null; then echo "Submission uncertain; inspect receipt." >&2; exit 1; fi; '
+        f'cat > input.zip && {python} -m zipfile -t input.zip >/dev/null && {shlex.join(args)} >job-id.tmp && mv job-id.tmp job-id && cat job-id')
+    state.update(status='submitting',submitted_jobs=1,submission_attempt_at_utc=utc());write(state_path,state)
+    try:
+        raw=ssh(target,command,bundle.read_bytes()).decode().strip();job_id=raw.split(';')[0]
+        if not job_id.isascii() or not job_id.isdigit():raise ValueError('Invalid Slurm receipt: '+raw)
+        state.update(status='submitted',job_id=job_id);write(state_path,state)
+    except Exception as exc:
+        state.update(status='submission_uncertain',error=str(exc));write(state_path,state);raise
+    print(json.dumps(state))
+
+def poll(phase):
+    state=json.loads(paths(phase)[0].read_text())
+    if not state.get('job_id'):raise ValueError('No job receipt; inspect uncertain state.')
+    ssh,target=network();remote=shlex.quote(state['remote_directory']);job=shlex.quote(state['job_id'])
+    command=(f'cd {remote} && sacct -X -n -P -j {job} -o JobID,State,ExitCode,Elapsed,MaxRSS,ReqMem,AllocCPUS; '
+        'if test -s result.zip; then echo RESULT_READY; fi; if test -s terminal_failure.json; then cat terminal_failure.json; fi; '
+        'if test -s progress.json; then tail -n 3 progress.json; fi')
+    print(ssh(target,command).decode())
+
+def collect(phase):
+    state_path,_,_,destination=paths(phase);state=json.loads(state_path.read_text())
+    if not state.get('job_id') or destination.exists():raise ValueError('Missing job receipt or results already collected.')
+    ssh,target=network();raw=ssh(target,f"cd {shlex.quote(state['remote_directory'])} && cat result.zip")
+    if len(raw)>128*1024**2:raise ValueError('Result archive exceeds reviewed cap.')
+    with ZipFile(BytesIO(raw)) as archive:
+        names=archive.namelist()
+        if len(names)!=len(set(names)):raise ValueError('Duplicate archive paths.')
+        for name in names:
+            path=PurePosixPath(name)
+            if path.is_absolute() or '..' in path.parts or ':' in name or '\\' in name:raise ValueError('Unsafe archive path.')
+        envelope=json.loads(archive.read('remote_result.json'))
+        if envelope['freeze_sha256']!=state['freeze_sha256'] or envelope['slurm_job_id']!=state['job_id'] or envelope['phase']!=phase:
+            raise ValueError('Wrong stage/job/freeze archive binding.')
+        if (envelope['status'] not in {'complete','failed','timeout'}
+                or (envelope['status']=='complete' and envelope['returncode']!=0)
+                or not envelope['whole_process_group_stopped'] or envelope['raw_outputs_in_home']):
+            raise ValueError('Worker outcome or process-group safety invalid.')
+        expected=envelope['files_sha256']
+        if set(names)!=set(expected)|{'remote_result.json'}:raise ValueError('Result inventory differs.')
+        for name,value in expected.items():
+            if sha256(archive.read(name)).hexdigest()!=value:raise ValueError('Result member hash differs: '+name)
+        archive.extractall(destination)
+    result_zip=HERE/(phase+'_result.zip');result_zip.write_bytes(raw)
+    state.update(status='collected',worker_status=envelope['status'],result_zip_sha256=digest(result_zip),collected_at_utc=utc())
+    write(state_path,state);print(json.dumps({'phase':phase,'status':'collected','worker_status':envelope['status'],'files':len(expected)}))
+
+def finalize(phase):
+    state_path,frozen,_,result=paths(phase);state=json.loads(state_path.read_text());root=result/'output'
+    if state['status']!='collected' or state['worker_status']!='complete':raise ValueError('Successful collected worker required.')
+    manifest=json.loads((root/'artifact_manifest.json').read_text());environment=json.loads((root/'execution_environment.json').read_text())
+    config=json.loads((frozen/(phase+'_config.json')).read_text());envelope=json.loads((result/'remote_result.json').read_text())
+    limits=LIMITS[phase]
+    checks={'manifest_bound':environment['artifact_manifest_sha256']==digest(root/'artifact_manifest.json'),
+        'config_bound':manifest['config_sha256']==digest(frozen/(phase+'_config.json')),
+        'implementation_bound':manifest['implementation_sha256']==config['implementation_sha256'],
+        'input_pins_bound':manifest['input_sha256']==config['inputs_sha256'],
+        'full_expected_episodes':manifest['completed_episodes']==config['expected_episodes'],
+        'no_physical_measurements':manifest['new_physical_measurements']==0,
+        'worker_within_limit':0<=envelope['elapsed_seconds']<=limits['worker_seconds']+10,
+        'whole_group_stopped':envelope['whole_process_group_stopped'],
+        'aggregate_memory_within_16gib':0<envelope['peak_process_group_rss_bytes']<=16384*1024**2,
+        'actual_descendant_timeout_test':json.loads((result/'process_group_guard.json').read_text())['passed'] is True}
+    for name,item in manifest['artifacts'].items():
+        path=PurePosixPath(name)
+        if path.is_absolute() or '..' in path.parts or ':' in name or '\\' in name:raise ValueError('Unsafe manifest path.')
+        checks['artifact:'+name]=digest(root/name)==item['sha256'] and (root/name).stat().st_size==item['bytes']
+    checks['exact_output_inventory']={p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file()}==set(manifest['artifacts'])|{'artifact_manifest.json','execution_environment.json'}
+    checks['structural_checks_pass']=json.loads((root/'diagnostics.json').read_text())['all_structural_checks_pass'] is True
+    ssh,target=network();accounting=ssh(target,'sacct -X -n -P -j '+shlex.quote(state['job_id'])+' -o JobID,State,ExitCode,ElapsedRaw,ReqMem,AllocCPUS,TimelimitRaw').decode()
+    parents=[line.split('|') for line in accounting.splitlines() if line.split('|')[0]==state['job_id']]
+    checks['terminal_scheduler_receipt']=(len(parents)==1 and parents[0][1:3]==['COMPLETED','0:0']
+        and int(parents[0][3])<=limits['slurm_minutes']*60 and parents[0][4] in {'16384M','16G'}
+        and parents[0][5:7]==['8',str(limits['slurm_minutes'])])
+    active=ssh(target,'squeue -h -u '+shlex.quote(target['user'])+' -o %i').decode().splitlines()
+    checks['no_active_stage_job']=state['job_id'] not in {row.strip() for row in active}
+    audit={'phase':phase,'job_id':state['job_id'],'checked_at_utc':utc(),'checks':checks,
+        'all_checks_pass':all(checks.values()),'slurm_accounting':accounting,
+        'freeze_sha256':state['freeze_sha256'],'result_zip_sha256':state['result_zip_sha256']}
+    write(HERE/(phase+'_final_audit.json'),audit)
+    if not audit['all_checks_pass']:raise ValueError('Final stage audit failed; preserve evidence.')
+    state.update(status='complete',final_audit_sha256=digest(HERE/(phase+'_final_audit.json')),completed_at_utc=utc());write(state_path,state)
+    print(json.dumps({'phase':phase,'status':'complete','job_id':state['job_id'],'checks_passed':len(checks)}))
+
+if __name__=='__main__':
+    commands={'prepare':prepare,'submit':submit,'poll':poll,'collect':collect,'finalize':finalize}
+    if len(sys.argv)!=3 or sys.argv[1] not in commands or sys.argv[2] not in LIMITS:raise SystemExit('dispatch.py prepare|submit|poll|collect|finalize validation|science')
+    commands[sys.argv[1]](sys.argv[2])

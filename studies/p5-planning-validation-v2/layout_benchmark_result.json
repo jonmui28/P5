@@ -1,0 +1,240 @@
+{
+  "purpose": "Pure fabricated Gaussian-algebra operands; no field generation or fidelity selection",
+  "source_sha256_before": "7608d395770dbcd27dca98990c3718c33ced05e38d3ccdc7c1a1b7e6a29c5894",
+  "source_sha256_after": "7608d395770dbcd27dca98990c3718c33ced05e38d3ccdc7c1a1b7e6a29c5894",
+  "threadpool_info": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\jonmu\\miniconda3\\envs\\agentic-research-factory\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+      "version": "0.3.31.188.0",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "measurements": [
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 2,
+      "old_seconds": 0.00451470000067881,
+      "transposed_seconds": 0.001747550000194072,
+      "speedup": 2.58344539508308,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 4,
+      "old_seconds": 0.005229558333667228,
+      "transposed_seconds": 0.0022413833333606212,
+      "speedup": 2.3331833764580923,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 6,
+      "old_seconds": 0.008091383333521662,
+      "transposed_seconds": 0.003535316666481473,
+      "speedup": 2.2887294397801763,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 8,
+      "old_seconds": 0.009062783333016947,
+      "transposed_seconds": 0.003378216667139592,
+      "speedup": 2.682712278691881,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 10,
+      "old_seconds": 0.010498174999762947,
+      "transposed_seconds": 0.003737941666865178,
+      "speedup": 2.808544363552691,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 12,
+      "old_seconds": 0.010560683332490347,
+      "transposed_seconds": 0.004870658332947642,
+      "speedup": 2.168225034602088,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 14,
+      "old_seconds": 0.012524200000674076,
+      "transposed_seconds": 0.005837908333584589,
+      "speedup": 2.145323167995681,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 16,
+      "old_seconds": 0.012640499999785485,
+      "transposed_seconds": 0.006438008332528018,
+      "speedup": 1.9634177756371323,
+      "maximum_absolute_difference": 7.105427357601002e-15
+    },
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 18,
+      "old_seconds": 0.008126299999275943,
+      "transposed_seconds": 0.007684175000273778,
+      "speedup": 1.057537080947065,
+      "maximum_absolute_difference": 7.105427357601002e-15
+    },
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 20,
+      "old_seconds": 0.007338049999816576,
+      "transposed_seconds": 0.00875475000066217,
+      "speedup": 0.8381792740239936,
+      "maximum_absolute_difference": 7.105427357601002e-15
+    },
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 22,
+      "old_seconds": 0.007524383333172106,
+      "transposed_seconds": 0.008017808333534049,
+      "speedup": 0.9384588680801685,
+      "maximum_absolute_difference": 1.0658141036401503e-14
+    },
+    {
+      "worlds": 64,
+      "D": 1404,
+      "rank": 24,
+      "old_seconds": 0.007677708332873105,
+      "transposed_seconds": 0.009416316667435845,
+      "speedup": 0.815362163787958,
+      "maximum_absolute_difference": 1.4210854715202004e-14
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 2,
+      "old_seconds": 0.01649265000014566,
+      "transposed_seconds": 0.009196066666239252,
+      "speedup": 1.7934461111176738,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 4,
+      "old_seconds": 0.020406075000209967,
+      "transposed_seconds": 0.010083266666091125,
+      "speedup": 2.023756355550257,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 6,
+      "old_seconds": 0.028336358333035605,
+      "transposed_seconds": 0.013579833333399923,
+      "speedup": 2.086649934306753,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 8,
+      "old_seconds": 0.03297341666620923,
+      "transposed_seconds": 0.015222258333475716,
+      "speedup": 2.1661317226299084,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 10,
+      "old_seconds": 0.0394754416665819,
+      "transposed_seconds": 0.016261091665607335,
+      "speedup": 2.4276009556033418,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 12,
+      "old_seconds": 0.042597974999807775,
+      "transposed_seconds": 0.020461416666269844,
+      "speedup": 2.0818683131569045,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 14,
+      "old_seconds": 0.05110727499898834,
+      "transposed_seconds": 0.025896466666987788,
+      "speedup": 1.9735230931769816,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 16,
+      "old_seconds": 0.045892949999445896,
+      "transposed_seconds": 0.025548750001083437,
+      "speedup": 1.796289446548255,
+      "maximum_absolute_difference": 1.0658141036401503e-14
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 18,
+      "old_seconds": 0.028057891665715335,
+      "transposed_seconds": 0.028032225000060862,
+      "speedup": 1.0009156128582164,
+      "maximum_absolute_difference": 1.0658141036401503e-14
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 20,
+      "old_seconds": 0.03328119166690158,
+      "transposed_seconds": 0.03431020833280248,
+      "speedup": 0.9700084401726845,
+      "maximum_absolute_difference": 1.0658141036401503e-14
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 22,
+      "old_seconds": 0.0322454583341217,
+      "transposed_seconds": 0.03602079166618447,
+      "speedup": 0.8951901621971576,
+      "maximum_absolute_difference": 1.0658141036401503e-14
+    },
+    {
+      "worlds": 256,
+      "D": 1404,
+      "rank": 24,
+      "old_seconds": 0.02099741666582607,
+      "transposed_seconds": 0.031409383333084406,
+      "speedup": 0.6685077654392816,
+      "maximum_absolute_difference": 1.0658141036401503e-14
+    }
+  ],
+  "full_episode_operational_rank_weighting": "nearpairedrankr=2s occurs13-s times over remainingH14..2;RBfinalstepnotupdated",
+  "weighted_speedups": {
+    "64": 1.9925588189927022,
+    "256": 1.789722452745703
+  }
+}

@@ -1,0 +1,94 @@
+"""Fabricated one-attempt and stage-binding guards; never connects to Locust."""
+from io import BytesIO
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+from zipfile import ZipFile
+import dispatch
+import storage_profile
+
+class Dispatch(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory();self.root=Path(self.temp.name)
+        self.patch=patch.object(dispatch,'HERE',self.root);self.patch.start()
+    def tearDown(self):self.patch.stop();self.temp.cleanup()
+    def state(self,phase='validation',**extra):
+        value={'phase':phase,'status':'prepared','submitted_jobs':0,'job_id':None,
+            'remote_directory':'research-factory-workers/studies/fixture','freeze_sha256':'fixture'}|extra
+        dispatch.write(self.root/(phase+'_state.json'),value);return value
+    def payload(self):
+        frozen=self.root/'frozen_validation';frozen.mkdir();(frozen/'freeze.json').write_text('{}')
+        bundle=self.root/'validation_input.zip';bundle.write_bytes(b'fixture')
+        self.state(freeze_sha256=dispatch.digest(frozen/'freeze.json'),input_zip_sha256=dispatch.digest(bundle))
+    def test_invalid_phase_rejected(self):
+        with self.assertRaises(ValueError):dispatch.paths('other')
+    def test_no_reprepare_existing_stage(self):
+        self.state(status='complete',submitted_jobs=1)
+        with self.assertRaises(ValueError):dispatch.prepare('validation')
+    def test_cannot_resubmit_consumed_or_uncertain_stage(self):
+        for status in ['submitted','submitting','submission_uncertain','complete','collected']:
+            self.state(status=status,submitted_jobs=1)
+            with patch.object(dispatch,'network') as network:
+                with self.assertRaises(ValueError):dispatch.submit('validation')
+                network.assert_not_called()
+    def test_quota_failure_does_not_consume_attempt(self):
+        self.payload()
+        with (patch.object(dispatch,'network',return_value=(None,{})),
+              patch.object(storage_profile,'require_headroom',side_effect=ValueError('insufficient quota'))):
+            with self.assertRaises(ValueError):dispatch.submit('validation')
+        self.assertEqual(json.loads((self.root/'validation_state.json').read_text())['submitted_jobs'],0)
+    def test_lost_submission_cannot_retry(self):
+        self.payload();target={'python':'worker/python','account':'test','partition':'test','qos':'test'}
+        calls=[]
+        def fail(*args):calls.append(args);raise RuntimeError('connection lost')
+        with (patch.object(dispatch,'network',return_value=(fail,target)),
+              patch.object(storage_profile,'require_headroom',return_value={'headroom_passes':True})):
+            with self.assertRaises(RuntimeError):dispatch.submit('validation')
+            with self.assertRaises(ValueError):dispatch.submit('validation')
+        state=json.loads((self.root/'validation_state.json').read_text())
+        self.assertEqual(state['status'],'submission_uncertain');self.assertEqual(len(calls),1)
+    def test_changed_frozen_payload_blocks_submission(self):
+        self.payload();(self.root/'validation_input.zip').write_bytes(b'changed')
+        with patch.object(dispatch,'network') as network:
+            with self.assertRaises(ValueError):dispatch.submit('validation')
+            network.assert_not_called()
+    def test_wrong_job_archive_not_extracted(self):
+        self.state(status='submitted',submitted_jobs=1,job_id='123')
+        buffer=BytesIO()
+        with ZipFile(buffer,'w') as archive:
+            archive.writestr('remote_result.json',json.dumps({'phase':'validation','slurm_job_id':'999','freeze_sha256':'fixture'}))
+        with patch.object(dispatch,'network',return_value=(lambda *args:buffer.getvalue(),{})):
+            with self.assertRaises(ValueError):dispatch.collect('validation')
+        self.assertFalse((self.root/'validation_result').exists())
+    def test_science_cannot_bypass_failed_validation(self):
+        dispatch.write(self.root/'validation_audit.json',{'status':'fail'})
+        self.state(status='complete',submitted_jobs=1)
+        with self.assertRaises(ValueError):dispatch.scientific_gate({'stage_binding':{}})
+    def test_declared_64_to_32_fallback_only_at_same_fidelity(self):
+        (self.root/'frozen_validation').mkdir()
+        for name in dispatch.ALGORITHMS:
+            (self.root/name).write_bytes(b'same');(self.root/'frozen_validation'/name).write_bytes(b'same')
+        output=self.root/'validation_result/output';(output/'resource_profile').mkdir(parents=True)
+        dispatch.write(output/'validation_summary.json',{'resource_profile_file':'resource_profile/production_profile.json'})
+        for path in [output/'artifact_manifest.json',output/'selection_seal_before_heldout.json',
+                     output/'resource_profile/production_profile.json',self.root/'frozen_validation/validation_config.json']:
+            path.write_text('{}')
+        audit={'status':'pass','all_independent_checks_pass':True,'all_numerical_checks_pass':True,
+            'chosen_fantasies':256,'library_count':64,
+            'validated_algorithm_sha256':{name:dispatch.digest(self.root/name) for name in dispatch.ALGORITHMS},
+            'validation_manifest_sha256':dispatch.digest(output/'artifact_manifest.json'),
+            'validation_summary_sha256':dispatch.digest(output/'validation_summary.json'),
+            'validation_config_sha256':dispatch.digest(self.root/'frozen_validation/validation_config.json'),
+            'selection_seal_sha256':dispatch.digest(output/'selection_seal_before_heldout.json'),
+            'resource_profile_sha256':dispatch.digest(output/'resource_profile/production_profile.json')}
+        dispatch.write(self.root/'validation_audit.json',audit)
+        self.state(status='complete',submitted_jobs=1)
+        binding={'validation_certificate_sha256':dispatch.digest(self.root/'validation_audit.json'),'chosen_fantasies':256}
+        dispatch.scientific_gate({'library_count':32,'stage_binding':binding})
+        with self.assertRaises(ValueError):dispatch.scientific_gate({'library_count':32,'stage_binding':binding|{'chosen_fantasies':64}})
+        (self.root/'rollout.py').write_bytes(b'changed')
+        with self.assertRaises(ValueError):dispatch.scientific_gate({'library_count':32,'stage_binding':binding})
+
+if __name__=='__main__':unittest.main()

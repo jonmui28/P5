@@ -1,0 +1,72 @@
+{
+  "schema_version": "p5_planning_validation_v2",
+  "phase": "validation",
+  "inputs_sha256": {},
+  "implementation_sha256": {
+    "generator.py": "2d4892dd7ee1ac4c26929fa5310e9c04603a1ee5265227d0f2e102f92a9a48ee",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "0830d8db3ac430a7737795b3b1c10c4521ff0025cacad975f86cf430273a74ab",
+    "controller.py": "391047fa059b0aa8ce7ba63fdf71e51180d66cbee01deece5bf2630d3b9a7d2b",
+    "worker.py": "bc19be2179a5abd22e7197e5778ea853f8a7da1cd36747dc086c49a89ebb5c43",
+    "validation_worker.py": "bea89180e6886835a82551c37543e5b6bb8df351c008f790d7e629449ffc6f51",
+    "resource_fixture.py": "9fd8fb0ed61c60865b24b00e3d54a472d26a6af7b994c51da6d43afce72ce433"
+  },
+  "pool_size": 702,
+  "starts": 1,
+  "library_count": 0,
+  "expected_episodes": 0,
+  "settings": {
+    "pool_size": 702,
+    "initial_experiments": 6,
+    "experiment_budget": 20,
+    "arms": [
+      "composition_ei",
+      "joint_near_ei",
+      "composition_rollout",
+      "joint_near_rollout"
+    ],
+    "kernel": {
+      "kernel": "matern52",
+      "z_length": 0.12,
+      "u_length": 0.45,
+      "component_variance": 1.0,
+      "latent_diagonal_residual": 1e-10,
+      "observation_noise_variance": 0.0
+    },
+    "mean_A": 1.0,
+    "mean_B": 0.0,
+    "start_seed": 2026120509,
+    "planner_seed": 2026120521,
+    "bootstrap_seed": 2026120522,
+    "science_master_seed": 2026120520,
+    "science_library_base": 202612051000,
+    "fixture_master_seed": 9026120520,
+    "fixture_library_base": 902612051000,
+    "production_fidelity_ladder": [
+      64,
+      256,
+      1024
+    ],
+    "shortlist": 24,
+    "pairs_per_block": 32,
+    "fantasy_terminal_estimator": "RB_final_expected_confirmed_best",
+    "workers": 8,
+    "BLAS_threads": 1,
+    "maximum_computational_blocks_per_bundle": 4,
+    "actual_final_experiment": "analytic_EI_then_observe",
+    "primary_contrasts": [
+      "joint_near_rollout-minus-composition_rollout",
+      "joint_near_rollout-minus-joint_near_ei"
+    ],
+    "practical_delta": 0.05,
+    "bootstrap_replicates": 20000,
+    "bootstrap_quantiles": [
+      0.0125,
+      0.9875
+    ]
+  },
+  "stage_binding": {
+    "resource_profile_path": "validation_resource_profile.json",
+    "resource_profile_sha256": "49255185aed8ce9a04f473d08be9181a46e4b80111f467657b827fc2fe0ecec5"
+  }
+}

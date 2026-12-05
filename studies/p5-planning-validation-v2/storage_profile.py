@@ -1,0 +1,69 @@
+"""Source-bound scratch storage admission; existing historical guards unchanged."""
+from hashlib import sha256
+import json
+from pathlib import Path
+import sys
+
+MIB=1024**2
+
+def digest(path):return sha256(Path(path).read_bytes()).hexdigest()
+
+def validate_evidence(root,phase,code_only=True):
+    root=Path(root)
+    profile=json.loads((root/'STORAGE_PROFILE.json').read_text())
+    if (profile['profile']!='p5_planning_v2_private_scratch_256'
+            or profile['minimum_home_free_mib']!=256 or profile['maximum_raw_output_mib']!=256
+            or profile['maximum_returned_zip_mib']!=128
+            or profile['minimum_private_compute_scratch_free_mib']!=4096
+            or sum(profile[key] for key in ['maximum_returned_zip_mib','maximum_uploaded_code_mib',
+                'maximum_extracted_code_mib','logs_and_metadata_allowance_mib','reserve_mib'])!=256):
+        raise ValueError('Unreviewed scratch storage profile.')
+    config=json.loads((root/(phase+'_config.json')).read_text())
+    name='validation_resource_profile.json' if phase=='validation' else 'resource_fixture_result.json'
+    evidence=json.loads((root/name).read_text())
+    pins=config['implementation_sha256']
+    if (evidence['implementation_sha256_before']!=pins or evidence['implementation_sha256_after']!=pins
+            or evidence['settings']!=config['settings']):
+        raise ValueError('Resource source/settings evidence differs.')
+    for source,expected in pins.items():
+        if digest(root/source)!=expected:raise ValueError('Resource-sized source changed: '+source)
+    if (not 0<evidence['aggregate_peak_rss_bytes']<=12*1024**3
+            or not 0<evidence['output_upper_bound_bytes']<=256*MIB
+            or not 0<evidence['zip_upper_bound_bytes']<=128*MIB
+            or evidence['all_resource_checks_pass'] is not True):
+        raise ValueError('Reviewed memory/output resource bounds not met.')
+    if phase=='validation':
+        if not 0<evidence['conservative_runtime_seconds']<=6600:raise ValueError('Validation resource projection exceeds budget.')
+        local=evidence['local_production_profile']
+        if (local.get('completed') is not True or local.get('all_source_pins_unchanged') is not True
+                or local['implementation_sha256_before']!=pins or local['implementation_sha256_after']!=pins
+                or local['workers']!=8 or local['copies_per_arm']!=8 or local['pool_size']!=702
+                or not 0<local['aggregate_peak_rss_bytes']<=12*1024**3):
+            raise ValueError('Bound local profile is incomplete, changed or outside resource limits.')
+    elif phase=='science':
+        if (not evidence['complete_full_cohort_rehearsal'] or not 0<evidence['elapsed_seconds']<=2000
+                or evidence['library_count']!=config['library_count']
+                or evidence['completed_episodes']!=config['expected_episodes']
+                or evidence['fantasies']!=config['stage_binding']['chosen_fantasies']):
+            raise ValueError('Scientific full-cohort rehearsal differs or exceeds bounds.')
+    else:raise ValueError('Unknown phase.')
+    if code_only and sum(path.stat().st_size for path in root.rglob('*') if path.is_file())>8*MIB:
+        # This function runs on the frozen code-only root, not the local evidence directory.
+        raise ValueError('Extracted frozen code exceeds8MiB allowance.')
+    return profile,evidence
+
+def evaluate_headroom(report):
+    free=(report['hard_limit_kib']-report['used_kib'])/1024
+    if free<256:raise ValueError(f'Locust HOME has{free:.1f}MiB free;256MiB required.')
+    return free
+
+def require_headroom(target,evidence_root,phase):
+    profile,evidence=validate_evidence(evidence_root,phase)
+    sys.path.insert(0,str(Path(__file__).resolve().parent.parent/'p5-spectral-replication'))
+    from quota_preflight import read_quota
+    observed=read_quota(target,minimum_free_mib=384,allow_small_archive=True)
+    free=evaluate_headroom(observed)
+    return {'profile':profile['profile'],'phase':phase,'free_mib':free,'minimum_free_mib':256,
+        'headroom_passes':True,'generic_384mib_guard_passes':observed['headroom_passes'],
+        'quota_observation':observed,'historical_files_deleted_or_moved':False,
+        'resource_evidence_sha256':digest(Path(evidence_root)/('validation_resource_profile.json' if phase=='validation' else 'resource_fixture_result.json'))}

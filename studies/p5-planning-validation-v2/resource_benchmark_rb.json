@@ -1,0 +1,161 @@
+{
+  "scope": "Timing on fabricated observed values equal known prior means; no field generation",
+  "pool_size": 702,
+  "workers": 8,
+  "pairs_per_block": 32,
+  "implementation_sha256_before": {
+    "generator.py": "2d4892dd7ee1ac4c26929fa5310e9c04603a1ee5265227d0f2e102f92a9a48ee",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "0830d8db3ac430a7737795b3b1c10c4521ff0025cacad975f86cf430273a74ab",
+    "resource_fixture.py": "9fd8fb0ed61c60865b24b00e3d54a472d26a6af7b994c51da6d43afce72ce433"
+  },
+  "records": [
+    {
+      "model": "composition",
+      "phase": "production64",
+      "F": 64,
+      "actions": 24,
+      "horizon": 14,
+      "seconds": 2.23647190000338,
+      "pairs": 32,
+      "completed_hypothetical_experiments": 21504,
+      "first_block_paths_sha256": "9120820702fc658981fed55eb216364bb03ed745b3ec642f7a36683a610a22ac"
+    },
+    {
+      "model": "composition",
+      "phase": "production256",
+      "F": 256,
+      "actions": 24,
+      "horizon": 14,
+      "seconds": 3.3992766000010306,
+      "pairs": 128,
+      "completed_hypothetical_experiments": 86016,
+      "first_block_paths_sha256": "11cc96fbcfad7e8a32ecc92716c3812d671e16b4b18a36c64b709a03bb4c549e"
+    },
+    {
+      "model": "composition",
+      "phase": "production1024",
+      "F": 1024,
+      "actions": 24,
+      "horizon": 14,
+      "seconds": 5.311524399992777,
+      "pairs": 512,
+      "completed_hypothetical_experiments": 344064,
+      "first_block_paths_sha256": "71e4285b4cf1b25daf4dcf7bdc7f1542c974065d469d9d45e61fa45955c98c33"
+    },
+    {
+      "model": "composition",
+      "phase": "broad512_projection48",
+      "F": 512,
+      "actions": 48,
+      "horizon": 14,
+      "seconds": 4.676976200003992,
+      "pairs": 256,
+      "completed_hypothetical_experiments": 344064,
+      "first_block_paths_sha256": "068bef2f3693785223366a977c4877cb1e88e148b58926dfae821f0ac95550a0",
+      "conservative_projected_full696_seconds_factor1_25": 84.77019362507235
+    },
+    {
+      "model": "composition",
+      "phase": "validation8192",
+      "F": 8192,
+      "actions": 2,
+      "horizon": 14,
+      "seconds": 3.9084459000005154,
+      "pairs": 4096,
+      "completed_hypothetical_experiments": 229376,
+      "first_block_paths_sha256": "145874d328747df02ca48ea2db96388ef72ca4f3cb081591ebce107b62fe6928",
+      "conservative_projected262144_seconds_factor1_25": 156.33783600002062
+    },
+    {
+      "model": "near",
+      "phase": "production64",
+      "F": 64,
+      "actions": 24,
+      "horizon": 14,
+      "seconds": 3.954888899999787,
+      "pairs": 32,
+      "completed_hypothetical_experiments": 21504,
+      "first_block_paths_sha256": "2f9c6cf5aa2fbd21a42f71748f158a09831a03d9c31d360857471452db7443b9"
+    },
+    {
+      "model": "near",
+      "phase": "production256",
+      "F": 256,
+      "actions": 24,
+      "horizon": 14,
+      "seconds": 5.959703600005014,
+      "pairs": 128,
+      "completed_hypothetical_experiments": 86016,
+      "first_block_paths_sha256": "f43904bfca9fefaf5f7131d6d130b14de573ff44b2afc5dfbbbfe3c4958a7e2a"
+    },
+    {
+      "model": "near",
+      "phase": "production1024",
+      "F": 1024,
+      "actions": 24,
+      "horizon": 14,
+      "seconds": 13.90746269999363,
+      "pairs": 512,
+      "completed_hypothetical_experiments": 344064,
+      "first_block_paths_sha256": "4d87be11bb45992021dfda370b5a0c00533c5700623434e0ee70d0823586eed6"
+    },
+    {
+      "model": "near",
+      "phase": "broad512_projection48",
+      "F": 512,
+      "actions": 48,
+      "horizon": 14,
+      "seconds": 8.240044499994838,
+      "pairs": 256,
+      "completed_hypothetical_experiments": 344064,
+      "first_block_paths_sha256": "9f488c0d8e2addb693402967fbb301e9f05aed1a5d4bd758a5e5b5db429eddcd",
+      "conservative_projected_full696_seconds_factor1_25": 149.35080656240643
+    },
+    {
+      "model": "near",
+      "phase": "validation8192",
+      "F": 8192,
+      "actions": 2,
+      "horizon": 14,
+      "seconds": 7.671482599995215,
+      "pairs": 4096,
+      "completed_hypothetical_experiments": 229376,
+      "first_block_paths_sha256": "ac5209e7b4129378d36f876d101e2c2295a5df72e71d52c88284e235debdcfd2",
+      "conservative_projected262144_seconds_factor1_25": 306.8593039998086
+    }
+  ],
+  "scientific_fields_generated": 0,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "parent_threadpool_info": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\jonmu\\miniconda3\\envs\\agentic-research-factory\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+      "version": "0.3.31.188.0",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\jonmu\\miniconda3\\envs\\agentic-research-factory\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "implementation_sha256_after": {
+    "generator.py": "2d4892dd7ee1ac4c26929fa5310e9c04603a1ee5265227d0f2e102f92a9a48ee",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "0830d8db3ac430a7737795b3b1c10c4521ff0025cacad975f86cf430273a74ab",
+    "resource_fixture.py": "9fd8fb0ed61c60865b24b00e3d54a472d26a6af7b994c51da6d43afce72ce433"
+  },
+  "all_source_pins_unchanged": true,
+  "elapsed_seconds": 59.798474299997906,
+  "completed": true
+}

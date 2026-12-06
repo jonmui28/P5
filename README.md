@@ -12,6 +12,7 @@ can exploit structural information more effectively than EI.
 
 **No planning fidelity met both registered numerical accuracy and resource requirements; no scientific comparison was launched. Validation job 183012.**
 
+- [Illustrated project results summary — 6 December 2026](reports/P5-results-summary-2026-12-06.md)
 - [Current conclusions and workflow](reports/current-state-2026-12-05.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

@@ -1,0 +1,100 @@
+{
+  "figure": "p5-planning-validation-summary-2026-12-06.png",
+  "archive_sha256": "c858d35afc7534a93b00c6f1b00c59a25676828a12416913ce575e5a68fb818b",
+  "sources": {
+    "validation_result/output/development-near-6/state_result.json": {
+      "sha256": "83dbb966a0b6e95fa550aead432879a1f55197bc08526bea57f596b78dbf047f",
+      "bytes": 6313
+    },
+    "validation_resource_profile.json": {
+      "sha256": "49255185aed8ce9a04f473d08be9181a46e4b80111f467657b827fc2fe0ecec5",
+      "bytes": 13115
+    },
+    "validation_result/output/resource_profile/production_profile.json": {
+      "sha256": "6b4694cb79c9205e57a904aaa26a25af1ab792b7b539edd62f9b3e3f3a78c92d",
+      "bytes": 5289
+    },
+    "validation_result/output/validation_summary.json": {
+      "sha256": "cadde514a1d0a0a8f9ad2df1005b0b339cf7d32b90c65747c619719f932ff7de",
+      "bytes": 2599
+    },
+    "validation_audit.json": {
+      "sha256": "3ed7b9fc670c810a375e70da006323ae291c243fd6ef9fbc2a21242a15f389f3",
+      "bytes": 10798
+    }
+  },
+  "scope": "Saved Near development context only; not scientific optimizer efficacy",
+  "validation_fantasies": 262144,
+  "numerical_tolerance": 0.01,
+  "local_projection_ceiling_seconds": 2000,
+  "library_count_for_projections": 32,
+  "fidelities": [
+    64,
+    256,
+    1024
+  ],
+  "final_validation": [
+    {
+      "independent_pairs": 131072,
+      "fantasies": 262144,
+      "mean_reference_minus_production": 0.031356328472820286,
+      "standard_error": 0.0010231957507741522,
+      "student_t_df": 131071,
+      "student_t_critical": 2.7729672516497237,
+      "upper": 0.034193616781744166,
+      "passed": false,
+      "pair_loss_prefix_sha256": "add4186d9f26931c6bb06241b5660523a94107765804c6ad0cd46c304a50c200"
+    },
+    {
+      "independent_pairs": 131072,
+      "fantasies": 262144,
+      "mean_reference_minus_production": 0.02898481458176787,
+      "standard_error": 0.0010303289696879175,
+      "student_t_df": 131071,
+      "student_t_critical": 2.7729672516497237,
+      "upper": 0.03184188307313847,
+      "passed": false,
+      "pair_loss_prefix_sha256": "d7e20921d9acbd457c02750fb53fda4d9d2c95e6f0897d8136ad14917bd8c281"
+    },
+    {
+      "independent_pairs": 131072,
+      "fantasies": 262144,
+      "mean_reference_minus_production": -0.0016752029156087405,
+      "standard_error": 0.0008713555272259477,
+      "student_t_df": 131071,
+      "student_t_critical": 2.7729672516497237,
+      "upper": 0.0007410374259327916,
+      "passed": true,
+      "pair_loss_prefix_sha256": "76022937cb0feda129e5c152237187b739f0712826e15e4a70ff836cfb859fed"
+    }
+  ],
+  "first_certificates": {
+    "1024": {
+      "independent_pairs": 8192,
+      "fantasies": 16384,
+      "mean_reference_minus_production": -0.007210442837925008,
+      "standard_error": 0.0034235910884779608,
+      "student_t_df": 8191,
+      "student_t_critical": 2.7736568616384294,
+      "upper": 0.0022854240760760668,
+      "passed": true,
+      "pair_loss_prefix_sha256": "79e6e4d742803113bb0f56fe38e1c7d21ae64ad13507d4fbc527163b1b413919",
+      "certified_block_prefix": 256
+    }
+  },
+  "local_projection_seconds": [
+    338.7993594999716,
+    1946.7429089999496,
+    2420.965628000049
+  ],
+  "local_projection_is_lower_bound": [
+    false,
+    false,
+    true
+  ],
+  "locust_projection_seconds": [
+    230.00720988027751,
+    582.001711470075,
+    null
+  ]
+}

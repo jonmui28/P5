@@ -1,0 +1,371 @@
+{
+  "schema_version": "p5_candidate_selection_repair_scientific_spec_v1",
+  "experiment_number": 65,
+  "status": "prospective_protocol_not_execution_approved",
+  "authority": "AUTHORIZATION.md: one diagnostic, one conditional combined freshvalidation/rehearsal, one conditional scientific job",
+  "maximum_jobs": {
+    "diagnostic": 1,
+    "combined_validation_rehearsal": 1,
+    "science": 1
+  },
+  "maximum_formal_review_passes_per_stage": 3,
+  "submitted_or_uncertain_start_consumes_stage": true,
+  "automatic_replacement_seed_extension_or_second_repair": false,
+  "E64_outcomes_preserved": true,
+  "old_factory_connector_restart": false,
+  "economic_objective_or_one_additional_measurement_efficacy_gate": false,
+  "physical_assays_or_new_external_numeric_data": false,
+  "diagnostic": {
+    "input": "E64 saved heldout EI-history composition/count12 publicpriors, acquiredobservations and productionmetadata only",
+    "original_candidate": 572,
+    "known_reference_candidate": 416,
+    "full_realized_truth_input": false,
+    "old_shortlist": "ALL24 exact saved production candidates; input/source hashes bound before job",
+    "nomination_worlds": 16384,
+    "nomination": "independently refine ALL24, freeze nomineeW, tieslowestglobalID",
+    "validation_stream_independent": true,
+    "validation_world_looks": [
+      16384,
+      65536,
+      262144
+    ],
+    "validation_independent_pair_looks": [
+      8192,
+      32768,
+      131072
+    ],
+    "all_three_looks_computed": true,
+    "favorable_result_early_stop": false,
+    "conditional_remaining_experiments": 8,
+    "terminal_total_count": 20,
+    "continuation": "same all-domainEI and final-fantasyRaoBlackwell confirmedbest utility",
+    "contrasts_positive_favorable": {
+      "S": "V(W)-V572",
+      "C": "V416-V(W)",
+      "T": "V416-V572"
+    },
+    "identity": "T=S+C, not independent replication",
+    "interval": "mean(pairdiff) +/- t.ppf(1-.05/(2*3*3),n-1)*sd(pairdiff,ddof1)/sqrt(n)",
+    "family": "two-sided approximate Student-t Bonferroni3contrasts x3looks",
+    "identical_actions": "exact zero differences",
+    "success_gate": false,
+    "interpretation": "conditional numerical selection/coverage evidence, not BOefficacy; W and416 finite approximate nominees; no prooftruebestold24 inadequate",
+    "permitted_H14_timing_probes": "saved acquiredfirst6composition/Near labels only, sourcepinned, sameallocation",
+    "new_scientific_field_generation": false,
+    "resource_estimate_seconds_at_most": 2100
+  },
+  "production_policy_id": "allpool64-k16-fine2048",
+  "repair_fixed_before_diagnostic": true,
+  "diagnostic_changes_policy_or_forces_old_candidate": false,
+  "repair": {
+    "coarse_candidate_domain": "ALL currently eligible702-domain candidates",
+    "coarse_worlds": 64,
+    "coarse_independent_antithetic_pairs": 32,
+    "coarse_objective": "expected confirmedbest atcount20 after trialfirstaction and fullEIcontinuation",
+    "coarse_leader": "largest coarse utilitymean, tieslowestglobalID",
+    "uncertainty_unit": "paired action-minus-coarseleader utility difference under commonworlds, antitheticpairaverage",
+    "optimistic_screening_score": "mu[action]-mu[leader]+2*SE(pairReturn[action]-pairReturn[leader])",
+    "screening_score_is_formal_confidence_bound": false,
+    "refinement_union": {
+      "capacity": 16,
+      "top_coarse_means": 8,
+      "top_optimistic_scores": 6,
+      "current_analytic_EI_maximum": 1,
+      "global_maximum_legitimate_receipt_target_IVR": 1,
+      "deduplicate_then_fill": "descending coarsemean to16",
+      "all_ties": "lowest globalID"
+    },
+    "fine_worlds": 2048,
+    "coarse_fine_streams_independent": true,
+    "final_nominee": "largest independentfine estimated terminalutility, tieslowestglobalID",
+    "recomputed_after_every_actual_receipt": true,
+    "final_actual_experiment": "exact all-domainanalyticEI then countedtwentiethassay",
+    "EI_confirmation_or_lower_fidelity_fallback": false,
+    "hardcoded_416_572_or_unselected_truth": false,
+    "pairedSE_from_full_coarse_return_matrix": true
+  },
+  "geometry": {
+    "regions": [
+      "A",
+      "B"
+    ],
+    "regional_ternary_denominator": 25,
+    "regional_candidates": 351,
+    "total_candidates": 702,
+    "cross_region_covariance": "exactzero independentblocks"
+  },
+  "means": {
+    "A": 1.0,
+    "B": 0.0,
+    "known_same_all_arms": true
+  },
+  "kernel": {
+    "family": "matern52",
+    "z_length": 0.12,
+    "u_length": 0.45,
+    "component_variance": 1.0,
+    "latent_diagonal": 1e-10,
+    "observation_noise": 0.0
+  },
+  "fields": {
+    "Y": "[1+z_A+u_A,z_B+u_B]",
+    "S": "[z_A,v_B]",
+    "v": "independentcopyofz",
+    "regions_components_independent": true,
+    "Y_identical_across_arms": true
+  },
+  "prior": "commoncorrectknownYmean/Ky; NearcorrectjointKs/Kys; no encoder/hyperparameterfit/empiricalscaling",
+  "initialization": {
+    "kind": "unchanged mirrored/interleaved3+3",
+    "seed": 2026120509,
+    "initial_experiments": 6,
+    "starts_per_library": 1
+  },
+  "actual_synthesis_property_experiment_count": 20,
+  "actual_selected_materials_unique": true,
+  "structure_available": "onlyaftercommittingselectedcountedexperiment",
+  "unselected_actual_Y_or_S_used": false,
+  "standalone_structure_or_extra_closing_assay": false,
+  "fantasy_continuation": "allremainingeligible702-domainEI; sampledreceipts through19; incumbent19+maxEI_final integrates20th",
+  "scientific_fields_and_episodes": "Locust only",
+  "local_checks": "disjoint fabricatedalgebra/format/unitfixtures only; no localtimingveto",
+  "namespaces": {
+    "science_master": 2026120701,
+    "science_library_first": 202612075000,
+    "science_library_last": 202612075031,
+    "fake_master": 9026120701,
+    "fake_library_first": 902612075000,
+    "fake_library_last": 902612075031,
+    "planner_master": 2026120702,
+    "bootstrap_seed": 2026120703,
+    "diagnostic_nomination_master": 2026120704,
+    "diagnostic_validation_master": 2026120705,
+    "diagnostic_streams_keyed_to": "exact saved-state hash",
+    "field_rng": "first8 SHA256 UTF8(location|master|library|region/component),littleendianuint64,PCG64",
+    "exact_planner_diagnostic_phase_block_strings": "pending source agreement BEFOREexecution",
+    "production_coarse_fine_reference_broad_fine_validation_phases_independent": true,
+    "block": "32 independentnormalvectors thennegatives, pairjwithj+32, orderedmerge",
+    "whole262144_world_bank": false
+  },
+  "scientific_libraries": 32,
+  "scientific_episodes": 128,
+  "max_science_libraries_by_IO": 32,
+  "target_profile": {
+    "fake_library_seed": 902612075003,
+    "copies_per_arm": 8,
+    "each_copy_complete20_experiments": true,
+    "actual8worker_wall_measurement": true,
+    "resource_only_no_efficacy_selection": true,
+    "projection": "P32=120+1.25*32*sum(four arm batchwall/8)",
+    "projection_seconds_at_most": 6600,
+    "new_resource_and_IO_proof_required": true,
+    "E64_timing_inherited_as_feasibility_claim": false,
+    "beforefreshDEV": "elapsedprofile+fixedremainingmaxnumericalbound+P32<=12000",
+    "bound_includes": "all10 maximum-prefixchecks, strongerreference(max32fineactions), repairedrollouthistories, evidenceIO",
+    "localtiming_requirement": false,
+    "noadmission": "STOP, no smallercohort/fidelity/caprelaxation or extra profilejob"
+  },
+  "fresh_numerical_validation": {
+    "policy": "ONE frozen repairedpolicy, no postdiagnostic/freshnonpassretuning",
+    "DEV_fake_library": 902612075000,
+    "DEV_order": [
+      "composition/EI/6",
+      "near/EI/6"
+    ],
+    "DEV_role": "gate only, not selection/tuning",
+    "bothDEVpass_beforeheldout": true,
+    "heldout_EI_fake_library": 902612075001,
+    "heldout_rollout_fake_library": 902612075002,
+    "heldout_order": [
+      "composition/EI/6",
+      "near/EI/6",
+      "composition/EI/12",
+      "near/EI/12",
+      "composition/EI/18",
+      "near/EI/18",
+      "composition/repairedrollout/12",
+      "near/repairedrollout/12"
+    ],
+    "reference_broad_worlds": 512,
+    "reference_broad_domain": "ALLeligiblecandidates",
+    "reference_broad_retained": 16,
+    "reference_fine_worlds": 4096,
+    "reference_fine_candidates": "broadtop16 UNION ALL16productionfinecandidates, maximum32",
+    "reference_phases_independentofproduction_and_validation": true,
+    "validation_world_looks": [
+      16384,
+      65536,
+      262144
+    ],
+    "validation_independent_pair_looks": [
+      8192,
+      32768,
+      131072
+    ],
+    "upper_bound": "mean(pairdiff)+t.ppf(1-.05/(10*3),n-1)*sd(pairdiff,ddof1)/sqrt(n)",
+    "tolerance_native": 0.01,
+    "family": "approximate one-sidedStudent-tBonferroni10contexts x3looks",
+    "earlyPASS": "complete registeredprefix upper<=.01",
+    "early_futility_or_optional_extra_look": false,
+    "append_new_blocks_only": true,
+    "finalnonpass": "STOP boundedstudy, latercontextslistedunrun",
+    "approximate_reference_not_globaloptimalityoracle": true,
+    "old_diagnostic_certifies_fresh_repair": false
+  },
+  "same_job_full_fake": {
+    "after_all10numericalpasses_only": true,
+    "libraries": 32,
+    "episodes": 128,
+    "policy": "same frozen repair/source/config",
+    "location": "Locust SAMEcombinedjob",
+    "live_admission": "remainingstagebudget>=P32+600",
+    "maximum_measured_wall_seconds": 6600,
+    "total_combined_worker_seconds": 12600,
+    "postoutcome_cohort_or_policy_change": false,
+    "incomplete_or_resource_nonpass": "STOP beforeconditional science"
+  },
+  "scientific_arms": [
+    "composition_ei",
+    "joint_near_ei",
+    "composition_rollout",
+    "joint_near_rollout"
+  ],
+  "primary_endpoint": "R=max(Y_pool)-max(Y_acquired_after20), terminalconfirmedfinite-poolsimpleregret, lowerbetter",
+  "primary_contrasts": {
+    "A": "NR-CR",
+    "B": "NR-NE",
+    "J": "(NR-CR)-(NE-CE)"
+  },
+  "primary_thresholds": {
+    "A_upper_strictly_below": -0.05,
+    "B_upper_strictly_below": -0.05,
+    "J_upper_strictly_below": 0.0
+  },
+  "combined_worthwhile_claim": "AAND B",
+  "EI_specific_structural_increment_claim": "AAND BAND J, not unique causalexplanation",
+  "bootstrap": {
+    "seed": 2026120703,
+    "replicates": 20000,
+    "rng": "Generator(PCG64(seed))",
+    "independent_unit": "wholefreshlibrary, equalweight, onefixedstart",
+    "order": "ascendingscienceseed",
+    "indices": "integers(0,L,size=(20000,L),dtypeint64),sharedall3contrasts",
+    "quantile_method": "linear",
+    "quantiles_exact": [
+      "1/120",
+      "119/120"
+    ],
+    "quantiles_numeric": [
+      0.008333333333333333,
+      0.9916666666666667
+    ],
+    "family_size": 3,
+    "coverage": "Bonferroni-adjusted approximate simultaneous95percent pairedlibrarypercentileintervals"
+  },
+  "reporting": {
+    "all4absoluteoutcomesandfullcountcurves": true,
+    "secondary": [
+      "NE-CE",
+      "CR-CE",
+      "NR-CE",
+      "allinitialoptimum/Boptimum/ceiling/tie/adversecases"
+    ],
+    "Jalone_establishes_bestbaseline_or_adoption": false,
+    "NRlosesCE": "explicitlyreportevenifA/B/Jpass",
+    "thresholdspanning": "unresolved, no extra libraryextension",
+    "crossingzero": "not equivalence",
+    "earlierhorizonrescue": false,
+    "universalconditions_physicaltransfer_optimalpolicybound_claim": false
+  },
+  "stage_limits": {
+    "diagnostic": {
+      "cpus": 8,
+      "memory_mib": 16384,
+      "slurm_minutes": 45,
+      "worker_seconds": 2400,
+      "planning_seconds_at_most": 2100
+    },
+    "combined_validation_rehearsal": {
+      "cpus": 8,
+      "memory_mib": 16384,
+      "slurm_minutes": 225,
+      "worker_seconds": 12600,
+      "beforeDEVtotalestimate_seconds_at_most": 12000
+    },
+    "conditional_science": {
+      "cpus": 8,
+      "memory_mib": 16384,
+      "slurm_minutes": 135,
+      "worker_seconds": 7200,
+      "P32_and_fullfake_seconds_at_most": 6600
+    }
+  },
+  "resource_safety": {
+    "aggregate_process_tree_RSS_gib_at_most": 12,
+    "raw_output_mib_at_most": 256,
+    "returnedZIP_mib_at_most": 128,
+    "freshHOME_headroom_mib_at_least": 256,
+    "private_scratch_free_gib_at_least": 4,
+    "BLAS_OpenMP_threads_perworker": 1,
+    "wholeprocessgroup_timeout": true,
+    "empiricalZIPestimate_is_formalguarantee": false,
+    "historical_unique_evidence_deletion_or_environment_installation": false
+  },
+  "evidence": {
+    "lossless_fullcoarse_and_blockstats_float64_NPZ_commitment_refs": true,
+    "all_declared_aggregates_seed_branchhashes_and_fixedrawworldpairpath_witnesses_retained": true,
+    "unretainedbranch_arithmetic": "source/digestbound, not exhaustiveindependent replay",
+    "canonical_prequeryJSONL_historyrefs_literalreceipts_preserved": true,
+    "exactbyte_profilealiases_logicalinventory_preserved": true,
+    "postresult_evidencepruning_lossyrounding": false,
+    "newIOproof_includes_actual_full702coarsestatistics_and_strongerreference": true,
+    "hidden_unselected_field_invariance_fixture": true,
+    "paired_difference_SE_algebra_fixture": true,
+    "coarse_fine_independentstream_and_exactcandidateset_fixture": true,
+    "lossless_roundtrip_fixture": true,
+    "wholeYscientificscoring": "afterALLactualhistoriessealed",
+    "reviewapproval_beforeeachLocustjob": true,
+    "scientific_full_coarse_pair_mean_matrix_retention_counts": [
+      6,
+      12,
+      18
+    ],
+    "all_decision_aggregate_score_tables_retained": true,
+    "fresh_numerical_context_coarse_pair_mean_matrices_retained": true
+  },
+  "terminal_statuses": [
+    "repair_resource_stop",
+    "predev_resource_stop",
+    "numerical_nonpass",
+    "fake_rehearsal_admission_stop",
+    "fake_rehearsal_resource_nonpass",
+    "execution_failure",
+    "science_complete"
+  ],
+  "repair_resource_stop": {
+    "meaning": "completed integrity-auditeddiagnostic plus actual source-bound time/IO rejection of freshvalidation; nofreshcontext/science",
+    "receipt": "repair_resource_admission.json",
+    "status": "not_admitted",
+    "fields": [
+      "status",
+      "reason",
+      "policy_id",
+      "diagnostic_audit_sha256",
+      "validation_resource_profile_sha256"
+    ],
+    "created_only_after_actual_rejection": true,
+    "inferred_from_missing_files_or_unfavorable_diagnostic": false
+  },
+  "exact_saved_input_and_source_config_resource_pins": null,
+  "formal_approvals": null,
+  "fresh_validation_or_scientific_effects_used_for_these_rules": false,
+  "prospective_budget_clarification": {
+    "approved_before_any_formal_review_or_fresh_outcome": true,
+    "previous_combined_worker_seconds": 9600,
+    "previous_preDEV_admission_seconds": 9000,
+    "final_combined_worker_seconds": 12600,
+    "final_preDEV_admission_seconds": 12000,
+    "reason": "profile plus stronger numerical reference plus fullfake proxy already exceeded previous gate; resource arithmetic only",
+    "extra_jobs_or_policy_change": false
+  }
+}

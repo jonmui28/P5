@@ -5,10 +5,11 @@ optimization, beyond composition-only models and matched controls.
 
 ## Current status
 
-Fixed-F1024 did not complete the held-out numerical gates. This is numerical approximation evidence, not a twenty-experiment optimizer result.
+Experiment65 is preparing.
 
+- [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–64](experiments/INDEX.md)
+- [Numbered experiment reports 1–65](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Current conclusions and workflow](reports/current-state-2026-12-05.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)

@@ -60,3 +60,8 @@ Published a repository-wide index and numbered reports for Experiments 1–63. N
 ## Experiment 64 authorized — 2026-12-06
 
 The researcher requested "have the factory do this", authorizing the new target-only fixedF1024 validation/rehearsal and conditional four-arm scientific comparison. The study preserves Experiment63 and all previous grants. Fresh namespaces, unchanged702-candidate law,20 synthesis/property counts, numerical tolerance.01 and worthwhile margin.05 are fixed prospectively. The primary family includes the policy-by-structure interaction. One combined135-minute/7200-second validation job and one conditional90-minute/4800-second science job,8CPUs/16GiB each, maximum3formalreviewpasses perstage. No automatic replacement or additional dataset-condition studies. [Numbered report](experiments/0064-p5-planning-locust-1024.md) and [authorization](studies/p5-planning-locust-1024/AUTHORIZATION.md).
+
+
+## Experiment 65 authorized — 2026-12-07
+
+The researcher requested "do this please", authorizing one bounded diagnosis and candidate-selection repair cycle following Experiment64. The saved failure is development evidence only; fresh namespaces and unchanged0.01 accuracy tolerance precede conditional four-arm full20 science. Budget: one8CPU16GiB45min/2400s diagnostic, one225min/12600s combined profile/validation/fullfake, and one conditional135min/7200s scientific job; maximum3formalreviews perstage, no automatic replacement. See [numbered report](experiments/0065-p5-candidate-selection-repair.md) and [authorization](studies/p5-candidate-selection-repair/AUTHORIZATION.md).

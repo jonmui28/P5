@@ -277,3 +277,8 @@ Use the factory shared report-numbering workflow for every GitHub experiment rep
 ## Experiment 64 active authorization — 2026-12-06
 
 The latest researcher instruction authorizes tmp/p5-planning-locust-1024 as a new bounded target-only F1024 study. Do not reopen Experiment63 or the stale factory connector. Follow its reviewed AUTHORIZATION/DESIGN and guarded perstage state; at most one combinedprofile/DEV2/heldout8/fullfake Locust job and one conditional science job. Phase1 8CPU16GiB135min7200seconds; science90min4800seconds; max3reviews/stage. Source-bound target-only cohortselection beforeDEV, fixed1024, unchanged.01accuracy/.05worthwhile criteria, no postoutcomecohortchange. Preserve recorded failures and all old archives; no economics, one-step efficacy metric or physical assays. Publish numbered Experiment64 reports and verify GitHub evidence. Further dataset-condition experiments are recommendations until separately scoped. See studies/p5-planning-locust-1024/AUTHORIZATION.md.
+
+
+## Experiment 65 active authorization — 2026-12-07
+
+The latest instruction authorizes tmp/p5-candidate-selection-repair as one bounded diagnostic/repair/fresh-validation cycle and conditional matched four-arm full20 science. Follow its reviewed AUTHORIZATION/DESIGN, guarded perstage state and exact-source resource evidence. At most one diagnostic, one combined targetprofile/DEV2/heldout8/fullfake and one conditional science allocation; maximum3formalreviews/stage. Do not reopen Experiment64, retune after a fresh nonpass, use economics or isolated-measurement efficacy endpoints, or resume the exhausted historical connector. Keep Experiment65 sources, audits, outcomes and verified archives numbered and current.

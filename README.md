@@ -5,7 +5,7 @@ optimization, beyond composition-only models and matched controls.
 
 ## Current status
 
-Experiment64 is validation prepared.
+Experiment64 is validation submitted on Locust job184079.
 
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
 - [Numbered experiment reports 1–64](experiments/INDEX.md)

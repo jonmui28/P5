@@ -59,6 +59,13 @@
       "zip_crc_verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0066-shared-pattern-learning-checkpoint-development-part-01.zip",
+      "bytes": 54301896,
+      "sha256": "3ab7deca8d0af61e50a951c34247567cb3b8071b71f3c989cef22cfbbd6622b9",
+      "source_path": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Factory-v2\\output\\p5-experiment-0066-shared-pattern-learning-checkpoint-development-part-01.zip",
+      "zip_crc_verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-0066-shared-pattern-learning-checkpoint-preflight-part-01.zip",
       "bytes": 68404833,
       "sha256": "b26ff8326067a3e810913260ad040aa2a62ec8f34e0cc6433b71ea742b83d7bf",
@@ -2811,8 +2818,8 @@
     },
     {
       "path": "studies/p5-shared-pattern-learning/STATUS.md",
-      "bytes": 851,
-      "sha256": "3ed72e7d47cc19ebf4435e6b12e29a5f6207f94b2860adb7e0f2071028cddb73"
+      "bytes": 850,
+      "sha256": "715c61ef4c4fe2f39aac0efe7bd9df33bd6f4a800ce4c108358371430263e411"
     },
     {
       "path": "studies/p5-shared-pattern-learning/STORAGE_PROFILE.json",
@@ -2821,8 +2828,8 @@
     },
     {
       "path": "experiments/0066-p5-shared-pattern-learning.md",
-      "bytes": 1205,
-      "sha256": "0ddc6d4ddee35912a533078294456f0057114dec7e11d4b3eac138e6dad0a667"
+      "bytes": 1203,
+      "sha256": "03af2ab10ddcd5204e1196403c05f1ad73b89cf055eb1f65aba88a2339b0f040"
     },
     {
       "path": "studies/p5-shared-pattern-learning/bootstrap_transport.py",
@@ -2831,8 +2838,8 @@
     },
     {
       "path": "studies/p5-shared-pattern-learning/checkpoint_results.py",
-      "bytes": 3766,
-      "sha256": "e766375fdf122b61f526ffdf1e8e1ef53033b15dc6a3ce555e2455a9a300c27d"
+      "bytes": 3792,
+      "sha256": "c6d8b567daf82674bf22ca5cd0ac5f65ffc7f8c27618c915cd84d6dcdda556cb"
     },
     {
       "path": "studies/p5-shared-pattern-learning/check_prepare_clone.py",
@@ -3176,8 +3183,8 @@
     },
     {
       "path": "studies/p5-shared-pattern-learning/development_state.json",
-      "bytes": 622,
-      "sha256": "b7482405a525475eb794f17cb5fd9b2fd803ffdbd52d9de816e7ff2db46ceed1"
+      "bytes": 1204,
+      "sha256": "d35e7923cebd62f7d1a30bd7960fae99de26dc5ecb4641b5313b15c1840c29d1"
     },
     {
       "path": "studies/p5-shared-pattern-learning/development_test_review_result.json",
@@ -3258,10 +3265,55 @@
       "path": "studies/p5-shared-pattern-learning/development_quota_preflight.json",
       "bytes": 584,
       "sha256": "189039400d72a593ef86de66e4116e94f59bd13759e7287b8e3bd69aedf308bc"
+    },
+    {
+      "path": "studies/p5-shared-pattern-learning/checkpoint_development_manifest.json",
+      "bytes": 516778,
+      "sha256": "d3bbe8a7e5448e2ba57d081767aababfd055c2b3eb20a03ac6147cef19afb2e1"
+    },
+    {
+      "path": "studies/p5-shared-pattern-learning/checkpoint_development_receipt.json",
+      "bytes": 609,
+      "sha256": "ad55a78b8a047abbffec608ef47137b09bd6bb1e17b2b85a0972d09dfabc8bc1"
+    },
+    {
+      "path": "studies/p5-shared-pattern-learning/development_audit.json",
+      "bytes": 276300,
+      "sha256": "6f8e751e15050561b809e1b49db4a848c73d69dcaee7759f2c023edca80149b8"
+    },
+    {
+      "path": "studies/p5-shared-pattern-learning/development_delivery_audit.json",
+      "bytes": 816,
+      "sha256": "c25675bb05f70c9e34d8539e4a2fea854c3bff20c1984dd2f56fb26953776bcb"
+    },
+    {
+      "path": "studies/p5-shared-pattern-learning/development_final_audit.json",
+      "bytes": 138397,
+      "sha256": "51b30667f380af9072032d71d10dd8e8395d1810d1d853674b4cfcea7f08d8dd"
+    },
+    {
+      "path": "studies/p5-shared-pattern-learning/development_power_plan.json",
+      "bytes": 2121,
+      "sha256": "9809e2d3bb1c2ac23677d2e3ee620909ef119680d9d5df41e1fb290a3ebbfd62"
+    },
+    {
+      "path": "studies/p5-shared-pattern-learning/development_summary.json",
+      "bytes": 3193,
+      "sha256": "547f377c105c86daf826cc6eec6f5dec2118db3b32d2c0f0a70387538a7a0439"
+    },
+    {
+      "path": "studies/p5-shared-pattern-learning/reclaim_development_duplicates.py",
+      "bytes": 6885,
+      "sha256": "3443772e69e9401da1cdc35704b5b97ca55130289b74ee0d03b71edf04b1be30"
+    },
+    {
+      "path": "studies/p5-shared-pattern-learning/science_config.json",
+      "bytes": 7335,
+      "sha256": "383e5abd8008e6affa0df18989c27554b13fe5506c369aa94b0406acae92ed9c"
     }
   ],
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 20,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "20/20 archives covered by recorded GitHub verification; local CRC/SHA256 checks pass"
+  "status": "20/21 archives covered by recorded GitHub verification; local CRC/SHA256 checks pass"
 }

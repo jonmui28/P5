@@ -1,6 +1,6 @@
 {
   "phase": "development",
-  "status": "submitted",
+  "status": "complete",
   "submitted_jobs": 1,
   "job_id": "184809",
   "prepared_at_utc": "2026-12-07T19:31:28.902505+00:00",
@@ -13,5 +13,18 @@
     "worker_seconds": 2400
   },
   "remote_directory": "research-factory-workers/studies/p5-development-e66-ca584133fa663298",
-  "submission_attempt_at_utc": "2026-12-07T19:32:21.542239+00:00"
+  "submission_attempt_at_utc": "2026-12-07T19:32:21.542239+00:00",
+  "worker_status": "complete",
+  "result_delivery_manifest_sha256": "74a18c042ca0d0b5a48a9dcaeb8e1009ec85522acc5a44cc0fecd8cf71992f7e",
+  "result_parts": [
+    {
+      "bytes": 53546268,
+      "name": "result-part-001.zip",
+      "sha256": "287d96699b189b68b6dd03211675fd23698201a9d3a95fb1323a2ba93b048d3c"
+    }
+  ],
+  "aggregate_returned_zip_bytes": 53546268,
+  "collected_at_utc": "2026-12-07T19:33:16.926474+00:00",
+  "final_audit_sha256": "51b30667f380af9072032d71d10dd8e8395d1810d1d853674b4cfcea7f08d8dd",
+  "completed_at_utc": "2026-12-07T19:33:19.462556+00:00"
 }

@@ -12,7 +12,7 @@ def read(p):return json.loads(p.read_text(encoding='utf-8'))
 
 def main():
     phase=sys.argv[1] if len(sys.argv)==2 else ''
-    if phase not in {'preflight','science'}:raise SystemExit('checkpoint_results.py preflight|science')
+    if phase not in {'preflight','development','science'}:raise SystemExit('checkpoint_results.py preflight|development|science')
     state=read(HERE/(phase+'_state.json'));audit=read(HERE/(phase+'_audit.json'))
     if (state['status']!='complete' or not read(HERE/(phase+'_final_audit.json'))['all_checks_pass']
             or audit['status']!='pass' or audit.get('all_independent_checks_pass') is not True):

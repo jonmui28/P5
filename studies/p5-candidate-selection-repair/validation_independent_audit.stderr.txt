@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "C:\Users\jonmu\Documents\Agentic-Research-Factory-v2\tmp\p5-candidate-selection-repair\frozen_validation\trajectory_verifier.py", line 1256, in <module>
+    with threadpool_limits(limits=1):certificate={'diagnostic':audit_diagnostic,'validation':audit_validation,'science':audit_science}[args.phase](args.output,args.config)
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jonmu\Documents\Agentic-Research-Factory-v2\tmp\p5-candidate-selection-repair\frozen_validation\trajectory_verifier.py", line 966, in audit_validation
+    ids,evidence=audit_rollout_history(output/f'heldout-rollout-history-{model}',matrices,prior,fields[offset],initial,2048,902612075000+offset,model)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jonmu\Documents\Agentic-Research-Factory-v2\tmp\p5-candidate-selection-repair\frozen_validation\trajectory_verifier.py", line 557, in audit_rollout_history
+    evidence.append(audit_planning_metadata(folder,row['planning'],chosen,row['audit_files'],context,prior,fantasies,library,model))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jonmu\Documents\Agentic-Research-Factory-v2\tmp\p5-candidate-selection-repair\frozen_validation\trajectory_verifier.py", line 534, in audit_planning_metadata
+    require(len(bindings)==len(audit_files) and set(bindings)==({'coarse-0','fine-0','fine-31'} if require_audit else set()),'Predetermined repaired-policy witness blocks')
+  File "C:\Users\jonmu\Documents\Agentic-Research-Factory-v2\tmp\p5-candidate-selection-repair\frozen_validation\trajectory_verifier.py", line 77, in require
+    raise ValueError(message)
+ValueError: Predetermined repaired-policy witness blocks

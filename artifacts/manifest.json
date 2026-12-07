@@ -17,6 +17,20 @@
       "zip_crc_verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0065-candidate-selection-repair-checkpoint-validation-part-01.zip",
+      "bytes": 65688708,
+      "sha256": "0f926e9a9ea6384d4be81da1170e96ea9def9474c62aed8a7ff138730882c11c",
+      "source_path": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Factory-v2\\output\\p5-experiment-0065-candidate-selection-repair-checkpoint-validation-part-01.zip",
+      "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0065-candidate-selection-repair-checkpoint-validation-part-02.zip",
+      "bytes": 37966918,
+      "sha256": "2f7b5b4e3aa78d2cee47f1b455b81570ac18aa93016463b1f0218d7c767f0f0c",
+      "source_path": "C:\\Users\\jonmu\\Documents\\Agentic-Research-Factory-v2\\output\\p5-experiment-0065-candidate-selection-repair-checkpoint-validation-part-02.zip",
+      "zip_crc_verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -2066,13 +2080,13 @@
     },
     {
       "path": "studies/p5-candidate-selection-repair/STATUS.md",
-      "bytes": 656,
-      "sha256": "aaa5024c369a51cadf00434b32716aa36fcc9bacae06cd01544ba9e8d3789d41"
+      "bytes": 655,
+      "sha256": "1cf95e2a0149f60e9d7db49cdc8a02403880e2a92d0060a77cd7170045fb407d"
     },
     {
       "path": "experiments/0065-p5-candidate-selection-repair.md",
-      "bytes": 1029,
-      "sha256": "e00d6271ac9bccfac8506086ae9dff637640bbb72af19defe391289e7fb7d518"
+      "bytes": 1027,
+      "sha256": "ae55e82759edb0e5694859b93fa242df8d1bc93d93fdadbb36dc647f0a2d0a52"
     },
     {
       "path": "studies/p5-candidate-selection-repair/build_diagnostic_profile.py",
@@ -2171,8 +2185,8 @@
     },
     {
       "path": "studies/p5-candidate-selection-repair/REVIEW.md",
-      "bytes": 16336,
-      "sha256": "a9ee63b6dc2ac1d6015e99f30a3694f3b95e458053dd4039f7fcec8432e6362d"
+      "bytes": 17531,
+      "sha256": "a35e3ff380437faf35ba8e4076cda3850772e5da1dc7ccaa45e986fb803ed8c9"
     },
     {
       "path": "studies/p5-candidate-selection-repair/rollout.py",
@@ -2226,8 +2240,8 @@
     },
     {
       "path": "studies/p5-candidate-selection-repair/trajectory_verifier.py",
-      "bytes": 112071,
-      "sha256": "77cfa4838204209714cff8862b20cd5dcbcd60e7f8466ab70cc9de8aaed208d8"
+      "bytes": 112088,
+      "sha256": "4463118f7521de63a2f648865c7f6c6b5e818dfb2adcff2381641f898e5414ec"
     },
     {
       "path": "studies/p5-candidate-selection-repair/validation_worker.py",
@@ -2266,8 +2280,8 @@
     },
     {
       "path": "studies/p5-candidate-selection-repair/checkpoint_results.py",
-      "bytes": 4284,
-      "sha256": "91d8e7786d504885f6a6e4ccbb242836fac7c79066719772dc5df3eb265fb384"
+      "bytes": 5026,
+      "sha256": "187bff054a579b8acdc677237dab4fc3d433b34cdc306e7cbbc182bc2e62f15b"
     },
     {
       "path": "studies/p5-candidate-selection-repair/diagnostic_audit.json",
@@ -2436,8 +2450,8 @@
     },
     {
       "path": "studies/p5-candidate-selection-repair/validation_state.json",
-      "bytes": 622,
-      "sha256": "b34b43712552fb50fd557269cea3d3028cb9742e44d6bed61532d5bda60ba8fc"
+      "bytes": 1368,
+      "sha256": "90957470bb485914c4d259c2561d48356938b97a92f3e9ed6607e32ba9c05090"
     },
     {
       "path": "studies/p5-candidate-selection-repair/validation_test_review_pass2_result.json",
@@ -2453,10 +2467,110 @@
       "path": "studies/p5-candidate-selection-repair/validation_quota_preflight.json",
       "bytes": 981,
       "sha256": "0f2bc703cad510b5eedf03097bd16c728816be2631b99cd12a71cee125b28ce6"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/checkpoint_validation_manifest.json",
+      "bytes": 860458,
+      "sha256": "ec1a94c1ad5716eca005854295a29efb6fb88b39b81a2c8990e00bf182a130b6"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/checkpoint_validation_receipt.json",
+      "bytes": 895,
+      "sha256": "808c016c48ab3a72976dda1e30a79e977307bee44cc18cafdf68987ce46c1b11"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/reclaim_rehearsal_delivery.py",
+      "bytes": 6314,
+      "sha256": "3197ecf5214aec94427953fbd890d86e779016787d4e67f564922b3641393f1c"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/resource_fixture_result.json",
+      "bytes": 5124,
+      "sha256": "2f591d8ac6208c720e07657953b456cd170c1be43849ba863d1ab3382d14dcdd"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/review_validation_adapter_regression.py",
+      "bytes": 4896,
+      "sha256": "19c6307c4877fe69e9f5311400e3b52d2c41b07f6476eea368592e2293840a07"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/science_config.json",
+      "bytes": 4228,
+      "sha256": "c43775f007371380b39aa6ccc1a7854cb0b1356a36d5bc3502976f22d396e4ec"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/supplemental_validation_verifier.py",
+      "bytes": 112088,
+      "sha256": "4463118f7521de63a2f648865c7f6c6b5e818dfb2adcff2381641f898e5414ec"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/validation_audit.json",
+      "bytes": 847582,
+      "sha256": "cd8744ade7d5f2834f909b7dec9ff366d4cab36cf3e5027046508bdfcfb30bde"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/VALIDATION_AUDITOR_CORRECTION.md",
+      "bytes": 3948,
+      "sha256": "75b8c6feee7b4a62565c4bff0b97ebec7449cd555c15455cba56eb3a83299efc"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/validation_auditor_schema_regression.json",
+      "bytes": 2288,
+      "sha256": "dfcb869d15443d47541ff05faadc6a0c902702bc2cc079f5119288b2d3469b6a"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/validation_audit_failed_attempt.json",
+      "bytes": 1202,
+      "sha256": "0408d7ef080b177cf78433f5186705283a423c7bf40c2a62c8e17cc64150d3af"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/validation_audit_unaugmented.json",
+      "bytes": 845040,
+      "sha256": "42e46201b298db1d589022f121aa191717af2dc39b3576687e7bb65e3f653e5f"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/validation_delivery_audit.json",
+      "bytes": 1630,
+      "sha256": "2fc96c8b04e91f281f13967dbfb9f35cd49265d9f6c92b039ba75804cf29c42c"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/validation_final_audit.json",
+      "bytes": 269639,
+      "sha256": "7dc8e7f2721fc745a733e6ff51876c7485d52160785a1f0ae2b9d5dc8c2f5dea"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/validation_independent_audit.stderr.txt",
+      "bytes": 2056,
+      "sha256": "49184aadb5da5ee1d6e4359dc4a30c53920a5a02e14456f6609b127b70a8414e"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/validation_independent_audit.stdout.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/validation_summary.json",
+      "bytes": 5571,
+      "sha256": "d6f77da2bb248d13f1479026bf107fd4fba0ef83a3ab6d0ff76a1c8d8046ce6c"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/validation_supplemental_audit.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/validation_supplemental_audit.stdout.json",
+      "bytes": 131,
+      "sha256": "df93491a5ddd99713db2edcded8b06945e47d5a0d5c61e885d7a39a79acf7779"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/verify_github_backups.py",
+      "bytes": 2500,
+      "sha256": "8b40e099dc44aea7f49f1efe6afab86bf3e10be85a9202ec98ac0faec1a111f6"
     }
   ],
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 10,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "10/10 archive objects covered by the recorded GitHub verification; all local CRC/SHA256 checks pass"
+  "status": "10/12 archive objects covered by the recorded GitHub verification; all local CRC/SHA256 checks pass"
 }

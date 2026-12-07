@@ -530,7 +530,7 @@ def audit_planning_metadata(folder,metadata,chosen,audit_files,context,prior,fan
                     row['antithetic_order']=='positive_rows_then_negative_rows' and row['return_semantics']=='RB_final_expected_confirmed_best','Ordered lean repaired-policy block provenance')
             for key in ('paths_sha256','terminal_returns_sha256','worlds_sha256'):require(isinstance(row[key],str) and len(row[key])==64,'Full producing-host digest provenance')
             blocks[label+'-'+str(i)]=row
-    bindings={str(row.get('id',row.get('block_id'))):row for row in audit_files}
+    bindings={str(row.get('id',row.get('block_id',row.get('block')))):row for row in audit_files}
     require(len(bindings)==len(audit_files) and set(bindings)==({'coarse-0','fine-0','fine-31'} if require_audit else set()),'Predetermined repaired-policy witness blocks')
     witnesses=[];ids=sorted(set([leader,chosen,ei_choice,ivr_choice]+available[:3].tolist()))
     for label,binding in bindings.items():

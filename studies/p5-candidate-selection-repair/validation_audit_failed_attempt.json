@@ -1,0 +1,19 @@
+{
+  "status": "auditor_schema_adapter_error_not_experiment_failure",
+  "frozen_verifier_sha256": "77cfa4838204209714cff8862b20cd5dcbcd60e7f8466ab70cc9de8aaed208d8",
+  "supplemental_verifier_sha256": "4463118f7521de63a2f648865c7f6c6b5e818dfb2adcff2381641f898e5414ec",
+  "original_literal": "row.get('id',row.get('block_id'))",
+  "corrected_literal": "row.get('id',row.get('block_id',row.get('block')))",
+  "occurrences_changed": 1,
+  "all_other_verifier_bytes_identical": true,
+  "frozen_producer": "validation_worker.py:183",
+  "frozen_producer_sha256": "31c988529f55d7c3528a4923536fb24d450ad5461d26d9b51ac4a27084eb9c0d",
+  "producer_contract": "Rollout history audit_files use block; production uses id; scientific events use block_id.",
+  "failure": "Predetermined repaired-policy witness blocks: original adapter omitted the producer block key.",
+  "failed_stderr_sha256": "49184aadb5da5ee1d6e4359dc4a30c53920a5a02e14456f6609b127b70a8414e",
+  "failed_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "runtime8_or_outputs_changed": false,
+  "statistical_math_policy_or_tolerance_changes": false,
+  "new_jobs": 0,
+  "new_scientific_fields": 0
+}

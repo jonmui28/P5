@@ -251,3 +251,23 @@ remaining-budget gates. It adds no job, no source-policy repair, no efficacy
 claim and no science-stage approval. A complete independently audited ten-
 context numerical pass and same32-library rehearsal remain prerequisites for
 a separate scientific-stage review. No bound implementation edits remain.
+
+
+## Completed combined validation/rehearsal audit
+
+Job184287 completed and the independently audited phase1 certificate is PASS.
+All ten registered contexts certify fixedfine2048 with the registered tolerance
+and first-certification stopping. Complete same32-library rehearsal passes128
+full episodes and all source/receipt/forecast/curve/known-GP/registered-bootstrap
+consistency checks. Fake optimizer outcomes were not used to choose or alter
+the already frozen scientific policy. Positive numerical/resource results do
+not themselves establish optimizer benefit.
+
+The frozen77cfa... auditor required an exact one-expression schema fallback
+for producer history key block; supplemental4463118f... differs in no other
+byte. VALIDATION_AUDITOR_CORRECTION.md and the final certificate bind the
+original failure, source evidence, missing/duplicate/unknown-key regressions
+and complete supplemental rerun. Statistical and scientific code/tolerances
+remain unchanged. The independent two-part delivery audit additionally checks
+every compressed/decompressed/extracted member hash and saved job/source/
+terminal receipt. No scientific-stage approval is implied by this section.

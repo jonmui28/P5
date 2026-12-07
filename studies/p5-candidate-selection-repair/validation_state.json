@@ -1,6 +1,6 @@
 {
   "phase": "validation",
-  "status": "submitted",
+  "status": "complete",
   "submitted_jobs": 1,
   "job_id": "184287",
   "prepared_at_utc": "2026-12-07T08:14:46.820930+00:00",
@@ -13,5 +13,23 @@
     "worker_seconds": 12600
   },
   "remote_directory": "research-factory-workers/studies/p5-validation-e65-32f9a8b81545dfca",
-  "submission_attempt_at_utc": "2026-12-07T08:15:35.903227+00:00"
+  "submission_attempt_at_utc": "2026-12-07T08:15:35.903227+00:00",
+  "worker_status": "complete",
+  "result_delivery_manifest_sha256": "df9e54bb5d55ed48dfe59154e659e2fa9bf6b4bb186db0430c1cd61ceb391443",
+  "result_parts": [
+    {
+      "bytes": 54077141,
+      "name": "result-part-001.zip",
+      "sha256": "a51beac2ce305ffa2a31bb3a9e81adc55d23c74aac503bf98e53f9393bb5551c"
+    },
+    {
+      "bytes": 48293099,
+      "name": "result-part-002.zip",
+      "sha256": "f07684deb26cf7420db85a89cb8010bd2caceedbbf69bd4debf7a8c20a49d4fb"
+    }
+  ],
+  "aggregate_returned_zip_bytes": 102370240,
+  "collected_at_utc": "2026-12-07T09:58:42.244365+00:00",
+  "final_audit_sha256": "7dc8e7f2721fc745a733e6ff51876c7485d52160785a1f0ae2b9d5dc8c2f5dea",
+  "completed_at_utc": "2026-12-07T09:59:55.645417+00:00"
 }

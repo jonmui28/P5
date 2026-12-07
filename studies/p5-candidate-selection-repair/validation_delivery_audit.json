@@ -1,0 +1,31 @@
+{
+  "schema_version": "p5_e65_independent_complete_delivery_audit_v1",
+  "status": "pass",
+  "phase": "validation",
+  "job_id": "184287",
+  "all_delivery_checks_pass": true,
+  "parts": [
+    {
+      "bytes": 54077141,
+      "name": "result-part-001.zip",
+      "sha256": "a51beac2ce305ffa2a31bb3a9e81adc55d23c74aac503bf98e53f9393bb5551c"
+    },
+    {
+      "bytes": 48293099,
+      "name": "result-part-002.zip",
+      "sha256": "f07684deb26cf7420db85a89cb8010bd2caceedbbf69bd4debf7a8c20a49d4fb"
+    }
+  ],
+  "aggregate_returned_zip_bytes": 102370240,
+  "logical_files": 2569,
+  "result_files_excluding_envelope": 2568,
+  "delivery_manifest_sha256": "df9e54bb5d55ed48dfe59154e659e2fa9bf6b4bb186db0430c1cd61ceb391443",
+  "freeze_sha256": "32f9a8b81545dfca82cdd93f9b35959ea632fa8197bd8bee0dcdb6e43300ef68",
+  "validation_final_audit_sha256": "7dc8e7f2721fc745a733e6ff51876c7485d52160785a1f0ae2b9d5dc8c2f5dea",
+  "validation_state_sha256": "90957470bb485914c4d259c2561d48356938b97a92f3e9ed6607e32ba9c05090",
+  "validation_config_sha256": "98d35310a16c25dea4c00b3eca03c21dbfc9c15c8b0a66bf9716554000bf1750",
+  "worker_envelope_sha256": "78043423e27c52120edf9252f9c0df7c9376584c6ef69e0814d2eacfe902e184",
+  "final_checks_passed": 2582,
+  "saved_scheduler_receipt": "184287|COMPLETED|0:0|6072|16G|8|225",
+  "scope": "Independent streaming SHA verification of BOTH physical parts, repeated metadata, complete nonoverlapping member inventory, every compressed/decompressed/extracted byte hash, saved job/freeze/source/terminal receipts. No GP fits, new field draws, remote queries, or efficacy selection."
+}

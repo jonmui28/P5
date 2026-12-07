@@ -26,6 +26,16 @@ def main():
     files.extend(HERE/name for name in [phase+'_state.json',phase+'_audit.json',phase+'_final_audit.json'])
     for name in ['DIAGNOSTIC_FINDINGS.md','diagnostic_results.png','DIAGNOSTIC_AUDITOR_CORRECTION.md','supplemental_diagnostic_verifier.py']:
         if (HERE/name).is_file():files.append(HERE/name)
+    if phase=='validation':
+        for name in ['supplemental_validation_verifier.py','validation_audit_failed_attempt.json',
+                'validation_independent_audit.stdout.json','validation_independent_audit.stderr.txt',
+                'review_validation_adapter_regression.py','validation_auditor_schema_regression.json',
+                'validation_delivery_audit.json','validation_supplemental_audit.stdout.json',
+                'validation_supplemental_audit.stderr.txt','validation_audit_unaugmented.json',
+                'VALIDATION_AUDITOR_CORRECTION.md']:
+            path=HERE/name
+            if not path.is_file():raise ValueError('Complete supplemental audit provenance required: '+name)
+            files.append(path)
     part_metadata=HERE/(phase+'_result_parts/result_parts.json')
     if part_metadata.exists():files.append(part_metadata)
     files=sorted(set(files));groups=[];group=[];size=0

@@ -1,0 +1,53 @@
+{
+  "schema_version": "p5_e65_validation_auditor_schema_regression_v1",
+  "status": "pass",
+  "checks": [
+    {
+      "model": "composition",
+      "original_fails_on_actual_producer_key": true,
+      "accepted_key_spellings": [
+        "id",
+        "block_id",
+        "block"
+      ],
+      "missing_duplicate_unknown_sets_rejected": [
+        "missing",
+        "duplicate",
+        "unknown"
+      ],
+      "all_policy_tables_and_three_raw_pair_witnesses_checked": true
+    },
+    {
+      "model": "near",
+      "original_fails_on_actual_producer_key": true,
+      "accepted_key_spellings": [
+        "id",
+        "block_id",
+        "block"
+      ],
+      "missing_duplicate_unknown_sets_rejected": [
+        "missing",
+        "duplicate",
+        "unknown"
+      ],
+      "all_policy_tables_and_three_raw_pair_witnesses_checked": true
+    }
+  ],
+  "original_frozen_verifier_sha256": "77cfa4838204209714cff8862b20cd5dcbcd60e7f8466ab70cc9de8aaed208d8",
+  "supplemental_verifier_sha256": "4463118f7521de63a2f648865c7f6c6b5e818dfb2adcff2381641f898e5414ec",
+  "all_other_verifier_bytes_identical": true,
+  "script_sha256": "19c6307c4877fe69e9f5311400e3b52d2c41b07f6476eea368592e2293840a07",
+  "runtime8_sha256_unchanged": {
+    "generator.py": "bdc177dfbc4c440ddab6c675fec6845183e03ad8bdb4a091f5f74ecdeff9a91b",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "4c08c4b1b681ad57b1921377038ce564ce010f4f01e6fddc2ab0a62fbd8471f6",
+    "controller.py": "b2badebfe6affcbe11b2f990de4e81215c59b418d8c34bfc6eb2d6605902d6c8",
+    "worker.py": "badd058c89e523f93ee28da6a7c5fcd5ee0b90793063c2b6bb303d97409fa5bd",
+    "validation_worker.py": "31c988529f55d7c3528a4923536fb24d450ad5461d26d9b51ac4a27084eb9c0d",
+    "resource_fixture.py": "1c2c1ae1c4d8140ff5b17e786904f03e1d67da658d2335cbf701e052feff5df6",
+    "diagnostic_worker.py": "e425d11614b727c747581b18d8d0896955a24b9ae5f04e40da83d1f015a25f8b"
+  },
+  "new_scientific_library_draws": 0,
+  "new_hyperparameter_fits": 0,
+  "scope": "Two mathematical toy acquired-data contexts, conditional algorithmic fantasies and fixed schema spellings; identical selection/math/tolerances, missing/duplicate/unknown witnesses remain rejected."
+}

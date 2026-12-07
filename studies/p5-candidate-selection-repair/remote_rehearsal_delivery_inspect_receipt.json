@@ -1,0 +1,40 @@
+{
+  "action": "inspect",
+  "verified_files": [
+    {
+      "relative_path": "research-factory-workers/studies/p5-validation-e65-32f9a8b81545dfca/result-part-001.zip",
+      "sha256": "a51beac2ce305ffa2a31bb3a9e81adc55d23c74aac503bf98e53f9393bb5551c",
+      "bytes": 54077141
+    },
+    {
+      "relative_path": "research-factory-workers/studies/p5-validation-e65-32f9a8b81545dfca/result-part-002.zip",
+      "sha256": "f07684deb26cf7420db85a89cb8010bd2caceedbbf69bd4debf7a8c20a49d4fb",
+      "bytes": 48293099
+    },
+    {
+      "relative_path": "research-factory-workers/studies/p5-validation-e65-32f9a8b81545dfca/result_parts.json",
+      "sha256": "df9e54bb5d55ed48dfe59154e659e2fa9bf6b4bb186db0430c1cd61ceb391443",
+      "bytes": 701733
+    }
+  ],
+  "unique_evidence_deleted": false,
+  "verified_remote_commit": "031323653702d7376f59557bb6479ae819fcd69c",
+  "backup_archives": [
+    {
+      "path": "artifacts/p5-experiment-0065-candidate-selection-repair-checkpoint-validation-part-01.zip",
+      "git_blob_sha": "4fa26f6e0bb83031af1d56d8bdba026ca2ebf5cb",
+      "bytes": 65688708,
+      "sha256": "0f926e9a9ea6384d4be81da1170e96ea9def9474c62aed8a7ff138730882c11c",
+      "verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0065-candidate-selection-repair-checkpoint-validation-part-02.zip",
+      "git_blob_sha": "5ae6f09e9a1904e47cf34e01aa97a3cd7a8e8080",
+      "bytes": 37966918,
+      "sha256": "2f7b5b4e3aa78d2cee47f1b455b81570ac18aa93016463b1f0218d7c767f0f0c",
+      "verified": true
+    }
+  ],
+  "all_original_local_parts_retained": true,
+  "all_unique_members_backed_up": 2570
+}

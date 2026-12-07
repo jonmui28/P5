@@ -2405,8 +2405,8 @@
     },
     {
       "path": "studies/p5-candidate-selection-repair/checkpoint_backup_verification.json",
-      "bytes": 13476,
-      "sha256": "b089fe093a89fb6d8e3606283368365b4586a8478a414fec70c0437d97c95158"
+      "bytes": 3928,
+      "sha256": "db6380f17489ce8b58861293e6663f5dddfd564fdea9d53505294ad1c1327aaa"
     },
     {
       "path": "studies/p5-candidate-selection-repair/multipart_headroom_preflight.json",
@@ -2475,8 +2475,8 @@
     },
     {
       "path": "studies/p5-candidate-selection-repair/checkpoint_validation_receipt.json",
-      "bytes": 895,
-      "sha256": "808c016c48ab3a72976dda1e30a79e977307bee44cc18cafdf68987ce46c1b11"
+      "bytes": 1269,
+      "sha256": "eb51519952b0c3e83fc76bf27e20eb72c0b44a044ba57040124a298443468ac8"
     },
     {
       "path": "studies/p5-candidate-selection-repair/reclaim_rehearsal_delivery.py",
@@ -2567,10 +2567,30 @@
       "path": "studies/p5-candidate-selection-repair/verify_github_backups.py",
       "bytes": 2500,
       "sha256": "8b40e099dc44aea7f49f1efe6afab86bf3e10be85a9202ec98ac0faec1a111f6"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/github_validation_checkpoint_tree.json",
+      "bytes": 3232,
+      "sha256": "454a12331c3cf891e82acaa4f11df1034171b11114513bf26e0bacade6fa1112"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/remote_rehearsal_delivery_delete_receipt.json",
+      "bytes": 1648,
+      "sha256": "4ad610bf9b8049e61ccca4d3a616fd0e30063042f7adf6adb072b8f281dd0114"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/remote_rehearsal_delivery_inspect_receipt.json",
+      "bytes": 1649,
+      "sha256": "73097bb454c1aaf577ea3f39695f57416468d4ff3f13dfe149bbfe2ac032bed0"
+    },
+    {
+      "path": "studies/p5-candidate-selection-repair/science_test_review_result.json",
+      "bytes": 4368,
+      "sha256": "cd6dbea80789677da7393457374d5e434402b382d122ec79a1062f0a8819f439"
     }
   ],
   "archive_hash_algorithm": "sha256",
-  "verified_remote_archives": 10,
+  "verified_remote_archives": 12,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "10/12 archive objects covered by the recorded GitHub verification; all local CRC/SHA256 checks pass"
+  "status": "12/12 archive objects covered by the recorded GitHub verification; all local CRC/SHA256 checks pass"
 }

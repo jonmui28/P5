@@ -43,6 +43,11 @@
     "Sshared_Snull_same_marginal_mixture_law_not_same_finite_histogram": true,
     "Y_Sshared_independent_conditional_on_thetaY": true,
     "pointwise_linear_property_source_covariance": 0,
+    "all_fixed_index_unconditional_prior_Yi_Sj_crosscovariance": 0,
+    "fixed_index_scalar_pairs_marginally_independent": true,
+    "dependence_lives_in_spatial_vector_shared_covariance_pattern": true,
+    "single_source_scalar_theta_identifiability": false,
+    "prior_fixed_index_identity_not_extended_to_posterior_or_adaptive_indices": true,
     "new_property_law_not_claimed_equal_to_E60_E65": true
   },
   "arms": ["property_only_ei", "shared_pattern_ei", "independent_source_null_ei", "known_pattern_oracle_ei"],
@@ -83,6 +88,7 @@
     "realized_initial_theta_resolved_cases_retained": true
   },
   "stage1_sequence": ["prior_only_prerequisite", "full_fake_max256_resource_rehearsal", "preDEV_remaining_work_admission", "independent_DEV64_full_episodes", "variance_only_size_receipt"],
+  "safety_literal_resource_stop_may_precede_native_prior_calculation_and_have_no_gate_artifact": true,
   "resource_rehearsal": {
     "fixed_libraries": 256,
     "arms": 4,
@@ -93,7 +99,12 @@
     "fullfake_seconds_at_most": 4200,
     "beforeDEV_rule": "elapsed_stage+1.25*(64/256)*Tfake256+300<=4200",
     "preflight_hard_seconds": 4800,
+    "prior_resource_DEV_variance_acceptance_seconds": 4200,
     "reserve_seconds": 600,
+    "preDEV_ZIP_projection": "ceil(1.10*1.25*measured_fullfake_ZIP)+27MiB+24MiB<=256MiB",
+    "repeated_delivery_metadata_allowance_mib": 27,
+    "global_outer_log_reserve_mib": 24,
+    "ZIP_projection_padding_frozen_before_measurement_not_formal_compression_bound": true,
     "covers_selected128_or256_without_second_fake": true,
     "empirical_runtime_and_compression_not_future_guarantees": true
   },
@@ -186,6 +197,7 @@
     "maximum_part_mib": 128,
     "logical_group_mib": 64,
     "maximum_parts": 9,
+    "maximum_common_delivery_metadata_mib": 3,
     "minimum_HOME_free_mib": 384,
     "minimum_private_scratch_free_gib": 4,
     "local_native_gate_or_field_draw_for_design_selection": false
@@ -194,9 +206,25 @@
     "float64_component_mean_variance_EI_weights_eligible": true,
     "prequery_commitments_receipts_complete_curves": true,
     "exact_null_content_sharing_with_hashes_reconstruction_permitted": true,
+    "forecast_aliasing_used": true,
+    "forecast_alias_scope": "same-library independent_source_null_ei forecast -> property_only_ei only",
+    "alias_predicate": "all6arrays AND fullNPZbytes/hash/size EXACT; all4completeforecastscomputed",
+    "alias_descriptors": ["forecast_aliases.json", "forecast_alias.json", "record.snapshot_alias_file", "record.snapshot_storage=exact_null_alias_v1"],
+    "alias_indirection": "one hop; logicalsnapshotpaths retained; canonical same-library propertyonly",
+    "equal_arrays_but_NPZbytes_differ": "retainboth; actualIOadmission decides; no tolerance",
+    "literal_histories_receipts_sourceweights_loglikelihoods_preserved": true,
+    "unaliased_literal_raw_safe_upper_bytes": 532531728,
+    "raw_safe_claim_does_not_require_alias_success": true,
     "literal_full_IO_inventory_and_sourcebound_resource_proof_before_start": true,
     "source_config_resource_review_hashes_separate_no_selfhash": true,
     "historical_unique_evidence_or_old_outcomes_modified": false
   },
-  "exact_source_configuration_resource_and_approval_pins": null
+  "configuration_certificate_contract": {
+    "stage_binding_both_phases": ["scientific_spec_path", "scientific_spec_sha256"],
+    "inputs_sha256_binds": "SCIENTIFIC_SPEC.json",
+    "preflight_summary_and_certificate_export": ["scientific_spec_sha256", "model_specification", "policy_specification", "implementation_sha256", "scientific_admission_pass", "selected_library_count"],
+    "science_CLI_compares_complete_objects_spec_digest_source6_and_selectedN_before_any_field": true,
+    "config_proof_or_approval_backhashes_not_embedded_to_avoid_circularity": true
+  },
+  "external_source_configuration_resource_and_approval_pins": "Root-owned external freeze/review manifests; separate from the spec that configurations themselves hash"
 }

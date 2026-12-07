@@ -119,15 +119,57 @@ def repair_resource_report(diagnostic):
         raise ValueError('Resource-only terminal outcome needs an explicit source-bound rejection receipt.')
     if (HERE / 'validation_final_audit.json').exists() or (HERE / 'science_final_audit.json').exists():
         raise ValueError('Diagnostic-only resource stop contradicts a completed later-stage audit.')
-    conclusion = ('The diagnostic completed with verified integrity, but the repaired policy was not '
-        'admitted by its prospective time/I/O proof. No fresh numerical context or scientific episode '
-        'ran. This is feasibility evidence, not an optimizer efficacy failure.')
-    save('FINDINGS.md', '# Experiment 65: repair resource stop\n\n' + conclusion + '\n\n'
-        + 'Recorded reason: ' + receipt['reason'] + '\n\nSee DIAGNOSTIC_FINDINGS.md for the saved-state '
-        'decomposition. The diagnosis need not be favorable; no further repair or job is automatic.\n')
+    profile = read(HERE / 'validation_resource_profile.json')
+    storage = read(HERE / 'STORAGE_PROFILE.json')
+    raw_cap = storage['maximum_raw_output_mib'] * 1024**2
+    zip_cap = storage['maximum_returned_zip_mib'] * 1024**2
+    raw_bound = profile['output_upper_bound_bytes']; zip_bound = profile['zip_upper_bound_bytes']
+    fixture = profile.get('entropy_ZIP_fixture', {})
+    zip_stop = zip_bound > zip_cap
+    conclusion = ('The diagnostic completed with verified integrity. The repaired policy was not '
+        'admitted because its prospective evidence ZIP estimate exceeded the unchanged archive cap. '
+        'No fresh validation context or scientific episode ran. This is an evidence-packaging limit, '
+        'not a hardware failure or a test of method efficacy.' if zip_stop else
+        'The diagnostic completed with verified integrity, but the repaired policy was not admitted '
+        'by its prospective time/I/O proof. No fresh validation context or scientific episode ran. '
+        'This is feasibility evidence, not an optimizer efficacy failure.')
+    lines = ['# Experiment 65: repair resource stop', '', conclusion, '',
+        'Recorded reason: ' + receipt['reason'], '',
+        '| Retained evidence admission | Bytes | Unchanged cap, bytes |', '|---|---:|---:|',
+        '| Literal raw-output bound | {:,} | {:,} |'.format(raw_bound, raw_cap),
+        '| Representative coupled ZIP estimate, before final10% cushion | {} | {:,} |'.format(
+            format(fixture['empirical_sum_bytes'], ',') if fixture.get('empirical_sum_bytes') is not None else 'not recorded', zip_cap),
+        '| Padded prospective ZIP estimate | {:,} | {:,} |'.format(zip_bound, zip_cap), '',
+        'The raw bound fits; the prospective compressed estimate does not. The ZIP values are a '
+        'source-identical coupled-fixture estimate with padding, not the size of a completed validation '
+        'archive or a formal compression guarantee. No archive cap, padding, policy, encoding, retained '
+        'evidence layout, seed or numerical tolerance was relaxed after seeing this result.', '',
+        'The saved-state diagnostic nominated W={}. At the final registered262144-world prefix:'.format(
+            diagnostic['summary']['independently_refined_old24_nominee']), '',
+        '| Conditional full-horizon utility contrast | Mean | Approximate simultaneous interval |', '|---|---:|---|']
+    for key, label in DIAGNOSTIC_CONTRASTS:
+        row = diagnostic['summary']['looks'][-1]['contrasts'][key]
+        lo, hi = row['approximate_simultaneous_interval']
+        lines.append('| {} | {:+.8f} | [{:+.8f}, {:+.8f}] |'.format(label, row['mean'], lo, hi))
+    lines += ['', 'The within-old24 improvement W−572 remains uncertain. Historical416 beats the '
+        'independently refined nominee W, but this does not prove that every old24 action is inadequate '
+        'or uniquely separate candidate coverage from sampling error. Neither W nor416 is a certified '
+        'true optimizer. These are development-only expected remaining-eight-experiment utilities, '
+        'not twenty-experiment optimizer-performance results.', '',
+        '![Saved diagnostic contrasts at all three registered prefixes](diagnostic_results.png)', '',
+        'See DIAGNOSTIC_FINDINGS.md for all prefixes and the audit scope. The repaired all-domain '
+        'screening policy did not reach fresh validation, so it remains uncertified. This study gives '
+        'no new dataset-condition, structural-information-benefit or physical-transfer conclusion. '
+        'No further repair, replacement job or scientific campaign follows automatically.', '']
+    save('FINDINGS.md', '\n'.join(lines))
     public = {'experiment_number': 65, 'status': 'repair_resource_stop', 'conclusion': conclusion,
         'diagnostic': diagnostic['public'], 'validation_job_id': None, 'science_job_id': None,
-        'scientific_episodes': 0, 'numerical_contexts_recorded': 0, 'resource_admission_receipt': receipt}
+        'scientific_episodes': 0, 'numerical_contexts_recorded': 0, 'resource_admission_receipt': receipt,
+        'evidence_admission': {'raw_bound_bytes': raw_bound, 'raw_cap_bytes': raw_cap,
+            'coupled_ZIP_estimate_bytes': fixture.get('empirical_sum_bytes'),
+            'padded_ZIP_estimate_bytes': zip_bound, 'ZIP_cap_bytes': zip_cap,
+            'prospective_estimate_not_completed_validation_archive': True},
+        'figure': 'diagnostic_results.png'}
     save_public(public)
     return public
 
@@ -137,14 +179,15 @@ def plot_diagnostic(looks):
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
     fig, axes = plt.subplots(1, 3, figsize=(13.4, 4.8), layout='constrained')
-    for ax, (key, label) in zip(axes, DIAGNOSTIC_CONTRASTS):
+    titles = ('Within old24: W - 572', 'Reference vs refined: 416 - W', 'Total reference gap: 416 - 572')
+    for ax, (key, _), title in zip(axes, DIAGNOSTIC_CONTRASTS, titles):
         for i, look in enumerate(looks):
             row = look['contrasts'][key]; lo, hi = row['approximate_simultaneous_interval']
             ax.hlines(i, lo, hi, color='#2474b5', lw=2)
             ax.plot(row['mean'], i, 'o', color='#2474b5')
         ax.axvline(0, color='#777777', lw=1)
         ax.set(yticks=range(3), yticklabels=[format(row['fantasies'], ',') for row in looks],
-            xlabel='Expected terminal utility difference', ylabel='Validation worlds', title=label)
+            xlabel='Expected terminal utility difference', ylabel='Validation worlds', title=title)
         ax.invert_yaxis(); ax.grid(alpha=.2)
     fig.suptitle('Experiment 65: saved-state development diagnostic — not optimization efficacy')
     fig.savefig(HERE / 'diagnostic_results.png', dpi=170); plt.close(fig)
@@ -315,8 +358,50 @@ def validation_conclusion(outcome, summary):
             "passed. Scientific comparison is pending; this is not optimization-efficacy evidence.")
 
 
+def versioned_delivery():
+    """Read reviewed versioned admission metadata; no compression experiment."""
+    original = HERE / 'validation_resource_profile.json'
+    original_hash = sha256(original.read_bytes()).hexdigest()
+    if original_hash != '125e7e0969041acff436a03ce09063c0dad597c5c11a034c7f90c4ff68cbd886':
+        raise ValueError('Original whole128MiB admission must remain byte-identical.')
+    old = read(original)
+    config = read(HERE / 'validation_config.json'); binding = config['stage_binding']
+    profile_path = inside(HERE, binding['resource_profile_path'])
+    if sha256(profile_path.read_bytes()).hexdigest() != binding['resource_profile_sha256']:
+        raise ValueError('Amended proof differs from reviewed stage configuration.')
+    profile = read(profile_path)
+    expected = {'archive_format': 'p5_bounded_result_parts_v1',
+        'maximum_part_zip_bytes': 128*1024**2, 'max_aggregate_zip_bytes': 256*1024**2,
+        'maximum_parts': 5, 'logical_group_bytes': 64*1024**2,
+        'inner_rehearsal_max_zip_bytes': 256*1024**2}
+    if any(profile.get(key) != value for key, value in expected.items()):
+        raise ValueError('Stage delivery bounds differ from the prospective amendment.')
+    if old['all_resource_checks_pass'] is not False or profile['all_resource_checks_pass'] is not True:
+        raise ValueError('Original nonpass/new admission must remain separate outcomes.')
+    return {'original_whole128MiB_admission': 'nonpass', 'original_proof_sha256': original_hash,
+        'original_padded_ZIP_estimate_bytes': old['zip_upper_bound_bytes'],
+        'amended_proof_sha256': binding['resource_profile_sha256'],
+        'amended_aggregate_ZIP_estimate_bytes': profile['zip_upper_bound_bytes'],
+        'new_admission': 'prospective_pass_not_scientific_success',
+        'HOME_floor_MiB': 384, 'raw_cap_MiB': 256, **expected}
+
+
+def delivery_paragraph(delivery):
+    return ('Delivery chronology: original whole128MiB admission remains NONPASS (padded estimate '
+        '{:,}bytes). Before fresh contexts a separately reviewed delivery-only amendment allowed '
+        'at most5 parts, each<=128MiB and aggregate<=256MiB, logical groups<=64MiB and HOME '
+        'headroom384MiB. The amended estimate{:,}bytes includes the registered multipart metadata '
+        'allowance. Actual part/aggregate/inventory guards still apply. Inner rehearsal ZIP bound '
+        'is256MiB; raw256MiB/RSS12GiB, policy, seeds, cohort, compute caps and0.01 tolerance are '
+        'unchanged. This is prospective transport admission, not a retrospective pass or scientific '
+        'result. The exact two-file I/O/lineage whitelist preserves the original diagnostic producer; '
+        'six runtime files remain byte-identical. See STORAGE_AMENDMENT.md and versioned receipts.').format(
+            delivery['original_padded_ZIP_estimate_bytes'], delivery['amended_aggregate_ZIP_estimate_bytes'])
+
+
 def validation_report():
     audit, final = audits("validation")
+    delivery = versioned_delivery()
     root = HERE / "validation_result" / "output"
     summary = read(root / "validation_summary.json")
     if summary.get("completed") is not True:
@@ -350,10 +435,11 @@ def validation_report():
             final["job_id"], outcome.replace("_", " ").upper()), "", conclusion, "",
         "The all-domain coarse-F64/16-action fine-F2048 repair was fixed prospectively. DEV is a first preflight gate, not tuning or an efficacy "
         "screen. All fields are fresh; Experiment 64's failed gates remain unchanged.", "",
+        delivery_paragraph(delivery), "",
         "Before DEV or formal approval, 64 libraries were excluded by the prospective combined-output "
-        "I/O bound: it exceeded the unchanged 256-MiB raw cap, while 32 fit the existing raw/ZIP caps. "
+        "I/O bound: it exceeded the unchanged 256-MiB raw cap;32 remained the only admissible cohort. "
         "This is not a 64-library runtime, local-timing, numerical-accuracy or efficacy result. "
-        "No storage or quota guard was relaxed.", "",
+        "The delivery amendment is prospective and versioned above.", "",
         "Resource admission uses Locust target timings AND the prospective combined-I/O proof. "
         "Before DEV, the only admissible 32-library cohort "
         "must pass P(L)=120+1.25*L*sum(four eight-copy service times)<=6600 seconds AND the "
@@ -465,6 +551,7 @@ def validation_report():
         "science_job_id": None, "fine_fantasies": 2048, "coarse_fantasies": 64, "target_only_resource_eligibility": True,
         "scientific_jobs_started": 0,
         "worker_elapsed_seconds": summary.get("elapsed_seconds"),
+        "delivery_version_history": delivery,
         "max_science_libraries_by_io": MAX_SCIENCE_LIBRARIES_BY_IO,
         "64_library_exclusion_reason": "prospective_combined_IO_bound_not_runtime_or_accuracy",
         "decision_payload_storage_protocol": "canonical_prequery_jsonl_v1",
@@ -604,7 +691,8 @@ def science_report(validation):
         "six common initialization experiments.".format(
             validation["final"]["job_id"], final["job_id"], len(records), config["library_count"]),
         "The 32-library size was fixed by prospective combined-I/O bounds before outcomes; 64 was "
-        "excluded by output volume, not by target timing or accuracy. Storage caps were unchanged.",
+        "excluded by output volume, not by target timing or accuracy.",
+        delivery_paragraph(validation["public"]["delivery_version_history"]),
         "", "**" + conclusion + "**", "",
         "| Policy | Mean terminal confirmed simple regret | Finite-pool optima found |",
         "|---|---:|---:|", *arm_table, "",
@@ -656,7 +744,8 @@ def science_report(validation):
         "and history decisions reference their 1-based line and hash. Receipt events remain literal. "
         "The frozen independent audit checks expansion/roundtrip and all source hashes; this report "
         "does not resolve commitments into a new model or redraw any field. The 32-library cap and "
-        "raw/ZIP hard gates were not relaxed by storage deduplication.", "",
+        "raw hard cap remains unchanged; the separate prospective multipart amendment is recorded "
+        "above rather than attributed to lossless deduplication.", "",
         "Exact-byte aliases are confined to the earlier timing-profile evidence, with logical "
         "inventory and hashes checked by the independent audit. The scientific/full-fake episode "
         "trees are not byte-aliased; their decision payload references are the separate lossless "

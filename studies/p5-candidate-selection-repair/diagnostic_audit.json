@@ -1,0 +1,312 @@
+{
+  "schema_version": "p5_candidate_selection_repair_diagnostic_audit_v1",
+  "phase": "diagnostic",
+  "status": "pass",
+  "audit_integrity_verified": true,
+  "diagnostic_protocol_completed": true,
+  "all_registered_looks_complete": true,
+  "favorable_result_required": false,
+  "diagnostic_manifest_sha256": "b30f83819736525cba5151ee15367f320cdaffb59ddf73a9995f2d7c0e9b504d",
+  "diagnostic_summary_sha256": "e9863e7d869cdc611de653f234ae791db6f06232bd307a409d615de0c2181d72",
+  "diagnostic_config_sha256": "858f44e831562f2d1328907de64c2817aeccb367d5ec3ad92b12640881d48715",
+  "diagnostic_resource_proof_sha256": "b40baa19e033b656cdf6eb1012b3e8e23720fa1cc7965cc15c418131dd1771f1",
+  "implementation_sha256": {
+    "generator.py": "bdc177dfbc4c440ddab6c675fec6845183e03ad8bdb4a091f5f74ecdeff9a91b",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "4c08c4b1b681ad57b1921377038ce564ce010f4f01e6fddc2ab0a62fbd8471f6",
+    "controller.py": "b2badebfe6affcbe11b2f990de4e81215c59b418d8c34bfc6eb2d6605902d6c8",
+    "worker.py": "badd058c89e523f93ee28da6a7c5fcd5ee0b90793063c2b6bb303d97409fa5bd",
+    "validation_worker.py": "7fd84ea224d74bc0ba7bcef2e8dc8c45385210a2802ac18c21c227bd7107af68",
+    "resource_fixture.py": "ef51a60dfbd27edeb56683b66b96c7db4a7a6897b5093d24184123b01b9c9ddc",
+    "diagnostic_worker.py": "e425d11614b727c747581b18d8d0896955a24b9ae5f04e40da83d1f015a25f8b"
+  },
+  "input_sha256": {
+    "data/E64_artifact_manifest.json": "5908650e5c9f6aa527c97e0d3c9010db414e3dd0dceff8980b549e2d191bfb4c",
+    "data/E64_comp12_production.json": "fd8bf6f20fc0230417ff6d97bf0adf54a719f11e6061c71e0c486447fecc6481",
+    "data/E64_comp12_state.json": "564745b185db8cfffbffda1fee5e776d7c369ea0275216ac4cfbe57c11216193",
+    "data/E64_known_priors.npz": "b6ba73eadb000225a31b374901a8efdecb089f09e364826a7610cf47e71add0a",
+    "data/E64_near6_state.json": "934dd89a1fb58d4d5884ebe497097beee6ffae1af81f4e65e62b5fcc3e56cba2",
+    "data/E64_validation_audit.json": "8141eaa812706894d1f58d60ed6ac424605d0d42cb9b9e56b71e9475cc4eee5c",
+    "data/saved_input_provenance.json": "c98503134fee61b399cc2b915aedb8c9c94e3908a2cb50dde1e9fdbd7f7f9ac5"
+  },
+  "independently_refined_old24_nominee": 38,
+  "nomination_commitment_sha256": "3110aca7defff6221a056e2f1594eba0a73cd4d8321cbb1ac3b82ea8aebaee07",
+  "saved_state_sha256": "564745b185db8cfffbffda1fee5e776d7c369ea0275216ac4cfbe57c11216193",
+  "nomination_audit": {
+    "block_count": 256,
+    "independent_pairs": 8192,
+    "retained_block_audits": [
+      {
+        "retained_paths_checked_for_legality": 48,
+        "independent_full_block_RB_decisions": 384,
+        "maximum_EI_gap": 0.0,
+        "complete64_world_paths_retained": false,
+        "full_world_bank_digest_independently_reconstructed": false,
+        "scope": "Saved raw antithetic pair independently replayed; unstored branches only frozen-source/full-producing-host-digest provenance."
+      },
+      {
+        "retained_paths_checked_for_legality": 48,
+        "independent_full_block_RB_decisions": 384,
+        "maximum_EI_gap": 0.0,
+        "complete64_world_paths_retained": false,
+        "full_world_bank_digest_independently_reconstructed": false,
+        "scope": "Saved raw antithetic pair independently replayed; unstored branches only frozen-source/full-producing-host-digest provenance."
+      }
+    ],
+    "candidate_moments_sha256": "cffef3c122d12086dcafad87e8b2dc3db27ccdfeacbfff4d73cac199f507702c"
+  },
+  "validation_audit": {
+    "block_count": 4096,
+    "independent_pairs": 131072,
+    "retained_block_audits": [
+      {
+        "retained_paths_checked_for_legality": 6,
+        "independent_full_block_RB_decisions": 48,
+        "maximum_EI_gap": 0.0,
+        "complete64_world_paths_retained": false,
+        "full_world_bank_digest_independently_reconstructed": false,
+        "scope": "Saved raw antithetic pair independently replayed; unstored branches only frozen-source/full-producing-host-digest provenance."
+      },
+      {
+        "retained_paths_checked_for_legality": 6,
+        "independent_full_block_RB_decisions": 48,
+        "maximum_EI_gap": 0.0,
+        "complete64_world_paths_retained": false,
+        "full_world_bank_digest_independently_reconstructed": false,
+        "scope": "Saved raw antithetic pair independently replayed; unstored branches only frozen-source/full-producing-host-digest provenance."
+      },
+      {
+        "retained_paths_checked_for_legality": 6,
+        "independent_full_block_RB_decisions": 48,
+        "maximum_EI_gap": 0.0,
+        "complete64_world_paths_retained": false,
+        "full_world_bank_digest_independently_reconstructed": false,
+        "scope": "Saved raw antithetic pair independently replayed; unstored branches only frozen-source/full-producing-host-digest provenance."
+      },
+      {
+        "retained_paths_checked_for_legality": 6,
+        "independent_full_block_RB_decisions": 48,
+        "maximum_EI_gap": 0.0,
+        "complete64_world_paths_retained": false,
+        "full_world_bank_digest_independently_reconstructed": false,
+        "scope": "Saved raw antithetic pair independently replayed; unstored branches only frozen-source/full-producing-host-digest provenance."
+      }
+    ],
+    "candidate_moments_sha256": "29fa943488d55f92f17ad18964b3ecd186ea721771cdf59deee88068605d2263"
+  },
+  "independent_recomputed_looks": [
+    {
+      "fantasies": 16384,
+      "independent_pairs": 8192,
+      "contrasts": {
+        "refined24_minus_572": {
+          "mean": 0.0012206234536777042,
+          "SE": 0.004568973533342679,
+          "interval": [
+            -0.011452141337722597,
+            0.013893388245078004
+          ]
+        },
+        "416_minus_refined24": {
+          "mean": 0.016013966460400167,
+          "SE": 0.004374481306283044,
+          "interval": [
+            0.0038806563691191637,
+            0.028147276551681172
+          ]
+        },
+        "416_minus_572": {
+          "mean": 0.01723458991407787,
+          "SE": 0.004400437020372708,
+          "interval": [
+            0.005029287578313344,
+            0.0294398922498424
+          ]
+        }
+      }
+    },
+    {
+      "fantasies": 65536,
+      "independent_pairs": 32768,
+      "contrasts": {
+        "refined24_minus_572": {
+          "mean": 0.003750010093733598,
+          "SE": 0.0023281353935858473,
+          "interval": [
+            -0.002706154122331621,
+            0.010206174309798817
+          ]
+        },
+        "416_minus_refined24": {
+          "mean": 0.007189477776493208,
+          "SE": 0.0021824995935213975,
+          "interval": [
+            0.0011371769454976768,
+            0.013241778607488739
+          ]
+        },
+        "416_minus_572": {
+          "mean": 0.010939487870226805,
+          "SE": 0.00220570067034979,
+          "interval": [
+            0.004822848013929597,
+            0.017056127726524012
+          ]
+        }
+      }
+    },
+    {
+      "fantasies": 262144,
+      "independent_pairs": 131072,
+      "contrasts": {
+        "refined24_minus_572": {
+          "mean": 0.0030805774186374677,
+          "SE": 0.0011678008789073571,
+          "interval": [
+            -0.00015769617502039805,
+            0.0063188510122953335
+          ]
+        },
+        "416_minus_refined24": {
+          "mean": 0.007990303166201852,
+          "SE": 0.0010926337107141546,
+          "interval": [
+            0.004960465668342983,
+            0.01102014066406072
+          ]
+        },
+        "416_minus_572": {
+          "mean": 0.01107088058483932,
+          "SE": 0.00110631824489741,
+          "interval": [
+            0.008003096321836201,
+            0.014138664847842437
+          ]
+        }
+      }
+    }
+  ],
+  "H14_microbenchmark_audits": {
+    "composition": {
+      "elapsed_seconds": 20.870793639682233,
+      "audit": {
+        "coarse_candidates": 696,
+        "fine_candidates": [
+          81,
+          128,
+          147,
+          150,
+          166,
+          167,
+          168,
+          169,
+          185,
+          186,
+          188,
+          197,
+          206,
+          219,
+          537,
+          556
+        ],
+        "coarse_leader": 168,
+        "chosen": 169,
+        "all_candidate_selection_tables_verified": true,
+        "retained_witnesses": [
+          {
+            "saved_paths": 14,
+            "independent_full_block_RB_decisions": 196,
+            "complete_coarse_pair_matrix_checked": true,
+            "unstored64_world_bank_independently_reconstructed": false
+          },
+          {
+            "saved_paths": 8,
+            "independent_full_block_RB_decisions": 112,
+            "complete_coarse_pair_matrix_checked": false,
+            "unstored64_world_bank_independently_reconstructed": false
+          },
+          {
+            "saved_paths": 8,
+            "independent_full_block_RB_decisions": 112,
+            "complete_coarse_pair_matrix_checked": false,
+            "unstored64_world_bank_independently_reconstructed": false
+          }
+        ],
+        "paired_MCScreen_is_not_a_formal_UCB_guarantee": true
+      }
+    },
+    "near": {
+      "elapsed_seconds": 54.851077667437494,
+      "audit": {
+        "coarse_candidates": 696,
+        "fine_candidates": [
+          12,
+          57,
+          59,
+          70,
+          104,
+          116,
+          133,
+          138,
+          144,
+          158,
+          194,
+          206,
+          354,
+          400,
+          429,
+          665
+        ],
+        "coarse_leader": 400,
+        "chosen": 12,
+        "all_candidate_selection_tables_verified": true,
+        "retained_witnesses": [
+          {
+            "saved_paths": 12,
+            "independent_full_block_RB_decisions": 168,
+            "complete_coarse_pair_matrix_checked": true,
+            "unstored64_world_bank_independently_reconstructed": false
+          },
+          {
+            "saved_paths": 6,
+            "independent_full_block_RB_decisions": 84,
+            "complete_coarse_pair_matrix_checked": false,
+            "unstored64_world_bank_independently_reconstructed": false
+          },
+          {
+            "saved_paths": 6,
+            "independent_full_block_RB_decisions": 84,
+            "complete_coarse_pair_matrix_checked": false,
+            "unstored64_world_bank_independently_reconstructed": false
+          }
+        ],
+        "paired_MCScreen_is_not_a_formal_UCB_guarantee": true
+      }
+    }
+  },
+  "new_scientific_field_draws": 0,
+  "hyperparameter_fits": 0,
+  "algorithmic_fantasy_replay": true,
+  "interpretation": "Finite refined-old24 nominee diagnosis, not true best-of24/global-optimum proof or optimizer efficacy. All comparisons/looks retained irrespective of signs.",
+  "branch_scope": "Only saved raw antithetic world-pair branches independently replayed; full producing-host statistics/digests and every pair-difference tape checked; unstored arithmetic source/hash-bound.",
+  "verifier_sha256": "9f0d6ed31153327d42410aa096603021732e8d2e80d9c9b0118807f6931510fd",
+  "supplemental_auditor_correction": {
+    "frozen_auditor_sha256": "6222362824fcc910729e2ee247189b87e7347e88c10a83e631c1a5ac172ff54a",
+    "supplemental_auditor_sha256": "9f0d6ed31153327d42410aa096603021732e8d2e80d9c9b0118807f6931510fd",
+    "supplemental_file": "supplemental_diagnostic_verifier.py",
+    "failed_attempt_receipt_file": "diagnostic_audit_failed_attempt.json",
+    "failed_attempt_receipt_sha256": "368b09007f7914c2e3ec81c631277b23b5ffb558d9e0cd5d0320ce84d14a0d69",
+    "seed_regression_file": "diagnostic_auditor_seed_regression.json",
+    "seed_regression_sha256": "c1708107c8c20b9f2f9d122c5156d796430bd4e72859f7995c979ad7584e89e6",
+    "original_success_certificate_file": "diagnostic_audit_unaugmented.json",
+    "original_success_certificate_sha256": "c2c992dc815f7b0551571665299e2404e193da06173f65de008e949b48800d74",
+    "change": "One H14 algorithmic planner-library literal corrected from historical acquired-data library 902612064001 to frozen diagnostic_worker planner key 902612075001.",
+    "reason": "Independent auditor literal-identity bug; frozen runtime and saved microbenchmark stream commitments consistently use 902612075001.",
+    "all_other_auditor_bytes_identical": true,
+    "runtime_implementation_unchanged": true,
+    "saved_outputs_unchanged": true,
+    "no_statistical_threshold_tolerance_or_policy_changes": true,
+    "no_new_experiments_or_simulations": true,
+    "interpretation": "Supplemental integrity audit correction only, not an experiment rescue or favorable-result gate."
+  }
+}

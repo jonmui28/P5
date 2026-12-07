@@ -1,0 +1,13 @@
+{
+  "status": "verifier_error_not_experiment_failure",
+  "frozen_verifier_sha256": "6222362824fcc910729e2ee247189b87e7347e88c10a83e631c1a5ac172ff54a",
+  "frozen_runtime_diagnostic_sha256": "e425d11614b727c747581b18d8d0896955a24b9ae5f04e40da83d1f015a25f8b",
+  "failure": "ValueError: Independent repaired-policy phase seed at H14 probe; nomination/validation checks completed before this assertion.",
+  "cause": "Auditor used historical acquired-label library902612064001 instead of frozen producer algorithmic stream library902612075001.",
+  "corrected_supplemental_verifier_sha256": "9f0d6ed31153327d42410aa096603021732e8d2e80d9c9b0118807f6931510fd",
+  "correction": "One ASCII literal substitution at the H14 audit call only; all other verifier bytes identical.",
+  "scientific_runtime_or_output_changes": false,
+  "new_jobs": 0,
+  "new_fields": 0,
+  "tolerance_or_statistical_changes": false
+}

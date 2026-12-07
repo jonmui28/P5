@@ -163,11 +163,19 @@ def execute(source,context):
         'private_compute_scratch':str(work),'raw_outputs_in_home':False,
         'files_sha256':{path.relative_to(work).as_posix():sha256(path.read_bytes()).hexdigest() for path in files}}
     (work/'remote_result.json').write_text(json.dumps(envelope,indent=2)+'\n')
-    temporary=source.parent/'result.zip.tmp'
-    with temporary.open('xb') as raw:
-        with ZipFile(BoundedWriter(raw,ZIP_LIMIT),'w',ZIP_DEFLATED) as archive:
-            for path in files+[work/'remote_result.json']:archive.write(path,path.relative_to(work).as_posix())
-    temporary.replace(source.parent/'result.zip')
+    if phase=='diagnostic':
+        temporary=source.parent/'result.zip.tmp'
+        with temporary.open('xb') as raw:
+            with ZipFile(BoundedWriter(raw,ZIP_LIMIT),'w',ZIP_DEFLATED) as archive:
+                for path in files+[work/'remote_result.json']:archive.write(path,path.relative_to(work).as_posix())
+        temporary.replace(source.parent/'result.zip')
+    else:
+        from result_transport import LIMITS as delivery_limits,pack
+        if freeze.get('archive_layout')!={'format':'p5_bounded_result_parts_v1',**delivery_limits}:
+            raise ValueError('Unreviewed multipart delivery limits.')
+        pack(work,files+[work/'remote_result.json'],source.parent,
+            {'phase':phase,'slurm_job_id':os.environ.get('SLURM_JOB_ID'),
+             'freeze_sha256':sha256((source/'freeze.json').read_bytes()).hexdigest()})
     return 0 if result['status']=='complete' else 1
 
 def main():

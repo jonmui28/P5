@@ -373,7 +373,9 @@ def audit_screen_state(folder,matrices,prior,fields,initial,*,development,chosen
     folder=Path(folder);state=load_json(folder/'state_result.json');commit=load_json(folder/'state_commitment.json')
     require(all(state[key]==value for key,value in commit.items() if key!='completed') and commit['completed'] is False,'Original state commitment preserved')
     count,model=state['observed_count'],state['model'];paired=model=='near'
-    require(model in ('composition','near') and state['prior_sha256']==prior.fingerprint and state['development'] is development,'Registered state model/prior/stage')
+    require(model in ('composition','near') and state['prior_sha256']==prior.fingerprint and state['development'] is development and
+            state['production_policy']==REPAIR_POLICY,'Registered repaired state model/prior/stage/policy')
+    require(chosen_fantasies in (None,2048),'No alternative production fidelity')
     ids=list(initial)
     if expected_ids is None:
         while len(ids)<count:
@@ -383,34 +385,32 @@ def audit_screen_state(folder,matrices,prior,fields,initial,*,development,chosen
     context=state_context(matrices,ids,fields,paired)
     require(len(ids)==count and state['observed_candidates']==ids and state['observed_outputs']==context['outputs'].tolist() and
             state['observed_values']==context['values'].tolist(),'Acquired-only state history/data')
-    fidelities=[1024]
-    f=1024;library=state['library_seed']
-    candidates=independent_shortlist(context,prior.region_ids)
-    production,pa=audit_phase(folder,'production',context,prior,candidates,f,expected_stream_seed(library,model,count,'production'))
-    nominees={}
-    for fidelity in fidelities:
-        combined=None
-        for block in production['blocks'][:fidelity//64]:combined=merge_moments(combined,block['moments'])
-        require(combined['count']==fidelity//2,'Nested production fidelity prefix')
-        nominees[fidelity]=int(candidates[np.argmax(combined['mean'])])
+    library=state['library_seed'];fidelities=[2048]
+    nominees={int(k):v for k,v in state['production_nominees'].items()}
+    require(set(nominees)=={2048},'Exactly one repaired production nominee')
+    production=load_json(folder/'production.json')
+    pa=audit_planning_metadata(folder,production,nominees[2048],production['audit_files'],context,prior,2048,library,model)
+    with np.load(checked_path(folder,production['numerical_tables']['path']),allow_pickle=False) as archive:
+        production_fine=archive['fine_candidates']
     available=np.setdiff1d(np.arange(702),ids)
     broad,ba=audit_phase(folder,'broad',context,prior,available,512,expected_stream_seed(library,model,count,'broad'))
-    rank=available[np.lexsort((available,-np.asarray(broad['moments']['mean'])))];fine_ids=np.array(sorted(set(rank[:16])|set(nominees.values())),int)
+    rank=available[np.lexsort((available,-np.asarray(broad['moments']['mean'])))];fine_ids=np.array(sorted(set(rank[:16])|set(production_fine.tolist())),int)
     fine,fa=audit_phase(folder,'fine',context,prior,fine_ids,4096,expected_stream_seed(library,model,count,'fine'))
     reference=int(fine_ids[np.argmax(fine['moments']['mean'])]);seal_path=folder/'nominees_before_validation.json';seal=load_json(seal_path)
     require(digest(seal_path)==state['nomination_commitment_sha256'] and {int(k):v for k,v in seal['production_nominees'].items()}==nominees and
             seal['fine_reference_nominee']==reference and seal['fine_candidates']==fine_ids.tolist() and seal['validation_not_opened'] is True and
-            seal['return_semantics']=='RB_final_expected_confirmed_best','Nominations sealed before independent validation')
-    for phase in ('production','broad','fine'):
+            seal['return_semantics']=='RB_final_expected_confirmed_best' and seal['production_policy']==REPAIR_POLICY and
+            seal['production_fine_candidates']==production_fine.tolist(),'Nominations and complete refinement union sealed before independent validation')
+    for phase in ('production_coarse','production_fine','broad','fine'):
         require(seal[phase+'_stream_seed']==expected_stream_seed(library,model,count,phase),'Independent phase seed commitment')
-    require({int(k):v for k,v in state['production_nominees'].items()}==nominees and state['reference_nominee']==reference,'Saved phase nominees')
+    require(state['reference_nominee']==reference,'Saved reference nominee')
     with np.load(folder/'validation_pair_losses.npz',allow_pickle=False) as archive:
         require(set(archive.files)=={'fidelity','pair_losses','validation_candidates'},'Pair loss artifact schema')
         require(np.array_equal(archive['fidelity'],fidelities),'No heldout alternative-fidelity evaluation')
         losses=archive['pair_losses'];actions=archive['validation_candidates']
     expected_actions=np.array(sorted(set(nominees.values())|{reference}),int)
     require(np.array_equal(actions,expected_actions) and losses.dtype==np.float64,'Fixed validation action/comparison tape')
-    ref_position=int(np.flatnonzero(actions==reference)[0]);comparisons=[(ref_position,int(np.flatnonzero(actions==nominees[fidelity])[0])) for fidelity in fidelities]
+    ref_position=int(np.flatnonzero(actions==reference)[0]);comparisons=[(ref_position,int(np.flatnonzero(actions==nominees[2048])[0]))]
     _,va=audit_phase(folder,'validation',context,prior,actions,state['actual_validation_fantasies'],
         expected_stream_seed(library,model,count,'validation'),comparisons=comparisons,pair_losses=losses)
     look_audit=audit_look_certifications(state,fidelities,losses,development)
@@ -565,10 +565,10 @@ def audit_profile(profile_path,implementation):
     require(profile['completed'] is True and profile['workers']==8 and profile['copies_per_arm']==8 and profile['pool_size']==702 and
             profile['all_source_pins_unchanged'] is True and profile['implementation_sha256_before']==profile['implementation_sha256_after']==implementation,
             'Complete source-bound target profile protocol')
-    require(profile['profiled_fidelities']==[1024] and profile['resource_admission_mode']=='target_only_fixed_f1024' and
-            {int(key) for key in profile['by_fidelity']}=={1024},'Fixed target-only fidelity; no local mask')
-    require(profile['completed_arm_rejection_rule']=='P32>4200 OR elapsedStage+remainingNumericalBound+P32>6600','Prospective combined resource censor')
-    row=profile['by_fidelity'].get('1024',profile['by_fidelity'].get(1024));times=row['four_arm_service_wall_seconds']
+    require(profile['profiled_fidelities']==[2048] and profile['resource_admission_mode']=='target_only_all_pool_coarse_refine' and
+            {int(key) for key in profile['by_fidelity']}=={2048},'Fixed target-only fidelity; no local mask')
+    require(profile['completed_arm_rejection_rule']=='P32>6600 OR elapsedStage+remainingNumericalBound+P32>12000','Prospective combined resource censor')
+    row=profile['by_fidelity'].get('2048',profile['by_fidelity'].get(2048));times=row['four_arm_service_wall_seconds']
     complete=row['completed_arms'];unrun=row['unrun_arms'];partial=bool(unrun)
     require(1<=len(complete)<=4 and complete==list(arms[:len(complete)]) and unrun==list(arms[len(complete):]) and
             set(times)==set(complete),'Ordered completed arms and explicit unrun timing copies')
@@ -577,7 +577,7 @@ def audit_profile(profile_path,implementation):
     measurements=profile['measurements'];require(len(measurements)==len(complete),'One eight-copy measurement per completed arm')
     for arm,measurement in zip(complete,measurements):
         wall=measurement['batch_wall_seconds'];service=measurement['effective_eight_CPU_service_wall_seconds_per_episode']
-        require(measurement['arm']==arm and measurement['fantasies']==1024 and measurement['copies']==measurement['completed_episodes']==8 and
+        require(measurement['arm']==arm and measurement['fantasies']==2048 and measurement['copies']==measurement['completed_episodes']==8 and
                 np.isfinite(wall) and wall>0 and np.isclose(service,wall/8,rtol=1e-12,atol=1e-12) and
                 np.isclose(times[arm],service,rtol=1e-12,atol=1e-12),'Measured complete eight-copy service contribution')
     total=sum(times.values());bound=profile['remaining_numerical_bound_seconds']
@@ -591,8 +591,8 @@ def audit_profile(profile_path,implementation):
         combined[libraries]=row['combined_stage_lower_bound_seconds'].get(str(libraries),row['combined_stage_lower_bound_seconds'].get(libraries))
         require(np.isclose(stored,projection[libraries],rtol=1e-12,atol=1e-10) and np.isfinite(combined[libraries]) and
                 combined[libraries]>=bound+projection[libraries],'Combined stage and target study lower bounds')
-    require(not partial or projection[32]>4200 or combined[32]>6600,'Partial measurement must already prove combined infeasibility')
-    require(0<profile['aggregate_peak_rss_bytes']<=12*1024**3 and 0<profile['elapsed_seconds']<=7200,'Target timing resource safety')
+    require(not partial or projection[32]>6600 or combined[32]>12000,'Partial measurement must already prove combined infeasibility')
+    require(0<profile['aggregate_peak_rss_bytes']<=12*1024**3 and 0<profile['elapsed_seconds']<=12600,'Target timing resource safety')
     return {'projections':projection,'complete':not partial,'numerical_bound':bound,'combined_lower_bounds':combined}
 
 
@@ -621,11 +621,11 @@ def audit_profile_aliases(profile_path):
     source=lookup(root/'profile_source_fields.npz');source_sha=digest(source)
     with np.load(source,allow_pickle=False) as archive:fields={key:archive[key] for key in ('y','s_near')}
     require(all(value.dtype==np.float64 and value.shape==(702,) and np.isfinite(value).all() for value in fields.values()),'Profile source readout schema')
-    row=profile['by_fidelity'].get('1024',profile['by_fidelity'].get(1024));copies=0;receipts=0
+    row=profile['by_fidelity'].get('2048',profile['by_fidelity'].get(2048));copies=0;receipts=0
     for arm in row['completed_arms']:
         paired=arm.startswith('joint_near');planning=arm.endswith('rollout')
         for copy in range(8):
-            prefix=root/f'F1024-{arm}-copy{copy}';folder=prefix/f'episodes/{seed}-{arm}'
+            prefix=root/f'F2048-{arm}-copy{copy}';folder=prefix/f'episodes/{seed}-{arm}'
             require(digest(lookup(prefix/'evaluator_only/profile_source_fields.npz'))==source_sha,'Exact logical timing-copy source')
             record=load_json(lookup(folder/'sealed_episode_summary.json'));logical_history=folder/'history.json'
             history_path=lookup(logical_history);history=load_json(history_path)
@@ -645,7 +645,10 @@ def audit_profile_aliases(profile_path):
                 if index>=6:require(event['decision_sha256']==decisions[index-6]['decision_sha256'],'Profile receipt follows canonical commitment')
             require(lookup(folder/'forecasts.npz').is_file(),'Logical full-precision timing forecasts retained')
             if planning:
-                for count in (6,12,18):require(lookup(folder/f'planning-audit-{count}-0.npz').is_file(),'Logical profile fantasy audits retained')
+                for count in (6,12,18):
+                    for block in ('coarse-0','fine-0','fine-31'):
+                        require(lookup(folder/f'planning-audit-{count}-{block}.npz').is_file(),'Logical repaired profile fantasy audits retained')
+                for count in range(6,19):require(lookup(folder/f'policy-tables-{count}.npz').is_file(),'Logical complete repaired policy tables retained')
             copies+=1;receipts+=20
     return {'alias_count':len(profile['artifact_aliases']),'physical_files':len({path for path in resolved.values()}),
         'logical_files':len(resolved),'completed_timing_episodes':copies,'property_receipts':receipts,
@@ -664,7 +667,7 @@ def audit_cohort_admission(decisions,profile_info,max_science_libraries_by_io=32
         require(row['io_admissible'] is (libraries<=max_science_libraries_by_io) and
                 row['exclusion_reason']==(None if libraries<=max_science_libraries_by_io else 'prospective_combined_IO_bound'),
                 'Prospective IO exclusion is distinct from target runtime')
-        expected=bool(libraries<=max_science_libraries_by_io and profile_info['complete'] and predicted<=4200 and combined<=6600)
+        expected=bool(libraries<=max_science_libraries_by_io and profile_info['complete'] and predicted<=6600 and combined<=12000)
         require(row['eligible'] is expected,'Complete profile plus combined-budget admission')
         if expected:eligible.append(libraries)
         elapsed.append(delta)
@@ -699,16 +702,16 @@ def audit_rehearsal(proof_path,implementation,settings,libraries,snapshot_sha,ma
     proof_path=Path(proof_path);proof=load_json(proof_path);folder=proof_path.parent;output=folder/'output'
     require(proof['completed'] is True and proof['complete_full_cohort_rehearsal'] is True and
             proof['chosen_shape']=={'pool_size':702,'library_count':libraries,'starts':1} and
-            proof['library_count']==libraries and proof['fantasies']==1024 and
+            proof['library_count']==libraries and proof['fantasies']==2048 and
             proof['completed_episodes']==proof['expected_episodes']==4*libraries,'Complete same-cohort target rehearsal')
     require(proof['implementation_sha256_before']==proof['implementation_sha256_after']==proof['implementation_sha256']==implementation and
             proof['settings']==settings and proof['validation_summary_sha256']==snapshot_sha,'Rehearsal source and immutable numerical snapshot')
-    require(proof['maximum_elapsed_seconds']==maximum_elapsed and 0<maximum_elapsed<=4200 and
+    require(proof['maximum_elapsed_seconds']==maximum_elapsed and 0<maximum_elapsed<=6600 and
             proof['temporary_size_zip_retained'] is False and len(proof['temporary_size_zip_sha256'])==64,'Rehearsal elapsed criterion and temporary ZIP provenance')
     require(all(np.isfinite(proof[key]) and proof[key]>0 for key in ('elapsed_seconds','aggregate_peak_rss_bytes','output_upper_bound_bytes','zip_upper_bound_bytes')),
             'Finite positive rehearsal resource measurements')
     passed=bool(proof['elapsed_seconds']<=maximum_elapsed and proof['aggregate_peak_rss_bytes']<=12*1024**3 and
-                proof['output_upper_bound_bytes']<=256*1024**2 and proof['zip_upper_bound_bytes']<=128*1024**2)
+                proof['output_upper_bound_bytes']<=256*1024**2 and proof['zip_upper_bound_bytes']<=256*1024**2)
     require(proof['all_resource_checks_pass'] is passed,'Independent rehearsal resource classification')
     actual=sum(path.stat().st_size for path in folder.rglob('*') if path.is_file())
     require(actual<=proof['output_upper_bound_bytes'] and proof['output_upper_bound_bytes']-actual<=65536,'Measured complete rehearsal raw tree plus metadata allowance')
@@ -725,7 +728,7 @@ def audit_rehearsal(proof_path,implementation,settings,libraries,snapshot_sha,ma
     require(environment['artifact_manifest_sha256']==digest(output/'artifact_manifest.json') and environment['worker_processes_maximum']==8 and
             environment['BLAS_threads_per_process']==1 and 0<environment['aggregate_peak_rss_bytes']<=proof['aggregate_peak_rss_bytes'] and
             0<environment['elapsed_seconds']<=proof['elapsed_seconds'],'Inner runtime and full measured rehearsal')
-    details=audit_study_payload(output,libraries,1024,902612064000)
+    details=audit_study_payload(output,libraries,2048,902612075000)
     return proof,{'all_resource_checks_pass':passed,'full_rehearsal_sha256':digest(proof_path),**details,
         'temporary_size_ZIP_scope':'Producing-host size/hash provenance; temporary archive not retained or independently recreated.'}
 
@@ -821,7 +824,7 @@ def audit_diagnostic(output,config_path):
                 row['implementation_sha256_before']==row['implementation_sha256_after']==config['implementation_sha256'] and
                 row['metadata_file']==f'H14-{model}-policy.json','Already-acquired single-CPU H14 resource context')
         metadata=load_json(output/row['metadata_file'])
-        micro_evidence[model]={'elapsed_seconds':row['elapsed_seconds'],'audit':audit_planning_metadata(output,metadata,row['candidate'],metadata['audit_files'],mic,prior,2048,902612064001,model)}
+        micro_evidence[model]={'elapsed_seconds':row['elapsed_seconds'],'audit':audit_planning_metadata(output,metadata,row['candidate'],metadata['audit_files'],mic,prior,2048,902612075001,model)}
     diagnostics=load_json(output/'diagnostics.json')
     require(diagnostics['all_structural_checks_pass'] is True and diagnostics['all_fixed_looks_completed'] is True and diagnostics['new_scientific_fields_generated']==0,
             'Diagnostic completion flags, independent of comparison signs')
@@ -837,20 +840,86 @@ def audit_diagnostic(output,config_path):
         'verifier_sha256':digest(__file__)}
 
 
+def audit_delivery_bridge(bundle,prospective,implementation):
+    bundle=Path(bundle).resolve()
+    require(prospective['archive_format']=='p5_bounded_result_parts_v1' and
+            prospective['max_part_zip_bytes']==128*1024**2 and prospective['max_aggregate_zip_bytes']==256*1024**2 and
+            prospective['maximum_parts']==5 and prospective['logical_group_bytes']==64*1024**2 and
+            prospective['inner_rehearsal_max_zip_bytes']==256*1024**2,'Explicit prospective multipart caps')
+    approval_path=checked_path(bundle,prospective['source_equivalence_approval_path']);approval=load_json(approval_path)
+    require(digest(approval_path)==prospective['source_equivalence_approval_sha256'] and approval['status']=='approved' and
+            approval['schema_version']=='p5_delivery_source_equivalence_v1' and
+            approval['allowed_transform_id']=='delivery_guards_128_to_256_and_exact_diagnostic_delegate_v1' and
+            approval['new_implementation_sha256']==implementation and
+            approval['source_equivalence_sha256']==digest(bundle/'source_equivalence.py')==prospective['source_equivalence_sha256'] and
+            approval['lineage_source_directory']=='lineage_source','Reviewed exact-source bridge receipt')
+    summary_path=checked_path(bundle,prospective['diagnostic_summary_path']);summary=load_json(summary_path)
+    original=summary['implementation_sha256_before']
+    require(digest(summary_path)==prospective['diagnostic_summary_sha256']==approval['diagnostic_summary_sha256']==
+            'e9863e7d869cdc611de653f234ae791db6f06232bd307a409d615de0c2181d72' and
+            original==summary['implementation_sha256_after']==approval['old_implementation_sha256']==prospective['diagnostic_implementation_sha256'] and
+            set(original)==set(implementation) and len(original)==8,'Immutable completed diagnostic original source map')
+    negative_path=checked_path(bundle,prospective['original_negative_resource_profile_path']);negative=load_json(negative_path)
+    require(digest(negative_path)==prospective['original_negative_resource_profile_sha256']==approval['original_negative_resource_profile_sha256']==
+            '125e7e0969041acff436a03ce09063c0dad597c5c11a034c7f90c4ff68cbd886' and negative['all_resource_checks_pass'] is False and
+            negative['failed_resource_checks']==['ZIP_within128MiB'],'Original whole-archive delivery nonpass preserved')
+    # Deliberately reconstruct allowed bytes without importing the bridge helper.
+    previous=("            or diagnostic['production_policy_frozen_before_diagnostic'] != ctl.PRODUCTION_POLICY\n"
+              "            or diagnostic['implementation_sha256_before'] != common.source_pins()\n"
+              "            or diagnostic['implementation_sha256_after'] != common.source_pins()):\n"
+              "        raise ValueError('The source-identical diagnostic is incomplete or changed policy.')")
+    following=("            or diagnostic['production_policy_frozen_before_diagnostic'] != ctl.PRODUCTION_POLICY):\n"
+               "        raise ValueError('The source-identical diagnostic is incomplete or changed policy.')\n"
+               "    from source_equivalence import require_diagnostic_binding\n"
+               "    require_diagnostic_binding(root, prospective, diagnostic, common.source_pins())")
+    changed=[]
+    for name in original:
+        old_path=checked_path(bundle,'lineage_source/'+name);current_path=checked_path(bundle,name)
+        require(digest(old_path)==original[name] and digest(current_path)==implementation[name],'Exact old/new runtime hashes')
+        expected=old_path.read_bytes()
+        edits=[]
+        if name=='validation_worker.py':
+            edits=[(b"or prospective['zip_upper_bound_bytes'] > 128*1024**2):",b"or prospective['zip_upper_bound_bytes'] > 256*1024**2):"),
+                   (previous.replace('\n','\r\n').encode(),following.replace('\n','\r\n').encode())]
+        elif name=='resource_fixture.py':
+            edits=[(b"and row['result_zip_bytes'] <= 128*1024**2)",b"and row['result_zip_bytes'] <= 256*1024**2)")]
+        for before,after in edits:
+            require(expected.count(before)==1,'Independent unique original IO edit fragment')
+            expected=expected.replace(before,after,1)
+        require(expected==current_path.read_bytes(),'Independent exact delivery-only byte transform '+name)
+        if implementation[name]!=original[name]:changed.append(name)
+    require(set(changed)=={'validation_worker.py','resource_fixture.py'},'Only two reviewed delivery/lineage files differ')
+    for key in ('output_upper_bound_bytes','conservative_runtime_seconds','fixed_remaining_numerical_bound_seconds','entropy_ZIP_fixture','budget_arithmetic_seconds'):
+        require(prospective[key]==negative[key],'No projection/padding/statistical-evidence retuning '+key)
+    require(prospective['base_original_padded_zip_bytes']==negative['zip_upper_bound_bytes'] and
+            prospective['common_metadata_per_part_max_bytes']==2*1024**2 and prospective['outer_descriptor_max_bytes']==4*1024**2 and
+            prospective['multipart_metadata_allowance_bytes']==5*2*1024**2 and
+            prospective['zip_upper_bound_bytes']==negative['zip_upper_bound_bytes']+prospective['multipart_metadata_allowance_bytes'],
+            'Explicit repeated part metadata allowance without content-estimate retuning')
+    require(0<prospective['output_upper_bound_bytes']<=256*1024**2 and 0<prospective['zip_upper_bound_bytes']<=256*1024**2 and
+            0<prospective['conservative_runtime_seconds']<=12000,'Prospective aggregate caps and unchanged runtime arithmetic')
+    for name,expected in prospective['bootstrap_source_sha256'].items():
+        require(digest(checked_path(bundle,name))==expected,'Exact amended bootstrap dependency '+name)
+    return {'source_equivalence_approval_sha256':digest(approval_path),'source_equivalence_sha256':digest(bundle/'source_equivalence.py'),
+            'original_negative_resource_profile_sha256':digest(negative_path),'old_implementation_sha256':original,'new_implementation_sha256':implementation,
+            'independently_verified_exact_byte_whitelist':True,'changed_files':sorted(changed),'scientific_and_statistical_functions_unchanged':True}
+
+
 def audit_validation(output,config_path):
     output=Path(output).resolve();config_path=Path(config_path).resolve();config,manifest,environment=audit_manifest(output,config_path)
     require(config['phase']=='validation' and config['library_count']==config['expected_episodes']==0,'Combined fake-only phase1 configuration')
     summary_path=output/'validation_summary.json';summary=load_json(summary_path);implementation=config['implementation_sha256']
     require(summary['completed'] is True and summary['scientific_fields_generated']==0 and summary['science_authorized'] is False and
-            summary['chosen_fantasies']==summary['fixed_production_fantasies']==1024 and
-            summary['resource_admission_mode']=='target_only_fixed_f1024' and
+            summary['chosen_fantasies']==summary['fixed_production_fantasies']==2048 and
+            summary['resource_admission_mode']=='target_only_all_pool_coarse_refine' and
             summary['implementation_sha256_before']==summary['implementation_sha256_after']==implementation,'Complete fixed-fidelity source-bound phase1')
     prospective_path=checked_path(config_path.parent,config['stage_binding']['resource_profile_path']);prospective=load_json(prospective_path)
     require(digest(prospective_path)==config['stage_binding']['resource_profile_sha256'] and prospective['all_resource_checks_pass'] is True and
             prospective['implementation_sha256_before']==prospective['implementation_sha256_after']==prospective['implementation_sha256']==implementation and
-            prospective['resource_admission_mode']=='target_only_fixed_f1024' and prospective['fixed_production_fantasies']==1024 and
+            prospective['resource_admission_mode']=='target_only_all_pool_coarse_refine' and prospective['fixed_production_fantasies']==2048 and
             prospective['max_science_libraries_by_io']==32 and summary['max_science_libraries_by_io']==32,
             'Frozen target-only prospective resource proof')
+    bridge_audit=audit_delivery_bridge(config_path.parent,prospective,implementation)
     bound=prospective['fixed_remaining_numerical_bound_seconds']
     require(np.isfinite(bound) and bound>0 and summary['fixed_remaining_numerical_bound_seconds']==bound,'Fixed all-context maximum-look numerical bound')
     profile_path=checked_path(output,summary['resource_profile_file']);require(digest(profile_path)==summary['resource_profile_sha256'],'Target profile output binding')
@@ -879,8 +948,8 @@ def audit_validation(output,config_path):
     else:
         seal_path=checked_path(output,summary['cohort_seal_file']);require(seal_path==output/'cohort_seal_before_development.json','Explicit pre-DEV cohort seal path')
         seal=load_json(seal_path);seal_sha=digest(seal_path)
-        require(summary['cohort_seal_sha256']==seal_sha and seal['chosen_fantasies']==1024 and seal['chosen_library_count']==libraries and
-                seal['resource_admission_mode']=='target_only_fixed_f1024' and seal['max_science_libraries_by_io']==32 and seal['target_cohort_admission']==summary['target_cohort_admission'] and
+        require(summary['cohort_seal_sha256']==seal_sha and seal['chosen_fantasies']==2048 and seal['chosen_library_count']==libraries and
+                seal['resource_admission_mode']=='target_only_all_pool_coarse_refine' and seal['max_science_libraries_by_io']==32 and seal['target_cohort_admission']==summary['target_cohort_admission'] and
                 seal['fixed_remaining_numerical_bound_seconds']==bound and seal['resource_profile_file']==summary['resource_profile_file'] and
                 seal['resource_profile_sha256']==summary['resource_profile_sha256'] and seal['implementation_sha256']==implementation and
                 seal['DEV_or_HELDOUT_fields_generated_or_opened'] is False,'Immutable target cohort/fidelity before any DEV access')
@@ -891,19 +960,19 @@ def audit_validation(output,config_path):
             label=f'development-{model}-{count}' if group=='development' else f'heldout-{"rollout" if is_rollout else "EI"}-{model}-{count}'
             require(binding['path']==label+'/state_result.json','Fixed fresh numerical context order')
             path=checked_path(output,binding['path']);require(digest(path)==binding['sha256'],'Saved numerical result binding')
-            if offset not in fields:fields[offset]=audit_fields(output/f'evaluator_only/library-{902612064000+offset}.npz',matrices)
+            if offset not in fields:fields[offset]=audit_fields(output/f'evaluator_only/library-{902612075000+offset}.npz',matrices)
             ids=None
             if is_rollout:
-                ids,evidence=audit_rollout_history(output/f'heldout-rollout-history-{model}',matrices,prior,fields[offset],initial,1024,902612064000+offset,model)
+                ids,evidence=audit_rollout_history(output/f'heldout-rollout-history-{model}',matrices,prior,fields[offset],initial,2048,902612075000+offset,model)
                 histories.append({'model':model,'decisions':evidence})
-            state,evidence=audit_screen_state(path.parent,matrices,prior,fields[offset],initial,development=group=='development',chosen_fantasies=1024,expected_ids=ids)
-            require(state['library_seed']==902612064000+offset and state['model']==model and state['observed_count']==count and
-                    binding['certified_fidelities']==state['certified_fidelities'],'Registered fresh fixed-F1024 context/outcome')
-            passed=state['certified_fidelities']==[1024];successes.append(passed);states.append(evidence)
+            state,evidence=audit_screen_state(path.parent,matrices,prior,fields[offset],initial,development=group=='development',chosen_fantasies=2048,expected_ids=ids)
+            require(state['library_seed']==902612075000+offset and state['model']==model and state['observed_count']==count and
+                    binding['certified_fidelities']==state['certified_fidelities'],'Registered fresh fixed-F2048 context/outcome')
+            passed=state['certified_fidelities']==[2048];successes.append(passed);states.append(evidence)
             require(passed or index==len(bindings)-1,'No new context after final numerical nonpass')
         num_pass=len(successes)==10 and all(successes)
         require(num_pass or successes[-1] is False,'An incomplete numerical prefix is not a completed phase1 stop')
-        expected_status='numerical_nonpass';expected_stop='fixed_F1024_final_numerical_nonpass_no_replacement_or_retuning'
+        expected_status='numerical_nonpass';expected_stop='fixed_repaired_policy_final_numerical_nonpass_no_replacement_or_retuning'
     require(summary['all_numerical_checks_pass'] is num_pass,'All-ten fixed-context numerical result')
     resource_pass=False
     if num_pass:
@@ -911,11 +980,11 @@ def audit_validation(output,config_path):
         require(snapshot_path==output/'numerical_pass_before_rehearsal.json' and snapshot_sha==summary['numerical_pass_seal_sha256'] and
                 snapshot['all_numerical_checks_pass'] is True and snapshot['completed'] is False and snapshot['phase1_status']=='running' and
                 snapshot['development']==summary['development'] and snapshot['heldout']==summary['heldout'] and
-                snapshot['chosen_fantasies']==1024 and snapshot['chosen_library_count']==libraries and snapshot['cohort_seal_sha256']==seal_sha and
+                snapshot['chosen_fantasies']==2048 and snapshot['chosen_library_count']==libraries and snapshot['cohort_seal_sha256']==seal_sha and
                 snapshot['implementation_sha256_before']==snapshot['implementation_sha256_after']==implementation,
                 'Immutable all-ten numerical pass before rehearsal')
         elapsed=summary['full_rehearsal_admission_elapsed_seconds'];remaining=summary['full_rehearsal_admission_remaining_seconds'];predicted=summary['full_rehearsal_projected_seconds']
-        require(np.isclose(elapsed+remaining,7200,rtol=0,atol=1e-6) and elapsed>=snapshot['elapsed_seconds'] and
+        require(np.isclose(elapsed+remaining,12600,rtol=0,atol=1e-6) and elapsed>=snapshot['elapsed_seconds'] and
                 np.isclose(predicted,info['projections'][libraries],rtol=1e-12,atol=1e-8),'Common live rehearsal admission clock and target projection')
         if summary.get('full_rehearsal_file') is None:
             require(remaining<predicted+600 and summary.get('full_rehearsal_started',False) is False and
@@ -923,14 +992,14 @@ def audit_validation(output,config_path):
             expected_status='rehearsal_not_started_time_budget';expected_stop='all_ten_passed_but_live_remaining_budget_cannot_cover_sealed_cohort_plus600'
         else:
             require(remaining>=predicted+600 and summary['full_rehearsal_started'] is True and
-                    summary['full_rehearsal_deadline_seconds']==min(4200.,remaining-600.),'Rehearsal live admission and elapsed criterion')
+                    summary['full_rehearsal_acceptance_elapsed_limit_seconds']==min(6600.,remaining-600.),'Rehearsal live admission and elapsed criterion')
             proof_path=checked_path(output,summary['full_rehearsal_file']);proof_sha=digest(proof_path)
             require(proof_path==output/'full_rehearsal/resource_fixture_result.json' and proof_sha==summary['full_rehearsal_sha256'],'Exact same-stage rehearsal proof')
-            proof,rehearsal_evidence=audit_rehearsal(proof_path,implementation,config['settings'],libraries,snapshot_sha,summary['full_rehearsal_deadline_seconds'])
+            proof,rehearsal_evidence=audit_rehearsal(proof_path,implementation,config['settings'],libraries,snapshot_sha,summary['full_rehearsal_acceptance_elapsed_limit_seconds'])
             resource_pass=proof['all_resource_checks_pass']
             require(summary['elapsed_seconds']>=elapsed+proof['elapsed_seconds'],'Rehearsal inside combined phase1 elapsed budget')
             for offset in fields:
-                with np.load(proof_path.parent/f'output/evaluator_only/library-{902612064000+offset}.npz',allow_pickle=False) as archive:
+                with np.load(proof_path.parent/f'output/evaluator_only/library-{902612075000+offset}.npz',allow_pickle=False) as archive:
                     require(set(archive.files)==set(fields[offset]) and all(np.array_equal(archive[key],fields[offset][key]) for key in archive.files),
                             'Registered fake fields reused unchanged only after sealed numerical pass')
             for model,arm in [('composition','composition_rollout'),('near','joint_near_rollout')]:
@@ -955,13 +1024,13 @@ def audit_validation(output,config_path):
     algorithms={name:implementation[name] for name in ('generator.py','joint_gp.py','rollout.py','controller.py')}
     return {'schema_version':'p5_candidate_selection_repair_validation_audit_v1','phase':'validation','status':'pass' if all_pass else 'not_passed',
         'audit_integrity_verified':True,'all_independent_checks_pass':all_pass,'all_numerical_checks_pass':num_pass,'all_phase1_checks_pass':all_pass,
-        'chosen_fantasies':1024,'library_count':libraries,'max_science_libraries_by_io':32,'source_algorithm_hashes':algorithms,'validated_algorithm_sha256':algorithms,
+        'chosen_fantasies':2048,'library_count':libraries,'max_science_libraries_by_io':32,'source_algorithm_hashes':algorithms,'validated_algorithm_sha256':algorithms,
         'validation_manifest_sha256':digest(output/'artifact_manifest.json'),'validation_summary_sha256':digest(summary_path),
         'validation_config_sha256':digest(config_path),'cohort_seal_sha256':seal_sha,'resource_profile_sha256':digest(profile_path),
         'full_rehearsal_sha256':proof_sha,'full_rehearsal_all_resource_checks_pass':resource_pass,'numerical_pass_seal_sha256':snapshot_sha,
         'development_states_checked':len(summary['development']),'heldout_states_checked':len(summary['heldout']),
         'heldout_complete':len(summary['heldout'])==8,'stop_reason':summary['stop_reason'],'phase1_status':expected_status,
-        'state_audits':states,'rollout_history_audits':histories,'full_rehearsal_audit':rehearsal_evidence,'profile_alias_audit':profile_alias_audit,
+        'state_audits':states,'rollout_history_audits':histories,'full_rehearsal_audit':rehearsal_evidence,'profile_alias_audit':profile_alias_audit,'delivery_bridge_audit':bridge_audit,
         'unrun_contexts':[{'group':group,'model':model,'count':count,'rollout_history':roll} for _,group,model,count,roll in descriptions[len(bindings):]],
         'scientific_gp_redraws':0,'hyperparameter_fits':0,'scientific_episodes':0,'algorithmic_fantasy_replay':True,
         'branch_scope':'Every retained path legality/producing-host digests checked; full-block Gaussian/RB checks for the saved raw antithetic pair per retained block. Unretained branch arithmetic source/hash-bound only.',
@@ -1002,7 +1071,7 @@ def audit_science_episode(root,record,matrices,prior,fields,initial,fantasies):
     root=Path(root);paired=record['arm'].startswith('joint_near');planning=record['arm'].endswith('rollout')
     seed=record['library_seed'];path=checked_path(root,record['history_file']);history=load_json(path)
     require(digest(path)==record['history_sha256'],'Sealed scientific history')
-    require(history['arm']==record['arm'] and history['property_count']==record['property_count']==20 and
+    require(record['production_policy']==REPAIR_POLICY and history['arm']==record['arm'] and history['property_count']==record['property_count']==20 and
             history['characterization_count']==record['characterization_count']==(20 if paired else 0) and
             history['candidate_characterization_available_before_choice'] is False,'Scientific arm/channel/count')
     field_path=checked_path(root,record['evaluator_field_file'])
@@ -1115,7 +1184,7 @@ def audit_primary_summary(primary,records,seeds):
 def audit_study_payload(root,library_count,fantasies,library_seed_base):
     from itertools import product
     root=Path(root).resolve()
-    require(library_count in (32,64) and fantasies==1024,'Complete fixed-fidelity cohort')
+    require(library_count==32 and fantasies==2048,'Complete fixed-fidelity cohort')
     matrices,prior,initial=audit_known_priors(root/'known_priors.npz')
     geometry=load_json(root/'geometry_and_initial_sets.json')
     require(geometry['initial_by_case']==[initial] and geometry['start_seed']==2026120509 and geometry['pool_size']==702 and
@@ -1154,23 +1223,23 @@ def audit_study_payload(root,library_count,fantasies,library_seed_base):
 
 def audit_science(output,config_path):
     root=Path(output).resolve();config_path=Path(config_path).resolve();config,manifest,environment=audit_manifest(root,config_path)
-    require(config['phase']=='science' and config['library_count'] in (32,64) and config['expected_episodes']==4*config['library_count'],'Scientific cohort configuration')
+    require(config['phase']=='science' and config['library_count']==32 and config['expected_episodes']==4*config['library_count'],'Scientific cohort configuration')
     binding=config['stage_binding'];validation_path=checked_path(config_path.parent,binding['validation_certificate_path']);validation=load_json(validation_path)
     require(digest(validation_path)==binding['validation_certificate_sha256'] and validation['status']=='pass' and
             validation['all_independent_checks_pass'] is True and validation['all_numerical_checks_pass'] is True and
-            validation['all_phase1_checks_pass'] is True and validation['chosen_fantasies']==binding['chosen_fantasies']==1024 and
+            validation['all_phase1_checks_pass'] is True and validation['chosen_fantasies']==binding['chosen_fantasies']==2048 and
             config['library_count']==validation['library_count'],'Complete independently validated fixed fidelity/exact cohort')
     algorithms={name:config['implementation_sha256'][name] for name in ('generator.py','joint_gp.py','rollout.py','controller.py')}
     require(validation['validated_algorithm_sha256']==validation['source_algorithm_hashes']==algorithms,'Unchanged validated production algorithms')
     rehearsal_path=checked_path(config_path.parent,binding['full_rehearsal_path']);rehearsal=load_json(rehearsal_path)
     require(digest(rehearsal_path)==binding['full_rehearsal_sha256']==validation['full_rehearsal_sha256'] and
-            rehearsal['all_resource_checks_pass'] is True and rehearsal['fantasies']==1024 and
+            rehearsal['all_resource_checks_pass'] is True and rehearsal['fantasies']==2048 and
             rehearsal['library_count']==config['library_count'] and rehearsal['completed_episodes']==config['expected_episodes'] and
             rehearsal['implementation_sha256_before']==rehearsal['implementation_sha256_after']==config['implementation_sha256'],
             'Exact phase1 target-rehearsal lineage')
-    result=audit_study_payload(root,config['library_count'],1024,202612075000)
+    result=audit_study_payload(root,config['library_count'],2048,202612075000)
     return {'schema_version':'p5_candidate_selection_repair_science_audit_v1','phase':'science','status':'pass','all_independent_checks_pass':True,
-        **result,'chosen_fantasies':1024,'registered_delta':.05,'science_manifest_sha256':digest(root/'artifact_manifest.json'),
+        **result,'chosen_fantasies':2048,'registered_delta':.05,'science_manifest_sha256':digest(root/'artifact_manifest.json'),
         'science_config_sha256':digest(config_path),'validation_certificate_sha256':digest(validation_path),
         'full_rehearsal_sha256':digest(rehearsal_path),'validated_algorithm_sha256':algorithms,
         'scientific_gp_redraws':0,'hyperparameter_fits':0,'algorithmic_fantasy_replay':True,

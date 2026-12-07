@@ -267,7 +267,7 @@ def full_rehearsal(output, validation_summary_path, libraries, maximum_elapsed_s
         'all_structural_checks_pass': True, 'elapsed_seconds': elapsed, 'output_bytes': output_bytes,
         'result_zip_bytes': zip_bytes, **memory.evidence()}
     passed = (elapsed <= maximum_elapsed_seconds and row['aggregate_peak_rss_bytes'] <= 12*1024**3
-        and output_bytes <= 256*1024**2 and row['result_zip_bytes'] <= 128*1024**2)
+        and output_bytes <= 256*1024**2 and row['result_zip_bytes'] <= 256*1024**2)
     result = {'completed': True, 'all_resource_checks_pass': passed,
         'complete_full_cohort_rehearsal': True, 'elapsed_seconds': elapsed, 'library_count': libraries,
         'completed_episodes': len(records), 'aggregate_peak_rss_bytes': memory.peak,

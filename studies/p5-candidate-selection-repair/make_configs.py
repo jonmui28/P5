@@ -20,7 +20,7 @@ def main():
     if path.exists():raise ValueError('Preserve existing stage configuration.')
     binding={};inputs={};libraries=0
     if phase in {'diagnostic','validation'}:
-        name=phase+'_resource_profile.json';profile=read(name)
+        name='validation_resource_profile_multipart.json' if phase=='validation' else 'diagnostic_resource_profile.json';profile=read(name)
         if profile['implementation_sha256']!=worker.source_pins():raise ValueError('Resource proof does not match current sources.')
         binding={'resource_profile_path':name,'resource_profile_sha256':digest(HERE/name)}
         if phase=='diagnostic':
@@ -38,7 +38,10 @@ def main():
             copy_same(source,target)
             binding.update(diagnostic_summary_path='diagnostic_summary.json',diagnostic_summary_sha256=digest(target),
                 diagnostic_certificate_path='diagnostic_audit.json',diagnostic_certificate_sha256=digest(HERE/'diagnostic_audit.json'))
-            inputs={name:digest(HERE/name) for name in ['diagnostic_summary.json','diagnostic_audit.json']}
+            binding.update(source_equivalence_approval_path=profile['source_equivalence_approval_path'],
+                source_equivalence_approval_sha256=profile['source_equivalence_approval_sha256'])
+            inputs={name:digest(HERE/name) for name in ['diagnostic_summary.json','diagnostic_audit.json','source_equivalence_approval.json']}
+            inputs.update({'lineage_source/'+name:digest(HERE/'lineage_source'/name) for name in worker.SOURCE_FILES})
     else:
         certificate=read('validation_audit.json')
         if (certificate['status']!='pass' or certificate['all_independent_checks_pass'] is not True

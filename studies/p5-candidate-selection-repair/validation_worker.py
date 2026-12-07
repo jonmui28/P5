@@ -359,7 +359,7 @@ def main():
             or prospective['conservative_runtime_seconds'] > 12000
             or prospective['aggregate_peak_rss_bytes'] > 12*1024**3
             or prospective['output_upper_bound_bytes'] > 256*1024**2
-            or prospective['zip_upper_bound_bytes'] > 128*1024**2):
+            or prospective['zip_upper_bound_bytes'] > 256*1024**2):
         raise ValueError('Validation preflight resource bounds do not fit the registered allocation.')
     for name, expected in prospective['bootstrap_source_sha256'].items():
         path = (root/name).resolve()
@@ -372,10 +372,10 @@ def main():
     diagnostic = json.loads(diagnostic_path.read_text())
     if (not diagnostic['completed'] or not diagnostic['all_fixed_looks_completed']
             or diagnostic['new_scientific_fields_generated'] != 0
-            or diagnostic['production_policy_frozen_before_diagnostic'] != ctl.PRODUCTION_POLICY
-            or diagnostic['implementation_sha256_before'] != common.source_pins()
-            or diagnostic['implementation_sha256_after'] != common.source_pins()):
+            or diagnostic['production_policy_frozen_before_diagnostic'] != ctl.PRODUCTION_POLICY):
         raise ValueError('The source-identical diagnostic is incomplete or changed policy.')
+    from source_equivalence import require_diagnostic_binding
+    require_diagnostic_binding(root, prospective, diagnostic, common.source_pins())
     began = perf_counter(); summary, environment = run_validation(args.output, prospective)
     if environment['aggregate_peak_rss_bytes'] > 12*1024**3:
         raise ValueError('Validation process-tree memory exceeded the reviewed safety bound.')

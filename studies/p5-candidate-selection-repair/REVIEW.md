@@ -113,3 +113,33 @@ evidence. This approval does not admit fresh validation or science. Separate
 proofs, independent diagnostic completion/lineage audit and a separate formal
 review must authorize the next allocation; a valid resource rejection stops
 without a replacement repair cycle or changed runtime source8.
+
+
+## Post-diagnostic audit and original delivery admission
+
+Diagnostic job184246 completed the registered protocol. Independent diagnostic
+integrity is PASS, with the explicitly documented one-literal supplemental
+auditor correction in DIAGNOSTIC_AUDITOR_CORRECTION.md. Frozen runtime/output
+remain unchanged. Original auditor failure, regression receipt and unaugmented
+success certificate are preserved. All three look prefixes and all nine
+adjusted comparisons were recomputed; retained raw witness coverage remains
+limited and explicit. This is not an optimizer-effectiveness result.
+
+The original whole-ZIP128MiB delivery admission is NONPASS. Independent
+original_delivery_admission_audit.json reproduces the source/packet bindings,
+literal component totals, empirical compression arithmetic and runtime planning
+arithmetic. Raw266105374B fits256MiB with2330082B margin; empirical ZIP188356085B
+and its fixed10percent cushion207191694B exceed128MiB. Runtime11531.243s fits
+the12000s planning gate. This is a prospective delivery estimate rejection,
+not an actual archive, hardware or optimizer failure. The negative proof
+SHA125e7e0969041acff436a03ce09063c0dad597c5c11a034c7f90c4ff68cbd886
+is preserved under resource_attempts/post_diagnostic_admission.
+
+No fresh-validation or science approval has been issued. Root has proposed a
+prospective delivery-only multipart amendment before any fresh contexts. Its
+implementation, exact source-equivalence bridge, aggregate/per-part physical
+caps, fresh HOME headroom, manifest completeness and negative/tamper fixtures
+require separate review. The original rejection and diagnostic frozen sources
+remain historical evidence. Final scientific closeout is held pending that
+concrete engineering review; no scientific or statistical change is approved
+by this note.

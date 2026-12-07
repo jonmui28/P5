@@ -44,9 +44,17 @@ def diagnostic_gate(config):
         raise ValueError('Copied diagnostic summary does not match audited target evidence.')
     if binding['diagnostic_certificate_sha256']!=digest(HERE/'diagnostic_audit.json'):
         raise ValueError('Wrong diagnostic certificate binding.')
-    for name,value in config['implementation_sha256'].items():
-        if digest(HERE/name)!=value or digest(HERE/'frozen_diagnostic'/name)!=value or audit['implementation_sha256'][name]!=value:
-            raise ValueError('Diagnostic-profiled implementation changed: '+name)
+    if config['implementation_sha256']!=audit['implementation_sha256']:
+        from source_equivalence import require_diagnostic_binding
+        summary=json.loads((HERE/'diagnostic_summary.json').read_text())
+        require_diagnostic_binding(HERE,config,summary,config['implementation_sha256'])
+        if summary['implementation_sha256_before']!=audit['implementation_sha256']:
+            raise ValueError('Wrong historical diagnostic source map.')
+    else:
+        for name,value in config['implementation_sha256'].items():
+            if digest(HERE/name)!=value or digest(HERE/'frozen_diagnostic'/name)!=value:
+                raise ValueError('Diagnostic-profiled implementation changed: '+name)
+
 
 
 def scientific_gate(config):
@@ -82,6 +90,11 @@ def scientific_gate(config):
                 or audit['validated_algorithm_sha256'][name]!=digest(HERE/name)):
             raise ValueError('Validated production algorithm changed: '+name)
 
+def config_source_names():
+    from source_equivalence import SOURCE_FILES
+    return SOURCE_FILES
+
+
 def prepare(phase):
     state_path,frozen,bundle,_=paths(phase)
     if state_path.exists() or frozen.exists() or bundle.exists():raise ValueError('Preserve existing stage; never reset/reprepare.')
@@ -92,12 +105,15 @@ def prepare(phase):
         'dispatch.py','remote_entry.py','test_remote_entry.py','test_dispatch.py','test_storage_profile.py',
         'generator.py','joint_gp.py','rollout.py','controller.py','worker.py','validation_worker.py',
         'resource_fixture.py','diagnostic_worker.py','trajectory_verifier.py','test_trajectory_verifier.py','test_planning.py',phase+'_config.json',
-        'diagnostic_resource_profile.json' if phase=='diagnostic' else ('validation_resource_profile.json' if phase=='validation' else 'resource_fixture_result.json')}
+        'diagnostic_resource_profile.json' if phase=='diagnostic' else ('validation_resource_profile_multipart.json' if phase=='validation' else 'resource_fixture_result.json')}
     if phase=='science':required.add('validation_audit.json')
     if phase=='diagnostic':
         required.add('E64_TARGET_EXECUTION_ENVIRONMENT.json')
         required.update(path.relative_to(HERE).as_posix() for path in (HERE/'data').iterdir() if path.is_file())
     if phase=='validation':required.update({'diagnostic_audit.json','diagnostic_summary.json'})
+    if phase!='diagnostic':
+        required.update({'STORAGE_AMENDMENT.md','STORAGE_PROFILE_MULTIPART.json','source_equivalence.py','source_equivalence_approval.json','result_transport.py','test_result_transport.py'})
+        required.update('lineage_source/'+name for name in config_source_names())
     if not required<=set(review['sha256']):raise ValueError('Review omits mandatory source/config/resource evidence.')
     for name,expected in review['sha256'].items():
         path=(HERE/name).resolve()
@@ -119,6 +135,9 @@ def prepare(phase):
     validate_evidence(frozen,phase)
     freeze={'experiment_number':65,'phase':phase,'prepared_at_utc':utc(),'limits':LIMITS[phase],'remote_inputs':{},'maximum_submitted_jobs':1,
         'inputs_sha256':{path.relative_to(frozen).as_posix():digest(path) for path in frozen.rglob('*') if path.is_file()}}
+    if phase!='diagnostic':
+        from result_transport import LIMITS as delivery_limits
+        freeze['archive_layout']={'format':'p5_bounded_result_parts_v1',**delivery_limits}
     write(frozen/'freeze.json',freeze)
     freeze_sha=digest(frozen/'freeze.json')
     with ZipFile(bundle,'x',ZIP_DEFLATED) as archive:
@@ -164,13 +183,14 @@ def poll(phase):
     if not state.get('job_id'):raise ValueError('No job receipt; inspect uncertain state.')
     ssh,target=network();remote=shlex.quote(state['remote_directory']);job=shlex.quote(state['job_id'])
     command=(f'cd {remote} && sacct -X -n -P -j {job} -o JobID,State,ExitCode,Elapsed,MaxRSS,ReqMem,AllocCPUS; '
-        'if test -s result.zip; then echo RESULT_READY; fi; if test -s terminal_failure.json; then cat terminal_failure.json; fi; '
+        'if test -s result.zip || test -s result_parts.json; then echo RESULT_READY; fi; if test -s terminal_failure.json; then cat terminal_failure.json; fi; '
         'if test -s progress.json; then tail -n 3 progress.json; fi')
     print(ssh(target,command).decode())
 
 def collect(phase):
     state_path,_,_,destination=paths(phase);state=json.loads(state_path.read_text())
     if not state.get('job_id') or destination.exists():raise ValueError('Missing job receipt or results already collected.')
+    if phase!='diagnostic':return collect_multipart(phase)
     ssh,target=network();raw=ssh(target,f"cd {shlex.quote(state['remote_directory'])} && cat result.zip")
     if len(raw)>128*1024**2:raise ValueError('Result archive exceeds reviewed cap.')
     with ZipFile(BytesIO(raw)) as archive:
@@ -194,6 +214,48 @@ def collect(phase):
     result_zip=HERE/(phase+'_result.zip');result_zip.write_bytes(raw)
     state.update(status='collected',worker_status=envelope['status'],result_zip_sha256=digest(result_zip),collected_at_utc=utc())
     write(state_path,state);print(json.dumps({'phase':phase,'status':'collected','worker_status':envelope['status'],'files':len(expected)}))
+
+def collect_multipart(phase):
+    import tempfile
+    from result_transport import validate_descriptor,extract,download_part,strict_loads,digest as file_digest
+    state_path,_,_,destination=paths(phase);state=json.loads(state_path.read_text())
+    ssh,target=network();remote=shlex.quote(state['remote_directory'])
+    raw=ssh(target,f'cd {remote} && cat result_parts.json')
+    if len(raw)>4*1024**2:raise ValueError('Result descriptor exceeds4MiB.')
+    descriptor=strict_loads(raw)
+    binding={'phase':phase,'slurm_job_id':state['job_id'],'freeze_sha256':state['freeze_sha256']}
+    validate_descriptor(descriptor,binding)
+    part_directory=HERE/(phase+'_result_parts');part_directory.mkdir(exist_ok=True)
+    descriptor_path=part_directory/'result_parts.json'
+    if descriptor_path.exists() and descriptor_path.read_bytes()!=raw:raise ValueError('Changed existing delivery descriptor.')
+    if not descriptor_path.exists():descriptor_path.write_bytes(raw)
+    for row in descriptor['parts']:
+        target_path=part_directory/row['name']
+        if target_path.exists():
+            if target_path.stat().st_size!=row['bytes'] or file_digest(target_path)!=row['sha256']:raise ValueError('Changed previously downloaded part.')
+            continue
+        temporary=target_path.with_suffix('.zip.partial');attempt=1
+        while temporary.exists():
+            attempt+=1;temporary=target_path.with_suffix('.zip.attempt'+str(attempt)+'.partial')
+        download_part(target,f'cd {remote} && cat '+shlex.quote(row['name']),temporary,row['bytes'],row['sha256'])
+        temporary.rename(target_path)
+    staging=Path(tempfile.mkdtemp(prefix=phase+'_collection_',dir=HERE))/'result'
+    inventory=extract(descriptor,part_directory,staging,binding)
+    envelope=strict_loads((staging/'remote_result.json').read_bytes())
+    if (envelope['freeze_sha256']!=state['freeze_sha256'] or envelope['slurm_job_id']!=state['job_id'] or envelope['phase']!=phase
+            or envelope['status'] not in {'complete','failed','timeout'}
+            or (envelope['status']=='complete' and envelope['returncode']!=0)
+            or not envelope['whole_process_group_stopped'] or envelope['raw_outputs_in_home']):
+        raise ValueError('Multipart worker outcome/source/job binding differs.')
+    expected=envelope['files_sha256']
+    if set(inventory)!=set(expected)|{'remote_result.json'} or any(inventory[name]['sha256']!=value for name,value in expected.items()):
+        raise ValueError('Aggregate delivery differs from worker inventory.')
+    staging.rename(destination)
+    state.update(status='collected',worker_status=envelope['status'],result_delivery_manifest_sha256=digest(descriptor_path),
+        result_parts=descriptor['parts'],aggregate_returned_zip_bytes=descriptor['total_zip_bytes'],collected_at_utc=utc())
+    write(state_path,state);print(json.dumps({'phase':phase,'status':'collected','worker_status':envelope['status'],
+        'parts':len(descriptor['parts']),'aggregate_zip_bytes':descriptor['total_zip_bytes'],'files':len(expected)}))
+
 
 def finalize(phase):
     state_path,frozen,_,result=paths(phase);state=json.loads(state_path.read_text());root=result/'output'
@@ -224,9 +286,21 @@ def finalize(phase):
         and parents[0][5:7]==['8',str(limits['slurm_minutes'])])
     active=ssh(target,'squeue -h -u '+shlex.quote(target['user'])+' -o %i').decode().splitlines()
     checks['no_active_stage_job']=state['job_id'] not in {row.strip() for row in active}
+    if phase!='diagnostic':
+        from result_transport import validate_descriptor,digest as file_digest
+        part_directory=HERE/(phase+'_result_parts');descriptor_path=part_directory/'result_parts.json'
+        descriptor=json.loads(descriptor_path.read_text())
+        validate_descriptor(descriptor,{'phase':phase,'slurm_job_id':state['job_id'],'freeze_sha256':state['freeze_sha256']})
+        checks['delivery_descriptor_unchanged']=digest(descriptor_path)==state['result_delivery_manifest_sha256']
+        checks['complete_ordered_part_set']=descriptor['parts']==state['result_parts']
+        checks['exact_physical_part_inventory']={p.name for p in part_directory.glob('*.zip')}=={row['name'] for row in descriptor['parts']}
+        checks['all_physical_parts_unchanged']=all((part_directory/row['name']).stat().st_size==row['bytes']
+            and file_digest(part_directory/row['name'])==row['sha256'] for row in descriptor['parts'])
+        checks['aggregate_returned_ZIP_within256MiB']=descriptor['total_zip_bytes']<=256*1024**2
     audit={'phase':phase,'job_id':state['job_id'],'checked_at_utc':utc(),'checks':checks,
         'all_checks_pass':all(checks.values()),'slurm_accounting':accounting,
-        'freeze_sha256':state['freeze_sha256'],'result_zip_sha256':state['result_zip_sha256']}
+        'freeze_sha256':state['freeze_sha256'],'result_zip_sha256':state.get('result_zip_sha256'),'result_delivery_manifest_sha256':state.get('result_delivery_manifest_sha256'),
+        'result_parts':state.get('result_parts',[])}
     write(HERE/(phase+'_final_audit.json'),audit)
     if not audit['all_checks_pass']:raise ValueError('Final stage audit failed; preserve evidence.')
     state.update(status='complete',final_audit_sha256=digest(HERE/(phase+'_final_audit.json')),completed_at_utc=utc());write(state_path,state)

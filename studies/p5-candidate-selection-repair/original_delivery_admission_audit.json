@@ -1,0 +1,34 @@
+{
+  "schema_version": "p5_e65_original_delivery_admission_independent_audit_v1",
+  "status": "pass",
+  "meaning": "Independent integrity/arithmetic check of NEGATIVE original delivery admission; does not admit a fresh job.",
+  "proof_file": "resource_attempts/post_diagnostic_admission/validation_resource_profile.json",
+  "proof_sha256": "125e7e0969041acff436a03ce09063c0dad597c5c11a034c7f90c4ff68cbd886",
+  "diagnostic_audit_sha256": "5d08a45b7dd9bf12812f5fe988f82f5d441c2fae85f057b1a87cb1106aeea2ac",
+  "original_contract": {
+    "raw_cap_bytes": 268435456,
+    "whole_zip_cap_bytes": 134217728
+  },
+  "admission_status": "resource_nonpass",
+  "failed_gate": "ZIP_within128MiB",
+  "raw_literal_bytes": 266105374,
+  "raw_cap_margin_bytes": 2330082,
+  "empirical_zip_bytes": 188356085.0,
+  "empirical_10percent_padded_zip_bytes": 207191694,
+  "conservative_runtime_seconds": 11531.243147595755,
+  "registered_runtime_gate_seconds": 12000,
+  "runtime_is_empirical_planning_not_actual_fullprofile": true,
+  "zip_is_empirical_estimate_not_actual_archive_or_hardware_failure": true,
+  "checks": [
+    "source8/frozen diagnostic certificate match",
+    "all saved diagnostic packet hashes and byte counts",
+    "auxiliary script SHA match",
+    "both 32/64 literal shape component recomputation",
+    "empirical ZIP component sum and cushion arithmetic",
+    "coupled table/witness size and25percent cushion",
+    "saved H14 and maximum-look runtime arithmetic",
+    "only original ZIP gate fails"
+  ],
+  "no_new_fields_or_simulations_or_fits": true,
+  "scope": "No statistical/policy change or optimizer-performance inference. Any prospective delivery amendment needs separate review and tests; original negative proof preserved."
+}

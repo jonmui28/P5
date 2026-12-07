@@ -1,0 +1,44 @@
+{
+  "status": "pass",
+  "frozen_runtime_AST_key": 902612075001,
+  "historical_acquired_data_library": 902612064001,
+  "all_saved_phase_seed_checks": {
+    "composition_coarse": {
+      "actual_saved_seed": 18291790245207027814,
+      "expected_frozen_runtime_key": 18291790245207027814,
+      "old_erroneous_expected_key": 710024303026432076,
+      "pass": true
+    },
+    "composition_fine": {
+      "actual_saved_seed": 8425849113124497815,
+      "expected_frozen_runtime_key": 8425849113124497815,
+      "old_erroneous_expected_key": 14255427422573751071,
+      "pass": true
+    },
+    "near_coarse": {
+      "actual_saved_seed": 12286877540406171527,
+      "expected_frozen_runtime_key": 12286877540406171527,
+      "old_erroneous_expected_key": 11843599162748161031,
+      "pass": true
+    },
+    "near_fine": {
+      "actual_saved_seed": 16420172803972443779,
+      "expected_frozen_runtime_key": 16420172803972443779,
+      "old_erroneous_expected_key": 10975362468460004209,
+      "pass": true
+    }
+  },
+  "original_frozen_verifier_sha256": "6222362824fcc910729e2ee247189b87e7347e88c10a83e631c1a5ac172ff54a",
+  "supplemental_verifier_sha256": "9f0d6ed31153327d42410aa096603021732e8d2e80d9c9b0118807f6931510fd",
+  "all_other_verifier_bytes_identical": true,
+  "frozen_source8": {
+    "generator.py": "bdc177dfbc4c440ddab6c675fec6845183e03ad8bdb4a091f5f74ecdeff9a91b",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "4c08c4b1b681ad57b1921377038ce564ce010f4f01e6fddc2ab0a62fbd8471f6",
+    "controller.py": "b2badebfe6affcbe11b2f990de4e81215c59b418d8c34bfc6eb2d6605902d6c8",
+    "worker.py": "badd058c89e523f93ee28da6a7c5fcd5ee0b90793063c2b6bb303d97409fa5bd",
+    "validation_worker.py": "7fd84ea224d74bc0ba7bcef2e8dc8c45385210a2802ac18c21c227bd7107af68",
+    "resource_fixture.py": "ef51a60dfbd27edeb56683b66b96c7db4a7a6897b5093d24184123b01b9c9ddc",
+    "diagnostic_worker.py": "e425d11614b727c747581b18d8d0896955a24b9ae5f04e40da83d1f015a25f8b"
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "schema": "p5_complete_stage_checkpoint_v1",
+  "experiment_number": 65,
+  "phase": "diagnostic",
+  "job_id": "184246",
+  "purpose": "Complete audited stage backup only; no future-stage admission or optimizer efficacy claim",
+  "stage_outcome": "pass",
+  "parts": [
+    "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip"
+  ],
+  "files": {
+    "diagnostic_audit.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 12851,
+      "sha256": "5d08a45b7dd9bf12812f5fe988f82f5d441c2fae85f057b1a87cb1106aeea2ac"
+    },
+    "DIAGNOSTIC_AUDITOR_CORRECTION.md": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 2400,
+      "sha256": "904b3a19362b7b4a11cc146daa945f4e26019131b64c07f63572b2065b041787"
+    },
+    "diagnostic_final_audit.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 2006,
+      "sha256": "239436f59093b0ae4ba26da44cb19af43aa8a6455d14b8c6b1972d1276e3c503"
+    },
+    "DIAGNOSTIC_FINDINGS.md": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 3204,
+      "sha256": "e388599209fc06d989835883694bda078cbff1ee352746ddab953c7384f48332"
+    },
+    "diagnostic_result/output/artifact_manifest.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 4224,
+      "sha256": "b30f83819736525cba5151ee15367f320cdaffb59ddf73a9995f2d7c0e9b504d"
+    },
+    "diagnostic_result/output/diagnostic_summary.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 9048,
+      "sha256": "e9863e7d869cdc611de653f234ae791db6f06232bd307a409d615de0c2181d72"
+    },
+    "diagnostic_result/output/diagnostics.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 128,
+      "sha256": "230325201dab1bc6e60cf1ecaa5d486809b74ec2a49b5eeab2488697e681326d"
+    },
+    "diagnostic_result/output/execution_environment.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 409,
+      "sha256": "8aa34ca5a7bddb3a22edc227dfbc2e3171111a0dcd83dc7864406e196c5119c8"
+    },
+    "diagnostic_result/output/H14-composition-audit-coarse-0.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 158654,
+      "sha256": "f0d2e4db089787aa260abb0ac63d021c903cb3aacb2ba66cefb7761fe90d3350"
+    },
+    "diagnostic_result/output/H14-composition-audit-fine-0.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 13568,
+      "sha256": "d2c01d3e95314158685ad7f1f4ce3b91eac94de7bef216cb0f71b6dcaea12bb7"
+    },
+    "diagnostic_result/output/H14-composition-audit-fine-31.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 13590,
+      "sha256": "b4f92644311db4cd707ebae3bea0f888c9fb4f8a7b3b024f96d33a757b7937f5"
+    },
+    "diagnostic_result/output/H14-composition-policy.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 18830,
+      "sha256": "dfe77111481e79d49249c6d1d5a2c6c3453dd0c358156632e1d6e4a59e0895f9"
+    },
+    "diagnostic_result/output/H14-composition-tables.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 37406,
+      "sha256": "f038bad6d827ea2aadde29e3dcf7b714632abefb6ba558ab59ae792f5e0d1203"
+    },
+    "diagnostic_result/output/H14-near-audit-coarse-0.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 169293,
+      "sha256": "547393f5fece33cee2e4306f6c4df6591c291bcc0a91c4e8045d81d9d3687a93"
+    },
+    "diagnostic_result/output/H14-near-audit-fine-0.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 24333,
+      "sha256": "c1a14dff811863d6bee6c1796ed53cf4c7cff0d48da56b27fdf457142f241bf0"
+    },
+    "diagnostic_result/output/H14-near-audit-fine-31.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 24326,
+      "sha256": "3d7a25246109d4969f750cad932824347b7c46115cf72c4ee86114aceb027e6b"
+    },
+    "diagnostic_result/output/H14-near-policy.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 18809,
+      "sha256": "531bad115abfa66e0227a8e5b21f2f5d5b3d502984bff3b6979250083bf81c87"
+    },
+    "diagnostic_result/output/H14-near-tables.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 37430,
+      "sha256": "c9b0f348aee2f5953972bdb5be8fead5eb40cf21d43e9a6be4276cca156406e4"
+    },
+    "diagnostic_result/output/nomination-audit-block-0.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 14000,
+      "sha256": "e52bc1d75d72f4ef1e5196a8123cc44d113e6e8550552eeb189b4b0408561933"
+    },
+    "diagnostic_result/output/nomination-audit-block-255.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 13980,
+      "sha256": "ca7cb6410c6aa78b421a3d6111ba4e8638ae421a3e00875348e49aa0d0a4ef56"
+    },
+    "diagnostic_result/output/nomination.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 376037,
+      "sha256": "7a5a4032ee11e02f317aced74ba3253fcdee515e36c10732c3b631c289864471"
+    },
+    "diagnostic_result/output/nominees_before_validation.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 264,
+      "sha256": "3110aca7defff6221a056e2f1594eba0a73cd4d8321cbb1ac3b82ea8aebaee07"
+    },
+    "diagnostic_result/output/paired_validation_tape.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 2971604,
+      "sha256": "68de8caf2fed816acb930205a758d1fb4a8b976dfc48d4c21774ace13914f8ce"
+    },
+    "diagnostic_result/output/validation-audit-block-0.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 13460,
+      "sha256": "e7cccbddc67331067a878a90ac456820a65e312fe1aed1eef95b62f97a66f528"
+    },
+    "diagnostic_result/output/validation-audit-block-1023.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 13454,
+      "sha256": "f3ebcc54ebaee8fce85c615a538c02ab5e81ad2d2a30bc9babe4fad4bf7585c6"
+    },
+    "diagnostic_result/output/validation-audit-block-255.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 13476,
+      "sha256": "aebc74a1aa4eadf79b304bd7f5d007c24cde3b1de464a262b6cb7bc28bd480b6"
+    },
+    "diagnostic_result/output/validation-audit-block-4095.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 13459,
+      "sha256": "9b8db70075132f141dbb6d1d0824f4f965a0e93c93ea703b2d9b7940e5b1425b"
+    },
+    "diagnostic_result/output/validation.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 3436189,
+      "sha256": "132522e8fc69dd7864bd462d955d6dcfb5e26d93ab231182de1f58abd65da446"
+    },
+    "diagnostic_result/process_group_guard.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 255,
+      "sha256": "2251ad817d4535b18569c597b824692284c6c249358159a9c2b186e403632966"
+    },
+    "diagnostic_result/remote_result.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 3462,
+      "sha256": "b80d473ee5c3920a81c15f3e096bfe92123969942faf1d60d95f16057cbcd564"
+    },
+    "diagnostic_result/worker.stderr.txt": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "diagnostic_result/worker.stdout.txt": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "diagnostic_results.png": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 93971,
+      "sha256": "dc1a25f6a31b921e632955bfcf09762f08c14d9312b7e697a36643e074ba5219"
+    },
+    "diagnostic_state.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 954,
+      "sha256": "6363dd530d12c939f3b1e485c4916b0d1877f75ea5b21e8d6787ba67b21d7af5"
+    },
+    "frozen_diagnostic/AUTHORIZATION.md": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 8676,
+      "sha256": "b72089597f1790c4a9d0dd057b9d378bb0ff669b33528c24c6c6750412861292"
+    },
+    "frozen_diagnostic/build_diagnostic_profile.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 6641,
+      "sha256": "e6a5be46e9917b4d854f1247f0ce1c5f21415ad6d95453814d61d845369e1e9d"
+    },
+    "frozen_diagnostic/controller.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 11862,
+      "sha256": "b2badebfe6affcbe11b2f990de4e81215c59b418d8c34bfc6eb2d6605902d6c8"
+    },
+    "frozen_diagnostic/data/E64_artifact_manifest.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 23581,
+      "sha256": "5908650e5c9f6aa527c97e0d3c9010db414e3dd0dceff8980b549e2d191bfb4c"
+    },
+    "frozen_diagnostic/data/E64_comp12_production.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 24817,
+      "sha256": "fd8bf6f20fc0230417ff6d97bf0adf54a719f11e6061c71e0c486447fecc6481"
+    },
+    "frozen_diagnostic/data/E64_comp12_state.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 2215,
+      "sha256": "564745b185db8cfffbffda1fee5e776d7c369ea0275216ac4cfbe57c11216193"
+    },
+    "frozen_diagnostic/data/E64_known_priors.npz": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 5424146,
+      "sha256": "b6ba73eadb000225a31b374901a8efdecb089f09e364826a7610cf47e71add0a"
+    },
+    "frozen_diagnostic/data/E64_near6_state.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 1732,
+      "sha256": "934dd89a1fb58d4d5884ebe497097beee6ffae1af81f4e65e62b5fcc3e56cba2"
+    },
+    "frozen_diagnostic/data/E64_validation_audit.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 22255,
+      "sha256": "8141eaa812706894d1f58d60ed6ac424605d0d42cb9b9e56b71e9475cc4eee5c"
+    },
+    "frozen_diagnostic/data/saved_input_provenance.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 1359,
+      "sha256": "c98503134fee61b399cc2b915aedb8c9c94e3908a2cb50dde1e9fdbd7f7f9ac5"
+    },
+    "frozen_diagnostic/DESIGN.md": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 19893,
+      "sha256": "5d051e30e167693b1ec3e62d2e5cf075523619b0fecd4303ef98b7d1c0212a22"
+    },
+    "frozen_diagnostic/diagnostic_config.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 4280,
+      "sha256": "858f44e831562f2d1328907de64c2817aeccb367d5ec3ad92b12640881d48715"
+    },
+    "frozen_diagnostic/diagnostic_resource_profile.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 9401,
+      "sha256": "b40baa19e033b656cdf6eb1012b3e8e23720fa1cc7965cc15c418131dd1771f1"
+    },
+    "frozen_diagnostic/diagnostic_review_approval.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 4048,
+      "sha256": "dab53ba5174b4d166405768e0fec48c8de48f56396a879be6e17a54d4f37f2da"
+    },
+    "frozen_diagnostic/diagnostic_worker.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 10881,
+      "sha256": "e425d11614b727c747581b18d8d0896955a24b9ae5f04e40da83d1f015a25f8b"
+    },
+    "frozen_diagnostic/dispatch.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 17960,
+      "sha256": "4e2aaf9e9a2467ba5eec24641f4a005703c513ba030b535583b3368ccb8e951c"
+    },
+    "frozen_diagnostic/E64_TARGET_EXECUTION_ENVIRONMENT.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 553,
+      "sha256": "04b881ce119c7fce9602833385935233195a445b79302183009ffafe43bf6cae"
+    },
+    "frozen_diagnostic/freeze.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 4122,
+      "sha256": "58c8125db2bb6df1dfc6843a7557d75fffd55e2a6b4a3ec7264f9f3c4b378c68"
+    },
+    "frozen_diagnostic/generator.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 2066,
+      "sha256": "bdc177dfbc4c440ddab6c675fec6845183e03ad8bdb4a091f5f74ecdeff9a91b"
+    },
+    "frozen_diagnostic/io_shape_bounds.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 6653,
+      "sha256": "3ccf2b0b5d9d74e7d4b41bed9442db38dc8d34e8cb404c11721149dd77173371"
+    },
+    "frozen_diagnostic/joint_gp.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 6263,
+      "sha256": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55"
+    },
+    "frozen_diagnostic/make_configs.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 5456,
+      "sha256": "d169ba7ed9326e138d16f41fcb59517135853867c935adc80da54e0704813690"
+    },
+    "frozen_diagnostic/remote_entry.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 11166,
+      "sha256": "7be8d7279164c7577c1b537eb416175ec408fec027cd6c34a8a4f9d85a4d1c12"
+    },
+    "frozen_diagnostic/report_saved.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 56047,
+      "sha256": "78cab3465ca63e653a01c24a267f989db3f8aa6cf3b870f35b592ab33be8a92c"
+    },
+    "frozen_diagnostic/resource_fixture.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 17986,
+      "sha256": "ef51a60dfbd27edeb56683b66b96c7db4a7a6897b5093d24184123b01b9c9ddc"
+    },
+    "frozen_diagnostic/REVIEW.md": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 7355,
+      "sha256": "cb03fe10f917b9687029b1f65e2277c2abcc752e439c8a4d17da4ce8d11a8fbf"
+    },
+    "frozen_diagnostic/rollout.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 18071,
+      "sha256": "4c08c4b1b681ad57b1921377038ce564ce010f4f01e6fddc2ab0a62fbd8471f6"
+    },
+    "frozen_diagnostic/SCIENTIFIC_SPEC.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 20003,
+      "sha256": "424cd5c1028cf9608e023c2aedb39b5469eacabad6a429f56e4a2f7fa359aa75"
+    },
+    "frozen_diagnostic/STORAGE_PROFILE.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 734,
+      "sha256": "dcf73e5183967d24d15a2a7992cde1b19420a590f48b816fdcfca41d48490f86"
+    },
+    "frozen_diagnostic/storage_profile.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 4990,
+      "sha256": "b4170504aed1617c6696d9c0adae078da6324256ffb10522c71ba926041a654e"
+    },
+    "frozen_diagnostic/test_dispatch.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 9559,
+      "sha256": "62557c40609df842e07238491bfb7092f34d7e4a5f6ed40214a87bd94bfaefde"
+    },
+    "frozen_diagnostic/test_planning.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 17449,
+      "sha256": "9477deb3ba4c7c72bb5a49da9b8fd164215650011ebca2845b39972e57257fcd"
+    },
+    "frozen_diagnostic/test_remote_entry.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 5088,
+      "sha256": "91d466278d5b7f713842038a4f7326830a4c930b2fb75c2a8cf063c28108bc03"
+    },
+    "frozen_diagnostic/test_reporting_metadata.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 2901,
+      "sha256": "e3c77768afa32d9c90bd35d84000af6e79da152d5494adc250e645bf3093e110"
+    },
+    "frozen_diagnostic/test_review_result.json": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 14613,
+      "sha256": "df892b5cb0c53044ef0e9054ebba2ea30f7dd32317a60bc161afb4b487b7884a"
+    },
+    "frozen_diagnostic/test_storage_profile.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 4575,
+      "sha256": "2e9cf0c8881da9d07fd6145c6a9861967814947b5d6bfab81730d4ff026ae24f"
+    },
+    "frozen_diagnostic/test_trajectory_verifier.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 22019,
+      "sha256": "779284b7e2a17e346e1ed21fa2244d39013c5c21eb894a970cfaa90a94e95f4b"
+    },
+    "frozen_diagnostic/trajectory_verifier.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 105030,
+      "sha256": "6222362824fcc910729e2ee247189b87e7347e88c10a83e631c1a5ac172ff54a"
+    },
+    "frozen_diagnostic/validation_worker.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 26626,
+      "sha256": "7fd84ea224d74bc0ba7bcef2e8dc8c45385210a2802ac18c21c227bd7107af68"
+    },
+    "frozen_diagnostic/worker.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 23954,
+      "sha256": "badd058c89e523f93ee28da6a7c5fcd5ee0b90793063c2b6bb303d97409fa5bd"
+    },
+    "supplemental_diagnostic_verifier.py": {
+      "part": "p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "bytes": 105030,
+      "sha256": "9f0d6ed31153327d42410aa096603021732e8d2e80d9c9b0118807f6931510fd"
+    }
+  }
+}

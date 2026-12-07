@@ -5,7 +5,7 @@ optimization, beyond composition-only models and matched controls.
 
 ## Current status
 
-Experiment65 is diagnostic submitted on Locust job184246.
+Experiment65 is diagnostic complete on Locust job184246.
 
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)

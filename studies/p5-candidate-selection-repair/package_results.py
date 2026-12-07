@@ -59,9 +59,12 @@ remote backups. No automatic additional job or altered statistical gate follows.
     suffixes={'.py','.md','.json','.png','.csv','.txt'}
     files=[path for path in HERE.iterdir() if path.is_file() and path.suffix in suffixes
         and path.name not in {'DELIVERY_MANIFEST.json','delivery_receipt.json'}]
-    for folder in ['data','frozen_diagnostic','diagnostic_result','frozen_validation','validation_result','frozen_science','science_result','reporting_source']:
+    for folder in ['data','lineage_source','frozen_diagnostic','diagnostic_result','frozen_validation','validation_result','frozen_science','science_result','reporting_source']:
         root=HERE/folder
         if root.is_dir():files.extend(path for path in root.rglob('*') if path.is_file() and '__pycache__' not in path.parts)
+    for folder in ['validation_result_parts','science_result_parts']:
+        root=HERE/folder
+        if root.is_dir():files.extend(path for path in root.glob('*.json') if path.is_file())
     attempts=HERE/'resource_attempts'
     if attempts.is_dir():files.extend(path for path in attempts.rglob('*') if path.is_file() and path.suffix in suffixes and '__pycache__' not in path.parts)
     files=sorted(set(files));groups=[];current=[];size=0

@@ -142,7 +142,7 @@ class IndependentStreamingTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError,'Exact ordered history reference'):
                     audit.resolve_canonical_decisions(corrupt,folder/'history.json')
                 np.savez_compressed(folder/'forecasts.npz',**vectors)
-                row={'library_seed':seed,'arm':arm,'property_count':20,'characterization_count':20 if paired else 0,
+                row={'library_seed':seed,'arm':arm,'production_policy':audit.REPAIR_POLICY,'property_count':20,'characterization_count':20 if paired else 0,
                     'history_file':(folder/'history.json').relative_to(root).as_posix(),'history_sha256':audit.digest(folder/'history.json'),
                     'evaluator_field_file':field.relative_to(root).as_posix(),'sourcefieldhash':audit.digest(field),
                     'snapshot_file':(folder/'forecasts.npz').relative_to(root).as_posix(),
@@ -296,6 +296,118 @@ class IndependentStreamingTests(unittest.TestCase):
                 data['all_antithetic_pair_mean_utilities'][0,0]+=.01;np.savez_compressed(path,**data);binding['sha256']=audit.digest(path)
                 with self.assertRaisesRegex(ValueError,'All-candidate coarse means'):
                     audit.audit_planning_metadata(root,metadata,chosen,bindings,context,self.prior,2048,seed,model)
+
+
+class IndependentRepairStageTests(unittest.TestCase):
+    def test_independent_exact_delivery_byte_bridge_and_forged_mapping_rejected(self):
+        import shutil
+        root=Path(__file__).resolve().parent
+        proof=json.loads((root/'validation_resource_profile_multipart.json').read_text())
+        result=audit.audit_delivery_bridge(root,proof,proof['implementation_sha256'])
+        self.assertEqual(result['changed_files'],['resource_fixture.py','validation_worker.py'])
+        with tempfile.TemporaryDirectory() as directory:
+            fixture=Path(directory)
+            names=set(proof['bootstrap_source_sha256'])|set(proof['implementation_sha256'])|{'source_equivalence.py','source_equivalence_approval.json'}
+            for name in names:
+                destination=fixture/name;destination.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(root/name,destination)
+            pins=dict(proof['implementation_sha256']);path=fixture/'controller.py';path.write_bytes(path.read_bytes()+b'\n# unlisted edit\n');pins['controller.py']=audit.digest(path)
+            approval=json.loads((fixture/'source_equivalence_approval.json').read_text());approval['new_implementation_sha256']=pins
+            (fixture/'source_equivalence_approval.json').write_text(json.dumps(approval))
+            changed=dict(proof);changed['source_equivalence_approval_sha256']=audit.digest(fixture/'source_equivalence_approval.json')
+            with self.assertRaisesRegex(ValueError,'Independent exact delivery-only byte transform'):
+                audit.audit_delivery_bridge(fixture,changed,pins)
+        changed=dict(proof);changed['zip_upper_bound_bytes']=100000000
+        with self.assertRaisesRegex(ValueError,'Explicit repeated part metadata'):
+            audit.audit_delivery_bridge(root,changed,proof['implementation_sha256'])
+
+    def test_e65_fixed32_combined_clock_and_resource_censor(self):
+        info={'projections':{32:6500.,64:13000.},'complete':True,'numerical_bound':3000.}
+        decisions={str(n):{'projected_rehearsal_seconds':info['projections'][n],
+            'combined_worst_case_seconds':500.+3000.+info['projections'][n],
+            'io_admissible':n==32,'exclusion_reason':None if n==32 else 'prospective_combined_IO_bound',
+            'eligible':n==32} for n in (32,64)}
+        self.assertEqual(audit.audit_cohort_admission(decisions,info),(32,500.))
+        decisions['32']['eligible']=False
+        with self.assertRaisesRegex(ValueError,'combined-budget admission'):audit.audit_cohort_admission(decisions,info)
+        info['complete']=False
+        self.assertIsNone(audit.audit_cohort_admission(decisions,info)[0])
+
+    def test_repaired_reference_must_include_all16_production_finalists(self):
+        from unittest.mock import patch
+        from types import SimpleNamespace
+        from scipy.stats import t
+        initial=list(range(6));library=902612079999;model='composition';available=np.arange(6,702)
+        production_fine=np.arange(10,26);expected_union=np.r_[production_fine,np.arange(686,702)]
+        losses=np.zeros((1,8192));nominee=10;reference=701;prior=SimpleNamespace(fingerprint='fixture-prior')
+        context={'outputs':np.array(initial),'values':np.zeros(6)}
+        row={'mean_reference_minus_production':0.,'standard_error':0.,'student_t_critical':float(t.ppf(1-.05/30,8191)),
+            'upper':0.,'independent_pairs':8192,'fantasies':16384,'student_t_df':8191,
+            'pair_loss_prefix_sha256':audit.array_digest(losses[0]),'passed':True}
+        with tempfile.TemporaryDirectory() as directory:
+            folder=Path(directory);np.savez_compressed(folder/'production-tables.npz',fine_candidates=production_fine)
+            production={'audit_files':[],'numerical_tables':{'path':'production-tables.npz'}}
+            (folder/'production.json').write_text(json.dumps(production))
+            seal={'production_nominees':{'2048':nominee},'fine_reference_nominee':reference,'fine_candidates':expected_union.tolist(),
+                'validation_not_opened':True,'return_semantics':'RB_final_expected_confirmed_best','production_policy':audit.REPAIR_POLICY,
+                'production_fine_candidates':production_fine.tolist()}
+            for phase in ('production_coarse','production_fine','broad','fine'):
+                seal[phase+'_stream_seed']=audit.expected_stream_seed(library,model,6,phase)
+            (folder/'nominees_before_validation.json').write_text(json.dumps(seal))
+            core={'library_seed':library,'model':model,'observed_count':6,'prior_sha256':prior.fingerprint,'development':True,
+                'production_policy':audit.REPAIR_POLICY,'observed_candidates':initial,'observed_outputs':initial,'observed_values':[0.]*6}
+            (folder/'state_commitment.json').write_text(json.dumps(core|{'completed':False}))
+            state=core|{'completed':True,'production_nominees':{'2048':nominee},'reference_nominee':reference,
+                'nomination_commitment_sha256':audit.digest(folder/'nominees_before_validation.json'),'family_size':10,'look_fantasies':[16384,65536,262144],
+                'looks':[{'fantasies':16384,'completed_block_prefix':256,'comparisons':{'2048':row}}],
+                'actual_validation_independent_pairs':8192,'actual_validation_fantasies':16384,
+                'certifications':{'2048':row|{'certified_block_prefix':256}},'certified_fidelities':[2048],
+                'unpassed_fidelities':[],'all_comparisons_certified':True}
+            (folder/'state_result.json').write_text(json.dumps(state))
+            np.savez_compressed(folder/'validation_pair_losses.npz',fidelity=np.array([2048]),pair_losses=losses,validation_candidates=np.array([nominee,reference]))
+            def phase_stub(_folder,name,_context,_prior,candidates,fantasies,seed,**kwargs):
+                if name=='broad':np.testing.assert_array_equal(candidates,available)
+                elif name=='fine':np.testing.assert_array_equal(candidates,expected_union)
+                elif name=='validation':np.testing.assert_array_equal(candidates,[nominee,reference])
+                return {'moments':{'mean':np.arange(len(candidates),dtype=float)}},{'fixture_phase':name}
+            with patch.object(audit,'state_context',return_value=context),patch.object(audit,'audit_planning_metadata',return_value={'checked':True}), \
+                 patch.object(audit,'audit_phase',side_effect=phase_stub):
+                result,evidence=audit.audit_screen_state(folder,{},prior,{},initial,development=True,chosen_fantasies=2048,expected_ids=initial)
+                self.assertEqual(result['certified_fidelities'],[2048]);self.assertEqual(evidence['certification']['one_sided_family'],30)
+                seal['production_fine_candidates']=production_fine[1:].tolist()
+                (folder/'nominees_before_validation.json').write_text(json.dumps(seal))
+                state['nomination_commitment_sha256']=audit.digest(folder/'nominees_before_validation.json');(folder/'state_result.json').write_text(json.dumps(state))
+                with self.assertRaisesRegex(ValueError,'complete refinement union'):audit.audit_screen_state(folder,{},prior,{},initial,development=True,expected_ids=initial)
+
+    def test_predev_IO_rejection_is_terminal_without_fields_or_numerical_certificate(self):
+        from unittest.mock import patch
+        root=Path(__file__).resolve().parent;actual=json.loads((root/'validation_resource_profile_multipart.json').read_text())
+        implementation=actual['implementation_sha256']
+        with tempfile.TemporaryDirectory() as directory:
+            bundle=Path(directory);output=bundle/'output';output.mkdir();config_path=bundle/'config.json';config_path.write_text('{}')
+            proof_path=bundle/'resource.json';proof_path.write_text(json.dumps(actual));profile_path=output/'profile.json'
+            measured={'output_bytes':actual['cohort_io_bounds']['32']['target_profile_unique_raw_upper']+1,'elapsed_seconds':500.}
+            profile_path.write_text(json.dumps(measured));bound=actual['fixed_remaining_numerical_bound_seconds']
+            summary={'completed':True,'scientific_fields_generated':0,'science_authorized':False,'chosen_fantasies':2048,'fixed_production_fantasies':2048,
+                'resource_admission_mode':'target_only_all_pool_coarse_refine','implementation_sha256_before':implementation,'implementation_sha256_after':implementation,
+                'max_science_libraries_by_io':32,'fixed_remaining_numerical_bound_seconds':bound,'resource_profile_file':'profile.json',
+                'resource_profile_sha256':audit.digest(profile_path),'target_profile_unique_raw_bytes':measured['output_bytes'],'chosen_library_count':None,
+                'development':[],'heldout':[],'all_numerical_checks_pass':False,'full_rehearsal_file':None,'all_phase1_checks_pass':False,
+                'full_rehearsal_all_resource_checks_pass':False,'full_fake_rehearsal_passed':False,'phase1_status':'resource_rejected_before_development',
+                'stop_reason':'target_profile_unique_evidence_exceeds_prospective_IO_bound'}
+            (output/'validation_summary.json').write_text(json.dumps(summary));(output/'artifact_manifest.json').write_text('{}')
+            diagnostic={'all_structural_checks_pass':True,'all_numerical_checks_pass':False,'all_phase1_checks_pass':False,'phase1_status':summary['phase1_status'],
+                'full_rehearsal_all_resource_checks_pass':False,'complete_validation_stage':True,'scientific_fields_generated':0}
+            (output/'diagnostics.json').write_text(json.dumps(diagnostic))
+            config={'phase':'validation','library_count':0,'expected_episodes':0,'implementation_sha256':implementation,
+                'stage_binding':{'resource_profile_path':'resource.json','resource_profile_sha256':audit.digest(proof_path)}}
+            info={'numerical_bound':bound}
+            with patch.object(audit,'audit_manifest',return_value=(config,{},{})),patch.object(audit,'audit_delivery_bridge',return_value={'checked':True}), \
+                 patch.object(audit,'audit_profile',return_value=info),patch.object(audit,'audit_profile_aliases',return_value={}):
+                result=audit.audit_validation(output,config_path)
+                self.assertEqual(result['status'],'not_passed');self.assertTrue(result['audit_integrity_verified'])
+                self.assertFalse(result['all_numerical_checks_pass']);self.assertEqual(len(result['unrun_contexts']),10)
+                (output/'evaluator_only').mkdir()
+                with self.assertRaisesRegex(ValueError,'No numerical fields/states'):audit.audit_validation(output,config_path)
 
 
 if __name__=='__main__':unittest.main()

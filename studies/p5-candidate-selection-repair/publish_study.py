@@ -59,7 +59,9 @@ def main():
     manifest['readable_snapshots']=list(existing.values())
     archives={row['path']:row for row in manifest['archives']}
     added=[]
-    for path in sorted((FACTORY/'output').glob(PREFIX+'*.zip')):
+    archive_paths=set((FACTORY/'output').glob(PREFIX+'*.zip'))
+    archive_paths.update((FACTORY/'output').glob('p5-experiment-0065-candidate-selection-repair-checkpoint-*.zip'))
+    for path in sorted(archive_paths):
         if path.stat().st_size>=95*1024**2:raise ValueError('Publication archive exceeds reviewed GitHub-sized part cap.')
         with ZipFile(path) as archive:
             if archive.testzip() is not None:raise ValueError('Archive CRC failure.')

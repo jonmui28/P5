@@ -1,0 +1,34 @@
+{
+  "schema_version": "p5_delivery_source_equivalence_v1",
+  "status": "approved",
+  "review_scope": "Exact byte equivalence of scientific computation only; no validation/science submission approval",
+  "reviewed_by": "root independent review of builder exact-byte transforms",
+  "reviewed_at_utc": "2026-12-07T07:36:53.542741+00:00",
+  "old_implementation_sha256": {
+    "generator.py": "bdc177dfbc4c440ddab6c675fec6845183e03ad8bdb4a091f5f74ecdeff9a91b",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "4c08c4b1b681ad57b1921377038ce564ce010f4f01e6fddc2ab0a62fbd8471f6",
+    "controller.py": "b2badebfe6affcbe11b2f990de4e81215c59b418d8c34bfc6eb2d6605902d6c8",
+    "worker.py": "badd058c89e523f93ee28da6a7c5fcd5ee0b90793063c2b6bb303d97409fa5bd",
+    "validation_worker.py": "7fd84ea224d74bc0ba7bcef2e8dc8c45385210a2802ac18c21c227bd7107af68",
+    "resource_fixture.py": "ef51a60dfbd27edeb56683b66b96c7db4a7a6897b5093d24184123b01b9c9ddc",
+    "diagnostic_worker.py": "e425d11614b727c747581b18d8d0896955a24b9ae5f04e40da83d1f015a25f8b"
+  },
+  "new_implementation_sha256": {
+    "generator.py": "bdc177dfbc4c440ddab6c675fec6845183e03ad8bdb4a091f5f74ecdeff9a91b",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "4c08c4b1b681ad57b1921377038ce564ce010f4f01e6fddc2ab0a62fbd8471f6",
+    "controller.py": "b2badebfe6affcbe11b2f990de4e81215c59b418d8c34bfc6eb2d6605902d6c8",
+    "worker.py": "badd058c89e523f93ee28da6a7c5fcd5ee0b90793063c2b6bb303d97409fa5bd",
+    "validation_worker.py": "31c988529f55d7c3528a4923536fb24d450ad5461d26d9b51ac4a27084eb9c0d",
+    "resource_fixture.py": "1c2c1ae1c4d8140ff5b17e786904f03e1d67da658d2335cbf701e052feff5df6",
+    "diagnostic_worker.py": "e425d11614b727c747581b18d8d0896955a24b9ae5f04e40da83d1f015a25f8b"
+  },
+  "source_equivalence_sha256": "7f092c56fb2332fef4e2ed0d267e6f52a52f1c13dbf6af4c5921bd1758e3b75b",
+  "lineage_source_directory": "lineage_source",
+  "allowed_transform_id": "delivery_guards_128_to_256_and_exact_diagnostic_delegate_v1",
+  "diagnostic_summary_sha256": "e9863e7d869cdc611de653f234ae791db6f06232bd307a409d615de0c2181d72",
+  "original_negative_resource_profile_sha256": "125e7e0969041acff436a03ce09063c0dad597c5c11a034c7f90c4ff68cbd886",
+  "unchanged_scientific_policy_and_statistics": true,
+  "requires_separate_formal_validation_review": true
+}

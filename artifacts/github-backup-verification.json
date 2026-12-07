@@ -1,14 +1,21 @@
 {
   "verified": true,
   "repository": "https://github.com/jonmui28/P5",
-  "verified_commit": "c074b7b5b1684ba0277b1bb33b54272c0dea5168",
-  "remote_tree_sha": "c074b7b5b1684ba0277b1bb33b54272c0dea5168",
+  "verified_commit": "3cddb4477e09a14feb65568b4210bec80d984d8d",
+  "remote_tree_sha": "3cddb4477e09a14feb65568b4210bec80d984d8d",
   "archives": [
     {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
       "git_blob_sha": "fe59c3fe7111e0a3bacceadafc53980f6f2207de",
       "bytes": 16959808,
       "sha256": "125b149539f23959fdaa35bcd8797f2bfe96f5d88bdaf79c2e508511bc8e458d",
+      "verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "git_blob_sha": "8d9e3293decfd27786942cfe33a85a70c3e3b9b8",
+      "bytes": 10566268,
+      "sha256": "2f59c72769a2f6ff5b48173f3dbfc0aa2624048fb564eb9568d6be1d71f12c2b",
       "verified": true
     },
     {
@@ -68,8 +75,8 @@
       "verified": true
     }
   ],
-  "archive_count": 9,
-  "total_archive_bytes": 212009139,
+  "archive_count": 10,
+  "total_archive_bytes": 222575407,
   "experiment_64_readable_snapshots": [
     {
       "path": "experiments/0064-p5-planning-locust-1024.md",
@@ -378,5 +385,5 @@
       "verified": true
     }
   ],
-  "verification_method": "GitHub REST tree SHA/size equals local committed Git blob; every archive also matches local SHA256 and manifest size; original eight archives retained"
+  "verification_method": "GitHub REST tree blob SHA/size equals streamed local Git blob hash and SHA256 manifest for every archive; original nine objects retained unchanged."
 }

@@ -760,6 +760,7 @@ def science_report(validation):
         "validation_job_id": validation["final"]["job_id"], "science_job_id": final["job_id"],
         "episodes": len(records), "scientific_episodes": len(records), "libraries": config["library_count"],
         "fine_fantasies": 2048, "coarse_fantasies": 64, "target_only_resource_eligibility": True, "conclusion": conclusion,
+        "delivery_version_history": validation["public"]["delivery_version_history"],
         "max_science_libraries_by_io": MAX_SCIENCE_LIBRARIES_BY_IO,
         "64_library_exclusion_reason": "prospective_combined_IO_bound_not_runtime_or_accuracy",
         "decision_payload_storage_protocol": "canonical_prequery_jsonl_v1",
@@ -871,6 +872,7 @@ def interim_report(validation):
              if validation["outcome"] == "validation_pass_science_pending" else
              "The bounded workflow ended before the scientific comparison. ")
     text += "No efficacy conclusion, automatic retry or follow-on experiment follows.\n"
+    text += "\n" + delivery_paragraph(validation["public"]["delivery_version_history"]) + "\n"
     summary = validation["summary"]
     if validation["public"].get("failure_interpretation"):
         text += "\n" + validation["public"]["failure_interpretation"] + "\n"

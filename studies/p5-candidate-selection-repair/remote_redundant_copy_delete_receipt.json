@@ -1,0 +1,50 @@
+{
+  "action": "delete",
+  "verified_files": [
+    {
+      "relative_path": "research-factory-workers/studies/p5-validation-e64-331a4b9d8640d757/result.zip",
+      "sha256": "1632689af82ffa4b69d909444e9fac885e6a76fa7531bab9fa9e8691a61fd49a",
+      "bytes": 16485686,
+      "present": true
+    },
+    {
+      "relative_path": "research-factory-workers/studies/p5-diagnostic-e65-58c8125db2bb6df1/result.zip",
+      "sha256": "2d82371ff6c90d2460e30436ed49414e79f1d83dcb3e36c72852829085d9bb0f",
+      "bytes": 4965894,
+      "present": true
+    },
+    {
+      "relative_path": "research-factory-workers/studies/p5-diagnostic-e65-58c8125db2bb6df1/input.zip",
+      "sha256": "522414bb49a96b623f43a0bf108d43c98fef45b9ec21239b2101966af4bf9e6d",
+      "bytes": 5475787,
+      "present": true
+    },
+    {
+      "relative_path": "research-factory-workers/studies/p5-diagnostic-e65-58c8125db2bb6df1/stage/data/E64_known_priors.npz",
+      "sha256": "b6ba73eadb000225a31b374901a8efdecb089f09e364826a7610cf47e71add0a",
+      "bytes": 5424146,
+      "present": true
+    }
+  ],
+  "only_exact_regular_files": true,
+  "unique_evidence_deleted": false,
+  "local_and_GitHub_backups": [
+    {
+      "job_id": "184079",
+      "archive_path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
+      "git_blob_sha": "fe59c3fe7111e0a3bacceadafc53980f6f2207de",
+      "archive_sha256": "125b149539f23959fdaa35bcd8797f2bfe96f5d88bdaf79c2e508511bc8e458d",
+      "verified_remote_commit": "3cddb4477e09a14feb65568b4210bec80d984d8d",
+      "all_result_members_covered": 147
+    },
+    {
+      "job_id": "184246",
+      "archive_path": "artifacts/p5-experiment-0065-candidate-selection-repair-checkpoint-diagnostic-part-01.zip",
+      "git_blob_sha": "8d9e3293decfd27786942cfe33a85a70c3e3b9b8",
+      "archive_sha256": "2f59c72769a2f6ff5b48173f3dbfc0aa2624048fb564eb9568d6be1d71f12c2b",
+      "verified_remote_commit": "3cddb4477e09a14feb65568b4210bec80d984d8d",
+      "all_result_members_covered": 28
+    }
+  ],
+  "local_original_container_bytes_retained": true
+}

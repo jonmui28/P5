@@ -65,8 +65,10 @@ The concrete amended configuration and proof are now bound below; formal phase-t
 | source_equivalence_approval.json | `856fdb421c4ed89592e370bd591228ee7d7ef11106bc0792b5a0de0a17f40070` |
 | result_transport.py | `d950b54f3fbf8a7fc7ba57e22a9a9a28160f1021dcaca820be70e0826feb20a6` |
 | remote_entry.py | `0771ba0f349decf5609b4e01f923d89fcf10794c2f2e443e40c3c5019ea840c4` |
-| dispatch.py | `3f0f21f7baf6413d5d470b93b8904ebc065f84a74299a9be6e5450a05338e5f6` |
+| dispatch.py | `96d7bdcc74a65d87e27fec81b5d782f3be9dcd41b0c6e40e8f99749d03b4195e` |
+| test_dispatch.py | `50de1e666638611b5be6693a2b5d3584ff03825c9c483e5398bb6d67d21f7ef8` |
 | storage_profile.py | `0ea7ca8b170123a2f293363e1f3fc43cd9ba6e365c70f2891859c4f4ba0bf09c` |
+| make_configs.py | `ee71f1b5d90a6a434ac1ad8c3a168092da995339790b55ad45f645c7126bc43f` |
 | multipart_admission_checks.json | `b20958656d4f84fbe06164f85ea3f91c56d7882f71acfabfbc50997f4eb11059` |
 
 | Current runtime-eight file | SHA-256 |
@@ -84,4 +86,14 @@ The unchanged six runtime files retain their diagnostic hashes. Only validation_
 
 The new whole-delivery admission estimate is217,677,454bytes: original padded207,191,694 plus10,485,760bytes (five2MiB common-metadata allowances). This is below the new256MiB aggregate guard, subject to actual part/count/inventory checks, and leaves the original whole128MiB nonpass unchanged. The literal raw bound remains266,105,374bytes below256MiB; padding, statistical fidelity, candidate policy, cohort and compute admission arithmetic did not change. Empirical size admission is not proof that a future archive will fit.
 
-**Status: concrete multipart protocol/source/config/resource metadata bound; independent formal phase-two approval still required before the fresh job.** No self-hash is included in this amendment.
+The root released these execution infrastructure bytes after50 guard fixtures passed. Separate checkpoint/publication/verified-redundant-copy helpers are outside this execution freeze. Any execution change required by a review defect must be rebound and independently reviewed before submission.
+
+## Pass-one preparation integration correction
+
+The approved first preparation stopped locally because the code-only binary guard omitted eight already approved diagnostic calibration NPZs required by the admission proof. No experiment state or remote job was created, and no fresh context was generated. Preserve the original pass-one approval, partial frozen directory and input ZIP under `preparation_attempts/validation-pass1/`, together with `validation_preparation_failure.json`. This is a packager integration failure, not a scientific or numerical nonpass, and does not turn the original whole128MiB rejection into a pass.
+
+The corrected dispatcher admits only these eight saved calibration filenames under `diagnostic_result/output/`: `H14-composition-tables.npz`, `H14-composition-audit-coarse-0.npz`, `H14-composition-audit-fine-0.npz`, `H14-composition-audit-fine-31.npz`, and the same four filenames with `composition` replaced by `near`. These are previously produced numerical calibration tables/raw-pair witnesses, not new scientific truth. Each must match local bytes, the approved proof's bootstrap source hash and the independently audited diagnostic artifact manifest, whose hash is checked against the diagnostic audit certificate. Unknown or changed binary inputs fail closed.
+
+The complete reviewed input inventory and binary predicate are checked before any new freeze directory or input archive is written. Only dispatch.py and its test changed for this integration correction; the released result transport, runtime-eight, configuration98d35310…, resource proof84076d95… and source-equivalence bridge remain unchanged. The root reports53 guard fixtures passed, including the actual approved eight-packet predicate. A new formal phase-two pass2 must bind this amendment and exact corrected packaging source before preparation/submission; pass-one approval is preserved and is not silently reused.
+
+**Status: corrected multipart packager metadata bound; independent formal phase-two pass2 approval still required before the fresh job.** No self-hash is included in this amendment.

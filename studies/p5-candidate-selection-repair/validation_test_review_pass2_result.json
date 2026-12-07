@@ -1,0 +1,38 @@
+{
+  "schema_version": "p5_e65_validation_pass2_focused_test_review_v1",
+  "phase": "validation",
+  "formal_review_pass": 2,
+  "success": true,
+  "prior_full_suite_receipt_sha256": "7e29e92ebd6a89fdb7536726757255e0215711e5b5da9473fce18cdf2a499bb3",
+  "prior_full_suite_tests_passed": 89,
+  "affected_test_module": "test_dispatch.py",
+  "affected_module_tests_passed": 16,
+  "affected_module_unittest_elapsed_seconds": 0.142,
+  "affected_module_invocation": "python -m unittest test_dispatch -q",
+  "BLAS_threads": 1,
+  "affected_execution_source_sha256": "96d7bdcc74a65d87e27fec81b5d782f3be9dcd41b0c6e40e8f99749d03b4195e",
+  "affected_test_source_sha256": "50de1e666638611b5be6693a2b5d3584ff03825c9c483e5398bb6d67d21f7ef8",
+  "full_packet_prepare_integration_sha256": "289e082f30e4289400487985b149fcb5a2f2febe7542a13119c848cdc43381d0",
+  "integration_script_sha256": "8aabeeeef4cdd40a8c7f09835abf51a5678b112d359d8b4f75a5091b1c4584fa",
+  "integration_elapsed_seconds": 1.7521883000154048,
+  "all_eight_scientific_runtime_files_unchanged": true,
+  "changes_since_prior_test_receipt": {
+    "dispatch.py": {
+      "prior": "8795f790229fa6fa0a7c19539f72b15353ba9441e845a005b5d6c26a1286e2c1",
+      "current": "96d7bdcc74a65d87e27fec81b5d782f3be9dcd41b0c6e40e8f99749d03b4195e"
+    },
+    "package_results.py": {
+      "prior": "71d4b7e6c193f55ed3f20fa53783dd5a50ff6a0d46b0a6bbbbe72d48dc286787",
+      "current": "69ad04ec6d60e9a1c11149708071ed6bf02605601f58c161c76741c25be347bc"
+    },
+    "test_dispatch.py": {
+      "prior": "62557c40609df842e07238491bfb7092f34d7e4a5f6ed40214a87bd94bfaefde",
+      "current": "50de1e666638611b5be6693a2b5d3584ff03825c9c483e5398bb6d67d21f7ef8"
+    }
+  },
+  "package_helper_change_outside_execution_review": true,
+  "actual_stage_prepared_or_submitted_by_review": false,
+  "new_field_draws": 0,
+  "new_hyperparameter_fits": 0,
+  "scope": "Affected16 dispatch tests re-run and full actual72-file saved-packet prepare exercised in isolated clone with network forbidden; unchanged math/runtime tests retain prior89-test evidence. This does not claim a second full89/92-test discovery run."
+}

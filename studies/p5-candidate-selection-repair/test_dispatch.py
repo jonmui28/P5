@@ -128,4 +128,31 @@ class Dispatch(unittest.TestCase):
         _,config=self.diagnostic_fixture();(self.root/'diagnostic_summary.json').write_bytes(b'different')
         with self.assertRaises(ValueError):dispatch.diagnostic_gate(config)
 
+    def calibration_fixture(self):
+        output=self.root/'diagnostic_result/output';output.mkdir(parents=True)
+        path=output/'H14-composition-tables.npz';path.write_bytes(b'audited calibration bytes')
+        name=path.relative_to(self.root).as_posix();value=dispatch.digest(path)
+        dispatch.write(output/'artifact_manifest.json',{'artifacts':{path.name:{'sha256':value}}})
+        dispatch.write(self.root/'diagnostic_audit.json',{'status':'pass','audit_integrity_verified':True,
+            'diagnostic_manifest_sha256':dispatch.digest(output/'artifact_manifest.json')})
+        dispatch.write(self.root/'validation_resource_profile_multipart.json',{'bootstrap_source_sha256':{name:value}})
+        return name,value,path
+    def test_exact_audited_calibration_packet_admitted(self):
+        name,value,_=self.calibration_fixture()
+        self.assertTrue(dispatch.permitted_frozen_binary('validation',name,value,{}))
+    def test_calibration_tamper_or_unlisted_binary_rejected(self):
+        name,value,path=self.calibration_fixture();path.write_bytes(b'changed')
+        self.assertFalse(dispatch.permitted_frozen_binary('validation',name,value,{}))
+        for other in ['data/E64_known_priors.npz','diagnostic_result/output/actual_truth.npz','diagnostic_result/output/copied-H14-composition-tables.npz']:
+            self.assertFalse(dispatch.permitted_frozen_binary('validation',other,value,{}))
+        self.assertFalse(dispatch.permitted_frozen_binary('science',name,value,{}))
+        self.assertFalse((self.root/'frozen_validation').exists())
+    def test_calibration_needs_both_bootstrap_and_audit_binding(self):
+        name,value,_=self.calibration_fixture()
+        dispatch.write(self.root/'validation_resource_profile_multipart.json',{'bootstrap_source_sha256':{name:'wrong'}})
+        self.assertFalse(dispatch.permitted_frozen_binary('validation',name,value,{}))
+        dispatch.write(self.root/'validation_resource_profile_multipart.json',{'bootstrap_source_sha256':{name:value}})
+        dispatch.write(self.root/'diagnostic_audit.json',{'status':'pass','audit_integrity_verified':True,'diagnostic_manifest_sha256':'wrong'})
+        self.assertFalse(dispatch.permitted_frozen_binary('validation',name,value,{}))
+
 if __name__=='__main__':unittest.main()

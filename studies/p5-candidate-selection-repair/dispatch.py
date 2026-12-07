@@ -95,6 +95,24 @@ def config_source_names():
     return SOURCE_FILES
 
 
+def permitted_frozen_binary(phase,name,expected,config):
+    if PurePosixPath(name).suffix.lower() not in {'.npz','.npy','.mat','.zip'}:return True
+    if phase=='diagnostic':
+        return name=='data/E64_known_priors.npz' and config['inputs_sha256'].get(name)==expected
+    allowed={'diagnostic_result/output/H14-'+model+'-'+suffix+'.npz'
+        for model in ['composition','near'] for suffix in ['tables','audit-coarse-0','audit-fine-0','audit-fine-31']}
+    if phase!='validation' or name not in allowed:return False
+    profile=json.loads((HERE/'validation_resource_profile_multipart.json').read_text())
+    audit=json.loads((HERE/'diagnostic_audit.json').read_text())
+    manifest_path=HERE/'diagnostic_result/output/artifact_manifest.json'
+    manifest=json.loads(manifest_path.read_text());relative=PurePosixPath(name).relative_to('diagnostic_result/output').as_posix()
+    return (audit.get('audit_integrity_verified') is True and audit.get('status')=='pass'
+        and digest(manifest_path)==audit['diagnostic_manifest_sha256']
+        and profile['bootstrap_source_sha256'].get(name)==expected
+        and manifest['artifacts'].get(relative,{}).get('sha256')==expected
+        and digest(HERE/name)==expected)
+
+
 def prepare(phase):
     state_path,frozen,bundle,_=paths(phase)
     if state_path.exists() or frozen.exists() or bundle.exists():raise ValueError('Preserve existing stage; never reset/reprepare.')
@@ -128,6 +146,9 @@ def prepare(phase):
     names=sorted(set(review['sha256'])|{review_name,'REVIEW.md'})
     if sum((HERE/name).stat().st_size for name in names)>8*1024**2:
         raise ValueError('Frozen code/configuration exceeds8MiB allowance.')
+    for name in names:
+        if not permitted_frozen_binary(phase,name,digest(HERE/name),config):
+            raise ValueError('Unapproved binary payload rejected before freezing: '+name)
     frozen.mkdir()
     for name in names:
         destination=frozen/name;destination.parent.mkdir(parents=True,exist_ok=True)
@@ -143,9 +164,6 @@ def prepare(phase):
     with ZipFile(bundle,'x',ZIP_DEFLATED) as archive:
         for path in sorted(frozen.rglob('*')):
             if path.is_file():
-                if path.suffix.lower() in {'.npz','.npy','.mat','.zip'}:
-                    if phase!='diagnostic' or path.relative_to(frozen).as_posix()!='data/E64_known_priors.npz':
-                        raise ValueError('Only the exact reviewed saved prior NPZ may accompany diagnostic code.')
                 archive.write(path,path.relative_to(frozen).as_posix())
     if bundle.stat().st_size>8*1024**2:raise ValueError('Code archive exceeds8MiB allowance.')
     state={'phase':phase,'status':'prepared','submitted_jobs':0,'job_id':None,'prepared_at_utc':utc(),

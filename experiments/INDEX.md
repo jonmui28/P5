@@ -68,4 +68,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 62 | [Initial planning preflight](0062-p5-policy-planning.md) | preflight_stopped_accuracy |
 | 63 | [Revised planning numerical validation](0063-p5-planning-validation-v2.md) | validation_not_passed |
 | 64 | [Locust-only fixed-fidelity planning study](0064-p5-planning-locust-1024.md) | numerical_nonpass |
-| 65 | [Bounded candidate-selection repair study](0065-p5-candidate-selection-repair.md) | diagnostic_complete |
+| 65 | [Bounded candidate-selection repair study](0065-p5-candidate-selection-repair.md) | validation_prepared |

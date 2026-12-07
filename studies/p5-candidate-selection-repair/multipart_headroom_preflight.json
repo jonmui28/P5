@@ -1,0 +1,20 @@
+{
+  "free_mib": 388.8359375,
+  "minimum_free_mib": 384,
+  "headroom_passes": true,
+  "quota_observation": {
+    "filesystem": "head:/home",
+    "units": "KiB as reported by quota without -s",
+    "used_kib": 53079208,
+    "soft_limit_kib": 52428800,
+    "hard_limit_kib": 53477376,
+    "free_mib": 388.8359375,
+    "minimum_free_mib": 384,
+    "reviewed_small_archive_profile": true,
+    "headroom_passes": true,
+    "raw": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 53079208* 52428800 53477376   21:02  568543       0       0        \n",
+    "checked_at_utc": "2026-12-07T07:58:06.524457+00:00"
+  },
+  "redundant_copy_cleanup_receipt_sha256": "393459ca534301aa0fbf9ea71b7f01060a8d84015f204885ba0e835f3c7870d6",
+  "unique_evidence_deleted": false
+}

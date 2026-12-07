@@ -1,0 +1,23 @@
+{
+  "profile": "p5_repair_e65_private_scratch_256",
+  "phase": "diagnostic",
+  "free_mib": 373.75390625,
+  "minimum_free_mib": 256,
+  "headroom_passes": true,
+  "generic_384mib_guard_passes": false,
+  "quota_observation": {
+    "filesystem": "head:/home",
+    "units": "KiB as reported by quota without -s",
+    "used_kib": 53094652,
+    "soft_limit_kib": 52428800,
+    "hard_limit_kib": 53477376,
+    "free_mib": 373.75390625,
+    "minimum_free_mib": 384,
+    "reviewed_small_archive_profile": true,
+    "headroom_passes": false,
+    "raw": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 53094652* 52428800 53477376   21:47  568498       0       0        \n",
+    "checked_at_utc": "2026-12-07T07:12:58.503403+00:00"
+  },
+  "historical_files_deleted_or_moved": false,
+  "resource_evidence_sha256": "b40baa19e033b656cdf6eb1012b3e8e23720fa1cc7965cc15c418131dd1771f1"
+}

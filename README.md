@@ -7,8 +7,9 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-The worthwhile combined claim and additional EI-specific interaction claim were not established at the registered count-20 endpoint.
+Experiment66 is planning.
 
+- [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
 - [Numbered experiment reports 1–65](experiments/INDEX.md)

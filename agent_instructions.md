@@ -1,5 +1,9 @@
 # P5 agent guidance
 
+## Experiment 66 current authorization — 2026-12-07
+
+The latest "do this please" authorizes the single reviewed shared-pattern-learning study, following the current dataset-conditions goal. Follow studies/p5-shared-pattern-learning/AUTHORIZATION.md and DESIGN.md, exact stage approvals and guarded one-start states. At most one preflight and one conditional scientific allocation,8CPU16GiB90min4800s each, max3reviews perstage. Freeze the prior-only gate, DEV64 variance-only128/256-orSTOP rule and full256 resource proof before outcomes; no new pattern pair, mean-based sizing, retuning or automatic retry. Keep fixed EI,20 synthesis/property counts, after-selection structure, exact factorized null and diagnostic oracle. Preserve no-economics/no-isolated-step-metric rules and all E1–65 closures. Publish numbered source/results and verify complete archives.
+
 ## Current priority — dataset conditions and mechanisms — 2026-12-07
 
 The researcher's latest instruction is: "I would like to shift my goal to

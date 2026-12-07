@@ -1,0 +1,19 @@
+{
+  "profile": "p5_shared_pattern_e66_private_scratch_bounded_parts",
+  "minimum_home_free_mib": 384,
+  "maximum_raw_output_mib": 512,
+  "minimum_private_compute_scratch_free_mib": 4096,
+  "maximum_returned_zip_mib": 256,
+  "maximum_part_zip_mib": 128,
+  "maximum_zip_parts": 9,
+  "maximum_logical_group_mib": 64,
+  "maximum_uploaded_code_mib": 8,
+  "maximum_extracted_code_mib": 8,
+  "logs_and_metadata_allowance_mib": 16,
+  "reserve_mib": 96,
+  "raw_scientific_outputs_in_home": false,
+  "source_and_input_kind": "reviewed code and JSON configuration only; generated fields stay in private compute scratch",
+  "archive_format": "p5_bounded_result_parts_v1",
+  "maximum_science_libraries": 256,
+  "prospective_feasibility_required": "source-bound combined preflight/output proof and full256-library fabricated rehearsal; variance-only choice128/256 or stop"
+}

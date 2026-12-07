@@ -75,3 +75,8 @@ Experiment65 completed the single authorized repair cycle: saved-state diagnosti
 ## Research objective shifted — 2026-12-07
 
 The researcher now prioritizes identifying when datasets benefit from using structural characterization for optimization, and ideally why. Future proposals should identify testable dataset/observation conditions, mechanisms and failure boundaries, rather than require a preferred acquisition or representation to win. See [current research direction](RESEARCH_DIRECTION.md). This is an objective/planning change with zero new experiment starts or budget; Experiment65 and older grants remain closed. All historical evidence is preserved.
+
+
+## Experiment 66 authorized — 2026-12-07
+
+The researcher requested "do this please" after the agents recommended fixed-EI shared-unknown-pattern learning. One bounded prerequisite/development/resource allocation and one conditional fresh full20 science allocation are authorized, each8CPU/16GiB/90Slurmmin/4800worker seconds; max3formalreviews perstage, no replacements. Preflight fixes initial-prior identifiability, DEV64 variance-only selection128/256 orSTOP, and full256-library resource proof before confirmation. See [authorization](studies/p5-shared-pattern-learning/AUTHORIZATION.md) and [numbered report](experiments/0066-p5-shared-pattern-learning.md).

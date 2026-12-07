@@ -1,8 +1,8 @@
 {
   "phase": "development",
-  "status": "prepared",
-  "submitted_jobs": 0,
-  "job_id": null,
+  "status": "submitted",
+  "submitted_jobs": 1,
+  "job_id": "184809",
   "prepared_at_utc": "2026-12-07T19:31:28.902505+00:00",
   "freeze_sha256": "ca584133fa6632988bfd488cfd23cea902d1d927b293b4c0bf049782fa154cc5",
   "input_zip_sha256": "6e58601a2702dbaf688838ad3fa05d5ce4a6da4e09fce7ad148ba91c105d6176",
@@ -12,5 +12,6 @@
     "slurm_minutes": 45,
     "worker_seconds": 2400
   },
-  "remote_directory": "research-factory-workers/studies/p5-development-e66-ca584133fa663298"
+  "remote_directory": "research-factory-workers/studies/p5-development-e66-ca584133fa663298",
+  "submission_attempt_at_utc": "2026-12-07T19:32:21.542239+00:00"
 }

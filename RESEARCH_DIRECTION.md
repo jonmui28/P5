@@ -58,7 +58,28 @@ Experiment61 left information-location benefits unresolved. Experiment65
 passed its registered finite-context numerical checks and full rehearsal, then
 completed the scientific comparison without establishing its worthwhile combined
 advantage or additional policy-information interaction. These results do not yet
-yield a validated dataset-selection rule. Reliable measured-material transfer
+yield a validated dataset-selection rule.
+
+Experiment 66 subsequently completed 256 independent libraries and 1,024 full
+20-measurement episodes. Shared structure improved early identification of a
+hidden covariance pattern and changed 181/256 full selection sequences, but
+158 of those changed sequences tied terminal regret. The primary shared-minus-
+property-only difference was -0.005367, with approximate 95% interval
+[-0.029920, +0.018591]. The predefined 0.05-unit worthwhile gain is excluded in
+this setting; the sign of a smaller effect remains uncertain. Property-only
+pattern learning largely caught up by measurement 20, which is a plausible
+explanation rather than an isolated causal finding.
+
+That mechanism was built into a noiseless, correctly specified synthetic model:
+two preset Matérn length scales, exact posterior model averaging, and source
+information acting only through a shared unknown pattern. Continuous MAP
+hyperparameter fitting was explicitly excluded. This result does not establish
+a general dataset criterion, the relative performance of MAP fitting, or a
+physical structure–property mechanism. The discussed frozen-learning ablation
+is an unexecuted, deliberately non-Bayesian diagnostic, not a demonstrated
+condition for competent optimizers. See the [current state report](reports/current-state-2026-12-07.md).
+
+Reliable measured-material transfer
 has not been established; repeated starts or semisynthetic descendants of one
 archive are not independent physical datasets.
 
@@ -68,5 +89,7 @@ and representation controls. Do not reintroduce characterization economics or
 isolated additional-measurement efficacy endpoints.
 
 This update authorizes communicating the direction and preparing research
-framing. It does not start a new experiment, reopen Experiment65, allocate an
-additional budget or alter any historical frozen protocol or result.
+framing. This summary includes the subsequently completed Experiment 66 and
+the researcher discussion of its limits. It does not start a new experiment,
+reopen any completed cycle, allocate an additional budget or alter any
+historical frozen protocol or result.

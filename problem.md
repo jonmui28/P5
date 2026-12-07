@@ -21,8 +21,9 @@ deployable criteria available before measuring hidden properties or structure.
 
 See [the current research direction](RESEARCH_DIRECTION.md). This priority
 supersedes the starting proposal below for future work. Completed protocols,
-results and frozen artifacts remain unchanged. Experiment65 is closed; this
-objective change does not create a new execution budget.
+results and frozen artifacts remain unchanged. Experiments 1–66 are closed;
+this objective change does not create a new execution budget. See the
+[current state and model-scope clarification](reports/current-state-2026-12-07.md).
 
 ---
 

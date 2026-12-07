@@ -272,3 +272,8 @@ Job183012 completed and its frozen independent audit verified a legitimate nonpa
 ## Experiment report numbering — 2026-12-06
 
 Use the factory shared report-numbering workflow for every GitHub experiment report. Existing identities 1–63 are in experiments/index.json; preserve them. Include the experiment number in the filename, heading and metadata. Program numbers are separate from issue/Slurm IDs. Custom saved reports use research-factory experiment report with the existing study key; project summaries state exact coverage. Numbers 56–63 are retrospective labels, not new starts. Preserve frozen evidence and all stopped/failed statuses.
+
+
+## Experiment 64 active authorization — 2026-12-06
+
+The latest researcher instruction authorizes tmp/p5-planning-locust-1024 as a new bounded target-only F1024 study. Do not reopen Experiment63 or the stale factory connector. Follow its reviewed AUTHORIZATION/DESIGN and guarded perstage state; at most one combinedprofile/DEV2/heldout8/fullfake Locust job and one conditional science job. Phase1 8CPU16GiB135min7200seconds; science90min4800seconds; max3reviews/stage. Source-bound target-only cohortselection beforeDEV, fixed1024, unchanged.01accuracy/.05worthwhile criteria, no postoutcomecohortchange. Preserve recorded failures and all old archives; no economics, one-step efficacy metric or physical assays. Publish numbered Experiment64 reports and verify GitHub evidence. Further dataset-condition experiments are recommendations until separately scoped. See studies/p5-planning-locust-1024/AUTHORIZATION.md.

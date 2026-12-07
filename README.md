@@ -5,14 +5,10 @@ optimization, beyond composition-only models and matched controls.
 
 ## Current status
 
-Historical numbered experiments through55 and subsequent mechanism studies
-are preserved. A reliable general optimization advantage on measured materials
-has not been established. Current work tests whether finite-horizon planning
-can exploit structural information more effectively than EI.
+Experiment64 is preparing.
 
-**No planning fidelity met both registered numerical accuracy and resource requirements; no scientific comparison was launched. Validation job 183012.**
-
-- [Numbered experiment reports 1–63](experiments/INDEX.md)
+- [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
+- [Numbered experiment reports 1–64](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Current conclusions and workflow](reports/current-state-2026-12-05.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
@@ -40,7 +36,7 @@ Their SHA256 values are verified locally before commit and against GitHub Git
 objects after push. Local-only runs/ and caches are not required to read the
 published bundles.
 
-## Latest revised workflow result
+## Experiment 63 outcome (preserved)
 
 No planning fidelity met both registered numerical accuracy and resource requirements; no scientific comparison was launched.
 

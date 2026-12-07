@@ -1,6 +1,6 @@
 # Experiment reports
 
-Experiment numbers identify research records; GitHub issue numbers are separate. [Numbering conventions and retrospective labels 56–63](NUMBERING.md).
+Experiment numbers identify research records; GitHub issue numbers are separate. [Numbering conventions](NUMBERING.md).
 
 | Experiment | Report | Status |
 |---:|---|---|
@@ -67,3 +67,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 61 | [Structural information in promising regions](0061-p5-information-location.md) | complete_inconclusive |
 | 62 | [Initial planning preflight](0062-p5-policy-planning.md) | preflight_stopped_accuracy |
 | 63 | [Revised planning numerical validation](0063-p5-planning-validation-v2.md) | validation_not_passed |
+| 64 | [Locust-only fixed-fidelity planning study](0064-p5-planning-locust-1024.md) | preparing |

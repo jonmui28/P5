@@ -55,3 +55,8 @@ Readable reports: studies/p5-planning-validation-v2/FINDINGS.md, VALIDATION_FIND
 ## Report-numbering backfill — 2026-12-06
 
 Published a repository-wide index and numbered reports for Experiments 1–63. Numbers 1–55 preserve the historical sequence; labels 56–63 identify the eight previously unnumbered custom study records retrospectively. This is an editorial backfill with zero new scientific executions. Failed E48, diagnostic/preflight stops and unchanged archive evidence remain explicit. See experiments/INDEX.md and experiments/NUMBERING.md.
+
+
+## Experiment 64 authorized — 2026-12-06
+
+The researcher requested "have the factory do this", authorizing the new target-only fixedF1024 validation/rehearsal and conditional four-arm scientific comparison. The study preserves Experiment63 and all previous grants. Fresh namespaces, unchanged702-candidate law,20 synthesis/property counts, numerical tolerance.01 and worthwhile margin.05 are fixed prospectively. The primary family includes the policy-by-structure interaction. One combined135-minute/7200-second validation job and one conditional90-minute/4800-second science job,8CPUs/16GiB each, maximum3formalreviewpasses perstage. No automatic replacement or additional dataset-condition studies. [Numbered report](experiments/0064-p5-planning-locust-1024.md) and [authorization](studies/p5-planning-locust-1024/AUTHORIZATION.md).

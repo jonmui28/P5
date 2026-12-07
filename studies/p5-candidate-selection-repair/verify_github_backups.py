@@ -1,4 +1,4 @@
-"""Verify published archives against a saved GitHub REST tree response."""
+"""Verify archives against GitHub tree entries bound to their commit response."""
 from hashlib import sha1,sha256
 import json
 from pathlib import Path
@@ -10,7 +10,9 @@ P5=Path('C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5')
 def main():
     tree_path=Path(sys.argv[1]);commit=sys.argv[2]
     tree=json.loads(tree_path.read_text(encoding='utf-8'))
-    if tree.get('truncated') or tree['sha']!=commit:raise ValueError('Complete exact-commit tree required.')
+    if (tree.get('truncated') or tree.get('commit_sha')!=commit
+            or tree['sha']!=tree.get('commit_tree_sha')):
+        raise ValueError('Archive entries from the exact commit-bound complete tree required.')
     entries={r['path']:r for r in tree['tree']}
     manifest=json.loads((P5/'artifacts/manifest.json').read_text())
     rows=[]
@@ -30,7 +32,9 @@ def main():
     (HERE/'checkpoint_backup_verification.json').write_text(raw,encoding='utf-8')
     (P5/'artifacts/github-backup-verification.json').write_text(raw,encoding='utf-8')
     if len(sys.argv)>3:
-        phase=sys.argv[3];path=HERE/('checkpoint_'+phase+'_receipt.json');checkpoint=json.loads(path.read_text())
+        phase=sys.argv[3]
+        path=HERE/('delivery_receipt.json' if phase=='final' else 'checkpoint_'+phase+'_receipt.json')
+        checkpoint=json.loads(path.read_text())
         checkpoint.update(remote_verification_pending=False,verified_remote_commit=commit,
             verified_git_blob_shas={Path(c['path']).name:entries['artifacts/'+Path(c['path']).name]['sha'] for c in checkpoint['components']})
         path.write_text(json.dumps(checkpoint,indent=2)+'\n',encoding='utf-8')

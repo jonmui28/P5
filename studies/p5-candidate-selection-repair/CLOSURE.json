@@ -1,0 +1,30 @@
+{
+  "schema": "p5_e65_authorization_closure_v1",
+  "experiment_number": 65,
+  "status": "complete",
+  "closed_at_utc": "2026-12-07T11:35:39.740574+00:00",
+  "authorized_scope": "One bounded diagnostic, one combined fresh validation/full rehearsal, one conditional four-arm full20 scientific job",
+  "stages": {
+    "diagnostic": {
+      "job_id": "184246",
+      "submitted_jobs": 1,
+      "status": "complete"
+    },
+    "validation": {
+      "job_id": "184287",
+      "submitted_jobs": 1,
+      "status": "complete"
+    },
+    "science": {
+      "job_id": "184374",
+      "submitted_jobs": 1,
+      "status": "complete"
+    }
+  },
+  "science_audit_sha256": "3a854494011c5fc8429f27b1980a1313e1fff345c487b3328541014c0d2d4b21",
+  "scientific_libraries": 32,
+  "scientific_episodes": 128,
+  "science_outcome": "Registered worthwhile-combined and additional interaction claims unresolved at fixed precision",
+  "remaining_automatic_starts": 0,
+  "automatic_retuning_or_replacement_authorized": false
+}

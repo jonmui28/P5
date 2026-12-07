@@ -282,3 +282,8 @@ The latest researcher instruction authorizes tmp/p5-planning-locust-1024 as a ne
 ## Experiment 65 active authorization — 2026-12-07
 
 The latest instruction authorizes tmp/p5-candidate-selection-repair as one bounded diagnostic/repair/fresh-validation cycle and conditional matched four-arm full20 science. Follow its reviewed AUTHORIZATION/DESIGN, guarded perstage state and exact-source resource evidence. At most one diagnostic, one combined targetprofile/DEV2/heldout8/fullfake and one conditional science allocation; maximum3formalreviews/stage. Do not reopen Experiment64, retune after a fresh nonpass, use economics or isolated-measurement efficacy endpoints, or resume the exhausted historical connector. Keep Experiment65 sources, audits, outcomes and verified archives numbered and current.
+
+
+## Experiment 65 closed — 2026-12-07
+
+Experiment65 is complete and its bounded authorization is exhausted. Jobs184246,184287 and184374 each ran once and completed; all final integrity and independent audits passed. The fresh32-library four-arm full20 comparison left all three registered efficacy claims unresolved. Do not restart any E65 stage, retune it, append cohorts or resume the exhausted historical connector without a new researcher instruction. See studies/p5-candidate-selection-repair/CLOSURE.json and the numbered report.

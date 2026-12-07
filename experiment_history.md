@@ -65,3 +65,8 @@ The researcher requested "have the factory do this", authorizing the new target-
 ## Experiment 65 authorized — 2026-12-07
 
 The researcher requested "do this please", authorizing one bounded diagnosis and candidate-selection repair cycle following Experiment64. The saved failure is development evidence only; fresh namespaces and unchanged0.01 accuracy tolerance precede conditional four-arm full20 science. Budget: one8CPU16GiB45min/2400s diagnostic, one225min/12600s combined profile/validation/fullfake, and one conditional135min/7200s scientific job; maximum3formalreviews perstage, no automatic replacement. See [numbered report](experiments/0065-p5-candidate-selection-repair.md) and [authorization](studies/p5-candidate-selection-repair/AUTHORIZATION.md).
+
+
+## Experiment 65 closed — 2026-12-07
+
+Experiment65 completed the single authorized repair cycle: saved-state diagnostic184246, fresh numerical validation/full rehearsal184287 and scientific comparison184374. All10 numerical contexts certified the unchanged0.01 threshold;128 full20 scientific episodes across32 libraries completed. Near structure plus repaired rollout had the lowest mean final regret0.206278, but A/B intervals crossed bothzero and the registered−0.05 threshold; interactionJ was unresolved. No registered efficacy claim was established or excluded. This is a known-prior synthetic result, with no physical-transfer claim or automatic extension.

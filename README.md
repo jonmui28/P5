@@ -5,7 +5,7 @@ optimization, beyond composition-only models and matched controls.
 
 ## Current status
 
-Experiment65 is science complete on Locust job184374.
+The worthwhile combined claim and additional EI-specific interaction claim were not established at the registered count-20 endpoint.
 
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)

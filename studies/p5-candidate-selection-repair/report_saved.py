@@ -452,10 +452,19 @@ def validation_report():
                    or rehearsal.get("completed_episodes") != 4 * cohort):
         raise ValueError("Complete exact-cohort same-policy fake-rehearsal proof required.")
     conclusion = validation_conclusion(outcome, summary)
+    checkpoint_label = outcome.replace('_', ' ').upper()
+    if passed and (HERE / 'science_final_audit.json').exists():
+        _, science_final = audits('science')
+        checkpoint_label = 'HISTORICAL VALIDATION CHECKPOINT PASSED; SUBSEQUENT SCIENCE COMPLETED'
+        conclusion = ('All ten fixed coarse-F64/fine-F2048 numerical checks and the complete target '
+            'fake resource rehearsal passed at the historical validation checkpoint. Subsequent '
+            'scientific job{} completed with its independent audit and final integrity checks. '
+            'See FINDINGS.md for the scientific results. Validation/rehearsal itself is not '
+            'optimization-efficacy evidence.').format(science_final['job_id'])
     lines = [
         "# Experiment 65: target-only fixed coarse-F64/fine-F2048 repair validation", "",
         "Locust job {} completed the reviewed combined stage. Audited outcome: **{}**.".format(
-            final["job_id"], outcome.replace("_", " ").upper()), "", conclusion, "",
+            final["job_id"], checkpoint_label), "", conclusion, "",
         "The all-domain coarse-F64/16-action fine-F2048 repair was fixed prospectively. DEV is a first preflight gate, not tuning or an efficacy "
         "screen. All fields are fresh; Experiment 64's failed gates remain unchanged.", "",
         delivery_paragraph(delivery), "",
@@ -577,7 +586,7 @@ def validation_report():
         lines += ["Saved failed-context detail", "", failed_context_detail(failures[-1]), ""]
     figure = plot_validation(rows)
     if figure:
-        lines += ["![Saved numerical gates and failed-context validation prefixes](" + figure + ")", "",
+        lines += ["![Saved numerical gates and first-certification prefixes](" + figure + ")", "",
                   "This figure displays saved numerical-certification statistics only, not optimization "
                   "performance curves or a new scientific endpoint.", ""]
     save("VALIDATION_FINDINGS.md", "\n".join(lines))
@@ -658,7 +667,7 @@ def scientific_conclusion(combined, interaction, near_rollout_minus_composition_
                 "but interaction alone does not establish worthwhile Near-rollout performance.")
     else:
         text = ("The worthwhile combined claim and additional EI-specific interaction claim were not "
-            "established at the fixed precision cap.")
+            "established at the registered count-20 endpoint.")
     if near_rollout_minus_composition_ei is not None and near_rollout_minus_composition_ei > 0:
         text += (" However, Near rollout minus composition EI is {:+.6f}: composition EI has lower "
                  "mean terminal regret. This does not show best-baseline superiority or justify adoption.").format(
@@ -690,6 +699,7 @@ def science_report(validation):
     if validation["outcome"] != "validation_pass_science_pending":
         raise ValueError("Science report requires complete preceding validation/rehearsal pass.")
     root, final, config, records, summary, primary, effects = load_science()
+    actual_science_delivery = recorded_delivery(read(HERE / 'science_audit.json'), 'science')
     combined, interaction, specific = effects
     baseline = baseline_deltas(summary["arms"])
     conclusion = scientific_conclusion(combined, interaction,
@@ -720,6 +730,8 @@ def science_report(validation):
                 events, storage_format = literal_history_events(history)
                 history_storage_formats.add(storage_format)
                 initial_optima[seed] = max(event["observed_y"] for event in events[:6]) == float(target.max())
+    lowest = min(ARMS, key=lambda arm: summary['arms'][arm]['mean_terminal_confirmed_simple_regret'])
+    lowest_label = LABELS[ARMS.index(lowest)]
     lines = [
         "# Experiment 65: full-budget planning and structural information", "",
         "Combined validation/rehearsal job {} was followed by scientific job {}. The study completed "
@@ -735,6 +747,9 @@ def science_report(validation):
             validation["public"]["actual_independently_audited_delivery"]["aggregate_returned_zip_bytes"],
             len(validation["public"]["actual_independently_audited_delivery"]["parts"])),
         "", "**" + conclusion + "**", "",
+        "{} had the lowest observed mean terminal regret. That ordering is descriptive; it does "
+        "not establish worthwhile benefit, an EI-specific interaction or superiority to every "
+        "baseline.".format(lowest_label), "",
         "| Policy | Mean terminal confirmed simple regret | Finite-pool optima found |",
         "|---|---:|---:|", *arm_table, "",
         "The endpoint is R=max(Y_pool)-max(Y_acquired_after20), lower better. A/B require upper<-0.05; "
@@ -751,6 +766,14 @@ def science_report(validation):
         lines.append("| {} | {:.6f} | [{:.6f}, {:.6f}] | {:.2f} | {} |".format(
             label, row["mean"], lower, upper, threshold,
             "yes" if row["registered_effect_supported"] else "no"))
+    unresolved_practical = [key for key, _, threshold in CONTRASTS[:2]
+        if primary['contrasts'][key]['approximate_simultaneous_interval'][0] < threshold
+        < primary['contrasts'][key]['approximate_simultaneous_interval'][1]]
+    if len(unresolved_practical) == 2:
+        lines += ['', 'Both practical-effect intervals span the registered−0.05 threshold: neither '
+            'worthwhile gain is established or excluded. Their uncertainty also spans zero. The '
+            'interaction interval spans zero, so the study does not establish that EI specifically '
+            'fails to exploit structure.', '']
     lines += ["", "Descriptive baseline context (saved arm-mean differences, not additional primary gates):", "",
               "| Difference from composition EI | Mean regret difference |", "|---|---:|"]
     for key, value in baseline.items():
@@ -782,7 +805,7 @@ def science_report(validation):
         "The result informs a proposed next dataset-condition question, not automatic execution. "
         "No extra cohort, changed threshold, economics study or additional job follows.", "",
         "Auditor provenance is retained in DIAGNOSTIC_AUDITOR_CORRECTION.md, "
-        "VALIDATION_AUDITOR_CORRECTION.md and the final independent certificates. Original failed "
+        "VALIDATION_AUDITOR_CORRECTION.md, VALIDATION_CERTIFICATE_POLICY_EXPORT.md and the final independent certificates. Original failed "
         "auditor receipts, exact adapter/export corrections and unaugmented successful certificates "
         "remain preserved. These reporting/metadata corrections changed no experiment, recorded "
         "observation, acquisition, seed, statistical rule or scientific threshold.", "",
@@ -800,6 +823,11 @@ def science_report(validation):
         "source/artifact/scheduler audits, and complete saved records, histories, trajectories, "
         "source innovations and the retained raw-pair fantasy witnesses. Full-block hashes do not constitute independent arithmetic replay of every branch.", "",
     ]
+    if actual_science_delivery:
+        lines += ['Actual scientific delivery: {} independently audited ZIP parts, {:,} aggregate '
+            'bytes, reconstructing{:,} logical files. Delivery integrity is separate from the '
+            'scientific effect gates above.'.format(len(actual_science_delivery['parts']),
+                actual_science_delivery['aggregate_returned_zip_bytes'], actual_science_delivery['logical_files']), '']
     save("FINDINGS.md", "\n".join(lines)); plot_results(curves, primary)
     public = {
         "experiment_number": 65, "status": "science_complete",
@@ -808,6 +836,7 @@ def science_report(validation):
         "fine_fantasies": 2048, "coarse_fantasies": 64, "target_only_resource_eligibility": True, "conclusion": conclusion,
         "delivery_version_history": validation["public"]["delivery_version_history"],
         "actual_validation_delivery": validation["public"]["actual_independently_audited_delivery"],
+        "actual_science_delivery": actual_science_delivery,
         "max_science_libraries_by_io": MAX_SCIENCE_LIBRARIES_BY_IO,
         "64_library_exclusion_reason": "prospective_combined_IO_bound_not_runtime_or_accuracy",
         "decision_payload_storage_protocol": "canonical_prequery_jsonl_v1",

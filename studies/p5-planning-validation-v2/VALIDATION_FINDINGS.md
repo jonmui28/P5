@@ -1,4 +1,9 @@
-# Revised planning numerical validation
+# Experiment 63: Revised planning numerical validation
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 63. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0063-p5-planning-validation-v2.md).
+<!-- /research-factory:report-numbering -->
 
 Locust job 183012 completed the reviewed numerical stage. Independent outcome: **NOT PASSED**. This is numerical method validation, not a scientific optimization-efficacy result.
 

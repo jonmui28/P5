@@ -1,4 +1,9 @@
-# Scientific interpretation of the fixed-experiment-count study
+# Experiment 59: Scientific interpretation of the fixed-experiment-count study
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 59. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0059-p5-experiment-count.md).
+<!-- /research-factory:report-numbering -->
 
 This interpretation uses saved summaries, records and hash-checked histories only. It adds no fits, new data, reruns or changes to the registered design. Locust job 182649 completed all 70 episodes. Root's 299 source/input/Slurm/resource checks and the independent audit of 70 episodes, 1400 property observations and 980 adaptive decisions passed. The registered endpoint remains confirmed best-observed finite-pool simple regret after twenty synthesis/property experiments.
 

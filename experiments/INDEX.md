@@ -1,0 +1,69 @@
+# Experiment reports
+
+Experiment numbers identify research records; GitHub issue numbers are separate. [Numbering conventions and retrospective labels 56–63](NUMBERING.md).
+
+| Experiment | Report | Status |
+|---:|---|---|
+| 1 | [Displaced Synthetic D diffraction peaks](0001-p5-exp01-peak-shift.md) | complete |
+| 2 | [Fresh synthetic forecast comparison](0002-p5-exp02-fresh-forecast.md) | complete |
+| 3 | [Can integrated variance reduction outperform maximin and random selection across the XRD learning curve?](0003-p5-structure-01-policy-locust-v1.md) | complete |
+| 4 | [How does clustered versus spread-out initial coverage change the ranking of ALC and coverage controls?](0004-p5-structure-03-start-locust-v1.md) | complete |
+| 5 | [Does integration over the XRD surface improve on selecting the largest marginal variance?](0005-p5-structure-02-integration-locust-v1.md) | complete |
+| 6 | [How does sharper phase variation change the relative value of variance-based measurements?](0006-p5-structure-04-sharpness-locust-v1.md) | complete |
+| 7 | [Does deterministic observation noise change ALC's advantage over coverage controls?](0007-p5-structure-05-noise-locust-v1.md) | complete |
+| 8 | [Does retuning the kernel on already observed samples change the ranking of acquisition policies?](0008-p5-structure-06-kernel-updates-locust-v1.md) | complete |
+| 9 | [Does weighting ALC by predicted spectral gradients improve whole-surface forecasting?](0009-p5-structure-07-gradient-locust-v1.md) | complete |
+| 10 | [Does a restricted acquisition pool change ALC's advantage over coverage controls?](0010-p5-structure-08-availability-locust-v1.md) | complete |
+| 11 | [Which of marginal-variance sampling and maximin saves simulated XRD observations from clustered versus spread starts?](0011-p5-followup-coverage-v1.md) | complete |
+| 12 | [On native versus sharper phase maps, which policy reaches the forecast target sooner within 40 observations?](0012-p5-followup-sharp-v1.md) | complete |
+| 13 | [Does deterministic observation noise change marginal-variance sampling's measurement cost relative to maximin?](0013-p5-followup-noise-v1.md) | complete |
+| 14 | [Does observed-data kernel retuning change marginal-variance sampling's measurement cost relative to maximin?](0014-p5-followup-retuning-v1.md) | complete |
+| 15 | [Does restricting the candidate pool change marginal-variance sampling's measurement cost relative to maximin?](0015-p5-followup-restricted-v1.md) | complete |
+| 16 | [Does the alternating PCA-EI/ALC hybrid improve terminal property regret with informative native spectra?](0016-p5-bo-native-v1.md) | complete |
+| 17 | [Does the frozen native BO comparison reproduce on independent fresh libraries?](0017-p5-bo-replication-v1.md) | complete |
+| 18 | [Does clustered initial coverage change the hybrid's BO performance against matched baselines?](0018-p5-bo-clustered-v1.md) | complete |
+| 19 | [Does the hybrid improve BO when structural contribution to property is reduced to one quarter?](0019-p5-bo-weak-v1.md) | complete |
+| 20 | [Does any hybrid BO gain persist with IID noninformative spectra independent of the property map?](0020-p5-bo-null-v1.md) | complete |
+| 21 | [Does spectral observation noise change the hybrid's property optimization performance?](0021-p5-bo-noise-v1.md) | complete |
+| 22 | [How does a sharper phase/property landscape affect the hybrid's BO performance?](0022-p5-bo-sharp-v1.md) | complete |
+| 23 | [Does the hybrid improve BO within a restricted, common feasible candidate pool?](0023-p5-bo-restricted-v1.md) | complete |
+| 24 | [Does the hybrid improve terminal property regret at a short total budget of 20?](0024-p5-bo-short-v1.md) | complete |
+| 25 | [Does the hybrid remain useful when XRD costs an additional unit, including initialization?](0025-p5-bo-cost-v1.md) | complete |
+| 26 | [p5-cost-kg-readiness-v1](0026-p5-cost-kg-readiness-v1.md) | complete |
+| 27 | [p5-cost-kg-short-budget-v1](0027-p5-cost-kg-short-budget-v1.md) | complete |
+| 28 | [p5-cost-kg-precision-replication-v1](0028-p5-cost-kg-precision-replication-v1.md) | complete |
+| 29 | [p5-cost-kg-learned-joint-model-v1](0029-p5-cost-kg-learned-joint-model-v1.md) | complete |
+| 30 | [p5-cost-kg-finite-model-kg-v2](0030-p5-cost-kg-finite-model-kg-v2.md) | complete |
+| 31 | [p5-cost-kg-finite-model-early-window-v1](0031-p5-cost-kg-finite-model-early-window-v1.md) | complete |
+| 32 | [p5-cost-kg-synthetic-d-readiness-v1](0032-p5-cost-kg-synthetic-d-readiness-v1.md) | complete |
+| 33 | [p5-cost-kg-synthetic-d-covariance-fit-v1](0033-p5-cost-kg-synthetic-d-covariance-fit-v1.md) | complete |
+| 34 | [p5-cost-kg-adaptive-initial-modalities-v1](0034-p5-cost-kg-adaptive-initial-modalities-v1.md) | complete |
+| 35 | [p5-cost-kg-synthetic-d-update-audit-v1](0035-p5-cost-kg-synthetic-d-update-audit-v1.md) | complete |
+| 36 | [p5-nonlinear-kg-e36-v1-block](0036-p5-nonlinear-kg-e36-v1-block.md) | complete |
+| 37 | [p5-nonlinear-kg-e37-v1-block](0037-p5-nonlinear-kg-e37-v1-block.md) | complete |
+| 38 | [p5-nonlinear-kg-e38-v1-block](0038-p5-nonlinear-kg-e38-v1-block.md) | complete |
+| 39 | [p5-nonlinear-kg-e39-v1-block](0039-p5-nonlinear-kg-e39-v1-block.md) | complete |
+| 40 | [p5-nonlinear-kg-e40-v1-block](0040-p5-nonlinear-kg-e40-v1-block.md) | complete |
+| 41 | [p5-nonlinear-kg-e41-v1-block](0041-p5-nonlinear-kg-e41-v1-block.md) | complete |
+| 42 | [p5-nonlinear-kg-e42-v1-block](0042-p5-nonlinear-kg-e42-v1-block.md) | complete |
+| 43 | [p5-nonlinear-kg-e43-v1-block](0043-p5-nonlinear-kg-e43-v1-block.md) | complete |
+| 44 | [p5-nonlinear-kg-e44-v1-block](0044-p5-nonlinear-kg-e44-v1-block.md) | complete |
+| 45 | [p5-nonlinear-kg-e45-v1-block](0045-p5-nonlinear-kg-e45-v1-block.md) | complete |
+| 46 | [p5-spectral-replication-e46-v2-block](0046-p5-spectral-replication-e46-v2-block.md) | complete |
+| 47 | [p5-spectral-replication-e47-v1-block](0047-p5-spectral-replication-e47-v1-block.md) | complete |
+| 48 | [p5-spectral-replication-e48-v1-block](0048-p5-spectral-replication-e48-v1-block.md) | failed |
+| 49 | [p5-spectral-replication-e49-v1-block](0049-p5-spectral-replication-e49-v1-block.md) | complete |
+| 50 | [p5-spectral-replication-e50-v1-block](0050-p5-spectral-replication-e50-v1-block.md) | complete |
+| 51 | [p5-spectral-replication-e51-v1-block](0051-p5-spectral-replication-e51-v1-block.md) | complete |
+| 52 | [p5-spectral-replication-e52-v1-block](0052-p5-spectral-replication-e52-v1-block.md) | complete |
+| 53 | [p5-spectral-replication-e53-v1-block](0053-p5-spectral-replication-e53-v1-block.md) | complete |
+| 54 | [p5-spectral-replication-e54-v1-block](0054-p5-spectral-replication-e54-v1-block.md) | complete |
+| 55 | [p5-spectral-replication-e55-v1-block](0055-p5-spectral-replication-e55-v1-block.md) | complete |
+| 56 | [Synthetic dataset build](0056-p5-realistic-synthetic.md) | build_complete |
+| 57 | [Representation and candidate selection](0057-p5-representation-diagnostic.md) | diagnostic_gates_not_passed |
+| 58 | [Full-budget repeated KG](0058-p5-repeated-kg.md) | complete |
+| 59 | [Optimization at matched experiment counts](0059-p5-experiment-count.md) | complete |
+| 60 | [Controlled structural-information conditions](0060-p5-structure-conditions.md) | complete_inconclusive |
+| 61 | [Structural information in promising regions](0061-p5-information-location.md) | complete_inconclusive |
+| 62 | [Initial planning preflight](0062-p5-policy-planning.md) | preflight_stopped_accuracy |
+| 63 | [Revised planning numerical validation](0063-p5-planning-validation-v2.md) | validation_not_passed |

@@ -1,4 +1,9 @@
-# When structural information helps: controlled Gaussian study
+# Experiment 60: When structural information helps: controlled Gaussian study
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 60. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0060-p5-structure-conditions.md).
+<!-- /research-factory:report-numbering -->
 
 Locust job 182736 completed 768 full optimization episodes across 32 independent generated GP libraries and 2 fixed starts on a 351-candidate domain. All 2617 artifact, source, resource and scheduler checks and the independent complete-trajectory audit passed.
 

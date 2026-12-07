@@ -1,4 +1,9 @@
-# P5 Experiment 01 results — displaced Synthetic D diffraction peaks
+# Experiment 1: P5 Experiment 01 results — displaced Synthetic D diffraction peaks
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 1. Research experiment identifiers are separate from GitHub issue and Slurm job numbers.
+[Open the numbered experiment report](0001-p5-exp01-peak-shift.md).
+<!-- /research-factory:report-numbering -->
 
 One local experiment completed, with 144 successful fits, 640 arm-specific virtual training spectra and 352 held-out spectra. Every fit used composition and XRD only. The following NRMSEs average two histories per map and four maps with equal weight.
 

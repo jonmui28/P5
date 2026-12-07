@@ -1,4 +1,8 @@
-# P5 spectral-policy replication: running findings
+# Experiments 46–55: P5 spectral-policy replication: running findings
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiments 46–55. Research experiment identifiers are separate from GitHub issue and Slurm job numbers.
+<!-- /research-factory:report-numbering -->
 
 Program status: **complete**. Starts used: **10/10**; remaining: **0**. Completed and analyzed: **9**.
 

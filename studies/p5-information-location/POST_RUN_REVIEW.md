@@ -1,4 +1,9 @@
-# Independent post-run review: information location
+# Experiment 61: Independent post-run review: information location
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 61. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0061-p5-information-location.md).
+<!-- /research-factory:report-numbering -->
 
 Near-region information has favorable mean outcomes, but the registered
 location-specific benefit is **not established**. Both primary uncertainty

@@ -1,4 +1,8 @@
-# P5 nonlinear auxiliary-information program
+# Experiments 36–45: P5 nonlinear auxiliary-information program
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiments 36–45. Research experiment identifiers are separate from GitHub issue and Slurm job numbers.
+<!-- /research-factory:report-numbering -->
 
 Status: **complete**. Numerical starts: 10/10. Remaining: 0.
 

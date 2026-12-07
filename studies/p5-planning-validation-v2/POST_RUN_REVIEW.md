@@ -1,4 +1,9 @@
-# Independent post-run review: revised planning validation
+# Experiment 63: Independent post-run review: revised planning validation
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 63. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0063-p5-planning-validation-v2.md).
+<!-- /research-factory:report-numbering -->
 
 The saved evidence is internally valid, and the registered numerical procedure
 correctly stopped before the scientific comparison. Locust job 183012 completed

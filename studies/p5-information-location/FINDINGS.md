@@ -1,4 +1,9 @@
-# Does structural information help when it concerns promising materials?
+# Experiment 61: Does structural information help when it concerns promising materials?
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 61. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0061-p5-information-location.md).
+<!-- /research-factory:report-numbering -->
 
 Locust job 182768 completed 256 full optimization episodes across 64 independent generated libraries, 1 fixed mirrored initialization and 702 candidates. All 1049 source/artifact/resource/scheduler checks and the independent complete source/trajectory/statistical audit passed.
 

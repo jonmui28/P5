@@ -1,4 +1,9 @@
-# What the controlled study learned about useful structure
+# Experiment 60: What the controlled study learned about useful structure
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 60. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0060-p5-structure-conditions.md).
+<!-- /research-factory:report-numbering -->
 
 This interpretation uses saved results and hash-checked histories only; it adds no GP draws, fits, reruns or metric changes. Locust job 182736 completed all 768 twenty-experiment episodes. Root's 2617 artifact/source/Slurm checks and the frozen independent scientific audit passed, including generation consistency, known-prior posterior algebra and the registered library-level bootstrap.
 

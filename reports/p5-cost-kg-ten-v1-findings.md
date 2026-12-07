@@ -1,4 +1,8 @@
-# Cost-aware KG: findings from Experiments26–35
+# Experiments 26–35: Cost-aware KG: findings from Experiments26–35
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiments 26–35. Research experiment identifiers are separate from GitHub issue and Slurm job numbers.
+<!-- /research-factory:report-numbering -->
 
 All ten authorized experiments completed sequentially. The budget is exhausted:
 10starts used,0 remaining. All ten Locust jobs completed with exit0; result

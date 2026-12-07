@@ -1,4 +1,8 @@
-# E47 recorded paired-EI sequence: costed-prefix supplement
+# Experiment 47: E47 recorded paired-EI sequence: costed-prefix supplement
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 47. Research experiment identifiers are separate from GitHub issue and Slurm job numbers.
+<!-- /research-factory:report-numbering -->
 
 **Saved-data accounting only: zero new scientific starts or independent libraries.** The same 3,328 E47 libraries are reused. E47 scientific completion and successful factory analysis were verified before outcome/evaluator access.
 

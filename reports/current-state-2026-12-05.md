@@ -1,4 +1,8 @@
-# P5 current state — 2026-12-05
+# Experiments 1–63: P5 current state — 2026-12-05
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiments 1–63. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+<!-- /research-factory:report-numbering -->
 
 P5 investigates when structural characterization improves complete sequential
 property optimization. Current evaluation uses terminal confirmed best-observed

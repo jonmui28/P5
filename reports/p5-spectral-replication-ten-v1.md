@@ -1,4 +1,8 @@
-# P5 spectral-model and measurement-policy replication
+# Experiments 46–55: P5 spectral-model and measurement-policy replication
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiments 46–55. Research experiment identifiers are separate from GitHub issue and Slurm job numbers.
+<!-- /research-factory:report-numbering -->
 
 Status: **complete**. Numerical starts: 10/10. Remaining: 0.
 

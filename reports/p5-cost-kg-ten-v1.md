@@ -1,4 +1,8 @@
-# P5 cost-aware KG: ten-experiment sequence
+# Experiments 26–35: P5 cost-aware KG: ten-experiment sequence
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiments 26–35. Research experiment identifiers are separate from GitHub issue and Slurm job numbers.
+<!-- /research-factory:report-numbering -->
 
 Status: **complete**. Allocated starts: **10/10**. Experiments26–35 maximum.
 

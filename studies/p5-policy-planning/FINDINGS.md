@@ -1,4 +1,9 @@
-# Policy-planning comparison stopped at its numerical preflight
+# Experiment 62: Policy-planning comparison stopped at its numerical preflight
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 62. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0062-p5-policy-planning.md).
+<!-- /research-factory:report-numbering -->
 
 The proposed scientific comparison was **not launched**. The implemented
 full-remaining-horizon EI rollout failed its prospectively fixed numerical

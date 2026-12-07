@@ -1,4 +1,9 @@
-# Independent post-build interpretation
+# Experiment 56: Independent post-build interpretation
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 56. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0056-p5-realistic-synthetic.md).
+<!-- /research-factory:report-numbering -->
 
 Status: **dataset build completed; empirical-morphology qualification is partial
 and condition-specific**.

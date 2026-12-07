@@ -1,4 +1,8 @@
-# P5 nonlinear information and cost-aware KG: ten-experiment findings
+# Experiments 36–45: P5 nonlinear information and cost-aware KG: ten-experiment findings
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiments 36–45. Research experiment identifiers are separate from GitHub issue and Slurm job numbers.
+<!-- /research-factory:report-numbering -->
 
 **Experiments 36–45 completed and were analyzed. The ten-start budget is exhausted; no Experiment 46 is authorized.**
 

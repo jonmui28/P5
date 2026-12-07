@@ -1,3 +1,9 @@
+# Experiments 52 and 55: p5-spectral-replication-e55-vs-e52-ei-path-comparison
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiments 52 and 55. Research experiment identifiers are separate from GitHub issue and Slurm job numbers.
+<!-- /research-factory:report-numbering -->
+
 E55 versus E52 saved EI paths
 
 Completion, factory analysis, source/response/constituent pins and independent observation audit PASS were verified before comparison. Zero starts and zero model fits.

@@ -1,4 +1,8 @@
-# E49 restart: preserved failed-prefix audit
+# Experiment 49: E49 restart: preserved failed-prefix audit
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 49. Research experiment identifiers are separate from GitHub issue and Slurm job numbers.
+<!-- /research-factory:report-numbering -->
 
 The restarted cohort contains the same **768** registered libraries. All library IDs/seeds/order, scientific parameters, bootstrap seed, source files and geometry/fingerprint bytes match E48. E48 remains a failed consumed start. No partial outcomes were pooled.
 

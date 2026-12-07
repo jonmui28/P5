@@ -1,4 +1,9 @@
-# Independent matched-experiment-count post-run review
+# Experiment 59: Independent matched-experiment-count post-run review
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 59. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0059-p5-experiment-count.md).
+<!-- /research-factory:report-numbering -->
 
 Status: **completed and independently verified; no incremental terminal KG
 benefit over paired EI was observed in these cases**.

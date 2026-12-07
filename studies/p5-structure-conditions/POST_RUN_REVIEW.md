@@ -1,4 +1,9 @@
-# Independent post-run review: controlled structural information
+# Experiment 60: Independent post-run review: controlled structural information
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 60. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0060-p5-structure-conditions.md).
+<!-- /research-factory:report-numbering -->
 
 The study verifies a clean distinction between correlation and additional
 conditional information. It does **not demonstrate a mean terminal optimization

@@ -1,4 +1,9 @@
-# Representation and candidate-selection findings
+# Experiment 57: Representation and candidate-selection findings
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 57. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0057-p5-representation-diagnostic.md).
+<!-- /research-factory:report-numbering -->
 
 Locust job 181920 completed. All 915 final source, input, output and resource checks passed.
 

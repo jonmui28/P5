@@ -1,4 +1,9 @@
-# P5 Experiment 02 results. Fresh-map XRD forecasts
+# Experiment 2: P5 Experiment 02 results. Fresh-map XRD forecasts
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 2. Research experiment identifiers are separate from GitHub issue and Slurm job numbers.
+[Open the numbered experiment report](0002-p5-exp02-fresh-forecast.md).
+<!-- /research-factory:report-numbering -->
 
 The local replay completed 48 final pipelines and 720 within-training kernel
 validation fits. The four fresh maps contributed 160 distinct simulated

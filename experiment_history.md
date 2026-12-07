@@ -50,3 +50,8 @@ Composition development certified F64/256/1024. Near development certified only 
 This is a numerical-approximation/resource feasibility stop, not scientific evidence against structural information, planning or a generally useful optimizer. The low-fidelity mean loss near0.03 is not merely insufficient uncertainty precision on this context; the finite approximate reference and untested held-out/full-episode behavior still limit inference. No economic investigation, isolated-step performance endpoint, threshold relaxation, replacement run or old-grant reset follows. This bounded workflow is closed with zero scientific comparison episodes and no active stage job.
 
 Readable reports: studies/p5-planning-validation-v2/FINDINGS.md, VALIDATION_FINDINGS.md, POST_RUN_REVIEW.md. Complete exact-source/evidence delivery is indexed by artifacts/manifest.json and the study delivery receipt. Publication covers current source, reviewed configuration, retained pair losses, audited branches, complete Locust outputs and preserved resource attempts; no scientific results were regenerated.
+
+
+## Report-numbering backfill — 2026-12-06
+
+Published a repository-wide index and numbered reports for Experiments 1–63. Numbers 1–55 preserve the historical sequence; labels 56–63 identify the eight previously unnumbered custom study records retrospectively. This is an editorial backfill with zero new scientific executions. Failed E48, diagnostic/preflight stops and unchanged archive evidence remain explicit. See experiments/INDEX.md and experiments/NUMBERING.md.

@@ -1,4 +1,9 @@
-# Independent full-budget post-run review
+# Experiment 58: Independent full-budget post-run review
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 58. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0058-p5-repeated-kg.md).
+<!-- /research-factory:report-numbering -->
 
 Status: **completed and verified; the registered terminal endpoint is ceiling-
 limited for all primary policy comparisons**.

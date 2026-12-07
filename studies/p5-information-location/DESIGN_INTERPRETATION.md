@@ -1,4 +1,9 @@
-# What the information-location study establishes
+# Experiment 61: What the information-location study establishes
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 61. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0061-p5-information-location.md).
+<!-- /research-factory:report-numbering -->
 
 This interpretation reads saved summaries, records, diagnostics and hash-checked histories only. It introduces no draws, fits, reruns, changed horizons or new metrics. Locust job 182768 completed 256 episodes. Root's 1049 artifact/source/Slurm checks and the frozen independent audit passed, including 3584 adaptive choices, source reconstruction, forecast/argmax checks, null identities and the two registered bootstrap contrasts.
 

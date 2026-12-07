@@ -1,0 +1,902 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "scope": "report labels and publication copies only",
+  "experiments": [
+    {
+      "number": 1,
+      "key": "study:p5-exp01-peak-shift",
+      "report": "experiments/0001-p5-exp01-peak-shift.md",
+      "source_record": "experiments/p5-exp01-peak-shift-results.md",
+      "source_sha256": "63ddab2cf6bee0277941ba889b0fb379545c02229ece6b0618720f4b55b43523",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "dacdb6aa267530a8095566c6219a6ce508be0053bfbfeed67eb0eb4e96c44ad1",
+      "report_bytes": 2572
+    },
+    {
+      "number": 2,
+      "key": "study:p5-exp02-fresh-forecast",
+      "report": "experiments/0002-p5-exp02-fresh-forecast.md",
+      "source_record": "experiments/p5-exp02-fresh-forecast-results.md",
+      "source_sha256": "e32f7788943d5eed4d2014cb694d4a4ff0ad195459809b4a0ae8781bb00a3541",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "0a528720b99d42cf65af4c903a2aca4943698d46f741d6659a623ce491639f93",
+      "report_bytes": 3260
+    },
+    {
+      "number": 3,
+      "key": "campaign:p5-structure-01-policy-locust-v1",
+      "report": "experiments/0003-p5-structure-01-policy-locust-v1.md",
+      "source_record": "runs/_program_pool/p5-structure-locust-v1/p5-structure-01-policy-locust-v1/runs/_campaigns/p5-structure-01-policy-locust-v1/p5-structure-01-policy-locust-v1.md",
+      "source_sha256": "b5485a0b54dbcbe01844f6629968b10ade505a63af14ffb2d86cbe183f28a58b",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "03917935f985041514ad8b63ad4844fff1d7439ab1fc4e6d7b40ff648118779f",
+      "report_bytes": 13150
+    },
+    {
+      "number": 4,
+      "key": "campaign:p5-structure-03-start-locust-v1",
+      "report": "experiments/0004-p5-structure-03-start-locust-v1.md",
+      "source_record": "runs/_program_pool/p5-structure-locust-v1/p5-structure-03-start-locust-v1/runs/_campaigns/p5-structure-03-start-locust-v1/p5-structure-03-start-locust-v1.md",
+      "source_sha256": "05964fcf2f119a958919aad3c462bb09acef0dfbd63c1e374d72c2e9e1501cfa",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "3a11f0f1ff726f16d77bf8c67198ee2a5465fa6fe4dad7d2e1c90c4a1a5ec917",
+      "report_bytes": 14953
+    },
+    {
+      "number": 5,
+      "key": "campaign:p5-structure-02-integration-locust-v1",
+      "report": "experiments/0005-p5-structure-02-integration-locust-v1.md",
+      "source_record": "runs/_program_pool/p5-structure-locust-v1/p5-structure-02-integration-locust-v1/runs/_campaigns/p5-structure-02-integration-locust-v1/p5-structure-02-integration-locust-v1.md",
+      "source_sha256": "6c9e7a3aa2177c0685cbe5d142563b6161a6189d3963ba372491933dcf60ca49",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "10e621af4d7bea59014fef3e3296bd5818a863649a556cd1b1c822f213184bd7",
+      "report_bytes": 14013
+    },
+    {
+      "number": 6,
+      "key": "campaign:p5-structure-04-sharpness-locust-v1",
+      "report": "experiments/0006-p5-structure-04-sharpness-locust-v1.md",
+      "source_record": "runs/_program_pool/p5-structure-locust-v1/p5-structure-04-sharpness-locust-v1/runs/_campaigns/p5-structure-04-sharpness-locust-v1/p5-structure-04-sharpness-locust-v1.md",
+      "source_sha256": "01d86a66ebba30f22b2379755808f28834f16e27b771968499e074fe6093eb3c",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "4be4b36e316b09ff4db4c2d9ffb33f4e98ea982fbbb64e4a3efb4ff7ca88ff44",
+      "report_bytes": 14835
+    },
+    {
+      "number": 7,
+      "key": "campaign:p5-structure-05-noise-locust-v1",
+      "report": "experiments/0007-p5-structure-05-noise-locust-v1.md",
+      "source_record": "runs/_program_pool/p5-structure-locust-v1/p5-structure-05-noise-locust-v1/runs/_campaigns/p5-structure-05-noise-locust-v1/p5-structure-05-noise-locust-v1.md",
+      "source_sha256": "bf44c080d1458b3b28aa88a47d2ce01ca83d3d16de5831f2f9d05074eadb0793",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "223c591e4651408f4e95baed13d43707952fc69ff6951571e46be2f26c5e2314",
+      "report_bytes": 13820
+    },
+    {
+      "number": 8,
+      "key": "campaign:p5-structure-06-kernel-updates-locust-v1",
+      "report": "experiments/0008-p5-structure-06-kernel-updates-locust-v1.md",
+      "source_record": "runs/_program_pool/p5-structure-locust-v1/p5-structure-06-kernel-updates-locust-v1/runs/_campaigns/p5-structure-06-kernel-updates-locust-v1/p5-structure-06-kernel-updates-locust-v1.md",
+      "source_sha256": "97477f3393335572af840b443791747730d4017992a62684f9d20e3864806cf0",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "3c89dc688bbace3589d44449527818d442a27271560b58c6f4515cf87fc82235",
+      "report_bytes": 13673
+    },
+    {
+      "number": 9,
+      "key": "campaign:p5-structure-07-gradient-locust-v1",
+      "report": "experiments/0009-p5-structure-07-gradient-locust-v1.md",
+      "source_record": "runs/_program_pool/p5-structure-locust-v1/p5-structure-07-gradient-locust-v1/runs/_campaigns/p5-structure-07-gradient-locust-v1/p5-structure-07-gradient-locust-v1.md",
+      "source_sha256": "449c2eed8d28cd942f8f0eb8854549c3cd387279b92763ae44b4e3d200d98111",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "3d6f8fd6c513b5d94d5ac7f9661e312c1ce92c17c91d50160c5f197c881802cf",
+      "report_bytes": 14215
+    },
+    {
+      "number": 10,
+      "key": "campaign:p5-structure-08-availability-locust-v1",
+      "report": "experiments/0010-p5-structure-08-availability-locust-v1.md",
+      "source_record": "runs/_program_pool/p5-structure-locust-v1/p5-structure-08-availability-locust-v1/runs/_campaigns/p5-structure-08-availability-locust-v1/p5-structure-08-availability-locust-v1.md",
+      "source_sha256": "c1374bdac311631fbcfc306bef373159cbb166e7f803dd0076cdbec18f0bd9d1",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "8108db151884de6cd471c5d78bcfa0153faba06d88b1490cd47abf0a5ade79bb",
+      "report_bytes": 14169
+    },
+    {
+      "number": 11,
+      "key": "campaign:p5-followup-coverage-v1",
+      "report": "experiments/0011-p5-followup-coverage-v1.md",
+      "source_record": "runs/_program_pool/p5-followup-five-locust-v1/p5-followup-coverage-v1/runs/_campaigns/p5-followup-coverage-v1/p5-followup-coverage-v1.md",
+      "source_sha256": "25d5367ff95ddb3c759c46188bba81f3f07fa61c3ec292440c3e2a6a38a25a58",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "cbe7a0c5600cece84dbbfa3e404fda1f78cc160a1dff42938793f9d621dce11d",
+      "report_bytes": 21532
+    },
+    {
+      "number": 12,
+      "key": "campaign:p5-followup-sharp-v1",
+      "report": "experiments/0012-p5-followup-sharp-v1.md",
+      "source_record": "runs/_program_pool/p5-followup-five-locust-v1/p5-followup-sharp-v1/runs/_campaigns/p5-followup-sharp-v1/p5-followup-sharp-v1.md",
+      "source_sha256": "f8c6fab28513fe0634089a5be90292d3bfbb4d3c00db112655668a12e407daf0",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "0976b2dac62a1064c867fa13e92e774a4ddfa6be679d5cb94aa15625e057587d",
+      "report_bytes": 22659
+    },
+    {
+      "number": 13,
+      "key": "campaign:p5-followup-noise-v1",
+      "report": "experiments/0013-p5-followup-noise-v1.md",
+      "source_record": "runs/_program_pool/p5-followup-five-locust-v1/p5-followup-noise-v1/runs/_campaigns/p5-followup-noise-v1/p5-followup-noise-v1.md",
+      "source_sha256": "36a47ea5e2d6b09d238cc74c137d5a6a6b9db400910279da22ea02473c452623",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "077e0a75e199cb096f86be4b03d2707a2247d2ec014693fcb4cf3d4ab39e005a",
+      "report_bytes": 21064
+    },
+    {
+      "number": 14,
+      "key": "campaign:p5-followup-retuning-v1",
+      "report": "experiments/0014-p5-followup-retuning-v1.md",
+      "source_record": "runs/_program_pool/p5-followup-five-locust-v1/p5-followup-retuning-v1/runs/_campaigns/p5-followup-retuning-v1/p5-followup-retuning-v1.md",
+      "source_sha256": "d9f713219a1b7ecf80c3cfd4f1a0b7b71c55f2a6245b2af22cd0b6357d332875",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "cf43f7944b00d169d610a6b7c853e0a8648c57b177b6d94ee3dcc5a8a1cc0077",
+      "report_bytes": 21169
+    },
+    {
+      "number": 15,
+      "key": "campaign:p5-followup-restricted-v1",
+      "report": "experiments/0015-p5-followup-restricted-v1.md",
+      "source_record": "runs/_program_pool/p5-followup-five-locust-v1/p5-followup-restricted-v1/runs/_campaigns/p5-followup-restricted-v1/p5-followup-restricted-v1.md",
+      "source_sha256": "07d686fecc78ff8c0d94cc43d135eaf0d704c6d038179cb7bc82813d51455ecc",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "e9d970a4163e21bed8b07a2ae7449fa27fe659e77cf648c8bd7f811e5765d187",
+      "report_bytes": 21609
+    },
+    {
+      "number": 16,
+      "key": "campaign:p5-bo-native-v1",
+      "report": "experiments/0016-p5-bo-native-v1.md",
+      "source_record": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-native-v1/runs/_campaigns/p5-bo-native-v1/p5-bo-native-v1.md",
+      "source_sha256": "8a57ab1b09b09aeedc662cb6095ae2d32287d07f71d0a048aac3dcd038de788e",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "74cf268c5502ba8475cf427886253f17e8464a9716d54c7ff3a4bf35bef7f254",
+      "report_bytes": 26860
+    },
+    {
+      "number": 17,
+      "key": "campaign:p5-bo-replication-v1",
+      "report": "experiments/0017-p5-bo-replication-v1.md",
+      "source_record": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-replication-v1/runs/_campaigns/p5-bo-replication-v1/p5-bo-replication-v1.md",
+      "source_sha256": "d9b1fc60e0a40e94912859d20b5e8b8f82ad5c0a9d75ba771456f86f110deee6",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "66735dd6d405c3f54915cc5625a9846a50e022002c148698bddacbec20e753eb",
+      "report_bytes": 27019
+    },
+    {
+      "number": 18,
+      "key": "campaign:p5-bo-clustered-v1",
+      "report": "experiments/0018-p5-bo-clustered-v1.md",
+      "source_record": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-clustered-v1/runs/_campaigns/p5-bo-clustered-v1/p5-bo-clustered-v1.md",
+      "source_sha256": "62918aeaf1ca5968334e57081f13700ff8fbd1698691810a59d62e453668a922",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "9207784438d09965ac6f953398c00d472aa293fcde5256bca36211e6f688aac8",
+      "report_bytes": 25460
+    },
+    {
+      "number": 19,
+      "key": "campaign:p5-bo-weak-v1",
+      "report": "experiments/0019-p5-bo-weak-v1.md",
+      "source_record": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-weak-v1/runs/_campaigns/p5-bo-weak-v1/p5-bo-weak-v1.md",
+      "source_sha256": "8752dbc10ce0ca624abfa8e8d2a1c668b160e92ce9bd3b6339e95f09bc5ad1cd",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "000b811828fbc0964cdaf34f7867513b75b099b8ddf987c54b18389e315f74bb",
+      "report_bytes": 25279
+    },
+    {
+      "number": 20,
+      "key": "campaign:p5-bo-null-v1",
+      "report": "experiments/0020-p5-bo-null-v1.md",
+      "source_record": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-null-v1/runs/_campaigns/p5-bo-null-v1/p5-bo-null-v1.md",
+      "source_sha256": "57580bd4de8c1b4c4b0fc44615dcddd2f17c0f2fd41a7ba076abda82794efa3d",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "eaa9f1abd30e43cf69ea1960c4fa798bdc7d45d1fd3efdc918e4aa0d7bc40f91",
+      "report_bytes": 25754
+    },
+    {
+      "number": 21,
+      "key": "campaign:p5-bo-noise-v1",
+      "report": "experiments/0021-p5-bo-noise-v1.md",
+      "source_record": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-noise-v1/runs/_campaigns/p5-bo-noise-v1/p5-bo-noise-v1.md",
+      "source_sha256": "6cfacb464aefa435a04914163695cf248d9f65e9a9d7c5b2c30e214e997b3641",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "11761143565c0064c1e7cc3285ac6ad42039ad2d57555f898de0c2e41be8ff73",
+      "report_bytes": 25461
+    },
+    {
+      "number": 22,
+      "key": "campaign:p5-bo-sharp-v1",
+      "report": "experiments/0022-p5-bo-sharp-v1.md",
+      "source_record": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-sharp-v1/runs/_campaigns/p5-bo-sharp-v1/p5-bo-sharp-v1.md",
+      "source_sha256": "d78cd4d91b088f38fa53db5712a2e6c6fcf33172feb8cd47051af8f6fe417045",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "2abb2cac7267a1969b190681fe26101778e834d2fd4a2170de292a8f0225507a",
+      "report_bytes": 26221
+    },
+    {
+      "number": 23,
+      "key": "campaign:p5-bo-restricted-v1",
+      "report": "experiments/0023-p5-bo-restricted-v1.md",
+      "source_record": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-restricted-v1/runs/_campaigns/p5-bo-restricted-v1/p5-bo-restricted-v1.md",
+      "source_sha256": "60730576503bb7dcfd3c4b084bc6c2ac67b6cb795bf5def79f4d4ff470cfcc22",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "55d7f228b1c8ce0fd0208c6c50ac4db1d771fa53721302e91a48db71f9897205",
+      "report_bytes": 24988
+    },
+    {
+      "number": 24,
+      "key": "campaign:p5-bo-short-v1",
+      "report": "experiments/0024-p5-bo-short-v1.md",
+      "source_record": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-short-v1/runs/_campaigns/p5-bo-short-v1/p5-bo-short-v1.md",
+      "source_sha256": "bd20ced08560ec7ffb0dcd42204b4957af8d5b9b86a1d415853cbfeee3e66196",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "40b6dc040736e72749f4ca773ce07a3910edbdcea39f1e53ea0d3e2042e04d3e",
+      "report_bytes": 25248
+    },
+    {
+      "number": 25,
+      "key": "campaign:p5-bo-cost-v1",
+      "report": "experiments/0025-p5-bo-cost-v1.md",
+      "source_record": "runs/_program_pool/p5-bo-regret-ten-v1/p5-bo-cost-v1/runs/_campaigns/p5-bo-cost-v1/p5-bo-cost-v1.md",
+      "source_sha256": "0ebbe1abcf06cb18ff7bba5e4342ba05565472674613ac4118fe8b34a51624b1",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "4659c7c1b26d496b4bea5f2eecda98509a7fa2babe59320a1301b8dc5d63b8e0",
+      "report_bytes": 25769
+    },
+    {
+      "number": 26,
+      "key": "campaign:p5-cost-kg-readiness-v1",
+      "report": "experiments/0026-p5-cost-kg-readiness-v1.md",
+      "source_record": "reports/p5-cost-kg-ten-v1.md",
+      "source_sha256": "f70d64d08f50ac37d7a68d1c3b3ce46ce82f0f68b9136bc54b9e74b01f5e68d5",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "7774c7ca764eda0b05021615f0fb6ead77176bc27b17a874fd84c33fdc363d60",
+      "report_bytes": 5677
+    },
+    {
+      "number": 27,
+      "key": "campaign:p5-cost-kg-short-budget-v1",
+      "report": "experiments/0027-p5-cost-kg-short-budget-v1.md",
+      "source_record": "reports/p5-cost-kg-ten-v1.md",
+      "source_sha256": "f70d64d08f50ac37d7a68d1c3b3ce46ce82f0f68b9136bc54b9e74b01f5e68d5",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "3b1e0203c18f54eca1e532841560674ed92572ee9514a9ea3174f8cb5598602f",
+      "report_bytes": 5743
+    },
+    {
+      "number": 28,
+      "key": "campaign:p5-cost-kg-precision-replication-v1",
+      "report": "experiments/0028-p5-cost-kg-precision-replication-v1.md",
+      "source_record": "reports/p5-cost-kg-ten-v1.md",
+      "source_sha256": "f70d64d08f50ac37d7a68d1c3b3ce46ce82f0f68b9136bc54b9e74b01f5e68d5",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "8d6eb71d841d89e85897aefc3768f39aa497b08c78d8f09c9651288a00511c7e",
+      "report_bytes": 5600
+    },
+    {
+      "number": 29,
+      "key": "campaign:p5-cost-kg-learned-joint-model-v1",
+      "report": "experiments/0029-p5-cost-kg-learned-joint-model-v1.md",
+      "source_record": "reports/p5-cost-kg-ten-v1.md",
+      "source_sha256": "f70d64d08f50ac37d7a68d1c3b3ce46ce82f0f68b9136bc54b9e74b01f5e68d5",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "124592395874fff126a7a539812105924b7d9145db9ac9d8af092312c93f8826",
+      "report_bytes": 7101
+    },
+    {
+      "number": 30,
+      "key": "campaign:p5-cost-kg-finite-model-kg-v2",
+      "report": "experiments/0030-p5-cost-kg-finite-model-kg-v2.md",
+      "source_record": "reports/p5-cost-kg-ten-v1.md",
+      "source_sha256": "f70d64d08f50ac37d7a68d1c3b3ce46ce82f0f68b9136bc54b9e74b01f5e68d5",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "955d542c813d32f14f4e584c4f8abf3409d9d609c0dffee27ba6ea8cd528c75d",
+      "report_bytes": 5617
+    },
+    {
+      "number": 31,
+      "key": "campaign:p5-cost-kg-finite-model-early-window-v1",
+      "report": "experiments/0031-p5-cost-kg-finite-model-early-window-v1.md",
+      "source_record": "reports/p5-cost-kg-ten-v1.md",
+      "source_sha256": "f70d64d08f50ac37d7a68d1c3b3ce46ce82f0f68b9136bc54b9e74b01f5e68d5",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "a5d6066f7a2c94f7e6df4900978b967219a8f4fa5c2b33cc4115a2f354f3347f",
+      "report_bytes": 5805
+    },
+    {
+      "number": 32,
+      "key": "campaign:p5-cost-kg-synthetic-d-readiness-v1",
+      "report": "experiments/0032-p5-cost-kg-synthetic-d-readiness-v1.md",
+      "source_record": "reports/p5-cost-kg-ten-v1.md",
+      "source_sha256": "f70d64d08f50ac37d7a68d1c3b3ce46ce82f0f68b9136bc54b9e74b01f5e68d5",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "204ff7f30e26a5d0e2cbef202bf2909a5ae0dc7502e58b1f4bac02145edb10e8",
+      "report_bytes": 6654
+    },
+    {
+      "number": 33,
+      "key": "campaign:p5-cost-kg-synthetic-d-covariance-fit-v1",
+      "report": "experiments/0033-p5-cost-kg-synthetic-d-covariance-fit-v1.md",
+      "source_record": "reports/p5-cost-kg-ten-v1.md",
+      "source_sha256": "f70d64d08f50ac37d7a68d1c3b3ce46ce82f0f68b9136bc54b9e74b01f5e68d5",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "60923b54e0b4ec02e184c9d2b86f8c0c651d0fb122f4b5ccb8b78bd6ac00ba79",
+      "report_bytes": 5863
+    },
+    {
+      "number": 34,
+      "key": "campaign:p5-cost-kg-adaptive-initial-modalities-v1",
+      "report": "experiments/0034-p5-cost-kg-adaptive-initial-modalities-v1.md",
+      "source_record": "reports/p5-cost-kg-ten-v1.md",
+      "source_sha256": "f70d64d08f50ac37d7a68d1c3b3ce46ce82f0f68b9136bc54b9e74b01f5e68d5",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "680cb4470661bd295e4cfc2a0a37a2b1e43ca1adf34d8096e33d0b639b5588dd",
+      "report_bytes": 5485
+    },
+    {
+      "number": 35,
+      "key": "campaign:p5-cost-kg-synthetic-d-update-audit-v1",
+      "report": "experiments/0035-p5-cost-kg-synthetic-d-update-audit-v1.md",
+      "source_record": "reports/p5-cost-kg-ten-v1.md",
+      "source_sha256": "f70d64d08f50ac37d7a68d1c3b3ce46ce82f0f68b9136bc54b9e74b01f5e68d5",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "25680a2224fb2f866b2d9165050ffd69c78579600439ef084fa67b0d358ee894",
+      "report_bytes": 19690
+    },
+    {
+      "number": 36,
+      "key": "campaign:p5-nonlinear-kg-e36-v1-block",
+      "report": "experiments/0036-p5-nonlinear-kg-e36-v1-block.md",
+      "source_record": "reports/p5-nonlinear-kg-ten-v1.md",
+      "source_sha256": "772a9c8377443921b5d8b40cd08699300e789890ecb0587b61a5ac3c1e8a7e21",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "5ca564184efc3f6e9cf4d655224e7288771e790562ba78a873ba1af09fa882f5",
+      "report_bytes": 2484
+    },
+    {
+      "number": 37,
+      "key": "campaign:p5-nonlinear-kg-e37-v1-block",
+      "report": "experiments/0037-p5-nonlinear-kg-e37-v1-block.md",
+      "source_record": "reports/p5-nonlinear-kg-ten-v1.md",
+      "source_sha256": "772a9c8377443921b5d8b40cd08699300e789890ecb0587b61a5ac3c1e8a7e21",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "20864ea19e0d333958330d31dbed34d629d62049d4f629b81699ede409f7b34b",
+      "report_bytes": 2903
+    },
+    {
+      "number": 38,
+      "key": "campaign:p5-nonlinear-kg-e38-v1-block",
+      "report": "experiments/0038-p5-nonlinear-kg-e38-v1-block.md",
+      "source_record": "reports/p5-nonlinear-kg-ten-v1.md",
+      "source_sha256": "772a9c8377443921b5d8b40cd08699300e789890ecb0587b61a5ac3c1e8a7e21",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "01b627a4312356eed42b9430286483be88e998b636512b497afdbfd3b4e41201",
+      "report_bytes": 2999
+    },
+    {
+      "number": 39,
+      "key": "campaign:p5-nonlinear-kg-e39-v1-block",
+      "report": "experiments/0039-p5-nonlinear-kg-e39-v1-block.md",
+      "source_record": "reports/p5-nonlinear-kg-ten-v1.md",
+      "source_sha256": "772a9c8377443921b5d8b40cd08699300e789890ecb0587b61a5ac3c1e8a7e21",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "94903107b107ab69bbea340643bc8d679d10f68cc16d5bb3c36002b5a7af24cd",
+      "report_bytes": 3105
+    },
+    {
+      "number": 40,
+      "key": "campaign:p5-nonlinear-kg-e40-v1-block",
+      "report": "experiments/0040-p5-nonlinear-kg-e40-v1-block.md",
+      "source_record": "reports/p5-nonlinear-kg-ten-v1.md",
+      "source_sha256": "772a9c8377443921b5d8b40cd08699300e789890ecb0587b61a5ac3c1e8a7e21",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "9d71010a92b4e42c07afccfad2c4e89fdce903b66cd0dbc239f905f8ff2a8eb3",
+      "report_bytes": 2386
+    },
+    {
+      "number": 41,
+      "key": "campaign:p5-nonlinear-kg-e41-v1-block",
+      "report": "experiments/0041-p5-nonlinear-kg-e41-v1-block.md",
+      "source_record": "reports/p5-nonlinear-kg-ten-v1.md",
+      "source_sha256": "772a9c8377443921b5d8b40cd08699300e789890ecb0587b61a5ac3c1e8a7e21",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "e59f069de7275e61df6e62e130018aaf82bf4f1c7e96f0fcc41d935488685a89",
+      "report_bytes": 2992
+    },
+    {
+      "number": 42,
+      "key": "campaign:p5-nonlinear-kg-e42-v1-block",
+      "report": "experiments/0042-p5-nonlinear-kg-e42-v1-block.md",
+      "source_record": "reports/p5-nonlinear-kg-ten-v1.md",
+      "source_sha256": "772a9c8377443921b5d8b40cd08699300e789890ecb0587b61a5ac3c1e8a7e21",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "5e4b962f220bd78e52fbb38eb4194349db5ec79ea1169a2f5f05fcea88a357fe",
+      "report_bytes": 2131
+    },
+    {
+      "number": 43,
+      "key": "campaign:p5-nonlinear-kg-e43-v1-block",
+      "report": "experiments/0043-p5-nonlinear-kg-e43-v1-block.md",
+      "source_record": "reports/p5-nonlinear-kg-ten-v1.md",
+      "source_sha256": "772a9c8377443921b5d8b40cd08699300e789890ecb0587b61a5ac3c1e8a7e21",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "ef0b56cb2bed53ae3b6f31c5f80eec43026aceafc5dcd0a9eb4e601ef5189360",
+      "report_bytes": 3045
+    },
+    {
+      "number": 44,
+      "key": "campaign:p5-nonlinear-kg-e44-v1-block",
+      "report": "experiments/0044-p5-nonlinear-kg-e44-v1-block.md",
+      "source_record": "reports/p5-nonlinear-kg-ten-v1.md",
+      "source_sha256": "772a9c8377443921b5d8b40cd08699300e789890ecb0587b61a5ac3c1e8a7e21",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "28c5d255295e4e3c15a433937cea05548de659406ee9336efe9bc60838b00d55",
+      "report_bytes": 2386
+    },
+    {
+      "number": 45,
+      "key": "campaign:p5-nonlinear-kg-e45-v1-block",
+      "report": "experiments/0045-p5-nonlinear-kg-e45-v1-block.md",
+      "source_record": "reports/p5-nonlinear-kg-ten-v1.md",
+      "source_sha256": "772a9c8377443921b5d8b40cd08699300e789890ecb0587b61a5ac3c1e8a7e21",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "0586b24167a897100b5690b476e82bddf13ad818d3fe7bec724f87f28801d566",
+      "report_bytes": 3117
+    },
+    {
+      "number": 46,
+      "key": "campaign:p5-spectral-replication-e46-v2-block",
+      "report": "experiments/0046-p5-spectral-replication-e46-v2-block.md",
+      "source_record": "reports/p5-spectral-replication-ten-v1.md",
+      "source_sha256": "d4ddb8c7610a49860949189f84472bb29500b765e76448bca48e8fee7477c191",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "8c6df29c978d132d9ecdb0d18bc1316dd5bee1ea1023aee488d20e86626aa85a",
+      "report_bytes": 2557
+    },
+    {
+      "number": 47,
+      "key": "campaign:p5-spectral-replication-e47-v1-block",
+      "report": "experiments/0047-p5-spectral-replication-e47-v1-block.md",
+      "source_record": "reports/p5-spectral-replication-ten-v1.md",
+      "source_sha256": "d4ddb8c7610a49860949189f84472bb29500b765e76448bca48e8fee7477c191",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "73e63391b5a196e3187a177c67ec5a609a36a39658d5ff0ae8c2d7ee19e6bfa0",
+      "report_bytes": 2521
+    },
+    {
+      "number": 48,
+      "key": "campaign:p5-spectral-replication-e48-v1-block",
+      "report": "experiments/0048-p5-spectral-replication-e48-v1-block.md",
+      "source_record": "reports/p5-spectral-replication-ten-v1.md",
+      "source_sha256": "d4ddb8c7610a49860949189f84472bb29500b765e76448bca48e8fee7477c191",
+      "numbering_origin": "historical",
+      "status": "failed",
+      "report_sha256": "db17f5844f95106409175f21c0a22839bc39697dcbdccc727444537130f04846",
+      "report_bytes": 2321
+    },
+    {
+      "number": 49,
+      "key": "campaign:p5-spectral-replication-e49-v1-block",
+      "report": "experiments/0049-p5-spectral-replication-e49-v1-block.md",
+      "source_record": "reports/p5-spectral-replication-ten-v1.md",
+      "source_sha256": "d4ddb8c7610a49860949189f84472bb29500b765e76448bca48e8fee7477c191",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "028ce6373fd542a762770d6832bd0484e1dd779d2b338020679ec21d7030668d",
+      "report_bytes": 2179
+    },
+    {
+      "number": 50,
+      "key": "campaign:p5-spectral-replication-e50-v1-block",
+      "report": "experiments/0050-p5-spectral-replication-e50-v1-block.md",
+      "source_record": "reports/p5-spectral-replication-ten-v1.md",
+      "source_sha256": "d4ddb8c7610a49860949189f84472bb29500b765e76448bca48e8fee7477c191",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "12105ab016d12a6612c3b8601838f95c0a8b6cf58fcad22374ec9d9f7b288ed3",
+      "report_bytes": 1914
+    },
+    {
+      "number": 51,
+      "key": "campaign:p5-spectral-replication-e51-v1-block",
+      "report": "experiments/0051-p5-spectral-replication-e51-v1-block.md",
+      "source_record": "reports/p5-spectral-replication-ten-v1.md",
+      "source_sha256": "d4ddb8c7610a49860949189f84472bb29500b765e76448bca48e8fee7477c191",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "fe84669f5b06557c729b3f01942503a6d16b109af96410c82b4423cd1b1c5d2c",
+      "report_bytes": 2267
+    },
+    {
+      "number": 52,
+      "key": "campaign:p5-spectral-replication-e52-v1-block",
+      "report": "experiments/0052-p5-spectral-replication-e52-v1-block.md",
+      "source_record": "reports/p5-spectral-replication-ten-v1.md",
+      "source_sha256": "d4ddb8c7610a49860949189f84472bb29500b765e76448bca48e8fee7477c191",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "a0ff626fa616d6c36e3de654e52937230fe8fa19e8ee6216853f9c42e0f6fbc6",
+      "report_bytes": 2012
+    },
+    {
+      "number": 53,
+      "key": "campaign:p5-spectral-replication-e53-v1-block",
+      "report": "experiments/0053-p5-spectral-replication-e53-v1-block.md",
+      "source_record": "reports/p5-spectral-replication-ten-v1.md",
+      "source_sha256": "d4ddb8c7610a49860949189f84472bb29500b765e76448bca48e8fee7477c191",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "05409813fee46b23cff970f8ed425acd6cd8dfc93ee43c7b12342db477c8dabc",
+      "report_bytes": 2644
+    },
+    {
+      "number": 54,
+      "key": "campaign:p5-spectral-replication-e54-v1-block",
+      "report": "experiments/0054-p5-spectral-replication-e54-v1-block.md",
+      "source_record": "reports/p5-spectral-replication-ten-v1.md",
+      "source_sha256": "d4ddb8c7610a49860949189f84472bb29500b765e76448bca48e8fee7477c191",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "d1f814fd12be5cb60ffb447743908225b37f24eab652e99df81fb9f9b26752f9",
+      "report_bytes": 2649
+    },
+    {
+      "number": 55,
+      "key": "campaign:p5-spectral-replication-e55-v1-block",
+      "report": "experiments/0055-p5-spectral-replication-e55-v1-block.md",
+      "source_record": "reports/p5-spectral-replication-ten-v1.md",
+      "source_sha256": "d4ddb8c7610a49860949189f84472bb29500b765e76448bca48e8fee7477c191",
+      "numbering_origin": "historical",
+      "status": "complete",
+      "report_sha256": "699d7944f6636a3155366ce428647d0b4b5e1c2e4fc608a976bfd54e781307de",
+      "report_bytes": 3828
+    },
+    {
+      "number": 56,
+      "key": "study:p5-realistic-synthetic",
+      "report": "experiments/0056-p5-realistic-synthetic.md",
+      "source_record": "studies/p5-realistic-synthetic/SUMMARY.md",
+      "source_sha256": "17a1a39e103a8ee7b9d4a9afd7a015bc613e3989daa9bdc7b05ce2c60b8688f1",
+      "numbering_origin": "retrospective_publication_label",
+      "status": "build_complete",
+      "report_sha256": "b2b41d144100da143a15e0f8cd6eb4ac70a757885271b9583ab7a88873ec7cfd",
+      "report_bytes": 3805
+    },
+    {
+      "number": 57,
+      "key": "study:p5-representation-diagnostic",
+      "report": "experiments/0057-p5-representation-diagnostic.md",
+      "source_record": "studies/p5-representation-diagnostic/FINDINGS.md",
+      "source_sha256": "a343a95a4c2fe320d1bab3b33cae3f1b92c9020232799b427cd3e2bb36986720",
+      "numbering_origin": "retrospective_publication_label",
+      "status": "diagnostic_gates_not_passed",
+      "report_sha256": "f6a33be638cde48b51439863174cfb6ca6ab5138dd0128ecb5db53eb9ba525db",
+      "report_bytes": 7519
+    },
+    {
+      "number": 58,
+      "key": "study:p5-repeated-kg",
+      "report": "experiments/0058-p5-repeated-kg.md",
+      "source_record": "studies/p5-repeated-kg/FINDINGS.md",
+      "source_sha256": "86edbb2ab67f8d9d14f729486b5e863889a29ec7f25da113ed1b7b0f50a79e15",
+      "numbering_origin": "retrospective_publication_label",
+      "status": "complete",
+      "report_sha256": "72790a0d7c903858b8a3cd3db16b0c97b34ceba123441c5c34ee649d6f1376cd",
+      "report_bytes": 9385
+    },
+    {
+      "number": 59,
+      "key": "study:p5-experiment-count",
+      "report": "experiments/0059-p5-experiment-count.md",
+      "source_record": "studies/p5-experiment-count/FINDINGS.md",
+      "source_sha256": "69f5398395864a08865ea6a4a02abedd681ca595dff37a6903b7193ac6013d5d",
+      "numbering_origin": "retrospective_publication_label",
+      "status": "complete",
+      "report_sha256": "2e874cff1ec7c37a516a2582be1124557e5be9a8cae6356e9787b247a2e7a889",
+      "report_bytes": 8614
+    },
+    {
+      "number": 60,
+      "key": "study:p5-structure-conditions",
+      "report": "experiments/0060-p5-structure-conditions.md",
+      "source_record": "studies/p5-structure-conditions/FINDINGS.md",
+      "source_sha256": "0c4284b56a763aec9c875a09d1f843e2c6f4c6c10745c759e3ddd49ba2b21a59",
+      "numbering_origin": "retrospective_publication_label",
+      "status": "complete_inconclusive",
+      "report_sha256": "9c8bde13212d9835a8db1047c647ee5c00cfd7c0e6d039054ea292658770b787",
+      "report_bytes": 7282
+    },
+    {
+      "number": 61,
+      "key": "study:p5-information-location",
+      "report": "experiments/0061-p5-information-location.md",
+      "source_record": "studies/p5-information-location/FINDINGS.md",
+      "source_sha256": "659dffb34e1f3c5f4d6a3689124aa6e235130d6c8e4b12550aa9151beefe8709",
+      "numbering_origin": "retrospective_publication_label",
+      "status": "complete_inconclusive",
+      "report_sha256": "5f54f6a7f792e577eb7852b42366b000588fafddd7372c1f0e827a92c494e742",
+      "report_bytes": 5729
+    },
+    {
+      "number": 62,
+      "key": "study:p5-policy-planning",
+      "report": "experiments/0062-p5-policy-planning.md",
+      "source_record": "studies/p5-policy-planning/FINDINGS.md",
+      "source_sha256": "8adcdfcf37979392842d9b69c9056ab55c5cb39d5d53420977840c9b46ff13b2",
+      "numbering_origin": "retrospective_publication_label",
+      "status": "preflight_stopped_accuracy",
+      "report_sha256": "5908c5a9a386f0615c87efd510d3916ec6867790ace5803c28ca6bf684438c83",
+      "report_bytes": 6682
+    },
+    {
+      "number": 63,
+      "key": "study:p5-planning-validation-v2",
+      "report": "experiments/0063-p5-planning-validation-v2.md",
+      "source_record": "studies/p5-planning-validation-v2/FINDINGS.md",
+      "source_sha256": "bd502dd428d1a0ff5f6c56b65656ce29fa40d83b91e5049c0073ea180cf6766d",
+      "numbering_origin": "retrospective_publication_label",
+      "status": "validation_not_passed",
+      "report_sha256": "70312ce2787fa4a1a23f5f549b170dea430bfca01fabb153c9baeee97df48142",
+      "report_bytes": 2181
+    }
+  ],
+  "annotated_reports": [
+    {
+      "path": "studies/p5-realistic-synthetic/SUMMARY.md",
+      "before_sha256": "d351bfb70ac198fd72f0a5ffab28ce869f7ea37d6b3dd4c0418ce848eef475b4",
+      "after_sha256": "17a1a39e103a8ee7b9d4a9afd7a015bc613e3989daa9bdc7b05ce2c60b8688f1"
+    },
+    {
+      "path": "studies/p5-realistic-synthetic/POST_BUILD_REVIEW.md",
+      "before_sha256": "c2ffdfdced0b37c2434a7e08e3cd50d8c8b6ba10fe6c4036dd15b283d09090a2",
+      "after_sha256": "1bfbf572a07907d09ff9e01dab1af49bb2f2e822b02665e73b1ddb04d4d1e096"
+    },
+    {
+      "path": "studies/p5-representation-diagnostic/FINDINGS.md",
+      "before_sha256": "8c8b891d11b43b9f6e8613ce2155ebf55cd5d054a66dc6b56a9fa37b2a06269d",
+      "after_sha256": "a343a95a4c2fe320d1bab3b33cae3f1b92c9020232799b427cd3e2bb36986720"
+    },
+    {
+      "path": "studies/p5-representation-diagnostic/POST_RUN_REVIEW.md",
+      "before_sha256": "f31e488fe74f0cbd94f4de1ac6b02a259ab4f70c6bb931b3b436dd0935490225",
+      "after_sha256": "d77388e2d66d0c7516f27a1570807af84b59cd7080d35465a67cc6789a9de47f"
+    },
+    {
+      "path": "studies/p5-repeated-kg/FINDINGS.md",
+      "before_sha256": "7639046397d87e6656b71e025efa19c2ee16e5a6c014db3fcaea47ebe801eb17",
+      "after_sha256": "86edbb2ab67f8d9d14f729486b5e863889a29ec7f25da113ed1b7b0f50a79e15"
+    },
+    {
+      "path": "studies/p5-repeated-kg/POST_RUN_REVIEW.md",
+      "before_sha256": "473679f9bcb2af25f78454e49fead657fe375a8c4a32ed958cd659c0af6479c5",
+      "after_sha256": "f1ca62263858833d0fa4ae2b53bb36514dbe235e3bc06561b20df21075c2bfc6"
+    },
+    {
+      "path": "studies/p5-experiment-count/FINDINGS.md",
+      "before_sha256": "33be5ed9e0779cbe3a1c39959a3ec8dd54a4fa6f4ee08a8d6177f33703bee0ee",
+      "after_sha256": "69f5398395864a08865ea6a4a02abedd681ca595dff37a6903b7193ac6013d5d"
+    },
+    {
+      "path": "studies/p5-experiment-count/DESIGN_INTERPRETATION.md",
+      "before_sha256": "a04c6b64e642e563dab24e39e86ed6c1ee1c9f00ba99668cf398c470da2df7b8",
+      "after_sha256": "ffb01ae5e0827eeddf923b5b03857b5533565f0f6ad6c13c9727c650699513fb"
+    },
+    {
+      "path": "studies/p5-experiment-count/POST_RUN_REVIEW.md",
+      "before_sha256": "5c256d4eda278278fa24b681a5e50fd64b531360eeb5dfbdef221b289deb3e10",
+      "after_sha256": "fe9bafebb79dda9e047d72609e17574a225b0ac02d7bd765edb64cf0c98aa7d3"
+    },
+    {
+      "path": "studies/p5-structure-conditions/FINDINGS.md",
+      "before_sha256": "b62e318a8e7f3e4a74fa11482fcb8eb6549e757e1c3dffd1574e452d79a43f79",
+      "after_sha256": "0c4284b56a763aec9c875a09d1f843e2c6f4c6c10745c759e3ddd49ba2b21a59"
+    },
+    {
+      "path": "studies/p5-structure-conditions/DESIGN_INTERPRETATION.md",
+      "before_sha256": "335cf0494a99af203318e840780410559be037642b1876b94d81050153dd661f",
+      "after_sha256": "276171fca68789e545390f109888c75673ca3a35abda8027a3322d3adcc57eff"
+    },
+    {
+      "path": "studies/p5-structure-conditions/POST_RUN_REVIEW.md",
+      "before_sha256": "334c7811b37edac3bd042afed43cdb9f17fdfe33a722890a2efaa23e35ca8057",
+      "after_sha256": "6638c204645b9683f17cc2e7c908620244f80040d590fd111ed96c6c462e06bc"
+    },
+    {
+      "path": "studies/p5-information-location/FINDINGS.md",
+      "before_sha256": "d3b4396d885e781607edcf366644e6a7604cd2e6cb2fd117e8e61541d26c1d5e",
+      "after_sha256": "659dffb34e1f3c5f4d6a3689124aa6e235130d6c8e4b12550aa9151beefe8709"
+    },
+    {
+      "path": "studies/p5-information-location/DESIGN_INTERPRETATION.md",
+      "before_sha256": "1eea3a37cce2e51b7f3080f3798f5aa24be8c8e693252a0f75ca449be5c2b6c5",
+      "after_sha256": "d7431923dd9940374c2be2973362556673e0a145fab32f95fecee487c2196a7e"
+    },
+    {
+      "path": "studies/p5-information-location/POST_RUN_REVIEW.md",
+      "before_sha256": "d971e2be1dd809df8ff98eaa5be8f4533c7e0e99469553e496ba6bbb29fa8639",
+      "after_sha256": "c77d06c13c3cf95f3f30aa5274757791b96f433c902d8b618c871cd68685a092"
+    },
+    {
+      "path": "studies/p5-policy-planning/FINDINGS.md",
+      "before_sha256": "8da277cff213a872717544ad737ae52131d81018b2f5e733ad7390d5e0de3843",
+      "after_sha256": "8adcdfcf37979392842d9b69c9056ab55c5cb39d5d53420977840c9b46ff13b2"
+    },
+    {
+      "path": "studies/p5-policy-planning/DESIGN_INTERPRETATION.md",
+      "before_sha256": "a9a434b8156ac0eff50964cf24db3361fea78166e33ff4b12707d911f5b79ffa",
+      "after_sha256": "c1e8f2f632f7ecfd2ef25e1572b684bdbb654eadfc94baf665b9bf20262bd0a5"
+    },
+    {
+      "path": "studies/p5-policy-planning/PREFLIGHT_REVIEW.md",
+      "before_sha256": "f6ba69b86dd04150fc56e461cff6ac424962bef406394c1eedb5b2141aab3628",
+      "after_sha256": "598255df5739932f5da38f8e3c9aeb94518ad2245b57a8c6d6d5310076cc2f9f"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/FINDINGS.md",
+      "before_sha256": "900506072c1c47d08370a841ed7a8ab6bf0af380165d3c7e929face75d063acc",
+      "after_sha256": "bd502dd428d1a0ff5f6c56b65656ce29fa40d83b91e5049c0073ea180cf6766d"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/POST_RUN_REVIEW.md",
+      "before_sha256": "a17ee72cf764356c08a67decaef1bf9f1ae485ee69772c4f028eb99c35f67a94",
+      "after_sha256": "dc4cd678221ddf300105b919c54a91893d88d7769a2f021e43e5d4f26601fd95"
+    },
+    {
+      "path": "studies/p5-planning-validation-v2/VALIDATION_FINDINGS.md",
+      "before_sha256": "bcf3421015c855ac8991fc5b9eefec76afed784676dc8fd9809a9e21d2040937",
+      "after_sha256": "99ce075618efecac67efb4a5b86bc7838fe8da04da36932008966c9b29fead71"
+    },
+    {
+      "path": "experiments/p5-exp01-peak-shift-results.md",
+      "before_sha256": "f3499dcff7cfedf0ceef7120ff33f794af0cf638d1e40934f32c471860a3354a",
+      "after_sha256": "63ddab2cf6bee0277941ba889b0fb379545c02229ece6b0618720f4b55b43523"
+    },
+    {
+      "path": "experiments/p5-exp02-fresh-forecast-results.md",
+      "before_sha256": "d3fabdc54bdcbfa55a77dc693097beccf836feee05bfdbc3973ac6fb86119298",
+      "after_sha256": "e32f7788943d5eed4d2014cb694d4a4ff0ad195459809b4a0ae8781bb00a3541"
+    },
+    {
+      "path": "reports/p5-cost-kg-ten-v1.md",
+      "before_sha256": "9d296279d87dfe9c05f3563aa5a99cee5170f046e854fe31a4bc3818c0b37390",
+      "after_sha256": "f70d64d08f50ac37d7a68d1c3b3ce46ce82f0f68b9136bc54b9e74b01f5e68d5"
+    },
+    {
+      "path": "reports/p5-cost-kg-ten-v1-findings.md",
+      "before_sha256": "c4c460db01afaec93d01214599d11c22e0a3ad8a0ba61b71a1a7a95d1729c4e3",
+      "after_sha256": "eb18b1422c4595f3b7cab08aa13d33236d319f9493028d6c3848c4d208e6f73b"
+    },
+    {
+      "path": "reports/p5-nonlinear-kg-ten-v1.md",
+      "before_sha256": "51b78d8bdedaf9d0be59210670caf1508a05eb385dc497e7fe9aea0839ceed9f",
+      "after_sha256": "772a9c8377443921b5d8b40cd08699300e789890ecb0587b61a5ac3c1e8a7e21"
+    },
+    {
+      "path": "reports/p5-nonlinear-kg-ten-v1-findings.md",
+      "before_sha256": "5b75f995ab6de5e11faa81dab9a6be9d74de582ae7ecb6f5f61731d25f9c8eb5",
+      "after_sha256": "61bc40cfd2057dd3b002beb358169a9a39b04b5e5f05a039e4cefeb9598f6cdd"
+    },
+    {
+      "path": "reports/p5-spectral-replication-ten-v1.md",
+      "before_sha256": "56eae0a9a9c24c06cbde8d0f165c348d70ff453e8dfe9d4355c5bb03d0ec605f",
+      "after_sha256": "d4ddb8c7610a49860949189f84472bb29500b765e76448bca48e8fee7477c191"
+    },
+    {
+      "path": "reports/p5-spectral-replication-ten-v1-findings.md",
+      "before_sha256": "a10027e991852e7ef0ca573b05de1311ed3aa7297c8b96099cbaf423df323633",
+      "after_sha256": "f7beffe54d9dcefdf581cf13d239b1d50bad23274ca86afbdf6845767c88da1a"
+    },
+    {
+      "path": "reports/p5-spectral-replication-e47-prefix-supplement.md",
+      "before_sha256": "6143928dfe18160617f487ef0554f238c3e467529fb5ca55d2c418cb21666ff6",
+      "after_sha256": "e1a94199b19f39519ad2b53c69e87f002d1f2cc010d4598e76ffedcf8a20641e"
+    },
+    {
+      "path": "reports/p5-spectral-replication-e49-restart-prefix-audit.md",
+      "before_sha256": "7c7c706fe646a92d211a3b7567b22d497a8d06c28987ec4010388fccc944ad1a",
+      "after_sha256": "1e087b0c5844ebf3aca8692599addb1654bd61523e9cf1d8d7885c26ec4247d9"
+    },
+    {
+      "path": "reports/p5-spectral-replication-e55-vs-e52-ei-path-comparison.md",
+      "before_sha256": "b7a8f5651f5361b19ccfa50b4495af0745cbf254437ea01f8faf5fe29c18993a",
+      "after_sha256": "7bdf7cf66ef2410f94af79232c801ffa705322543761cd88791d58c0760ea2bc"
+    },
+    {
+      "path": "reports/P5-results-summary-2026-12-06.md",
+      "before_sha256": "3675b07f456366add0d7792d60f164ecb477f7e9ad63db81719887ea15c2aa91",
+      "after_sha256": "009c368104f0affa62a4722b824b4ce0a6960d8ed6f8e1de7c137031ac9cdc29"
+    },
+    {
+      "path": "reports/current-state-2026-12-05.md",
+      "before_sha256": "a66de624d370cc883baffc5ca2884e2748111786f1ee713b9070a3ed28fb639b",
+      "after_sha256": "f477c6aa522dfab553b31f48f932f3f98ba454df98a01437f9134560b190c179"
+    }
+  ],
+  "aggregate_aliases": [
+    "reports/0026-0035-p5-cost-kg-ten-v1.md",
+    "reports/0026-0035-p5-cost-kg-ten-v1-findings.md",
+    "reports/0036-0045-p5-nonlinear-kg-ten-v1.md",
+    "reports/0036-0045-p5-nonlinear-kg-ten-v1-findings.md",
+    "reports/0046-0055-p5-spectral-replication-ten-v1.md",
+    "reports/0046-0055-p5-spectral-replication-ten-v1-findings.md",
+    "reports/0001-0063-P5-results-summary-2026-12-06.md"
+  ],
+  "new_scientific_executions": 0,
+  "archive_sha256_before": {
+    "p5-experiment-count-v1.zip": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
+    "p5-experimental-style-synthetic-v1.zip": "fc673e370d6ce2a79191384b1265ef8a4d860dc4b0cc3b0c1abf6f4333e83556",
+    "p5-information-location-v1.zip": "afac928b6b117f9df8809864ce7fd78c0af01ff110d0268094f0c446f9cd32c4",
+    "p5-planning-validation-v2-part-01.zip": "c858d35afc7534a93b00c6f1b00c59a25676828a12416913ce575e5a68fb818b",
+    "p5-policy-planning-preflight-v1.zip": "736e630d9643d6673a2772b2962d6b9fd676731cffe225aba6c088c6c8bae87b",
+    "p5-repeated-kg-full-budget-v1.zip": "63fa96a71a2b21b58213418c5cc4506e1e3e4bb5c8f015c24e1af5e779949556",
+    "p5-representation-diagnostic-v1.zip": "daf5f0ffd02bfe984ffbe34408c661677047cb68661b80b83c237ffc1fc9a16d",
+    "p5-structure-conditions-v1.zip": "3835d45b0e3e5e55f61c268fd958ca8e6aefdac8b78f1967506409a544bbce7e"
+  },
+  "archive_sha256_after": {
+    "p5-experiment-count-v1.zip": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
+    "p5-experimental-style-synthetic-v1.zip": "fc673e370d6ce2a79191384b1265ef8a4d860dc4b0cc3b0c1abf6f4333e83556",
+    "p5-information-location-v1.zip": "afac928b6b117f9df8809864ce7fd78c0af01ff110d0268094f0c446f9cd32c4",
+    "p5-planning-validation-v2-part-01.zip": "c858d35afc7534a93b00c6f1b00c59a25676828a12416913ce575e5a68fb818b",
+    "p5-policy-planning-preflight-v1.zip": "736e630d9643d6673a2772b2962d6b9fd676731cffe225aba6c088c6c8bae87b",
+    "p5-repeated-kg-full-budget-v1.zip": "63fa96a71a2b21b58213418c5cc4506e1e3e4bb5c8f015c24e1af5e779949556",
+    "p5-representation-diagnostic-v1.zip": "daf5f0ffd02bfe984ffbe34408c661677047cb68661b80b83c237ffc1fc9a16d",
+    "p5-structure-conditions-v1.zip": "3835d45b0e3e5e55f61c268fd958ca8e6aefdac8b78f1967506409a544bbce7e"
+  }
+}

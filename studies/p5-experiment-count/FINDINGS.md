@@ -1,4 +1,9 @@
-# Optimization at matched synthesis/property experiment count
+# Experiment 59: Optimization at matched synthesis/property experiment count
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 59. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0059-p5-experiment-count.md).
+<!-- /research-factory:report-numbering -->
 
 Locust job 182649 completed 70 full optimization episodes. All 299 source/input/output/resource checks and the independent audit of 70 complete trajectories passed.
 

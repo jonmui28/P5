@@ -1,4 +1,9 @@
-# Planning comparison stopped before scientific execution
+# Experiment 62: Planning comparison stopped before scientific execution
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 62. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0062-p5-policy-planning.md).
+<!-- /research-factory:report-numbering -->
 
 The proposed four-arm, twenty-experiment comparison was not run. Its first preregistered fabricated numerical screen did not establish the required planning accuracy, and the prospectively fixed stopping rule was followed. There are no new scientific optimizer results, dataset-condition findings, primary effect estimates or terminal-regret curves from this block.
 

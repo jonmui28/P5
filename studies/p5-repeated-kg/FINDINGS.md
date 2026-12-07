@@ -1,4 +1,9 @@
-# Full-budget repeated cost-aware KG findings
+# Experiment 58: Full-budget repeated cost-aware KG findings
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 58. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0058-p5-repeated-kg.md).
+<!-- /research-factory:report-numbering -->
 
 Locust job 182110 completed with 140 complete optimization episodes. All 579 source/input/output/resource checks and the independent audit of 140 complete trajectories passed.
 

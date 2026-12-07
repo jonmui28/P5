@@ -1,4 +1,9 @@
-# Revised planning study stopped after numerical validation
+# Experiment 63: Revised planning study stopped after numerical validation
+
+<!-- research-factory:report-numbering -->
+**Report coverage:** Experiment 63. Labels 56–63 were assigned retrospectively on 6 December 2026; this is not a new execution.
+[Open the numbered experiment report](../../experiments/0063-p5-planning-validation-v2.md).
+<!-- /research-factory:report-numbering -->
 
 The revised Locust numerical stage completed but did not pass its fixed numerical gate. No scientific optimizer comparison was launched. See VALIDATION_FINDINGS.md for the complete registered state/fidelity outcomes, independent verification and stopping reason. This is not evidence that structure or planning cannot improve optimization. No threshold relaxation, replacement states, extra cohort or automatic further job follows.
 

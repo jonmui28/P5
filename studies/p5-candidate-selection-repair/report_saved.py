@@ -4,7 +4,8 @@ import json
 from pathlib import Path
 import numpy as np
 
-HERE = Path(__file__).resolve().parent
+SOURCE_DIR = Path(__file__).resolve().parent
+HERE = SOURCE_DIR.parent if SOURCE_DIR.name == 'reporting_source' else SOURCE_DIR
 MAX_SCIENCE_LIBRARIES_BY_IO = 32
 POLICY = {'id': 'allpool64-k16-fine2048', 'coarse_fantasies': 64,
     'refinement_candidates': 16, 'fine_fantasies': 2048, 'mean_slots': 8,
@@ -399,9 +400,31 @@ def delivery_paragraph(delivery):
             delivery['original_padded_ZIP_estimate_bytes'], delivery['amended_aggregate_ZIP_estimate_bytes'])
 
 
+def recorded_delivery(audit, phase):
+    binding = audit.get('independent_delivery_audit')
+    if phase == 'validation' and not binding:
+        raise ValueError('Validation report requires its independently audited complete delivery.')
+    if not binding:
+        return None
+    path = inside(HERE, binding['file'])
+    if sha256(path.read_bytes()).hexdigest() != binding['sha256']:
+        raise ValueError('Independent delivery certificate changed.')
+    receipt = read(path); parts = receipt['parts']
+    if (receipt.get('status') != 'pass' or receipt.get('all_delivery_checks_pass') is not True
+            or receipt.get('phase') != phase or len(parts) > 5 or len(parts) < 1
+            or any(part['bytes'] > 128*1024**2 for part in parts)
+            or sum(part['bytes'] for part in parts) != receipt['aggregate_returned_zip_bytes']
+            or receipt['aggregate_returned_zip_bytes'] > 256*1024**2):
+        raise ValueError('Saved actual delivery contradicts the reviewed bounds.')
+    return {'certificate_file': binding['file'], 'certificate_sha256': binding['sha256'],
+        'parts': parts, 'aggregate_returned_zip_bytes': receipt['aggregate_returned_zip_bytes'],
+        'logical_files': receipt['logical_files']}
+
+
 def validation_report():
     audit, final = audits("validation")
     delivery = versioned_delivery()
+    actual_delivery = recorded_delivery(audit, 'validation')
     root = HERE / "validation_result" / "output"
     summary = read(root / "validation_summary.json")
     if summary.get("completed") is not True:
@@ -519,6 +542,13 @@ def validation_report():
                       number(rehearsal.get("elapsed_seconds"), 2)), ""]
     else:
         lines += ["No completed full-cohort fake-rehearsal proof was recorded.", ""]
+    lines += ["Actual independently audited return: {} physical ZIP parts, totaling{:,}bytes, "
+        "reconstructing{:,} logical files. This measured return is smaller than the original "
+        "conservative whole-archive estimate. It does not retrospectively change that prospective "
+        "128MiB admission nonpass or prove the multipart amendment was necessary for these realized "
+        "bytes. The original single-archive delivery was never attempted.".format(
+            len(actual_delivery['parts']), actual_delivery['aggregate_returned_zip_bytes'],
+            actual_delivery['logical_files']), ""]
     lines += [
         "The reference is finite and approximate. Passing finite contexts does not establish "
         "exhaustive action optimality or uniform policy accuracy. A resource stop, numerical nonpass "
@@ -528,7 +558,12 @@ def validation_report():
         "with 1-based line/hash references in history.decisions. Literal history.events are unchanged. "
         "The independent audit reconstructs and checks the full commitments; this saved-only report "
         "reads receipts/statistics without importing scientific runtime. No declared stored evidence is dropped. E65 retains raw antithetic-pair paths, all moments, producing full-block hashes and pair-loss tapes; other branch arithmetic is source/hash-bound, not independently replayed exhaustively. "
-        "ZIP estimates remain empirical; the actual wrapper caps are unchanged.", "",
+        "ZIP estimates remain empirical; the actual reviewed multipart hard caps apply.", "",
+        "Audit provenance: DIAGNOSTIC_AUDITOR_CORRECTION.md and VALIDATION_AUDITOR_CORRECTION.md "
+        "preserve original failed auditor attempts, exact metadata/literal adapter corrections, "
+        "regressions and final certificates. No producer output, policy, statistical rule or "
+        "threshold was changed to obtain those audit passes. Any certificate-export additions "
+        "are metadata only and retain the original successful certificate lineage.", "",
         "The timing profile declares {} exact-byte aliases. Its logical path/content-hash inventory "
         "is independently reconstructible; relative children resolve from original logical episode "
         "directories, not physical canonical parents. This profile-only aliasing does not replace "
@@ -552,6 +587,7 @@ def validation_report():
         "scientific_jobs_started": 0,
         "worker_elapsed_seconds": summary.get("elapsed_seconds"),
         "delivery_version_history": delivery,
+        "actual_independently_audited_delivery": actual_delivery,
         "max_science_libraries_by_io": MAX_SCIENCE_LIBRARIES_BY_IO,
         "64_library_exclusion_reason": "prospective_combined_IO_bound_not_runtime_or_accuracy",
         "decision_payload_storage_protocol": "canonical_prequery_jsonl_v1",
@@ -693,6 +729,11 @@ def science_report(validation):
         "The 32-library size was fixed by prospective combined-I/O bounds before outcomes; 64 was "
         "excluded by output volume, not by target timing or accuracy.",
         delivery_paragraph(validation["public"]["delivery_version_history"]),
+        "Validation's actual independently audited return was{:,}bytes across{} parts. The original "
+        "128MiB estimate nonpass remains preserved; a smaller realized return does not convert "
+        "that historical prospective decision into a pass.".format(
+            validation["public"]["actual_independently_audited_delivery"]["aggregate_returned_zip_bytes"],
+            len(validation["public"]["actual_independently_audited_delivery"]["parts"])),
         "", "**" + conclusion + "**", "",
         "| Policy | Mean terminal confirmed simple regret | Finite-pool optima found |",
         "|---|---:|---:|", *arm_table, "",
@@ -740,6 +781,11 @@ def science_report(validation):
         "loses to composition EI. Experiment 64 and older failed gates remain unchanged.", "",
         "The result informs a proposed next dataset-condition question, not automatic execution. "
         "No extra cohort, changed threshold, economics study or additional job follows.", "",
+        "Auditor provenance is retained in DIAGNOSTIC_AUDITOR_CORRECTION.md, "
+        "VALIDATION_AUDITOR_CORRECTION.md and the final independent certificates. Original failed "
+        "auditor receipts, exact adapter/export corrections and unaugmented successful certificates "
+        "remain preserved. These reporting/metadata corrections changed no experiment, recorded "
+        "observation, acquisition, seed, statistical rule or scientific threshold.", "",
         "Commitment storage is lossless: original full pre-query JSONL payloads are retained once, "
         "and history decisions reference their 1-based line and hash. Receipt events remain literal. "
         "The frozen independent audit checks expansion/roundtrip and all source hashes; this report "
@@ -761,6 +807,7 @@ def science_report(validation):
         "episodes": len(records), "scientific_episodes": len(records), "libraries": config["library_count"],
         "fine_fantasies": 2048, "coarse_fantasies": 64, "target_only_resource_eligibility": True, "conclusion": conclusion,
         "delivery_version_history": validation["public"]["delivery_version_history"],
+        "actual_validation_delivery": validation["public"]["actual_independently_audited_delivery"],
         "max_science_libraries_by_io": MAX_SCIENCE_LIBRARIES_BY_IO,
         "64_library_exclusion_reason": "prospective_combined_IO_bound_not_runtime_or_accuracy",
         "decision_payload_storage_protocol": "canonical_prequery_jsonl_v1",
@@ -899,6 +946,11 @@ def main():
         return
     if not (HERE / "validation_final_audit.json").exists():
         print(json.dumps({"experiment_number": 65, "status": "diagnostic_complete_validation_pending"}))
+        return
+    pending_summary = read(HERE / 'validation_result' / 'output' / 'validation_summary.json')
+    if pending_summary.get('phase1_status') == 'pass' and not (HERE / 'science_final_audit.json').exists():
+        print(json.dumps({'experiment_number': 65, 'status': 'validation_pass_science_pending',
+            'final_reports_written': False}))
         return
     validation = validation_report()
     validation["public"]["diagnostic"] = diagnostic["public"]

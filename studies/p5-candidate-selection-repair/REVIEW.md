@@ -271,3 +271,72 @@ and complete supplemental rerun. Statistical and scientific code/tolerances
 remain unchanged. The independent two-part delivery audit additionally checks
 every compressed/decompressed/extracted member hash and saved job/source/
 terminal receipt. No scientific-stage approval is implied by this section.
+
+
+## Scientific review pass1 revision and pass2 approval
+
+The requested first science packet c43775... could not satisfy unchanged
+worker.main: its otherwise successful validation certificate omitted the
+already frozen production_policy metadata key. This cross-stage prerequisite
+was caught before scientific preparation/submission. The draft and prior
+certificate are preserved, with revision and export receipts. Formal science
+pass1 therefore required revision; this corrected approval is pass2, within
+the three-pass limit. No scientific start was consumed and no runtime file,
+result, policy, tolerance or statistical condition changed.
+
+The narrow certificate export verifies24 hash-bound saved policy objects,
+frozen config and unchanged controller, rejects every single-object policy
+mutation and missing/extra packets, and adds only descriptive policy metadata
+and its provenance. Removing those two fields exactly restores the previous
+certificate. The original frozen77cfa... auditor, metadata-adapter supplemental
+4463118f..., first-failure records, raw certificate, prior cd8744... certificate
+and full published validation checkpoint remain unchanged. The final e247e90...
+certificate and a63ac02... science config bind the same successful numerical
+checks and target rehearsal. An exact worker.main witness rejects the original
+missing-key packet, accepts all final prerequisites, and stops at a mocked
+run_study boundary before fields/network/output. This is an interface repair.
+
+All92 mathematical/receipt/repair/source/transport/storage/process-group tests
+pass with one BLAS thread. Subsequent metadata-export negative checks and the
+real worker prerequisite witness also pass; they require no scientific field
+draw, hyperparameter fit, optimizer episode or remote job. Publication helpers
+may evolve outside the scientific runtime approval and receive saved-only
+post-run interpretation review separately.
+
+The actual target rehearsal proof2f591d8... covers all128 complete episodes
+from32 fake libraries with the exact scientific source8/cohort/fine2048. It
+measured4051.822s,2536169472B peak process-tree RSS,103480324B raw evidence and
+85264480B inner ZIP, within the registered6600s/12GiB/256MiB/256MiB gates.
+The independently audited combined stage completed all ten fixed numerical
+contexts with first-certification rules and no context/criterion retuning.
+The two physical delivery parts, every retained source/receipt/trajectory
+packet and saved terminal accounting are independently bound. Fake efficacy
+was not used for policy selection, cohort selection or approval.
+
+Approval covers exactly ONE fresh-world scientific Locust block,8CPU/16GiB,
+135Slurm minutes/7200worker seconds,32 independent libraries and128 full
+20-experiment four-arm episodes. Source algorithms match the independently
+validated producer and full rehearsal exactly. Fresh science seed master
+2026120701/base202612075000 are distinct from validation fake worlds; one
+unchanged target-free start, public702-point geometry/known means/kernels and
+post-synthesis-only auxiliary channels remain fixed. No calibration or other
+NPZ/NPY/MAT/ZIP is supplied in the scientific payload. Fresh HOME384MiB, raw/
+part/aggregate caps and whole-process-group guards are enforced before and
+during the single bounded start; no automatic replacement follows failure.
+
+Complete closed-loop confirmed terminal regret at experiment20 is primary;
+all20-count trajectories are retained. The two registered worthwhile contrasts
+use delta0.05 and the third policy-information interaction uses threshold0,
+with unchanged20k whole-library bootstrap and simultaneous three-family
+quantiles. All four absolute arms and adverse composition-EI comparisons must
+be reported. Numerical validation is against finite reference nominees and
+retained witness branches, not proof of global action optimality or a uniform
+future-state error guarantee. Neither policy nor known noiseless scalar
+readout study implies a universal dataset requirement, physical-transfer
+claim, or information ceiling from an adverse/inconclusive result. No new
+horizon, follow-up policy repair, economic endpoint or extra study is approved.
+
+The science output must receive a separate complete source/trajectory/receipt/
+known-GP/EI/RB/table/curve/bootstrap audit and saved-only scientific review
+before final reporting. This approval establishes executable prerequisites;
+it makes no prediction about the scientific result.

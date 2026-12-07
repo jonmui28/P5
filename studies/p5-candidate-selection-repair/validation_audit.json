@@ -29392,5 +29392,32 @@
     "freeze_sha256": "32f9a8b81545dfca82cdd93f9b35959ea632fa8197bd8bee0dcdb6e43300ef68"
   },
   "validation_delivery_manifest_sha256": "df9e54bb5d55ed48dfe59154e659e2fa9bf6b4bb186db0430c1cd61ceb391443",
-  "validation_final_audit_sha256": "7dc8e7f2721fc745a733e6ff51876c7485d52160785a1f0ae2b9d5dc8c2f5dea"
+  "validation_final_audit_sha256": "7dc8e7f2721fc745a733e6ff51876c7485d52160785a1f0ae2b9d5dc8c2f5dea",
+  "production_policy": {
+    "id": "allpool64-k16-fine2048",
+    "coarse_fantasies": 64,
+    "refinement_candidates": 16,
+    "fine_fantasies": 2048,
+    "mean_slots": 8,
+    "optimistic_slots": 6,
+    "paired_SE_multiplier": 2.0,
+    "SE_reference": "coarse_mean_leader",
+    "anchors": [
+      "current_EI_max",
+      "global_legitimate_receipt_IVR_max"
+    ],
+    "tie_policy": "lowest_global_ID",
+    "fill": "coarse_mean_order",
+    "terminal_boundary": "exact_all_eligible_EI",
+    "tail": "all_eligible_full_remaining_to20",
+    "return_semantics": "RB_final_expected_confirmed_best"
+  },
+  "production_policy_export": {
+    "receipt_file": "validation_policy_export_audit.json",
+    "receipt_sha256": "2cf1e68e17df48d2435aa972a93c8b96b8177e7a017230a98e198b76c169442d",
+    "prior_certificate_file": "validation_audit_before_policy_export.json",
+    "prior_certificate_sha256": "cd8744ade7d5f2834f909b7dec9ff366d4cab36cf3e5027046508bdfcfb30bde",
+    "fixed_policy_canonical_sha256": "f9d3b149768b154f57647375f552a4c7f020967cd5e0050bac30656dc3e6abf2",
+    "reason": "Frozen auditor omitted declared policy metadata required by unchanged science CLI; verified across frozen source/config and24 saved provenance objects."
+  }
 }

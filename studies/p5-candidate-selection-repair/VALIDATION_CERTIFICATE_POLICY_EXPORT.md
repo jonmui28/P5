@@ -1,0 +1,13 @@
+# Validation certificate policy metadata export
+
+The complete validation audit and all numerical/resource results remain unchanged. The unchanged science worker requires the certificate to expose its frozen production_policy dictionary. The audited certificate return schema originally omitted that descriptive field; the first science configuration draft therefore failed the real worker prerequisite before any field generation.
+
+The original successful certificate cd8744ade7d5f2834f909b7dec9ff366d4cab36cf3e5027046508bdfcfb30bde is retained as validation_audit_before_policy_export.json, and the original unaugmented supplemental certificate and both frozen auditors remain intact. The completed published validation checkpoint retains those original bytes. No frozen runtime-eight or collected result changed.
+
+review_validation_policy_export.py verifies the exact policy against the frozen config, unchanged controller and24 hash-bound saved policy objects: final summary, predevelopment cohort seal, immutable prenumerical-rehearsal pass seal, ten state commitments and ten state results. Altering any one policy object or omitting/adding a packet is rejected. It appends only production_policy and its export provenance. Removing those two additions exactly reproduces the prior successful certificate object. Final validation_audit.json SHA256 is e247e90f95397b4bf10de2e255871cdb1332c6de46c0d621755539eeb7ba39ad.
+
+The export audit/delta receipts bind the original and final certificate, frozen policy sources, direct negative tests and source-eight identities. The original c43775f007371380b39aa6ccc1a7854cb0b1356a36d5bc3502976f22d396e4ec science-config draft is preserved with a receipt under preparation_attempts/science-config-schema-draft. make_configs regenerated the same32-library/128-episode/fine2048 specification with the updated certificate SHA. The final science config is a63ac02e45ad0f10cc1b4c9401d34d0b89d306b9d88eb4a9a9dd4d6c3df0cd25.
+
+An integration witness executes the actual unchanged worker.main prerequisites. The old incomplete certificate is rejected. The final packet passes every real prerequisite, then a mocked run_study sentinel stops immediately before scientific library generation. Scientific generation and network creation are explicitly forbidden in the witness, and no output is created. All runtime-eight hashes remain unchanged. This is a certificate-interface repair, not an altered statistical gate, experiment rescue, new simulation, policy retuning or optimizer-effectiveness result.
+
+The delta is published separately from the immutable complete validation checkpoint. It requires separate scientific-stage approval and fresh submission guards; it does not reset any experiment or authorize another start.

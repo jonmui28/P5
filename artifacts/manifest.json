@@ -1777,28 +1777,198 @@
     },
     {
       "path": "experiments/0064-p5-planning-locust-1024.md",
-      "bytes": 958,
-      "sha256": "9d20924f3775f1d5d91250a6f4c6d2e177e105163769b74b991c2be8c229d7fb"
+      "bytes": 978,
+      "sha256": "1f91945775d5e468bc33ab554a5900f95dcfeec1a92b9fec2d96c48bee557be2"
     },
     {
       "path": "studies/p5-planning-locust-1024/AUTHORIZATION.md",
-      "bytes": 6016,
-      "sha256": "32a6033af572c956f0db8a65d07fd96959bffd2cac370b5bdc27b3427d4df1d9"
+      "bytes": 7574,
+      "sha256": "ee2e10fe4753b8879416b12eaf36e42441753979f3eb4abef724c33e583a5545"
     },
     {
       "path": "studies/p5-planning-locust-1024/DESIGN.md",
-      "bytes": 16318,
-      "sha256": "651485d71b75f1ed6d6565e57ede0f9af8f39ce14bdf3f833cec2afd4cacdd07"
+      "bytes": 23443,
+      "sha256": "c9cb942a9532203b62c68a287e02529bed3b4591df67f3b62765c5f99ebc5691"
     },
     {
       "path": "studies/p5-planning-locust-1024/SCIENTIFIC_SPEC.json",
-      "bytes": 12332,
-      "sha256": "4971ad96d826e34e801ba3e705011789bf33ff206f52d18c06635459da206f4d"
+      "bytes": 18952,
+      "sha256": "89f53d56f0d9bd432b5390f5f635e3abfe9b97cf21924bcb3e03b0e90e48c32a"
     },
     {
       "path": "studies/p5-planning-locust-1024/STATUS.md",
-      "bytes": 619,
-      "sha256": "3540cfd3b9411de2b02b7c56f54a64453533d7baef1867b758dcee1955d02e89"
+      "bytes": 629,
+      "sha256": "11a5b1a2463370873a635639c7e3482fb82cf2dba4e2a1ebda7089db7d89ac12"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/build_target_bootstrap.py",
+      "bytes": 6361,
+      "sha256": "d3ff382ced120207026466d6f4d8d77c9791bfcf3fe99e4950ea7e736ebfaefa"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/controller.py",
+      "bytes": 6985,
+      "sha256": "5d5ed100774c24460e0b469db69c8ccab57ba04bebcdda5490d6bca85048eb8f"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/dispatch.py",
+      "bytes": 15426,
+      "sha256": "7488bc0912b99b14f3ad4f8930100f73d9222dacdc3942d8f0c5870306bcf152"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/E63_TARGET_PROFILE.json",
+      "bytes": 5289,
+      "sha256": "6b4694cb79c9205e57a904aaa26a25af1ab792b7b539edd62f9b3e3f3a78c92d"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/E63_VALIDATION_ENVELOPE.json",
+      "bytes": 68978,
+      "sha256": "3f371959dbb77ee7ab6b4027a1b832bebe1c40a2bba669243fe68138da7aec01"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/empirical_zip_bounds.py",
+      "bytes": 4672,
+      "sha256": "0c6aaac68d594addfd9853524433d10a1f55b0848dfc3720be70cf913d4ac156"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/generator.py",
+      "bytes": 2066,
+      "sha256": "bb5bf873169fd5d5992882c7e074ef2cd38f99a01da7af6baa1fdd3d0251bf2e"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/io_shape_bounds.py",
+      "bytes": 5438,
+      "sha256": "6534b6e48c90e13bde10707153ac0385ea67e5a8fc3c238b0447cdb640bf2759"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/joint_gp.py",
+      "bytes": 6263,
+      "sha256": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/make_configs.py",
+      "bytes": 4019,
+      "sha256": "8aa960b19952edf31b343c6db5ac20813911b0f020e114902e56eadf774bd2cc"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/package_results.py",
+      "bytes": 6916,
+      "sha256": "2fba75786e9a135e6eb176a527db10a2b0eaec1c464cc9e9988d520bdc45d2a9"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/publish_study.py",
+      "bytes": 8758,
+      "sha256": "fff9a04a761a051406a175815f0a534f8c72451c1d3d501aa1231c08caad4d9d"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/readiness.json",
+      "bytes": 941,
+      "sha256": "8ce95b996e3a7de114e7935fde22c22405a2226600272434de1ee980106c5478"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/remote_entry.py",
+      "bytes": 10510,
+      "sha256": "8ea5a71ac33e95df9cda667b7fc6ea4b7dafd8b6244d4b2e2fe2b40e3dbda108"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/report_saved.py",
+      "bytes": 37641,
+      "sha256": "0415f8ef0f37a42a1566b5210038cf1915eb77a990b0962453bf38cfb5f87412"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/resource_fixture.py",
+      "bytes": 17848,
+      "sha256": "1291902c6875722685ae60dac433210866f2c01b97f6854cff92f8d604b4db4f"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/REVIEW.md",
+      "bytes": 6886,
+      "sha256": "97a3f3ff0cfc5431adf181fd6fa276eadfe3a01a0092e5606a72909e5e113e9e"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/rollout.py",
+      "bytes": 17276,
+      "sha256": "bb20c3e3e6a7b32cc32115c4730b4cc6e733f8b2e0cd2bff8716ebdfc0a67830"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/STORAGE_PROFILE.json",
+      "bytes": 700,
+      "sha256": "0bcaf652f53f8b45175fc871a1dadb7205a903687e716bf05f193b405537206d"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/storage_profile.py",
+      "bytes": 4648,
+      "sha256": "724fdfb43b63322099de99ca70ae2e4d8d85fa0b2c348ed847211fc74b3ac449"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/test_dispatch.py",
+      "bytes": 6939,
+      "sha256": "69607209df6afb2d5b021d5c5adb01cbc7aee281e354860e8f442426fb244f26"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/test_planning.py",
+      "bytes": 14995,
+      "sha256": "59a387dbf59092f4d99692299cae7fda65d9233ac68f0f2261453bf41dfa54fb"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/test_remote_entry.py",
+      "bytes": 5088,
+      "sha256": "91d466278d5b7f713842038a4f7326830a4c930b2fb75c2a8cf063c28108bc03"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/test_review_result.json",
+      "bytes": 13464,
+      "sha256": "d64c9fbdbfcb5fe110cb652a07c4c75293582cfa92cf5bbe5e0bd060488f2c90"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/test_storage_profile.py",
+      "bytes": 4613,
+      "sha256": "e9369caccbb0888f88e6121eb141b649b9b7245ffaafe282e69455dc2051dd80"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/test_trajectory_verifier.py",
+      "bytes": 24741,
+      "sha256": "ecc0f8d39ed0745978017a066584790ba76ece246b28a4b8017d91e201164bbb"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/trajectory_verifier.py",
+      "bytes": 80341,
+      "sha256": "af95c9f00e024556b9d3482e3c9a7cc5ab321541bdf5866f108d46df0e358cf1"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/validation_config.json",
+      "bytes": 2771,
+      "sha256": "4707ad9f494dca5d2b45c4e4346e307384241553194408ecf9eeb9fe0ed17bad"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/validation_headroom_before_freeze.json",
+      "bytes": 983,
+      "sha256": "d91dadd17a517d4d3a8f931c121d4c425633375fa7ac140f7361adf8590bc089"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/validation_resource_profile.json",
+      "bytes": 8460,
+      "sha256": "aca214e233a568b4ae363251ee1be2bd658775fe510a26b35e1765fdcfbde33a"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/validation_review_approval.json",
+      "bytes": 3156,
+      "sha256": "847075e2cc6813b90c199d2ca7ac7f095bc1f76b32f54e8aaf6c59abe3f3b327"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/validation_state.json",
+      "bytes": 548,
+      "sha256": "44efe0023c457eddf7a5f4baa3c573993631d6ff8552c575f615bf8244f361e7"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/validation_worker.py",
+      "bytes": 23994,
+      "sha256": "c7f41c3a5a5d0c472651a1f3bd4c2e80aecc9242cb9fc522dc672c3ac86b8ae6"
+    },
+    {
+      "path": "studies/p5-planning-locust-1024/worker.py",
+      "bytes": 23169,
+      "sha256": "1124d6d89f53467296d9c7fcbc47daec4c28b6bfd003e93c50b8fd35a7421587"
     }
   ],
   "archive_hash_algorithm": "sha256",

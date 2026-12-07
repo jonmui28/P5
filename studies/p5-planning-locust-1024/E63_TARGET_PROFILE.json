@@ -1,0 +1,142 @@
+{
+  "scope": "Full20 timing only; no efficacy metric inspection",
+  "fixture_library_seed": 902612051003,
+  "implementation_sha256_before": {
+    "generator.py": "2d4892dd7ee1ac4c26929fa5310e9c04603a1ee5265227d0f2e102f92a9a48ee",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "0830d8db3ac430a7737795b3b1c10c4521ff0025cacad975f86cf430273a74ab",
+    "controller.py": "391047fa059b0aa8ce7ba63fdf71e51180d66cbee01deece5bf2630d3b9a7d2b",
+    "worker.py": "bc19be2179a5abd22e7197e5778ea853f8a7da1cd36747dc086c49a89ebb5c43",
+    "validation_worker.py": "bea89180e6886835a82551c37543e5b6bb8df351c008f790d7e629449ffc6f51",
+    "resource_fixture.py": "9fd8fb0ed61c60865b24b00e3d54a472d26a6af7b994c51da6d43afce72ce433"
+  },
+  "measurements": [
+    {
+      "fantasies": 64,
+      "arm": "composition_ei",
+      "copies": 8,
+      "completed_episodes": 8,
+      "batch_wall_seconds": 1.0943482276052237,
+      "effective_eight_CPU_service_wall_seconds_per_episode": 0.13679352845065296
+    },
+    {
+      "fantasies": 64,
+      "arm": "joint_near_ei",
+      "copies": 8,
+      "completed_episodes": 8,
+      "batch_wall_seconds": 0.6624710066244006,
+      "effective_eight_CPU_service_wall_seconds_per_episode": 0.08280887582805008
+    },
+    {
+      "fantasies": 64,
+      "arm": "composition_rollout",
+      "copies": 8,
+      "completed_episodes": 8,
+      "batch_wall_seconds": 5.350132019259036,
+      "effective_eight_CPU_service_wall_seconds_per_episode": 0.6687665024073794
+    },
+    {
+      "fantasies": 64,
+      "arm": "joint_near_rollout",
+      "copies": 8,
+      "completed_episodes": 8,
+      "batch_wall_seconds": 14.894490722566843,
+      "effective_eight_CPU_service_wall_seconds_per_episode": 1.8618113403208554
+    },
+    {
+      "fantasies": 256,
+      "arm": "composition_rollout",
+      "copies": 8,
+      "completed_episodes": 8,
+      "batch_wall_seconds": 24.153693867847323,
+      "effective_eight_CPU_service_wall_seconds_per_episode": 3.0192117334809154
+    },
+    {
+      "fantasies": 256,
+      "arm": "joint_near_rollout",
+      "copies": 8,
+      "completed_episodes": 8,
+      "batch_wall_seconds": 66.48982919193804,
+      "effective_eight_CPU_service_wall_seconds_per_episode": 8.311228648992255
+    }
+  ],
+  "pool_size": 702,
+  "workers": 8,
+  "copies_per_arm": 8,
+  "EI_batches_reused_across_fidelities": true,
+  "profiled_fidelities": [
+    64,
+    256
+  ],
+  "local_excluded_target_fidelities": [
+    1024
+  ],
+  "local_excluded_target_status": "unrun_not_required",
+  "completed_arm_rejection_rule": "120+1.25*32*sum(completed8copybatchwalls/8)>2000",
+  "elapsed_seconds": 112.85764128807932,
+  "aggregate_peak_rss_bytes": 2640310272,
+  "memory_measurement": "simultaneous process-tree RSS sampled every0.2s",
+  "observed_process_tree_size_peak_including_parent_and_runtime_helpers": 10,
+  "by_fidelity": {
+    "64": {
+      "four_arm_service_wall_seconds": {
+        "composition_ei": 0.13679352845065296,
+        "joint_near_ei": 0.08280887582805008,
+        "composition_rollout": 0.6687665024073794,
+        "joint_near_rollout": 1.8618113403208554
+      },
+      "sum_four_arm_service_wall_seconds": 2.750180247006938,
+      "completed_arms": [
+        "composition_ei",
+        "joint_near_ei",
+        "composition_rollout",
+        "joint_near_rollout"
+      ],
+      "unrun_arms": [],
+      "full_four_arm_measurement_complete": true,
+      "resource_rejected_after_completed_arms": false,
+      "sum_completed_arm_service_wall_seconds": 2.750180247006938,
+      "projection_is_lower_bound": false,
+      "projected_science_seconds": {
+        "32": 230.00720988027751,
+        "64": 340.01441976055503
+      }
+    },
+    "256": {
+      "four_arm_service_wall_seconds": {
+        "composition_ei": 0.13679352845065296,
+        "joint_near_ei": 0.08280887582805008,
+        "composition_rollout": 3.0192117334809154,
+        "joint_near_rollout": 8.311228648992255
+      },
+      "sum_four_arm_service_wall_seconds": 11.550042786751874,
+      "completed_arms": [
+        "composition_ei",
+        "joint_near_ei",
+        "composition_rollout",
+        "joint_near_rollout"
+      ],
+      "unrun_arms": [],
+      "full_four_arm_measurement_complete": true,
+      "resource_rejected_after_completed_arms": false,
+      "sum_completed_arm_service_wall_seconds": 11.550042786751874,
+      "projection_is_lower_bound": false,
+      "projected_science_seconds": {
+        "32": 582.001711470075,
+        "64": 1044.00342294015
+      }
+    }
+  },
+  "completed": true,
+  "implementation_sha256_after": {
+    "generator.py": "2d4892dd7ee1ac4c26929fa5310e9c04603a1ee5265227d0f2e102f92a9a48ee",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "0830d8db3ac430a7737795b3b1c10c4521ff0025cacad975f86cf430273a74ab",
+    "controller.py": "391047fa059b0aa8ce7ba63fdf71e51180d66cbee01deece5bf2630d3b9a7d2b",
+    "worker.py": "bc19be2179a5abd22e7197e5778ea853f8a7da1cd36747dc086c49a89ebb5c43",
+    "validation_worker.py": "bea89180e6886835a82551c37543e5b6bb8df351c008f790d7e629449ffc6f51",
+    "resource_fixture.py": "9fd8fb0ed61c60865b24b00e3d54a472d26a6af7b994c51da6d43afce72ce433"
+  },
+  "all_source_pins_unchanged": true,
+  "output_bytes": 20804810
+}

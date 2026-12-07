@@ -1,7 +1,7 @@
 {
   "schema_version": "p5_planning_locust_1024_scientific_spec_v1",
   "experiment_number": 64,
-  "status": "prospective_protocol_not_execution_approved",
+  "status": "ready_for_formal_phase1_review_not_execution_approved",
   "authority": "AUTHORIZATION.md: one combined Locust profile/validation/fake-rehearsal job plus one conditional scientific comparison",
   "maximum_combined_validation_jobs": 1,
   "maximum_scientific_jobs": 1,
@@ -13,13 +13,20 @@
   "economic_objective": false,
   "isolated_additional_measurement_efficacy_endpoint": false,
   "geometry": {
-    "regions": ["A", "B"],
+    "regions": [
+      "A",
+      "B"
+    ],
     "regional_ternary_denominator": 25,
     "regional_candidates": 351,
     "total_candidates": 702,
     "cross_region_covariance": "exact zero independent blocks"
   },
-  "known_means": {"A": 1.0, "B": 0.0, "same_for_all_arms": true},
+  "known_means": {
+    "A": 1.0,
+    "B": 0.0,
+    "same_for_all_arms": true
+  },
   "kernel": {
     "family": "matern52",
     "z_length": 0.12,
@@ -62,7 +69,12 @@
     "field_stream": "first8 SHA256 UTF8(location|master|library|region/component) as littleendianuint64, PCG64",
     "scientific_generation": "Locust only after prior gates and separate source-bound approval"
   },
-  "arms": ["composition_ei", "joint_near_ei", "composition_rollout", "joint_near_rollout"],
+  "arms": [
+    "composition_ei",
+    "joint_near_ei",
+    "composition_rollout",
+    "joint_near_rollout"
+  ],
   "production_fantasies_fixed_before_fresh_results": 1024,
   "fidelity_ladder_or_postfailure_rescue": false,
   "EI": "analytic Gaussian EI over all eligible candidates; known mean restored; actual incumbent; exact ties lowest globalID",
@@ -92,8 +104,16 @@
     "block_seed_input": "planning-v2-block|phaseSeed|block_id",
     "seed_hash": "first8 SHA256 UTF8 bytes as littleendianuint64",
     "rng": "PCG64(blockSeed)",
-    "model_keys": ["composition", "near"],
-    "phase_keys": ["production", "broad", "fine", "validation"],
+    "model_keys": [
+      "composition",
+      "near"
+    ],
+    "phase_keys": [
+      "production",
+      "broad",
+      "fine",
+      "validation"
+    ],
     "independent_normal_pairs_per_block": 32,
     "worlds_per_block": 64,
     "pair_order": "32 independent normal vectors then negatives; pairj withj+32",
@@ -117,11 +137,30 @@
     "eligible_hardware": "Locust target only",
     "local_timing_eligibility_or_fullcohort_prerequisite": false
   },
+  "max_science_libraries_by_io": 32,
+  "prospective_IO_admission": {
+    "fixed_before_fresh_DEV_or_formal_approval": true,
+    "excluded_libraries": [
+      64
+    ],
+    "exclusion_basis": "literal combined-validation-and-full-fake-cohort output bound exceeds unchanged256MiB rawcap at64;32fits existing raw256/ZIP128",
+    "exclusion_is_target_runtime_local_timing_accuracy_or_efficacy_result": false,
+    "source_bound_cohort_specific_bounds_required": true,
+    "storage_or_quota_cap_increase": false,
+    "scientific_libraries_if_all_gates_pass": 32,
+    "scientific_episodes_if_all_gates_pass": 128,
+    "science_library_last_selected": 202612064031,
+    "fake_rehearsal_library_last_selected": 902612064031
+  },
   "cohort_selection": {
-    "order": [64, 32],
+    "order": [
+      32
+    ],
     "minimum_libraries": 32,
+    "maximum_libraries_by_IO": 32,
     "before_any_DEV_field_opened": true,
     "required_conditions": [
+      "source-bound32-library combined rawoutput<=256MiB andZIP<=128MiB",
       "P(L)<=4200",
       "elapsed target profile + fixed conservative remaining numerical bound + P(L)<=6600"
     ],
@@ -133,11 +172,23 @@
   "fixed_numerical_states": {
     "DEV_role": "first preflight gate only, no fidelity tuning or efficacy screen",
     "DEV_fake_library": 902612064000,
-    "DEV": ["composition/EI/6", "near/EI/6"],
+    "DEV": [
+      "composition/EI/6",
+      "near/EI/6"
+    ],
     "both_DEV_pass_before_heldout_access": true,
     "heldout_EI_fake_library": 902612064001,
     "heldout_rollout_fake_library": 902612064002,
-    "heldout_order": ["composition/EI/6", "near/EI/6", "composition/EI/12", "near/EI/12", "composition/EI/18", "near/EI/18", "composition/rollout/12", "near/rollout/12"],
+    "heldout_order": [
+      "composition/EI/6",
+      "near/EI/6",
+      "composition/EI/12",
+      "near/EI/12",
+      "composition/EI/18",
+      "near/EI/18",
+      "composition/rollout/12",
+      "near/rollout/12"
+    ],
     "rollout_history_fidelity": 1024,
     "total_contexts": 10,
     "all_contexts_fresh": true,
@@ -156,9 +207,21 @@
   },
   "numerical_validation": {
     "tolerance_native": 0.01,
-    "fantasy_looks": [16384, 65536, 262144],
-    "independent_pair_looks": [8192, 32768, 131072],
-    "block_prefix_looks": [256, 1024, 4096],
+    "fantasy_looks": [
+      16384,
+      65536,
+      262144
+    ],
+    "independent_pair_looks": [
+      8192,
+      32768,
+      131072
+    ],
+    "block_prefix_looks": [
+      256,
+      1024,
+      4096
+    ],
     "family_contexts": 10,
     "family_looks": 3,
     "pair_difference": "reference-minus-production RB terminal utility averaged across each antithetic pair",
@@ -194,11 +257,18 @@
     "B": "RNrollout-RNEI",
     "J": "(RNrollout-RCrollout)-(RNEI-RCEI)"
   },
-  "thresholds": {"A_upper_strictly_below": -0.05, "B_upper_strictly_below": -0.05, "J_upper_strictly_below": 0.0},
+  "thresholds": {
+    "A_upper_strictly_below": -0.05,
+    "B_upper_strictly_below": -0.05,
+    "J_upper_strictly_below": 0.0
+  },
   "combined_worthwhile_claim": "A AND B pass",
   "EI_specific_structural_increment_claim": "A AND B AND J pass; registered policy interaction, not unique causal explanation",
   "interaction_alone_not_sufficient_for_best_baseline_or_worthwhile_claim": true,
-  "practical_delta": {"native": 0.05, "meaning": "abstract engineering threshold, about3.54percent nominal targetSDsqrt2; not physical calibration"},
+  "practical_delta": {
+    "native": 0.05,
+    "meaning": "abstract engineering threshold, about3.54percent nominal targetSDsqrt2; not physical calibration"
+  },
   "bootstrap": {
     "seed": 2026120603,
     "replicates": 20000,
@@ -207,24 +277,48 @@
     "order": "ascending scientific libraryseed",
     "indices": "integers(0,L,size=(20000,L),dtype=int64), shared ALL3contrasts",
     "quantile_method": "linear",
-    "quantiles_exact": ["1/120", "119/120"],
-    "quantiles_numeric": [0.008333333333333333, 0.9916666666666667],
+    "quantiles_exact": [
+      "1/120",
+      "119/120"
+    ],
+    "quantiles_numeric": [
+      0.008333333333333333,
+      0.9916666666666667
+    ],
     "comparison_family_size": 3,
     "nominal_simultaneous_coverage": 0.95,
     "coverage_claim": "Bonferroni-adjusted approximate paired-library percentile intervals"
   },
   "reporting": {
     "all_four_absolute_terminal_outcomes_and_complete_curves": true,
-    "secondary": ["NEI-CEI", "CRollout-CEI", "NRollout-CEI", "optimum region, initialceilings, all adverse effects"],
+    "secondary": [
+      "NEI-CEI",
+      "CRollout-CEI",
+      "NRollout-CEI",
+      "optimum region, initialceilings, all adverse effects"
+    ],
     "no_earlier_horizon_rescue": true,
     "threshold_spanning": "unresolved at fixedprecisioncap, no automatic extra cohort",
     "crossing_zero": "not equivalence",
     "bestbaseline_claim_if_NR_loses_CE": false,
+    "64_library_exclusion_label": "prospective combined-I/O bound, NOT targetruntime/localtiming/accuracy/efficacy failure",
     "physical_transfer_universal_dataset_condition_or_information_ceiling_claim": false
   },
   "stage_execution_limits": {
-    "combined_validation_rehearsal": {"cpus": 8, "memory_mib": 16384, "slurm_minutes": 135, "worker_seconds": 7200, "preDEV_total_estimate_seconds_at_most": 6600},
-    "conditional_science": {"cpus": 8, "memory_mib": 16384, "slurm_minutes": 90, "worker_seconds": 4800, "target_projection_and_fake_proof_seconds_at_most": 4200}
+    "combined_validation_rehearsal": {
+      "cpus": 8,
+      "memory_mib": 16384,
+      "slurm_minutes": 135,
+      "worker_seconds": 7200,
+      "preDEV_total_estimate_seconds_at_most": 6600
+    },
+    "conditional_science": {
+      "cpus": 8,
+      "memory_mib": 16384,
+      "slurm_minutes": 90,
+      "worker_seconds": 4800,
+      "target_projection_and_fake_proof_seconds_at_most": 4200
+    }
   },
   "resource_safety": {
     "aggregate_parent_plus_worker_RSS_gib_at_most": 12,
@@ -245,8 +339,112 @@
     "algorithmic_fantasy_replay_allowed": "independent audit, not new scientific truths",
     "hidden_unselected_field_invariance_required": true
   },
+  "lossless_commitment_storage": {
+    "approved_prospectively_before_DEV_or_formal_approval": true,
+    "format": "canonical_prequery_jsonl_v1",
+    "canonical_file_adjacent_to_history": "prequery_decisions.jsonl",
+    "full_original_committed_UTF8_line_bytes_unchanged": true,
+    "history_events": "literal and unchanged",
+    "history_decisions": "reference headers only",
+    "reference_keys": [
+      "step",
+      "next_experiment_index",
+      "candidate",
+      "state_before_sha256",
+      "vectors_sha256",
+      "decision_sha256",
+      "evidence_line_1based"
+    ],
+    "history_metadata_key": "decision_payload_storage",
+    "metadata_keys": [
+      "format",
+      "path",
+      "sha256",
+      "line_count",
+      "line_indexing",
+      "line_digest"
+    ],
+    "line_indexing": "1-based",
+    "line_digest": "SHA256 UTF8 complete line excluding newline",
+    "whole_file_SHA_and_line_count_required": true,
+    "independent_resolution_header_digest_and_order_checks": true,
+    "expanded_semantic_history_roundtrip_fixture_required": true,
+    "tamper_rejection_required": true,
+    "all_unique_evidence_retained": true,
+    "report_reads_literal_events_without_runtime_imports": true
+  },
+  "storage_dedup_reopens_64_library_admission": false,
+  "optional_exact_byte_content_deduplication": {
+    "only_if_needed_before_formal_approval": true,
+    "used": true,
+    "scope": "target timing profile evidence only; science/fullfake trees not byte-aliased",
+    "inventory": "production_profile.json.artifact_aliases",
+    "alias_record_keys": [
+      "path",
+      "canonical_path",
+      "sha256",
+      "bytes"
+    ],
+    "paths_relative_to": "timing-profile folder",
+    "deduplication_marker": "equal_bytes_only_unique_data_retained",
+    "canonical_targets_never_deleted": true,
+    "alias_maximum_hops": 1,
+    "relative_child_resolution": "original logical history directory, then root-relative alias map; never canonical blob parent",
+    "history_and_adjacent_JSONL_different_physical_parents_fixture": true,
+    "unique_elapsed_and_summary_bytes_retained": true,
+    "every_logical_path_and_content_hash_retained": true,
+    "independent_full_reconstruction_and_roundtrip_required": true,
+    "declared_in_final_source_bound_proof": true,
+    "unique_evidence_removed_rounded_or_downsampled": false
+  },
+  "archive_estimate_interpretation": "pre-run high-entropyZIP estimate is empirical planning evidence, not a guaranteed upper bound or scientific outcome; actual raw256MiB/ZIP128MiB wrapper hard gates remain unchanged",
   "scientific_fidelity_and_cohort_seal": null,
-  "source_config_resource_pins": null,
+  "source_config_resource_pins": {
+    "runtime_sha256": {
+      "generator.py": "bb5bf873169fd5d5992882c7e074ef2cd38f99a01da7af6baa1fdd3d0251bf2e",
+      "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+      "rollout.py": "bb20c3e3e6a7b32cc32115c4730b4cc6e733f8b2e0cd2bff8716ebdfc0a67830",
+      "controller.py": "5d5ed100774c24460e0b469db69c8ccab57ba04bebcdda5490d6bca85048eb8f",
+      "worker.py": "1124d6d89f53467296d9c7fcbc47daec4c28b6bfd003e93c50b8fd35a7421587",
+      "validation_worker.py": "c7f41c3a5a5d0c472651a1f3bd4c2e80aecc9242cb9fc522dc672c3ac86b8ae6",
+      "resource_fixture.py": "1291902c6875722685ae60dac433210866f2c01b97f6854cff92f8d604b4db4f"
+    },
+    "validation_resource_profile": {
+      "file": "validation_resource_profile.json",
+      "sha256": "aca214e233a568b4ae363251ee1be2bd658775fe510a26b35e1765fdcfbde33a"
+    },
+    "validation_config": {
+      "file": "validation_config.json",
+      "sha256": "4707ad9f494dca5d2b45c4e4346e307384241553194408ecf9eeb9fe0ed17bad"
+    },
+    "storage_profile": {
+      "file": "STORAGE_PROFILE.json",
+      "sha256": "0bcaf652f53f8b45175fc871a1dadb7205a903687e716bf05f193b405537206d"
+    },
+    "saved_report_helper": {
+      "file": "report_saved.py",
+      "sha256": "0415f8ef0f37a42a1566b5210038cf1915eb77a990b0962453bf38cfb5f87412"
+    },
+    "formal_approvals": "separate source-bound review JSON; no own-file hash circularity"
+  },
   "formal_approvals": null,
-  "fresh_validation_or_scientific_outcomes_used_to_design_rules": false
+  "fresh_validation_or_scientific_outcomes_used_to_design_rules": false,
+  "prospective_bootstrap_resource_evidence": {
+    "basis": "Archived E63 Locust timing packets only, no fresh E64 effects",
+    "fixed_remaining_numerical_bound_seconds": 2304.3072932491277,
+    "illustrative_combined_seconds": 4701.375489957697,
+    "actual_E64_target_profile_already_measured": false,
+    "actual_cohort_already_sealed": false,
+    "early_pass_credit": false,
+    "memory_allowance_bytes": 6442450944,
+    "raw_output_bound_bytes_32": 206262900,
+    "ZIP_empirical_estimate_bytes_32": 132171091,
+    "ZIP_empirical_padding_factor": 1.1,
+    "ZIP_is_formal_compression_guarantee": false,
+    "actual_wrapper_ZIP_cap_bytes": 134217728,
+    "raw_output_bound_bytes_64": 288523252,
+    "all_resource_planning_checks_pass": true,
+    "fresh_DEV_or_HELDOUT_fields_opened": false,
+    "scientific_fields_generated": 0
+  }
 }

@@ -1,0 +1,571 @@
+"""Experiment 64: report independently audited SAVED outputs; no draws or fits."""
+from hashlib import sha256
+import json
+from pathlib import Path
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+MAX_SCIENCE_LIBRARIES_BY_IO = 32
+ARMS = ("composition_ei", "joint_near_ei", "composition_rollout", "joint_near_rollout")
+LABELS = ("Composition EI", "Near structure + EI", "Composition rollout", "Near structure + rollout")
+CONTRASTS = (
+    ("joint_near_rollout-minus-composition_rollout", "A: Near rollout - composition rollout", -.05),
+    ("joint_near_rollout-minus-joint_near_ei", "B: Near rollout - Near EI", -.05),
+    ("policy_information_interaction", "J: Structure-by-planning interaction", 0.),
+)
+OUTCOMES = {
+    "resource_rejected_before_development": "predev_resource_stop",
+    "numerical_nonpass": "numerical_nonpass",
+    "rehearsal_not_started_time_budget": "fake_rehearsal_admission_stop",
+    "rehearsal_resource_nonpass": "fake_rehearsal_resource_nonpass",
+    "pass": "validation_pass_science_pending",
+}
+
+
+def read(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def save(name, text):
+    (HERE / name).write_text(text, encoding="utf-8")
+
+
+def save_public(value):
+    save("public_summary.json", json.dumps(value, indent=2, allow_nan=False) + "\n")
+
+
+def inside(root, relative):
+    root = Path(root).resolve()
+    path = (root / relative).resolve()
+    if not path.is_relative_to(root):
+        raise ValueError("Saved evidence path leaves its audited artifact tree.")
+    return path
+
+
+def audits(stage):
+    final = read(HERE / (stage + "_final_audit.json"))
+    audit = read(HERE / (stage + "_audit.json"))
+    if final.get("all_checks_pass") is not True or not final.get("job_id"):
+        raise ValueError("Complete source/artifact/scheduler integrity audit and job identity required.")
+    if stage == "science":
+        if audit.get("status") != "pass":
+            raise ValueError("Complete independent scientific audit required.")
+    elif audit.get("status") == "not_passed":
+        if audit.get("audit_integrity_verified") is not True:
+            raise ValueError("A legitimate numerical/resource nonpass still requires verified integrity.")
+    elif audit.get("status") != "pass":
+        raise ValueError("Independent validation outcome must be pass or audited not_passed.")
+    return audit, final
+
+
+def validation_outcome(summary):
+    """Pure classification, including pre-DEV stops with NO state files."""
+    for key in ("fixed_fantasies", "fixed_production_fantasies", "chosen_fantasies", "production_fantasies"):
+        if summary.get(key) is not None and int(summary[key]) != 1024:
+            raise ValueError("Not the registered fixed-F1024 experiment.")
+    if summary.get("max_science_libraries_by_io", MAX_SCIENCE_LIBRARIES_BY_IO) != MAX_SCIENCE_LIBRARIES_BY_IO:
+        raise ValueError("Saved I/O cap differs from the prospective 32-library admission limit.")
+    if summary.get("chosen_library_count") not in (None, MAX_SCIENCE_LIBRARIES_BY_IO):
+        raise ValueError("Cohort contradicts the prospective combined-I/O exclusion of 64.")
+    phase = summary.get("phase1_status")
+    if phase not in OUTCOMES:
+        raise ValueError("Missing/unknown Experiment 64 phase1_status: " + str(phase))
+    numeric = summary.get("all_numerical_checks_pass") is True
+    resource = summary.get("full_rehearsal_all_resource_checks_pass",
+                           summary.get("full_fake_rehearsal_passed")) is True
+    if phase == "resource_rejected_before_development" and (
+            summary.get("development") or summary.get("heldout")):
+        raise ValueError("Pre-DEV resource stop contradicts recorded numerical states.")
+    if phase == "numerical_nonpass" and numeric:
+        raise ValueError("Numerical stop contradicts complete numerical pass.")
+    if phase in ("rehearsal_not_started_time_budget", "rehearsal_resource_nonpass", "pass") and not numeric:
+        raise ValueError("Fake-rehearsal stage requires a preceding numerical pass.")
+    if phase == "pass" and (summary.get("chosen_library_count") != MAX_SCIENCE_LIBRARIES_BY_IO
+                           or not resource or len(summary.get("development", [])) != 2
+                           or len(summary.get("heldout", [])) != 8):
+        raise ValueError("Pass requires all ten checks and a complete resource rehearsal.")
+    return OUTCOMES[phase]
+
+
+def numerical_rows(root, summary):
+    rows = []
+    for group in ("development", "heldout"):
+        for item in summary.get(group, []):
+            path = inside(root, item["path"])
+            if item.get("sha256") and sha256(path.read_bytes()).hexdigest() != item["sha256"]:
+                raise ValueError("Committed numerical state changed.")
+            state = read(path)
+            certificates = state.get("certifications", {})
+            first = certificates.get("1024", certificates.get(1024))
+            looks = state.get("looks", [])
+            final = looks[-1].get("comparisons", {}) if looks else {}
+            value = first or final.get("1024", final.get(1024))
+            rows.append({"set": group, "model": state["model"], "observed_count": state["observed_count"],
+                         "history": "rollout" if "rollout" in item["path"].lower() else "EI",
+                         "certified": first is not None, "certificate_or_final_look": value,
+                         "path": item["path"]})
+    return rows
+
+
+def unrecorded_contexts(rows):
+    expected = [("development", model, "EI", 6) for model in ("composition", "near")]
+    expected += [("heldout", model, "EI", count) for count in (6, 12, 18)
+                 for model in ("composition", "near")]
+    expected += [("heldout", model, "rollout", 12) for model in ("composition", "near")]
+    present = {(row["set"], row["model"], row["history"], row["observed_count"]) for row in rows}
+    return [{"set": group, "model": model, "history": history, "observed_count": count}
+            for group, model, history, count in expected if (group, model, history, count) not in present]
+
+
+def literal_history_events(history):
+    """Read unchanged receipts; full decision expansion belongs to the frozen audit."""
+    events = history.get("events")
+    if (not isinstance(events, list) or len(events) < 6
+            or any(not isinstance(event, dict) or "observed_y" not in event for event in events)):
+        raise ValueError("Saved scientific history requires literal acquired-property receipts.")
+    storage = history.get("decision_payload_storage")
+    if storage is None:
+        return events, "expanded_history_v0"
+    if (storage.get("format") != "canonical_prequery_jsonl_v1"
+            or storage.get("line_indexing") != "1-based"):
+        raise ValueError("Unsupported declared decision-payload storage format.")
+    references = history.get("decisions")
+    if (not isinstance(references, list) or any(not isinstance(row, dict) for row in references)
+            or len(references) != storage.get("line_count")
+            or [row.get("evidence_line_1based") for row in references] != list(range(1, len(references)+1))):
+        raise ValueError("Saved decision references do not match the declared canonical line inventory.")
+    return events, storage["format"]
+
+
+def number(value, digits=6):
+    return "not recorded" if value is None else format(float(value), "." + str(digits) + "f")
+
+
+def validation_conclusion(outcome, summary):
+    if outcome == "predev_resource_stop":
+        return ("The 32-library cohort did not pass the registered target-only/combined-job resource admission. "
+                "The workflow stopped before DEV; no scientific comparison was launched.")
+    if outcome == "numerical_nonpass":
+        location = "held-out" if summary.get("heldout") else "DEV preflight"
+        return ("Fixed-F1024 did not complete the " + location + " numerical gates. "
+                "This is numerical approximation evidence, not a twenty-experiment optimizer result.")
+    if outcome == "fake_rehearsal_admission_stop":
+        return ("Numerical checks passed, but the live remaining-time gate did not admit the entire "
+                "same-job fake cohort. No scientific comparison was launched.")
+    if outcome == "fake_rehearsal_resource_nonpass":
+        return ("Numerical checks passed, but the same-job target full fake cohort did not satisfy "
+                "its resource/completeness gates. No scientific comparison was launched.")
+    return ("All ten fixed-F1024 numerical checks and the complete target fake resource rehearsal "
+            "passed. Scientific comparison is pending; this is not optimization-efficacy evidence.")
+
+
+def validation_report():
+    audit, final = audits("validation")
+    root = HERE / "validation_result" / "output"
+    summary = read(root / "validation_summary.json")
+    if summary.get("completed") is not True:
+        raise ValueError("A complete recorded validation-stage outcome is required.")
+    outcome = validation_outcome(summary)
+    passed = outcome == "validation_pass_science_pending"
+    if passed != (audit["status"] == "pass"):
+        raise ValueError("Independent audit contradicts saved stage-one outcome.")
+    cohort = summary.get("chosen_library_count")
+    if cohort is not None and cohort != MAX_SCIENCE_LIBRARIES_BY_IO:
+        raise ValueError("Cohort must respect the prospective 32-library I/O admission.")
+    rows = numerical_rows(root, summary)
+    unrecorded = unrecorded_contexts(rows)
+    rehearsal = None
+    if summary.get("full_rehearsal_file"):
+        path = inside(root, summary["full_rehearsal_file"])
+        if summary.get("full_rehearsal_sha256") and sha256(path.read_bytes()).hexdigest() != summary["full_rehearsal_sha256"]:
+            raise ValueError("Same-job fake-rehearsal proof changed.")
+        rehearsal = read(path)
+    if passed and (cohort != MAX_SCIENCE_LIBRARIES_BY_IO or not rehearsal
+                   or rehearsal.get("all_resource_checks_pass") is not True
+                   or rehearsal.get("complete_full_cohort_rehearsal") is not True
+                   or rehearsal.get("library_count") != cohort
+                   or rehearsal.get("fantasies") != 1024
+                   or rehearsal.get("completed_episodes") != 4 * cohort):
+        raise ValueError("Complete exact-cohort same-F fake-rehearsal proof required.")
+    conclusion = validation_conclusion(outcome, summary)
+    lines = [
+        "# Experiment 64: target-only fixed-F1024 validation", "",
+        "Locust job {} completed the reviewed combined stage. Audited outcome: **{}**.".format(
+            final["job_id"], outcome.replace("_", " ").upper()), "", conclusion, "",
+        "F1024 was fixed prospectively. DEV is a first preflight gate, not tuning or an efficacy "
+        "screen. All fields are fresh; Experiment 63's failed gates remain unchanged.", "",
+        "Before DEV or formal approval, 64 libraries were excluded by the prospective combined-output "
+        "I/O bound: it exceeded the unchanged 256-MiB raw cap, while 32 fit the existing raw/ZIP caps. "
+        "This is not a 64-library runtime, local-timing, numerical-accuracy or efficacy result. "
+        "No storage or quota guard was relaxed.", "",
+        "Resource admission uses Locust target timings AND the prospective combined-I/O proof. "
+        "Before DEV, the only admissible 32-library cohort "
+        "must pass P(L)=120+1.25*L*sum(four eight-copy service times)<=4200 seconds AND the "
+        "conservative combined-job estimate<=6600 seconds. No local timing prerequisite or "
+        "post-outcome cohort change is allowed.", "",
+        "Saved sealed cohort: **{}**. Stop reason: **{}**.".format(
+            cohort if cohort is not None else "none", summary.get("stop_reason", "not recorded")), "",
+    ]
+    profile_alias_count = 0
+    profile_deduplication = None
+    if summary.get("resource_profile_file"):
+        profile = read(inside(root, summary["resource_profile_file"]))
+        profile_alias_count = len(profile.get("artifact_aliases", []))
+        profile_deduplication = profile.get("deduplication")
+        if profile_alias_count and profile_deduplication != "equal_bytes_only_unique_data_retained":
+            raise ValueError("Unknown declared timing-profile content-alias layout.")
+        by_f = profile.get("by_fidelity", {})
+        projections = by_f.get("1024", by_f.get(1024, {})).get("projected_science_seconds", {})
+        decisions = summary.get("target_cohort_admission", {})
+        lines += ["| Cohort | Target P(L), seconds | Combined maximum-work estimate, seconds | I/O admission | Overall admitted |",
+                  "|---:|---:|---:|---|---|"]
+        for size in (64, 32):
+            decision = decisions.get(str(size), decisions.get(size, {}))
+            value = decision.get("projected_rehearsal_seconds",
+                                 projections.get(str(size), projections.get(size)))
+            admitted = decision.get("eligible")
+            io_allowed = size <= MAX_SCIENCE_LIBRARIES_BY_IO
+            if not io_allowed and admitted is True:
+                raise ValueError("Saved decision admits the prospectively I/O-excluded 64 cohort.")
+            overall = ("no (prospective I/O exclusion)" if not io_allowed else
+                       ("not recorded" if admitted is None else ("yes" if admitted else "no")))
+            lines.append("| {} | {} | {} | {} | {} |".format(
+                size, number(value, 2), number(decision.get("combined_worst_case_seconds"), 2),
+                "eligible subject to saved proof" if io_allowed else "excluded prospectively: combined I/O bound",
+                overall))
+        lines += ["", "The target projection is only one admission condition; the saved seal and audit "
+                  "also check the remaining numerical-work budget and reserve. The 64 row remains "
+                  "I/O-excluded even if its target runtime would fit.", ""]
+    lines += [
+        "Each context uses independent all-domain F512 broad nomination, F4096 fine nomination on "
+        "top 16 union the one production nominee, and separate paired validation. The loss tolerance "
+        "is 0.01 native units. Three looks at 16384/65536/262144 worlds use Student-t Bonferroni "
+        "adjustment across **all ten contexts times three looks**. Independent antithetic-pair "
+        "averages are the uncertainty units; only complete registered prefixes can certify a pass.", "",
+        "| Set / history | Model / count | First certificate, or final look (worlds) | Mean reference loss | Adjusted upper | Certified |",
+        "|---|---|---:|---:|---:|---|",
+    ]
+    for row in rows:
+        value = row["certificate_or_final_look"] or {}
+        worlds = value.get("fantasies")
+        lines.append("| {} / {} | {} / {} | {} | {} | {} | {} |".format(
+            row["set"], row["history"], row["model"], row["observed_count"],
+            "identity" if worlds == 0 else (worlds if worlds is not None else "not recorded"),
+            number(value.get("mean_reference_minus_production")), number(value.get("upper")),
+            "yes" if row["certified"] else "no"))
+    if not rows:
+        lines.append("| No numerical context recorded | - | - | - | - | - |")
+    lines += [
+        "",
+        "Recorded contexts: {}/10 (DEV {}/2; held out {}/8). Missing contexts are not passes. "
+        "The table preserves first certifications and actual final nonpasses.".format(
+            len(rows), len(summary.get("development", [])), len(summary.get("heldout", []))), "",
+        "Unrecorded contexts: " + ("; ".join("{set}/{history}/{model}/{observed_count}".format(**item)
+                                            for item in unrecorded) if unrecorded else "none") + ".",
+        "These are missing screen records, not a claim that every underlying fake field was unopened.", "",
+        "The fantasy objective retains all twenty experiments: simulate receipts through count 19, then "
+        "integrate the final assay as incumbent+maxEI. Every actual scientific episode still "
+        "performs its twentieth synthesis/property assay.", "",
+    ]
+    if rehearsal:
+        lines += ["Same-job target fake rehearsal: resource pass **{}**; complete episodes **{}**; "
+                  "wall **{} seconds**. It must match the pre-DEV cohort and same-source F1024, "
+                  "finish within 4200 seconds and the 7200-second total phase-one cap. Fake episodes "
+                  "are resource evidence, not scientific efficacy replications.".format(
+                      rehearsal.get("all_resource_checks_pass") is True,
+                      rehearsal.get("completed_episodes", "not recorded"),
+                      number(rehearsal.get("elapsed_seconds"), 2)), ""]
+    else:
+        lines += ["No completed full-cohort fake-rehearsal proof was recorded.", ""]
+    lines += [
+        "The reference is finite and approximate. Passing finite contexts does not establish "
+        "exhaustive action optimality or uniform policy accuracy. A resource stop, numerical nonpass "
+        "or fake-rehearsal failure provides no new full-episode efficacy, physical-transfer or "
+        "information-ceiling conclusion. No automatic retry or follow-on follows.", "",
+        "Where histories are present, complete pre-query payloads are stored once in canonical JSONL, "
+        "with 1-based line/hash references in history.decisions. Literal history.events are unchanged. "
+        "The independent audit reconstructs and checks the full commitments; this saved-only report "
+        "reads receipts/statistics without importing scientific runtime. No unique evidence is dropped. "
+        "ZIP estimates remain empirical; the actual wrapper caps are unchanged.", "",
+        "The timing profile declares {} exact-byte aliases. Its logical path/content-hash inventory "
+        "is independently reconstructible; relative children resolve from original logical episode "
+        "directories, not physical canonical parents. This profile-only aliasing does not replace "
+        "the scientific/full-fake receipt files or remove unique elapsed summaries.".format(profile_alias_count), "",
+        "Evidence: validation_audit.json, validation_final_audit.json, frozen_validation/, saved "
+        "validation_summary.json, cohort seal, pair-loss tapes, retained audited fantasy blocks "
+        "and any full-rehearsal proof named in that summary.", "",
+    ]
+    save("VALIDATION_FINDINGS.md", "\n".join(lines))
+    public = {
+        "experiment_number": 64, "status": outcome, "validation_job_id": final["job_id"],
+        "science_job_id": None, "fantasies": 1024, "target_only_resource_eligibility": True,
+        "max_science_libraries_by_io": MAX_SCIENCE_LIBRARIES_BY_IO,
+        "64_library_exclusion_reason": "prospective_combined_IO_bound_not_runtime_or_accuracy",
+        "decision_payload_storage_protocol": "canonical_prequery_jsonl_v1",
+        "target_profile_equal_byte_alias_count": profile_alias_count,
+        "target_profile_deduplication": profile_deduplication,
+        "sealed_libraries": cohort, "scientific_episodes": 0, "episodes": 0,
+        "numerical_contexts_recorded": len(rows), "heldout_contexts_recorded": len(summary.get("heldout", [])),
+        "all_numerical_checks_pass": summary.get("all_numerical_checks_pass") is True,
+        "full_fake_rehearsal_passed": summary.get("full_rehearsal_all_resource_checks_pass",
+                                                summary.get("full_fake_rehearsal_passed")) is True,
+        "stop_reason": summary.get("stop_reason"), "conclusion": conclusion,
+        "independent_validation_outcome": audit["status"], "numerical_contexts": rows,
+        "unrecorded_numerical_contexts": unrecorded,
+    }
+    return {"summary": summary, "audit": audit, "final": final, "outcome": outcome,
+            "conclusion": conclusion, "public": public}
+
+
+def primary_outcomes(primary):
+    rows = primary.get("contrasts", {})
+    if set(rows) != {key for key, _, _ in CONTRASTS}:
+        raise ValueError("All three registered scientific comparisons required.")
+    if (primary.get("primary_family_size") != 3 or primary.get("bootstrap_seed") != 2026120603
+            or primary.get("practical_delta") != .05
+            or not np.allclose(primary.get("approximate_simultaneous_quantiles", []),
+                               [1/120, 119/120], rtol=0, atol=1e-15)):
+        raise ValueError("Scientific family/seed/quantiles differ from Experiment 64.")
+    effects = []
+    for key, _, threshold in CONTRASTS:
+        row = rows[key]; bounds = np.asarray(row["approximate_simultaneous_interval"], float)
+        if (bounds.shape != (2,) or not np.isfinite(bounds).all() or bounds[0] > bounds[1]
+                or not np.isfinite(row["mean"]) or row.get("registered_threshold") != threshold):
+            raise ValueError("Invalid saved interval/threshold.")
+        supported = bool(bounds[1] < threshold)
+        if row.get("registered_effect_supported") is not supported:
+            raise ValueError("Effect flag contradicts saved bounds.")
+        effects.append(supported)
+    combined = effects[0] and effects[1]; interaction = effects[2]; specific = combined and interaction
+    if (primary.get("both_registered_worthwhile_effects_supported") is not combined
+            or primary.get("policy_information_interaction_supported") is not interaction
+            or primary.get("ei_specific_interaction_supported") is not specific):
+        raise ValueError("Combined/interaction claim flags contradict their gates.")
+    return combined, interaction, specific
+
+
+def baseline_deltas(arms):
+    means = {arm: float(arms[arm]["mean_terminal_confirmed_simple_regret"]) for arm in ARMS}
+    if not all(np.isfinite(value) for value in means.values()):
+        raise ValueError("Saved four-arm means must be finite.")
+    return {arm + "-minus-composition_ei": means[arm] - means["composition_ei"]
+            for arm in ARMS if arm != "composition_ei"}
+
+
+def scientific_conclusion(combined, interaction, near_rollout_minus_composition_ei=None):
+    if combined and interaction:
+        text = ("Both registered worthwhile comparisons passed, and the negative policy-by-structure "
+                "interaction passed. This supports the specified combined gain and additional "
+                "EI-specific structural increment within this mechanism.")
+    elif combined:
+        text = ("Both registered worthwhile comparisons passed. The interaction did not establish "
+                "the additional EI-specific structural increment; only the combined claim is supported.")
+    elif interaction:
+        text = ("The worthwhile combined claim was not established. The negative interaction passed, "
+                "but interaction alone does not establish worthwhile Near-rollout performance.")
+    else:
+        text = ("The worthwhile combined claim and additional EI-specific interaction claim were not "
+            "established at the fixed precision cap.")
+    if near_rollout_minus_composition_ei is not None and near_rollout_minus_composition_ei > 0:
+        text += (" However, Near rollout minus composition EI is {:+.6f}: composition EI has lower "
+                 "mean terminal regret. This does not show best-baseline superiority or justify adoption.").format(
+                     near_rollout_minus_composition_ei)
+    return text
+
+
+def load_science():
+    audit, final = audits("science"); root = HERE / "science_result" / "output"
+    config = read(HERE / "frozen_science" / "science_config.json")
+    records = read(root / "records.json"); summary = read(root / "summary.json")
+    primary = read(root / "primary_contrasts.json")
+    if (config.get("library_count") != MAX_SCIENCE_LIBRARIES_BY_IO or len(records) != config["expected_episodes"]
+            or len(records) != 4*config["library_count"] or config.get("pool_size") != 702
+            or config["stage_binding"].get("chosen_fantasies") != 1024):
+        raise ValueError("Incomplete/mismatched registered scientific cohort.")
+    seeds = {row["library_seed"] for row in records}
+    if len(seeds) != config["library_count"]:
+        raise ValueError("Independent-library count differs from configuration.")
+    for arm in ARMS:
+        rows = [row for row in records if row["arm"] == arm]
+        if len(rows) != len(seeds) or {row["library_seed"] for row in rows} != seeds:
+            raise ValueError("Every library needs exactly one episode of every arm.")
+    return root, final, config, records, summary, primary, primary_outcomes(primary)
+
+
+def science_report(validation):
+    if validation["outcome"] != "validation_pass_science_pending":
+        raise ValueError("Science report requires complete preceding validation/rehearsal pass.")
+    root, final, config, records, summary, primary, effects = load_science()
+    combined, interaction, specific = effects
+    baseline = baseline_deltas(summary["arms"])
+    conclusion = scientific_conclusion(combined, interaction,
+        baseline["joint_near_rollout-minus-composition_ei"])
+    arm_table = []; curves = {arm: [] for arm in ARMS}; optimum_regions = {}; initial_optima = {}
+    history_storage_formats = set()
+    for arm, label in zip(ARMS, LABELS):
+        rows = [row for row in records if row["arm"] == arm]
+        mean = summary["arms"][arm]["mean_terminal_confirmed_simple_regret"]
+        values = [row["terminal_confirmed_simple_regret"] for row in rows]
+        if not np.isclose(mean, np.mean(values), rtol=1e-12, atol=1e-12):
+            raise ValueError("Saved arm mean contradicts records.")
+        arm_table.append("| {} | {:.6f} | {}/{} |".format(
+            label, mean, sum(value == 0. for value in values), len(rows)))
+        for row in rows:
+            trajectory = read(inside(root, row["trajectory_file"]))
+            curve = np.asarray([item["confirmed_simple_regret"] for item in trajectory], float)
+            if (len(curve) != 20 or not np.isfinite(curve).all()
+                    or not np.isclose(curve[-1], row["terminal_confirmed_simple_regret"])):
+                raise ValueError("Complete twenty-count saved trajectories required.")
+            curves[arm].append(curve); seed = row["library_seed"]
+            if seed not in optimum_regions:
+                # Existing audited evaluator array only: no scientific redraw/fitting.
+                with np.load(inside(root, row["evaluator_field_file"]), allow_pickle=False) as archive:
+                    target = archive["y"]
+                optimum_regions[seed] = "A" if int(np.argmax(target)) < 351 else "B"
+                history = read(inside(root, row["history_file"]))
+                events, storage_format = literal_history_events(history)
+                history_storage_formats.add(storage_format)
+                initial_optima[seed] = max(event["observed_y"] for event in events[:6]) == float(target.max())
+    lines = [
+        "# Experiment 64: full-budget planning and structural information", "",
+        "Combined validation/rehearsal job {} was followed by scientific job {}. The study completed "
+        "{} full episodes across {} independent generated libraries and 702 candidates, with fixed "
+        "F1024. Each episode performed twenty distinct synthesis/property experiments including "
+        "six common initialization experiments.".format(
+            validation["final"]["job_id"], final["job_id"], len(records), config["library_count"]),
+        "The 32-library size was fixed by prospective combined-I/O bounds before outcomes; 64 was "
+        "excluded by output volume, not by target timing or accuracy. Storage caps were unchanged.",
+        "", "**" + conclusion + "**", "",
+        "| Policy | Mean terminal confirmed simple regret | Finite-pool optima found |",
+        "|---|---:|---:|", *arm_table, "",
+        "The endpoint is R=max(Y_pool)-max(Y_acquired_after20), lower better. A/B require upper<-0.05; "
+        "J requires upper<0. The worthwhile combined claim requires A AND B; the additional "
+        "EI-specific structural increment requires A AND B AND J.", "",
+        "Saved whole-library paired bootstrap intervals use 20000 shared resamples, linear percentile "
+        "limits 1/120 and 119/120, and Bonferroni-adjusted approximate simultaneous 95% coverage for "
+        "the **three-comparison family**. This report performs no bootstrap resampling.", "",
+        "| Registered comparison | Mean | Approximate simultaneous interval | Threshold | Supported |",
+        "|---|---:|---|---:|---|",
+    ]
+    for key, label, threshold in CONTRASTS:
+        row = primary["contrasts"][key]; lower, upper = row["approximate_simultaneous_interval"]
+        lines.append("| {} | {:.6f} | [{:.6f}, {:.6f}] | {:.2f} | {} |".format(
+            label, row["mean"], lower, upper, threshold,
+            "yes" if row["registered_effect_supported"] else "no"))
+    lines += ["", "Descriptive baseline context (saved arm-mean differences, not additional primary gates):", "",
+              "| Difference from composition EI | Mean regret difference |", "|---|---:|"]
+    for key, value in baseline.items():
+        lines.append("| {} | {:+.6f} |".format(key, value))
+    lines += [
+        "",
+        "J=(Near rollout-composition rollout)-(Near EI-composition EI). Negative J alone does not "
+        "show worthwhile Near-rollout performance or superiority to the best baseline; harm in "
+        "another arm can produce it. Even all gates passing is a registered policy interaction, "
+        "not a unique causal explanation. Interpret all four absolute results and curves.", "",
+        "An interval spanning its threshold leaves that claim unresolved. Crossing zero is not "
+        "equivalence; the 0.05 engineering threshold is not calibrated physical benefit. No earlier "
+        "favorable checkpoint rescues count 20.", "",
+        "The actual pool optimum is in A for {} libraries and B for {}; all were retained. {}/{} unique "
+        "initial contexts already contained it. Arms and simulated futures do not increase the "
+        "independent scientific sample count.".format(
+            sum(v == "A" for v in optimum_regions.values()), sum(v == "B" for v in optimum_regions.values()),
+            sum(initial_optima.values()), len(initial_optima)), "",
+        "![Experiment 64 complete curves and three terminal comparisons](planning_results.png)", "",
+        "Complete count curves are secondary. All arms share exact realized Y and the correct known "
+        "property prior; structure arrives only after committing each counted material. No unselected "
+        "actual Y/S enters planning. Target-only admission and the same-job full fake proof are in "
+        "VALIDATION_FINDINGS.md.", "",
+        "This noiseless scalar-information Gaussian mechanism has a fixed mean gap, geometry, start "
+        "and known hyperparameters. It does not establish universal dataset conditions, raw-spectrum "
+        "encoder performance or physical XRD transfer. Negative approximate rollout does not provide "
+        "an information-theoretic ceiling. Do not claim best-baseline superiority if Near rollout "
+        "loses to composition EI. Experiment 63 and older failed gates remain unchanged.", "",
+        "The result informs a proposed next dataset-condition question, not automatic execution. "
+        "No extra cohort, changed threshold, economics study or additional job follows.", "",
+        "Commitment storage is lossless: original full pre-query JSONL payloads are retained once, "
+        "and history decisions reference their 1-based line and hash. Receipt events remain literal. "
+        "The frozen independent audit checks expansion/roundtrip and all source hashes; this report "
+        "does not resolve commitments into a new model or redraw any field. The 32-library cap and "
+        "raw/ZIP hard gates were not relaxed by storage deduplication.", "",
+        "Exact-byte aliases are confined to the earlier timing-profile evidence, with logical "
+        "inventory and hashes checked by the independent audit. The scientific/full-fake episode "
+        "trees are not byte-aliased; their decision payload references are the separate lossless "
+        "canonical-JSONL layout.", "",
+        "Evidence: frozen_validation/, frozen_science/, both independent audits and final "
+        "source/artifact/scheduler audits, and complete saved records, histories, trajectories, "
+        "source innovations and retained audited fantasy blocks.", "",
+    ]
+    save("FINDINGS.md", "\n".join(lines)); plot_results(curves, primary)
+    public = {
+        "experiment_number": 64, "status": "science_complete",
+        "validation_job_id": validation["final"]["job_id"], "science_job_id": final["job_id"],
+        "episodes": len(records), "scientific_episodes": len(records), "libraries": config["library_count"],
+        "fantasies": 1024, "target_only_resource_eligibility": True, "conclusion": conclusion,
+        "max_science_libraries_by_io": MAX_SCIENCE_LIBRARIES_BY_IO,
+        "64_library_exclusion_reason": "prospective_combined_IO_bound_not_runtime_or_accuracy",
+        "decision_payload_storage_protocol": "canonical_prequery_jsonl_v1",
+        "observed_history_storage_formats": sorted(history_storage_formats),
+        "target_profile_equal_byte_alias_count": validation["public"].get("target_profile_equal_byte_alias_count", 0),
+        "scientific_history_byte_aliasing": False,
+        "worthwhile_combined_claim_supported": combined,
+        "negative_policy_information_interaction_supported": interaction,
+        "EI_specific_structural_increment_supported": specific,
+        "primary_comparison_family_size": 3, "bootstrap_quantiles": [1/120, 119/120],
+        "practical_delta_native": .05, "arms": summary["arms"], "primary_contrasts": primary["contrasts"],
+        "descriptive_baseline_mean_differences": baseline,
+        "initial_optimum_contexts": int(sum(initial_optima.values())),
+        "optimum_region_counts": {region: sum(v == region for v in optimum_regions.values()) for region in ("A", "B")},
+        "figure": "planning_results.png",
+        "inference_scope": "Conditional known-prior Gaussian mechanism; no universal or physical-transfer claim.",
+    }
+    save_public(public); return public
+
+
+def plot_results(curves, primary):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    fig, axes = plt.subplots(1, 2, figsize=(13.4, 5.1), layout="constrained")
+    for arm, label, color in zip(ARMS, LABELS, ("#343434", "#30836b", "#9c6b36", "#2474b5")):
+        axes[0].plot(np.arange(1, 21), np.mean(curves[arm], axis=0), label=label, color=color, lw=2)
+    axes[0].set(xlabel="Synthesis/property experiment count", ylabel="Mean confirmed simple regret",
+                xlim=(1, 20), title="Experiment 64: complete episodes")
+    axes[0].legend(fontsize=8); axes[0].grid(alpha=.2)
+    axes[1].axvline(0, color="#666666", lw=1)
+    labels = []
+    for index, (key, label, threshold) in enumerate(CONTRASTS):
+        row = primary["contrasts"][key]; lo, hi = row["approximate_simultaneous_interval"]
+        axes[1].hlines(index, lo, hi, color="#2474b5", lw=2)
+        axes[1].plot(row["mean"], index, "o", color="#2474b5")
+        axes[1].plot([threshold, threshold], [index-.23, index+.23], color="#b34b40", lw=2,
+                     label="Row's registered threshold" if index == 0 else None)
+        labels.append(label)
+    axes[1].set(yticks=range(3), yticklabels=labels, xlabel="Terminal regret contrast",
+                title="Three registered count-20 comparisons\nThresholds: A/B=-0.05; J=0")
+    axes[1].invert_yaxis(); axes[1].legend(fontsize=8); axes[1].grid(alpha=.2)
+    fig.savefig(HERE / "planning_results.png", dpi=170); plt.close(fig)
+
+
+def interim_report(validation):
+    title = ("Experiment 64: validation passed, science pending"
+             if validation["outcome"] == "validation_pass_science_pending"
+             else "Experiment 64: stopped before scientific comparison")
+    text = "# " + title + "\n\n" + validation["conclusion"] + "\n\n"
+    text += ("See VALIDATION_FINDINGS.md for audited gate outcomes, recorded and unrun contexts, "
+             "target-only admission and any same-job full fake proof. There are zero completed "
+             "scientific comparison episodes in this interim report. No efficacy conclusion, "
+             "automatic retry or follow-on experiment follows.\n")
+    save("FINDINGS.md", text); save_public(validation["public"]); return validation["public"]
+
+
+def main():
+    validation = validation_report()
+    result = (science_report(validation) if (HERE / "science_final_audit.json").exists()
+              else interim_report(validation))
+    print(json.dumps({"experiment_number": 64, "status": result["status"],
+                      "validation_job_id": result["validation_job_id"],
+                      "science_job_id": result.get("science_job_id")}, allow_nan=False))
+
+
+if __name__ == "__main__":
+    main()

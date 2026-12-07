@@ -1,0 +1,74 @@
+{
+  "schema_version": "p5_planning_locust_1024_v1",
+  "phase": "validation",
+  "inputs_sha256": {},
+  "implementation_sha256": {
+    "generator.py": "bb5bf873169fd5d5992882c7e074ef2cd38f99a01da7af6baa1fdd3d0251bf2e",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "bb20c3e3e6a7b32cc32115c4730b4cc6e733f8b2e0cd2bff8716ebdfc0a67830",
+    "controller.py": "5d5ed100774c24460e0b469db69c8ccab57ba04bebcdda5490d6bca85048eb8f",
+    "worker.py": "1124d6d89f53467296d9c7fcbc47daec4c28b6bfd003e93c50b8fd35a7421587",
+    "validation_worker.py": "c7f41c3a5a5d0c472651a1f3bd4c2e80aecc9242cb9fc522dc672c3ac86b8ae6",
+    "resource_fixture.py": "1291902c6875722685ae60dac433210866f2c01b97f6854cff92f8d604b4db4f"
+  },
+  "pool_size": 702,
+  "starts": 1,
+  "library_count": 0,
+  "expected_episodes": 0,
+  "settings": {
+    "pool_size": 702,
+    "initial_experiments": 6,
+    "experiment_budget": 20,
+    "arms": [
+      "composition_ei",
+      "joint_near_ei",
+      "composition_rollout",
+      "joint_near_rollout"
+    ],
+    "kernel": {
+      "kernel": "matern52",
+      "z_length": 0.12,
+      "u_length": 0.45,
+      "component_variance": 1.0,
+      "latent_diagonal_residual": 1e-10,
+      "observation_noise_variance": 0.0
+    },
+    "mean_A": 1.0,
+    "mean_B": 0.0,
+    "start_seed": 2026120509,
+    "planner_seed": 2026120602,
+    "bootstrap_seed": 2026120603,
+    "science_master_seed": 2026120601,
+    "science_library_base": 202612064000,
+    "fixture_master_seed": 9026120601,
+    "fixture_library_base": 902612064000,
+    "fixed_production_fantasies": 1024,
+    "resource_admission_mode": "target_only_fixed_f1024",
+    "numerical_validation_family_size": 10,
+    "shortlist": 24,
+    "pairs_per_block": 32,
+    "fantasy_terminal_estimator": "RB_final_expected_confirmed_best",
+    "workers": 8,
+    "BLAS_threads": 1,
+    "maximum_computational_blocks_per_bundle": 4,
+    "actual_final_experiment": "analytic_EI_then_observe",
+    "json_output_encoding": "compact_utf8_lossless_float64",
+    "decision_payload_storage": "canonical_prequery_jsonl_with_lossless_history_references",
+    "max_science_libraries_by_io": 32,
+    "primary_contrasts": [
+      "joint_near_rollout-minus-composition_rollout",
+      "joint_near_rollout-minus-joint_near_ei",
+      "policy_information_interaction"
+    ],
+    "practical_delta": 0.05,
+    "bootstrap_replicates": 20000,
+    "bootstrap_quantiles": [
+      0.008333333333333333,
+      0.9916666666666667
+    ]
+  },
+  "stage_binding": {
+    "resource_profile_path": "validation_resource_profile.json",
+    "resource_profile_sha256": "aca214e233a568b4ae363251ee1be2bd658775fe510a26b35e1765fdcfbde33a"
+  }
+}

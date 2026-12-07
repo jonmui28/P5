@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-12-07T03:22:13.429893+00:00",
+  "ssh_connected": true,
+  "scheduler_quota_dependencies": "Disk quotas for user jonmui28 (uid 53419): \n     Filesystem  blocks   quota   limit   grace   files   quota   limit   grace\n     head:/home 53077840* 52428800 53477376   25:38  568458       0       0        \n3.11.18 2.4.6 1.17.1 3.8.0\n",
+  "jobs_submitted": 0,
+  "scheduler_admission": {
+    "validation": {
+      "test_only": true,
+      "slurm_minutes": 135,
+      "cpus": 8,
+      "memory_mib": 16384,
+      "response": "sbatch: Job 184056 to start at 2026-12-06T22:30:32 a using 8 processors on nodes node11 in partition ntrask\n"
+    },
+    "science": {
+      "test_only": true,
+      "slurm_minutes": 90,
+      "cpus": 8,
+      "memory_mib": 16384,
+      "response": "sbatch: Job 184057 to start at 2026-12-06T22:30:33 a using 8 processors on nodes node11 in partition ntrask\n"
+    }
+  }
+}

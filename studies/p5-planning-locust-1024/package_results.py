@@ -43,9 +43,10 @@ bytes remain retained separately in the working repository; the components
 preserve their extracted members and exact file hashes. No scientific field is
 regenerated for delivery.
 
-resource_attempts/ retains source versions and measured/censored timing records.
-Redundant local exploratory timing-copy histories are not duplicated here; all
-actual Locust numerical and scientific output members are included. Retained
+All collected Locust output members are included. The timing-profile alias
+inventory preserves each original logical path and its exact canonical bytes;
+episode histories resolve complete decisions from canonical commitment JSONL.
+reporting_source/ preserves the pre-run reporting helper. Retained
 hypothetical audit coverage is explicitly limited in the independent certificates.
 Only saved algorithmic fantasy streams are replayed for audit, never new
 scientific ground-truth draws or fits.
@@ -58,7 +59,7 @@ remote backups. No automatic additional job or altered statistical gate follows.
     suffixes={'.py','.md','.json','.png','.csv','.txt'}
     files=[path for path in HERE.iterdir() if path.is_file() and path.suffix in suffixes
         and path.name not in {'DELIVERY_MANIFEST.json','delivery_receipt.json'}]
-    for folder in ['frozen_validation','validation_result','frozen_science','science_result']:
+    for folder in ['frozen_validation','validation_result','frozen_science','science_result','reporting_source']:
         root=HERE/folder
         if root.is_dir():files.extend(path for path in root.rglob('*') if path.is_file() and '__pycache__' not in path.parts)
     attempts=HERE/'resource_attempts'

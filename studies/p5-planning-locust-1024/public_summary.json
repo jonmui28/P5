@@ -1,0 +1,412 @@
+{
+  "experiment_number": 64,
+  "status": "numerical_nonpass",
+  "validation_job_id": "184079",
+  "science_job_id": null,
+  "fantasies": 1024,
+  "target_only_resource_eligibility": true,
+  "scientific_jobs_started": 0,
+  "worker_elapsed_seconds": 667.2125407736748,
+  "max_science_libraries_by_io": 32,
+  "64_library_exclusion_reason": "prospective_combined_IO_bound_not_runtime_or_accuracy",
+  "decision_payload_storage_protocol": "canonical_prequery_jsonl_v1",
+  "target_profile_equal_byte_alias_count": 158,
+  "target_profile_deduplication": "equal_bytes_only_unique_data_retained",
+  "sealed_libraries": 32,
+  "scientific_episodes": 0,
+  "episodes": 0,
+  "numerical_contexts_recorded": 5,
+  "heldout_contexts_recorded": 3,
+  "all_numerical_checks_pass": false,
+  "full_fake_rehearsal_passed": false,
+  "stop_reason": "fixed_F1024_final_numerical_nonpass_no_replacement_or_retuning",
+  "conclusion": "Fixed-F1024 did not complete the held-out numerical gates. This is numerical approximation evidence, not a twenty-experiment optimizer result.",
+  "independent_validation_outcome": "not_passed",
+  "numerical_contexts": [
+    {
+      "set": "development",
+      "model": "composition",
+      "observed_count": 6,
+      "history": "EI",
+      "certified": true,
+      "certificate_or_final_look": {
+        "independent_pairs": 8192,
+        "fantasies": 16384,
+        "mean_reference_minus_production": -0.0014619180704969472,
+        "standard_error": 0.0038410465943536265,
+        "student_t_df": 8191,
+        "student_t_critical": 2.936061108191497,
+        "upper": 0.009815629449936136,
+        "passed": true,
+        "pair_loss_prefix_sha256": "2da8e22b0cee0c784cf410382b1b60a9cea218a6c0490bafb03698ea0d18878a",
+        "certified_block_prefix": 256
+      },
+      "production_candidate": 223,
+      "reference_candidate": 265,
+      "reference_in_production_shortlist": false,
+      "look_history": [
+        {
+          "fantasies": 16384,
+          "completed_block_prefix": 256,
+          "comparisons": {
+            "1024": {
+              "independent_pairs": 8192,
+              "fantasies": 16384,
+              "mean_reference_minus_production": -0.0014619180704969472,
+              "standard_error": 0.0038410465943536265,
+              "student_t_df": 8191,
+              "student_t_critical": 2.936061108191497,
+              "upper": 0.009815629449936136,
+              "passed": true,
+              "pair_loss_prefix_sha256": "2da8e22b0cee0c784cf410382b1b60a9cea218a6c0490bafb03698ea0d18878a"
+            }
+          }
+        }
+      ],
+      "path": "development-composition-6/state_result.json"
+    },
+    {
+      "set": "development",
+      "model": "near",
+      "observed_count": 6,
+      "history": "EI",
+      "certified": true,
+      "certificate_or_final_look": {
+        "independent_pairs": 8192,
+        "fantasies": 16384,
+        "mean_reference_minus_production": 0.0019208648226183192,
+        "standard_error": 0.0025383130480167333,
+        "student_t_df": 8191,
+        "student_t_critical": 2.936061108191497,
+        "upper": 0.009373507043315266,
+        "passed": true,
+        "pair_loss_prefix_sha256": "cb1210acc6a7da2a11db20b3219a77fc587a7b6d812fab35c43376a79bdb8721",
+        "certified_block_prefix": 256
+      },
+      "production_candidate": 206,
+      "reference_candidate": 172,
+      "reference_in_production_shortlist": false,
+      "look_history": [
+        {
+          "fantasies": 16384,
+          "completed_block_prefix": 256,
+          "comparisons": {
+            "1024": {
+              "independent_pairs": 8192,
+              "fantasies": 16384,
+              "mean_reference_minus_production": 0.0019208648226183192,
+              "standard_error": 0.0025383130480167333,
+              "student_t_df": 8191,
+              "student_t_critical": 2.936061108191497,
+              "upper": 0.009373507043315266,
+              "passed": true,
+              "pair_loss_prefix_sha256": "cb1210acc6a7da2a11db20b3219a77fc587a7b6d812fab35c43376a79bdb8721"
+            }
+          }
+        }
+      ],
+      "path": "development-near-6/state_result.json"
+    },
+    {
+      "set": "heldout",
+      "model": "composition",
+      "observed_count": 6,
+      "history": "EI",
+      "certified": true,
+      "certificate_or_final_look": {
+        "independent_pairs": 32768,
+        "fantasies": 65536,
+        "mean_reference_minus_production": -0.00028443803581730336,
+        "standard_error": 0.0023924933078265354,
+        "student_t_df": 32767,
+        "student_t_critical": 2.9354148152211956,
+        "upper": 0.006738522265294273,
+        "passed": true,
+        "pair_loss_prefix_sha256": "9652ebe73dff6b81cf1855e198fd57fa026aa59b647ace02b9ab829a0a9aca2a",
+        "certified_block_prefix": 1024
+      },
+      "production_candidate": 206,
+      "reference_candidate": 62,
+      "reference_in_production_shortlist": false,
+      "look_history": [
+        {
+          "fantasies": 16384,
+          "completed_block_prefix": 256,
+          "comparisons": {
+            "1024": {
+              "independent_pairs": 8192,
+              "fantasies": 16384,
+              "mean_reference_minus_production": -0.0026422829070402725,
+              "standard_error": 0.0048297909311791525,
+              "student_t_df": 8191,
+              "student_t_critical": 2.936061108191497,
+              "upper": 0.011538278406690833,
+              "passed": false,
+              "pair_loss_prefix_sha256": "c8f723f4480ba4559a73a7486ff66f4b09ee1bd06e896a995130c35573112312"
+            }
+          }
+        },
+        {
+          "fantasies": 65536,
+          "completed_block_prefix": 1024,
+          "comparisons": {
+            "1024": {
+              "independent_pairs": 32768,
+              "fantasies": 65536,
+              "mean_reference_minus_production": -0.00028443803581730336,
+              "standard_error": 0.0023924933078265354,
+              "student_t_df": 32767,
+              "student_t_critical": 2.9354148152211956,
+              "upper": 0.006738522265294273,
+              "passed": true,
+              "pair_loss_prefix_sha256": "9652ebe73dff6b81cf1855e198fd57fa026aa59b647ace02b9ab829a0a9aca2a"
+            }
+          }
+        }
+      ],
+      "path": "heldout-EI-composition-6/state_result.json"
+    },
+    {
+      "set": "heldout",
+      "model": "near",
+      "observed_count": 6,
+      "history": "EI",
+      "certified": true,
+      "certificate_or_final_look": {
+        "independent_pairs": 8192,
+        "fantasies": 16384,
+        "mean_reference_minus_production": -0.005916619280898831,
+        "standard_error": 0.0035537292533692868,
+        "student_t_df": 8191,
+        "student_t_critical": 2.936061108191497,
+        "upper": 0.004517346968961138,
+        "passed": true,
+        "pair_loss_prefix_sha256": "5c10939672e0c2ef895eaa606bdc9eb514c829a0566a120dfec24a7f73dfc920",
+        "certified_block_prefix": 256
+      },
+      "production_candidate": 208,
+      "reference_candidate": 253,
+      "reference_in_production_shortlist": false,
+      "look_history": [
+        {
+          "fantasies": 16384,
+          "completed_block_prefix": 256,
+          "comparisons": {
+            "1024": {
+              "independent_pairs": 8192,
+              "fantasies": 16384,
+              "mean_reference_minus_production": -0.005916619280898831,
+              "standard_error": 0.0035537292533692868,
+              "student_t_df": 8191,
+              "student_t_critical": 2.936061108191497,
+              "upper": 0.004517346968961138,
+              "passed": true,
+              "pair_loss_prefix_sha256": "5c10939672e0c2ef895eaa606bdc9eb514c829a0566a120dfec24a7f73dfc920"
+            }
+          }
+        }
+      ],
+      "path": "heldout-EI-near-6/state_result.json"
+    },
+    {
+      "set": "heldout",
+      "model": "composition",
+      "observed_count": 12,
+      "history": "EI",
+      "certified": false,
+      "certificate_or_final_look": {
+        "independent_pairs": 131072,
+        "fantasies": 262144,
+        "mean_reference_minus_production": 0.012938085203154738,
+        "standard_error": 0.0010989692975052947,
+        "student_t_df": 131071,
+        "student_t_critical": 2.935253301489325,
+        "upper": 0.01616383846189256,
+        "passed": false,
+        "pair_loss_prefix_sha256": "458e4411b9d67206619c48bac095d9fa673556ef72f85c094a076046f93f8e5e"
+      },
+      "production_candidate": 572,
+      "reference_candidate": 416,
+      "reference_in_production_shortlist": false,
+      "look_history": [
+        {
+          "fantasies": 16384,
+          "completed_block_prefix": 256,
+          "comparisons": {
+            "1024": {
+              "independent_pairs": 8192,
+              "fantasies": 16384,
+              "mean_reference_minus_production": 0.015549798108858846,
+              "standard_error": 0.004476947927080073,
+              "student_t_df": 8191,
+              "student_t_critical": 2.936061108191497,
+              "upper": 0.02869439080095719,
+              "passed": false,
+              "pair_loss_prefix_sha256": "03e36ec992e6c426ee64cf204a804121847d0a5dc9edc130898da919a5c620b5"
+            }
+          }
+        },
+        {
+          "fantasies": 65536,
+          "completed_block_prefix": 1024,
+          "comparisons": {
+            "1024": {
+              "independent_pairs": 32768,
+              "fantasies": 65536,
+              "mean_reference_minus_production": 0.016310603770983173,
+              "standard_error": 0.0021923910370319024,
+              "student_t_df": 32767,
+              "student_t_critical": 2.9354148152211956,
+              "upper": 0.02274618090184478,
+              "passed": false,
+              "pair_loss_prefix_sha256": "41055a7ae2fa2cfb7aa7169d99e9be27b9071eeca3f5b16e7bc0a4d76e703fe2"
+            }
+          }
+        },
+        {
+          "fantasies": 262144,
+          "completed_block_prefix": 4096,
+          "comparisons": {
+            "1024": {
+              "independent_pairs": 131072,
+              "fantasies": 262144,
+              "mean_reference_minus_production": 0.012938085203154738,
+              "standard_error": 0.0010989692975052947,
+              "student_t_df": 131071,
+              "student_t_critical": 2.935253301489325,
+              "upper": 0.01616383846189256,
+              "passed": false,
+              "pair_loss_prefix_sha256": "458e4411b9d67206619c48bac095d9fa673556ef72f85c094a076046f93f8e5e"
+            }
+          }
+        }
+      ],
+      "path": "heldout-EI-composition-12/state_result.json"
+    }
+  ],
+  "unrecorded_numerical_contexts": [
+    {
+      "set": "heldout",
+      "model": "near",
+      "history": "EI",
+      "observed_count": 12
+    },
+    {
+      "set": "heldout",
+      "model": "composition",
+      "history": "EI",
+      "observed_count": 18
+    },
+    {
+      "set": "heldout",
+      "model": "near",
+      "history": "EI",
+      "observed_count": 18
+    },
+    {
+      "set": "heldout",
+      "model": "composition",
+      "history": "rollout",
+      "observed_count": 12
+    },
+    {
+      "set": "heldout",
+      "model": "near",
+      "history": "rollout",
+      "observed_count": 12
+    }
+  ],
+  "figure": "validation_results.png",
+  "failed_context": {
+    "set": "heldout",
+    "model": "composition",
+    "observed_count": 12,
+    "history": "EI",
+    "certified": false,
+    "certificate_or_final_look": {
+      "independent_pairs": 131072,
+      "fantasies": 262144,
+      "mean_reference_minus_production": 0.012938085203154738,
+      "standard_error": 0.0010989692975052947,
+      "student_t_df": 131071,
+      "student_t_critical": 2.935253301489325,
+      "upper": 0.01616383846189256,
+      "passed": false,
+      "pair_loss_prefix_sha256": "458e4411b9d67206619c48bac095d9fa673556ef72f85c094a076046f93f8e5e"
+    },
+    "production_candidate": 572,
+    "reference_candidate": 416,
+    "reference_in_production_shortlist": false,
+    "look_history": [
+      {
+        "fantasies": 16384,
+        "completed_block_prefix": 256,
+        "comparisons": {
+          "1024": {
+            "independent_pairs": 8192,
+            "fantasies": 16384,
+            "mean_reference_minus_production": 0.015549798108858846,
+            "standard_error": 0.004476947927080073,
+            "student_t_df": 8191,
+            "student_t_critical": 2.936061108191497,
+            "upper": 0.02869439080095719,
+            "passed": false,
+            "pair_loss_prefix_sha256": "03e36ec992e6c426ee64cf204a804121847d0a5dc9edc130898da919a5c620b5"
+          }
+        }
+      },
+      {
+        "fantasies": 65536,
+        "completed_block_prefix": 1024,
+        "comparisons": {
+          "1024": {
+            "independent_pairs": 32768,
+            "fantasies": 65536,
+            "mean_reference_minus_production": 0.016310603770983173,
+            "standard_error": 0.0021923910370319024,
+            "student_t_df": 32767,
+            "student_t_critical": 2.9354148152211956,
+            "upper": 0.02274618090184478,
+            "passed": false,
+            "pair_loss_prefix_sha256": "41055a7ae2fa2cfb7aa7169d99e9be27b9071eeca3f5b16e7bc0a4d76e703fe2"
+          }
+        }
+      },
+      {
+        "fantasies": 262144,
+        "completed_block_prefix": 4096,
+        "comparisons": {
+          "1024": {
+            "independent_pairs": 131072,
+            "fantasies": 262144,
+            "mean_reference_minus_production": 0.012938085203154738,
+            "standard_error": 0.0010989692975052947,
+            "student_t_df": 131071,
+            "student_t_critical": 2.935253301489325,
+            "upper": 0.01616383846189256,
+            "passed": false,
+            "pair_loss_prefix_sha256": "458e4411b9d67206619c48bac095d9fa673556ef72f85c094a076046f93f8e5e"
+          }
+        }
+      }
+    ],
+    "path": "heldout-EI-composition-12/state_result.json"
+  },
+  "failure_interpretation": "The failed context was heldout EI-history composition at observed count 12 (8 experiments remaining). Production nominated 572 and the independent reference nominated 416. At 262144 validation worlds (131072 independent antithetic pairs), mean reference-minus-production full-horizon utility was 0.01293809, standard error 0.00109897, and the adjusted upper bound 0.01616384, above 0.01. This is failure to certify the tolerance, not a confident finding that the true deficit exceeds it. The reference candidate was absent from the fixed 24-action production shortlist. More fantasies alone cannot make that candidate selectable under the unchanged shortlist. Coverage is implicated, but no best-of-shortlist counterfactual was evaluated, so the failure cannot be attributed solely to coverage or Monte Carlo noise. This composition-only failure does not show that structural information is harmful.",
+  "target_cohort_admission": {
+    "64": {
+      "projected_rehearsal_seconds": 3745.8841550908983,
+      "io_admissible": false,
+      "combined_worst_case_seconds": 6413.076221431439,
+      "exclusion_reason": "prospective_combined_IO_bound",
+      "eligible": false
+    },
+    "32": {
+      "projected_rehearsal_seconds": 1932.9420775454491,
+      "io_admissible": true,
+      "combined_worst_case_seconds": 4600.13414388599,
+      "exclusion_reason": null,
+      "eligible": true
+    }
+  }
+}

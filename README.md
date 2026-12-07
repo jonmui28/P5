@@ -5,7 +5,7 @@ optimization, beyond composition-only models and matched controls.
 
 ## Current status
 
-Experiment64 is validation submitted on Locust job184079.
+Fixed-F1024 did not complete the held-out numerical gates. This is numerical approximation evidence, not a twenty-experiment optimizer result.
 
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
 - [Numbered experiment reports 1–64](experiments/INDEX.md)

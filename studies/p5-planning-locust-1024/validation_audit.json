@@ -1,0 +1,577 @@
+{
+  "schema_version": "p5_planning_locust_1024_validation_audit_v1",
+  "phase": "validation",
+  "status": "not_passed",
+  "audit_integrity_verified": true,
+  "all_independent_checks_pass": false,
+  "all_numerical_checks_pass": false,
+  "all_phase1_checks_pass": false,
+  "chosen_fantasies": 1024,
+  "library_count": 32,
+  "max_science_libraries_by_io": 32,
+  "source_algorithm_hashes": {
+    "generator.py": "bb5bf873169fd5d5992882c7e074ef2cd38f99a01da7af6baa1fdd3d0251bf2e",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "bb20c3e3e6a7b32cc32115c4730b4cc6e733f8b2e0cd2bff8716ebdfc0a67830",
+    "controller.py": "5d5ed100774c24460e0b469db69c8ccab57ba04bebcdda5490d6bca85048eb8f"
+  },
+  "validated_algorithm_sha256": {
+    "generator.py": "bb5bf873169fd5d5992882c7e074ef2cd38f99a01da7af6baa1fdd3d0251bf2e",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "bb20c3e3e6a7b32cc32115c4730b4cc6e733f8b2e0cd2bff8716ebdfc0a67830",
+    "controller.py": "5d5ed100774c24460e0b469db69c8ccab57ba04bebcdda5490d6bca85048eb8f"
+  },
+  "validation_manifest_sha256": "5908650e5c9f6aa527c97e0d3c9010db414e3dd0dceff8980b549e2d191bfb4c",
+  "validation_summary_sha256": "76429d757680aff27d12b1658f8b103f618f45d3f537ffbf2293a4d4826cf460",
+  "validation_config_sha256": "4707ad9f494dca5d2b45c4e4346e307384241553194408ecf9eeb9fe0ed17bad",
+  "cohort_seal_sha256": "34eec5c61fd141bfa4aaf858a9880d0a20e1e9fa9b0135f004a8c8e65277ee5e",
+  "resource_profile_sha256": "82f880f3c90643a4c19973b4782d7b00b5ffeae339e8c7852cc2e4692bd869c1",
+  "full_rehearsal_sha256": null,
+  "full_rehearsal_all_resource_checks_pass": false,
+  "numerical_pass_seal_sha256": null,
+  "development_states_checked": 2,
+  "heldout_states_checked": 3,
+  "heldout_complete": false,
+  "stop_reason": "fixed_F1024_final_numerical_nonpass_no_replacement_or_retuning",
+  "phase1_status": "numerical_nonpass",
+  "state_audits": [
+    {
+      "model": "composition",
+      "observed_count": 6,
+      "library_seed": 902612064000,
+      "development": true,
+      "phases": {
+        "production": {
+          "block_count": 16,
+          "independent_pairs": 512,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 1536,
+              "independent_full_block_RB_decisions": 672,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 1536,
+              "independent_full_block_RB_decisions": 672,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "0c0bac3e6aa998c6cafdcfa73be463e368839dbcffe5875fba1468848703ec2f"
+        },
+        "broad": {
+          "block_count": 8,
+          "independent_pairs": 256,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 44544,
+              "independent_full_block_RB_decisions": 19488,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 44544,
+              "independent_full_block_RB_decisions": 19488,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "93df1ec5a6df8dcbb9be43a487c39c726fa66d41ee7fc38471a1ee701177f3a0"
+        },
+        "fine": {
+          "block_count": 64,
+          "independent_pairs": 2048,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 1088,
+              "independent_full_block_RB_decisions": 476,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 1088,
+              "independent_full_block_RB_decisions": 476,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "16dc9e16fc36f925f0a8ca717d0619512ae3ac827a5edd26fa7d8e1b17d6fc0c"
+        },
+        "validation": {
+          "block_count": 256,
+          "independent_pairs": 8192,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 128,
+              "independent_full_block_RB_decisions": 56,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 128,
+              "independent_full_block_RB_decisions": 56,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "47356ddf0b7d92a4ca73e097310dd7aceb43220599152ffa65b1b05b5d73e263"
+        }
+      },
+      "certification": {
+        "certified_fidelities": [
+          1024
+        ],
+        "actual_fantasies": 16384,
+        "first_certified_pairs": {
+          "1024": 8192
+        },
+        "one_sided_family": 30,
+        "tolerance": 0.01
+      }
+    },
+    {
+      "model": "near",
+      "observed_count": 6,
+      "library_seed": 902612064000,
+      "development": true,
+      "phases": {
+        "production": {
+          "block_count": 16,
+          "independent_pairs": 512,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 1536,
+              "independent_full_block_RB_decisions": 672,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 1536,
+              "independent_full_block_RB_decisions": 672,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "3d759db44e2e9ce5d5e0dc78a194790bde9ea4362bc52c687696a30f27bab8b6"
+        },
+        "broad": {
+          "block_count": 8,
+          "independent_pairs": 256,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 44544,
+              "independent_full_block_RB_decisions": 19488,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 44544,
+              "independent_full_block_RB_decisions": 19488,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "9661626bbf020d54b0a7ac6c1e2b909df720e0971763341b9f0fb2f70067f2b9"
+        },
+        "fine": {
+          "block_count": 64,
+          "independent_pairs": 2048,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 1088,
+              "independent_full_block_RB_decisions": 476,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 1088,
+              "independent_full_block_RB_decisions": 476,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "cfc101a7c2e34fc721be923e155a35993d4b60feb290bbbd79e33e608b7960e2"
+        },
+        "validation": {
+          "block_count": 256,
+          "independent_pairs": 8192,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 128,
+              "independent_full_block_RB_decisions": 56,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 128,
+              "independent_full_block_RB_decisions": 56,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "4d2f0301d596f92901095b29346e8d794c0a48c73dc1715ca94f543805a8cd27"
+        }
+      },
+      "certification": {
+        "certified_fidelities": [
+          1024
+        ],
+        "actual_fantasies": 16384,
+        "first_certified_pairs": {
+          "1024": 8192
+        },
+        "one_sided_family": 30,
+        "tolerance": 0.01
+      }
+    },
+    {
+      "model": "composition",
+      "observed_count": 6,
+      "library_seed": 902612064001,
+      "development": false,
+      "phases": {
+        "production": {
+          "block_count": 16,
+          "independent_pairs": 512,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 1536,
+              "independent_full_block_RB_decisions": 672,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 1536,
+              "independent_full_block_RB_decisions": 672,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "ffdbf4aabbc8fd021c7056e0ddfb0e8e1a5f3269d78fa48914d5047c92ef783d"
+        },
+        "broad": {
+          "block_count": 8,
+          "independent_pairs": 256,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 44544,
+              "independent_full_block_RB_decisions": 19488,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 44544,
+              "independent_full_block_RB_decisions": 19488,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "4e83b961a0b4b928ec8c13a8f8f5c73afc8199e06f0a7f90eb537bb28c34bb3c"
+        },
+        "fine": {
+          "block_count": 64,
+          "independent_pairs": 2048,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 1088,
+              "independent_full_block_RB_decisions": 476,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 1088,
+              "independent_full_block_RB_decisions": 476,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "3ec903fe0b242030bfef85e74df16d1bd2129d78d45d7744c214b701bbffacc1"
+        },
+        "validation": {
+          "block_count": 1024,
+          "independent_pairs": 32768,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 128,
+              "independent_full_block_RB_decisions": 56,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 128,
+              "independent_full_block_RB_decisions": 56,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 128,
+              "independent_full_block_RB_decisions": 56,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "366c1c8296cb88b8e9328d03e1b49b8cf0c7c5217fe5bb5f19519c48761deb35"
+        }
+      },
+      "certification": {
+        "certified_fidelities": [
+          1024
+        ],
+        "actual_fantasies": 65536,
+        "first_certified_pairs": {
+          "1024": 32768
+        },
+        "one_sided_family": 30,
+        "tolerance": 0.01
+      }
+    },
+    {
+      "model": "near",
+      "observed_count": 6,
+      "library_seed": 902612064001,
+      "development": false,
+      "phases": {
+        "production": {
+          "block_count": 16,
+          "independent_pairs": 512,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 1536,
+              "independent_full_block_RB_decisions": 672,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 1536,
+              "independent_full_block_RB_decisions": 672,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "f15b957d2e78d654907c02c712a6c8be8ec0bac0425c01246eb17e4eba72a47d"
+        },
+        "broad": {
+          "block_count": 8,
+          "independent_pairs": 256,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 44544,
+              "independent_full_block_RB_decisions": 19488,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 44544,
+              "independent_full_block_RB_decisions": 19488,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "1264204bc32cd57ee37ce06fd9f716b8feac7fb4e549960963a82e6cf9ee4b21"
+        },
+        "fine": {
+          "block_count": 64,
+          "independent_pairs": 2048,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 1088,
+              "independent_full_block_RB_decisions": 476,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 1088,
+              "independent_full_block_RB_decisions": 476,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "0668a4ed3c6db967d83fd7ab26fd1784478bd5a168bf6b57f1d04d6a22a054ac"
+        },
+        "validation": {
+          "block_count": 256,
+          "independent_pairs": 8192,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 128,
+              "independent_full_block_RB_decisions": 56,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 128,
+              "independent_full_block_RB_decisions": 56,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "12edfac1778bd9176087716bb3f657610e821f085a8111b3a00af88a763291db"
+        }
+      },
+      "certification": {
+        "certified_fidelities": [
+          1024
+        ],
+        "actual_fantasies": 16384,
+        "first_certified_pairs": {
+          "1024": 8192
+        },
+        "one_sided_family": 30,
+        "tolerance": 0.01
+      }
+    },
+    {
+      "model": "composition",
+      "observed_count": 12,
+      "library_seed": 902612064001,
+      "development": false,
+      "phases": {
+        "production": {
+          "block_count": 16,
+          "independent_pairs": 512,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 1536,
+              "independent_full_block_RB_decisions": 384,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 1536,
+              "independent_full_block_RB_decisions": 384,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "610f18ff7b9fb15979f55f353435ac1dca6b1f9532df7dafae461ed66bd8bd5f"
+        },
+        "broad": {
+          "block_count": 8,
+          "independent_pairs": 256,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 44160,
+              "independent_full_block_RB_decisions": 11040,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 44160,
+              "independent_full_block_RB_decisions": 11040,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "79f15c26cba2469c20d6e3279b70806bd7e6b19e2806f86367976cd451de3aab"
+        },
+        "fine": {
+          "block_count": 64,
+          "independent_pairs": 2048,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 1088,
+              "independent_full_block_RB_decisions": 272,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 1088,
+              "independent_full_block_RB_decisions": 272,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "5b662a32585f08c72d1473ea4d50c1aef8237b9c9fa41b6fa07918e166864f24"
+        },
+        "validation": {
+          "block_count": 4096,
+          "independent_pairs": 131072,
+          "retained_block_audits": [
+            {
+              "retained_paths_checked_for_legality": 128,
+              "independent_full_block_RB_decisions": 32,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 128,
+              "independent_full_block_RB_decisions": 32,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 128,
+              "independent_full_block_RB_decisions": 32,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            },
+            {
+              "retained_paths_checked_for_legality": 128,
+              "independent_full_block_RB_decisions": 32,
+              "maximum_EI_gap": 0.0,
+              "full_world_bank_digest_independently_reconstructed": false
+            }
+          ],
+          "candidate_moments_sha256": "b84575a51a26fd22503648f26b381c1a20c47da68f72a56878943ea6cbfb98e5"
+        }
+      },
+      "certification": {
+        "certified_fidelities": [],
+        "actual_fantasies": 262144,
+        "first_certified_pairs": {},
+        "one_sided_family": 30,
+        "tolerance": 0.01
+      }
+    }
+  ],
+  "rollout_history_audits": [],
+  "full_rehearsal_audit": null,
+  "profile_alias_audit": {
+    "alias_count": 158,
+    "physical_files": 52,
+    "logical_files": 210,
+    "completed_timing_episodes": 32,
+    "property_receipts": 640,
+    "scope": "One-hop exact-byte reconstruction of all declared aliases and all eight logical copies per completed arm; receipt/commitment continuity, no redundant full-GP replay of timing copies."
+  },
+  "unrun_contexts": [
+    {
+      "group": "heldout",
+      "model": "near",
+      "count": 12,
+      "rollout_history": false
+    },
+    {
+      "group": "heldout",
+      "model": "composition",
+      "count": 18,
+      "rollout_history": false
+    },
+    {
+      "group": "heldout",
+      "model": "near",
+      "count": 18,
+      "rollout_history": false
+    },
+    {
+      "group": "heldout",
+      "model": "composition",
+      "count": 12,
+      "rollout_history": true
+    },
+    {
+      "group": "heldout",
+      "model": "near",
+      "count": 12,
+      "rollout_history": true
+    }
+  ],
+  "scientific_gp_redraws": 0,
+  "hyperparameter_fits": 0,
+  "scientific_episodes": 0,
+  "algorithmic_fantasy_replay": true,
+  "branch_scope": "Every retained path legality/producing-host digests checked; full-block Gaussian/RB checks for the saved raw antithetic pair per retained block. Unretained branch arithmetic source/hash-bound only.",
+  "reference_scope": "Finite broad/fine nomination, not the true702-action optimum or a uniform future-state error guarantee.",
+  "verifier_sha256": "af95c9f00e024556b9d3482e3c9a7cc5ab321541bdf5866f108d46df0e358cf1"
+}

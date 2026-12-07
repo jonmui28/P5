@@ -100,9 +100,15 @@ def numerical_rows(root, summary):
             looks = state.get("looks", [])
             final = looks[-1].get("comparisons", {}) if looks else {}
             value = first or final.get("1024", final.get(1024))
+            production = read(path.parent / "production.json")
+            nominee = state.get("production_nominees", {}).get("1024")
+            reference = state.get("reference_nominee")
             rows.append({"set": group, "model": state["model"], "observed_count": state["observed_count"],
                          "history": "rollout" if "rollout" in item["path"].lower() else "EI",
                          "certified": first is not None, "certificate_or_final_look": value,
+                         "production_candidate": nominee, "reference_candidate": reference,
+                         "reference_in_production_shortlist": reference in production["candidates"],
+                         "look_history": looks,
                          "path": item["path"]})
     return rows
 
@@ -139,6 +145,27 @@ def literal_history_events(history):
 
 def number(value, digits=6):
     return "not recorded" if value is None else format(float(value), "." + str(digits) + "f")
+
+
+def failed_context_detail(row):
+    value = row["certificate_or_final_look"]
+    text = ("The failed context was {} {}-history {} at observed count {} ({} experiments remaining). "
+            "Production nominated {} and the independent reference nominated {}. At {} validation worlds "
+            "({} independent antithetic pairs), mean reference-minus-production full-horizon utility "
+            "was {:.8f}, standard error {:.8f}, and the adjusted upper bound {:.8f}, above 0.01. "
+            "This is failure to certify the tolerance, not a confident finding that the true deficit "
+            "exceeds it.").format(row["set"], row["history"], row["model"], row["observed_count"],
+                20-row["observed_count"], row["production_candidate"], row["reference_candidate"],
+                value["fantasies"], value["independent_pairs"], value["mean_reference_minus_production"],
+                value["standard_error"], value["upper"])
+    if row["reference_in_production_shortlist"] is False:
+        text += (" The reference candidate was absent from the fixed 24-action production shortlist. "
+                 "More fantasies alone cannot make that candidate selectable under the unchanged "
+                 "shortlist. Coverage is implicated, but no best-of-shortlist counterfactual was "
+                 "evaluated, so the failure cannot be attributed solely to coverage or Monte Carlo noise.")
+    if row["model"] == "composition":
+        text += " This composition-only failure does not show that structural information is harmful."
+    return text
 
 
 def validation_conclusion(outcome, summary):
@@ -295,10 +322,20 @@ def validation_report():
         "validation_summary.json, cohort seal, pair-loss tapes, retained audited fantasy blocks "
         "and any full-rehearsal proof named in that summary.", "",
     ]
+    failures = [row for row in rows if not row["certified"]]
+    if failures:
+        lines += ["Saved failed-context detail", "", failed_context_detail(failures[-1]), ""]
+    figure = plot_validation(rows)
+    if figure:
+        lines += ["![Saved numerical gates and failed-context validation prefixes](" + figure + ")", "",
+                  "This figure displays saved numerical-certification statistics only, not optimization "
+                  "performance curves or a new scientific endpoint.", ""]
     save("VALIDATION_FINDINGS.md", "\n".join(lines))
     public = {
         "experiment_number": 64, "status": outcome, "validation_job_id": final["job_id"],
         "science_job_id": None, "fantasies": 1024, "target_only_resource_eligibility": True,
+        "scientific_jobs_started": 0,
+        "worker_elapsed_seconds": summary.get("elapsed_seconds"),
         "max_science_libraries_by_io": MAX_SCIENCE_LIBRARIES_BY_IO,
         "64_library_exclusion_reason": "prospective_combined_IO_bound_not_runtime_or_accuracy",
         "decision_payload_storage_protocol": "canonical_prequery_jsonl_v1",
@@ -312,6 +349,10 @@ def validation_report():
         "stop_reason": summary.get("stop_reason"), "conclusion": conclusion,
         "independent_validation_outcome": audit["status"], "numerical_contexts": rows,
         "unrecorded_numerical_contexts": unrecorded,
+        "figure": figure,
+        "failed_context": failures[-1] if failures else None,
+        "failure_interpretation": failed_context_detail(failures[-1]) if failures else None,
+        "target_cohort_admission": summary.get("target_cohort_admission", {}),
     }
     return {"summary": summary, "audit": audit, "final": final, "outcome": outcome,
             "conclusion": conclusion, "public": public}
@@ -521,6 +562,59 @@ def science_report(validation):
     save_public(public); return public
 
 
+def plot_validation(rows):
+    """Plot saved certification means/upper bounds; never optimizer trajectories."""
+    visible = [row for row in rows if row.get("certificate_or_final_look")]
+    if not visible:
+        return None
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    fig, axes = plt.subplots(1, 2, figsize=(13.4, 5.4), layout="constrained")
+    labels = []
+    for index, row in enumerate(visible):
+        value = row["certificate_or_final_look"]
+        color = "#26735e" if row["certified"] else "#b16a26"
+        axes[0].hlines(index, value["mean_reference_minus_production"], value["upper"], color=color, lw=2)
+        axes[0].plot(value["mean_reference_minus_production"], index, "o", color=color)
+        axes[0].plot(value["upper"], index, "|", color=color, ms=12, mew=2)
+        labels.append("{} {} / {} / count {}".format(
+            "DEV" if row["set"] == "development" else "Held out", row["history"],
+            "Comp" if row["model"] == "composition" else "Near", row["observed_count"]))
+    axes[0].axvline(.01, color="#b33d3d", ls="--", label="Pass requires upper <=0.01")
+    axes[0].axvline(0, color="#888888", lw=.7)
+    axes[0].set(yticks=range(len(labels)), yticklabels=labels,
+                xlabel="Reference - production expected terminal utility",
+                title="Recorded gates: {}/10\nDot: mean; cap: adjusted upper bound".format(len(visible)))
+    axes[0].invert_yaxis(); axes[0].legend(fontsize=8); axes[0].grid(alpha=.2)
+    failures = [row for row in visible if not row["certified"]]
+    if failures:
+        failed = failures[-1]
+        values = [look["comparisons"].get("1024", look["comparisons"].get(1024))
+                  for look in failed["look_history"]]
+        worlds = [value["fantasies"] for value in values]
+        axes[1].plot(worlds, [value["mean_reference_minus_production"] for value in values],
+                     "o-", color="#b16a26", label="Saved mean loss")
+        axes[1].plot(worlds, [value["upper"] for value in values], "s-", color="#6b568c",
+                     label="Saved adjusted upper")
+        axes[1].axhline(.01, color="#b33d3d", ls="--", label="0.01 numerical tolerance")
+        axes[1].set_xscale("log", base=2)
+        axes[1].set_xticks(worlds, [format(value, ",") for value in worlds])
+        axes[1].set(xlabel="Validation worlds (independent pairs = worlds/2)",
+                    ylabel="Reference - production expected terminal utility",
+                    title="Held-out {} at count {}\nRegistered validation prefixes".format(
+                        failed["model"], failed["observed_count"]))
+        axes[1].legend(fontsize=8); axes[1].grid(alpha=.2)
+    else:
+        axes[1].axis("off")
+        axes[1].text(.05, .5, "No failed recorded numerical context.\nThese are certification checks, not BO results.",
+                     transform=axes[1].transAxes)
+    fig.suptitle("Experiment 64: saved numerical fidelity only - no optimization-performance result", fontsize=11)
+    name = "validation_results.png"
+    fig.savefig(HERE / name, dpi=170); plt.close(fig)
+    return name
+
+
 def plot_results(curves, primary):
     import matplotlib
     matplotlib.use("Agg")
@@ -551,10 +645,29 @@ def interim_report(validation):
              if validation["outcome"] == "validation_pass_science_pending"
              else "Experiment 64: stopped before scientific comparison")
     text = "# " + title + "\n\n" + validation["conclusion"] + "\n\n"
+    text += "Locust validation job {} has a completed integrity audit and independently verified numerical outcome.\n\n".format(
+        validation["final"]["job_id"])
     text += ("See VALIDATION_FINDINGS.md for audited gate outcomes, recorded and unrun contexts, "
-             "target-only admission and any same-job full fake proof. There are zero completed "
-             "scientific comparison episodes in this interim report. No efficacy conclusion, "
-             "automatic retry or follow-on experiment follows.\n")
+             "target-only admission and any same-job full fake proof. ")
+    text += ("The scientific comparison is pending, with zero completed scientific episodes. "
+             if validation["outcome"] == "validation_pass_science_pending" else
+             "The bounded workflow ended before the scientific comparison. ")
+    text += "No efficacy conclusion, automatic retry or follow-on experiment follows.\n"
+    summary = validation["summary"]
+    if validation["public"].get("failure_interpretation"):
+        text += "\n" + validation["public"]["failure_interpretation"] + "\n"
+    text += "\nRecorded checks: DEV {}/2 and held out {}/8; {} later contexts are unrecorded.\n".format(
+        len(summary.get("development", [])), len(summary.get("heldout", [])),
+        len(validation["public"]["unrecorded_numerical_contexts"]))
+    admission = summary.get("target_cohort_admission", {}).get("32", {})
+    if admission:
+        text += ("\nThe selected 32-library target projection was {:.2f} seconds and the combined-job "
+                 "estimate {:.2f} seconds; its resource admission passed. The separate 64-library "
+                 "candidate remained prospectively I/O-excluded, not rejected by this numerical result.\n").format(
+                     admission["projected_rehearsal_seconds"], admission["combined_worst_case_seconds"])
+    if validation["public"].get("figure"):
+        text += "\n![Saved numerical certification checks](" + validation["public"]["figure"] + ")\n\n"
+        text += "This is a saved numerical-gate figure, not policy-performance curves.\n"
     save("FINDINGS.md", text); save_public(validation["public"]); return validation["public"]
 
 

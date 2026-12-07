@@ -2,14 +2,14 @@
 
 - Experiment number: **66**
 - Experiment key: `study:p5-shared-pattern-learning`
-- Status: `preflight_prepared`
+- Status: `preflight_submitted`
 - [Original report](../studies/p5-shared-pattern-learning/STATUS.md)
-- Original report SHA-256: `a0b6b96508aac7a3209653ae4cd1b5f49812ffe6f7b2c64a40a6175b2a70d90b`
+- Original report SHA-256: `a71ebd0ee997e8985cb1124c683ac53063296b35f655a7ad224106cea061f219`
 
 
 - Experiment number: **66**
-- Status: `preflight_prepared`
-- Latest Locust job: `None`
+- Status: `preflight_submitted`
+- Latest Locust job: `184776`
 
 This study tests whether post-selection structure helps fixed-EI optimization by learning a shared unknown covariance regime. The prior-only identifiability prerequisite, development-only variance sizing and full maximum-cohort resource rehearsal precede conditional fresh full20 science. At most one preflight allocation and one conditional scientific allocation are authorized; failed gates have no automatic replacement.
 

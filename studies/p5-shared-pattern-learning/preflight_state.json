@@ -1,8 +1,8 @@
 {
   "phase": "preflight",
-  "status": "prepared",
-  "submitted_jobs": 0,
-  "job_id": null,
+  "status": "submitted",
+  "submitted_jobs": 1,
+  "job_id": "184776",
   "prepared_at_utc": "2026-12-07T18:55:43.945034+00:00",
   "freeze_sha256": "6834368ef3d91e5925f39e0ec3d4715e2599377172091e6f402a9509e1b080d2",
   "input_zip_sha256": "7ee410a3ca051e6a16ceeadfc6ad5c2ab2bb985159e274e6940f4b6d7fd0a3e7",
@@ -12,5 +12,6 @@
     "slurm_minutes": 90,
     "worker_seconds": 4800
   },
-  "remote_directory": "research-factory-workers/studies/p5-preflight-e66-6834368ef3d91e59"
+  "remote_directory": "research-factory-workers/studies/p5-preflight-e66-6834368ef3d91e59",
+  "submission_attempt_at_utc": "2026-12-07T18:56:29.939405+00:00"
 }

@@ -1,8 +1,8 @@
 {
   "verified": true,
   "repository": "https://github.com/jonmui28/P5",
-  "verified_commit": "031323653702d7376f59557bb6479ae819fcd69c",
-  "remote_tree_sha": "031323653702d7376f59557bb6479ae819fcd69c",
+  "verified_commit": "8d3fb85bc629cb162ece14f810261cc50309458f",
+  "remote_tree_sha": "cf05710021d6e88e7696041f0e04713fe62c07c9",
   "archives": [
     {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
@@ -30,6 +30,34 @@
       "git_blob_sha": "5ae6f09e9a1904e47cf34e01aa97a3cd7a8e8080",
       "bytes": 37966918,
       "sha256": "2f7b5b4e3aa78d2cee47f1b455b81570ac18aa93016463b1f0218d7c767f0f0c",
+      "verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0065-candidate-selection-repair-part-01.zip",
+      "git_blob_sha": "f446718023bef275152a32fd24ffbb9086280842",
+      "bytes": 63683802,
+      "sha256": "5b038648628c0f5e1b902f1aa43ecfe57af0697cd85901871a3582df332e3c96",
+      "verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0065-candidate-selection-repair-part-02.zip",
+      "git_blob_sha": "4e2492e2698b668adba7e0e2c4f5d45d0fa20aaf",
+      "bytes": 65973869,
+      "sha256": "001cdf0087ced6f1d1369090946a2334888685f8d068f676bcb9c4edc8d445e1",
+      "verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0065-candidate-selection-repair-part-03.zip",
+      "git_blob_sha": "354a8c8b10dd2596d8c3378e229f094289d003ca",
+      "bytes": 68704260,
+      "sha256": "9ee397d958437e6bb42d308162ed1ee750346b6be7027bb6604fba0c5c388d9d",
+      "verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0065-candidate-selection-repair-part-04.zip",
+      "git_blob_sha": "b3222a535721e4daa639972eb3587b8a70391683",
+      "bytes": 9522346,
+      "sha256": "5d9bee26a557bab22d211610a728b6cecff0e707d1b5b46a7be83019edbe5a30",
       "verified": true
     },
     {
@@ -89,7 +117,7 @@
       "verified": true
     }
   ],
-  "archive_count": 12,
-  "total_archive_bytes": 326231033,
+  "archive_count": 16,
+  "total_archive_bytes": 534115310,
   "verification_method": "GitHub REST tree blob SHA/size equals streamed local Git blob hash and SHA256 manifest for every archive."
 }

@@ -1,0 +1,102 @@
+{
+  "schema_version": "p5_candidate_selection_repair_v1",
+  "phase": "diagnostic",
+  "inputs_sha256": {
+    "data/E64_artifact_manifest.json": "5908650e5c9f6aa527c97e0d3c9010db414e3dd0dceff8980b549e2d191bfb4c",
+    "data/E64_comp12_production.json": "fd8bf6f20fc0230417ff6d97bf0adf54a719f11e6061c71e0c486447fecc6481",
+    "data/E64_comp12_state.json": "564745b185db8cfffbffda1fee5e776d7c369ea0275216ac4cfbe57c11216193",
+    "data/E64_known_priors.npz": "b6ba73eadb000225a31b374901a8efdecb089f09e364826a7610cf47e71add0a",
+    "data/E64_near6_state.json": "934dd89a1fb58d4d5884ebe497097beee6ffae1af81f4e65e62b5fcc3e56cba2",
+    "data/E64_validation_audit.json": "8141eaa812706894d1f58d60ed6ac424605d0d42cb9b9e56b71e9475cc4eee5c",
+    "data/saved_input_provenance.json": "c98503134fee61b399cc2b915aedb8c9c94e3908a2cb50dde1e9fdbd7f7f9ac5"
+  },
+  "implementation_sha256": {
+    "generator.py": "bdc177dfbc4c440ddab6c675fec6845183e03ad8bdb4a091f5f74ecdeff9a91b",
+    "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+    "rollout.py": "4c08c4b1b681ad57b1921377038ce564ce010f4f01e6fddc2ab0a62fbd8471f6",
+    "controller.py": "b2badebfe6affcbe11b2f990de4e81215c59b418d8c34bfc6eb2d6605902d6c8",
+    "worker.py": "badd058c89e523f93ee28da6a7c5fcd5ee0b90793063c2b6bb303d97409fa5bd",
+    "validation_worker.py": "7fd84ea224d74bc0ba7bcef2e8dc8c45385210a2802ac18c21c227bd7107af68",
+    "resource_fixture.py": "ef51a60dfbd27edeb56683b66b96c7db4a7a6897b5093d24184123b01b9c9ddc",
+    "diagnostic_worker.py": "e425d11614b727c747581b18d8d0896955a24b9ae5f04e40da83d1f015a25f8b"
+  },
+  "pool_size": 702,
+  "starts": 1,
+  "library_count": 0,
+  "expected_episodes": 0,
+  "settings": {
+    "pool_size": 702,
+    "initial_experiments": 6,
+    "experiment_budget": 20,
+    "arms": [
+      "composition_ei",
+      "joint_near_ei",
+      "composition_rollout",
+      "joint_near_rollout"
+    ],
+    "kernel": {
+      "kernel": "matern52",
+      "z_length": 0.12,
+      "u_length": 0.45,
+      "component_variance": 1.0,
+      "latent_diagonal_residual": 1e-10,
+      "observation_noise_variance": 0.0
+    },
+    "mean_A": 1.0,
+    "mean_B": 0.0,
+    "start_seed": 2026120509,
+    "planner_seed": 2026120702,
+    "bootstrap_seed": 2026120703,
+    "science_master_seed": 2026120701,
+    "science_library_base": 202612075000,
+    "fixture_master_seed": 9026120701,
+    "fixture_library_base": 902612075000,
+    "fixed_production_fantasies": 2048,
+    "production_policy": {
+      "id": "allpool64-k16-fine2048",
+      "coarse_fantasies": 64,
+      "refinement_candidates": 16,
+      "fine_fantasies": 2048,
+      "mean_slots": 8,
+      "optimistic_slots": 6,
+      "paired_SE_multiplier": 2.0,
+      "SE_reference": "coarse_mean_leader",
+      "anchors": [
+        "current_EI_max",
+        "global_legitimate_receipt_IVR_max"
+      ],
+      "tie_policy": "lowest_global_ID",
+      "fill": "coarse_mean_order",
+      "terminal_boundary": "exact_all_eligible_EI",
+      "tail": "all_eligible_full_remaining_to20",
+      "return_semantics": "RB_final_expected_confirmed_best"
+    },
+    "resource_admission_mode": "target_only_all_pool_coarse_refine",
+    "numerical_validation_family_size": 10,
+    "shortlist": 16,
+    "pairs_per_block": 32,
+    "fantasy_terminal_estimator": "RB_final_expected_confirmed_best",
+    "workers": 8,
+    "BLAS_threads": 1,
+    "maximum_computational_blocks_per_bundle": 4,
+    "actual_final_experiment": "analytic_EI_then_observe",
+    "json_output_encoding": "compact_utf8_lossless_float64",
+    "decision_payload_storage": "canonical_prequery_jsonl_with_lossless_history_references",
+    "max_science_libraries_by_io": 32,
+    "primary_contrasts": [
+      "joint_near_rollout-minus-composition_rollout",
+      "joint_near_rollout-minus-joint_near_ei",
+      "policy_information_interaction"
+    ],
+    "practical_delta": 0.05,
+    "bootstrap_replicates": 20000,
+    "bootstrap_quantiles": [
+      0.008333333333333333,
+      0.9916666666666667
+    ]
+  },
+  "stage_binding": {
+    "resource_profile_path": "diagnostic_resource_profile.json",
+    "resource_profile_sha256": "b40baa19e033b656cdf6eb1012b3e8e23720fa1cc7965cc15c418131dd1771f1"
+  }
+}

@@ -2,13 +2,13 @@
 
 - Experiment number: **65**
 - Experiment key: `study:p5-candidate-selection-repair`
-- Status: `preparing`
+- Status: `diagnostic_prepared`
 - [Original report](../studies/p5-candidate-selection-repair/STATUS.md)
-- Original report SHA-256: `6ad199c5607d178da9342c6826d5c175ad2eb36614ffbdbe5fc9cd68b6837689`
+- Original report SHA-256: `e52ad17a8ddbe44a846d0bd76b05a8ff25901df2b51dd444908b4721031e55a5`
 
 
 - Experiment number: **65**
-- Status: `preparing`
+- Status: `diagnostic_prepared`
 - Latest Locust job: `None`
 
 The bounded study diagnoses the saved Experiment64 failure, screens all eligible candidates at64 worlds and refines16 at2048 worlds, then uses fresh numerical validation and full target rehearsal before conditional science. One diagnostic, one combined validation/rehearsal and one conditional scientific job are authorized. Experiment64 remains an audited numerical nonpass.

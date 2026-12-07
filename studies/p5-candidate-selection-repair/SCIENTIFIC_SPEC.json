@@ -1,7 +1,7 @@
 {
   "schema_version": "p5_candidate_selection_repair_scientific_spec_v1",
   "experiment_number": 65,
-  "status": "prospective_protocol_not_execution_approved",
+  "status": "diagnostic_metadata_bound_awaiting_independent_stage_approval",
   "authority": "AUTHORIZATION.md: one diagnostic, one conditional combined freshvalidation/rehearsal, one conditional scientific job",
   "maximum_jobs": {
     "diagnostic": 1,
@@ -142,7 +142,25 @@
     "diagnostic_validation_master": 2026120705,
     "diagnostic_streams_keyed_to": "exact saved-state hash",
     "field_rng": "first8 SHA256 UTF8(location|master|library|region/component),littleendianuint64,PCG64",
-    "exact_planner_diagnostic_phase_block_strings": "pending source agreement BEFOREexecution",
+    "exact_planner_diagnostic_phase_block_strings": {
+      "planner_phase": "planning-v2|2026120702|library|model|observed_count|phase",
+      "planner_phases": [
+        "production_coarse",
+        "production_fine",
+        "broad",
+        "fine",
+        "validation"
+      ],
+      "models": [
+        "composition",
+        "near"
+      ],
+      "block": "planning-v2-block|phaseSeed|block_id",
+      "diagnostic": "E65-diagnostic|master|saved_state_sha256|phase",
+      "diagnostic_nomination_phase": "refine_all_saved24",
+      "diagnostic_validation_phase": "validate_fixed_three",
+      "hash": "first8SHA256UTF8bytes littleendianuint64,PCG64"
+    },
     "production_coarse_fine_reference_broad_fine_validation_phases_independent": true,
     "block": "32 independentnormalvectors thennegatives, pairjwithj+32, orderedmerge",
     "whole262144_world_bank": false
@@ -312,7 +330,15 @@
     "historical_unique_evidence_deletion_or_environment_installation": false
   },
   "evidence": {
-    "lossless_fullcoarse_and_blockstats_float64_NPZ_commitment_refs": true,
+    "all_E65_audit_phases_rawpair_path_retention_only": true,
+    "scope_includes_diagnostic_and_reference_blocks": true,
+    "all64_paths_retained_or_exhaustively_replayed_claim": false,
+    "all_aggregate_block_moments_and_producing_fullblock_hashes_retained": true,
+    "all_pair_loss_tapes_retained": true,
+    "independent_branch_arithmetic_coverage": "retained rawantitheticpair paths only; otherbranch arithmetic source/hashbound",
+    "lossless_encoding_scope": "declared stored evidence, not every transient branch",
+    "old_E64_path_evidence_untouched": true,
+    "lossless_fullcoarse_and_blockstats_float64_NPZ_commitment_refs": "production tables",
     "all_declared_aggregates_seed_branchhashes_and_fixedrawworldpairpath_witnesses_retained": true,
     "unretainedbranch_arithmetic": "source/digestbound, not exhaustiveindependent replay",
     "canonical_prequeryJSONL_historyrefs_literalreceipts_preserved": true,
@@ -331,7 +357,8 @@
       18
     ],
     "all_decision_aggregate_score_tables_retained": true,
-    "fresh_numerical_context_coarse_pair_mean_matrices_retained": true
+    "fresh_numerical_context_coarse_pair_mean_matrices_retained": true,
+    "reference_diagnostic_fullblock_moments_lossless_JSON_permitted_literal_IO_counted": true
   },
   "terminal_statuses": [
     "repair_resource_stop",
@@ -356,7 +383,43 @@
     "created_only_after_actual_rejection": true,
     "inferred_from_missing_files_or_unfavorable_diagnostic": false
   },
-  "exact_saved_input_and_source_config_resource_pins": null,
+  "exact_saved_input_and_source_config_resource_pins": {
+    "scope": "diagnostic_only; future validation/science resource admission and approval pending",
+    "diagnostic_config": {
+      "path": "diagnostic_config.json",
+      "sha256": "858f44e831562f2d1328907de64c2817aeccb367d5ec3ad92b12640881d48715"
+    },
+    "diagnostic_resource_profile": {
+      "path": "diagnostic_resource_profile.json",
+      "sha256": "b40baa19e033b656cdf6eb1012b3e8e23720fa1cc7965cc15c418131dd1771f1"
+    },
+    "storage_profile": {
+      "path": "STORAGE_PROFILE.json",
+      "sha256": "dcf73e5183967d24d15a2a7992cde1b19420a590f48b816fdcfca41d48490f86"
+    },
+    "implementation_sha256": {
+      "generator.py": "bdc177dfbc4c440ddab6c675fec6845183e03ad8bdb4a091f5f74ecdeff9a91b",
+      "joint_gp.py": "51b58ed6964e1744012d7774b57ab5674b22cec2458d4d3c2eae4599fa8f4c55",
+      "rollout.py": "4c08c4b1b681ad57b1921377038ce564ce010f4f01e6fddc2ab0a62fbd8471f6",
+      "controller.py": "b2badebfe6affcbe11b2f990de4e81215c59b418d8c34bfc6eb2d6605902d6c8",
+      "worker.py": "badd058c89e523f93ee28da6a7c5fcd5ee0b90793063c2b6bb303d97409fa5bd",
+      "validation_worker.py": "7fd84ea224d74bc0ba7bcef2e8dc8c45385210a2802ac18c21c227bd7107af68",
+      "resource_fixture.py": "ef51a60dfbd27edeb56683b66b96c7db4a7a6897b5093d24184123b01b9c9ddc",
+      "diagnostic_worker.py": "e425d11614b727c747581b18d8d0896955a24b9ae5f04e40da83d1f015a25f8b"
+    },
+    "saved_inputs_sha256": {
+      "data/E64_artifact_manifest.json": "5908650e5c9f6aa527c97e0d3c9010db414e3dd0dceff8980b549e2d191bfb4c",
+      "data/E64_comp12_production.json": "fd8bf6f20fc0230417ff6d97bf0adf54a719f11e6061c71e0c486447fecc6481",
+      "data/E64_comp12_state.json": "564745b185db8cfffbffda1fee5e776d7c369ea0275216ac4cfbe57c11216193",
+      "data/E64_known_priors.npz": "b6ba73eadb000225a31b374901a8efdecb089f09e364826a7610cf47e71add0a",
+      "data/E64_near6_state.json": "934dd89a1fb58d4d5884ebe497097beee6ffae1af81f4e65e62b5fcc3e56cba2",
+      "data/E64_validation_audit.json": "8141eaa812706894d1f58d60ed6ac424605d0d42cb9b9e56b71e9475cc4eee5c",
+      "data/saved_input_provenance.json": "c98503134fee61b399cc2b915aedb8c9c94e3908a2cb50dde1e9fdbd7f7f9ac5"
+    },
+    "future_validation_config_resource_proof_and_admission": null,
+    "conditional_science_config_and_approval": null,
+    "self_file_hashes_excluded_to_avoid_circularity": true
+  },
   "formal_approvals": null,
   "fresh_validation_or_scientific_effects_used_for_these_rules": false,
   "prospective_budget_clarification": {
@@ -367,5 +430,26 @@
     "final_preDEV_admission_seconds": 12000,
     "reason": "profile plus stronger numerical reference plus fullfake proxy already exceeded previous gate; resource arithmetic only",
     "extra_jobs_or_policy_change": false
+  },
+  "prospective_H14_and_postdiagnostic_IO_contract": {
+    "episode_architecture": "8 outer episode processes, each planner workers1; otherwise explicitly conservative CPU-normalization",
+    "H14_internally8parallel_service_used_as_single_episode_time": false,
+    "postdiagnostic_source_identical_H14_GPcoupled_NPZ_sizes_counts_padding_may_inform_IO_admission_before_freshDEV": true,
+    "source8_encoding_fixed_before_diagnostic": true,
+    "postdiagnostic_source_encoding_change_evidence_pruning_or_cap_relaxation": false,
+    "empirical_ZIP_estimate_not_actual_hardcap_proof": true,
+    "resource_admission_uses_utility_signs": false
+  },
+  "resolved_diagnostic_resource_evidence": {
+    "conservative_seconds": 2034.5641307085752,
+    "maximum_seconds": 2100,
+    "worker_hardcap_seconds": 2400,
+    "RSS_upper_bytes": 8589934592,
+    "raw_upper_bytes": 16747808,
+    "ZIP_upper_bytes": 17796384,
+    "future_L32_raw_literal_bytes": 266105374,
+    "future_ZIP_admission": "PENDING actual source-identical diagnostic H14 coupled evidence plus prospective padding; not granted by diagnostic proof",
+    "future_validation_or_science_authorized_by_diagnostic_proof": false,
+    "no_new_scientific_fields_or_favorable_diagnostic_gate": true
   }
 }

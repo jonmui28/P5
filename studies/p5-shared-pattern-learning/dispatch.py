@@ -9,7 +9,9 @@ from zipfile import ZipFile,ZIP_DEFLATED
 
 HERE=Path(__file__).resolve().parent
 PROFILE=Path('C:/Users/jonmu/Documents/Agentic-Research-Workspace/P5/programs/locust-worker.json')
-LIMITS={p:{'cpus':8,'memory_mib':16384,'slurm_minutes':90,'worker_seconds':4800} for p in ('preflight','science')}
+LIMITS={'preflight':{'cpus':8,'memory_mib':16384,'slurm_minutes':90,'worker_seconds':4800},
+        'development':{'cpus':8,'memory_mib':16384,'slurm_minutes':45,'worker_seconds':2400},
+        'science':{'cpus':8,'memory_mib':16384,'slurm_minutes':45,'worker_seconds':2400}}
 RUNTIME=('generator.py','joint_gp.py','controller.py','worker.py','preflight_worker.py','resource_fixture.py')
 
 def digest(path):return sha256(Path(path).read_bytes()).hexdigest()
@@ -61,7 +63,8 @@ def prepare(phase):
     required=set(RUNTIME)|{'AUTHORIZATION.md','DESIGN.md','SCIENTIFIC_SPEC.json','STORAGE_PROFILE.json',
         'dispatch.py','remote_entry.py','result_transport.py','trajectory_verifier.py',phase+'_config.json',
         'test_dispatch.py','test_remote_entry.py','test_result_transport.py'}
-    if phase=='science':required.update({'preflight_audit.json','preflight_summary.json'})
+    if phase!='preflight':required.update({'continuation_driver.py','OPERATIONAL_AMENDMENT.md','CONTINUATION_SPEC.json',
+        'CONTINUATION_STORAGE_PROFILE.json','continuation_admission.json'})
     config=read(HERE/(phase+'_config.json'))
     required.update(config['inputs_sha256'])
     if not required<=set(review['sha256']):raise ValueError('Review omits required plan/source/config/guards.')
@@ -72,7 +75,9 @@ def prepare(phase):
         if path.suffix.lower() in {'.npz','.npy','.mat','.zip'}:raise ValueError('Only code/configuration may be uploaded.')
     if config['phase']!=phase or config['implementation_sha256']!={n:digest(HERE/n) for n in RUNTIME}:
         raise ValueError('Wrong phase/runtime source map.')
-    if phase=='science':scientific_gate(config)
+    if phase!='preflight':
+        from continuation_driver import validate_config,require_prerequisites
+        validate_config(config);require_prerequisites(config)
     names=sorted(set(review['sha256'])|{phase+'_review_approval.json','REVIEW.md'})
     if any(not (HERE/n).is_file() for n in names):raise ValueError('Complete reviewed packet required before freezing.')
     if sum((HERE/n).stat().st_size for n in names)>8*1024**2:raise ValueError('Code-only bundle exceeds8MiB.')
@@ -100,13 +105,14 @@ def submit(phase):
         raise ValueError('Frozen payload changed.')
     sys.path.insert(0,str(HERE.parent/'p5-spectral-replication'))
     from quota_preflight import read_quota
-    ssh,target=network();quota=read_quota(target,minimum_free_mib=384,allow_small_archive=True)
+    floor=384 if phase=='preflight' else 512
+    ssh,target=network();quota=read_quota(target,minimum_free_mib=floor,allow_small_archive=True)
     write(HERE/(phase+'_quota_preflight.json'),quota)
-    if not quota['headroom_passes']:raise ValueError('Locust HOME384MiB floor not met; no start consumed.')
+    if not quota['headroom_passes']:raise ValueError(f'Locust HOME{floor}MiB floor not met; no start consumed.')
     remote=shlex.quote(state['remote_directory']);python='"$HOME"/'+target['python'];limits=LIMITS[phase]
-    job=f'umask 077; {python} -m zipfile -e input.zip stage && cd stage && OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 {python} remote_entry.py'
+    job=f'umask 077; {python} -m zipfile -e input.zip stage && cd stage && PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 {python} remote_entry.py'
     args=['sbatch','--parsable',f"--account={target['account']}",f"--partition={target['partition']}",f"--qos={target['qos']}",
-        '--time=90','--nodes=1','--ntasks=1','--cpus-per-task=8','--mem=16384M','--no-requeue',
+        f"--time={limits['slurm_minutes']}",'--nodes=1','--ntasks=1','--cpus-per-task=8','--mem=16384M','--no-requeue',
         f'--job-name=p5-e66-{phase}','--output=slurm.log','--wrap',job]
     command=(f'umask 077; mkdir -p {remote} && cd {remote} || exit 1; '
         'if test -s job-id; then cat job-id; exit; fi; '
@@ -138,7 +144,8 @@ def collect(phase):
     ssh,target=network();remote=shlex.quote(state['remote_directory']);raw=ssh(target,f'cd {remote} && cat result_parts.json')
     if len(raw)>4*1024**2:raise ValueError('Descriptor exceeds4MiB.')
     descriptor=strict_loads(raw);binding={'phase':phase,'slurm_job_id':state['job_id'],'freeze_sha256':state['freeze_sha256']}
-    validate_descriptor(descriptor,binding);parts=HERE/(phase+'_result_parts');parts.mkdir(exist_ok=True)
+    layout=read(HERE/('frozen_'+phase)/'freeze.json')['archive_layout'];dl={k:v for k,v in layout.items() if k!='format'}
+    validate_descriptor(descriptor,binding,dl);parts=HERE/(phase+'_result_parts');parts.mkdir(exist_ok=True)
     dp=parts/'result_parts.json'
     if dp.exists() and dp.read_bytes()!=raw:raise ValueError('Changed cached descriptor.')
     if not dp.exists():dp.write_bytes(raw)
@@ -151,7 +158,7 @@ def collect(phase):
         while temp.exists():i+=1;temp=path.with_suffix('.zip.attempt'+str(i)+'.partial')
         download_part(target,f'cd {remote} && cat '+shlex.quote(row['name']),temp,row['bytes'],row['sha256']);temp.rename(path)
     staging=Path(tempfile.mkdtemp(prefix=phase+'_collection_',dir=HERE))/'result'
-    inventory=extract(descriptor,parts,staging,binding);envelope=read(staging/'remote_result.json')
+    inventory=extract(descriptor,parts,staging,binding,dl);envelope=read(staging/'remote_result.json')
     expected=envelope['files_sha256']
     if (any(envelope[k]!=v for k,v in binding.items()) or envelope['status'] not in {'complete','failed','timeout'}
             or (envelope['status']=='complete' and envelope['returncode']!=0)
@@ -175,11 +182,13 @@ def finalize(phase):
         'implementation_bound':manifest['implementation_sha256']==config['implementation_sha256'],
         'input_pins_bound':manifest['input_sha256']==config['inputs_sha256'],
         'no_physical_measurements':manifest['new_physical_measurements']==0,
-        'worker_within_limit':0<=envelope['elapsed_seconds']<=4810,
+        'worker_within_limit':0<=envelope['elapsed_seconds']<=state['limits']['worker_seconds']+10,
         'whole_group_stopped':envelope['whole_process_group_stopped'],
         'aggregate_memory_below12GiB':0<envelope['peak_process_group_rss_bytes']<=12*1024**3,
         'actual_descendant_timeout_test':read(result/'process_group_guard.json')['passed'] is True}
-    if phase=='science':checks['full_expected_episodes']=manifest['completed_episodes']==config['expected_episodes']
+    if phase!='preflight':
+        checks['full_expected_episodes']=manifest['completed_episodes']==config['expected_episodes']
+        checks['operational_source_bound']=manifest['operational_sha256']==config['operational_sha256']
     else:
         summary=read(root/'preflight_summary.json')
         checks['completed_preflight_scope']=(summary['completed'] is True and summary['scientific_fields_generated']==0
@@ -191,14 +200,15 @@ def finalize(phase):
     checks['exact_output_inventory']={p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file()}==set(manifest['artifacts'])|{'artifact_manifest.json','execution_environment.json'}
     checks['structural_checks_pass']=read(root/'diagnostics.json')['all_structural_checks_pass'] is True
     parts=HERE/(phase+'_result_parts');descriptor=read(parts/'result_parts.json')
-    validate_descriptor(descriptor,{'phase':phase,'slurm_job_id':state['job_id'],'freeze_sha256':state['freeze_sha256']})
+    layout=read(frozen/'freeze.json')['archive_layout'];dl={k:v for k,v in layout.items() if k!='format'}
+    validate_descriptor(descriptor,{'phase':phase,'slurm_job_id':state['job_id'],'freeze_sha256':state['freeze_sha256']},dl)
     checks['delivery_descriptor_unchanged']=digest(parts/'result_parts.json')==state['result_delivery_manifest_sha256']
     checks['exact_part_inventory']={p.name for p in parts.glob('*.zip')}=={r['name'] for r in descriptor['parts']}
     checks['physical_parts_unchanged']=descriptor['parts']==state['result_parts'] and all(
         (parts/r['name']).stat().st_size==r['bytes'] and digest(parts/r['name'])==r['sha256'] for r in descriptor['parts'])
     ssh,target=network();accounting=ssh(target,'sacct -X -n -P -j '+shlex.quote(state['job_id'])+' -o JobID,State,ExitCode,ElapsedRaw,ReqMem,AllocCPUS,TimelimitRaw').decode()
     rows=[line.split('|') for line in accounting.splitlines() if line.split('|')[0]==state['job_id']]
-    checks['terminal_scheduler_receipt']=len(rows)==1 and rows[0][1:3]==['COMPLETED','0:0'] and int(rows[0][3])<=5400 and rows[0][4] in {'16384M','16G'} and rows[0][5:7]==['8','90']
+    checks['terminal_scheduler_receipt']=len(rows)==1 and rows[0][1:3]==['COMPLETED','0:0'] and int(rows[0][3])<=state['limits']['slurm_minutes']*60 and rows[0][4] in {'16384M','16G'} and rows[0][5:7]==['8',str(state['limits']['slurm_minutes'])]
     checks['no_active_stage_job']=state['job_id'] not in ssh(target,'squeue -h -u '+shlex.quote(target['user'])+' -o %i').decode().split()
     audit={'phase':phase,'job_id':state['job_id'],'checked_at_utc':utc(),'checks':checks,'all_checks_pass':all(checks.values()),
         'slurm_accounting':accounting,'freeze_sha256':state['freeze_sha256'],
@@ -210,5 +220,5 @@ def finalize(phase):
 
 if __name__=='__main__':
     commands={'prepare':prepare,'submit':submit,'poll':poll,'collect':collect,'finalize':finalize}
-    if len(sys.argv)!=3 or sys.argv[1] not in commands or sys.argv[2] not in LIMITS:raise SystemExit('dispatch.py prepare|submit|poll|collect|finalize preflight|science')
+    if len(sys.argv)!=3 or sys.argv[1] not in commands or sys.argv[2] not in LIMITS:raise SystemExit('dispatch.py prepare|submit|poll|collect|finalize preflight|development|science')
     commands[sys.argv[1]](sys.argv[2])

@@ -109,16 +109,18 @@ def private_stage(source,context,scratch_parent=Path('/scratch')):
 
 def execute(source,context):
     work,freeze=private_stage(source,context)
-    if (freeze.get('experiment_number')!=66 or freeze.get('phase') not in {'preflight','science'}
-            or freeze['limits']!={'cpus':8,'memory_mib':16384,'slurm_minutes':90,'worker_seconds':4800}):
+    phase=freeze.get('phase')
+    expected={'cpus':8,'memory_mib':16384,'slurm_minutes':90 if phase=='preflight' else 45,
+        'worker_seconds':4800 if phase=='preflight' else 2400}
+    if (freeze.get('experiment_number')!=66 or phase not in {'preflight','development','science'} or freeze['limits']!=expected):
         raise ValueError('Unreviewed experiment/phase/allocation.')
-    phase=freeze['phase']
     guard=descendant_timeout_test(work)
     (work/'process_group_guard.json').write_text(json.dumps(guard,indent=2)+'\n')
     os.environ['P5_PROGRESS_PATH']=str(source.parent/'progress.json')
     context.update(worker_launch_attempted=True,phase=phase)
-    result=run_guarded([sys.executable,'worker.py','--config',phase+'_config.json','--output','output'],
-        work,work/'worker.stdout.txt',work/'worker.stderr.txt',4800,
+    program='worker.py' if phase=='preflight' else 'continuation_driver.py'
+    result=run_guarded([sys.executable,program,'--config',phase+'_config.json','--output','output'],
+        work,work/'worker.stdout.txt',work/'worker.stderr.txt',expected['worker_seconds'],
         on_launch=lambda pid:context.update(worker_was_launched=True,worker_pid=pid))
     context.update(worker_was_launched=True,worker_status=result['status'],worker_returncode=result['returncode'])
     files=[p for p in (work/'output').rglob('*') if p.is_file()] if (work/'output').exists() else []

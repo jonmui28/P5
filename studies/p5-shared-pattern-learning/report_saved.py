@@ -54,7 +54,7 @@ def declared_objects(config):
         raise ValueError('Complete registered model/policy objects required.')
     binding = config['stage_binding']; spec = inside(HERE, binding['scientific_spec_path'])
     spec_hash = digest(spec)
-    if binding['scientific_spec_sha256'] != spec_hash or config['inputs_sha256'].get('SCIENTIFIC_SPEC.json') != spec_hash:
+    if binding['scientific_spec_sha256'] != spec_hash or config['inputs_sha256'].get(binding['scientific_spec_path']) != spec_hash:
         raise ValueError('Scientific specification does not match the reviewed phase input.')
     return model, policy, spec_hash
 
@@ -172,6 +172,8 @@ def science_report(data):
     if audit.get('status') != 'pass' or data['status'] != 'pass':
         raise ValueError('Science interpretation requires both complete independent passes.')
     config = config_for('science'); model, policy, spec_hash = declared_objects(config)
+    if config.get('phase')!='science' or config.get('settings')!=data['config'].get('settings'):
+        raise ValueError('Scientific phase/settings must match the reviewed independent planning stage.')
     declared_match(audit, model, policy, spec_hash)
     if spec_hash != data['spec_hash'] or model != data['model'] or policy != data['policy']:
         raise ValueError('Scientific mechanism/policy/spec changed after independent development.')
@@ -208,7 +210,10 @@ def science_report(data):
             if theta not in (0, 1) or theta_by_seed.setdefault(record['library_seed'], theta) != theta:
                 raise ValueError('Matched property pattern differs across arms.')
     text = conclusion(supported, excluded); lo, hi = row['approximate_95_percent_interval']
-    preflight_report(data, science_final=final)
+    if data.get('continuation'):
+        continuation_report(data, science_final=final)
+    else:
+        preflight_report(data, science_final=final)
     mechanism = summary['mechanism_diagnostics']
     mechanism_keys = ('property_pattern_entropy_at6', 'property_pattern_entropy_at20',
         'true_pattern_logscore_at6_evaluator_only', 'true_pattern_logscore_at20_evaluator_only')
@@ -228,10 +233,10 @@ def science_report(data):
         '```json', json.dumps(mechanism, indent=2, allow_nan=False), '```', '',
         '## Scope', '',
         'This is a correctly specified, noiseless, scalar-source Gaussian-mixture mechanism with two known candidate kernels and one unknown pattern index. It does not calibrate real spectra, measurement noise, representation learning or physical causation. A benefit would support this shared-parameter condition; better inference without benefit would show its insufficiency under fixedEI and20 experiments. An inconclusive/adverse result is not an information-theoretic ceiling or universal dataset criterion.', '',
-        'PREFLIGHT_FINDINGS.md preserves the prior-only engineering prerequisite, complete max256 fake resource workload and independentDEV64 variance planning. Fake/development effects were never a win-selection gate. Exact source/config/spec, independent audits, every receipt/commitment and complete histories/trajectories remain in the reviewed artifact bundle. No economics, isolated-step optimizer endpoint, new fitting, bootstrap resampling or field generation was introduced by this saved-only report.', '',
+        ('CONTINUATION_FINDINGS.md preserves the original prior/resource checkpoint with scientific_admission_pass=false, its archive projection nonpass, the separately approved operational continuation and independentDEV64 variance planning.' if data.get('continuation') else 'PREFLIGHT_FINDINGS.md preserves the prior-only engineering prerequisite, complete max256 fake resource workload and independentDEV64 variance planning.') + ' Fake/development effects were never a win-selection gate. Exact source/config/spec, independent audits, every receipt/commitment and complete histories/trajectories remain in the reviewed artifact bundle. No economics, isolated-step optimizer endpoint, new fitting, bootstrap resampling or field generation was introduced by this saved-only report.', '',
         'This closes the registered study; no automatic additional cohort, parameter pair, acquisition change or follow-on job is authorized.', '']
     save('FINDINGS.md', '\n'.join(lines)); plot_results(curves, row)
-    public = {'experiment_number': 66, 'status': 'science_complete', 'preflight_job_id': data['final']['job_id'],
+    public = {'experiment_number': 66, 'status': 'science_complete', 'preflight_job_id': data.get('original_preflight', data)['final']['job_id'],
         'science_job_id': final['job_id'], 'episodes': 4*n, 'libraries': n, 'expensive_experiments_per_episode': 20,
         'conclusion': text, 'arms': summary['arms'], 'primary_contrast': row,
         'worthwhile_effect_supported': supported, 'worthwhile_effect_excluded': excluded,
@@ -239,6 +244,12 @@ def science_report(data):
         'scientific_spec_sha256': spec_hash, 'development_power_plan': data['power'],
         'true_pattern_counts_evaluator_only': {'0':sum(v == 0 for v in theta_by_seed.values()),'1':sum(v == 1 for v in theta_by_seed.values())},
         'figure':'shared_pattern_results.png','physical_transfer_or_universal_conditions_claim':False}
+    if data.get('continuation'):
+        public.update(development_job_id=data['final']['job_id'], original_preflight_status='resource_nonpass',
+            original_scientific_admission_pass=False, continuation_operational_admission_pass=True,
+            development_scientific_admission_pass=True, development_episodes=256,
+            continuation_operational_settings=data['continuation_spec']['operational_settings'],
+            original_combined_archive_projection_bytes=data['original_preflight']['resource']['projected_complete_preflight_zip_bytes'])
     save('public_summary.json', json.dumps(public, indent=2, allow_nan=False)+'\n')
     return public
 
@@ -260,7 +271,7 @@ def plot_results(curves, row):
     fig.savefig(HERE/'shared_pattern_results.png',dpi=170);plt.close(fig)
 
 
-def main():
+def original_main():
     data=preflight_data()
     if data['status']=='pass' and not (HERE/'science_final_audit.json').exists():
         preflight_report(data)
@@ -273,6 +284,190 @@ def main():
         save('public_summary.json',json.dumps(public,indent=2,allow_nan=False)+'\n')
     else:public=science_report(data)
     print(json.dumps({'experiment_number':66,'status':public['status']}))
+
+
+def config_bound(config, key):
+    binding=config['stage_binding']; name=binding[key+'_path']; expected=binding[key+'_sha256']
+    path=inside(HERE,name)
+    if config['inputs_sha256'].get(name)!=expected or digest(path)!=expected:
+        raise ValueError('Changed continuation input: '+key)
+    return read(path)
+
+
+def development_outcome(summary):
+    status=summary.get('development_status');n=summary.get('chosen_library_count')
+    if (summary.get('completed') is not True or status not in ('pass','power_nonpass','resource_nonpass')
+            or summary.get('development_fields_generated')!=64 or summary.get('scientific_fields_generated')!=0
+            or summary.get('completed_episodes')!=256):
+        raise ValueError('Complete registered DEV64 outcome required.')
+    if status=='pass' and (summary.get('scientific_admission_pass') is not True or n not in (128,256)):
+        raise ValueError('DEVpass requires the original variance-selected128/256 admission.')
+    if status!='pass' and (summary.get('scientific_admission_pass') is not False or n is not None):
+        raise ValueError('A stopped DEVstage cannot admit confirmation.')
+    if summary.get('original_preflight_status')!='resource_nonpass' or summary.get('original_scientific_admission_pass') is not False:
+        raise ValueError('Original false admission/nonpass must not be relabeled.')
+    return status,n
+
+
+def continuation_context():
+    original=preflight_data()
+    if (original['status']!='resource_nonpass' or original['summary'].get('scientific_admission_pass') is not False
+            or original['summary'].get('development_fields_generated')!=0
+            or original['summary'].get('scientific_fields_generated')!=0):
+        raise ValueError('Only the exact unopened DEV/science archive-only continuation is permitted.')
+    config=config_for('development');model,policy,spec_hash=declared_objects(config)
+    if (config.get('schema_version')!='p5_e66_delivery_continuation_v1' or config.get('phase')!='development'
+            or config.get('library_count')!=64 or config.get('expected_episodes')!=256
+            or config.get('settings')!=original['config'].get('settings')):
+        raise ValueError('Only unchanged-settings registered DEV64 may enter the continuation.')
+    spec=config_bound(config,'continuation_spec');admission=config_bound(config,'continuation_admission')
+    config_bound(config,'operational_amendment')
+    original_summary=config_bound(config,'original_preflight_summary')
+    original_audit=config_bound(config,'original_preflight_audit')
+    original_resource=config_bound(config,'original_resource_proof')
+    original_prior=config_bound(config,'original_prior_gate')
+    config_bound(config,'original_preflight_config');config_bound(config,'original_preflight_manifest')
+    if (original_summary!=original['summary'] or original_audit!=original['audit']
+            or original_resource!=original['resource'] or original_prior!=original['gate']):
+        raise ValueError('Original source/falseflag lineage differs from the saved completed stage.')
+    pins=spec['original_implementation_sha256']
+    if (spec.get('schema_version')!='p5_e66_delivery_continuation_spec_v1' or spec.get('scientific_spec_sha256')!=spec_hash
+            or spec.get('development_libraries')!=64 or spec.get('scientific_cohorts')!=[128,256]
+            or config['implementation_sha256']!=pins or pins!=original['config']['implementation_sha256']
+            or model!=original['model'] or policy!=original['policy']
+            or spec['model_specification']!=model or spec['policy_specification']!=policy):
+        raise ValueError('The continuation must preserve complete scientific definitions.')
+    op=spec['operational_settings']
+    if (op.get('worker_seconds')!=2400 or op.get('slurm_minutes')!=45 or op.get('cpus')!=8
+            or op.get('zip_aggregate_cap_bytes')!=384*1024**2 or op.get('raw_output_cap_bytes')!=512*1024**2
+            or op.get('zip_part_cap_bytes')!=128*1024**2 or op.get('maximum_zip_parts')!=9
+            or op.get('minimum_home_free_mib')!=512 or op.get('remaining_slurm_minutes_total')!=90):
+        raise ValueError('Continuation operational caps differ from the prospective amendment.')
+    old_checks=original_resource.get('resource_checks',{})
+    if ([key for key,value in old_checks.items() if value is not True]!=['combined_empirical_ZIP_within256MiB']
+            or original_prior.get('passed') is not True or original_resource.get('complete_maximum_resource_cohort') is not True
+            or original_resource.get('completed_episodes')!=1024 or original_resource.get('library_count')!=256):
+        raise ValueError('Only the independently verified archive-only failure may be bridged.')
+    original_keys=('original_preflight_config','original_preflight_summary','original_preflight_manifest',
+        'original_preflight_audit','original_prior_gate','original_resource_proof')
+    old_inputs={key:config['stage_binding'][key+'_sha256'] for key in original_keys}
+    if (admission.get('admitted') is not True or admission.get('all_checks_pass') is not True
+            or admission.get('allowed_original_failed_check')!='combined_empirical_ZIP_within256MiB'
+            or admission.get('implementation_sha256')!=pins or admission.get('scientific_spec_sha256')!=spec_hash
+            or admission.get('model_specification')!=model or admission.get('policy_specification')!=policy
+            or admission.get('operational_settings')!=op
+            or admission.get('original_input_sha256')!=old_inputs
+            or admission.get('operational_amendment_sha256')!=config['stage_binding']['operational_amendment_sha256']
+            or admission.get('continuation_spec_sha256')!=config['stage_binding']['continuation_spec_sha256']):
+        raise ValueError('A separate exact reviewed operationalTrue receipt is required; originalFalse remains.')
+    return {'original_preflight':original,'config':config,'model':model,'policy':policy,'spec_hash':spec_hash,
+        'continuation_spec':spec,'admission':admission,'continuation':True}
+
+
+def preserve_v1_reports_before_final_update():
+    public_path=HERE/'public_summary.json';finding_path=HERE/'FINDINGS.md'
+    old_public=read(public_path) if public_path.exists() else {}
+    old_finding=finding_path.read_text(encoding='utf-8') if finding_path.exists() else ''
+    is_v1=(old_public.get('status') in STOPS and 'original_preflight_status' not in old_public)
+    is_v1=is_v1 or old_finding.startswith('# Experiment66: stopped at the registered prerequisite')
+    if not is_v1:
+        return
+    folder=HERE/'reporting_source'/'original_v1_reports';folder.mkdir(parents=True,exist_ok=True)
+    for name in ('FINDINGS.md','PREFLIGHT_FINDINGS.md','public_summary.json'):
+        source=HERE/name
+        if source.exists():
+            target=folder/name;value=source.read_bytes()
+            if target.exists() and target.read_bytes()!=value:
+                raise ValueError('Preserve differing original reports; do not overwrite their history.')
+            if not target.exists():target.write_bytes(value)
+
+
+def continuation_header(saved,data,config):
+    declared_match(saved,data['model'],data['policy'],data['spec_hash'])
+    expected={'implementation_sha256':data['continuation_spec']['original_implementation_sha256'],
+        'operational_sha256':config['operational_sha256'],
+        'continuation_spec_sha256':config['stage_binding']['continuation_spec_sha256'],
+        'operational_amendment_sha256':config['stage_binding']['operational_amendment_sha256'],
+        'continuation_admission_sha256':config['stage_binding']['continuation_admission_sha256'],
+        'operational_settings':data['continuation_spec']['operational_settings']}
+    if any(saved.get(key)!=value for key,value in expected.items()):
+        raise ValueError('Continuation certificate/producer provenance differs from reviewed inputs.')
+
+
+def continuation_development(data):
+    audit,final=audited('development');config=data['config'];root=HERE/'development_result'/'output'
+    summary=read(root/'development_summary.json')
+    continuation_header(summary,data,config);continuation_header(audit,data,config)
+    status,n=development_outcome(summary)
+    plan=bound_file(root,summary,'development_power_plan_file','development_power_plan_sha256')
+    if plan is None or plan.get('development_library_count')!=64:
+        raise ValueError('Saved original64-library variance-only rule evidence required.')
+    if status=='pass' and (audit.get('status')!='pass' or audit.get('scientific_admission_pass') is not True
+            or audit.get('chosen_library_count')!=n or plan.get('passed') is not True or plan.get('selected_library_count')!=n):
+        raise ValueError('Independent complete DEV variance admission required before science.')
+    result=dict(data)
+    result.update(audit=audit,final=final,summary=summary,status=status,n=n,power=plan,
+        gate=data['original_preflight']['gate'],resource=data['original_preflight']['resource'])
+    return result
+
+
+def continuation_report(data,*,science_final=None):
+    original=data['original_preflight'];status=data['status'];old=original['resource']
+    text=('The independently audited DEV64 variance-only checkpoint passed; scientific job{} subsequently completed. See FINDINGS.md for the held-out scientific result.'.format(science_final['job_id'])
+        if science_final else 'The registered development stage stopped without a confirmatory scientific cohort.')
+    if status=='power_nonpass':
+        text='DEV64 completed, but the unchanged variance-only planning rule did not admit128/256 confirmation. This is a registered precision stop, not an efficacy failure or universal information ceiling.'
+    elif status=='resource_nonpass':
+        text='DEV64 completed, but its new operational resource checks did not admit confirmation. This is a resource stop; the variance rule and scientific endpoints were not relaxed.'
+    elif not science_final:
+        text='DEV64 passed its independent variance-only admission. Scientific confirmation remains pending; no final public completion summary is written.'
+    lines=['# E66 continuation lineage and development checkpoint','',text,'',
+        '## Original valid nonpass remains unchanged','',
+        'Original job{} returned resource_nonpass with all_preflight_checks_pass=false and scientific_admission_pass=false. Its prior-only gate and complete256-library/1024-episode resource workload were verified. No development or scientific field had been generated.'.format(original['final']['job_id']),'',
+        'Original combined archive projection: **{:,}bytes**, above the original256MiB guard. The original flag remains false even though the separately recorded actual return fit. Resource/fake optimizer outcomes were not efficacy evidence or selection gates.'.format(old['projected_complete_preflight_zip_bytes']),'',
+        '## New operational admission, not an old pass','',
+        'A separately reviewed continuation_admission.json permits only the unopened DEV64 and conditional science using the unchanged source-six/model/policy/SPEC. It does not rewrite the original audit. The90+45+45-minute allocation partition preserves the original180-minute total; each new worker is capped2400seconds. Delivery is384MiB aggregate/128MiB per part/max9,512MiB raw and512MiB HOME floor. No resource cohort or old field is rerun.','',
+        'Development job{} completed{} episodes. Chosen scientific N: **{}**. Its recorded status is **{}**.'.format(data['final']['job_id'],data['summary']['completed_episodes'],data['n'],status),'',
+        *scalar_table(data['power']),'',
+        'The original SD-only rule, development bootstrap0714,0.05 distance between planning alternative−0.10 and margin−0.05,128/256/STOP and approximate-power caveats are unchanged. No DEV mean, win rate, source-null effect, oracle ordering or curve checkpoint chooses N. Fresh science remains separate and is the only efficacy confirmation.','',
+        'Original protocols/reports/false flags, both operational versions, source/config/spec/admission hashes, independent reviews and all actual outcomes remain preserved. All four scientific arms and the single registered contrast will be reported at full20 counts if confirmation completes.','']
+    save('CONTINUATION_FINDINGS.md','\n'.join(lines))
+    return text
+
+
+def continuation_main():
+    if not (HERE/'development_config.json').exists() or not (HERE/'continuation_admission.json').exists():
+        print(json.dumps({'experiment_number':66,'status':'continuation_review_pending','final_reports_written':False}));return
+    data=continuation_context()
+    if not (HERE/'development_final_audit.json').exists() or not (HERE/'development_audit.json').exists():
+        print(json.dumps({'experiment_number':66,'status':'continuation_development_pending','final_reports_written':False}));return
+    data=continuation_development(data)
+    if data['status']=='pass' and (not (HERE/'science_final_audit.json').exists() or not (HERE/'science_audit.json').exists()):
+        print(json.dumps({'experiment_number':66,'status':'continuation_science_pending','final_reports_written':False}));return
+    preserve_v1_reports_before_final_update()
+    if data['status']!='pass':
+        text=continuation_report(data)
+        save('FINDINGS.md','# Experiment66: audited continuation stop\n\n'+text+'\n\nThe original preflight remains resource_nonpass/admissionFalse; the separate operational admission did not establish method efficacy. See CONTINUATION_FINDINGS.md. No confirmatory cohort or automatic replacement follows.\n')
+        public={'experiment_number':66,'status':'development_'+data['status'],'preflight_job_id':data['original_preflight']['final']['job_id'],
+            'development_job_id':data['final']['job_id'],'science_job_id':None,'scientific_episodes':0,
+            'development_episodes':256,
+            'conclusion':text,'original_preflight_status':'resource_nonpass','original_scientific_admission_pass':False,
+            'continuation_operational_admission_pass':True,'development_scientific_admission_pass':False,
+            'original_combined_archive_projection_bytes':data['resource']['projected_complete_preflight_zip_bytes'],
+            'development_power_plan':data['power']}
+        save('public_summary.json',json.dumps(public,indent=2,allow_nan=False)+'\n')
+    else:
+        science_config=config_for('science')
+        science_audit=read(HERE/'science_audit.json');continuation_header(science_audit,data,science_config)
+        public=science_report(data)
+    print(json.dumps({'experiment_number':66,'status':public['status']}))
+
+
+def main():
+    if (HERE/'CONTINUATION_SPEC.json').exists():
+        continuation_main()
+    else:
+        original_main()
 
 
 if __name__=='__main__':main()

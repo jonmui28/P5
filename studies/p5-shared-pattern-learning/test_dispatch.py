@@ -15,8 +15,11 @@ class Guards(unittest.TestCase):
     def test_unknown_phase_rejects(self):
         with self.assertRaises(ValueError):d.paths('historical')
     def test_allocation_fixed_both_stages(self):
-        self.assertEqual(set(d.LIMITS),{'preflight','science'})
-        self.assertTrue(all(v=={'cpus':8,'memory_mib':16384,'slurm_minutes':90,'worker_seconds':4800} for v in d.LIMITS.values()))
+        self.assertEqual(set(d.LIMITS),{'preflight','development','science'})
+        self.assertEqual(d.LIMITS['preflight'],{'cpus':8,'memory_mib':16384,'slurm_minutes':90,'worker_seconds':4800})
+        self.assertTrue(all(d.LIMITS[p]=={'cpus':8,'memory_mib':16384,'slurm_minutes':45,'worker_seconds':2400} for p in ('development','science')))
+        self.assertEqual(sum(v['slurm_minutes'] for v in d.LIMITS.values()),180)
+        self.assertEqual(sum(v['worker_seconds'] for v in d.LIMITS.values()),9600)
     def test_state_prevents_reset(self):
         d.write(self.root/'preflight_state.json',{'status':'submission_uncertain'})
         with self.assertRaises(ValueError):d.prepare('preflight')

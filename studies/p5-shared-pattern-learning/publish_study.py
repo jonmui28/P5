@@ -22,17 +22,20 @@ def write(p,t):p.write_text(t,encoding='utf-8',newline='\n')
 def main():
     dest=P5/'studies/p5-shared-pattern-learning';dest.mkdir(parents=True,exist_ok=True)
     status='planning';job=None
-    for phase in ['science','preflight']:
+    for phase in ['science','development','preflight']:
         path=HERE/(phase+'_state.json')
         if path.exists():
             state=read(path);status=phase+'_'+state['status'];job=state.get('job_id');break
     public=read(HERE/'public_summary.json') if (HERE/'public_summary.json').exists() else None
     if public:status=public['status']
+    continuing=(HERE/'continuation_admission.json').exists()
+    if continuing and status=='preflight_complete' and not public:status='development_planning'
     text=(f'# Experiment 66: Learning a shared unknown spatial pattern\n\n'
         f'- Experiment number: **66**\n- Status: `{status}`\n- Latest Locust job: `{job}`\n\n'
         'This study tests whether post-selection structure helps fixed-EI optimization by learning a shared unknown covariance regime. '
-        'The prior-only identifiability prerequisite, development-only variance sizing and full maximum-cohort resource rehearsal precede conditional fresh full20 science. '
-        'At most one preflight allocation and one conditional scientific allocation are authorized; failed gates have no automatic replacement.\n\n'
+        'The prior-only identifiability prerequisite, development-only variance sizing and full maximum-cohort resource rehearsal precede conditional fresh full20 science. '+
+        ('The original archive-planning nonpass is preserved. A separately reviewed delivery-only continuation splits the unused90-minute allocation into DEV45 plus conditionalSCI45, preserving the original total180-minute/9600-worker-second ceiling and all scientific code and rules.\n\n' if continuing else
+         'At most one preflight allocation and one conditional scientific allocation are authorized; failed gates have no automatic replacement.\n\n')+
         '[Authorization](AUTHORIZATION.md) · [Design](DESIGN.md) · [Numbered report](../../experiments/0066-p5-shared-pattern-learning.md).\n')
     write(HERE/'STATUS.md',text)
     reviewed=(HERE/'preflight_review_approval.json').exists()

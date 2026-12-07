@@ -14,7 +14,7 @@ class RegisteredBounds(unittest.TestCase):
     def test_e66_literal_bounds(self):
         self.assertEqual(delivery.MAX_METADATA_BYTES,3*1024**2)
         self.assertEqual(delivery.LIMITS,{'raw_group_bytes':64*1024**2,'part_zip_bytes':128*1024**2,
-            'total_zip_bytes':256*1024**2,'maximum_parts':9})
+            'total_zip_bytes':384*1024**2,'maximum_parts':9})
 
 class Transport(unittest.TestCase):
     def setUp(self):

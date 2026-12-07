@@ -390,6 +390,7 @@ def literal_bounds():
 
 def audit_config(config_path):
     path=Path(config_path).resolve();config=load_json(path);root=path.parent
+    if config.get('schema_version')=='p5_e66_delivery_continuation_v1':return audit_continuation_config(path)
     require(config['schema_version']=='p5_shared_pattern_learning_v1' and config['phase'] in ('preflight','science'), 'Registered stage schema')
     require(set(config['implementation_sha256'])==set(RUNTIME),'Exact six implementation pins')
     for name,value in config['implementation_sha256'].items():require(digest(checked_path(root,name))==value,'Frozen implementation '+name)
@@ -421,9 +422,14 @@ def audit_manifest(root,config,config_sha,completed):
     require(manifest['config_sha256']==config_sha and manifest['implementation_sha256']==config['implementation_sha256'] and
         manifest['input_sha256']==config['inputs_sha256'] and manifest['completed_episodes']==completed and
         manifest['new_physical_measurements']==0,'Manifest stage/input/source/count bindings')
+    continuation=config['schema_version']=='p5_e66_delivery_continuation_v1'
+    if continuation:
+        require(manifest['phase']==config['phase'] and manifest['operational_sha256']==config['operational_sha256'] and
+            all(manifest[k+'_sha256']==config['stage_binding'][k+'_sha256'] for k in
+                ('scientific_spec','continuation_spec','operational_amendment','continuation_admission')),'Separate continuation operational/phase/document manifest bindings')
     require(env['artifact_manifest_sha256']==digest(root/'artifact_manifest.json') and env['worker_processes_maximum']==8 and
         env['BLAS_threads_per_process']==1 and 0<env['aggregate_peak_rss_bytes']<=12*1024**3 and
-        0<env['elapsed_seconds']<=4800,'Measured execution resources and manifest commitment')
+        0<env['elapsed_seconds']<=(2400 if continuation else 4800),'Measured execution resources and manifest commitment')
     return {'artifact_manifest_sha256':digest(root/'artifact_manifest.json'),'physical_files':len(files)+2,
         'physical_bytes':sum(p.stat().st_size for p in root.rglob('*') if p.is_file()),'environment':env}
 
@@ -484,7 +490,7 @@ def audit_resource(proof,folder,config,config_sha):
         'removed_temporary_zip_not_recreated':True,'inventory':inventory,'study':study}
 
 
-def audit_power_plan(plan,study,root):
+def audit_power_plan(plan,study,root,records_path=None):
     expected=independent_size_plan(study['paired_deltas']);mapping={'development_SD_q95':expected['bootstrap_sd_95th'],
         'sigma_plan':expected['sigma_plan'],'n_required':expected['required_libraries'],'selected_library_count':expected['selected_library_count']}
     for key,value in mapping.items():
@@ -497,7 +503,7 @@ def audit_power_plan(plan,study,root):
     for key,value in constants.items():require(plan[key]==value,'Frozen power-planning convention '+key)
     require(plan['passed'] is (expected['selected_library_count'] is not None) and
         plan['library_seeds']==list(range(202612076300,202612076364)) and
-        plan['development_records_sha256']==digest(root/'development/output/records.json') and
+        plan['development_records_sha256']==digest(root/'development/output/records.json' if records_path is None else records_path) and
         plan['selection_uses']=='variance_only_no_mean_sign_or_bootstrap_efficacy_criterion','No sign/efficacy-based sample selection')
     for key,value in {'normal_critical_two_sided_95':1.959963984540054,'normal_critical_power80':.8416212335729143}.items():
         require(np.isclose(plan[key],value,**TOLERANCE),'Registered normal planning quantile')
@@ -571,6 +577,128 @@ def audit_preflight(output,config_path):
         'audit_scope':'Saved fields/Lxi, exact Gaussian mixture likelihoods/posteriors/component EI, all paid receipts/full20 curves, null identities, fixed prior-only gate and variance-only planning. Temporary ZIP hash is retained measurement provenance, not recreated.'}
 
 
+CONTINUATION_OP={'cpus':8,'memory_mib':16384,'slurm_minutes':45,'worker_seconds':2400,
+    'maximum_new_allocations':{'development':1,'science':1},'remaining_slurm_minutes_total':90,
+    'minimum_home_free_mib':512,'minimum_private_scratch_free_mib':4096,'raw_output_cap_bytes':512*MIB,
+    'zip_aggregate_cap_bytes':384*MIB,'zip_part_cap_bytes':128*MIB,'maximum_zip_parts':9,'logical_group_bytes':64*MIB,
+    'common_metadata_cap_bytes':3*MIB,'descriptor_cap_bytes':4*MIB,'process_tree_rss_cap_bytes':12*1024**3,
+    'BLAS_threads':1,'resource_projection_seconds_cap':1800,'original_preflight_result':'resource_nonpass_preserved'}
+ORIGINAL_CONFIG_SHA='95668c56d16a5ad3cd0baa0ab0327b17f847c64c4c4ca3d4a0bb63f550bf8360'
+ORIGINAL_SPEC_SHA='b6fbd3646bdd0221e38c7a18687953dd968581e1635a84ffe36d60b63c45c1b5'
+ORIGINAL_AUDIT_SHA='8d739e5b48f181ee23cfcc7e60c85f41e77a03a2188ffa5bfbe517327c95add0'
+ORIGINAL_MANIFEST_SHA='3619c3e4dd1fc972a78a30a862a5e0240265b9c22c39515a32eb6e99630e5b09'
+
+
+def audit_continuation_config(config_path):
+    config_path=Path(config_path).resolve();root=config_path.parent;config=load_json(config_path)
+    require(set(config)=={'schema_version','phase','implementation_sha256','settings','operational_sha256','inputs_sha256',
+        'pool_size','starts','library_count','expected_episodes','stage_binding'} and config['schema_version']=='p5_e66_delivery_continuation_v1' and
+        config['phase'] in ('development','science'),'Explicit continuation stage schema')
+    for name,value in config['inputs_sha256'].items():
+        path=checked_path(root,name);require(path.suffix.lower() in ('.json','.md') and digest(path)==value,'Exact small continuation metadata input')
+    originals=('original_preflight_config','original_preflight_summary','original_preflight_manifest','original_preflight_audit','original_prior_gate','original_resource_proof')
+    keys=('scientific_spec','continuation_spec','operational_amendment','continuation_admission')+originals
+    copies={};paths={}
+    for key in keys:
+        relative=config['stage_binding'][key+'_path'];path=checked_path(root,relative)
+        require(digest(path)==config['stage_binding'][key+'_sha256']==config['inputs_sha256'][relative],'Exact continuation evidence '+key)
+        paths[key]=path
+        if path.suffix=='.json':copies[key]=load_json(path)
+    old=copies['original_preflight_config'];pins=old['implementation_sha256']
+    require(digest(paths['original_preflight_config'])==ORIGINAL_CONFIG_SHA and digest(paths['scientific_spec'])==ORIGINAL_SPEC_SHA and
+        digest(paths['original_preflight_manifest'])==ORIGINAL_MANIFEST_SHA and digest(paths['original_preflight_audit'])==ORIGINAL_AUDIT_SHA,
+        'Immutable exact original scientific protocol and audited completed preflight')
+    require(set(pins)==set(RUNTIME) and config['implementation_sha256']==pins and all(digest(root/n)==v for n,v in pins.items()) and
+        config['settings']==old['settings'],'No change to any scientific-six byte, model, seed or statistical setting')
+    require(config['operational_sha256']=={'continuation_driver.py':digest(root/'continuation_driver.py')},'Separate explicit operational driver hash')
+    summary=copies['original_preflight_summary'];manifest=copies['original_preflight_manifest'];prior=copies['original_prior_gate'];proof=copies['original_resource_proof'];audit=copies['original_preflight_audit']
+    require(audit['status']=='pass' and audit['all_independent_checks_pass'] is True and audit['scientific_admission_pass'] is False and
+        audit['episodes']==1024 and audit['preflight_manifest_sha256']==ORIGINAL_MANIFEST_SHA and audit['preflight_config_sha256']==ORIGINAL_CONFIG_SHA and
+        audit['preflight_summary_sha256']==digest(paths['original_preflight_summary']) and audit['resource_proof_sha256']==digest(paths['original_resource_proof']),
+        'Original integrity PASS and scientific nonadmission both preserved')
+    require(summary['completed'] is True and summary['preflight_status']=='resource_nonpass' and summary['scientific_admission_pass'] is False and
+        summary['all_preflight_checks_pass'] is False and summary['chosen_library_count'] is None and summary['selected_library_count'] is None and
+        summary['development_fields_generated']==summary['scientific_fields_generated']==0 and summary['resource_fields_generated']==256 and
+        summary['completed_episodes']==1024 and summary['development_power_file'] is None and
+        not any(n.startswith('development/') for n in manifest['artifacts']),'Original DEV/science unopened; no outcome-based route replacement')
+    for name,key in [('preflight_summary.json','original_preflight_summary'),(summary['prior_gate_file'],'original_prior_gate'),(summary['resource_proof_file'],'original_resource_proof')]:
+        require(manifest['artifacts'][name]=={'sha256':digest(paths[key]),'bytes':paths[key].stat().st_size},'Original saved artifact provenance')
+    require(prior['passed'] is True and audit['prior_gate_audit']['passed'] is True and audit['resource_audit']['study']['episodes']==1024 and
+        proof['implementation_sha256_before']==proof['implementation_sha256_after']==pins and proof['library_count']==256 and
+        proof['complete_maximum_resource_cohort'] is True and proof['completed_episodes']==1024,'Already-audited prior and full256 resource cohort reused without redraw')
+    checks=proof['resource_checks'];failure='combined_empirical_ZIP_within256MiB'
+    require(set(checks)=={'source_unchanged','full_1024_episodes','maxscience_resource_elapsed_within4200','combined_literal_raw_within512MiB',failure,'RSS_within12GiB'} and
+        checks[failure] is False and all(v is True for k,v in checks.items() if k!=failure) and proof['all_resource_checks_pass'] is False,
+        'Only the originally failed combined archive planning check is excepted')
+    import math
+    T=proof['elapsed_seconds'];Z=proof['actual_resource_zip_bytes']
+    projected={'development_runtime_upper_seconds':300+1.25*.25*T,'science_runtime_upper_seconds':300+1.25*T,
+        'development_zip_upper_bytes':math.ceil(1.10*.25*Z)+51*MIB,'science_zip_upper_bytes':math.ceil(1.10*Z)+51*MIB}
+    require(max(projected[k] for k in ('development_runtime_upper_seconds','science_runtime_upper_seconds'))<=1800 and
+        max(projected[k] for k in ('development_zip_upper_bytes','science_zip_upper_bytes'))<=384*MIB and
+        proof['literal_shape_bounds']['combined_raw_upper_bytes']==literal_bounds()['raw']<=512*MIB and
+        proof['aggregate_peak_rss_bytes']<=12*1024**3,'Independent prospective separate-stage resource projections')
+    spec=copies['continuation_spec'];admission=copies['continuation_admission']
+    require(spec['schema_version']=='p5_e66_delivery_continuation_spec_v1' and spec['scientific_spec_sha256']==ORIGINAL_SPEC_SHA and
+        spec['original_implementation_sha256']==pins and spec['model_specification']==old['settings']['model_specification'] and
+        spec['policy_specification']==old['settings']['policy_specification'] and spec['operational_settings']==CONTINUATION_OP and
+        spec['development_libraries']==64 and spec['scientific_cohorts']==[128,256],'Prospective operational spec; unchanged mathematical/statistical protocol')
+    budget=spec['budget_accounting'];require(budget['total_Slurm_minutes']==180 and budget['total_worker_seconds']==9600 and
+        budget['maximum_total_submitted_allocations']==3 and budget['original_unconsumed90minute_route_replaced_not_additional'] is True,
+        'Original90 plus DEV45 and conditional SCI45 replaces original unused90; no additional allowance')
+    require(admission['schema_version']=='p5_e66_delivery_continuation_admission_v1' and admission['admitted'] is True and
+        admission['all_checks_pass'] is True and admission['execution_approved'] is False and admission['implementation_sha256']==pins and
+        admission['operational_sha256']==config['operational_sha256'] and admission['scientific_spec_sha256']==ORIGINAL_SPEC_SHA and
+        admission['model_specification']==old['settings']['model_specification'] and admission['policy_specification']==old['settings']['policy_specification'] and
+        admission['operational_settings']==CONTINUATION_OP and admission['allowed_original_failed_check']==failure and
+        admission['operational_amendment_sha256']==digest(paths['operational_amendment']) and admission['continuation_spec_sha256']==digest(paths['continuation_spec']) and
+        admission['original_input_sha256']=={k:digest(paths[k]) for k in originals} and
+        all(admission['resource_projection'][k]==v for k,v in projected.items()),'Independent limited operational admission, no launch approval or original PASS forgery')
+    n=config['library_count'];require(config['pool_size']==351 and config['starts']==1 and config['expected_episodes']==4*n and
+        ((config['phase']=='development' and n==64) or (config['phase']=='science' and n in (128,256))),'Exact original DEV and variance-selected scientific cohorts')
+    return config
+
+
+def continuation_provenance(config):
+    binding=config['stage_binding']
+    return {'implementation_sha256':config['implementation_sha256'],'operational_sha256':config['operational_sha256'],
+        'scientific_spec_sha256':ORIGINAL_SPEC_SHA,'continuation_spec_sha256':binding['continuation_spec_sha256'],
+        'operational_amendment_sha256':binding['operational_amendment_sha256'],'continuation_admission_sha256':binding['continuation_admission_sha256'],
+        'model_specification':config['settings']['model_specification'],'policy_specification':config['settings']['policy_specification'],
+        'operational_settings':CONTINUATION_OP,'original_preflight_status':'resource_nonpass','original_scientific_admission_pass':False,
+        'scope':'Only unopened original DEV and conditional science; no prior/resource rerun or scientific changes'}
+
+
+def audit_continuation_development(output,config_path):
+    root=Path(output).resolve();config_path=Path(config_path).resolve();config=audit_continuation_config(config_path)
+    require(config['phase']=='development','Development continuation configuration required')
+    inventory=audit_manifest(root,config,digest(config_path),256)
+    study=audit_study(root,64,purpose='development',library_seed_base=202612076300,master_seed=2026120711)
+    plan_path=root/'development_power_plan.json';plan=load_json(plan_path)
+    power=audit_power_plan(plan,study,root,records_path=root/'records.json')
+    require(plan['rule_source_sha256']==config['implementation_sha256']['preflight_worker.py'],'Byte-identical original variance rule')
+    summary_path=root/'development_summary.json';summary=load_json(summary_path);expected_n=power['selected_library_count'];admitted=expected_n is not None
+    expected_status='pass' if admitted else 'power_nonpass'
+    require(summary['completed'] is True and summary['development_status']==expected_status and summary['scientific_admission_pass'] is admitted and
+        summary['chosen_library_count']==summary['selected_library_count']==expected_n and summary['completed_episodes']==256 and
+        summary['development_fields_generated']==64 and summary['scientific_fields_generated']==0 and
+        summary['development_power_plan_file']=='development_power_plan.json' and summary['development_power_plan_sha256']==digest(plan_path) and
+        summary['development_records_sha256']==digest(root/'records.json'),'Independent original variance-only rule determines admission/cohort, no mean gate')
+    provenance=continuation_provenance(config)
+    require(all(summary[k]==v for k,v in provenance.items()) and load_json(root/'continuation_summary.json')==summary and
+        load_json(root/'continuation_provenance.json')==provenance,'Complete unchanged-science and distinct operational lineage')
+    diagnostics=load_json(root/'diagnostics.json');require(diagnostics['continuation_phase']=='development' and
+        diagnostics['original_preflight_status']=='resource_nonpass' and diagnostics['operational_admission_pass'] is True and
+        diagnostics['scientific_admission_pass'] is admitted,'Original nonpass distinct from current operational and scientific admission')
+    return {'schema_version':'p5_e66_continuation_development_audit_v1','phase':'development','status':'pass','all_independent_checks_pass':True,
+        'scientific_admission_pass':admitted,'chosen_library_count':expected_n,'selected_library_count':expected_n,
+        'development_status':expected_status,'development_fields_generated':64,'scientific_fields_generated':0,
+        'development_config_sha256':digest(config_path),'development_manifest_sha256':digest(root/'artifact_manifest.json'),
+        'development_summary_sha256':digest(summary_path),'development_power_plan_sha256':digest(plan_path),**provenance,
+        'manifest_audit':inventory,'power_audit':power,**study,'verifier_sha256':digest(__file__),'hyperparameter_fits':0,
+        'audit_scope':'Every saved DEV64 full20 four-arm episode, source Lxi/posteriors/component weighted EI/receipts/curves/null identity, exact original variance-only bootstrap/cohort and operational lineage. No new scientific GP draw; DEV mean/sign cannot affect admission.'}
+
+
 def audit_science_prerequisites(config,root):
     root=Path(root);binding=config['stage_binding'];copies={}
     for key in ('preflight_summary','preflight_certificate','resource_proof'):
@@ -632,19 +760,29 @@ def audit_delivery(bundle,phase):
     Scheduler and queue state are checked against the saved terminal receipt.
     """
     from zipfile import ZipFile
-    bundle=Path(bundle).resolve();require(phase in ('preflight','science'),'Registered delivery phase')
+    bundle=Path(bundle).resolve();require(phase in ('preflight','development','science'),'Registered delivery phase')
     frozen=bundle/('frozen_'+phase);result=bundle/(phase+'_result');parts=bundle/(phase+'_result_parts')
     state=load_json(bundle/(phase+'_state.json'));final_path=bundle/(phase+'_final_audit.json');final=load_json(final_path)
     require(state['status']=='complete' and state['worker_status']=='complete' and state['submitted_jobs']==1 and
         isinstance(state['job_id'],str) and state['job_id'].isdigit() and int(state['job_id'])>0,'One completed scheduler allocation')
     freeze=load_json(frozen/'freeze.json');require(digest(frozen/'freeze.json')==state['freeze_sha256'] and
         freeze['experiment_number']==66 and freeze['phase']==phase and freeze['maximum_submitted_jobs']==1 and freeze['remote_inputs']=={},'Exact fresh stage freeze, no external data')
-    require(freeze['limits']=={'cpus':8,'memory_mib':16384,'slurm_minutes':90,'worker_seconds':4800},'Registered allocation')
+    # Historical preflight remains exactly90min/256MiB. Continuation stages
+    # require the explicitly versioned scientific+operational config and SPEC;
+    # do not trust arbitrary limits merely because a descriptor repeats them.
+    stage_config_path=frozen/(phase+'_config.json')
+    continuation=phase=='development' or (phase=='science' and stage_config_path.exists() and
+        load_json(stage_config_path).get('schema_version')=='p5_e66_delivery_continuation_v1')
+    minutes=45 if continuation else 90;seconds=2400 if continuation else 4800;zip_cap=(384 if continuation else 256)*MIB
+    require(freeze['limits']=={'cpus':8,'memory_mib':16384,'slurm_minutes':minutes,'worker_seconds':seconds},'Registered versioned allocation')
+    if continuation:
+        stage_config=audit_continuation_config(stage_config_path)
+        require(stage_config['phase']==phase,'Continuation delivery exact phase')
     frozen_files={p.relative_to(frozen).as_posix():digest(p) for p in frozen.rglob('*') if p.is_file() and p!=frozen/'freeze.json'}
     require(freeze['inputs_sha256']==frozen_files,'Exact complete unchanged frozen input inventory')
     descriptor_path=parts/'result_parts.json';descriptor=load_json(descriptor_path);common=descriptor['delivery']
     binding={'phase':phase,'slurm_job_id':state['job_id'],'freeze_sha256':state['freeze_sha256']}
-    limits={'raw_group_bytes':64*MIB,'part_zip_bytes':128*MIB,'total_zip_bytes':256*MIB,'maximum_parts':9}
+    limits={'raw_group_bytes':64*MIB,'part_zip_bytes':128*MIB,'total_zip_bytes':zip_cap,'maximum_parts':9}
     metadata=(json.dumps(common,sort_keys=True,separators=(',',':'))+'\n').encode()
     require(common['schema']=='p5_bounded_result_parts_v1' and common['binding']==binding and common['limits']==limits and
         freeze['archive_layout']=={'format':'p5_bounded_result_parts_v1',**limits} and
@@ -684,13 +822,13 @@ def audit_delivery(bundle,phase):
                 require(count==item['bytes'] and h.hexdigest()==item['sha256'] and
                     (result/name).stat().st_size==count and digest(result/name)==item['sha256'],'Streamed complete ZIP CRC/SHA and exact extracted member bytes')
                 checked+=1
-    require(total==descriptor['total_zip_bytes']==state['aggregate_returned_zip_bytes']<=256*MIB and
+    require(total==descriptor['total_zip_bytes']==state['aggregate_returned_zip_bytes']<=zip_cap and
         physical==state['result_parts']==final['result_parts'] and digest(descriptor_path)==state['result_delivery_manifest_sha256']==final['result_delivery_manifest_sha256'],
         'Whole delivery inventory/aggregate hash chain')
     envelope=load_json(result/'remote_result.json')
     require(all(envelope[k]==v for k,v in binding.items()) and envelope['status']=='complete' and envelope['returncode']==0 and
         envelope['whole_process_group_stopped'] is True and envelope['raw_outputs_in_home'] is False and
-        0<=envelope['elapsed_seconds']<=4810 and 0<envelope['peak_process_group_rss_bytes']<=12*1024**3 and
+        0<=envelope['elapsed_seconds']<=seconds+10 and 0<envelope['peak_process_group_rss_bytes']<=12*1024**3 and
         set(inventory)==set(envelope['files_sha256'])|{'remote_result.json'} and
         all(inventory[k]['sha256']==v for k,v in envelope['files_sha256'].items()),'Complete stopped worker/source envelope')
     guard=load_json(result/'process_group_guard.json');require(guard['passed'] is True and guard['scientific_fields_generated']==0,'Actual descendant-timeout fixture before work')
@@ -698,18 +836,19 @@ def audit_delivery(bundle,phase):
         digest(final_path)==state['final_audit_sha256'] and final['all_checks_pass'] is True and
         final['checks'] and all(value is True for value in final['checks'].values()),'Exact saved terminal/finalize checks')
     rows=[line.split('|') for line in final['slurm_accounting'].splitlines() if line.split('|')[0]==state['job_id']]
-    require(len(rows)==1 and rows[0][1:3]==['COMPLETED','0:0'] and int(rows[0][3])<=5400 and rows[0][4] in ('16384M','16G') and rows[0][5:7]==['8','90'] and
+    require(len(rows)==1 and rows[0][1:3]==['COMPLETED','0:0'] and int(rows[0][3])<=minutes*60 and rows[0][4] in ('16384M','16G') and rows[0][5:7]==['8',str(minutes)] and
         final['checks']['no_active_stage_job'] is True,'Saved terminal scheduler/queue receipt, not a new remote query')
     return {'status':'pass','all_independent_checks_pass':True,'phase':phase,'job_id':state['job_id'],'freeze_sha256':state['freeze_sha256'],
         'descriptor_sha256':digest(descriptor_path),'final_audit_sha256':digest(final_path),'parts':physical,'aggregate_zip_bytes':total,
-        'files_streamed_and_matched':checked,'saved_scheduler_receipt_verified':True,'new_remote_queries':0}
+        'files_streamed_and_matched':checked,'saved_scheduler_receipt_verified':True,'new_remote_queries':0,
+        'operational_protocol':'delivery_continuation' if continuation else 'original_preflight_protocol','archive_aggregate_cap_bytes':zip_cap}
 
 
 def main():
     from argparse import ArgumentParser
-    parser=ArgumentParser();parser.add_argument('--phase',required=True,choices=['preflight','science']);parser.add_argument('--output',required=True)
+    parser=ArgumentParser();parser.add_argument('--phase',required=True,choices=['preflight','development','science']);parser.add_argument('--output',required=True)
     parser.add_argument('--config',required=True);parser.add_argument('--certificate',required=True);args=parser.parse_args()
-    result={'preflight':audit_preflight,'science':audit_science}[args.phase](args.output,args.config)
+    result={'preflight':audit_preflight,'development':audit_continuation_development,'science':audit_science}[args.phase](args.output,args.config)
     Path(args.certificate).write_text(json.dumps(result,indent=2,allow_nan=False)+'\n',encoding='utf-8')
     keys=('status','scientific_admission_pass','chosen_library_count','episodes','preflight_status') if args.phase=='preflight' else ('status','episodes','property_receipts','source_receipts','adaptive_decisions')
     print(json.dumps({key:result[key] for key in keys}))

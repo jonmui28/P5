@@ -1,8 +1,8 @@
 {
   "verified": true,
   "repository": "https://github.com/jonmui28/P5",
-  "verified_commit": "8d3fb85bc629cb162ece14f810261cc50309458f",
-  "remote_tree_sha": "cf05710021d6e88e7696041f0e04713fe62c07c9",
+  "verified_commit": "0676c5a71bc35f7a627e7fc6a659c7ff766d2d48",
+  "remote_tree_sha": "8e1eb51613025d0c6d9a9da08aeb10fdbbc70120",
   "archives": [
     {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
@@ -58,6 +58,34 @@
       "git_blob_sha": "b3222a535721e4daa639972eb3587b8a70391683",
       "bytes": 9522346,
       "sha256": "5d9bee26a557bab22d211610a728b6cecff0e707d1b5b46a7be83019edbe5a30",
+      "verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0066-shared-pattern-learning-checkpoint-preflight-part-01.zip",
+      "git_blob_sha": "395cce65fca50065b5e8d0bd86fa553acbcabdf4",
+      "bytes": 68404833,
+      "sha256": "b26ff8326067a3e810913260ad040aa2a62ec8f34e0cc6433b71ea742b83d7bf",
+      "verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0066-shared-pattern-learning-checkpoint-preflight-part-02.zip",
+      "git_blob_sha": "8ad1fa16ea228df160accc914acff7ae1c21e0eb",
+      "bytes": 71241320,
+      "sha256": "84a80ffef3bbfcd04ec27779be96cbc16300b5ff29debe320a1e0ad0b97786ee",
+      "verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0066-shared-pattern-learning-checkpoint-preflight-part-03.zip",
+      "git_blob_sha": "b46268f0151cca0f14cb3fe57517d281bee24d1d",
+      "bytes": 71191812,
+      "sha256": "02ab0c463b46ed581f4a8caf1d7fc96cc746e3f49744ffcc28b51aceb98f57c1",
+      "verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0066-shared-pattern-learning-checkpoint-preflight-part-04.zip",
+      "git_blob_sha": "82bd440183150ebf5fd2ae466dc6ab2094eea7a9",
+      "bytes": 2176594,
+      "sha256": "a6d5de5a04c75f2b393f8dcf589b486319ed49fcce86abaa31fdbf98e4ad497a",
       "verified": true
     },
     {
@@ -117,7 +145,7 @@
       "verified": true
     }
   ],
-  "archive_count": 16,
-  "total_archive_bytes": 534115310,
+  "archive_count": 20,
+  "total_archive_bytes": 747129869,
   "verification_method": "GitHub REST tree blob SHA/size equals streamed local Git blob hash and SHA256 manifest for every archive."
 }

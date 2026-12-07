@@ -311,7 +311,7 @@ class StageContractTests(unittest.TestCase):
             envelope=binding|{'status':'complete','returncode':0,'whole_process_group_stopped':True,'raw_outputs_in_home':False,
                 'elapsed_seconds':.5,'peak_process_group_rss_bytes':1000,'files_sha256':{p.name:audit.digest(p) for p in result.iterdir()}}
             write(result/'remote_result.json',envelope)
-            descriptor=result_transport.pack(result,list(result.iterdir()),parts,binding)
+            descriptor=result_transport.pack(result,list(result.iterdir()),parts,binding,limits=limits)
             state={'status':'complete','worker_status':'complete','submitted_jobs':1,'job_id':'123','freeze_sha256':freeze_sha,
                 'input_zip_sha256':audit.digest(bundle/'science_input.zip'),
                 'result_parts':descriptor['parts'],'aggregate_returned_zip_bytes':descriptor['total_zip_bytes'],
@@ -320,6 +320,7 @@ class StageContractTests(unittest.TestCase):
                 'slurm_accounting':'123|COMPLETED|0:0|1|16G|8|90|\n','result_delivery_manifest_sha256':state['result_delivery_manifest_sha256'],'result_parts':descriptor['parts']}
             state['final_audit_sha256']=write(bundle/'science_final_audit.json',final);write(bundle/'science_state.json',state)
             passed=audit.audit_delivery(bundle,'science');self.assertEqual(passed['status'],'pass');self.assertEqual(passed['files_streamed_and_matched'],3)
+            self.assertEqual(passed['archive_aggregate_cap_bytes'],256*audit.MIB)
             (frozen/'__pycache__').mkdir();(frozen/'__pycache__/dummy.cpython-311.pyc').write_bytes(b'generated cache fixture only')
             with self.assertRaises(ValueError):audit.audit_delivery(bundle,'science')
             (frozen/'__pycache__/dummy.cpython-311.pyc').unlink()
@@ -332,5 +333,98 @@ class StageContractTests(unittest.TestCase):
             with self.assertRaises(ValueError):audit.audit_delivery(bundle,'science')
             (parts/'extra.zip').unlink();(frozen/'dummy.py').write_text('source changed')
             with self.assertRaises(ValueError):audit.audit_delivery(bundle,'science')
+
+    def test_current_continuation_config_and_unmodified_original_false_flags(self):
+        cfg=audit.audit_continuation_config(self.here/'development_config.json')
+        self.assertEqual(cfg['phase'],'development');self.assertEqual(cfg['library_count'],64)
+        original=audit.load_json(self.here/cfg['stage_binding']['original_preflight_summary_path'])
+        self.assertFalse(original['scientific_admission_pass']);self.assertEqual(original['development_fields_generated'],0)
+
+    def test_actual_development_certificate_exports_feed_science_CLI_without_fields(self):
+        import continuation_driver as driver
+        import preflight_worker
+        from contextlib import ExitStack
+        class NoFieldBoundary(Exception):pass
+        class Memory:
+            peak=1000
+            def __enter__(self):return self
+            def __exit__(self,*args):pass
+        original_cfg=audit.load_json(self.here/'development_config.json')
+        for stop in (False,True):
+            with self.subTest(stop=stop),tempfile.TemporaryDirectory() as temp:
+                base=Path(temp);output=base/'saved';output.mkdir()
+                differences=(10*np.sin(np.arange(64))).tolist() if stop else [0.]*64
+                (output/'records.json').write_text('[]');(output/'artifact_manifest.json').write_text('{}')
+                plan=preflight_worker.variance_only_plan(differences)
+                plan.update(library_seeds=list(range(202612076300,202612076364)),development_records_sha256=audit.digest(output/'records.json'),
+                    rule_source_sha256=original_cfg['implementation_sha256']['preflight_worker.py'])
+                (output/'development_power_plan.json').write_text(json.dumps(plan));chosen=plan['selected_library_count'];admitted=chosen is not None
+                summary={'completed':True,'development_status':'pass' if admitted else 'power_nonpass','scientific_admission_pass':admitted,
+                    'chosen_library_count':chosen,'selected_library_count':chosen,'completed_episodes':256,'development_fields_generated':64,'scientific_fields_generated':0,
+                    'development_power_plan_file':'development_power_plan.json','development_power_plan_sha256':audit.digest(output/'development_power_plan.json'),
+                    'development_records_sha256':audit.digest(output/'records.json'),**driver.provenance(original_cfg)}
+                for name,row in [('development_summary.json',summary),('continuation_summary.json',summary),('continuation_provenance.json',driver.provenance(original_cfg)),
+                        ('diagnostics.json',{'continuation_phase':'development','original_preflight_status':'resource_nonpass','operational_admission_pass':True,'scientific_admission_pass':admitted})]:
+                    (output/name).write_text(json.dumps(row))
+                with patch.object(audit,'audit_manifest',return_value={'fixture_only':True}),patch.object(audit,'audit_study',return_value={'episodes':256,'paired_deltas':differences,'property_receipts':5120,'source_receipts':2560,'adaptive_decisions':3584}):
+                    certificate=audit.audit_continuation_development(output,self.here/'development_config.json')
+                self.assertEqual(certificate['status'],'pass');self.assertEqual(certificate['scientific_admission_pass'],admitted);self.assertEqual(certificate['chosen_library_count'],chosen)
+                for name in ('model_specification','policy_specification','scientific_spec_sha256','operational_settings','operational_sha256',
+                        'development_summary_sha256','development_power_plan_sha256','continuation_admission_sha256'):self.assertIn(name,certificate)
+                if stop:continue
+                # Feed the ACTUAL exported certificate to the actual science
+                # CLI, stopping exactly before any study/prior/field call.
+                frozen=base/'future_science';frozen.mkdir();cfg=copy.deepcopy(original_cfg);cfg.update(phase='science',library_count=chosen,expected_episodes=4*chosen)
+                for name in set(cfg['inputs_sha256'])|set(cfg['implementation_sha256'])|{'continuation_driver.py'}:shutil.copyfile(self.here/name,frozen/name)
+                for certcase in ('valid','missing_model','missing_policy','wrong_spec'):
+                    actual=copy.deepcopy(certificate)
+                    if certcase=='missing_model':actual.pop('model_specification')
+                    if certcase=='missing_policy':actual.pop('policy_specification')
+                    if certcase=='wrong_spec':actual['scientific_spec_sha256']='0'*64
+                    for key,name,row in [('development_summary','devsummary.json',summary),('development_power_plan','devplan.json',plan),('development_certificate','devcert.json',actual)]:
+                        (frozen/name).write_text(json.dumps(row));sha=audit.digest(frozen/name)
+                        cfg['inputs_sha256'][name]=sha;cfg['stage_binding'][key+'_path']=name;cfg['stage_binding'][key+'_sha256']=sha
+                    (frozen/'config.json').write_text(json.dumps(cfg))
+                    with ExitStack() as stack:
+                        stack.enter_context(patch.object(driver,'HERE',frozen));stack.enter_context(patch.dict(os.environ,{'SLURM_JOB_ID':'1'}))
+                        stack.enter_context(patch('sys.argv',['continuation_driver.py','--config',str(frozen/'config.json'),'--output',str(frozen/'never_generated')]))
+                        stack.enter_context(patch.object(driver,'MemoryMonitor',Memory))
+                        run=stack.enter_context(patch.object(driver.common,'run_study',side_effect=NoFieldBoundary))
+                        stack.enter_context(patch.object(driver.gen,'generate_library',side_effect=AssertionError('No registered fields')))
+                        stack.enter_context(patch.object(driver.common.gp,'build_priors',side_effect=AssertionError('No prior/gate rerun')))
+                        with self.assertRaises(NoFieldBoundary if certcase=='valid' else ValueError):driver.main()
+                        self.assertEqual(run.call_count,1 if certcase=='valid' else 0)
+                    self.assertFalse((frozen/'never_generated').exists())
+
+    def test_continuation_384_delivery_requires_exact_new_spec_config_and_rejects_tampering(self):
+        import result_transport
+        def write(path,row):path.write_text(json.dumps(row));return audit.digest(path)
+        with tempfile.TemporaryDirectory() as temp:
+            bundle=Path(temp);frozen=bundle/'frozen_development';frozen.mkdir();result=bundle/'development_result';result.mkdir();parts=bundle/'development_result_parts';parts.mkdir()
+            cfg=audit.load_json(self.here/'development_config.json')
+            for name in set(cfg['inputs_sha256'])|set(cfg['implementation_sha256'])|{'continuation_driver.py','development_config.json'}:
+                shutil.copyfile(self.here/name,frozen/name)
+            limits={'raw_group_bytes':64*audit.MIB,'part_zip_bytes':128*audit.MIB,'total_zip_bytes':384*audit.MIB,'maximum_parts':9}
+            freeze={'experiment_number':66,'phase':'development','maximum_submitted_jobs':1,'remote_inputs':{},
+                'limits':{'cpus':8,'memory_mib':16384,'slurm_minutes':45,'worker_seconds':2400},
+                'inputs_sha256':{p.name:audit.digest(p) for p in frozen.iterdir()},'archive_layout':{'format':'p5_bounded_result_parts_v1',**limits}}
+            freeze_sha=write(frozen/'freeze.json',freeze);binding={'phase':'development','slurm_job_id':'123','freeze_sha256':freeze_sha}
+            write(result/'process_group_guard.json',{'passed':True,'scientific_fields_generated':0})
+            (result/'saved_payload.txt').write_text('Metadata-only operational fixture, no generated fields.\n')
+            envelope=binding|{'status':'complete','returncode':0,'whole_process_group_stopped':True,'raw_outputs_in_home':False,
+                'elapsed_seconds':.5,'peak_process_group_rss_bytes':1000,'files_sha256':{p.name:audit.digest(p) for p in result.iterdir()}}
+            write(result/'remote_result.json',envelope)
+            descriptor=result_transport.pack(result,list(result.iterdir()),parts,binding,limits=limits)
+            state={'status':'complete','worker_status':'complete','submitted_jobs':1,'job_id':'123','freeze_sha256':freeze_sha,
+                'result_parts':descriptor['parts'],'aggregate_returned_zip_bytes':descriptor['total_zip_bytes'],
+                'result_delivery_manifest_sha256':audit.digest(parts/'result_parts.json')}
+            final={'phase':'development','job_id':'123','freeze_sha256':freeze_sha,'all_checks_pass':True,'checks':{'no_active_stage_job':True,'fixture_only':True},
+                'slurm_accounting':'123|COMPLETED|0:0|1|16G|8|45|\n','result_delivery_manifest_sha256':state['result_delivery_manifest_sha256'],'result_parts':descriptor['parts']}
+            state['final_audit_sha256']=write(bundle/'development_final_audit.json',final);write(bundle/'development_state.json',state)
+            passed=audit.audit_delivery(bundle,'development');self.assertEqual(passed['archive_aggregate_cap_bytes'],384*audit.MIB)
+            self.assertEqual(passed['operational_protocol'],'delivery_continuation')
+            # Even a fully rehashed freeze cannot substitute another allocation.
+            freeze['limits']['worker_seconds']=4800;state['freeze_sha256']=write(frozen/'freeze.json',freeze);write(bundle/'development_state.json',state)
+            with self.assertRaises(ValueError):audit.audit_delivery(bundle,'development')
 
 if __name__=='__main__':unittest.main()

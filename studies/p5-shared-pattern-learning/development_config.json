@@ -1,0 +1,142 @@
+{
+  "schema_version": "p5_e66_delivery_continuation_v1",
+  "phase": "development",
+  "implementation_sha256": {
+    "generator.py": "e39f6164fc48ed39a2a9a7e1f1a030119c82b60f5ed10ad200c402873d821489",
+    "joint_gp.py": "ddc2a952998e7e82ccf704b288309552d36128e1e775094d1534807aa292a02b",
+    "controller.py": "e7b0d12be4fbbd3a2f5cac9bf51a3b7aa854dc2a5ef82d89768720356334130e",
+    "worker.py": "fbc89e24794b19049e013505e5e21008bf7ecd18fdd6e56a2942b0fb4f4a7b0d",
+    "preflight_worker.py": "7c0463d1ffa6956867fba71dc7b51dc567e60413ccee7e89bbec3fb34d885239",
+    "resource_fixture.py": "3dc994c6c7bbcc8a79ba314a1685e71ea2236348a05118d4b50280155bc27eda"
+  },
+  "settings": {
+    "pool_size": 351,
+    "starts": 1,
+    "start_seed": 2026120502,
+    "model_specification": {
+      "id": "finite_two_model_shared_pattern",
+      "kernel": {
+        "kernel": "matern52",
+        "lengthscales": [
+          0.12,
+          0.45
+        ],
+        "component_variance": 1.0,
+        "latent_diagonal_residual": 1e-10,
+        "observation_noise_variance": 0.0,
+        "known_mean": 0.0
+      },
+      "pattern_prior": [
+        0.5,
+        0.5
+      ],
+      "property_source_relation": "independent_given_shared_pattern",
+      "null": "independent_source_pattern_exact_factorization",
+      "empirical_centering_scaling": false,
+      "source_is": "scalar_mechanism_abstraction_not_physical_XRD"
+    },
+    "policy_specification": {
+      "id": "exact_posterior_weighted_component_EI",
+      "arms": [
+        "property_only_ei",
+        "shared_pattern_ei",
+        "independent_source_null_ei",
+        "known_pattern_oracle_ei"
+      ],
+      "experiment_budget": 20,
+      "initial_experiments": 6,
+      "candidate_set": 351,
+      "tie_policy": "lowest_global_ID",
+      "structure_available": "only_after_selected_material_synthesis",
+      "known_pattern_arm": "oracle_reference_not_upper_bound"
+    },
+    "science_master_seed": 2026120710,
+    "science_library_base": 202612076000,
+    "development_master_seed": 2026120711,
+    "development_library_base": 202612076300,
+    "resource_master_seed": 9026120712,
+    "resource_library_base": 902612076500,
+    "development_libraries": 64,
+    "maximum_resource_libraries": 256,
+    "scientific_cohorts": [
+      128,
+      256
+    ],
+    "prior_affinity_minimum": 0.6,
+    "prior_replica_affinity_reduction_minimum": 0.05,
+    "development_bootstrap_seed": 2026120714,
+    "development_SD_bootstrap_replicates": 20000,
+    "development_SD_quantile": 0.95,
+    "development_SD_floor": 0.1,
+    "SD_planning_inflation": 1.25,
+    "planning_effect_distance": 0.05,
+    "planning_true_effect": -0.1,
+    "planning_power": 0.8,
+    "bootstrap_seed": 2026120713,
+    "bootstrap_replicates": 20000,
+    "primary_quantiles": [
+      0.025,
+      0.975
+    ],
+    "registered_worthwhile_threshold": -0.05,
+    "workers": 8,
+    "BLAS_threads": 1,
+    "forecast_arrays": [
+      "component_mean",
+      "component_variance",
+      "component_ei",
+      "weights",
+      "ei",
+      "eligible"
+    ],
+    "forecast_dtype": "float64_except_eligible_bool",
+    "forecast_aliasing": "exact_null_same_library_whole_NPZ_v1",
+    "resource_elapsed_threshold": 4200,
+    "stage_worker_seconds": 4800,
+    "raw_output_cap_bytes": 536870912,
+    "zip_aggregate_cap_bytes": 268435456,
+    "zip_part_cap_bytes": 134217728,
+    "maximum_zip_parts": 9
+  },
+  "operational_sha256": {
+    "continuation_driver.py": "a6c4abc9f87f66dad3b3946a6f336ab3552d344f852c4b27fbecc0af1c7439d9"
+  },
+  "inputs_sha256": {
+    "SCIENTIFIC_SPEC.json": "b6fbd3646bdd0221e38c7a18687953dd968581e1635a84ffe36d60b63c45c1b5",
+    "CONTINUATION_SPEC.json": "d8912f2069655fc068fbe504bda72cd262bb444562d9ab62152edcda7c94f0d5",
+    "OPERATIONAL_AMENDMENT.md": "e8b52f9dbe0a950e9951350a0aee5e0df95f75bdd4f8eb2afa15731ff00c8aa9",
+    "continuation_admission.json": "616dc22de61053dfad1f542f96370271c372eb6da71c3fa3b12ed8456517984c",
+    "original_preflight_config.json": "95668c56d16a5ad3cd0baa0ab0327b17f847c64c4c4ca3d4a0bb63f550bf8360",
+    "original_preflight_summary.json": "7b5ab3e9eb5eabea2bde0e3a470a78af22072deedf35057b1d7a1b4891c43f05",
+    "original_preflight_manifest.json": "3619c3e4dd1fc972a78a30a862a5e0240265b9c22c39515a32eb6e99630e5b09",
+    "original_preflight_audit.json": "8d739e5b48f181ee23cfcc7e60c85f41e77a03a2188ffa5bfbe517327c95add0",
+    "original_prior_gate.json": "2bf9fe51ef1273b1f404630855ddaf455da316bb669649970a71385265bda161",
+    "original_resource_proof.json": "83773d29fa84866e018d9faa2262f25ff8ac07cee1b3a238010aebbb5e26f5ec"
+  },
+  "pool_size": 351,
+  "starts": 1,
+  "library_count": 64,
+  "expected_episodes": 256,
+  "stage_binding": {
+    "scientific_spec_path": "SCIENTIFIC_SPEC.json",
+    "scientific_spec_sha256": "b6fbd3646bdd0221e38c7a18687953dd968581e1635a84ffe36d60b63c45c1b5",
+    "continuation_spec_path": "CONTINUATION_SPEC.json",
+    "continuation_spec_sha256": "d8912f2069655fc068fbe504bda72cd262bb444562d9ab62152edcda7c94f0d5",
+    "operational_amendment_path": "OPERATIONAL_AMENDMENT.md",
+    "operational_amendment_sha256": "e8b52f9dbe0a950e9951350a0aee5e0df95f75bdd4f8eb2afa15731ff00c8aa9",
+    "continuation_admission_path": "continuation_admission.json",
+    "continuation_admission_sha256": "616dc22de61053dfad1f542f96370271c372eb6da71c3fa3b12ed8456517984c",
+    "original_preflight_config_path": "original_preflight_config.json",
+    "original_preflight_config_sha256": "95668c56d16a5ad3cd0baa0ab0327b17f847c64c4c4ca3d4a0bb63f550bf8360",
+    "original_preflight_summary_path": "original_preflight_summary.json",
+    "original_preflight_summary_sha256": "7b5ab3e9eb5eabea2bde0e3a470a78af22072deedf35057b1d7a1b4891c43f05",
+    "original_preflight_manifest_path": "original_preflight_manifest.json",
+    "original_preflight_manifest_sha256": "3619c3e4dd1fc972a78a30a862a5e0240265b9c22c39515a32eb6e99630e5b09",
+    "original_preflight_audit_path": "original_preflight_audit.json",
+    "original_preflight_audit_sha256": "8d739e5b48f181ee23cfcc7e60c85f41e77a03a2188ffa5bfbe517327c95add0",
+    "original_prior_gate_path": "original_prior_gate.json",
+    "original_prior_gate_sha256": "2bf9fe51ef1273b1f404630855ddaf455da316bb669649970a71385265bda161",
+    "original_resource_proof_path": "original_resource_proof.json",
+    "original_resource_proof_sha256": "83773d29fa84866e018d9faa2262f25ff8ac07cee1b3a238010aebbb5e26f5ec"
+  }
+}

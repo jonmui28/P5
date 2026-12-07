@@ -1,0 +1,152 @@
+{
+  "schema_version": "p5_e66_delivery_continuation_spec_v1",
+  "experiment_number": 66,
+  "status": "prospective_operational_continuation_pending_independent_execution_review",
+  "scientific_spec_sha256": "b6fbd3646bdd0221e38c7a18687953dd968581e1635a84ffe36d60b63c45c1b5",
+  "original_implementation_sha256": {
+    "generator.py": "e39f6164fc48ed39a2a9a7e1f1a030119c82b60f5ed10ad200c402873d821489",
+    "joint_gp.py": "ddc2a952998e7e82ccf704b288309552d36128e1e775094d1534807aa292a02b",
+    "controller.py": "e7b0d12be4fbbd3a2f5cac9bf51a3b7aa854dc2a5ef82d89768720356334130e",
+    "worker.py": "fbc89e24794b19049e013505e5e21008bf7ecd18fdd6e56a2942b0fb4f4a7b0d",
+    "preflight_worker.py": "7c0463d1ffa6956867fba71dc7b51dc567e60413ccee7e89bbec3fb34d885239",
+    "resource_fixture.py": "3dc994c6c7bbcc8a79ba314a1685e71ea2236348a05118d4b50280155bc27eda"
+  },
+  "model_specification": {
+    "id": "finite_two_model_shared_pattern",
+    "kernel": {
+      "kernel": "matern52",
+      "lengthscales": [
+        0.12,
+        0.45
+      ],
+      "component_variance": 1.0,
+      "latent_diagonal_residual": 1e-10,
+      "observation_noise_variance": 0.0,
+      "known_mean": 0.0
+    },
+    "pattern_prior": [
+      0.5,
+      0.5
+    ],
+    "property_source_relation": "independent_given_shared_pattern",
+    "null": "independent_source_pattern_exact_factorization",
+    "empirical_centering_scaling": false,
+    "source_is": "scalar_mechanism_abstraction_not_physical_XRD"
+  },
+  "policy_specification": {
+    "id": "exact_posterior_weighted_component_EI",
+    "arms": [
+      "property_only_ei",
+      "shared_pattern_ei",
+      "independent_source_null_ei",
+      "known_pattern_oracle_ei"
+    ],
+    "experiment_budget": 20,
+    "initial_experiments": 6,
+    "candidate_set": 351,
+    "tie_policy": "lowest_global_ID",
+    "structure_available": "only_after_selected_material_synthesis",
+    "known_pattern_arm": "oracle_reference_not_upper_bound"
+  },
+  "operational_settings": {
+    "cpus": 8,
+    "memory_mib": 16384,
+    "slurm_minutes": 45,
+    "worker_seconds": 2400,
+    "maximum_new_allocations": {
+      "development": 1,
+      "science": 1
+    },
+    "remaining_slurm_minutes_total": 90,
+    "minimum_home_free_mib": 512,
+    "minimum_private_scratch_free_mib": 4096,
+    "raw_output_cap_bytes": 536870912,
+    "zip_aggregate_cap_bytes": 402653184,
+    "zip_part_cap_bytes": 134217728,
+    "maximum_zip_parts": 9,
+    "logical_group_bytes": 67108864,
+    "common_metadata_cap_bytes": 3145728,
+    "descriptor_cap_bytes": 4194304,
+    "process_tree_rss_cap_bytes": 12884901888,
+    "BLAS_threads": 1,
+    "resource_projection_seconds_cap": 1800,
+    "original_preflight_result": "resource_nonpass_preserved"
+  },
+  "development_libraries": 64,
+  "scientific_cohorts": [
+    128,
+    256
+  ],
+  "original_status_preserved": {
+    "job_id": "184776",
+    "preflight_status": "resource_nonpass",
+    "all_preflight_checks_pass": false,
+    "scientific_admission_pass": false,
+    "development_fields_generated": 0,
+    "scientific_fields_generated": 0,
+    "allowed_original_failed_check": "combined_empirical_ZIP_within256MiB",
+    "old_allocation_or_archive_nonpass_relabelled_as_pass": false
+  },
+  "budget_accounting": {
+    "original_consumed_Slurm_minutes": 90,
+    "original_consumed_worker_seconds": 4800,
+    "new_development_Slurm_minutes": 45,
+    "conditional_science_Slurm_minutes": 45,
+    "new_worker_seconds_each": 2400,
+    "total_Slurm_minutes": 180,
+    "total_worker_seconds": 9600,
+    "maximum_total_submitted_allocations": 3,
+    "original_unconsumed90minute_route_replaced_not_additional": true
+  },
+  "unchanged_science": {
+    "theta_and_source_laws": "Original scientific SPEC exactly",
+    "geometry_start_models_acquisition_observation_count": true,
+    "all_random_namespaces_and_purposes": true,
+    "DEV_SDonly_rule_64_to_128_256_STOP": true,
+    "primary_contrast_margin_CI_bootstrap": true,
+    "no_resource_field_or_episode_rerun": true,
+    "no_model_setting_monkeypatch_or_runtime_six_edit": true
+  },
+  "allowed_core_calls": {
+    "development": {
+      "function": "worker.run_study",
+      "libraries": 64,
+      "purpose": "development",
+      "library_seed_base": 202612076300,
+      "master_seed": 2026120711
+    },
+    "science": {
+      "function": "worker.run_study",
+      "libraries": "chosen by independently audited original variance rule:128or256",
+      "purpose": "scientific",
+      "library_seed_base": 202612076000,
+      "master_seed": 2026120710
+    },
+    "variance_rule": "unchanged preflight_worker.variance_only_plan on64sorted-library paired terminal differences",
+    "public_prior_initialization_and_original_serialization_sealing_only": true
+  },
+  "resource_reuse": {
+    "original_prior_and_complete256_resource_integrity_audits_required": true,
+    "resource_failure_must_be_exactly_original_combined_archive_projection": true,
+    "new_admission_must_not_forge_old_pass": true,
+    "development_runtime_projection": "300+1.25*(64/256)*original_resource_elapsed_seconds",
+    "science_runtime_projection": "300+1.25*original_resource_elapsed_seconds",
+    "each_projection_seconds_at_most": 1800,
+    "development_ZIP_projection": "ceil(1.10*(64/256)*original_resource_ZIP_bytes)+27MiB+24MiB",
+    "science_ZIP_projection": "ceil(1.10*original_resource_ZIP_bytes)+27MiB+24MiB",
+    "each_ZIP_projection_at_most_bytes": 402653184,
+    "empirical_not_formal_walltime_or_compression_guarantee": true
+  },
+  "certificates_and_reporting": {
+    "separate_exact_source_review_each_new_phase": true,
+    "maximum_formal_review_passes_each": 3,
+    "submitted_partial_or_uncertain_new_start_consumes_stage": true,
+    "new_scientific_admission_requires_fresh_DEV64_and_independent_variance_rule_audit": true,
+    "no_fake_or_DEV_mean_winrate_subgroup_or_oracleorder_selection": true,
+    "full_original_falseflag_and_amendment_lineage_required": true,
+    "all_four_absolute_science_arms_one_registered_primary": true,
+    "no_FINDINGS_or_public_summary_until_continuation_terminal_and_audited": true,
+    "old_reports_source_protocols_and_evidence_untouched": true
+  },
+  "source_config_approval_and_amendment_backhashes": "External root-owned freeze/config/review receipts; not embedded here to avoid circularity"
+}

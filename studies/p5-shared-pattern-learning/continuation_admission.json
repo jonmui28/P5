@@ -1,0 +1,124 @@
+{
+  "schema_version": "p5_e66_delivery_continuation_admission_v1",
+  "admitted": true,
+  "all_checks_pass": true,
+  "execution_approved": false,
+  "scope": "Independent prospective operational admission only; each actual DEV/science start requires separate exact-source stage approval and fresh headroom checks. Original nonpass remains unchanged.",
+  "implementation_sha256": {
+    "generator.py": "e39f6164fc48ed39a2a9a7e1f1a030119c82b60f5ed10ad200c402873d821489",
+    "joint_gp.py": "ddc2a952998e7e82ccf704b288309552d36128e1e775094d1534807aa292a02b",
+    "controller.py": "e7b0d12be4fbbd3a2f5cac9bf51a3b7aa854dc2a5ef82d89768720356334130e",
+    "worker.py": "fbc89e24794b19049e013505e5e21008bf7ecd18fdd6e56a2942b0fb4f4a7b0d",
+    "preflight_worker.py": "7c0463d1ffa6956867fba71dc7b51dc567e60413ccee7e89bbec3fb34d885239",
+    "resource_fixture.py": "3dc994c6c7bbcc8a79ba314a1685e71ea2236348a05118d4b50280155bc27eda"
+  },
+  "operational_sha256": {
+    "continuation_driver.py": "a6c4abc9f87f66dad3b3946a6f336ab3552d344f852c4b27fbecc0af1c7439d9"
+  },
+  "scientific_spec_sha256": "b6fbd3646bdd0221e38c7a18687953dd968581e1635a84ffe36d60b63c45c1b5",
+  "model_specification": {
+    "id": "finite_two_model_shared_pattern",
+    "kernel": {
+      "kernel": "matern52",
+      "lengthscales": [
+        0.12,
+        0.45
+      ],
+      "component_variance": 1.0,
+      "latent_diagonal_residual": 1e-10,
+      "observation_noise_variance": 0.0,
+      "known_mean": 0.0
+    },
+    "pattern_prior": [
+      0.5,
+      0.5
+    ],
+    "property_source_relation": "independent_given_shared_pattern",
+    "null": "independent_source_pattern_exact_factorization",
+    "empirical_centering_scaling": false,
+    "source_is": "scalar_mechanism_abstraction_not_physical_XRD"
+  },
+  "policy_specification": {
+    "id": "exact_posterior_weighted_component_EI",
+    "arms": [
+      "property_only_ei",
+      "shared_pattern_ei",
+      "independent_source_null_ei",
+      "known_pattern_oracle_ei"
+    ],
+    "experiment_budget": 20,
+    "initial_experiments": 6,
+    "candidate_set": 351,
+    "tie_policy": "lowest_global_ID",
+    "structure_available": "only_after_selected_material_synthesis",
+    "known_pattern_arm": "oracle_reference_not_upper_bound"
+  },
+  "operational_settings": {
+    "cpus": 8,
+    "memory_mib": 16384,
+    "slurm_minutes": 45,
+    "worker_seconds": 2400,
+    "maximum_new_allocations": {
+      "development": 1,
+      "science": 1
+    },
+    "remaining_slurm_minutes_total": 90,
+    "minimum_home_free_mib": 512,
+    "minimum_private_scratch_free_mib": 4096,
+    "raw_output_cap_bytes": 536870912,
+    "zip_aggregate_cap_bytes": 402653184,
+    "zip_part_cap_bytes": 134217728,
+    "maximum_zip_parts": 9,
+    "logical_group_bytes": 67108864,
+    "common_metadata_cap_bytes": 3145728,
+    "descriptor_cap_bytes": 4194304,
+    "process_tree_rss_cap_bytes": 12884901888,
+    "BLAS_threads": 1,
+    "resource_projection_seconds_cap": 1800,
+    "original_preflight_result": "resource_nonpass_preserved"
+  },
+  "allowed_original_failed_check": "combined_empirical_ZIP_within256MiB",
+  "operational_amendment_sha256": "e8b52f9dbe0a950e9951350a0aee5e0df95f75bdd4f8eb2afa15731ff00c8aa9",
+  "continuation_spec_sha256": "d8912f2069655fc068fbe504bda72cd262bb444562d9ab62152edcda7c94f0d5",
+  "original_input_sha256": {
+    "original_preflight_config": "95668c56d16a5ad3cd0baa0ab0327b17f847c64c4c4ca3d4a0bb63f550bf8360",
+    "original_preflight_summary": "7b5ab3e9eb5eabea2bde0e3a470a78af22072deedf35057b1d7a1b4891c43f05",
+    "original_preflight_manifest": "3619c3e4dd1fc972a78a30a862a5e0240265b9c22c39515a32eb6e99630e5b09",
+    "original_preflight_audit": "8d739e5b48f181ee23cfcc7e60c85f41e77a03a2188ffa5bfbe517327c95add0",
+    "original_prior_gate": "2bf9fe51ef1273b1f404630855ddaf455da316bb669649970a71385265bda161",
+    "original_resource_proof": "83773d29fa84866e018d9faa2262f25ff8ac07cee1b3a238010aebbb5e26f5ec"
+  },
+  "resource_projection": {
+    "development_runtime_upper_seconds": 305.26780843851157,
+    "science_runtime_upper_seconds": 321.07123375404626,
+    "development_zip_upper_bytes": 111305728,
+    "science_zip_upper_bytes": 284790782,
+    "runtime_method": "Saved maximum256 workload,1.25 empiricalfactor+300; DEVratio.25,science usesfull256 evenwhenN128",
+    "ZIP_method": "Saved maximum256 ZIP,1.10 empiricalfactor+27MiB repeatedmetadata+24MiB outer/global reserve; DEVratio.25; not a formalcompressionguarantee"
+  },
+  "checks": {
+    "original_six_unchanged": true,
+    "original_scientific_spec_unchanged": true,
+    "concrete_driver_spec_amendment_exact": true,
+    "original_mathematical_and_delivery_integrity": true,
+    "original_false_admission_and_no_development_science_preserved": true,
+    "exact_prior_resource_summary_manifest_lineage": true,
+    "reuse_prior_gate_without_rerun": true,
+    "only_original_failure_is_archive_projection": true,
+    "no_rehearsal_or_registered_episode_rerun": true,
+    "same_total_allocation_allowance": true,
+    "exact_new_operational_limits": true,
+    "scientific_models_policy_Nrule_namespaces_unchanged": true,
+    "new_separate_stage_resource_admission": true,
+    "fresh_home512_readiness_record": true
+  },
+  "original_delivery_audit_sha256": "5270cbed102ced2989bd31d26439d458708f4df713f3d56d8028b1837c62d79d",
+  "original_preflight_final_audit_sha256": "889c20b52a5e70260ac6d6d84b38bb436b7c6ab1047197a3c3003e212140bff1",
+  "headroom_preflight_sha256": "e32cc26a020bf5ecf11a9ee3b7c51d63000c2cba68f2186e56bf014663634916",
+  "original_status": "resource_nonpass",
+  "original_scientific_admission_pass": false,
+  "test_scope": "Six metadata/call-contract continuation fixtures PASS1.898sec; no native prior/field generation",
+  "preserved_original_episode_count": 1024,
+  "new_field_draws": 0,
+  "reviewer_verifier_sha256": "f667a5362390a7ddadedca0cd0ea3b883d28aa42c785d8ebaae0fb1bed15b179"
+}

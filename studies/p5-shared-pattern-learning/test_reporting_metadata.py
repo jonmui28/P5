@@ -35,4 +35,15 @@ for lo,hi,supported,excluded in [(-.2,-.06,True,False),(-.04,.1,False,True),
 assert 'unresolved' in m.conclusion(False,False)
 assert 'not universal' in m.conclusion(False,True)
 assert 'fixedEI/count20' in m.conclusion(True,False)
+base={'completed':True,'development_fields_generated':64,'scientific_fields_generated':0,
+    'completed_episodes':256,'original_preflight_status':'resource_nonpass','original_scientific_admission_pass':False}
+for n in (128,256):
+    saved={**base,'development_status':'pass','scientific_admission_pass':True,'chosen_library_count':n}
+    assert m.development_outcome(saved)==('pass',n)
+    rejected(lambda:m.development_outcome({**saved,'original_scientific_admission_pass':True}))
+    rejected(lambda:m.development_outcome({**saved,'chosen_library_count':32}))
+for status in ('power_nonpass','resource_nonpass'):
+    saved={**base,'development_status':status,'scientific_admission_pass':False,'chosen_library_count':None}
+    assert m.development_outcome(saved)==(status,None)
+    rejected(lambda:m.development_outcome({**saved,'scientific_admission_pass':True,'chosen_library_count':128}))
 print('PASS E66 report metadata/strict thresholds/stops; no GP import, gate, RNG, field or report execution.')

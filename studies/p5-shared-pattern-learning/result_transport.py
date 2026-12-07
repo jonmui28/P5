@@ -11,7 +11,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 MIB = 1024**2
 LIMITS = {'raw_group_bytes':64*MIB, 'part_zip_bytes':128*MIB,
-          'total_zip_bytes':256*MIB, 'maximum_parts':9}
+          'total_zip_bytes':384*MIB, 'maximum_parts':9}
 SCHEMA = 'p5_bounded_result_parts_v1'
 PART = re.compile(r'result-part-[0-9]{3}\.zip\Z')
 META = 'RESULT_DELIVERY.json'

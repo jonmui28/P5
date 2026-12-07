@@ -1,8 +1,8 @@
 {
   "verified": true,
   "repository": "https://github.com/jonmui28/P5",
-  "verified_commit": "0676c5a71bc35f7a627e7fc6a659c7ff766d2d48",
-  "remote_tree_sha": "8e1eb51613025d0c6d9a9da08aeb10fdbbc70120",
+  "verified_commit": "26254bc087cc038314be7255c54c631a919a68fe",
+  "remote_tree_sha": "8143e539ae41ee41253debc8303216d20d234251",
   "archives": [
     {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
@@ -58,6 +58,13 @@
       "git_blob_sha": "b3222a535721e4daa639972eb3587b8a70391683",
       "bytes": 9522346,
       "sha256": "5d9bee26a557bab22d211610a728b6cecff0e707d1b5b46a7be83019edbe5a30",
+      "verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0066-shared-pattern-learning-checkpoint-development-part-01.zip",
+      "git_blob_sha": "f97d75f9ffed039e3f023d86828fc31a036f7936",
+      "bytes": 54301896,
+      "sha256": "3ab7deca8d0af61e50a951c34247567cb3b8071b71f3c989cef22cfbbd6622b9",
       "verified": true
     },
     {
@@ -145,7 +152,7 @@
       "verified": true
     }
   ],
-  "archive_count": 20,
-  "total_archive_bytes": 747129869,
+  "archive_count": 21,
+  "total_archive_bytes": 801431765,
   "verification_method": "GitHub REST tree blob SHA/size equals streamed local Git blob hash and SHA256 manifest for every archive."
 }

@@ -699,6 +699,65 @@ def audit_continuation_development(output,config_path):
         'audit_scope':'Every saved DEV64 full20 four-arm episode, source Lxi/posteriors/component weighted EI/receipts/curves/null identity, exact original variance-only bootstrap/cohort and operational lineage. No new scientific GP draw; DEV mean/sign cannot affect admission.'}
 
 
+def audit_continuation_science_prerequisites(config,root):
+    root=Path(root);rows={};paths={}
+    for key in ('development_summary','development_power_plan','development_certificate'):
+        name=config['stage_binding'][key+'_path'];path=checked_path(root,name)
+        require(digest(path)==config['stage_binding'][key+'_sha256']==config['inputs_sha256'][name],'Exact audited DEV prerequisite copy '+key)
+        rows[key]=load_json(path);paths[key]=path
+    summary=rows['development_summary'];plan=rows['development_power_plan'];certificate=rows['development_certificate'];n=config['library_count']
+    require(certificate['schema_version']=='p5_e66_continuation_development_audit_v1' and certificate['phase']=='development' and
+        certificate['status']=='pass' and certificate['all_independent_checks_pass'] is True and certificate['scientific_admission_pass'] is True and
+        certificate['chosen_library_count']==certificate['selected_library_count']==summary['chosen_library_count']==summary['selected_library_count']==n and
+        certificate['development_summary_sha256']==digest(paths['development_summary']) and
+        certificate['development_power_plan_sha256']==summary['development_power_plan_sha256']==digest(paths['development_power_plan']),
+        'Independent DEV integrity/admission and exact variance-only cohort required')
+    require(summary['completed'] is True and summary['development_status']=='pass' and summary['scientific_admission_pass'] is True and
+        summary['development_fields_generated']==64 and summary['scientific_fields_generated']==0 and summary['completed_episodes']==256 and
+        certificate['episodes']==256 and certificate['independent_libraries']==64 and certificate['property_receipts']==5120 and
+        certificate['source_receipts']==2560 and certificate['adaptive_decisions']==3584,'Complete audited DEV64 source/trajectory scope')
+    provenance=continuation_provenance(config)
+    require(all(summary[k]==v and certificate[k]==v for k,v in provenance.items()),'Unchanged original scientific and amended operational contract after DEV')
+    require(plan['library_seeds']==list(range(202612076300,202612076364)) and plan['passed'] is True and
+        plan['selected_library_count']==n and plan['rule_source_sha256']==config['implementation_sha256']['preflight_worker.py'],
+        'Exact registered independent DEV library order and original variance-rule bytes')
+    close(np.asarray(plan['paired_differences']),np.asarray(certificate['paired_deltas']),'Audited DEV variance inputs, no confirmation data')
+    selected=independent_size_plan(plan['paired_differences'])
+    require(selected['selected_library_count']==certificate['power_audit']['selected_library_count']==n and
+        selected['required_libraries']==plan['n_required']==certificate['power_audit']['required_libraries'] and
+        np.isclose(selected['sigma_plan'],plan['sigma_plan'],**TOLERANCE) and
+        np.isclose(selected['bootstrap_sd_95th'],plan['development_SD_q95'],**TOLERANCE),
+        'Variance-only cohort is recomputed before evaluating confirmation')
+    return {'development_certificate_sha256':digest(paths['development_certificate']),'development_summary_sha256':digest(paths['development_summary']),
+        'development_power_plan_sha256':digest(paths['development_power_plan']),
+        'development_config_sha256':certificate['development_config_sha256'],'development_manifest_sha256':certificate['development_manifest_sha256'],
+        'registered_selected_libraries':n,'variance_plan':selected,'no_new_cohort_or_fidelity_selection':True}
+
+
+def audit_continuation_science(output,config_path):
+    root=Path(output).resolve();config_path=Path(config_path).resolve();config=audit_continuation_config(config_path)
+    require(config['phase']=='science','Scientific continuation configuration required')
+    prerequisite=audit_continuation_science_prerequisites(config,config_path.parent);n=config['library_count']
+    inventory=audit_manifest(root,config,digest(config_path),4*n)
+    study=audit_study(root,n,purpose='scientific',library_seed_base=202612076000,master_seed=2026120710)
+    summary=load_json(root/'continuation_summary.json');provenance=continuation_provenance(config)
+    require(summary['completed'] is True and summary['phase']=='science' and summary['completed_episodes']==4*n and
+        summary['chosen_library_count']==n and all(summary[k]==v for k,v in provenance.items()) and
+        load_json(root/'continuation_provenance.json')==provenance,'Exact confirmation count/provenance, original preflight nonpass preserved')
+    scientific_summary=load_json(root/'summary.json')
+    require(scientific_summary['model_specification']==config['settings']['model_specification'] and
+        scientific_summary['policy_specification']==config['settings']['policy_specification'],'Original model/policy in full four-arm summary')
+    diagnostics=load_json(root/'diagnostics.json');require(diagnostics['continuation_phase']=='science' and
+        diagnostics['original_preflight_status']=='resource_nonpass' and diagnostics['operational_admission_pass'] is True and
+        diagnostics['scientific_admission_pass'] is True,'Confirmation admitted only through audited DEV, not old preflight forgery')
+    return {'schema_version':'p5_e66_continuation_science_audit_v1','phase':'science','status':'pass','all_independent_checks_pass':True,
+        'scientific_admission_pass':True,'chosen_library_count':n,'selected_library_count':n,**provenance,
+        'science_config_sha256':digest(config_path),'science_manifest_sha256':digest(root/'artifact_manifest.json'),
+        'science_summary_sha256':digest(root/'summary.json'),'primary_contrasts_sha256':digest(root/'primary_contrasts.json'),
+        'manifest_audit':inventory,'development_prerequisite_audit':prerequisite,**study,'verifier_sha256':digest(__file__),
+        'audit_scope':'Every independent scientific library, all four full20 paid trajectories/commitments/receipts/source innovations and known Gaussian component likelihood/posterior/mixtureEI snapshots, exact-null aliases and property paths, original registered one-contrast whole-library bootstrap and operational/DEV cohort lineage. No scientific RNG replay, hyperparameter fitting, subgroup/horizon selection or oracle-bound claim.'}
+
+
 def audit_science_prerequisites(config,root):
     root=Path(root);binding=config['stage_binding'];copies={}
     for key in ('preflight_summary','preflight_certificate','resource_proof'):
@@ -848,7 +907,9 @@ def main():
     from argparse import ArgumentParser
     parser=ArgumentParser();parser.add_argument('--phase',required=True,choices=['preflight','development','science']);parser.add_argument('--output',required=True)
     parser.add_argument('--config',required=True);parser.add_argument('--certificate',required=True);args=parser.parse_args()
-    result={'preflight':audit_preflight,'development':audit_continuation_development,'science':audit_science}[args.phase](args.output,args.config)
+    function={'preflight':audit_preflight,'development':audit_continuation_development,'science':audit_science}[args.phase]
+    if args.phase=='science' and load_json(args.config).get('schema_version')=='p5_e66_delivery_continuation_v1':function=audit_continuation_science
+    result=function(args.output,args.config)
     Path(args.certificate).write_text(json.dumps(result,indent=2,allow_nan=False)+'\n',encoding='utf-8')
     keys=('status','scientific_admission_pass','chosen_library_count','episodes','preflight_status') if args.phase=='preflight' else ('status','episodes','property_receipts','source_receipts','adaptive_decisions')
     print(json.dumps({key:result[key] for key in keys}))

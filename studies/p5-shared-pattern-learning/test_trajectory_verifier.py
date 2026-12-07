@@ -340,6 +340,31 @@ class StageContractTests(unittest.TestCase):
         original=audit.load_json(self.here/cfg['stage_binding']['original_preflight_summary_path'])
         self.assertFalse(original['scientific_admission_pass']);self.assertEqual(original['development_fields_generated'],0)
 
+    def test_actual_science_config_real_DEV_certificate_and_CLI_no_field_boundary(self):
+        import continuation_driver as driver
+        from contextlib import ExitStack
+        class NoFieldBoundary(Exception):pass
+        class Memory:
+            peak=1000
+            def __enter__(self):return self
+            def __exit__(self,*args):pass
+        cfg=audit.audit_continuation_config(self.here/'science_config.json')
+        admission=audit.audit_continuation_science_prerequisites(cfg,self.here)
+        self.assertEqual(admission['registered_selected_libraries'],256);self.assertEqual(admission['variance_plan']['required_libraries'],235)
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)
+            for name in set(cfg['inputs_sha256'])|set(cfg['implementation_sha256'])|{'continuation_driver.py','science_config.json'}:shutil.copyfile(self.here/name,root/name)
+            with ExitStack() as stack:
+                stack.enter_context(patch.object(driver,'HERE',root));stack.enter_context(patch.dict(os.environ,{'SLURM_JOB_ID':'1'}))
+                stack.enter_context(patch('sys.argv',['continuation_driver.py','--config',str(root/'science_config.json'),'--output',str(root/'never_generated')]))
+                stack.enter_context(patch.object(driver,'MemoryMonitor',Memory))
+                run=stack.enter_context(patch.object(driver.common,'run_study',side_effect=NoFieldBoundary))
+                stack.enter_context(patch.object(driver.gen,'generate_library',side_effect=AssertionError('No scientific draw')))
+                stack.enter_context(patch.object(driver.common.gp,'build_priors',side_effect=AssertionError('No prior/gate rerun')))
+                with self.assertRaises(NoFieldBoundary):driver.main()
+                run.assert_called_once_with(str(root/'never_generated'),256,purpose='scientific',library_seed_base=202612076000,master_seed=2026120710)
+            self.assertFalse((root/'never_generated').exists())
+
     def test_actual_development_certificate_exports_feed_science_CLI_without_fields(self):
         import continuation_driver as driver
         import preflight_worker

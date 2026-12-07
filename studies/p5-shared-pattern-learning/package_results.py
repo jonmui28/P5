@@ -45,7 +45,7 @@ objects before the files are called remote backups. All prior grants stay closed
     (HERE/'PACKAGE_NOTES.md').write_text(notes,encoding='utf-8',newline='\n')
     suffixes={'.py','.md','.json','.png','.csv','.txt'}
     files=[p for p in HERE.iterdir() if p.is_file() and p.suffix in suffixes and p.name not in {'DELIVERY_MANIFEST.json','delivery_receipt.json'}]
-    for folder in ['preparation_attempts','frozen_preflight','preflight_result','frozen_science','science_result','reporting_source']:
+    for folder in ['preparation_attempts','audit_attempts','frozen_preflight','preflight_result','frozen_development','development_result','frozen_science','science_result','reporting_source']:
         if (HERE/folder).is_dir():files.extend(p for p in (HERE/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts)
     for folder in ['preflight_result_parts','science_result_parts']:
         if (HERE/folder).is_dir():files.extend((HERE/folder).glob('*.json'))

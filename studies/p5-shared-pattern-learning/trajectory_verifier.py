@@ -571,13 +571,148 @@ def audit_preflight(output,config_path):
         'audit_scope':'Saved fields/Lxi, exact Gaussian mixture likelihoods/posteriors/component EI, all paid receipts/full20 curves, null identities, fixed prior-only gate and variance-only planning. Temporary ZIP hash is retained measurement provenance, not recreated.'}
 
 
+def audit_science_prerequisites(config,root):
+    root=Path(root);binding=config['stage_binding'];copies={}
+    for key in ('preflight_summary','preflight_certificate','resource_proof'):
+        path=checked_path(root,binding[key+'_path']);require(digest(path)==binding[key+'_sha256']==config['inputs_sha256'][binding[key+'_path']],
+            'Exact scientific prerequisite copy '+key)
+        copies[key]=load_json(path)
+    prior=copies['preflight_certificate'];summary=copies['preflight_summary'];proof=copies['resource_proof'];n=config['library_count']
+    require(prior['status']=='pass' and prior['all_independent_checks_pass'] is True and prior['scientific_admission_pass'] is True and
+        prior['chosen_library_count']==prior['selected_library_count']==summary['chosen_library_count']==summary['selected_library_count']==n and
+        prior['implementation_sha256']==config['implementation_sha256'],'Independent integrity/admission with exact selected cohort and unchanged implementation')
+    for key,row in copies.items():verify_model_policy(row,config,'Scientific prerequisite '+key)
+    require(prior['preflight_summary_sha256']==binding['preflight_summary_sha256'] and
+        prior['resource_proof_sha256']==binding['resource_proof_sha256']==summary['resource_proof_sha256'] and
+        summary['all_preflight_checks_pass'] is True and summary['scientific_admission_pass'] is True and
+        summary['completed'] is True and summary['preflight_status']=='pass' and summary['completed_episodes']==1280 and
+        summary['scientific_fields_generated']==0 and summary['resource_fields_generated']==256 and summary['development_fields_generated']==64,
+        'Original complete preflight certificate, summary and maximum resource proof lineage')
+    require(proof['complete_maximum_resource_cohort'] is True and proof['library_count']==256 and proof['completed_episodes']==1024 and
+        proof['implementation_sha256_before']==proof['implementation_sha256_after']==config['implementation_sha256'] and
+        proof['settings']==config['settings'] and proof['all_resource_checks_pass'] is True,
+        'Same maximum cohort rehearsal and production source, no smaller replacement')
+    recomputed_projection=int(1.10*1.25*proof['actual_resource_zip_bytes']+.999999)+51*MIB
+    require(proof['projected_complete_preflight_zip_bytes']==recomputed_projection<=256*MIB and
+        proof['elapsed_seconds']<=4200 and proof['aggregate_peak_rss_bytes']<=12*1024**3 and
+        proof['literal_shape_bounds']['combined_raw_upper_bytes']==literal_bounds()['raw']<=512*MIB,
+        'Recomputed prerequisite resource bounds')
+    require(prior['prior_gate_audit']['passed'] is True and prior['resource_audit']['all_resource_checks_pass'] is True and
+        prior['power_audit']['selected_library_count']==n and prior['development_audit']['independent_libraries']==64,
+        'Prior independent full preflight checks explicitly exported')
+    return {'preflight_certificate_sha256':binding['preflight_certificate_sha256'],
+        'preflight_summary_sha256':binding['preflight_summary_sha256'],'resource_proof_sha256':binding['resource_proof_sha256'],
+        'preflight_config_sha256':prior['preflight_config_sha256'],'preflight_manifest_sha256':prior['preflight_manifest_sha256'],
+        'chosen_library_count':n,'same_model_policy_and_source':True}
+
+
+def audit_science(output,config_path):
+    config_path=Path(config_path).resolve();root=Path(output).resolve();config=audit_config(config_path)
+    require(config['phase']=='science','Scientific configuration required')
+    lineage=audit_science_prerequisites(config,config_path.parent);n=config['library_count']
+    inventory=audit_manifest(root,config,digest(config_path),4*n)
+    study=audit_study(root,n,purpose='scientific',library_seed_base=202612076000,master_seed=2026120710)
+    summary=load_json(root/'summary.json')
+    require(summary['model_specification']==config['settings']['model_specification'] and
+        summary['policy_specification']==config['settings']['policy_specification'],'Scientific summary model/policy; specification is bound by manifest/config')
+    return {'schema_version':'p5_shared_pattern_science_audit_v1','phase':'science','status':'pass','all_independent_checks_pass':True,
+        'scientific_admission_pass':True,'chosen_library_count':n,'selected_library_count':n,'implementation_sha256':config['implementation_sha256'],
+        'model_specification':config['settings']['model_specification'],'policy_specification':config['settings']['policy_specification'],
+        'scientific_spec_sha256':config['stage_binding']['scientific_spec_sha256'],
+        'science_config_sha256':digest(config_path),'science_manifest_sha256':digest(root/'artifact_manifest.json'),
+        'summary_sha256':digest(root/'summary.json'),'primary_contrasts_sha256':digest(root/'primary_contrasts.json'),
+        'manifest_audit':inventory,'prerequisite_audit':lineage,**study,'verifier_sha256':digest(__file__),
+        'audit_scope':'All saved scientific libraries/factors/innovations, every paid receipt and full20 policy path, independent Gaussian component likelihoods/posteriors and mixture EI, null forecast aliases and identities, evaluator-only diagnostics and one registered whole-library bootstrap. No scientific RNG redraw, hyperparameter fitting or empirical Bayes tuning.'}
+
+
+def audit_delivery(bundle,phase):
+    """Independent physical ZIP/job/freeze audit, without extraction or network.
+
+    Source/runtime mathematics remains the frozen stage CLI's responsibility.
+    Scheduler and queue state are checked against the saved terminal receipt.
+    """
+    from zipfile import ZipFile
+    bundle=Path(bundle).resolve();require(phase in ('preflight','science'),'Registered delivery phase')
+    frozen=bundle/('frozen_'+phase);result=bundle/(phase+'_result');parts=bundle/(phase+'_result_parts')
+    state=load_json(bundle/(phase+'_state.json'));final_path=bundle/(phase+'_final_audit.json');final=load_json(final_path)
+    require(state['status']=='complete' and state['worker_status']=='complete' and state['submitted_jobs']==1 and
+        isinstance(state['job_id'],str) and state['job_id'].isdigit() and int(state['job_id'])>0,'One completed scheduler allocation')
+    freeze=load_json(frozen/'freeze.json');require(digest(frozen/'freeze.json')==state['freeze_sha256'] and
+        freeze['experiment_number']==66 and freeze['phase']==phase and freeze['maximum_submitted_jobs']==1 and freeze['remote_inputs']=={},'Exact fresh stage freeze, no external data')
+    require(freeze['limits']=={'cpus':8,'memory_mib':16384,'slurm_minutes':90,'worker_seconds':4800},'Registered allocation')
+    frozen_files={p.relative_to(frozen).as_posix():digest(p) for p in frozen.rglob('*') if p.is_file() and p!=frozen/'freeze.json'}
+    require(freeze['inputs_sha256']==frozen_files,'Exact complete unchanged frozen input inventory')
+    descriptor_path=parts/'result_parts.json';descriptor=load_json(descriptor_path);common=descriptor['delivery']
+    binding={'phase':phase,'slurm_job_id':state['job_id'],'freeze_sha256':state['freeze_sha256']}
+    limits={'raw_group_bytes':64*MIB,'part_zip_bytes':128*MIB,'total_zip_bytes':256*MIB,'maximum_parts':9}
+    metadata=(json.dumps(common,sort_keys=True,separators=(',',':'))+'\n').encode()
+    require(common['schema']=='p5_bounded_result_parts_v1' and common['binding']==binding and common['limits']==limits and
+        freeze['archive_layout']=={'format':'p5_bounded_result_parts_v1',**limits} and
+        descriptor['delivery_sha256']==sha256(metadata).hexdigest() and len(metadata)<=3*MIB and descriptor_path.stat().st_size<=4*MIB,
+        'Exact bounded common metadata and source/job binding')
+    groups=common['groups'];physical=descriptor['parts'];inventory=common['inventory']
+    names=[f'result-part-{i:03d}.zip' for i in range(1,len(physical)+1)]
+    require(1<=len(physical)<=9 and [r['name'] for r in physical]==[r['name'] for r in groups]==names and
+        {p.name for p in parts.glob('*.zip')}==set(names),'Complete ordered physical part set')
+    member_names=[n for g in groups for n in g['members']]
+    require(len(member_names)==len(set(member_names)) and set(member_names)==set(inventory),'No missing, extra or repeated logical members')
+    for name,item in inventory.items():
+        from pathlib import PurePosixPath
+        rel=PurePosixPath(name)
+        require(name and str(rel)==name and not rel.is_absolute() and '..' not in rel.parts and
+            '.' not in name.split('/') and ':' not in name and '\\' not in name,'Safe normalized relative delivery name')
+        checked_path(result,name)
+        require(name!='RESULT_DELIVERY.json' and isinstance(item['bytes'],int) and 0<=item['bytes']<=64*MIB,'Bounded safe file inventory')
+    require(sum(v['bytes'] for k,v in inventory.items() if k!='remote_result.json')<=512*MIB and
+        inventory['remote_result.json']['bytes']<=4*MIB,'Expanded raw and worker envelope caps')
+    expanded={p.relative_to(result).as_posix() for p in result.rglob('*') if p.is_file()}
+    require(expanded==set(inventory),'Exact extracted result inventory')
+    total=0;checked=0
+    for row,group in zip(physical,groups):
+        path=parts/row['name'];length=path.stat().st_size;total+=length
+        require(0<length==row['bytes']<=128*MIB and digest(path)==row['sha256'],'Physical part size/SHA')
+        require(group['members'] and sum(inventory[n]['bytes'] for n in group['members'])<=64*MIB,'Logical raw group bound')
+        with ZipFile(path) as archive:
+            actual=archive.namelist();require(len(actual)==len(set(actual)) and set(actual)==set(group['members'])|{'RESULT_DELIVERY.json'},'Exact ZIP member set')
+            require(archive.read('RESULT_DELIVERY.json')==metadata,'Identical complete common metadata in each ZIP')
+            for name in group['members']:
+                item=inventory[name];require(archive.getinfo(name).file_size==item['bytes'],'Declared uncompressed member size')
+                h=sha256();count=0
+                with archive.open(name) as stream:
+                    for block in iter(lambda:stream.read(MIB),b''):
+                        count+=len(block);require(count<=item['bytes'],'No expanded size overrun');h.update(block)
+                require(count==item['bytes'] and h.hexdigest()==item['sha256'] and
+                    (result/name).stat().st_size==count and digest(result/name)==item['sha256'],'Streamed complete ZIP CRC/SHA and exact extracted member bytes')
+                checked+=1
+    require(total==descriptor['total_zip_bytes']==state['aggregate_returned_zip_bytes']<=256*MIB and
+        physical==state['result_parts']==final['result_parts'] and digest(descriptor_path)==state['result_delivery_manifest_sha256']==final['result_delivery_manifest_sha256'],
+        'Whole delivery inventory/aggregate hash chain')
+    envelope=load_json(result/'remote_result.json')
+    require(all(envelope[k]==v for k,v in binding.items()) and envelope['status']=='complete' and envelope['returncode']==0 and
+        envelope['whole_process_group_stopped'] is True and envelope['raw_outputs_in_home'] is False and
+        0<=envelope['elapsed_seconds']<=4810 and 0<envelope['peak_process_group_rss_bytes']<=12*1024**3 and
+        set(inventory)==set(envelope['files_sha256'])|{'remote_result.json'} and
+        all(inventory[k]['sha256']==v for k,v in envelope['files_sha256'].items()),'Complete stopped worker/source envelope')
+    guard=load_json(result/'process_group_guard.json');require(guard['passed'] is True and guard['scientific_fields_generated']==0,'Actual descendant-timeout fixture before work')
+    require(final['phase']==phase and final['job_id']==state['job_id'] and final['freeze_sha256']==state['freeze_sha256'] and
+        digest(final_path)==state['final_audit_sha256'] and final['all_checks_pass'] is True and
+        final['checks'] and all(value is True for value in final['checks'].values()),'Exact saved terminal/finalize checks')
+    rows=[line.split('|') for line in final['slurm_accounting'].splitlines() if line.split('|')[0]==state['job_id']]
+    require(len(rows)==1 and rows[0][1:3]==['COMPLETED','0:0'] and int(rows[0][3])<=5400 and rows[0][4] in ('16384M','16G') and rows[0][5:7]==['8','90'] and
+        final['checks']['no_active_stage_job'] is True,'Saved terminal scheduler/queue receipt, not a new remote query')
+    return {'status':'pass','all_independent_checks_pass':True,'phase':phase,'job_id':state['job_id'],'freeze_sha256':state['freeze_sha256'],
+        'descriptor_sha256':digest(descriptor_path),'final_audit_sha256':digest(final_path),'parts':physical,'aggregate_zip_bytes':total,
+        'files_streamed_and_matched':checked,'saved_scheduler_receipt_verified':True,'new_remote_queries':0}
+
+
 def main():
     from argparse import ArgumentParser
-    parser=ArgumentParser();parser.add_argument('--phase',required=True,choices=['preflight']);parser.add_argument('--output',required=True)
+    parser=ArgumentParser();parser.add_argument('--phase',required=True,choices=['preflight','science']);parser.add_argument('--output',required=True)
     parser.add_argument('--config',required=True);parser.add_argument('--certificate',required=True);args=parser.parse_args()
-    result=audit_preflight(args.output,args.config)
+    result={'preflight':audit_preflight,'science':audit_science}[args.phase](args.output,args.config)
     Path(args.certificate).write_text(json.dumps(result,indent=2,allow_nan=False)+'\n',encoding='utf-8')
-    print(json.dumps({key:result[key] for key in ('status','scientific_admission_pass','chosen_library_count','episodes','preflight_status')}))
+    keys=('status','scientific_admission_pass','chosen_library_count','episodes','preflight_status') if args.phase=='preflight' else ('status','episodes','property_receipts','source_receipts','adaptive_decisions')
+    print(json.dumps({key:result[key] for key in keys}))
 
 
 if __name__=='__main__':main()

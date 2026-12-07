@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "phase": "preflight",
+  "job_id": "184776",
+  "freeze_sha256": "6834368ef3d91e5925f39e0ec3d4715e2599377172091e6f402a9509e1b080d2",
+  "descriptor_sha256": "2a971040b93a440fd7dca66c863c28cc12f4161d27b52ea77558d9850d29eb65",
+  "final_audit_sha256": "889c20b52a5e70260ac6d6d84b38bb436b7c6ab1047197a3c3003e212140bff1",
+  "parts": [
+    {
+      "bytes": 55792699,
+      "name": "result-part-001.zip",
+      "sha256": "bd4c47b48d4efb84423732936ae09d236fea2f623aa8b38be9ad03e7309b0134"
+    },
+    {
+      "bytes": 56985171,
+      "name": "result-part-002.zip",
+      "sha256": "84ab259c6e24b80657567536050e08ffe55883fc883c72d000cf0f4d65d6a1f6"
+    },
+    {
+      "bytes": 57011576,
+      "name": "result-part-003.zip",
+      "sha256": "a03663704dbf58d707bf2d6863d9fa250455108b07cd87f369f0b3b72d0924ac"
+    },
+    {
+      "bytes": 42485438,
+      "name": "result-part-004.zip",
+      "sha256": "dafff70b43567b7193ca94ac36f1ac31cdb9659322ef78406f028bac40f7dcef"
+    }
+  ],
+  "aggregate_zip_bytes": 212274884,
+  "files_streamed_and_matched": 6421,
+  "saved_scheduler_receipt_verified": true,
+  "new_remote_queries": 0
+}

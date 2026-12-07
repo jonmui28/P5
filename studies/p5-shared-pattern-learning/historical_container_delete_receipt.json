@@ -1,0 +1,118 @@
+{
+  "action": "delete",
+  "verified_files": [
+    {
+      "relative_path": "research-factory-workers/studies/p5-experiment-count-29582dfdfd23542b/result.zip",
+      "sha256": "6d1f6e15755ca065d185e06a4bbb91a49128d84c2735ec4bbfd52b11cdfc4963",
+      "bytes": 6232173,
+      "job_id": "182649",
+      "study": "p5-experiment-count"
+    },
+    {
+      "relative_path": "research-factory-workers/studies/p5-information-location-6514e356dca66936/result.zip",
+      "sha256": "8ca93875bdf7290f755a8c4868fea259caef1487abbfc5e5668c9ffbae145861",
+      "bytes": 31723153,
+      "job_id": "182768",
+      "study": "p5-information-location"
+    },
+    {
+      "relative_path": "research-factory-workers/datasets/p5-realistic-synthetic-92636ffd15bfb684/result.zip",
+      "sha256": "4366b25e9b8d610e18f1ab7d453c945520cf8f87dcc7dbd7146c6e3123b4733b",
+      "bytes": 30297471,
+      "job_id": "181861",
+      "study": "p5-realistic-synthetic"
+    },
+    {
+      "relative_path": "research-factory-workers/studies/p5-repeated-kg-1a895041abd3e044/result.zip",
+      "sha256": "992e7b61977d1b86d9cddbe8b59fe158896c6f3058ec5bc4ace7e642e4a23752",
+      "bytes": 7221630,
+      "job_id": "182110",
+      "study": "p5-repeated-kg"
+    },
+    {
+      "relative_path": "research-factory-workers/diagnostics/p5-representation-30a4ae6339ad6bee/result.zip",
+      "sha256": "424dec7bc5e877cdcaf956fc1d9e8ff2e0bc26e64b825cacc83af495d43714cd",
+      "bytes": 43513832,
+      "job_id": "181920",
+      "study": "p5-representation-diagnostic"
+    },
+    {
+      "relative_path": "research-factory-workers/studies/p5-structure-conditions-e0ed487529e38211/result.zip",
+      "sha256": "543212219c3eaecf17ae728ae2d804a46ab8bc616e1ebfac8d33b159204aa783",
+      "bytes": 36296072,
+      "job_id": "182736",
+      "study": "p5-structure-conditions"
+    }
+  ],
+  "unique_evidence_deleted": false,
+  "verified_remote_commit": "8d3fb85bc629cb162ece14f810261cc50309458f",
+  "backup_coverage": [
+    {
+      "study": "p5-experiment-count",
+      "unique_members_verified": 290,
+      "archive": {
+        "path": "artifacts/p5-experiment-count-v1.zip",
+        "git_blob_sha": "8108974580ba6424e4ab11fdbc231ebeed16e583",
+        "bytes": 6590896,
+        "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
+        "verified": true
+      }
+    },
+    {
+      "study": "p5-information-location",
+      "unique_members_verified": 1040,
+      "archive": {
+        "path": "artifacts/p5-information-location-v1.zip",
+        "git_blob_sha": "6fce8c9949b8e354b8d448ec1ecd677c0018b666",
+        "bytes": 32116864,
+        "sha256": "afac928b6b117f9df8809864ce7fd78c0af01ff110d0268094f0c446f9cd32c4",
+        "verified": true
+      }
+    },
+    {
+      "study": "p5-realistic-synthetic",
+      "unique_members_verified": 47,
+      "archive": {
+        "path": "artifacts/p5-experimental-style-synthetic-v1.zip",
+        "git_blob_sha": "574d96cc274c57b832441980481e119a6e296de9",
+        "bytes": 30452127,
+        "sha256": "fc673e370d6ce2a79191384b1265ef8a4d860dc4b0cc3b0c1abf6f4333e83556",
+        "verified": true
+      }
+    },
+    {
+      "study": "p5-repeated-kg",
+      "unique_members_verified": 570,
+      "archive": {
+        "path": "artifacts/p5-repeated-kg-full-budget-v1.zip",
+        "git_blob_sha": "23c67f95c0699ef01a6039645b0dd168e6b6912c",
+        "bytes": 7667535,
+        "sha256": "63fa96a71a2b21b58213418c5cc4506e1e3e4bb5c8f015c24e1af5e779949556",
+        "verified": true
+      }
+    },
+    {
+      "study": "p5-representation-diagnostic",
+      "unique_members_verified": 906,
+      "archive": {
+        "path": "artifacts/p5-representation-diagnostic-v1.zip",
+        "git_blob_sha": "5350f465332b406153293982bd449c8593e8832e",
+        "bytes": 43784995,
+        "sha256": "daf5f0ffd02bfe984ffbe34408c661677047cb68661b80b83c237ffc1fc9a16d",
+        "verified": true
+      }
+    },
+    {
+      "study": "p5-structure-conditions",
+      "unique_members_verified": 2608,
+      "archive": {
+        "path": "artifacts/p5-structure-conditions-v1.zip",
+        "git_blob_sha": "de676d05ea191c6576f1c12dcba6ddc3ee1665db",
+        "bytes": 36698352,
+        "sha256": "3835d45b0e3e5e55f61c268fd958ca8e6aefdac8b78f1967506409a544bbce7e",
+        "verified": true
+      }
+    }
+  ],
+  "all_local_original_containers_retained": true
+}

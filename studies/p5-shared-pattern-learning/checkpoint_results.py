@@ -20,8 +20,8 @@ def main():
     prefix='p5-experiment-0066-shared-pattern-learning-checkpoint-'+phase+'-part-'
     if list(OUT.glob(prefix+'*.zip')):raise ValueError('Preserve existing checkpoint.')
     files=[p for p in HERE.iterdir() if p.is_file() and p.suffix in {'.py','.md','.json','.txt','.png','.csv'}
-        and not p.name.startswith('checkpoint_'+phase+'_')]
-    for folder in ['frozen_'+phase,phase+'_result','preparation_attempts']:
+        and (p.name.lower().startswith(phase+'_') or 'cache' in p.name.lower())]
+    for folder in ['frozen_'+phase,phase+'_result','preparation_attempts','audit_attempts']:
         files.extend(p for p in (HERE/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts)
     files.extend((HERE/(phase+'_result_parts')).glob('*.json'))
     groups=[];group=[];size=0

@@ -1,0 +1,17 @@
+{
+  "tests_run": 13,
+  "successful": true,
+  "elapsed_seconds": 1.392,
+  "BLAS_threads": 1,
+  "python_dont_write_bytecode": true,
+  "checks": [
+    "unknown pycache rejected by exact frozen inventory",
+    "exact submitted/frozen source bytes unchanged",
+    "only four previously hash-recorded generated caches preserved then unlinked",
+    "all posterior/receipt/alias/branch and stage prerequisite fixtures pass"
+  ],
+  "verifier_sha256": "f667a5362390a7ddadedca0cd0ea3b883d28aa42c785d8ebaae0fb1bed15b179",
+  "test_sha256": "7892e4b6e83d48ae342061ae731e907b4f51056322ff2e507bf32b460b07a3f6",
+  "native_gate_in_this_regression": false,
+  "registered_field_draws": 0
+}

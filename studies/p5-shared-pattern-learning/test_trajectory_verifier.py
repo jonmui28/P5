@@ -259,4 +259,78 @@ class StageContractTests(unittest.TestCase):
                 self.assertEqual(result['status'],'pass');self.assertEqual(result['scientific_admission_pass'],admitted)
                 self.assertEqual(result['chosen_library_count'],128 if admitted else None);self.assertEqual(result['stop_reason'],reason)
 
+    def test_independent_science_prerequisite_metadata_rejects_nonpass_and_model_drift(self):
+        cfg=audit.load_json(self.here/'preflight_config.json');cfg.update(phase='science',library_count=128,expected_episodes=512)
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);model=cfg['settings']['model_specification'];policy=cfg['settings']['policy_specification']
+            shared={'model_specification':model,'policy_specification':policy,'scientific_spec_sha256':cfg['stage_binding']['scientific_spec_sha256']}
+            proof=shared|{'complete_maximum_resource_cohort':True,'library_count':256,'completed_episodes':1024,
+                'implementation_sha256_before':cfg['implementation_sha256'],'implementation_sha256_after':cfg['implementation_sha256'],
+                'settings':cfg['settings'],'all_resource_checks_pass':True,'actual_resource_zip_bytes':10*audit.MIB,
+                'projected_complete_preflight_zip_bytes':int(1.10*1.25*10*audit.MIB+.999999)+51*audit.MIB,
+                'elapsed_seconds':100.,'aggregate_peak_rss_bytes':1000,'literal_shape_bounds':{'combined_raw_upper_bytes':audit.literal_bounds()['raw']}}
+            (root/'proof.json').write_text(json.dumps(proof));proof_sha=audit.digest(root/'proof.json')
+            summary=shared|{'chosen_library_count':128,'selected_library_count':128,'all_preflight_checks_pass':True,'scientific_admission_pass':True,
+                'completed':True,'preflight_status':'pass','completed_episodes':1280,'scientific_fields_generated':0,
+                'resource_fields_generated':256,'development_fields_generated':64,'resource_proof_sha256':proof_sha}
+            (root/'summary.json').write_text(json.dumps(summary));summary_sha=audit.digest(root/'summary.json')
+            good=shared|{'status':'pass','all_independent_checks_pass':True,'scientific_admission_pass':True,
+                'chosen_library_count':128,'selected_library_count':128,'implementation_sha256':cfg['implementation_sha256'],
+                'preflight_summary_sha256':summary_sha,'resource_proof_sha256':proof_sha,'preflight_config_sha256':'1'*64,'preflight_manifest_sha256':'2'*64,
+                'prior_gate_audit':{'passed':True},'resource_audit':{'all_resource_checks_pass':True},'power_audit':{'selected_library_count':128},
+                'development_audit':{'independent_libraries':64}}
+            for bad in [None,'scientific_admission_pass','model_specification','selected_library_count','implementation_sha256']:
+                certificate=copy.deepcopy(good)
+                if bad=='scientific_admission_pass':certificate[bad]=False
+                elif bad=='model_specification':certificate[bad]={}
+                elif bad=='selected_library_count':certificate[bad]=256
+                elif bad=='implementation_sha256':certificate[bad]={}
+                (root/'cert.json').write_text(json.dumps(certificate))
+                for name,key in [('proof.json','resource_proof'),('summary.json','preflight_summary'),('cert.json','preflight_certificate')]:
+                    cfg['stage_binding'][key+'_path']=name;cfg['stage_binding'][key+'_sha256']=audit.digest(root/name)
+                    cfg['inputs_sha256'][name]=audit.digest(root/name)
+                if bad:
+                    with self.assertRaises(ValueError):audit.audit_science_prerequisites(cfg,root)
+                else:self.assertEqual(audit.audit_science_prerequisites(cfg,root)['chosen_library_count'],128)
+
+    def test_independent_complete_multipart_source_job_audit_and_tampering(self):
+        import result_transport
+        from zipfile import ZipFile
+        def write(path,row):path.write_text(json.dumps(row));return audit.digest(path)
+        with tempfile.TemporaryDirectory() as temp:
+            bundle=Path(temp);frozen=bundle/'frozen_science';frozen.mkdir();result=bundle/'science_result';result.mkdir();parts=bundle/'science_result_parts';parts.mkdir()
+            (frozen/'dummy.py').write_text('# fabricated transport fixture only\n')
+            limits={'raw_group_bytes':64*audit.MIB,'part_zip_bytes':128*audit.MIB,'total_zip_bytes':256*audit.MIB,'maximum_parts':9}
+            freeze={'experiment_number':66,'phase':'science','maximum_submitted_jobs':1,'remote_inputs':{},'limits':{'cpus':8,'memory_mib':16384,'slurm_minutes':90,'worker_seconds':4800},
+                'inputs_sha256':{'dummy.py':audit.digest(frozen/'dummy.py')},'archive_layout':{'format':'p5_bounded_result_parts_v1',**limits}}
+            freeze_sha=write(frozen/'freeze.json',freeze);binding={'phase':'science','slurm_job_id':'123','freeze_sha256':freeze_sha}
+            with ZipFile(bundle/'science_input.zip','w') as archive:
+                for p in frozen.iterdir():archive.write(p,p.name)
+            write(result/'process_group_guard.json',{'passed':True,'scientific_fields_generated':0})
+            (result/'arbitrary_saved_payload.txt').write_text('No actual field or posterior evaluation.\n')
+            envelope=binding|{'status':'complete','returncode':0,'whole_process_group_stopped':True,'raw_outputs_in_home':False,
+                'elapsed_seconds':.5,'peak_process_group_rss_bytes':1000,'files_sha256':{p.name:audit.digest(p) for p in result.iterdir()}}
+            write(result/'remote_result.json',envelope)
+            descriptor=result_transport.pack(result,list(result.iterdir()),parts,binding)
+            state={'status':'complete','worker_status':'complete','submitted_jobs':1,'job_id':'123','freeze_sha256':freeze_sha,
+                'input_zip_sha256':audit.digest(bundle/'science_input.zip'),
+                'result_parts':descriptor['parts'],'aggregate_returned_zip_bytes':descriptor['total_zip_bytes'],
+                'result_delivery_manifest_sha256':audit.digest(parts/'result_parts.json')}
+            final={'phase':'science','job_id':'123','freeze_sha256':freeze_sha,'all_checks_pass':True,'checks':{'no_active_stage_job':True,'fixture_only':True},
+                'slurm_accounting':'123|COMPLETED|0:0|1|16G|8|90|\n','result_delivery_manifest_sha256':state['result_delivery_manifest_sha256'],'result_parts':descriptor['parts']}
+            state['final_audit_sha256']=write(bundle/'science_final_audit.json',final);write(bundle/'science_state.json',state)
+            passed=audit.audit_delivery(bundle,'science');self.assertEqual(passed['status'],'pass');self.assertEqual(passed['files_streamed_and_matched'],3)
+            (frozen/'__pycache__').mkdir();(frozen/'__pycache__/dummy.cpython-311.pyc').write_bytes(b'generated cache fixture only')
+            with self.assertRaises(ValueError):audit.audit_delivery(bundle,'science')
+            (frozen/'__pycache__/dummy.cpython-311.pyc').unlink()
+            (frozen/'unexpected.py').write_text('not in frozen packet')
+            with self.assertRaises(ValueError):audit.audit_delivery(bundle,'science')
+            (frozen/'unexpected.py').unlink()
+            payload=result/'arbitrary_saved_payload.txt';old=payload.read_bytes();payload.write_bytes(old+b'tampered')
+            with self.assertRaises(ValueError):audit.audit_delivery(bundle,'science')
+            payload.write_bytes(old);(parts/'extra.zip').write_bytes(b'extra')
+            with self.assertRaises(ValueError):audit.audit_delivery(bundle,'science')
+            (parts/'extra.zip').unlink();(frozen/'dummy.py').write_text('source changed')
+            with self.assertRaises(ValueError):audit.audit_delivery(bundle,'science')
+
 if __name__=='__main__':unittest.main()

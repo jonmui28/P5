@@ -17,6 +17,9 @@ def main():
             or read(HERE/'preflight_audit.json')['status']!='pass'):
         raise ValueError('Complete independently audited preflight evidence required.')
     if status=='science_complete':
+        if (read(HERE/'development_state.json')['status']!='complete' or not read(HERE/'development_final_audit.json')['all_checks_pass']
+                or read(HERE/'development_audit.json')['status']!='pass'):
+            raise ValueError('Complete independently audited development evidence required.')
         if (read(HERE/'science_state.json')['status']!='complete' or not read(HERE/'science_final_audit.json')['all_checks_pass']
                 or read(HERE/'science_audit.json')['status']!='pass'):
             raise ValueError('Complete independently audited scientific evidence required.')
@@ -30,7 +33,7 @@ def main():
 Start with FINDINGS.md and POST_RUN_REVIEW.md. Extract ALL numbered components
 into the same empty directory. Each is an ordinary independent ZIP with the
 same DELIVERY_MANIFEST.json mapping every path to component, size and SHA256.
-Exact reviewed code/configuration is under frozen_preflight/ and frozen_science/
+Exact reviewed code/configuration is under frozen_preflight/, frozen_development/ and frozen_science/
 when those phases were prepared. Collected outputs include every source field,
 innovation, receipt, full-precision posterior/EI forecast and trajectory for the
 phases that actually ran. Original returned ZIP containers remain retained
@@ -47,7 +50,7 @@ objects before the files are called remote backups. All prior grants stay closed
     files=[p for p in HERE.iterdir() if p.is_file() and p.suffix in suffixes and p.name not in {'DELIVERY_MANIFEST.json','delivery_receipt.json'}]
     for folder in ['preparation_attempts','audit_attempts','frozen_preflight','preflight_result','frozen_development','development_result','frozen_science','science_result','reporting_source']:
         if (HERE/folder).is_dir():files.extend(p for p in (HERE/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts)
-    for folder in ['preflight_result_parts','science_result_parts']:
+    for folder in ['preflight_result_parts','development_result_parts','science_result_parts']:
         if (HERE/folder).is_dir():files.extend((HERE/folder).glob('*.json'))
     groups=[];group=[];size=0
     for p in sorted(set(files)):

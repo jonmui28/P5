@@ -1,0 +1,63 @@
+{
+  "schema": "p5_e66_authorization_closure_v1",
+  "experiment_number": 66,
+  "status": "complete",
+  "closed_at_utc": "2026-12-07T19:52:29.542962+00:00",
+  "original_preflight_outcome_preserved": "resource_nonpass",
+  "operational_continuation": "separate_delivery_admission_and_budget_neutral_90_45_45_split",
+  "stages": {
+    "preflight": {
+      "job_id": "184776",
+      "status": "complete",
+      "submitted_jobs": 1,
+      "limits": {
+        "cpus": 8,
+        "memory_mib": 16384,
+        "slurm_minutes": 90,
+        "worker_seconds": 4800
+      }
+    },
+    "development": {
+      "job_id": "184809",
+      "status": "complete",
+      "submitted_jobs": 1,
+      "limits": {
+        "cpus": 8,
+        "memory_mib": 16384,
+        "slurm_minutes": 45,
+        "worker_seconds": 2400
+      }
+    },
+    "science": {
+      "job_id": "184817",
+      "status": "complete",
+      "submitted_jobs": 1,
+      "limits": {
+        "cpus": 8,
+        "memory_mib": 16384,
+        "slurm_minutes": 45,
+        "worker_seconds": 2400
+      }
+    }
+  },
+  "maximum_total_slurm_minutes": 180,
+  "maximum_total_worker_seconds": 9600,
+  "science_audit_sha256": "c09a8f375c5896b1fe96845020ee68d516475a227f12f1a9449033a241de4058",
+  "science_delivery_audit_sha256": "0ee2390697a48113339b4eb35bba07444af7bb4ae785e7e21050e68514599baf",
+  "scientific_libraries": 256,
+  "scientific_episodes": 1024,
+  "primary_contrast": {
+    "mean": -0.0053670166400574225,
+    "approximate_95_percent_interval": [
+      -0.029920316632348877,
+      0.018590848410252978
+    ],
+    "registered_threshold": -0.05,
+    "worthwhile_effect_supported": false,
+    "worthwhile_effect_excluded": true,
+    "interpretation": "Confirmatory only for scientific cohort; development/resource values descriptive and never a win-selection gate"
+  },
+  "remaining_automatic_starts": 0,
+  "scientific_source_six_unchanged": true,
+  "automatic_replacement_or_retuning_authorized": false
+}

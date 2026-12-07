@@ -1,0 +1,131 @@
+{
+  "scope": "Saved-only descriptive interpretation after frozen auditPASS; no new endpoints, inferential gates or subgroup selection",
+  "scientific_independent_libraries": 256,
+  "per_arm": {
+    "property_only_ei": {
+      "initial_optimum_libraries": 30,
+      "terminal_optimum_libraries": 194,
+      "mean_full_count_regret_curve": [
+        2.013376167776483,
+        1.4624915430025995,
+        1.2055857661709481,
+        1.0299010192129234,
+        0.8935408390876021,
+        0.778012257855938,
+        0.6276115558214165,
+        0.5179981357474708,
+        0.4438227684164614,
+        0.3745004688002563,
+        0.312720708360193,
+        0.2838363816586721,
+        0.25018126124265366,
+        0.23077556845937192,
+        0.19919935036421133,
+        0.18129127330927708,
+        0.16874548137828452,
+        0.16139556690354728,
+        0.1375837801938957,
+        0.12264985850212444
+      ]
+    },
+    "shared_pattern_ei": {
+      "initial_optimum_libraries": 30,
+      "terminal_optimum_libraries": 197,
+      "mean_full_count_regret_curve": [
+        2.013376167776483,
+        1.4624915430025995,
+        1.2055857661709481,
+        1.0299010192129234,
+        0.8935408390876021,
+        0.778012257855938,
+        0.6259755687472277,
+        0.5040037534581303,
+        0.4252088523629878,
+        0.3686671709836595,
+        0.32077430519519207,
+        0.28460055413649643,
+        0.2643437718033703,
+        0.24356839556753312,
+        0.2105853977493883,
+        0.19250479110607713,
+        0.16324138825254841,
+        0.15571978292583774,
+        0.13352412491693028,
+        0.11728284186206703
+      ]
+    },
+    "independent_source_null_ei": {
+      "initial_optimum_libraries": 30,
+      "terminal_optimum_libraries": 194,
+      "mean_full_count_regret_curve": [
+        2.013376167776483,
+        1.4624915430025995,
+        1.2055857661709481,
+        1.0299010192129234,
+        0.8935408390876021,
+        0.778012257855938,
+        0.6276115558214165,
+        0.5179981357474708,
+        0.4438227684164614,
+        0.3745004688002563,
+        0.312720708360193,
+        0.2838363816586721,
+        0.25018126124265366,
+        0.23077556845937192,
+        0.19919935036421133,
+        0.18129127330927708,
+        0.16874548137828452,
+        0.16139556690354728,
+        0.1375837801938957,
+        0.12264985850212444
+      ]
+    },
+    "known_pattern_oracle_ei": {
+      "initial_optimum_libraries": 30,
+      "terminal_optimum_libraries": 194,
+      "mean_full_count_regret_curve": [
+        2.013376167776483,
+        1.4624915430025995,
+        1.2055857661709481,
+        1.0299010192129234,
+        0.8935408390876021,
+        0.778012257855938,
+        0.5977959575938675,
+        0.4891264317556895,
+        0.4134970506077604,
+        0.34989443135571646,
+        0.3064728045961238,
+        0.27008455929505043,
+        0.23954189111727717,
+        0.2184163059744978,
+        0.19434940441601944,
+        0.17626291290701018,
+        0.15487695682929867,
+        0.14204838461206964,
+        0.1259867435352122,
+        0.11554235184370197
+      ]
+    }
+  },
+  "primary_paired_library_counts": {
+    "better": 14,
+    "same": 233,
+    "worse": 9
+  },
+  "registered_primary_interval": [
+    -0.029920316632348877,
+    0.018590848410252978
+  ],
+  "science_audit_sha256": "c09a8f375c5896b1fe96845020ee68d516475a227f12f1a9449033a241de4058",
+  "new_field_draws": 0,
+  "new_fits": 0,
+  "shared_vs_property_full_path_descriptive_counts": {
+    "ordered_full20_path_changed": 181,
+    "ordered_full20_path_identical": 75,
+    "path_changed_terminal_tied": 158,
+    "path_changed_terminal_better": 14,
+    "path_changed_terminal_worse": 9,
+    "same_selected_set_different_order": 13
+  },
+  "path_count_scope": "Ordered complete20 selected IDs, all256 paired libraries; descriptive mechanism trace only, no new efficacy endpoint, subgroup gate or earlier-horizon claim."
+}

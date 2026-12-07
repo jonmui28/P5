@@ -210,6 +210,12 @@ def science_report(data):
             if theta not in (0, 1) or theta_by_seed.setdefault(record['library_seed'], theta) != theta:
                 raise ValueError('Matched property pattern differs across arms.')
     text = conclusion(supported, excluded); lo, hi = row['approximate_95_percent_interval']
+    by_seed={(r['library_seed'],r['arm']):r for r in records}
+    differences=[by_seed[(seed,'shared_pattern_ei')]['terminal_confirmed_simple_regret']-
+        by_seed[(seed,'property_only_ei')]['terminal_confirmed_simple_regret'] for seed in seeds]
+    paired_counts={'better':sum(value<0 for value in differences),'tied':sum(value==0 for value in differences),
+        'worse':sum(value>0 for value in differences)}
+    initial_optima=int(sum(curve[5]==0 for curve in curves['property_only_ei']))
     if data.get('continuation'):
         continuation_report(data, science_final=final)
     else:
@@ -219,10 +225,27 @@ def science_report(data):
         'true_pattern_logscore_at6_evaluator_only', 'true_pattern_logscore_at20_evaluator_only')
     if set(mechanism) != set(ARMS) or any(not np.isfinite([mechanism[arm][key] for key in mechanism_keys]).all() for arm in ARMS):
         raise ValueError('Registered saved mechanism diagnostics required for every arm.')
+    mechanism_table=['| Policy | Entropy at6 | Entropy at20 | True-pattern log score at6 | At20 |','|---|---:|---:|---:|---:|']
+    for arm,label in zip(ARMS,LABELS):
+        mechanism_table.append('| {} | {} | {} | {} | {} |'.format(label,*[
+            format(mechanism[arm][key],'.7g') for key in mechanism_keys]))
+    paths=None;descriptive_file=HERE/'science_saved_descriptives.json'
+    if descriptive_file.exists():
+        description=read(descriptive_file)
+        if description.get('science_audit_sha256')!=digest(HERE/'science_audit.json') or description.get('new_field_draws')!=0 or description.get('new_fits')!=0:
+            raise ValueError('Descriptive path evidence must bind the completed saved scientific audit.')
+        paths=description['shared_vs_property_full_path_descriptive_counts']
+        if (paths['ordered_full20_path_changed']+paths['ordered_full20_path_identical']!=n
+                or paths['path_changed_terminal_tied']+paths['path_changed_terminal_better']+paths['path_changed_terminal_worse']!=paths['ordered_full20_path_changed']):
+            raise ValueError('Saved descriptive path/terminal counts do not close.')
+    path_text=('Shared source changed the ordered full20 candidate sequence in{}/{} libraries;{} sequences were identical. Of the changed sequences,{} still tied terminal regret,{} improved and{} worsened;{} ended with the same selected set in a different order. Thus the source affected actual choices, while most changed paths left the confirmed terminal best unchanged. These are descriptive counts only, not a new gate or subgroup analysis. Exact path identity applies to the independent-source null, not to shared source.'.format(
+        paths['ordered_full20_path_changed'],n,paths['ordered_full20_path_identical'],paths['path_changed_terminal_tied'],
+        paths['path_changed_terminal_better'],paths['path_changed_terminal_worse'],paths['same_selected_set_different_order']) if paths else '')
     lines = ['# Experiment66: shared-pattern learning', '', '**'+text+'**', '',
-        'Science job{} completed{} full episodes across{} independent libraries, with the same351 candidates, fixed six starts and exactly20 synthesis/property experiments per arm. Supporting structure was received only after selecting the counted material.'.format(final['job_id'], len(records), n), '',
+        'Science job{} completed{} full episodes across{} independent libraries, with the same351 candidates, one fixed six-point initial design and exactly20 synthesis/property experiments per arm. Supporting structure was received only after selecting the counted material.'.format(final['job_id'], len(records), n), '',
         '| Policy | Mean confirmed terminal regret | Finite-pool optima found |', '|---|---:|---:|', *arm_rows, '',
         'The primary contrast, shared-pattern minus property-only mixtureEI, is **{:+.6f}**, approximate95% interval **[{:+.6f},{:+.6f}]**. Support requires upper<−0.05; exclusion requires lower>−0.05; otherwise the worthwhile gain remains unresolved.'.format(row['mean'], lo, hi), '',
+        ('The interval includes zero, leaving the sign of a smaller effect uncertain. Its lower endpoint is above−0.05, so the registered analysis excludes that predefined worthwhile mean reduction. This is not proof of exactly zero effect.' if excluded and lo<=0<=hi else ''), '',
         'The interval is the saved20000-resample paired whole-library percentile bootstrap. It is approximate, not an exact finite-sample guarantee. The independent development cohort selected N by variance only; it is not pooled into this contrast. Full count curves remain secondary. No earlier checkpoint, subgroup or oracle ordering rescues a primary nonpass.', '',
         '![Complete experiment-count curves and registered terminal contrast](shared_pattern_results.png)', '',
         '## Mechanism and controls', '',
@@ -230,9 +253,16 @@ def science_report(data):
         'The correctly factorized null retained exact property-only forecasts and complete selected trajectories. Known-pattern EI is an explicitly oracle reference, not a performance upper bound or operational competitor. All four absolute results remain visible regardless of their ordering.', '',
         'Actual hidden property regimes: ell0.12 in{} libraries,ell0.45 in{}. These are evaluator-only labels, never unknown-policy inputs; all initial high-confidence, adverse, tied and ceiling cases were retained.'.format(sum(v == 0 for v in theta_by_seed.values()),sum(v == 1 for v in theta_by_seed.values())), '',
         'Saved mechanism diagnostics (parameter entropy/true-label log score at initial6 and20) are explanatory, not alternative efficacy gates. Initial-six comparisons share locations; later adaptive histories can differ.', '',
-        '```json', json.dumps(mechanism, indent=2, allow_nan=False), '```', '',
+        *mechanism_table, '',
+        'At the shared initial-six design, source observations lowered mean pattern entropy from{:.7f} to{:.7f} and improved the evaluator-only true-pattern log score from{:.7f} to{:.7f}. By20, property-only entropy was already{:.6g}, versus{:.6g} with shared source. These descriptive changes are consistent with property labels catching up before the budget ends; they do not establish catch-up as the causal explanation for the regret result.'.format(
+            mechanism['property_only_ei']['property_pattern_entropy_at6'],mechanism['shared_pattern_ei']['property_pattern_entropy_at6'],
+            mechanism['property_only_ei']['true_pattern_logscore_at6_evaluator_only'],mechanism['shared_pattern_ei']['true_pattern_logscore_at6_evaluator_only'],
+            mechanism['property_only_ei']['property_pattern_entropy_at20'],mechanism['shared_pattern_ei']['property_pattern_entropy_at20']), '',
+        'Shared-pattern terminal outcomes were better/tied/worse in{}/{}/{} libraries against property-only. The optimum was already present in{}/{} unique initial library contexts; every such case and every terminal ceiling remained in the primary analysis. These are descriptive counts, not filtered efficacy comparisons.'.format(
+            paired_counts['better'],paired_counts['tied'],paired_counts['worse'],initial_optima,n), '',
+        path_text, '',
         '## Scope', '',
-        'This is a correctly specified, noiseless, scalar-source Gaussian-mixture mechanism with two known candidate kernels and one unknown pattern index. It does not calibrate real spectra, measurement noise, representation learning or physical causation. A benefit would support this shared-parameter condition; better inference without benefit would show its insufficiency under fixedEI and20 experiments. An inconclusive/adverse result is not an information-theoretic ceiling or universal dataset criterion.', '',
+        'This is a correctly specified, noiseless, scalar-source Gaussian-mixture mechanism with two known candidate kernels and one unknown pattern index. It does not calibrate real spectra, measurement noise, representation learning or physical causation. Parameter learning is not itself an optimization success. The0.05 margin is an engineering criterion in native synthetic units, not a calibrated laboratory benefit. The result applies to fixedEI and20 experiments; it is not an information-theoretic ceiling or universal dataset criterion.', '',
         ('CONTINUATION_FINDINGS.md preserves the original prior/resource checkpoint with scientific_admission_pass=false, its archive projection nonpass, the separately approved operational continuation and independentDEV64 variance planning.' if data.get('continuation') else 'PREFLIGHT_FINDINGS.md preserves the prior-only engineering prerequisite, complete max256 fake resource workload and independentDEV64 variance planning.') + ' Fake/development effects were never a win-selection gate. Exact source/config/spec, independent audits, every receipt/commitment and complete histories/trajectories remain in the reviewed artifact bundle. No economics, isolated-step optimizer endpoint, new fitting, bootstrap resampling or field generation was introduced by this saved-only report.', '',
         'This closes the registered study; no automatic additional cohort, parameter pair, acquisition change or follow-on job is authorized.', '']
     save('FINDINGS.md', '\n'.join(lines)); plot_results(curves, row)
@@ -241,6 +271,9 @@ def science_report(data):
         'conclusion': text, 'arms': summary['arms'], 'primary_contrast': row,
         'worthwhile_effect_supported': supported, 'worthwhile_effect_excluded': excluded,
         'mechanism_diagnostics': mechanism, 'model_specification': model, 'policy_specification': policy,
+        'shared_vs_property_descriptive_terminal_counts':paired_counts,'initial_optimum_libraries':initial_optima,
+        'shared_vs_property_descriptive_path_counts':paths,
+        'effect_sign_unresolved':bool(lo<=0<=hi),
         'scientific_spec_sha256': spec_hash, 'development_power_plan': data['power'],
         'true_pattern_counts_evaluator_only': {'0':sum(v == 0 for v in theta_by_seed.values()),'1':sum(v == 1 for v in theta_by_seed.values())},
         'figure':'shared_pattern_results.png','physical_transfer_or_universal_conditions_claim':False}
@@ -261,11 +294,11 @@ def plot_results(curves, row):
     fig, axes = plt.subplots(1,2,figsize=(12.4,4.7),layout='constrained')
     for arm,label,color,style in zip(ARMS,LABELS,('#333333','#27806c','#ad7044','#6779ac'),('-','-','--',':')):
         axes[0].plot(range(1,21),np.mean(curves[arm],axis=0),label=label,color=color,ls=style,lw=2)
-    axes[0].set(xlabel='Synthesis/property experiment count',ylabel='Mean confirmed simple regret',xlim=(1,20),title='Complete20-experiment episodes')
+    axes[0].set(xlabel='Synthesis/property experiment count',ylabel='Mean confirmed simple regret',xlim=(1,20),xticks=[1,5,10,15,20],title='Complete 20-experiment episodes')
     axes[0].grid(alpha=.2);axes[0].legend(fontsize=8)
     lo,hi=row['approximate_95_percent_interval'];axes[1].hlines(0,lo,hi,color='#27806c',lw=3);axes[1].plot(row['mean'],0,'o',color='#27806c')
     axes[1].axvline(-.05,color='#b24c43',ls='--',label='Worthwhile threshold−0.05');axes[1].axvline(0,color='#777777',lw=1)
-    axes[1].set(yticks=[0],yticklabels=['Shared−property-only EI'],xlabel='Count20 regret difference',title='One registered primary contrast\nSaved approximate95% interval')
+    axes[1].set(yticks=[0],yticklabels=['Shared−property-only EI'],xlabel='Count 20 regret difference',title='One registered primary contrast\nSaved approximate 95% interval')
     axes[1].legend(fontsize=8);axes[1].grid(alpha=.2)
     fig.suptitle('E66: learn a shared unknown spatial pattern; oracle arm is not a performance bound',fontsize=11)
     fig.savefig(HERE/'shared_pattern_results.png',dpi=170);plt.close(fig)
@@ -291,7 +324,7 @@ def config_bound(config, key):
     path=inside(HERE,name)
     if config['inputs_sha256'].get(name)!=expected or digest(path)!=expected:
         raise ValueError('Changed continuation input: '+key)
-    return read(path)
+    return path.read_text(encoding='utf-8') if path.suffix.lower()=='.md' else read(path)
 
 
 def development_outcome(summary):
@@ -430,7 +463,7 @@ def continuation_report(data,*,science_final=None):
         'Development job{} completed{} episodes. Chosen scientific N: **{}**. Its recorded status is **{}**.'.format(data['final']['job_id'],data['summary']['completed_episodes'],data['n'],status),'',
         *scalar_table(data['power']),'',
         'The original SD-only rule, development bootstrap0714,0.05 distance between planning alternative−0.10 and margin−0.05,128/256/STOP and approximate-power caveats are unchanged. No DEV mean, win rate, source-null effect, oracle ordering or curve checkpoint chooses N. Fresh science remains separate and is the only efficacy confirmation.','',
-        'Original protocols/reports/false flags, both operational versions, source/config/spec/admission hashes, independent reviews and all actual outcomes remain preserved. All four scientific arms and the single registered contrast will be reported at full20 counts if confirmation completes.','']
+        'Original protocols/reports/false flags, both operational versions, source/config/spec/admission hashes, independent reviews and all actual outcomes remain preserved. '+('All four scientific arms and the single registered full20 contrast are reported in FINDINGS.md after completed confirmation.' if science_final else 'All four scientific arms and the single registered full20 contrast remain required for any future completed confirmation.'),'']
     save('CONTINUATION_FINDINGS.md','\n'.join(lines))
     return text
 

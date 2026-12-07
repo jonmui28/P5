@@ -1,5 +1,25 @@
 # P5 agent guidance
 
+## Current priority — dataset conditions and mechanisms — 2026-12-07
+
+The researcher's latest instruction is: "I would like to shift my goal to
+identifying when a dataset can be improved with using structure, and ideally
+why." Use [RESEARCH_DIRECTION.md](RESEARCH_DIRECTION.md) as the current research
+priority. Assess which dataset and observation conditions predict a full-budget
+optimization benefit and explain the mechanism. Do not make adoption of PIMA,
+KG, rollout or any other acquisition the goal.
+
+Distinguish conditional information, learnability/representation, decision
+relevance and policy/budget dependence. Separate prospectively available
+diagnostics from evaluator/oracle diagnostics and validate proposed criteria
+on held-out libraries or datasets. Preserve adverse and redundant controls.
+Existing fixed synthesis/property-count evaluation and characterization after
+selection remain in force; economics and isolated-step efficacy are excluded.
+
+This is a direction and planning update. All prior execution grants remain
+closed or exhausted; this instruction supplies no additional experiment starts.
+Historical authorizations below do not override their recorded closures.
+
 ## Scientific stance
 
 Treat PIMA benefit as an open question. P4's reported results include weak calibration/log-score performance, inconclusive integrated-EI gains, and shuffled/random XRD arms outperforming intact XRD in some comparisons. Do not rewrite those as evidence that PIMA helps. Reproduce the source results and preserve the controls.

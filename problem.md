@@ -1,5 +1,33 @@
 # P5 problem definition
 
+## Current research objective — 7 December 2026
+
+The researcher now prioritizes identifying **when structural characterization
+improves property optimization for a dataset, and why**. The aim is to explain
+beneficial, redundant and harmful cases, rather than advance a preferred
+acquisition function or representation.
+
+Define benefit through matched full-budget optimization outcomes relative to
+composition-only baselines. Separate information supplied by structure,
+whether the available observations support learning it, and whether the policy
+can use it to improve decisions. A useful condition must state its dependence
+on observation noise, coverage, representation/model assumptions, policy and
+remaining synthesis budget; do not assume a universal dataset-only threshold.
+
+The desired result is a set of falsifiable, prospectively testable conditions
+with mechanistic explanations and explicit failure boundaries. Retrospective
+oracle diagnostics may help explain results but must not be presented as
+deployable criteria available before measuring hidden properties or structure.
+
+See [the current research direction](RESEARCH_DIRECTION.md). This priority
+supersedes the starting proposal below for future work. Completed protocols,
+results and frozen artifacts remain unchanged. Experiment65 is closed; this
+objective change does not create a new execution budget.
+
+---
+
+The original starting proposal is preserved below as historical context.
+
 ## Research question
 
 Can active selection of paired composition, XRD, and property measurements improve property maximization under a fixed measurement budget by valuing each measurement for its expected effect on the eventual property decision, while also building a more useful PIMA representation?

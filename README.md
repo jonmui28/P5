@@ -1,7 +1,9 @@
 # P5 — Structural information for Bayesian optimization
 
-P5 asks when structural characterization improves sequential property
-optimization, beyond composition-only models and matched controls.
+P5 aims to identify **which datasets benefit from structural characterization
+during property optimization, and why**. The priority is validated dataset
+conditions and mechanistic explanations, with composition-only models and
+matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 

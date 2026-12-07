@@ -70,3 +70,8 @@ The researcher requested "do this please", authorizing one bounded diagnosis and
 ## Experiment 65 closed — 2026-12-07
 
 Experiment65 completed the single authorized repair cycle: saved-state diagnostic184246, fresh numerical validation/full rehearsal184287 and scientific comparison184374. All10 numerical contexts certified the unchanged0.01 threshold;128 full20 scientific episodes across32 libraries completed. Near structure plus repaired rollout had the lowest mean final regret0.206278, but A/B intervals crossed bothzero and the registered−0.05 threshold; interactionJ was unresolved. No registered efficacy claim was established or excluded. This is a known-prior synthetic result, with no physical-transfer claim or automatic extension.
+
+
+## Research objective shifted — 2026-12-07
+
+The researcher now prioritizes identifying when datasets benefit from using structural characterization for optimization, and ideally why. Future proposals should identify testable dataset/observation conditions, mechanisms and failure boundaries, rather than require a preferred acquisition or representation to win. See [current research direction](RESEARCH_DIRECTION.md). This is an objective/planning change with zero new experiment starts or budget; Experiment65 and older grants remain closed. All historical evidence is preserved.

@@ -1,8 +1,8 @@
 {
   "phase": "science",
-  "status": "prepared",
-  "submitted_jobs": 0,
-  "job_id": null,
+  "status": "submitted",
+  "submitted_jobs": 1,
+  "job_id": "184374",
   "prepared_at_utc": "2026-12-07T10:22:54.343461+00:00",
   "freeze_sha256": "897705f29c6e974e13dd93b62d2b22635bea4bc6f1316ac6a9292011caa16870",
   "input_zip_sha256": "fc278ac903b229fd7f709dc0ef7a558c0eb131fe6ea93732423870af3f1a33c4",
@@ -12,5 +12,6 @@
     "slurm_minutes": 135,
     "worker_seconds": 7200
   },
-  "remote_directory": "research-factory-workers/studies/p5-science-e65-897705f29c6e974e"
+  "remote_directory": "research-factory-workers/studies/p5-science-e65-897705f29c6e974e",
+  "submission_attempt_at_utc": "2026-12-07T10:23:17.729082+00:00"
 }

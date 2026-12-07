@@ -1,0 +1,95 @@
+{
+  "schema_version": "p5_e66_temporary_clone_prepare_integration_v1",
+  "fixture_only": true,
+  "not_an_actual_review_approval_or_stage_preparation": true,
+  "all_checks_pass": true,
+  "checks": {
+    "frozen_exact_inventory": true,
+    "frozen_source_and_inputs_SHA_preserved": true,
+    "freeze_input_map_exact": true,
+    "actual_six_runtime_pins_preserved": true,
+    "config_and_SPEC_exact": true,
+    "fixture_approval_clear": true,
+    "prepared_not_submitted": true,
+    "source_only_no_external_inputs": true,
+    "ZIP_exact_members": true,
+    "ZIP_CRC_all_pass": true,
+    "ZIP_member_SHA_matches_frozen": true,
+    "code_payload_and_ZIP_within8MiB": true,
+    "all_negative_cases_rejected_before_freeze": true,
+    "no_network_or_process_calls": true,
+    "no_scientific_runtime_imported": true,
+    "real_required_files_unchanged": true,
+    "real_state_frozen_and_inputZIP_unchanged": true
+  },
+  "negative_cases": [
+    {
+      "scenario": "changed_source",
+      "rejected": true,
+      "rejected_before_any_freeze_state_or_ZIP": true,
+      "reason": "Changed reviewed file: worker.py"
+    },
+    {
+      "scenario": "changed_source_forged_fixture_map",
+      "rejected": true,
+      "rejected_before_any_freeze_state_or_ZIP": true,
+      "reason": "Wrong phase/runtime source map."
+    },
+    {
+      "scenario": "numeric_payload",
+      "rejected": true,
+      "rejected_before_any_freeze_state_or_ZIP": true,
+      "reason": "Only code/configuration may be uploaded."
+    }
+  ],
+  "network_process_attempts": [],
+  "temporary_clone_root": "C:\\Users\\jonmu\\AppData\\Local\\Temp\\p5-e66-prepare-fixture-mq3daiqo",
+  "actual_config_sha256": "95668c56d16a5ad3cd0baa0ab0327b17f847c64c4c4ca3d4a0bb63f550bf8360",
+  "actual_spec_sha256": "b6fbd3646bdd0221e38c7a18687953dd968581e1635a84ffe36d60b63c45c1b5",
+  "actual_implementation_sha256": {
+    "generator.py": "e39f6164fc48ed39a2a9a7e1f1a030119c82b60f5ed10ad200c402873d821489",
+    "joint_gp.py": "ddc2a952998e7e82ccf704b288309552d36128e1e775094d1534807aa292a02b",
+    "controller.py": "e7b0d12be4fbbd3a2f5cac9bf51a3b7aa854dc2a5ef82d89768720356334130e",
+    "worker.py": "fbc89e24794b19049e013505e5e21008bf7ecd18fdd6e56a2942b0fb4f4a7b0d",
+    "preflight_worker.py": "7c0463d1ffa6956867fba71dc7b51dc567e60413ccee7e89bbec3fb34d885239",
+    "resource_fixture.py": "3dc994c6c7bbcc8a79ba314a1685e71ea2236348a05118d4b50280155bc27eda"
+  },
+  "mandatory_actual_source_sha256": {
+    "AUTHORIZATION.md": "921083741e42470b8681e304b70150de349851a6fd1f47fc3c4f55c23ae87f7c",
+    "DESIGN.md": "4cd0cd3cc59b6e739c6043da30cc56a1001e8026f92a7dedf81d543db17c88d0",
+    "SCIENTIFIC_SPEC.json": "b6fbd3646bdd0221e38c7a18687953dd968581e1635a84ffe36d60b63c45c1b5",
+    "STORAGE_PROFILE.json": "6501df6f88f985f480cd88574c76bdf7835dbcac78938cd962745a25ee77def2",
+    "controller.py": "e7b0d12be4fbbd3a2f5cac9bf51a3b7aa854dc2a5ef82d89768720356334130e",
+    "dispatch.py": "b454da7554a7816a124d1e1c33978038e993352b5c73dcb6b66a4205ce4539ae",
+    "generator.py": "e39f6164fc48ed39a2a9a7e1f1a030119c82b60f5ed10ad200c402873d821489",
+    "joint_gp.py": "ddc2a952998e7e82ccf704b288309552d36128e1e775094d1534807aa292a02b",
+    "preflight_config.json": "95668c56d16a5ad3cd0baa0ab0327b17f847c64c4c4ca3d4a0bb63f550bf8360",
+    "preflight_resource_profile.json": "6de246ed09ef8b53e0e63bb30b49e8ab7e499faf0061ea7b079e7a7a62976a44",
+    "preflight_worker.py": "7c0463d1ffa6956867fba71dc7b51dc567e60413ccee7e89bbec3fb34d885239",
+    "remote_entry.py": "9e928bf63c29b7c5bad689e28527f40d8e727f90ce644eb740123ad0de9b463f",
+    "resource_fixture.py": "3dc994c6c7bbcc8a79ba314a1685e71ea2236348a05118d4b50280155bc27eda",
+    "result_transport.py": "9b088c78f422814cbbf392b4e8cd50996f4c3f13d858df3fd03001e8be114504",
+    "test_dispatch.py": "e2e4b898fad0d295fd6e1d0d2a7be532df77de0a7cfa8e570f56882490d11324",
+    "test_remote_entry.py": "91d466278d5b7f713842038a4f7326830a4c930b2fb75c2a8cf063c28108bc03",
+    "test_result_transport.py": "153077be6a6540d788be38ba2897dca7a5adc6d79cd462d108bf8edbb2833ef3",
+    "trajectory_verifier.py": "220c1f447f9a3fdab99af35578c082dfe0714d74b95812fac3be535a876ceb27",
+    "worker.py": "fbc89e24794b19049e013505e5e21008bf7ecd18fdd6e56a2942b0fb4f4a7b0d"
+  },
+  "success_fixture_payload_bytes": 221050,
+  "success_fixture_ZIP_bytes": 78778,
+  "success_fixture_ZIP_sha256": "72601a1d773a3e29d6aa2e0989b658bffa31b58c447afa4d0cbadc6dc80819e9",
+  "fixture_frozen_member_count": 22,
+  "real_protected_paths_before": {
+    "preflight_state.json": {
+      "kind": "absent"
+    },
+    "preflight_input.zip": {
+      "kind": "absent"
+    },
+    "frozen_preflight": {
+      "kind": "absent"
+    }
+  },
+  "helper_sha256": "c56e38485005b4ca928530f2178738a80fc0bb7aeb8bbd1396513c6418a0efaa",
+  "scientific_gate_fields_fits_or_jobs_executed": false
+}

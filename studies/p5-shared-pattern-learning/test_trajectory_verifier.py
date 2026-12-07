@@ -1,0 +1,262 @@
+"""Independent small algebra/receipt fixtures, not E66 prior-gate evaluation."""
+import io
+import copy
+import json
+import os
+from pathlib import Path
+import shutil
+import tempfile
+import unittest
+from unittest.mock import patch
+import numpy as np
+from scipy.linalg import block_diag
+from scipy.stats import multivariate_normal
+import joint_gp as source
+import controller
+import trajectory_verifier as audit
+
+class IndependentAlgebraTests(unittest.TestCase):
+    def setUp(self):
+        n=24;t=np.linspace(0,1,n);self.x=np.c_[t,1-t,np.zeros(n)]
+        separation=np.abs(np.arange(n)[:,None]-np.arange(n)[None,:])
+        self.k=np.stack([np.exp(-separation/scale)+.1*np.eye(n) for scale in (2.,7.)])
+        self.bank=source.PriorBank(self.x.copy(),self.k.copy(),{'scope':'contrived small SPD mathematical fixture'})
+        self.ids=np.array([0,4,8,12,16,20]);self.y=np.sin(self.ids*.7);self.s=np.cos(self.ids*.5)
+
+    def test_independent_full_density_component_posterior_and_mixture_EI(self):
+        for mode in ('property_only','shared_pattern','independent_source_null','known_pattern_oracle'):
+            paired=mode in ('shared_pattern','independent_source_null');oracle=1 if mode=='known_pattern_oracle' else None
+            actual=source.posterior(self.bank,self.ids,self.y,self.s if paired else None,mode=mode,oracle_index=oracle)
+            expected=audit.independent_posterior(self.k,self.ids,self.y,self.s if paired else None,mode=mode,oracle_index=oracle)
+            for key in ('component_mean','component_variance','component_ei','weights','source_weights','log_y_likelihood','log_s_likelihood','ei','mean','variance'):
+                np.testing.assert_allclose(actual[key],expected[key],atol=1e-11,rtol=1e-10)
+            self.assertEqual(actual['log_weights'] is None,False)
+            for i,k in enumerate(self.k):
+                self.assertAlmostEqual(expected['log_y_likelihood'][i],multivariate_normal.logpdf(self.y,cov=k[np.ix_(self.ids,self.ids)]),places=11)
+
+    def test_independent_four_state_null_and_known_parameter_source_identity(self):
+        expected=audit.independent_posterior(self.k,self.ids,self.y,self.s,mode='independent_source_null')
+        base=audit.independent_posterior(self.k,self.ids,self.y,mode='property_only')
+        np.testing.assert_allclose(expected['independent_four_state_weights'].sum(axis=1),base['weights'],atol=1e-13)
+        np.testing.assert_allclose(expected['independent_four_state_weights'].sum(axis=0),expected['source_weights'],atol=1e-13)
+        for theta in (0,1):
+            oracle=audit.independent_posterior(self.k,self.ids,self.y,self.s,mode='known_pattern_oracle',oracle_index=theta)
+            k=self.k[theta];a=k[np.ix_(self.ids,self.ids)];joint=block_diag(a,a);cross=np.c_[k[:,self.ids],np.zeros((24,6))]
+            np.testing.assert_allclose(cross@np.linalg.solve(joint,np.r_[self.y,self.s]),oracle['component_mean'][theta],atol=1e-12)
+            self.assertEqual(oracle['log_weights'],[0. if i==theta else None for i in (0,1)])
+        with self.assertRaises(ValueError):audit.independent_posterior(self.k,self.ids,self.y,mode='property_only',oracle_index=1)
+
+    def test_source_changes_unknown_weights_not_conditional_property_components(self):
+        a=audit.independent_posterior(self.k,self.ids,self.y,np.zeros(6),mode='shared_pattern')
+        b=audit.independent_posterior(self.k,self.ids,self.y,np.array([10.,-10.]*3),mode='shared_pattern')
+        for key in ('component_mean','component_variance','component_ei','log_y_likelihood'):np.testing.assert_array_equal(a[key],b[key])
+        self.assertGreater(float(np.max(np.abs(a['weights']-b['weights']))),1e-5)
+        true_mixture=.5*audit.expected_improvement(np.zeros(2),np.array([1.,9.]),0.).sum()
+        self.assertGreater(abs(true_mixture-audit.expected_improvement(np.zeros(1),np.array([5.]),0.)[0]),.05)
+
+    def test_prior_affinity_on_scalar_known_example_and_gate_boundary_semantics(self):
+        # Scalar variances1/4: analytic coefficient sqrt(2*sqrt(4)/(1+4)).
+        result=audit.prior_affinity(np.ones((1,1)),np.array([[4.]]));B=np.sqrt(.8)
+        self.assertAlmostEqual(result['affinity'],B,places=14);self.assertAlmostEqual(result['paired_affinity'],.8,places=14)
+        self.assertAlmostEqual(result['property_Bayes_error_lower'],(1-np.sqrt(.2))/2,places=14)
+        self.assertTrue(audit.classify_gate(.60)['passed'])
+        self.assertEqual(audit.classify_gate(.95)['interpretation'],'prerequisite_not_certified')
+        self.assertEqual(audit.classify_gate(.10)['interpretation'],'certified_initial_near_identification')
+        self.assertFalse(audit.classify_gate(1.)['passed'])
+        # Prove the proposed naive bound subtraction never certifies an increase.
+        B=np.linspace(0,1,101);lower=(1-np.sqrt(1-B*B))/2;paired_upper=B*B/2
+        self.assertLessEqual(float(np.max(lower-paired_upper)),1e-14)
+
+    def test_variance_only_size_rule_mean_sign_invariance_and_cap(self):
+        constant=audit.independent_size_plan(np.zeros(64));self.assertEqual(constant['selected_library_count'],128);self.assertEqual(constant['required_libraries'],50)
+        self.assertEqual(constant['sigma_plan'],.125)
+        values=.2*np.sin(np.arange(64));a=audit.independent_size_plan(values)
+        for altered in (-values,values+10.):
+            b=audit.independent_size_plan(altered)
+            self.assertAlmostEqual(a['sigma_plan'],b['sigma_plan'],places=12);self.assertEqual(a['selected_library_count'],b['selected_library_count'])
+            self.assertEqual(a['bootstrap_indices_sha256'],b['bootstrap_indices_sha256'])
+        self.assertIsNone(audit.independent_size_plan(10*np.sin(np.arange(64)))['selected_library_count'])
+        with self.assertRaises(ValueError):audit.independent_size_plan(np.zeros(63))
+
+    def test_complete_twenty_step_source_controller_against_independent_weighted_EI(self):
+        fields={'y':np.sin(np.arange(24)*.7),'shared':np.cos(np.arange(24)*.5),'independent':np.sin(np.arange(24)*.19)}
+        class Observer:
+            def __init__(self,stream):self.stream=stream;self.seen=[]
+            def query(obs,candidate,channel):
+                if len(obs.seen)>=6:self.assertTrue(obs.stream.getvalue())
+                self.assertNotIn(candidate,obs.seen);obs.seen.append(candidate)
+                r={'y':float(fields['y'][candidate]),'receipt':{'candidate':candidate,'channel':channel}}
+                if channel:r['s']=float(fields[channel][candidate])
+                return r
+        trajectories={}
+        for arm,mode in zip(controller.ARMS,audit.MODES):
+            stream=io.StringIO();oracle=1 if mode=='known_pattern_oracle' else None
+            history,vectors=controller.run_episode(self.bank,self.ids,Observer(stream),arm,stream,oracle_index=oracle)
+            ids=[];ys=[];ss=[];channel=history['source_channel']
+            for i,event in enumerate(history['events']):
+                candidate=event['candidate'];self.assertEqual(event['experiment_index'],i+1)
+                if i>=6:
+                    expected=audit.independent_posterior(self.k,ids,ys,ss if channel else None,mode=mode,oracle_index=oracle)
+                    eligible=np.setdiff1d(np.arange(24),ids);chosen=int(eligible[np.argmax(expected['ei'][eligible])]);self.assertEqual(candidate,chosen)
+                    for key in ('component_mean','component_variance','component_ei','weights'):
+                        np.testing.assert_allclose(vectors[key][i-6],expected[key],atol=1e-11,rtol=1e-10)
+                ids.append(candidate);ys.append(event['observed_y'])
+                if channel:ss.append(event['observed_s'])
+                self.assertEqual(event['confirmed_best_observed'],max(ys))
+            self.assertEqual(len(ids),len(set(ids)));self.assertEqual(len(ids),20);self.assertEqual(len(stream.getvalue().splitlines()),14)
+            trajectories[arm]=(ids,vectors)
+        self.assertEqual(trajectories['property_only_ei'][0],trajectories['independent_source_null_ei'][0])
+        for key in controller.VECTOR_KEYS:np.testing.assert_array_equal(trajectories['property_only_ei'][1][key],trajectories['independent_source_null_ei'][1][key])
+
+class StageContractTests(unittest.TestCase):
+    def setUp(self):
+        self.here=Path(__file__).resolve().parent
+
+    def test_current_config_literal_only_no_prior_or_world_execution(self):
+        with patch.object(audit,'registered_geometry',side_effect=AssertionError('Native geometry/gate not authorized during review')):
+            cfg=audit.audit_config(self.here/'preflight_config.json')
+        self.assertEqual(cfg['phase'],'preflight');self.assertEqual(audit.literal_bounds()['raw'],532531728)
+
+    def test_saved_small_fixture_full_study_and_alias_tampering(self):
+        original=self.here/'test_artifacts/small_mathematical_fixture'
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)/'saved';shutil.copytree(original,root)
+            with np.load(root/'known_priors.npz',allow_pickle=False) as q:priors={key:q[key] for key in q.files}
+            priors['initial']=audit.load_json(root/'geometry_and_initial.json')['initial']
+            priors['fingerprint']=audit.sha256((audit.array_digest(priors['composition'])+'|'+audit.array_digest(priors['covariance'])).encode()).hexdigest()
+            result=audit.audit_study(root,1,purpose='mathematical_fixture',library_seed_base=902612079904,master_seed=9026120799,mathematical_priors=priors)
+            self.assertEqual(result['episodes'],4);self.assertEqual(result['property_receipts'],80);self.assertEqual(result['source_receipts'],40)
+            records=audit.load_json(root/'records.json');record=next(r for r in records if r['arm']=='independent_source_null_ei')
+            registry_path=root/'forecast_aliases.json';registry=audit.load_json(registry_path)
+            self.assertEqual(len(registry['aliases']),1)
+            # Re-hashing a forged local/global descriptor must not legitimize a
+            # different library, another information arm, a chain or traversal.
+            for key,value in [('library_seed',902612079905),('canonical_path',record['snapshot_file']),
+                    ('canonical_path','episodes/902612079904-shared_pattern_ei/forecasts.npz'),('canonical_path','../forecasts.npz'),('sha256','0'*64)]:
+                bad=copy.deepcopy(registry);bad['aliases'][0][key]=value;row=bad['aliases'][0]
+                local={k:v for k,v in row.items() if k not in ('alias_file','alias_sha256')};alias_path=root/row['alias_file']
+                alias_path.write_text(json.dumps(local));row['alias_sha256']=audit.digest(alias_path);registry_path.write_text(json.dumps(bad))
+                changed=record|{'snapshot_alias_sha256':row['alias_sha256']}
+                with self.assertRaises((ValueError,FileNotFoundError)):audit.independent_forecast_resolver(root,changed)
+            # Restore bytes and prove canonical content tampering is rejected.
+            shutil.copyfile(original/'forecast_aliases.json',registry_path)
+            row=registry['aliases'][0];shutil.copyfile(original/row['alias_file'],root/row['alias_file'])
+            canonical=root/row['canonical_path'];canonical.write_bytes(canonical.read_bytes()+b'tampered')
+            with self.assertRaises(ValueError):audit.independent_forecast_resolver(root,record)
+
+    def test_zero_episode_stop_integrity_is_distinct_from_admission(self):
+        cfg=audit.load_json(self.here/'preflight_config.json');pins=cfg['implementation_sha256'];spec=cfg['stage_binding']['scientific_spec_sha256']
+        fake_gate={'passed':False,'classification':'prerequisite_not_certified','scope':'fabricated_branch_only'}
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);gate=root/'prior_identifiability.json';gate.write_text(json.dumps(fake_gate))
+            summary={'completed':True,'preflight_status':'prior_gate_nonpass','all_preflight_checks_pass':False,'scientific_admission_pass':False,
+                'chosen_library_count':None,'selected_library_count':None,'completed_episodes':0,'scientific_fields_generated':0,
+                'development_fields_generated':0,'resource_fields_generated':0,'prior_gate_file':gate.name,'prior_gate_sha256':audit.digest(gate),
+                'resource_proof_file':None,'resource_proof_sha256':None,'development_power_file':None,'development_power_sha256':None,
+                'model_specification':cfg['settings']['model_specification'],'policy_specification':cfg['settings']['policy_specification'],
+                'scientific_spec_sha256':spec,'implementation_sha256_before':pins,'implementation_sha256_after':pins,'elapsed_seconds':.2,
+                'stop_reason':'fixed_covariance_initialization_prerequisite_not_met_no_retuning'}
+            def save():
+                (root/'preflight_summary.json').write_text(json.dumps(summary))
+                diagnostics={k:summary[k] for k in ('preflight_status','scientific_admission_pass','chosen_library_count','completed_episodes','scientific_fields_generated')}
+                diagnostics.update(all_structural_checks_pass=True,new_physical_measurements=0)
+                (root/'diagnostics.json').write_text(json.dumps(diagnostics))
+                import worker
+                from time import perf_counter
+                worker.seal_artifacts(root,cfg,audit.digest(self.here/'preflight_config.json'),perf_counter()-.3,0,{'aggregate_peak_rss_bytes':1000})
+            save()
+            with patch.object(audit,'audit_prior_gate',return_value=fake_gate):
+                result=audit.audit_preflight(root,self.here/'preflight_config.json')
+                self.assertEqual(result['status'],'pass');self.assertTrue(result['all_independent_checks_pass']);self.assertFalse(result['scientific_admission_pass'])
+                self.assertIsNone(result['chosen_library_count']);self.assertEqual(result['episodes'],0)
+                for key in ('model_specification','policy_specification','scientific_spec_sha256'):
+                    self.assertIn(key,result)
+                summary['scientific_admission_pass']=True;save()
+                with self.assertRaises(ValueError):audit.audit_preflight(root,self.here/'preflight_config.json')
+                summary['scientific_admission_pass']=False;save();(root/'unmanifested.txt').write_text('extra')
+                with self.assertRaises(ValueError):audit.audit_preflight(root,self.here/'preflight_config.json')
+
+    def test_actual_worker_main_science_prerequisites_no_field_entry(self):
+        import worker
+        from contextlib import ExitStack
+        class ReachedNoFieldBoundary(Exception):pass
+        class Memory:
+            peak=1000
+            def __enter__(self):return self
+            def __exit__(self,*args):pass
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)
+            for name in worker.SOURCE_FILES:shutil.copyfile(self.here/name,root/name)
+            shutil.copyfile(self.here/'SCIENTIFIC_SPEC.json',root/'SCIENTIFIC_SPEC.json')
+            cfg=audit.load_json(self.here/'preflight_config.json');cfg.update(phase='science',library_count=128,expected_episodes=512)
+            cfg['inputs_sha256']={'SCIENTIFIC_SPEC.json':audit.digest(root/'SCIENTIFIC_SPEC.json')}
+            cfg['stage_binding']={k:v for k,v in cfg['stage_binding'].items() if k.startswith('scientific_spec_')}
+            pins=cfg['implementation_sha256'];spec=cfg['stage_binding']['scientific_spec_sha256']
+            model=worker.MODEL_SPEC;policy=worker.POLICY_SPEC
+            summary={'scientific_admission_pass':True,'all_preflight_checks_pass':True,'chosen_library_count':128,'selected_library_count':128,
+                'model_specification':model,'policy_specification':policy,'scientific_spec_sha256':spec}
+            proof={'all_resource_checks_pass':True,'library_count':256,'implementation_sha256_before':pins,'implementation_sha256_after':pins,
+                'model_specification':model,'policy_specification':policy,'scientific_spec_sha256':spec}
+            (root/'preflight_summary.json').write_text(json.dumps(summary));(root/'resource_fixture_result.json').write_text(json.dumps(proof))
+            good={'status':'pass','all_independent_checks_pass':True,'scientific_admission_pass':True,'chosen_library_count':128,'implementation_sha256':pins,
+                'model_specification':model,'policy_specification':policy,'scientific_spec_sha256':spec,
+                'preflight_summary_sha256':audit.digest(root/'preflight_summary.json'),'resource_proof_sha256':audit.digest(root/'resource_fixture_result.json')}
+            cases=[good]+[{k:v for k,v in good.items() if k!=key} for key in ('model_specification','policy_specification')]+[good|{'scientific_spec_sha256':'0'*64}]
+            for case in cases:
+                (root/'preflight_audit.json').write_text(json.dumps(case))
+                for key,name in [('preflight_summary','preflight_summary.json'),('preflight_certificate','preflight_audit.json'),('resource_proof','resource_fixture_result.json')]:
+                    cfg['inputs_sha256'][name]=audit.digest(root/name)
+                    cfg['stage_binding'][key+'_path']=name;cfg['stage_binding'][key+'_sha256']=audit.digest(root/name)
+                config=root/'science_config.json';config.write_text(json.dumps(cfg))
+                with ExitStack() as stack:
+                    stack.enter_context(patch.object(worker,'__file__',str(root/'worker.py')))
+                    stack.enter_context(patch.dict(os.environ,{'SLURM_JOB_ID':'123'}))
+                    stack.enter_context(patch('sys.argv',['worker.py','--config',str(config),'--output',str(root/'never_generated')]))
+                    stack.enter_context(patch('resource_fixture.MemoryMonitor',Memory))
+                    run=stack.enter_context(patch.object(worker,'run_study',side_effect=ReachedNoFieldBoundary))
+                    stack.enter_context(patch.object(worker.gen,'generate_library',side_effect=AssertionError('No registered field may be generated')))
+                    stack.enter_context(patch.object(worker.gp,'build_priors',side_effect=AssertionError('No native prior gate may be calculated')))
+                    with self.assertRaises(ReachedNoFieldBoundary if case is good else ValueError):worker.main()
+                    self.assertEqual(run.call_count,1 if case is good else 0)
+                self.assertFalse((root/'never_generated').exists())
+
+    def test_complete_preflight_stop_branch_contracts_without_native_fields(self):
+        # State-machine fixtures isolate branch plumbing. Full numerical/source
+        # evidence is independently tested by the saved N30 four-arm fixture.
+        cfg=audit.load_json(self.here/'preflight_config.json');pins=cfg['implementation_sha256']
+        for kind,reason in [('resource','maximum256_resource_or_complete_preDEV_resource_projection_failed_no_smaller_fake'),
+                ('power','variance_only_planned_cohort_exceeds256_no_mean_based_repair'),
+                ('pass','prior_resource_and_variance_only_cohort_prerequisites_passed'),
+                ('post_resource','completed_development_but_actual_prerequisite_resource_threshold_failed')]:
+            with self.subTest(kind=kind),tempfile.TemporaryDirectory() as temp:
+                root=Path(temp);(root/'resource').mkdir();(root/'prior_identifiability.json').write_text('{}')
+                (root/'resource/resource_fixture_result.json').write_text(json.dumps({'elapsed_seconds':10.}))
+                development=kind!='resource';admitted=kind=='pass';power_result={'selected_library_count':128 if kind!='power' else None}
+                summary={'completed':True,'preflight_status':'pass' if admitted else ('development_power_nonpass' if kind=='power' else 'resource_nonpass'),
+                    'all_preflight_checks_pass':admitted,'scientific_admission_pass':admitted,'chosen_library_count':128 if admitted else None,
+                    'selected_library_count':128 if admitted else None,'completed_episodes':1280 if development else 1024,
+                    'scientific_fields_generated':0,'development_fields_generated':64 if development else 0,'resource_fields_generated':256,
+                    'prior_gate_file':'prior_identifiability.json','prior_gate_sha256':audit.digest(root/'prior_identifiability.json'),
+                    'resource_proof_file':'resource/resource_fixture_result.json','resource_proof_sha256':audit.digest(root/'resource/resource_fixture_result.json'),
+                    'development_power_file':'development_power_plan.json' if development else None,'development_power_sha256':None,
+                    'model_specification':cfg['settings']['model_specification'],'policy_specification':cfg['settings']['policy_specification'],
+                    'scientific_spec_sha256':cfg['stage_binding']['scientific_spec_sha256'],'implementation_sha256_before':pins,'implementation_sha256_after':pins,
+                    'elapsed_seconds':4300. if kind=='post_resource' else 20.,'stop_reason':reason,
+                    'preDEV_resource_admission_elapsed_seconds':11.,'preDEV_development_and_metadata_bound_seconds':303.125,
+                    'preDEV_complete_stage_projected_seconds':314.125}
+                if development:
+                    (root/'development/output').mkdir(parents=True);(root/'development_power_plan.json').write_text('{}')
+                    summary.update(development_started_after_resource_admission=True,development_power_sha256=audit.digest(root/'development_power_plan.json'))
+                (root/'preflight_summary.json').write_text(json.dumps(summary))
+                (root/'diagnostics.json').write_text(json.dumps({k:summary[k] for k in ('preflight_status','scientific_admission_pass','chosen_library_count','completed_episodes','scientific_fields_generated')}|{'all_structural_checks_pass':True,'new_physical_measurements':0}))
+                (root/'artifact_manifest.json').write_text('{}')
+                with patch.object(audit,'audit_prior_gate',return_value={'passed':True}),\
+                        patch.object(audit,'audit_manifest',return_value={'physical_bytes':100,'environment':{'aggregate_peak_rss_bytes':1000}}),\
+                        patch.object(audit,'audit_resource',return_value={'all_resource_checks_pass':kind!='resource'}),\
+                        patch.object(audit,'audit_study',return_value={'paired_deltas':[0.]*64}),\
+                        patch.object(audit,'audit_power_plan',return_value=power_result):
+                    result=audit.audit_preflight(root,self.here/'preflight_config.json')
+                self.assertEqual(result['status'],'pass');self.assertEqual(result['scientific_admission_pass'],admitted)
+                self.assertEqual(result['chosen_library_count'],128 if admitted else None);self.assertEqual(result['stop_reason'],reason)
+
+if __name__=='__main__':unittest.main()

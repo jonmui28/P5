@@ -1,0 +1,115 @@
+{
+  "schema_version": "p5_shared_pattern_learning_v1",
+  "phase": "preflight",
+  "inputs_sha256": {
+    "SCIENTIFIC_SPEC.json": "b6fbd3646bdd0221e38c7a18687953dd968581e1635a84ffe36d60b63c45c1b5",
+    "preflight_resource_profile.json": "6de246ed09ef8b53e0e63bb30b49e8ab7e499faf0061ea7b079e7a7a62976a44"
+  },
+  "implementation_sha256": {
+    "generator.py": "e39f6164fc48ed39a2a9a7e1f1a030119c82b60f5ed10ad200c402873d821489",
+    "joint_gp.py": "ddc2a952998e7e82ccf704b288309552d36128e1e775094d1534807aa292a02b",
+    "controller.py": "e7b0d12be4fbbd3a2f5cac9bf51a3b7aa854dc2a5ef82d89768720356334130e",
+    "worker.py": "fbc89e24794b19049e013505e5e21008bf7ecd18fdd6e56a2942b0fb4f4a7b0d",
+    "preflight_worker.py": "7c0463d1ffa6956867fba71dc7b51dc567e60413ccee7e89bbec3fb34d885239",
+    "resource_fixture.py": "3dc994c6c7bbcc8a79ba314a1685e71ea2236348a05118d4b50280155bc27eda"
+  },
+  "pool_size": 351,
+  "starts": 1,
+  "library_count": 0,
+  "expected_episodes": 1280,
+  "settings": {
+    "pool_size": 351,
+    "starts": 1,
+    "start_seed": 2026120502,
+    "model_specification": {
+      "id": "finite_two_model_shared_pattern",
+      "kernel": {
+        "kernel": "matern52",
+        "lengthscales": [
+          0.12,
+          0.45
+        ],
+        "component_variance": 1.0,
+        "latent_diagonal_residual": 1e-10,
+        "observation_noise_variance": 0.0,
+        "known_mean": 0.0
+      },
+      "pattern_prior": [
+        0.5,
+        0.5
+      ],
+      "property_source_relation": "independent_given_shared_pattern",
+      "null": "independent_source_pattern_exact_factorization",
+      "empirical_centering_scaling": false,
+      "source_is": "scalar_mechanism_abstraction_not_physical_XRD"
+    },
+    "policy_specification": {
+      "id": "exact_posterior_weighted_component_EI",
+      "arms": [
+        "property_only_ei",
+        "shared_pattern_ei",
+        "independent_source_null_ei",
+        "known_pattern_oracle_ei"
+      ],
+      "experiment_budget": 20,
+      "initial_experiments": 6,
+      "candidate_set": 351,
+      "tie_policy": "lowest_global_ID",
+      "structure_available": "only_after_selected_material_synthesis",
+      "known_pattern_arm": "oracle_reference_not_upper_bound"
+    },
+    "science_master_seed": 2026120710,
+    "science_library_base": 202612076000,
+    "development_master_seed": 2026120711,
+    "development_library_base": 202612076300,
+    "resource_master_seed": 9026120712,
+    "resource_library_base": 902612076500,
+    "development_libraries": 64,
+    "maximum_resource_libraries": 256,
+    "scientific_cohorts": [
+      128,
+      256
+    ],
+    "prior_affinity_minimum": 0.6,
+    "prior_replica_affinity_reduction_minimum": 0.05,
+    "development_bootstrap_seed": 2026120714,
+    "development_SD_bootstrap_replicates": 20000,
+    "development_SD_quantile": 0.95,
+    "development_SD_floor": 0.1,
+    "SD_planning_inflation": 1.25,
+    "planning_effect_distance": 0.05,
+    "planning_true_effect": -0.1,
+    "planning_power": 0.8,
+    "bootstrap_seed": 2026120713,
+    "bootstrap_replicates": 20000,
+    "primary_quantiles": [
+      0.025,
+      0.975
+    ],
+    "registered_worthwhile_threshold": -0.05,
+    "workers": 8,
+    "BLAS_threads": 1,
+    "forecast_arrays": [
+      "component_mean",
+      "component_variance",
+      "component_ei",
+      "weights",
+      "ei",
+      "eligible"
+    ],
+    "forecast_dtype": "float64_except_eligible_bool",
+    "forecast_aliasing": "exact_null_same_library_whole_NPZ_v1",
+    "resource_elapsed_threshold": 4200,
+    "stage_worker_seconds": 4800,
+    "raw_output_cap_bytes": 536870912,
+    "zip_aggregate_cap_bytes": 268435456,
+    "zip_part_cap_bytes": 134217728,
+    "maximum_zip_parts": 9
+  },
+  "stage_binding": {
+    "scientific_spec_path": "SCIENTIFIC_SPEC.json",
+    "scientific_spec_sha256": "b6fbd3646bdd0221e38c7a18687953dd968581e1635a84ffe36d60b63c45c1b5",
+    "resource_profile_path": "preflight_resource_profile.json",
+    "resource_profile_sha256": "6de246ed09ef8b53e0e63bb30b49e8ab7e499faf0061ea7b079e7a7a62976a44"
+  }
+}

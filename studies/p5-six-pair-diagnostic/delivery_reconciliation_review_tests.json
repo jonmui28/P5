@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "scope": "Independent exact reconciliation parser/apply fixtures in private clones only; no network, native fields, launches or real state writes",
+  "checks": {
+    "actual_observe_parser_accepts_exact_owner_mode_mount_empty_scheduler_proof": true,
+    "observation_command_remains_readonly_except_unique_empty_probe": true,
+    "exact_valid_prepared_zero_allocation_and_path_transition": true,
+    "original_receipt_kept_byte_identical": true,
+    "state_tamper_rejected_without_state_mutation": true,
+    "fresh_job_detected_rejected_without_state_mutation": true,
+    "real_original_state_and_frozen_unchanged": true
+  },
+  "all_checks_pass": true,
+  "retained_temporary_clones": "C:\\Users\\jonmu\\AppData\\Local\\Temp\\p5-e67-reconcile-review-56sowq2n",
+  "helper_sha256": "6b7a49e6f60720ff705a226e6436ff8ab49e0c4b2c1814549e021f82af1fd685",
+  "reconciliation_sha256": "282cc5e4a8824d50f18f10a3fd3c9938fb83f28d7501f74e470ca6dae5d141f5",
+  "new_allocations": 0
+}

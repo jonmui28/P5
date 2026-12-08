@@ -1,5 +1,11 @@
 # P5 current research direction
 
+## Latest evidence — 8 December 2026
+
+Experiment 67 did not support both registered claims: the high-score structural effect was -0.010925 (simultaneous interval [-0.035007, +0.011705]) and the high-minus-low effect interaction was -0.019864 ([-0.049773, +0.007898]). The predefined 0.05-unit high-group gain was excluded; the interaction remained unresolved. Both optimizers updated continuously through twenty matched property experiments. The result concerns this fixed six-pair diagnostic, calibrated threshold and synthetic model; it does not establish a physical mechanism or a real-dataset selection rule.
+
+See [Experiment 67: Six paired measurements as a diagnostic](experiments/0067-p5-six-pair-diagnostic.md) and [the current state report](reports/current-state-2026-12-08.md).
+
 Updated 7 December 2026 following the researcher's instruction:
 
 > I would like to shift my goal to identifying when a dataset can be improved with using structure, and ideally why.

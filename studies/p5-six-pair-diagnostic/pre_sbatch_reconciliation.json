@@ -1,0 +1,28 @@
+{
+  "schema": "p5_e67_pre_sbatch_reconciliation_v1",
+  "experiment_number": 67,
+  "original_state_sha256": "240ed1d7670b73c2542ec0e766f4262e304bb53a41cd861faec38483cf00e07e",
+  "original_quota_sha256": "a2c3cfb95fa73709a1dabf27bbdca721a367c84602f7567e55f195734dd0bbad",
+  "dispatch_sha256": "c786b344e71f2178ff2b794c652c744296d4ea073c13308608f695711d79d8cd",
+  "reconciliation_source_sha256": "6b7a49e6f60720ff705a226e6436ff8ab49e0c4b2c1814549e021f82af1fd685",
+  "freeze_sha256": "aa9783b0f1038c40fa699408553a554528e37320dbce6e70a812c8d7333c16d8",
+  "input_sha256": "dd0f6749a72b6ed22be5024698f540152051ee8dcd9428ac780e3cda3575bdb9",
+  "submission_command_structure": "mkdir -p STAGE && cd STAGE && mkdir submitting && upload && ZIP test && sbatch",
+  "evidence": {
+    "checked_utc": "2026-12-08T16:51:09.979224+00:00",
+    "immutable_failed_stage": "research-factory-workers/studies/p5-e67-six-pair-aa9783b0f1038c40",
+    "shared_stage": "/shared_data0/p5-e67-jonmui28-aa9783b0f1038c40",
+    "scheduler_search_start_epoch": 1796748354,
+    "mount": [
+      "/shared_data0",
+      "locust-io0:/pool0/shared_data",
+      "nfs4"
+    ],
+    "free_mib": 11223023.0,
+    "private_mode": "0700",
+    "raw_evidence": "ORIGINAL_AND_SHARED_STAGE_ABSENT\nSCHEDULER_SEARCH_END\n/shared_data0 locust-io0:/pool0/shared_data nfs4\nFilesystem                    1024-blocks        Used   Available Capacity Mounted on\nlocust-io0:/pool0/shared_data 73319048192 61826672640 11492375552      85% /shared_data0\nPRIVATE_PROBE jonmui28 700\n",
+    "actual_allocations": 0,
+    "classification": "proven_pre_sbatch_failure",
+    "reason": "The first mkdir failed with EDQUOT. The reviewed && chain could not proceed to cd, upload or sbatch."
+  }
+}

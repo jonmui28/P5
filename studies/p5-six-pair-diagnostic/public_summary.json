@@ -1,0 +1,230 @@
+{
+  "experiment_number": 67,
+  "status": "science_complete",
+  "reviewed_overview": "Experiment 67 did not support both registered claims: the high-score structural effect was -0.010925 (simultaneous interval [-0.035007, +0.011705]) and the high-minus-low effect interaction was -0.019864 ([-0.049773, +0.007898]). The predefined 0.05-unit high-group gain was excluded; the interaction remained unresolved. Both optimizers updated continuously through twenty matched property experiments. The result concerns this fixed six-pair diagnostic, calibrated threshold and synthetic model; it does not establish a physical mechanism or a real-dataset selection rule.",
+  "confirmatory_complete": true,
+  "screened_count": 1058,
+  "accepted_library_count_by_stratum": {
+    "high": 512,
+    "low": 512
+  },
+  "score": "A*W*D",
+  "primary_interval_quantiles": [
+    0.0125,
+    0.9875
+  ],
+  "primary_family_size": 2,
+  "calibration": {
+    "count": 256,
+    "threshold": 0.04062483485737246
+  },
+  "groups": {
+    "high": {
+      "count": 512,
+      "counts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "arms": {
+        "property_only_ei": {
+          "terminal_mean": 0.13789612492145867,
+          "mean_regret_curve": [
+            2.0722647876846314,
+            1.4173114832654614,
+            1.1218358806079096,
+            0.9748229698110108,
+            0.8581250783412026,
+            0.7804037684100699,
+            0.645986764082332,
+            0.5478449074409244,
+            0.47410630174123225,
+            0.39673026901175185,
+            0.35160092515649766,
+            0.31446012270737034,
+            0.26402292729972165,
+            0.23927773254339238,
+            0.21746017195995365,
+            0.20175172297574162,
+            0.18115415812605662,
+            0.16363827592014635,
+            0.14961144795673118,
+            0.13789612492145864
+          ]
+        },
+        "shared_pattern_ei": {
+          "terminal_mean": 0.1269710126310714,
+          "mean_regret_curve": [
+            2.0722647876846314,
+            1.4173114832654614,
+            1.1218358806079096,
+            0.9748229698110108,
+            0.8581250783412026,
+            0.7804037684100699,
+            0.6471257760672509,
+            0.5443694574980479,
+            0.4728955526455168,
+            0.3967755184898827,
+            0.3511922136946352,
+            0.3128270840751356,
+            0.2685485846134848,
+            0.241191367577462,
+            0.2202378320656734,
+            0.19792550121934274,
+            0.17859183075136617,
+            0.15366873759082283,
+            0.13788886938956663,
+            0.12697101263107138
+          ]
+        }
+      },
+      "paired_mean": -0.010925112290387257,
+      "paired_counts": {
+        "better": 33,
+        "tied": 450,
+        "worse": 29
+      },
+      "ceiling_counts": {
+        "initial optimum": 56,
+        "Property only terminal optimum": 377,
+        "With structure terminal optimum": 384
+      }
+    },
+    "low": {
+      "count": 512,
+      "counts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "arms": {
+        "property_only_ei": {
+          "terminal_mean": 0.1302536962952197,
+          "mean_regret_curve": [
+            1.9992193687186375,
+            1.4831921814731965,
+            1.2175179845445816,
+            1.052886284316376,
+            0.912828257506064,
+            0.7899178984990293,
+            0.6530141176875607,
+            0.552532001427791,
+            0.4649484248103921,
+            0.4021313534273639,
+            0.3561067977939837,
+            0.31119052521021934,
+            0.26590739656770374,
+            0.2398654565836683,
+            0.2178136645028174,
+            0.19954574510266163,
+            0.1804315771903495,
+            0.16197691200246472,
+            0.15022173495319502,
+            0.13025369629521974
+          ]
+        },
+        "shared_pattern_ei": {
+          "terminal_mean": 0.13919246703118238,
+          "mean_regret_curve": [
+            1.9992193687186375,
+            1.4831921814731965,
+            1.2175179845445816,
+            1.052886284316376,
+            0.912828257506064,
+            0.7899178984990293,
+            0.6541575275359454,
+            0.5431035985860776,
+            0.45751962435295557,
+            0.39772735387875496,
+            0.35650250079554724,
+            0.31331430472929195,
+            0.2760499224176983,
+            0.2556619080602098,
+            0.2319316293193582,
+            0.2092117670605571,
+            0.18747537541490733,
+            0.17011950398029205,
+            0.15573572072537326,
+            0.13919246703118243
+          ]
+        }
+      },
+      "paired_mean": 0.008938770735962661,
+      "paired_counts": {
+        "better": 20,
+        "tied": 467,
+        "worse": 25
+      },
+      "ceiling_counts": {
+        "initial optimum": 43,
+        "Property only terminal optimum": 384,
+        "With structure terminal optimum": 376
+      }
+    }
+  },
+  "contrasts": {
+    "H": {
+      "mean": -0.010925112290387257,
+      "interval": [
+        -0.035007134741279214,
+        0.011704778870515969
+      ],
+      "registered_threshold": -0.05
+    },
+    "J": {
+      "mean": -0.019863883026349918,
+      "interval": [
+        -0.04977259848316541,
+        0.007897696107443033
+      ],
+      "registered_threshold": 0.0
+    }
+  },
+  "registered_conclusions": {
+    "high_worthwhile_gain": "excluded",
+    "score_effect_modification": "unresolved",
+    "both_registered_claims_supported": false
+  },
+  "audit": {
+    "file": "independent_audit.json",
+    "sha256": "d9a55e3499c448501af8d0f61c704b0301844ba25baa2f84fe469ff4ee10ba8d"
+  },
+  "operational_chronology": "The initial HOME staging mkdir failed on quota before upload or sbatch; the reviewed command chain and saved scheduler reconciliation established zero allocations. The [original quota receipt](original_home_quota_receipt.json) was preserved. A [reviewed delivery-only amendment](DELIVERY_AMENDMENT.md) then used private shared staging with the same frozen input/design and unchanged scientific limits. The [independent operational review](DELIVERY_RECONCILIATION_REVIEW.md) authorized reconciliation before the single successful job, 185661. No scientific replacement or extra allocation occurred.",
+  "summary_sha256": "2b25007b57e4de936bb165a73e8b90a4927aae8d73b6970fa2ec05f0a4b175bc",
+  "findings_file": "FINDINGS.md",
+  "figure_file": "e67_results.png"
+}

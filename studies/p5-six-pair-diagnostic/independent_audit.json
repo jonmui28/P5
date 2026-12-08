@@ -1,0 +1,100 @@
+{
+  "schema_version": "p5_e67_independent_audit_v1",
+  "experiment_number": 67,
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "study_status": "science_complete",
+  "confirmatory_complete": true,
+  "config_sha256": "ac58f60247b9ec5d046fa4b636fdfe70e2f7ba018c6f839c2874b65f8f896b2d",
+  "evidence_manifest_sha256": "a9786a6fbb5868d2db7cc43b56cec6ae2fb1aaa5512161e7a6e1d55c7f72294c",
+  "summary_sha256": "2b25007b57e4de936bb165a73e8b90a4927aae8d73b6970fa2ec05f0a4b175bc",
+  "implementation_sha256": {
+    "joint_gp.py": "ddc2a952998e7e82ccf704b288309552d36128e1e775094d1534807aa292a02b",
+    "controller.py": "e7b0d12be4fbbd3a2f5cac9bf51a3b7aa854dc2a5ef82d89768720356334130e",
+    "diagnostic.py": "2e87b362c96fe50ca6f64d3596248cd2f8af6272c0ae302cf8fbb9d4f4afd58f",
+    "e67_runner.py": "e9c06659fb65f5bcd79c81e2c94d80468cbb0133bc3250b30c3a9dae9a686cf0"
+  },
+  "calibration_library_count": 256,
+  "screened_library_count": 1058,
+  "accepted_library_count_by_stratum": {
+    "high": 512,
+    "low": 512
+  },
+  "episode_count": 2048,
+  "calibration_threshold": 0.04062483485737246,
+  "primary_recomputed": {
+    "high_effect": {
+      "mean": -0.010925112290387257,
+      "interval": [
+        -0.035007134741279214,
+        0.011704778870515969
+      ],
+      "threshold": -0.05,
+      "worthwhile_supported": false,
+      "worthwhile_excluded": true
+    },
+    "interaction": {
+      "mean": -0.019863883026349918,
+      "interval": [
+        -0.04977259848316541,
+        0.007897696107443033
+      ],
+      "threshold": 0.0,
+      "direction": "unresolved"
+    },
+    "low_effect_descriptive": 0.008938770735962661,
+    "joint_claim": false,
+    "bootstrap_seed": 2026120804,
+    "bootstrap_replicates": 20000,
+    "quantile_method": "linear",
+    "high_indices_sha256": "e8c64cc3ec62eed8e6a8d35c5abeca7e76475a839154feef421699d6749e07a7",
+    "low_indices_sha256": "4a7415ebfb37a47f7da9bb1fb97536ba54a7abf2584de6c280f590ed757e7d4e",
+    "scope": "Approximate simultaneous two-contrast percentile-bootstrap inference, conditional on the frozen calibration median."
+  },
+  "calibration_audit": {
+    "prefixes": 256,
+    "all_scores_recomputed_from_only_six_pairs": true,
+    "unretained_component_density_and_rejected_world_hashes": "Producing-host commitments; not independently byte-reconstructed across BLAS."
+  },
+  "screening_audit": {
+    "prefixes": 1058,
+    "all_scores_recomputed_from_only_six_pairs": true,
+    "unretained_component_density_and_rejected_world_hashes": "Producing-host commitments; not independently byte-reconstructed across BLAS."
+  },
+  "near_threshold_count": 0,
+  "property_receipts": 40960,
+  "source_receipts": 20480,
+  "adaptive_decisions": 28672,
+  "numerically_indistinguishable_argmax_replays": 0,
+  "numerical_tolerance": {
+    "rtol": 1e-07,
+    "atol": 1e-08
+  },
+  "argmax_relative_arithmetic_tolerance": 1e-12,
+  "scope": "Exact saved scalar/history/state/receipt and accepted-world SHA replay; all prefix/GP/EI/choice/curve mathematics independently recomputed numerically. Absent dense vector/density/rejected-world hashes are producing-host provenance only. Conditional prediction strata, not causal score interventions.",
+  "source_library_redraws": 0,
+  "hyperparameter_fits": 0,
+  "verifier_sha256": "813d977f0a503e12ec60e679273b53f57f786ec53dda9eef62f64ce5ef3f065c",
+  "execution_environment": {
+    "artifact_manifest_sha256": "a9786a6fbb5868d2db7cc43b56cec6ae2fb1aaa5512161e7a6e1d55c7f72294c",
+    "elapsed_seconds": 9.655238536186516,
+    "aggregate_peak_rss_bytes": 984252416,
+    "numpy_version": "2.4.6",
+    "platform": "Linux-4.18.0-553.137.1.el8_10.x86_64-x86_64-with-glibc2.28",
+    "worker_processes_maximum": 8,
+    "BLAS_threads_per_process": 1,
+    "hash_scope": "Exactobservations/states/scalarpacketsandsavedarraybytes; absentfullvector/densityhashesproducinghostonly"
+  },
+  "transport_audit": {
+    "status": "pass",
+    "job_id": "185661",
+    "freeze_sha256": "aa9783b0f1038c40fa699408553a554528e37320dbce6e70a812c8d7333c16d8",
+    "returned_zip_sha256": "61c173d0286369c570703e143bdc0b99d60acc6ff4eb6e7747f7ced9075f5ac8",
+    "returned_zip_bytes": 24204855,
+    "verified_members": 17,
+    "delivery_receipt_sha256": "7db4505cacc135c366c1c880a41e8ad54a3a295e2b77f5445f6ffe20fe1111f9",
+    "scheduler_receipt_sha256": "7a78cef77dbeae6f282fa9f469ac2577d51b5be437e84b5eff28463a58e7e9e3",
+    "remote_queries": 0,
+    "scope": "Complete physical/source/job/CRC/SHA/inventory audit from saved terminal receipts."
+  }
+}

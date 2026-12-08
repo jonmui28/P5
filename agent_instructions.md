@@ -1,5 +1,11 @@
 # P5 agent guidance
 
+## Experiment 67 closed — 2026-12-08
+
+Experiment 67 did not support both registered claims: the high-score structural effect was -0.010925 (simultaneous interval [-0.035007, +0.011705]) and the high-minus-low effect interaction was -0.019864 ([-0.049773, +0.007898]). The predefined 0.05-unit high-group gain was excluded; the interaction remained unresolved. Both optimizers updated continuously through twenty matched property experiments. The result concerns this fixed six-pair diagnostic, calibrated threshold and synthetic model; it does not establish a physical mechanism or a real-dataset selection rule.
+
+Follow the [numbered report](experiments/0067-p5-six-pair-diagnostic.md) and [closure record](studies/p5-six-pair-diagnostic/CLOSURE.json). All grants for this cycle are closed.
+
 ## Required GitHub synchronization — 2026-12-07
 
 After every experiment, follow [PUBLICATION_POLICY.md](PUBLICATION_POLICY.md).

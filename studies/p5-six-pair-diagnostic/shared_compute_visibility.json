@@ -1,0 +1,11 @@
+{
+  "observed_utc": "2026-12-08T16:54:42.325650+00:00",
+  "target_partition": "ntrask",
+  "eligible_nodes": 1,
+  "nodes_with_completed_shared_workdir_jobs": 7,
+  "eligible_nodes_with_shared_witness": [
+    "node11"
+  ],
+  "source": "Aggregate Slurm sinfo eligible nodes and sacct COMPLETED /shared_data0 working directory jobs over last 120 days. Cluster record is mount-use context, not a live target-node check.",
+  "new_allocations_used_for_check": 0
+}

@@ -1,0 +1,38 @@
+{
+  "experiment_number": 67,
+  "verdict": "approved",
+  "review_pass": 2,
+  "scope": "Path-only pre-sbatch reconciliation; same frozen experiment and one unused actual allocation, not another study or replacement",
+  "reconciliation_sha256": "282cc5e4a8824d50f18f10a3fd3c9938fb83f28d7501f74e470ca6dae5d141f5",
+  "amendment_sha256": "88c19ec3b80b6a01b93b5c4e29a04dee8abe02ea16995909e755a58c4bfe9c86",
+  "shared_compute_visibility_sha256": "db1c8187a12425b19415588e7f835d9f9f003e20d079724b1318125a8dd777cd",
+  "reconciliation_source_sha256": "6b7a49e6f60720ff705a226e6436ff8ab49e0c4b2c1814549e021f82af1fd685",
+  "reconciliation_tests_sha256": "d6127de16b6844bf749efd153b76363dac3b0778092bacd4bcc6b1eb30fbdf1d",
+  "review_sha256": "a115e35294cfe874a11167661228e79dec4eaac1835fb305f4ab1900dfbf7539",
+  "freeze_sha256": "aa9783b0f1038c40fa699408553a554528e37320dbce6e70a812c8d7333c16d8",
+  "input_sha256": "dd0f6749a72b6ed22be5024698f540152051ee8dcd9428ac780e3cda3575bdb9",
+  "scientific_implementation_sha256": {
+    "joint_gp.py": "ddc2a952998e7e82ccf704b288309552d36128e1e775094d1534807aa292a02b",
+    "controller.py": "e7b0d12be4fbbd3a2f5cac9bf51a3b7aa854dc2a5ef82d89768720356334130e",
+    "diagnostic.py": "2e87b362c96fe50ca6f64d3596248cd2f8af6272c0ae302cf8fbb9d4f4afd58f",
+    "e67_runner.py": "e9c06659fb65f5bcd79c81e2c94d80468cbb0133bc3250b30c3a9dae9a686cf0"
+  },
+  "proven_actual_allocations_before_transition": 0,
+  "maximum_actual_allocations": 1,
+  "new_staging_path": "/shared_data0/p5-e67-jonmui28-aa9783b0f1038c40",
+  "live_target_compute_mount_certified": false,
+  "must_repeat_readiness_before_state_apply": true,
+  "files_sha256": {
+    "pre_sbatch_reconciliation.json": "282cc5e4a8824d50f18f10a3fd3c9938fb83f28d7501f74e470ca6dae5d141f5",
+    "DELIVERY_AMENDMENT.md": "88c19ec3b80b6a01b93b5c4e29a04dee8abe02ea16995909e755a58c4bfe9c86",
+    "reconcile_e67_delivery.py": "6b7a49e6f60720ff705a226e6436ff8ab49e0c4b2c1814549e021f82af1fd685",
+    "shared_compute_visibility.json": "db1c8187a12425b19415588e7f835d9f9f003e20d079724b1318125a8dd777cd",
+    "original_home_submission_state.json": "240ed1d7670b73c2542ec0e766f4262e304bb53a41cd861faec38483cf00e07e",
+    "original_home_quota_receipt.json": "a2c3cfb95fa73709a1dabf27bbdca721a367c84602f7567e55f195734dd0bbad",
+    "delivery_reconciliation_review_tests.json": "d6127de16b6844bf749efd153b76363dac3b0778092bacd4bcc6b1eb30fbdf1d",
+    "DELIVERY_RECONCILIATION_REVIEW.md": "a115e35294cfe874a11167661228e79dec4eaac1835fb305f4ab1900dfbf7539",
+    "frozen/freeze.json": "aa9783b0f1038c40fa699408553a554528e37320dbce6e70a812c8d7333c16d8",
+    "frozen/config.json": "ac58f60247b9ec5d046fa4b636fdfe70e2f7ba018c6f839c2874b65f8f896b2d",
+    "frozen/dispatch_e67.py": "c786b344e71f2178ff2b794c652c744296d4ea073c13308608f695711d79d8cd"
+  }
+}

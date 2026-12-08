@@ -100,3 +100,9 @@ The researcher discussion clarified that E66 uses exact posterior averaging over
 ## Automatic experiment publication policy — 2026-12-07
 
 The researcher requested that GitHub be updated after every experiment. Enabled the shared factory commit/push/remote-verification workflow using a publication sidecar for jonmui28/P5 branch main, with exact overview/metadata paths and explicit declarations for additional study evidence. Added [publication policy](PUBLICATION_POLICY.md) and agent guidance: finish audits, analysis, numbered reports and overview updates, synchronize before closing, retain a pending receipt on failure and retry without new measurements. This administrative change does not alter any experiment result, frozen protocol, start count or budget.
+
+## Experiment 67 closed — 2026-12-08
+
+Experiment 67 did not support both registered claims: the high-score structural effect was -0.010925 (simultaneous interval [-0.035007, +0.011705]) and the high-minus-low effect interaction was -0.019864 ([-0.049773, +0.007898]). The predefined 0.05-unit high-group gain was excluded; the interaction remained unresolved. Both optimizers updated continuously through twenty matched property experiments. The result concerns this fixed six-pair diagnostic, calibrated threshold and synthetic model; it does not establish a physical mechanism or a real-dataset selection rule.
+
+The researcher authorized the six-pair diagnostic follow-up. See the [numbered report](experiments/0067-p5-six-pair-diagnostic.md), [design](studies/p5-six-pair-diagnostic/DESIGN.md) and [final review](studies/p5-six-pair-diagnostic/POST_RUN_REVIEW.md).

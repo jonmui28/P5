@@ -70,3 +70,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 64 | [Locust-only fixed-fidelity planning study](0064-p5-planning-locust-1024.md) | numerical_nonpass |
 | 65 | [Bounded candidate-selection repair study](0065-p5-candidate-selection-repair.md) | science_complete |
 | 66 | [Learning a shared unknown spatial pattern](0066-p5-shared-pattern-learning.md) | science_complete |
+| 67 | [Can six paired measurements predict structural benefit?](0067-p5-six-pair-diagnostic.md) | science_complete |

@@ -1,0 +1,22 @@
+# Experiment 67: independent post-run review
+
+**Review outcome: pass for integrity, reporting and closure. The proposed diagnostic was not validated.** The frozen independent auditor passed all 2,048 completed episodes from 512 independent libraries in each stratum. The registered high-group worthwhile benefit was excluded by the approximate simultaneous analysis; the interaction remained unresolved. These are distinct conclusions.
+
+The terminal20 paired effect is structural-policy regret minus property-only-policy regret, so negative values favor structure. The high-group effect was **−0.010925**, with interval **[−0.035007, +0.011705]**. Its lower endpoint is above the registered −0.05 engineering margin: that worthwhile gain is excluded under this analysis, while the sign remains uncertain. The high-minus-low interaction was **−0.019864 [−0.049773, +0.007898]**, which does not establish discrimination. Neither required claim was supported. The low-group point effect, +0.008939, is descriptive and does not establish harm.
+
+| Stratum | Property-only mean regret | Shared-structure mean regret |
+|---|---:|---:|
+| High | 0.137896 | 0.126971 |
+| Low | 0.130254 | 0.139192 |
+
+All ceiling cases were retained. High-group paired outcomes were 33 better, 450 tied and 29 worse with structure; low-group outcomes were 20 better, 467 tied and 25 worse. The initial optimum was already observed in 56 high and 43 low libraries. Terminal optimum counts were 377/384 for property/shared in high, and 384/376 in low. Ties do not establish policy equivalence, and the full count curves do not replace the registered terminal endpoint.
+
+The separate 256-library calibration fixed the threshold at 0.04062483485737246 before held-out screening. The first 512 libraries above it and first 512 at or below it were accepted from 1,058 screened prefixes. The remaining 34 were quota-full screening cases, not optimization-outcome exclusions. Scores used only the six purchased initial pairs; accepted cohorts and canonical worlds were committed before optimization. Both continually learning EI policies completed twenty distinct property experiments, with structure supplied only after selection. No MAP or frozen-learning comparison was performed.
+
+The [independent audit](independent_audit.json) verified 40,960 property receipts, 20,480 structural receipts and 28,672 adaptive decisions, including independent posterior, likelihood-weight, component-EI, selection, curve and registered bootstrap calculations. There were no numerically ambiguous argmax replays or near-threshold memberships. Exact saved-byte commitments and numerical reconstruction have different scopes: unretained dense-vector/density and rejected full-world hashes remain producing-host provenance. The audit used no new scientific field draws or hyperparameter fits. Its physical-delivery checks bound the exact reviewed packet, returned ZIP and sole actual Slurm job 185661.
+
+The inference is conditional on this calibrated threshold and fixed initial design. Equal-size strata are not an unweighted estimate of prior-population benefit. This is predictive effect modification, not a causal manipulation of information or catch-up. The operational property-only baseline never receives the source-derived eligibility label; it is not a selection-aware Bayes-optimal comparator. The score is a heuristic, can reward wrong-way source shifts and discards absolute EI headroom. These known-kernel, noiseless synthetic fields do not establish a physical or measured-data selection rule. No post-hoc favorable subgroup or earlier horizon rescues the diagnostic.
+
+The [findings](FINDINGS.md), public summary and final figure accurately state these limits and all four absolute outcomes. The figure shows the complete count trajectories and both registered intervals clearly. The reporting-only threshold-marker adjustment is preserved in reporting provenance and changes no result.
+
+The original HOME staging failure occurred before sbatch and was preserved. The [delivery amendment](DELIVERY_AMENDMENT.md) and [operational review](DELIVERY_RECONCILIATION_REVIEW.md) reconciled zero allocations for that failed attempt, then authorized private shared staging of the unchanged packet. Job 185661 was the single actual allocation. No scientific rerun or replacement is authorized by this review; the completed allocation closes this study's execution scope.

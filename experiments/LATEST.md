@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 66: Learning a shared unknown spatial pattern](0066-p5-shared-pattern-learning.md)
+[Experiment 67: Can six paired measurements predict structural benefit?](0067-p5-six-pair-diagnostic.md)
 
 Recorded status: `science_complete`.
 

@@ -1,5 +1,15 @@
 # P5 agent guidance
 
+## Required GitHub synchronization — 2026-12-07
+
+After every experiment, follow [PUBLICATION_POLICY.md](PUBLICATION_POLICY.md).
+Complete audited results, numbered reporting and overview updates, declare all
+additional output files explicitly, then call the factory `experiment sync`
+completion step. Do not claim GitHub is current until its branch verifies the
+publication commit. A pending publication blocks further measurements and must
+be reported to the researcher; retry publication without rerunning science.
+This workflow change supplies no new experiment starts or budget.
+
 ## Current interpretation and model scope — 2026-12-07
 
 Use [the current state report](reports/current-state-2026-12-07.md) alongside the numbered Experiment 66 report. E66 used exact Bayesian averaging over two preset length scales; it did not fit continuous GP hyperparameters by MAP. Every property receipt updated both component predictions and pattern probabilities; acquired source also updated pattern probabilities. No learning was frozen in the completed study. Early information and changed decisions did not establish the registered worthwhile terminal gain. Catch-up is a candidate explanation, not an isolated causal result. The discussed frozen-learning ablation deliberately disables part of inference and remains unexecuted; it cannot establish a naturally useful dataset condition or practical superiority against a competent baseline. Continuous MAP comparisons and real-material transfer remain open. A GitHub/documentation update supplies no new experiment starts or budget.

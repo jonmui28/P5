@@ -25,6 +25,7 @@ Experiment 66 is complete: 256 independent synthetic libraries and 1,024 full op
 
 ## Project records
 
+- [Publication after every experiment](PUBLICATION_POLICY.md).
 - [Problem definition](problem.md) and [original protocol](protocol.md).
 - [Experiment history](experiment_history.md) and [agent guidance](agent_instructions.md).
 - [Historical experiment reports](reports/) and [study snapshots](studies/).

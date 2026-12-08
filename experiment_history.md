@@ -95,3 +95,8 @@ Experiment66 is complete. Jobs184776,184809 and184817 each ran once and complete
 ## Post-Experiment 66 interpretation and GitHub update — 2026-12-07
 
 The researcher discussion clarified that E66 uses exact posterior averaging over two preset length scales, with all property observations contributing to both component predictions and pattern learning. Continuous MAP fitting was deliberately excluded and remains untested by E66. The information pathway is built into the simulator; early learning and changed choices did not establish the predefined worthwhile terminal benefit or a real-dataset condition. The proposed frozen-learning ablation is an unexecuted, deliberately non-Bayesian mechanism diagnostic; discussion and this publication update authorize no new experiment. Updated the README, research direction, problem overview and agent guidance, and added [the current state report](reports/current-state-2026-12-07.md). Original protocols, numbered scientific reports, results and archives remain unchanged.
+
+
+## Automatic experiment publication policy — 2026-12-07
+
+The researcher requested that GitHub be updated after every experiment. Enabled the shared factory commit/push/remote-verification workflow using a publication sidecar for jonmui28/P5 branch main, with exact overview/metadata paths and explicit declarations for additional study evidence. Added [publication policy](PUBLICATION_POLICY.md) and agent guidance: finish audits, analysis, numbered reports and overview updates, synchronize before closing, retain a pending receipt on failure and retry without new measurements. This administrative change does not alter any experiment result, frozen protocol, start count or budget.

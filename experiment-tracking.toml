@@ -1,0 +1,16 @@
+[experiment_tracking]
+repository = "jonmui28/P5"
+mlflow_url = "http://127.0.0.1:5002"
+branch = "main"
+publish_paths = [
+  "README.md",
+  "RESEARCH_DIRECTION.md",
+  "problem.md",
+  "agent_instructions.md",
+  "experiment_history.md",
+  "PUBLICATION_POLICY.md",
+  "experiment-tracking.toml",
+  "artifacts/manifest.json",
+  "artifacts/github-backup-verification.json",
+  "reports/current-state-2026-12-07.md",
+]

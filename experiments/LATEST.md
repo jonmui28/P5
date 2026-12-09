@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 68: Does stronger structural information improve optimization?](0068-p5-information-strength.md)
+[Experiment 69: Does structure help when covariance patterns vary by region?](0069-p5-regional-pattern-transfer.md)
 
 Recorded status: `science_complete`.
 

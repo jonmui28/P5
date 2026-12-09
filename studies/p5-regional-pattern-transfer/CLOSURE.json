@@ -1,0 +1,25 @@
+{
+  "experiment_number": 69,
+  "status": "science_complete",
+  "locust_job": "186558",
+  "submitted_jobs": 1,
+  "remaining_automatic_starts": 0,
+  "replacement_or_expansion_authorized": false,
+  "freeze_sha256": "a167ff7fa620248f11b5e402472ca678ab9f5fcceeca330eb6737871ddcf5443",
+  "independent_audit_sha256": "c85224a41d7def414fb6729e24beca42fee1d89bc8eabecefd4ad996c8d86a5a",
+  "post_run_review_bindings_sha256": "eee1be69d03a76f0c51de52045d9c2051868da57fac5e4e821c02584bdfd1774",
+  "reviewed_overview": "Experiment 69 compared global and regional pattern sharing across 256 paired libraries. The regional source effect after 20 measurements was -0.037419 (simultaneous interval [-0.077335, -0.000668]); the predefined 0.05-unit worthwhile gain was unresolved. The regional interval lies entirely below zero, supporting a favorable effect direction. The regional-minus-global source-effect interaction was -0.018649 ([-0.065528, +0.025939]), classified unresolved. All four policies learned continuously. This study tests regional transfer under fixed known kernels and acquired-only structure; physical relevance and broader dataset conditions remain open.",
+  "publication_snapshots": [
+    "FINDINGS.md",
+    "POST_RUN_REVIEW.md",
+    "delivery_receipt.json",
+    "e69_results.png",
+    "independent_audit.json",
+    "post_run_review_bindings.json",
+    "public_summary.json",
+    "review_approval.json",
+    "run_state.json",
+    "scheduler_receipt.json",
+    "transport_spec.json"
+  ]
+}

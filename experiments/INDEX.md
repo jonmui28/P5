@@ -72,3 +72,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 66 | [Learning a shared unknown spatial pattern](0066-p5-shared-pattern-learning.md) | science_complete |
 | 67 | [Can six paired measurements predict structural benefit?](0067-p5-six-pair-diagnostic.md) | science_complete |
 | 68 | [Does stronger structural information improve optimization?](0068-p5-information-strength.md) | science_complete |
+| 69 | [Does structure help when covariance patterns vary by region?](0069-p5-regional-pattern-transfer.md) | science_complete |

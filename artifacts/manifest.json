@@ -162,6 +162,12 @@
       "zip_crc_verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0069-regional-pattern-transfer.zip",
+      "bytes": 21527685,
+      "sha256": "6b76c924a75bfd9cbf51242b7071c308a571438e694ece20aeb01177b3a5a576",
+      "zip_crc_verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -3718,10 +3724,85 @@
       "path": "experiments/0068-p5-information-strength.md",
       "bytes": 4255,
       "sha256": "270d1ccff7c47e54524839ca31fd039e1e4349e00a2cf8a9064280de2d763cfd"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/AUTHORIZATION.md",
+      "bytes": 1029,
+      "sha256": "9010b6a076d92b997bc41f5bebf7910cf90d57acf084ca2de45f31786a9e93c6"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/CLOSURE.json",
+      "bytes": 1494,
+      "sha256": "9b46bc31d1b3ec829b5134d9ca23771f130605dfb8b089926435824952eb8c81"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/DESIGN.md",
+      "bytes": 12942,
+      "sha256": "f5a6fa438446d93c6845712f5d1dca2e0807d137f211c3b1038ce394620702b1"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/FINDINGS.md",
+      "bytes": 4870,
+      "sha256": "9ae725d60cda406017680847ccbf79c403d2ab3ec166eb280b52e65663db02a9"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/POST_RUN_REVIEW.md",
+      "bytes": 4381,
+      "sha256": "8d05089243b4bb2c8a9d80d51faa01b34da953f2104d4a09bd845f2fd89b68ba"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/delivery_receipt.json",
+      "bytes": 497,
+      "sha256": "b1bd46fff54c4398e22594f96168d409039025d9c7679358ee74fd58544942a5"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/e69_results.png",
+      "bytes": 191515,
+      "sha256": "1577fb83d9fa1ec61b5a2481dc5c5405113f48dfe9def08d33415c1eb946ae0a"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/independent_audit.json",
+      "bytes": 3419,
+      "sha256": "c85224a41d7def414fb6729e24beca42fee1d89bc8eabecefd4ad996c8d86a5a"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/post_run_review_bindings.json",
+      "bytes": 1105,
+      "sha256": "eee1be69d03a76f0c51de52045d9c2051868da57fac5e4e821c02584bdfd1774"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/public_summary.json",
+      "bytes": 10709,
+      "sha256": "228ef9cc4acd7e6e6bd3873999c8a3e33d87a2a3155aa46797424ec8c277e896"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/review_approval.json",
+      "bytes": 2339,
+      "sha256": "34fec5dd60ac7e898d434287a20150ebbb7904a8a01b21ce192bda6c4bb0d1df"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/run_state.json",
+      "bytes": 531,
+      "sha256": "5c3902f60443850436323c8cbaf4d44ef37358fcefa078b94b81a1ce369cb25b"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/scheduler_receipt.json",
+      "bytes": 137,
+      "sha256": "bb1f1d60f47d2c06aee968707ee3d1e537bed7d8d664ec9c6268d55dd51c369c"
+    },
+    {
+      "path": "studies/p5-regional-pattern-transfer/transport_spec.json",
+      "bytes": 340,
+      "sha256": "731d66164f5925ac06f75cc040a506a1caa58827ad7af1cf1d6ba3462763e88d"
+    },
+    {
+      "path": "experiments/0069-p5-regional-pattern-transfer.md",
+      "bytes": 5310,
+      "sha256": "ff61f5aa07238729372f085a68378496bb6a6db2d5d1d65025a48f1efabf6825"
     }
   ],
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 31,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "31/31 archives covered by recorded GitHub verification. Local CRC/SHA256 checks pass."
+  "status": "31/32 archives covered by the prior GitHub verification. Experiment 69 local CRC/SHA256 checks pass."
 }

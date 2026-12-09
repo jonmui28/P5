@@ -112,3 +112,9 @@ The researcher authorized the six-pair diagnostic follow-up. See the [numbered r
 Experiment 68 compared 0, 1 and 8 acquired structural fields across 512 fresh paired libraries. The eight-minus-zero terminal regret effect was +0.005278 (simultaneous interval [-0.015242, +0.026593]); the predefined 0.05-unit worthwhile gain was excluded. The eight-minus-one increment was +0.006151 ([-0.010916, +0.024031]), classified unresolved. All three policies completed twenty matched synthesis/property experiments. This synthetic study isolates a shared covariance mechanism under known kernels. Physical validation and applicability to other datasets remain open.
 
 The researcher authorized the structural information-strength comparison. See the [numbered report](experiments/0068-p5-information-strength.md), [design](studies/p5-information-strength/DESIGN.md) and [final review](studies/p5-information-strength/POST_RUN_REVIEW.md).
+
+## Experiment 69 closed — 2026-12-09
+
+Experiment 69 compared global and regional pattern sharing across 256 paired libraries. The regional source effect after 20 measurements was -0.037419 (simultaneous interval [-0.077335, -0.000668]); the predefined 0.05-unit worthwhile gain was unresolved. The regional interval lies entirely below zero, supporting a favorable effect direction. The regional-minus-global source-effect interaction was -0.018649 ([-0.065528, +0.025939]), classified unresolved. All four policies learned continuously. This study tests regional transfer under fixed known kernels and acquired-only structure; physical relevance and broader dataset conditions remain open.
+
+The researcher authorized the regional-pattern comparison. See the [numbered report](experiments/0069-p5-regional-pattern-transfer.md), [design](studies/p5-regional-pattern-transfer/DESIGN.md) and [final review](studies/p5-regional-pattern-transfer/POST_RUN_REVIEW.md).

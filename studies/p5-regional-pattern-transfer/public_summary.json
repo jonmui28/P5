@@ -1,0 +1,360 @@
+{
+  "experiment_number": 69,
+  "status": "science_complete",
+  "reviewed_overview": "Experiment 69 compared global and regional pattern sharing across 256 paired libraries. The regional source effect after 20 measurements was -0.037419 (simultaneous interval [-0.077335, -0.000668]); the predefined 0.05-unit worthwhile gain was unresolved. The regional interval lies entirely below zero, supporting a favorable effect direction. The regional-minus-global source-effect interaction was -0.018649 ([-0.065528, +0.025939]), classified unresolved. All four policies learned continuously. This study tests regional transfer under fixed known kernels and acquired-only structure; physical relevance and broader dataset conditions remain open.",
+  "registered_conclusions": {
+    "worthwhile_regional_gain": "unresolved",
+    "regional_minus_global_interaction": "unresolved",
+    "both_registered_claims_supported": false
+  },
+  "summary": {
+    "completed": true,
+    "run_status": "science_complete",
+    "library_count": 256,
+    "completed_episodes": 1024,
+    "experiment_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "source_channels": [
+      0,
+      8,
+      0,
+      8
+    ],
+    "arm_mean_terminal_regret": {
+      "global_property_ei": 0.15498270112607362,
+      "global_eight_source_ei": 0.13621311837317635,
+      "regional_property_ei": 0.2457878789890318,
+      "regional_eight_source_ei": 0.20836890331006125
+    },
+    "mean_regret_curves": {
+      "global_property_ei": [
+        2.117196660905677,
+        1.536191232929067,
+        1.3357280175385904,
+        1.1423198219037258,
+        1.0185572234248195,
+        0.8887359167795458,
+        0.7567483153678128,
+        0.647472197805436,
+        0.5274567239400453,
+        0.44595251319135726,
+        0.3747136814061002,
+        0.3293560806124692,
+        0.2896802267805326,
+        0.24554672493727514,
+        0.22943230677470727,
+        0.2124532812335247,
+        0.19455716621389987,
+        0.17527317926441446,
+        0.16629990520678378,
+        0.1549827011260735
+      ],
+      "global_eight_source_ei": [
+        2.117196660905677,
+        1.536191232929067,
+        1.3357280175385904,
+        1.1423198219037258,
+        1.0185572234248195,
+        0.8887359167795458,
+        0.7630986662154823,
+        0.6222586458122725,
+        0.5168297616425129,
+        0.4326395021501685,
+        0.37147108399592793,
+        0.3258938542528949,
+        0.29301647123400104,
+        0.23440214056447564,
+        0.2053784689203411,
+        0.19072240837038854,
+        0.1755508055354875,
+        0.16377382701926504,
+        0.14155323688806085,
+        0.13621311837317632
+      ],
+      "regional_property_ei": [
+        2.233864810462876,
+        1.6897641645262331,
+        1.4733288039996224,
+        1.2724512838356277,
+        1.1477808816242336,
+        1.0109070994131166,
+        0.8655336802435145,
+        0.7528781311124103,
+        0.6413278596078749,
+        0.5754599756295746,
+        0.5157566213596235,
+        0.47569474862362165,
+        0.4453183702748345,
+        0.4054118500212117,
+        0.36931602867850905,
+        0.3362047729593311,
+        0.3123866367289832,
+        0.28894337336332837,
+        0.2796792751736028,
+        0.24578787898903176
+      ],
+      "regional_eight_source_ei": [
+        2.233864810462876,
+        1.6897641645262331,
+        1.4733288039996224,
+        1.2724512838356277,
+        1.1477808816242336,
+        1.0109070994131166,
+        0.863721178265401,
+        0.7188866677497295,
+        0.6141399002902455,
+        0.5532876334112544,
+        0.503176658969379,
+        0.43020255859013706,
+        0.3990967194425468,
+        0.37144192681882965,
+        0.3342183450523895,
+        0.3106318803464189,
+        0.2884671084616345,
+        0.2652258341299914,
+        0.23681103224643602,
+        0.20836890331006125
+      ]
+    },
+    "mechanism": {
+      "global_property_ei": {
+        "6": {
+          "mean_region_entropy": [
+            0.6730252480936673,
+            0.6730252480936673,
+            0.6730252480936673,
+            0.6730252480936673
+          ],
+          "mean_region_true_theta_logscore": [
+            -0.6541642976909373,
+            -0.6541642976909373,
+            -0.6541642976909373,
+            -0.6541642976909373
+          ],
+          "candidate_weighted_mean_entropy": 0.6730252480936674,
+          "candidate_weighted_mean_true_theta_logscore": -0.6541642976909376
+        },
+        "20": {
+          "mean_region_entropy": [
+            0.005139293887262477,
+            0.005139293887262477,
+            0.005139293887262477,
+            0.005139293887262477
+          ],
+          "mean_region_true_theta_logscore": [
+            -0.0010899309544705757,
+            -0.0010899309544705757,
+            -0.0010899309544705757,
+            -0.0010899309544705757
+          ],
+          "candidate_weighted_mean_entropy": 0.005139293887262476,
+          "candidate_weighted_mean_true_theta_logscore": -0.0010899309544705757
+        },
+        "mean_visits_by_region_at20": [
+          4.6171875,
+          5.1484375,
+          5.62109375,
+          4.61328125
+        ]
+      },
+      "global_eight_source_ei": {
+        "6": {
+          "mean_region_entropy": [
+            0.5647611612283827,
+            0.5647611612283827,
+            0.5647611612283827,
+            0.5647611612283827
+          ],
+          "mean_region_true_theta_logscore": [
+            -0.5831321358345247,
+            -0.5831321358345247,
+            -0.5831321358345247,
+            -0.5831321358345247
+          ],
+          "candidate_weighted_mean_entropy": 0.5647611612283825,
+          "candidate_weighted_mean_true_theta_logscore": -0.583132135834525
+        },
+        "20": {
+          "mean_region_entropy": [
+            3.06874241443795e-20,
+            3.06874241443795e-20,
+            3.06874241443795e-20,
+            3.06874241443795e-20
+          ],
+          "mean_region_true_theta_logscore": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "candidate_weighted_mean_entropy": 3.068742414437948e-20,
+          "candidate_weighted_mean_true_theta_logscore": 0.0
+        },
+        "mean_visits_by_region_at20": [
+          4.56640625,
+          5.16015625,
+          5.62890625,
+          4.64453125
+        ]
+      },
+      "regional_property_ei": {
+        "6": {
+          "mean_region_entropy": [
+            0.6931471805599468,
+            0.6871289627252931,
+            0.6830073239729492,
+            0.6931471805599468
+          ],
+          "mean_region_true_theta_logscore": [
+            -0.6931471805599468,
+            -0.682187718558559,
+            -0.6613582982328243,
+            -0.6931471805599468
+          ],
+          "candidate_weighted_mean_entropy": 0.689096153354518,
+          "candidate_weighted_mean_true_theta_logscore": -0.6824296469391231
+        },
+        "20": {
+          "mean_region_entropy": [
+            0.4547777992001944,
+            0.4238897226736669,
+            0.37971056453386565,
+            0.4031666559715137
+          ],
+          "mean_region_true_theta_logscore": [
+            -0.46896096013294786,
+            -0.41903104471378894,
+            -0.41201345183494203,
+            -0.3983553189315682
+          ],
+          "candidate_weighted_mean_entropy": 0.4152739587754216,
+          "candidate_weighted_mean_true_theta_logscore": -0.4244637814639109
+        },
+        "mean_visits_by_region_at20": [
+          4.4921875,
+          4.86328125,
+          5.72265625,
+          4.921875
+        ]
+      },
+      "regional_eight_source_ei": {
+        "6": {
+          "mean_region_entropy": [
+            0.6931471805599468,
+            0.6451994576731702,
+            0.6080561323333852,
+            0.693147180559947
+          ],
+          "mean_region_true_theta_logscore": [
+            -0.6931471805599468,
+            -0.6417002148016495,
+            -0.6301998039390572,
+            -0.693147180559947
+          ],
+          "candidate_weighted_mean_entropy": 0.659792730822129,
+          "candidate_weighted_mean_true_theta_logscore": -0.6644671175133123
+        },
+        "20": {
+          "mean_region_entropy": [
+            0.31066569820765344,
+            0.2877825937661275,
+            0.21335789293728805,
+            0.2886342451176451
+          ],
+          "mean_region_true_theta_logscore": [
+            -0.3275838806699167,
+            -0.30061380125854675,
+            -0.22637188121250099,
+            -0.30316551260304514
+          ],
+          "candidate_weighted_mean_entropy": 0.27500880952797474,
+          "candidate_weighted_mean_true_theta_logscore": -0.28932507915898265
+        },
+        "mean_visits_by_region_at20": [
+          4.3671875,
+          4.89453125,
+          6.015625,
+          4.72265625
+        ]
+      }
+    },
+    "initial_optimum_counts": [
+      20,
+      12
+    ],
+    "terminal_optimum_counts": {
+      "global_property_ei": 168,
+      "global_eight_source_ei": 171,
+      "regional_property_ei": 134,
+      "regional_eight_source_ei": 140
+    },
+    "paired_better_tied_worse": {
+      "global_eight_source_ei-minus-global_property_ei": {
+        "better": 26,
+        "tied": 212,
+        "worse": 18,
+        "changed_ordered_paths": 224
+      },
+      "regional_eight_source_ei-minus-regional_property_ei": {
+        "better": 41,
+        "tied": 185,
+        "worse": 30,
+        "changed_ordered_paths": 241
+      }
+    },
+    "all_structural_checks_pass": true,
+    "primary_file": "primary_contrasts.json"
+  },
+  "primary": {
+    "contrasts": {
+      "regional_information_gain": {
+        "estimate": -0.037418975678970554,
+        "approximate_simultaneous_interval": [
+          -0.0773348287402343,
+          -0.0006682148311009859
+        ],
+        "registered_threshold": -0.05,
+        "supported": false,
+        "excluded": false
+      },
+      "regional_minus_global_information_gain": {
+        "estimate": -0.01864939292607331,
+        "approximate_simultaneous_interval": [
+          -0.06552849910980901,
+          0.025939074733006846
+        ],
+        "registered_threshold": 0.0,
+        "supported": false,
+        "excluded": false
+      }
+    },
+    "both_registered_claims_supported": false,
+    "global_information_gain_descriptive": -0.018769582752897248
+  },
+  "audit": {
+    "file": "independent_audit.json",
+    "sha256": "c85224a41d7def414fb6729e24beca42fee1d89bc8eabecefd4ad996c8d86a5a"
+  },
+  "findings_file": "FINDINGS.md",
+  "figure_file": "e69_results.png"
+}

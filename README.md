@@ -7,14 +7,15 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 67 did not support both registered claims: the high-score structural effect was -0.010925 (simultaneous interval [-0.035007, +0.011705]) and the high-minus-low effect interaction was -0.019864 ([-0.049773, +0.007898]). The predefined 0.05-unit high-group gain was excluded; the interaction remained unresolved. Both optimizers updated continuously through twenty matched property experiments. The result concerns this fixed six-pair diagnostic, calibrated threshold and synthetic model; it does not establish a physical mechanism or a real-dataset selection rule.
+Experiment 68 compared 0, 1 and 8 acquired structural fields across 512 fresh paired libraries. The eight-minus-zero terminal regret effect was +0.005278 (simultaneous interval [-0.015242, +0.026593]); the predefined 0.05-unit worthwhile gain was excluded. The eight-minus-one increment was +0.006151 ([-0.010916, +0.024031]), classified unresolved. All three policies completed twenty matched synthesis/property experiments. This synthetic study isolates a shared covariance mechanism under known kernels. Physical validation and applicability to other datasets remain open.
 
+- [Experiment 68: Structural information strength](experiments/0068-p5-information-strength.md)
+- [Current conclusions and scope — 9 December 2026](reports/current-state-2026-12-09.md)
 - [Experiment 67: Six paired measurements as a diagnostic](experiments/0067-p5-six-pair-diagnostic.md)
-- [Current conclusions and scope — 8 December 2026](reports/current-state-2026-12-08.md)
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–67](experiments/INDEX.md)
+- [Numbered experiment reports 1–68](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

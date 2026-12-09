@@ -1,0 +1,205 @@
+{
+  "experiment_number": 68,
+  "status": "science_complete",
+  "reviewed_overview": "Experiment 68 compared 0, 1 and 8 acquired structural fields across 512 fresh paired libraries. The eight-minus-zero terminal regret effect was +0.005278 (simultaneous interval [-0.015242, +0.026593]); the predefined 0.05-unit worthwhile gain was excluded. The eight-minus-one increment was +0.006151 ([-0.010916, +0.024031]), classified unresolved. All three policies completed twenty matched synthesis/property experiments. This synthetic study isolates a shared covariance mechanism under known kernels. Physical validation and applicability to other datasets remain open.",
+  "registered_conclusions": {
+    "worthwhile_strong_vs_property": "excluded",
+    "incremental_strong_vs_single": "unresolved",
+    "both_registered_claims_supported": false
+  },
+  "summary": {
+    "completed": true,
+    "run_status": "science_complete",
+    "library_count": 512,
+    "completed_episodes": 1536,
+    "experiment_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "source_channels": [
+      0,
+      1,
+      8
+    ],
+    "arm_mean_terminal_regret": {
+      "property_only_ei": 0.14081801819081563,
+      "single_source_ei": 0.1399450644141273,
+      "eight_source_ei": 0.14609607105772
+    },
+    "mean_regret_curves": {
+      "property_only_ei": [
+        1.9371434295586762,
+        1.3963130763898102,
+        1.1359010243211733,
+        0.9767592340162478,
+        0.8638182187686482,
+        0.7774830776733375,
+        0.6542725288037723,
+        0.5603788221316872,
+        0.47211665755636645,
+        0.4016252125259573,
+        0.3533480757066312,
+        0.3201787327298256,
+        0.2831409374207226,
+        0.25662737624472853,
+        0.23645347390615643,
+        0.2167986244867277,
+        0.1985136600067245,
+        0.18109494989815278,
+        0.16585911125226604,
+        0.14081801819081563
+      ],
+      "single_source_ei": [
+        1.9371434295586762,
+        1.3963130763898102,
+        1.1359010243211733,
+        0.9767592340162478,
+        0.8638182187686482,
+        0.7774830776733375,
+        0.6548082458552522,
+        0.5642727375693449,
+        0.47731792728286265,
+        0.4007904571871596,
+        0.34665044644277965,
+        0.305512623230203,
+        0.2716575925147574,
+        0.2488348029691251,
+        0.22348746432992891,
+        0.2051552822940205,
+        0.18875482612716352,
+        0.17266653471239535,
+        0.1599427410304854,
+        0.13994506441412732
+      ],
+      "eight_source_ei": [
+        1.9371434295586762,
+        1.3963130763898102,
+        1.1359010243211733,
+        0.9767592340162478,
+        0.8638182187686482,
+        0.7774830776733375,
+        0.642920354087274,
+        0.5421163792521653,
+        0.45168541520909916,
+        0.3872692276884673,
+        0.34098613814053247,
+        0.3117196919660294,
+        0.27596087483592513,
+        0.2485095847301065,
+        0.2307754337477113,
+        0.21068275262875538,
+        0.19315292316203503,
+        0.17306313750389488,
+        0.16290508138786308,
+        0.14609607105772004
+      ]
+    },
+    "mechanism": {
+      "property_only_ei": {
+        "6": {
+          "mean_entropy": 0.6275932205822885,
+          "mean_true_theta_logscore": -0.6386257706029683
+        },
+        "20": {
+          "mean_entropy": 0.00031850860984632346,
+          "mean_true_theta_logscore": -6.0473009986024345e-05
+        }
+      },
+      "single_source_ei": {
+        "6": {
+          "mean_entropy": 0.5719501840286744,
+          "mean_true_theta_logscore": -0.5905295436859892
+        },
+        "20": {
+          "mean_entropy": 1.4153222031529024e-08,
+          "mean_true_theta_logscore": -8.299987192426027e-10
+        }
+      },
+      "eight_source_ei": {
+        "6": {
+          "mean_entropy": 0.31010547144382733,
+          "mean_true_theta_logscore": -0.29829888877041105
+        },
+        "20": {
+          "mean_entropy": 3.0531215351831435e-40,
+          "mean_true_theta_logscore": 0.0
+        }
+      }
+    },
+    "initial_optimum_count": 52,
+    "terminal_optimum_counts": {
+      "property_only_ei": 359,
+      "single_source_ei": 360,
+      "eight_source_ei": 360
+    },
+    "paired_better_tied_worse": {
+      "eight_source_ei-minus-property_only_ei": {
+        "better": 35,
+        "tied": 447,
+        "worse": 30
+      },
+      "eight_source_ei-minus-single_source_ei": {
+        "better": 28,
+        "tied": 462,
+        "worse": 22
+      },
+      "single_source_ei-minus-property_only_ei": {
+        "better": 20,
+        "tied": 469,
+        "worse": 23
+      }
+    },
+    "all_structural_checks_pass": true,
+    "primary_file": "primary_contrasts.json"
+  },
+  "primary": {
+    "contrasts": {
+      "strong_minus_property": {
+        "estimate": 0.005278052866904354,
+        "approximate_simultaneous_interval": [
+          -0.015242156599463664,
+          0.02659284222929507
+        ],
+        "registered_threshold": -0.05,
+        "supported": false,
+        "excluded": true
+      },
+      "strong_minus_single": {
+        "estimate": 0.006151006643592674,
+        "approximate_simultaneous_interval": [
+          -0.010915746566548756,
+          0.024031027317431227
+        ],
+        "registered_threshold": 0.0,
+        "supported": false,
+        "excluded": false
+      }
+    },
+    "both_registered_claims_supported": false,
+    "single_minus_property_descriptive": -0.0008729537766883175
+  },
+  "audit": {
+    "file": "independent_audit.json",
+    "sha256": "a3516f72901fd098a156fb5b63ad975f8315dedeef958f643522069af1a9fe56"
+  },
+  "findings_file": "FINDINGS.md",
+  "figure_file": "e68_results.png"
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": "p5_e68_independent_audit_v1",
+  "experiment_number": 68,
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "confirmatory_complete": true,
+  "study_status": "science_complete",
+  "library_count": 512,
+  "episode_count": 1536,
+  "config_sha256": "b4e18eac540b557ac264d7f1438697ae190f78346adf2ccba510b74c9aba3ddd",
+  "evidence_manifest_sha256": "a891cbeb4bcf3048ec969cb6c7f91c71104cee25a8e91e46582bd89fc920ae9a",
+  "summary_sha256": "dca09ffbeb97f95a40c4147f59d737559e3807ac735599832f79682cbdfd2648",
+  "implementation_sha256": {
+    "joint_gp.py": "ddc2a952998e7e82ccf704b288309552d36128e1e775094d1534807aa292a02b",
+    "strength.py": "9e3dd039a674d9ab96b90fb4cdebdcb98e2abf44695be0fb16b73122efaf01a5",
+    "e68_runner.py": "133626c0097a1e865c3655c60adc8a23d7faff6932b79c9d6a77b40e1a3999a8"
+  },
+  "primary_recomputed": {
+    "strong_minus_property": {
+      "mean": 0.005278052866904354,
+      "interval": [
+        -0.015242156599463664,
+        0.02659284222929507
+      ],
+      "threshold": -0.05,
+      "supported": false,
+      "excluded": true
+    },
+    "strong_minus_single": {
+      "mean": 0.006151006643592674,
+      "interval": [
+        -0.010915746566548756,
+        0.024031027317431227
+      ],
+      "threshold": 0.0,
+      "supported": false,
+      "excluded": false
+    },
+    "single_minus_property_descriptive": -0.0008729537766883175,
+    "joint_claim": false,
+    "bootstrap_indices_sha256": "aa48056f5ad99a5d89272ea168a94779f97563da76dc9bced1c0298bbe94edc6"
+  },
+  "property_receipts": 30720,
+  "source_receipts": 92160,
+  "adaptive_decisions": 21504,
+  "numerically_indistinguishable_argmax_replays": 0,
+  "source_receipt_scope": "Individual channel values:20*(0+1+8) perlibrary;40 source-bearing experiment events perlibrary.",
+  "numerical_tolerance": {
+    "rtol": 1e-07,
+    "atol": 1e-08
+  },
+  "argmax_relative_arithmetic_tolerance": 1e-12,
+  "source_library_redraws": 0,
+  "hyperparameter_fits": 0,
+  "verifier_sha256": "757f4d2bdac81384a140f133f9541afa27dbb49f2c00d7b250f262ed6fa8dd9d",
+  "execution_environment": {
+    "artifact_manifest_sha256": "a891cbeb4bcf3048ec969cb6c7f91c71104cee25a8e91e46582bd89fc920ae9a",
+    "elapsed_seconds": 6.064412577077746,
+    "aggregate_peak_rss_bytes": 689827840,
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "BLAS_threads": 1,
+    "workers": 8
+  },
+  "scope": "Full saved innovation/canonical field, scalar decision/state/receipt/history SHA replay and independent acquired-only Gaussian/EI/choice/curve/bootstrap algebra. Unretained full prediction vector hashes are producing-host commitments only.",
+  "transport_audit": {
+    "status": "pass",
+    "job_id": "186083",
+    "freeze_sha256": "12ce785a82d8ff480841501d261a879ef92bd23b5044c29f20d419af2d16e3b8",
+    "returned_zip_sha256": "55871afa3fb2add41e8981d16bb07639d274b80032c06ef1f152476a4e10b4ae",
+    "returned_zip_bytes": 33944960,
+    "verified_members": 12,
+    "delivery_receipt_sha256": "9588d682c8f4976729b8037f8522e355025f6ac663e2a582245430b7ee9e6513",
+    "scheduler_receipt_sha256": "013995d3b17b45a48d2eb51065cff47afcb51cc9e25adac925fd5808f57b5e86",
+    "remote_queries": 0,
+    "scope": "Complete physical/source/job/CRC/SHA/inventory audit from saved terminal receipts."
+  }
+}

@@ -156,6 +156,12 @@
       "zip_crc_verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0068-information-strength.zip",
+      "bytes": 34442097,
+      "sha256": "cbb0a34bb600a5a5280c23455522c564bc7d8fc58840fc7b6322b187c7e44a99",
+      "zip_crc_verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -3632,10 +3638,90 @@
       "path": "experiments/0067-p5-six-pair-diagnostic.md",
       "bytes": 5293,
       "sha256": "11f7428e0e9fdc1520bd1a31074a644173f23e4d6e18bcf3c697ab850cc39bf6"
+    },
+    {
+      "path": "studies/p5-information-strength/AUTHORIZATION.md",
+      "bytes": 851,
+      "sha256": "02765f18bb5c9403eb9930179a74a7938841d80dec0dfd8a12cc9d81f166e940"
+    },
+    {
+      "path": "studies/p5-information-strength/CLOSURE.json",
+      "bytes": 1445,
+      "sha256": "37244564d975738b160f7a20b6de5dd76850b07acd88b30cc374d866dec3d944"
+    },
+    {
+      "path": "studies/p5-information-strength/DESIGN.md",
+      "bytes": 11179,
+      "sha256": "3b7a4d32dca0d9f50ff1f11cbf511d1ba1007cc96ccebdb2d52b886b7e88550a"
+    },
+    {
+      "path": "studies/p5-information-strength/FINDINGS.md",
+      "bytes": 3834,
+      "sha256": "bc45d4059656c6719ab4088e8bcd426c9ea5f6571f2dc468fbf1e34893cf6df7"
+    },
+    {
+      "path": "studies/p5-information-strength/POST_RUN_REVIEW.md",
+      "bytes": 3861,
+      "sha256": "e2e4d2b72e5e7e367e26a821f36c29c9f60f57711138f5f4c011f0a5100bf2f2"
+    },
+    {
+      "path": "studies/p5-information-strength/REPORTING_CHANGES.md",
+      "bytes": 1979,
+      "sha256": "7fb2d0e83b6484929355d89aeafff833f3bd1fb2919c28969ed5146228927072"
+    },
+    {
+      "path": "studies/p5-information-strength/delivery_receipt.json",
+      "bytes": 497,
+      "sha256": "9588d682c8f4976729b8037f8522e355025f6ac663e2a582245430b7ee9e6513"
+    },
+    {
+      "path": "studies/p5-information-strength/e68_results.png",
+      "bytes": 163956,
+      "sha256": "cab7eec9bbdc9f88e193a9ec24768bf4dcd16e795fbf19d9615c53f4dac49168"
+    },
+    {
+      "path": "studies/p5-information-strength/independent_audit.json",
+      "bytes": 3337,
+      "sha256": "a3516f72901fd098a156fb5b63ad975f8315dedeef958f643522069af1a9fe56"
+    },
+    {
+      "path": "studies/p5-information-strength/post_run_review_bindings.json",
+      "bytes": 1183,
+      "sha256": "610cb529332074c2e28d45931b7fbfd221c980a9bdf6e14c209092d219a676f1"
+    },
+    {
+      "path": "studies/p5-information-strength/public_summary.json",
+      "bytes": 5811,
+      "sha256": "241440a90bba6f0524dc953513e1a9a9dbfdd7e667d9137f851e3cbf8246695d"
+    },
+    {
+      "path": "studies/p5-information-strength/review_approval.json",
+      "bytes": 2339,
+      "sha256": "42189c01f3e7a043f6e760193eced08c20a33209c6b4c2bdb9ca9a6611cc7212"
+    },
+    {
+      "path": "studies/p5-information-strength/run_state.json",
+      "bytes": 526,
+      "sha256": "e69bce43e93df848da508aec3e51754600e112231fb592d9a58eb711b8d44571"
+    },
+    {
+      "path": "studies/p5-information-strength/scheduler_receipt.json",
+      "bytes": 137,
+      "sha256": "013995d3b17b45a48d2eb51065cff47afcb51cc9e25adac925fd5808f57b5e86"
+    },
+    {
+      "path": "studies/p5-information-strength/transport_spec.json",
+      "bytes": 340,
+      "sha256": "dd149e5365aa894e3de37e755da8228f165a6e467dc379f78e7a5348a2cd2990"
+    },
+    {
+      "path": "experiments/0068-p5-information-strength.md",
+      "bytes": 4255,
+      "sha256": "270d1ccff7c47e54524839ca31fd039e1e4349e00a2cf8a9064280de2d763cfd"
     }
   ],
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 30,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "30/30 archives covered by recorded GitHub verification. Local CRC/SHA256 checks pass."
+  "status": "30/31 archives covered by the prior GitHub verification. Experiment 68 local CRC/SHA256 checks pass."
 }

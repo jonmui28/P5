@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 67: Can six paired measurements predict structural benefit?](0067-p5-six-pair-diagnostic.md)
+[Experiment 68: Does stronger structural information improve optimization?](0068-p5-information-strength.md)
 
 Recorded status: `science_complete`.
 

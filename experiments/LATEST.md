@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 69: Does structure help when covariance patterns vary by region?](0069-p5-regional-pattern-transfer.md)
+[Experiment 70: Does acquired XRD improve optimization of archived FeCoNi coercivity?](0070-p5-feconi-acquired-xrd.md)
 
 Recorded status: `science_complete`.
 

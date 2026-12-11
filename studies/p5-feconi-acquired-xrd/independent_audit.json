@@ -1,0 +1,89 @@
+{
+  "schema_version": "p5_e70_independent_audit_v1",
+  "experiment_number": 70,
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "confirmatory_complete": true,
+  "study_status": "science_complete",
+  "case_count": 32,
+  "episode_count": 96,
+  "archive_sha256": "868eb94a5e7a55be736e30076217c8b0d06a455068a95c2233860d9a8131cf16",
+  "external_archive_bytes": 228357,
+  "config_sha256": "11180acb4ed62490f7120cbc5122f47403a0aa338a4b85c6c13863af2faa95fe",
+  "evidence_manifest_sha256": "cfced40d0b0eb41a5cf9d37a451ecba60f27e1f1d99a8506b0eb8abe5f8e6a5a",
+  "summary_sha256": "d43c4e467371031282054b75986529a9432b842b380962959c3e004e6e0ffbd5",
+  "implementation_sha256": {
+    "acquired_model.py": "85a25919736233e7d9272bd624a5f4ccca3b7cb4c378acb9788a1a45b6fdd72f",
+    "e70_runner.py": "4a057c49b6cc5920975f1e3e15dbc7e15d68c5618c8857243138991eca5735c1"
+  },
+  "primary_recomputed": {
+    "intact_minus_composition": {
+      "mean": 0.1846125,
+      "threshold": -0.05,
+      "descriptive_support": false
+    },
+    "intact_minus_local_shuffle": {
+      "mean": 0.07431249999999998,
+      "threshold": 0.0,
+      "descriptive_support": false
+    },
+    "both_descriptive_conditions_met": false
+  },
+  "lambda_selection_counts": {
+    "composition_ei": {
+      "0.0": 448,
+      "0.25": 0,
+      "1.0": 0
+    },
+    "acquired_xrd_ei": {
+      "0.0": 201,
+      "0.25": 32,
+      "1.0": 215
+    },
+    "local_shuffled_xrd_ei": {
+      "0.0": 181,
+      "0.25": 66,
+      "1.0": 201
+    }
+  },
+  "property_receipts": 1920,
+  "source_receipts": 1280,
+  "adaptive_decisions": 1344,
+  "registered_fit_replays": 1344,
+  "numerically_indistinguishable_argmax_replays": 0,
+  "numerically_indistinguishable_lambda_replays": 0,
+  "math_tolerance": {
+    "rtol": 1e-07,
+    "atol": 1e-08
+  },
+  "EI_near_max_relative": 1e-12,
+  "CV_near_min_relative": 1e-10,
+  "external_archive_copied_to_evidence": false,
+  "raw_values_returned": false,
+  "new_model_searches_or_optimizer_episodes": 0,
+  "verifier_sha256": "6192743dfe5c4b657632f2dd047b58f0678509a01d7be9073a338fcd6e50eaa4",
+  "execution_environment": {
+    "BLAS_threads": 1,
+    "aggregate_peak_rss_bytes": 623894528,
+    "artifact_manifest_sha256": "cfced40d0b0eb41a5cf9d37a451ecba60f27e1f1d99a8506b0eb8abe5f8e6a5a",
+    "elapsed_seconds": 6.830203598365188,
+    "hash_scope": "receipt/state/scalarpacketexact; unretainedPCA/fullmodel/vectorhash producinghostcommitments only",
+    "numpy": "2.4.6",
+    "python": "3.11.18",
+    "workers": 8
+  },
+  "scope": "Private exact source verifies receipts/states/history; independent fixed-rule training-only PCA/LOO/componentGP/EI replay and all curves/descriptive comparisons. No new BO episodes, statistical population claims or raw-data publication; unretained full-model/PCA/vector hashes are producing-host provenance.",
+  "transport_audit": {
+    "status": "pass",
+    "job_id": "188499",
+    "freeze_sha256": "9f59533b4e74e51038f2eb6d71c66cc04d9c6119048b29f39879a4ee82252500",
+    "returned_zip_sha256": "30b99c7c0fef0306d58da06881e862f251f418775253484e870e647a920434bd",
+    "returned_zip_bytes": 2745260,
+    "verified_members": 13,
+    "delivery_receipt_sha256": "e1209837a80353d9f0e90fbeeaeb7da6ee8b5fba6ba6ff355cbd9f22ae1cd686",
+    "scheduler_receipt_sha256": "9128e549a388e9b08100ff749fea665702e227d8254b512f7d986e2f23610e73",
+    "remote_queries": 0,
+    "scope": "Complete physical/source/job/CRC/SHA/inventory audit from saved terminal receipts."
+  },
+  "input_preflight_receipt_sha256": "b5a35f452cb355f7bc3944289fae261a1db5587febecb4623cb4abcf50c9fe47"
+}

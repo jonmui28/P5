@@ -1,0 +1,573 @@
+{
+  "experiment_number": 70,
+  "status": "science_complete",
+  "reviewed_overview": "Experiment 70 completed 96 full twenty-measurement replays on the 921-material FeCoNi archive. Across the 32 fixed starts, intact-XRD minus composition mean regret was +0.184613 mT (strict \u22120.05 mT engineering criterion unmet). Intact minus local-shuffled XRD was +0.074312 mT (strict zero criterion unmet). These are descriptive outcomes for one reused archive. The study tests history-only spectral covariance evidence with repeated empirical model fitting. Independent-material transfer and a physical structural mechanism remain open.",
+  "descriptive_criteria": {
+    "intact_vs_composition_criterion_met": false,
+    "intact_vs_local_shuffle_criterion_met": false,
+    "both_descriptive_conditions_met": false
+  },
+  "primary": {
+    "both_descriptive_conditions_met": false,
+    "contrasts": {
+      "intact_minus_composition": {
+        "descriptive_support": false,
+        "mean": 0.1846125,
+        "registered_threshold": -0.05
+      },
+      "intact_minus_local_shuffle": {
+        "descriptive_support": false,
+        "mean": 0.07431249999999998,
+        "registered_threshold": 0.0
+      }
+    },
+    "inference_scope": "descriptive32dependentstarts onONEheavilyreusedarchive; noCI/pvalue orpopulationassurance"
+  },
+  "summary": {
+    "all_structural_checks_pass": true,
+    "archive_sha256": "868eb94a5e7a55be736e30076217c8b0d06a455068a95c2233860d9a8131cf16",
+    "arm_mean_terminal_regret": {
+      "acquired_xrd_ei": 2.0567156250000007,
+      "composition_ei": 1.8721031250000006,
+      "local_shuffled_xrd_ei": 1.9824031250000007
+    },
+    "case_count": 32,
+    "completed": true,
+    "completed_episodes": 96,
+    "experiment_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_optimum_count": 1,
+    "mean_regret_curves": {
+      "acquired_xrd_ei": [
+        8.157024999999999,
+        6.877375,
+        5.981178125000003,
+        5.352528125000002,
+        4.493046875000002,
+        4.136300000000001,
+        3.7208468750000008,
+        3.4186218750000013,
+        3.184237500000001,
+        3.119440625000001,
+        3.0472093750000013,
+        3.0424187500000013,
+        3.0015312500000007,
+        2.993056250000001,
+        2.978431250000001,
+        2.8862500000000013,
+        2.731815625000001,
+        2.6407468750000014,
+        2.381715625000002,
+        2.0567156250000007
+      ],
+      "composition_ei": [
+        8.157024999999999,
+        6.877375,
+        5.981178125000003,
+        5.352528125000002,
+        4.493046875000002,
+        4.136300000000001,
+        3.7461437500000008,
+        3.4274343750000007,
+        3.2093093750000006,
+        3.1512312500000013,
+        3.0844500000000017,
+        3.0525781250000015,
+        3.0341218750000016,
+        2.9472000000000005,
+        2.9429468750000014,
+        2.719881250000001,
+        2.4581656250000012,
+        2.0880968750000006,
+        2.0308875000000004,
+        1.8721031250000009
+      ],
+      "local_shuffled_xrd_ei": [
+        8.157024999999999,
+        6.877375,
+        5.981178125000003,
+        5.352528125000002,
+        4.493046875000002,
+        4.136300000000001,
+        3.791146875000001,
+        3.390212500000001,
+        3.2134468750000007,
+        3.158793750000001,
+        3.0491593750000017,
+        3.034090625000001,
+        2.954425000000001,
+        2.9493468750000007,
+        2.847600000000001,
+        2.7306031250000014,
+        2.3034500000000007,
+        2.1845875000000006,
+        2.1308812500000007,
+        1.9824031250000005
+      ]
+    },
+    "paired_better_tied_worse": {
+      "acquired_xrd_ei-minus-composition_ei": {
+        "better": 3,
+        "changed_ordered_paths": 26,
+        "tied": 24,
+        "worse": 5
+      },
+      "acquired_xrd_ei-minus-local_shuffled_xrd_ei": {
+        "better": 7,
+        "changed_ordered_paths": 30,
+        "tied": 18,
+        "worse": 7
+      }
+    },
+    "primary_file": "primary_contrasts.json",
+    "run_status": "science_complete",
+    "terminal_optimum_counts": {
+      "acquired_xrd_ei": 2,
+      "composition_ei": 2,
+      "local_shuffled_xrd_ei": 3
+    }
+  },
+  "case_outcomes": [
+    {
+      "case": 1,
+      "terminal_regret_mT": {
+        "composition_ei": 1.796100000000001,
+        "acquired_xrd_ei": 1.796100000000001,
+        "local_shuffled_xrd_ei": 2.0767000000000024
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": -0.2806000000000015
+    },
+    {
+      "case": 2,
+      "terminal_regret_mT": {
+        "composition_ei": 1.796100000000001,
+        "acquired_xrd_ei": 1.796100000000001,
+        "local_shuffled_xrd_ei": 1.796100000000001
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 3,
+      "terminal_regret_mT": {
+        "composition_ei": 1.796100000000001,
+        "acquired_xrd_ei": 6.475900000000001,
+        "local_shuffled_xrd_ei": 1.796100000000001
+      },
+      "intact_minus_composition_mT": 4.6798,
+      "intact_minus_local_shuffle_mT": 4.6798
+    },
+    {
+      "case": 4,
+      "terminal_regret_mT": {
+        "composition_ei": 1.949600000000002,
+        "acquired_xrd_ei": 1.949600000000002,
+        "local_shuffled_xrd_ei": 1.796100000000001
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.15350000000000108
+    },
+    {
+      "case": 5,
+      "terminal_regret_mT": {
+        "composition_ei": 1.0101000000000013,
+        "acquired_xrd_ei": 1.0101000000000013,
+        "local_shuffled_xrd_ei": 1.0101000000000013
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 6,
+      "terminal_regret_mT": {
+        "composition_ei": 1.8411000000000008,
+        "acquired_xrd_ei": 1.8411000000000008,
+        "local_shuffled_xrd_ei": 1.8411000000000008
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 7,
+      "terminal_regret_mT": {
+        "composition_ei": 0.7750000000000004,
+        "acquired_xrd_ei": 0.7750000000000004,
+        "local_shuffled_xrd_ei": 0.7750000000000004
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 8,
+      "terminal_regret_mT": {
+        "composition_ei": 0.7910000000000004,
+        "acquired_xrd_ei": 0.7910000000000004,
+        "local_shuffled_xrd_ei": 0.7910000000000004
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 9,
+      "terminal_regret_mT": {
+        "composition_ei": 1.0101000000000013,
+        "acquired_xrd_ei": 2.0767000000000024,
+        "local_shuffled_xrd_ei": 1.3587000000000007
+      },
+      "intact_minus_composition_mT": 1.066600000000001,
+      "intact_minus_local_shuffle_mT": 0.7180000000000017
+    },
+    {
+      "case": 10,
+      "terminal_regret_mT": {
+        "composition_ei": 1.8411000000000008,
+        "acquired_xrd_ei": 1.8411000000000008,
+        "local_shuffled_xrd_ei": 0.0
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 1.8411000000000008
+    },
+    {
+      "case": 11,
+      "terminal_regret_mT": {
+        "composition_ei": 1.4435000000000002,
+        "acquired_xrd_ei": 1.4435000000000002,
+        "local_shuffled_xrd_ei": 1.4435000000000002
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 12,
+      "terminal_regret_mT": {
+        "composition_ei": 0.7910000000000004,
+        "acquired_xrd_ei": 1.6455000000000002,
+        "local_shuffled_xrd_ei": 1.6455000000000002
+      },
+      "intact_minus_composition_mT": 0.8544999999999998,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 13,
+      "terminal_regret_mT": {
+        "composition_ei": 0.0,
+        "acquired_xrd_ei": 0.0,
+        "local_shuffled_xrd_ei": 0.0
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 14,
+      "terminal_regret_mT": {
+        "composition_ei": 1.8411000000000008,
+        "acquired_xrd_ei": 1.8411000000000008,
+        "local_shuffled_xrd_ei": 1.8411000000000008
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 15,
+      "terminal_regret_mT": {
+        "composition_ei": 6.438900000000001,
+        "acquired_xrd_ei": 6.438900000000001,
+        "local_shuffled_xrd_ei": 6.469100000000001
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": -0.030199999999999783
+    },
+    {
+      "case": 16,
+      "terminal_regret_mT": {
+        "composition_ei": 3.2044000000000006,
+        "acquired_xrd_ei": 3.2044000000000006,
+        "local_shuffled_xrd_ei": 6.438900000000001
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": -3.2345000000000006
+    },
+    {
+      "case": 17,
+      "terminal_regret_mT": {
+        "composition_ei": 1.8411000000000008,
+        "acquired_xrd_ei": 1.796100000000001,
+        "local_shuffled_xrd_ei": 1.796100000000001
+      },
+      "intact_minus_composition_mT": -0.04499999999999993,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 18,
+      "terminal_regret_mT": {
+        "composition_ei": 2.0051000000000005,
+        "acquired_xrd_ei": 2.0051000000000005,
+        "local_shuffled_xrd_ei": 6.475900000000001
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": -4.4708000000000006
+    },
+    {
+      "case": 19,
+      "terminal_regret_mT": {
+        "composition_ei": 1.8411000000000008,
+        "acquired_xrd_ei": 1.8411000000000008,
+        "local_shuffled_xrd_ei": 1.3587000000000007
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.48240000000000016
+    },
+    {
+      "case": 20,
+      "terminal_regret_mT": {
+        "composition_ei": 0.3670000000000009,
+        "acquired_xrd_ei": 0.3670000000000009,
+        "local_shuffled_xrd_ei": 0.9200000000000017
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": -0.5530000000000008
+    },
+    {
+      "case": 21,
+      "terminal_regret_mT": {
+        "composition_ei": 2.1758000000000024,
+        "acquired_xrd_ei": 2.3200000000000003,
+        "local_shuffled_xrd_ei": 2.1758000000000024
+      },
+      "intact_minus_composition_mT": 0.14419999999999789,
+      "intact_minus_local_shuffle_mT": 0.14419999999999789
+    },
+    {
+      "case": 22,
+      "terminal_regret_mT": {
+        "composition_ei": 2.0051000000000005,
+        "acquired_xrd_ei": 6.536900000000001,
+        "local_shuffled_xrd_ei": 2.0051000000000005
+      },
+      "intact_minus_composition_mT": 4.5318000000000005,
+      "intact_minus_local_shuffle_mT": 4.5318000000000005
+    },
+    {
+      "case": 23,
+      "terminal_regret_mT": {
+        "composition_ei": 0.0,
+        "acquired_xrd_ei": 0.0,
+        "local_shuffled_xrd_ei": 0.0
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 24,
+      "terminal_regret_mT": {
+        "composition_ei": 0.7540000000000013,
+        "acquired_xrd_ei": 0.7540000000000013,
+        "local_shuffled_xrd_ei": 0.7540000000000013
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 25,
+      "terminal_regret_mT": {
+        "composition_ei": 1.4506000000000014,
+        "acquired_xrd_ei": 1.4506000000000014,
+        "local_shuffled_xrd_ei": 1.4506000000000014
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 26,
+      "terminal_regret_mT": {
+        "composition_ei": 6.438900000000001,
+        "acquired_xrd_ei": 6.438900000000001,
+        "local_shuffled_xrd_ei": 6.438900000000001
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 27,
+      "terminal_regret_mT": {
+        "composition_ei": 1.4435000000000002,
+        "acquired_xrd_ei": 1.4435000000000002,
+        "local_shuffled_xrd_ei": 2.0051000000000005
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": -0.5616000000000003
+    },
+    {
+      "case": 28,
+      "terminal_regret_mT": {
+        "composition_ei": 0.7750000000000004,
+        "acquired_xrd_ei": 0.7750000000000004,
+        "local_shuffled_xrd_ei": 0.7750000000000004
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 29,
+      "terminal_regret_mT": {
+        "composition_ei": 1.6455000000000002,
+        "acquired_xrd_ei": 1.6455000000000002,
+        "local_shuffled_xrd_ei": 1.6455000000000002
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 30,
+      "terminal_regret_mT": {
+        "composition_ei": 0.9200000000000017,
+        "acquired_xrd_ei": 0.9200000000000017,
+        "local_shuffled_xrd_ei": 0.9200000000000017
+      },
+      "intact_minus_composition_mT": 0.0,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 31,
+      "terminal_regret_mT": {
+        "composition_ei": 6.475900000000001,
+        "acquired_xrd_ei": 1.8411000000000008,
+        "local_shuffled_xrd_ei": 1.8411000000000008
+      },
+      "intact_minus_composition_mT": -4.6348,
+      "intact_minus_local_shuffle_mT": 0.0
+    },
+    {
+      "case": 32,
+      "terminal_regret_mT": {
+        "composition_ei": 1.4435000000000002,
+        "acquired_xrd_ei": 0.7540000000000013,
+        "local_shuffled_xrd_ei": 1.796100000000001
+      },
+      "intact_minus_composition_mT": -0.6894999999999989,
+      "intact_minus_local_shuffle_mT": -1.0420999999999996
+    }
+  ],
+  "lambda_selection_counts": {
+    "composition_ei": {
+      "0.0": 448,
+      "0.25": 0,
+      "1.0": 0
+    },
+    "acquired_xrd_ei": {
+      "0.0": 201,
+      "0.25": 32,
+      "1.0": 215
+    },
+    "local_shuffled_xrd_ei": {
+      "0.0": 181,
+      "0.25": 66,
+      "1.0": 201
+    }
+  },
+  "shuffle_diagnostics": {
+    "assigned_composition_distance_quantiles": [
+      0.026843214470618142,
+      0.05515432893255071,
+      0.0833277687711976,
+      0.11457127987013005,
+      0.2610887718547571
+    ],
+    "derangement_attempts": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      5,
+      1,
+      3,
+      3,
+      1,
+      1,
+      4,
+      3,
+      1,
+      1,
+      1,
+      7,
+      3,
+      3,
+      3,
+      2,
+      6,
+      10,
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      3,
+      3
+    ],
+    "leaf_sizes": [
+      28,
+      29,
+      29,
+      29,
+      28,
+      29,
+      29,
+      29,
+      28,
+      29,
+      29,
+      29,
+      28,
+      29,
+      29,
+      29,
+      28,
+      29,
+      29,
+      29,
+      28,
+      29,
+      29,
+      29,
+      28,
+      29,
+      29,
+      29,
+      29,
+      29,
+      29,
+      29
+    ]
+  },
+  "audit": {
+    "file": "independent_audit.json",
+    "sha256": "cd1707e2b8068fc776714ef2cbfe7c79b4bda0447e208010698d4c5162c765e2"
+  },
+  "archive_sha256": "868eb94a5e7a55be736e30076217c8b0d06a455068a95c2233860d9a8131cf16",
+  "findings_file": "FINDINGS.md",
+  "figure_file": "e70_results.png"
+}

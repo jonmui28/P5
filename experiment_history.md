@@ -118,3 +118,9 @@ The researcher authorized the structural information-strength comparison. See th
 Experiment 69 compared global and regional pattern sharing across 256 paired libraries. The regional source effect after 20 measurements was -0.037419 (simultaneous interval [-0.077335, -0.000668]); the predefined 0.05-unit worthwhile gain was unresolved. The regional interval lies entirely below zero, supporting a favorable effect direction. The regional-minus-global source-effect interaction was -0.018649 ([-0.065528, +0.025939]), classified unresolved. All four policies learned continuously. This study tests regional transfer under fixed known kernels and acquired-only structure; physical relevance and broader dataset conditions remain open.
 
 The researcher authorized the regional-pattern comparison. See the [numbered report](experiments/0069-p5-regional-pattern-transfer.md), [design](studies/p5-regional-pattern-transfer/DESIGN.md) and [final review](studies/p5-regional-pattern-transfer/POST_RUN_REVIEW.md).
+
+## Experiment 70 closed — 2026-12-10
+
+Experiment 70 completed 96 full twenty-measurement replays on the 921-material FeCoNi archive. Across the 32 fixed starts, intact-XRD minus composition mean regret was +0.184613 mT (strict −0.05 mT engineering criterion unmet). Intact minus local-shuffled XRD was +0.074312 mT (strict zero criterion unmet). These are descriptive outcomes for one reused archive. The study tests history-only spectral covariance evidence with repeated empirical model fitting. Independent-material transfer and a physical structural mechanism remain open.
+
+The researcher authorized the acquired-XRD feasibility comparison. See the [numbered report](experiments/0070-p5-feconi-acquired-xrd.md), [design](studies/p5-feconi-acquired-xrd/DESIGN.md) and [final review](studies/p5-feconi-acquired-xrd/POST_RUN_REVIEW.md).

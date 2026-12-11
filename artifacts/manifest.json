@@ -168,6 +168,12 @@
       "zip_crc_verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0070-feconi-acquired-xrd.zip",
+      "bytes": 3254888,
+      "sha256": "b6d4c0b454d829dbc4a8cdaf67f811ea5a92ac2bea549e69069d82169c709dd1",
+      "zip_crc_verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -3799,10 +3805,95 @@
       "path": "experiments/0069-p5-regional-pattern-transfer.md",
       "bytes": 5310,
       "sha256": "ff61f5aa07238729372f085a68378496bb6a6db2d5d1d65025a48f1efabf6825"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/AUTHORIZATION.md",
+      "bytes": 1249,
+      "sha256": "54ba1510fc6d83686f27dac18e8dbb713dbc75a149a973dd6fe0c2d453a2cb14"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/CLOSURE.json",
+      "bytes": 1447,
+      "sha256": "b190770c9d327d80283cc1f45e4a0f49a536386932f6e5a086a5469a1e84b066"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/DESIGN.md",
+      "bytes": 12667,
+      "sha256": "9cf47cfce4c98d3d5c3054d6f4483d645ce2110f8aba4e3dbd1a519f9f4ee55f"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/FINDINGS.md",
+      "bytes": 6838,
+      "sha256": "1f9424332eb950e9c8b99f50b86e9da8cc392c4c6a1d97860b06de44a8035455"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/POST_RUN_REVIEW.md",
+      "bytes": 4063,
+      "sha256": "2d5815f01f65c4bf4679b80469c10691fbad3738e0842c6ca29339be3cb87eb1"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/delivery_receipt.json",
+      "bytes": 496,
+      "sha256": "e1209837a80353d9f0e90fbeeaeb7da6ee8b5fba6ba6ff355cbd9f22ae1cd686"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/e70_results.png",
+      "bytes": 164098,
+      "sha256": "8167cef9c474b4003070823a06003de9569e842c1ebd645a747dc7ec0d4acc10"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/independent_audit.json",
+      "bytes": 3655,
+      "sha256": "cd1707e2b8068fc776714ef2cbfe7c79b4bda0447e208010698d4c5162c765e2"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/input_binding.json",
+      "bytes": 361,
+      "sha256": "6c9cd1ad9a7bc660e54daa4c0cdb5aa54f311d53e1d11fdf03d8a6d8ad4e6645"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/input_preflight_receipt.json",
+      "bytes": 238,
+      "sha256": "b5a35f452cb355f7bc3944289fae261a1db5587febecb4623cb4abcf50c9fe47"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/post_run_review_bindings.json",
+      "bytes": 1310,
+      "sha256": "1b079f54f5c8ae76bd287a9b0f4d9d18802cda3489e4d01aeca50241a975c6ff"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/public_summary.json",
+      "bytes": 15592,
+      "sha256": "f36bced2f2856183254377dd785ff9f6a0a8c6caea0816a82a22ec81d82b8f45"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/review_approval.json",
+      "bytes": 2553,
+      "sha256": "7ba6bb163b8029a8d92fae078f2af188ef7da1d09da5e9aee262cb61b8ea2838"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/run_state.json",
+      "bytes": 525,
+      "sha256": "52e091938f63a8f68f1f55c1b68420ca7a7bc18086fd5d12178d6813b57369eb"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/scheduler_receipt.json",
+      "bytes": 137,
+      "sha256": "9128e549a388e9b08100ff749fea665702e227d8254b512f7d986e2f23610e73"
+    },
+    {
+      "path": "studies/p5-feconi-acquired-xrd/transport_spec.json",
+      "bytes": 340,
+      "sha256": "4a318db3279ae1da3a4a36c21bf611b2709bf2f51e05374014a5912e69c0da25"
+    },
+    {
+      "path": "experiments/0070-p5-feconi-acquired-xrd.md",
+      "bytes": 7308,
+      "sha256": "8d3fd230e5c24a6ef017c04deaae495513ba5daf1f74c7ea54c54ebf84e5a83c"
     }
   ],
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 32,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "32/32 archives covered by recorded GitHub verification. Local CRC/SHA256 checks pass."
+  "status": "32/33 archives covered by the prior GitHub verification. Experiment 70 local CRC/SHA256 checks pass."
 }

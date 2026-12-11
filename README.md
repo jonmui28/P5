@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 73 replayed five policies across 32 matched starts on 106 KIT oxide samples. At 20 measurements, peak XRD changed mean regret by 0.0000 eV versus composition EI, -0.0319 eV versus raw XRD, and 0.0000 eV versus locally shuffled peak XRD. The three registered criteria did not jointly pass.
+Experiment 74 tested two early XRD diagnostics on archived results from 31 HTEM wafers. Training on 18 wafers from 2010 and evaluating on 13 from 2012, adding the XRD information score lowered mean absolute error versus headroom alone for 0 of the two terminal comparisons and versus the training mean for 0 of two. Composition-only EI had zero terminal regret on 14 of the 31 designated starts.
 
+- [Experiment 74 report and figure](experiments/0074-p5-xrd-dataset-conditions.md)
+- [Current conclusions and scope](reports/current-state-2026-12-11-e74.md)
 - [Experiment 73 report and figure](experiments/0073-p5-kit-xrd-representation.md)
-- [Current conclusions and scope](reports/current-state-2026-12-11-e73.md)
 - [Experiment 72 report and figure](experiments/0072-p5-fresh-wafer.md)
 - [Experiment 71: Acquired XRD on two HTEM wafers](experiments/0071-p5-htem-xrd-bridge.md)
 - [Experiment 70: Acquired XRD and FeCoNi coercivity](experiments/0070-p5-feconi-acquired-xrd.md)
@@ -20,7 +21,7 @@ Experiment 73 replayed five policies across 32 matched starts on 106 KIT oxide s
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–73](experiments/INDEX.md)
+- [Numbered experiment reports 1–74](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

@@ -1,0 +1,62 @@
+{
+  "audit_plan_sha256": "74a20765481fa63a81fa3ec1f8eac81fabda32206ccf42135fb28e7b4ec5f823",
+  "coverage": "Euclidean composition-fraction eligible-to-nearestinitial6 maximum andmean; contextonly, never ridgefeature",
+  "evaluator_bounds": "delta>=-Rcomposition20; group worthwhile strictmean gain>.05 impossible ifmeanRcomposition20<=.05; never predictor",
+  "execution": "requires exact independent review_approval.json filemap and root hash-bound executionrelease",
+  "experiment_number": 74,
+  "external_context": "E71 measured2wafers andE73 KIT1library endpoint ceilings only; no syntheticE71outcomes; no unsavedI/H reconstruction",
+  "fixed_counts": {
+    "2010": 18,
+    "2012": 13
+  },
+  "fixed_predictors": {
+    "H_only": {
+      "alpha": 1.0,
+      "columns": [
+        "H"
+      ]
+    },
+    "IH": {
+      "alpha": 1.0,
+      "columns": [
+        "I",
+        "H"
+      ]
+    },
+    "constant": "training target mean"
+  },
+  "forward_test_year": "2012",
+  "forward_training_year": "2010",
+  "implementation_sha256": {
+    "analyze_archived.py": "bb9a9a18a735c685dd993f628670cf23e4fba197fa055f4e8755a44fb76e39be",
+    "archived_math.py": "2718d07d08caf7467c89d0172448a47d3242a81cf7d471037c563992f98c8464",
+    "saved_inputs.py": "e5dce15f3425ee6cf4f4fea3067066ed3259ce111681dee7672188d714302aaa"
+  },
+  "input_inventory_sha256": "994a54f19983dec87e38f398fc711f2acb25ebce7e69c32766ac4e78b7fb330d",
+  "inputs": "exact existing E71/E72/E73 audited saved evidence only; no private archive, producer inference, new surrogate fits/policies/fields",
+  "limitations": [
+    "retrospective public outcomes informed question; no untouchedholdout/confirmation",
+    "oneprovider/chemistry and2calendarcampaigns",
+    "conditionalinformation/learnability/policy/endpointopportunity are distinct",
+    "no populationinference fromoverlappingstarts"
+  ],
+  "operational_predictors": [
+    "saved initial6 nested information I",
+    "saved initial6 model headroom H"
+  ],
+  "other_starts": "all7extra starts saved as withinwafer descriptive robustness; mean8baseline regret separately across31waferunits; no descriptor duplication",
+  "outputs": [
+    "conditions_results.json",
+    "analysis_receipt.json"
+  ],
+  "prediction_errors": "all perwafer signed/absolute/squared and aggregateMAE/MSE, IH-H_only and baseline differences; noCI/pvalue/newconditionthreshold",
+  "preprocessing": "train-only mean and populationSD; zeroSD replaced1; unpenalized intercept; no transforms/interactions/clipping/search",
+  "primary_observations": "31 E72 physical wafers, original designated start0 only; initial6 I/H and complete20 endpoints",
+  "responses": [
+    "Rintact20-Rcomposition20",
+    "Rintact20-Rshuffle20"
+  ],
+  "reverse": "2012 to2010 sensitivity only, never replacement",
+  "schema_version": "p5_archived_conditions_plan_v1",
+  "stability": "saved six outerfold signcounts/delete-onefold means only; correlatedfolds NOTindependentuncertainty; HsavedMCSE integrationonly"
+}

@@ -192,6 +192,12 @@
       "zip_crc_verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0074-xrd-dataset-conditions.zip",
+      "bytes": 206046,
+      "sha256": "4b6d802f943d6b2d494f3cc02278a5f5f27a990b9ff3c7b8799d4147228864d7",
+      "zip_crc_verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -4213,10 +4219,85 @@
       "path": "studies/p5-kit-xrd-representation/result/evidence/summary.json",
       "bytes": 4416,
       "sha256": "5517251ea0153fd8c30418b419e689b13cd2f95d6d29abdf703caaf90c0de236"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/FINDINGS.md",
+      "bytes": 4239,
+      "sha256": "a196842422d20e7f2656dbbe772e5da6591aa19c3bf13c80388c0dfed5db4e6f"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/public_summary.json",
+      "bytes": 847,
+      "sha256": "16be3d0c8ce074098f4df0955bb5e33e30e098b61fdf058bab220ebdfe4d7d79"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/e74_results.png",
+      "bytes": 147246,
+      "sha256": "e1fe3b819a0a9577ebb41414da61ddaff7574d0e54e48670a3623a50ba003d4f"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/POST_RUN_REVIEW.md",
+      "bytes": 4167,
+      "sha256": "a9dbcae6b416c04ad46fa82b6f1f034868f88d70e642f968ab31af00d16c42b5"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/independent_conditions_review.json",
+      "bytes": 997,
+      "sha256": "a3cffa9a44e6747329bc718831eec09f91b69e77ec22a34723963fba5f75419d"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/AUDIT_PLAN.md",
+      "bytes": 8297,
+      "sha256": "74a20765481fa63a81fa3ec1f8eac81fabda32206ccf42135fb28e7b4ec5f823"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/result/conditions_results.json",
+      "bytes": 238440,
+      "sha256": "ec7367fa7d83bf4bec46357c5391f035d244f4ab2ff98391d75ee16d38469731"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/result/analysis_receipt.json",
+      "bytes": 1244,
+      "sha256": "524ac787b17ddb5a094b72111cb46045a7aa74b3b06a1a44575a040016984bcc"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/execution_release.json",
+      "bytes": 316,
+      "sha256": "389948ad829a3539afb88eabd328ca1f7c8fbb4b3cd90054baa9050f049ca1e2"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/ANALYSIS_PLAN.json",
+      "bytes": 3035,
+      "sha256": "592cc80972c065dbf4740fec2230163e7c2ea512d81a77c49d39b0e87d854fd5"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/INPUT_INVENTORY.json",
+      "bytes": 6625,
+      "sha256": "994a54f19983dec87e38f398fc711f2acb25ebce7e69c32766ac4e78b7fb330d"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/review_approval.json",
+      "bytes": 1433,
+      "sha256": "bebc1612c7eb5882b71ce35fae93fca56e45d92d31dfcf00774e38590989dd5e"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/REVIEW.md",
+      "bytes": 2445,
+      "sha256": "a47d27b82fa2fdbb53ca5b0769ff48e4abb8c64577bb41fc4f5e90eac974a63a"
+    },
+    {
+      "path": "studies/p5-xrd-dataset-conditions/post_run_review_bindings.json",
+      "bytes": 1338,
+      "sha256": "a151f946cc0721002317a0fa84229cf6c64c9ddfe74eeb8ab9aa0fdca08d4da2"
+    },
+    {
+      "path": "experiments/0074-p5-xrd-dataset-conditions.md",
+      "bytes": 4689,
+      "sha256": "333982ccb1ce7d66413ee4b435e75acc737fb1d8e732b986cf570356509649f7"
     }
   ],
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 36,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "36/36 archives covered by recorded GitHub verification. Local CRC/SHA256 checks pass."
+  "status": "36/37 archives covered by prior GitHub verification. Experiment 74 local CRC/SHA256 checks pass."
 }

@@ -1,0 +1,15 @@
+{
+  "experiment_number": 74,
+  "scope": "saved_outcome_analysis",
+  "optimization_replays_started": 0,
+  "reviewed_overview": "Experiment 74 tested two early XRD diagnostics on archived results from 31 HTEM wafers. Training on 18 wafers from 2010 and evaluating on 13 from 2012, adding the XRD information score lowered mean absolute error versus headroom alone for 0 of the two terminal comparisons and versus the training mean for 0 of two. Composition-only EI had zero terminal regret on 14 of the 31 designated starts.",
+  "wafer_count": 31,
+  "fold_sensitive_wafer_count": 15,
+  "baseline_optimum_count_designated": 14,
+  "primary_training_year": "2010",
+  "primary_test_year": "2012",
+  "primary_test_wafers": 13,
+  "reverse_test_wafers": 18,
+  "IH_lower_forward_MAE_count_vs_H_only": 0,
+  "IH_lower_forward_MAE_count_vs_training_mean": 0
+}

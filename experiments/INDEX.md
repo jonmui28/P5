@@ -77,3 +77,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 71 | [Can acquired XRD improve optical-gap optimization across HTEM wafers?](0071-p5-htem-xrd-bridge.md) | science_complete |
 | 72 | [Can initial measurements identify when acquired XRD improves optical-gap optimization?](0072-p5-fresh-wafer.md) | science_complete |
 | 73 | [Does a peak-based XRD representation improve optimization on the KIT oxide library?](0073-p5-kit-xrd-representation.md) | science_complete |
+| 74 | [Can six initial measurements predict when acquired XRD helps?](0074-p5-xrd-dataset-conditions.md) | science_complete |

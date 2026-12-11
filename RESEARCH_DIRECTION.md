@@ -1,5 +1,11 @@
 # P5 current research direction
 
+## Experiment 74 closed — 2026-12-11
+
+Experiment 74 tested two early XRD diagnostics on archived results from 31 HTEM wafers. Training on 18 wafers from 2010 and evaluating on 13 from 2012, adding the XRD information score lowered mean absolute error versus headroom alone for 0 of the two terminal comparisons and versus the training mean for 0 of two. Composition-only EI had zero terminal regret on 14 of the 31 designated starts.
+
+[Numbered report](experiments/0074-p5-xrd-dataset-conditions.md) · [Independent review](studies/p5-xrd-dataset-conditions/POST_RUN_REVIEW.md)
+
 ## Experiment 73 closed — 2026-12-11
 
 Experiment 73 replayed five policies across 32 matched starts on 106 KIT oxide samples. At 20 measurements, peak XRD changed mean regret by 0.0000 eV versus composition EI, -0.0319 eV versus raw XRD, and 0.0000 eV versus locally shuffled peak XRD. The three registered criteria did not jointly pass.

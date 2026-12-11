@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 73: Does a peak-based XRD representation improve optimization on the KIT oxide library?](0073-p5-kit-xrd-representation.md)
+[Experiment 74: Can six initial measurements predict when acquired XRD helps?](0074-p5-xrd-dataset-conditions.md)
 
 Recorded status: `science_complete`.
 

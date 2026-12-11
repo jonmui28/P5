@@ -186,6 +186,12 @@
       "zip_crc_verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0073-kit-xrd-representation.zip",
+      "bytes": 2429722,
+      "sha256": "37047383419404e2aabb3731fc2ec7b58d3d5726731d846d8d258281938999d9",
+      "zip_crc_verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -4112,10 +4118,105 @@
       "path": "experiments/0072-p5-fresh-wafer.md",
       "bytes": 7489,
       "sha256": "cfcaad77184a38c7e974c560c23f7bd3b6b99ccf40e951fa2365f5e8aa67a309"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/AUTHORIZATION.md",
+      "bytes": 1170,
+      "sha256": "040e5891bcbd8f128420558782c8ac1e92c312f020d9bc8e36eea2a61938d9d2"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/CLOSURE.json",
+      "bytes": 1271,
+      "sha256": "07a6f5942c9f4e11b122e7e662305821ebd8cd994473c493673c74a60d55594b"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/DESIGN.md",
+      "bytes": 5771,
+      "sha256": "bdec795853d434e659f6f8858498214a469cc966cde7bff42f69e702aa5acda0"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/FINDINGS.md",
+      "bytes": 4875,
+      "sha256": "70d835f157a49c0ffe04068fab71d968844760c3ab21a21a741b874810b432d0"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/POST_RUN_REVIEW.md",
+      "bytes": 2980,
+      "sha256": "cf048082a8207752cbfeefabf0b4d3d2b5cc205cb1b36057e16bf1f52772ec13"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/delivery_receipt.json",
+      "bytes": 496,
+      "sha256": "edeb2e7b168c1be5a362c883cda6a00bbc0e168092eb1d1b9f78519ccf8380fb"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/e73_results.png",
+      "bytes": 161746,
+      "sha256": "932e97bf22ff8bf795153d6e9066689a20deb7371036d40e7149cfd2049c294b"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/independent_audit.json",
+      "bytes": 3362,
+      "sha256": "0f65380808faecb14356b35cf5f15fc86a3fe6bfaeaa0157059278313c6fbf7a"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/input_binding.json",
+      "bytes": 4729,
+      "sha256": "00807c83768a0b0310672301587571e64426ebb2e216da31e0bdab664d82105b"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/input_preflight_receipt.json",
+      "bytes": 294,
+      "sha256": "4c5899628f9f70af9180053f89378d8ac15635f5da10da000bfaac85b6245eeb"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/post_run_review_bindings.json",
+      "bytes": 1317,
+      "sha256": "80932e607308b35005e27ca8cb5fb509f37194e60a3a3bfce7cacd3d1d94f167"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/public_summary.json",
+      "bytes": 2434,
+      "sha256": "ce26de36acf50c796ec7a79bee645a2ee181f10284cfa80b72ba892cee002b12"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/review_approval.json",
+      "bytes": 3612,
+      "sha256": "bf35474024987915104424708458e19ca0561244419fb6fabfa22f7f90ccddcf"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/run_state.json",
+      "bytes": 528,
+      "sha256": "ba697f6ad41cbe00a4baf75a544c979ec584224361797dab601b25e9be08caea"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/scheduler_receipt.json",
+      "bytes": 137,
+      "sha256": "f42bf8a73df0d460168c9005927564dc70e1c782b4ec7d7224f88f777b4f251e"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/source_only_QA.json",
+      "bytes": 1235,
+      "sha256": "2882cb873089f32582c9fe33ce748a3289808a3812423006613e1f70b477a429"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/transport_spec.json",
+      "bytes": 340,
+      "sha256": "9d0c6ccc52cd878efd3b9816e7746812b2f97cdcce283e013764daa7344ac9eb"
+    },
+    {
+      "path": "experiments/0073-p5-kit-xrd-representation.md",
+      "bytes": 5473,
+      "sha256": "76f9c82098eb3a2d3a9166b898ca92ff7465b674e36dfc481e3e634a478a3759"
+    },
+    {
+      "path": "studies/p5-kit-xrd-representation/result/evidence/summary.json",
+      "bytes": 4416,
+      "sha256": "5517251ea0153fd8c30418b419e689b13cd2f95d6d29abdf703caaf90c0de236"
     }
   ],
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 35,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "35/35 archives covered by recorded GitHub verification. Local CRC/SHA256 checks pass."
+  "status": "35/36 archives covered by the prior GitHub verification. Experiment 73 local CRC/SHA256 checks pass."
 }

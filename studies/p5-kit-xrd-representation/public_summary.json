@@ -1,0 +1,85 @@
+{
+  "experiment_number": 73,
+  "status": "science_complete",
+  "candidate_samples": 106,
+  "matched_starts": 32,
+  "completed_episodes": 160,
+  "measurement_budget": 20,
+  "reviewed_overview": "Experiment 73 replayed five policies across 32 matched starts on 106 KIT oxide samples. At 20 measurements, peak XRD changed mean regret by 0.0000 eV versus composition EI, -0.0319 eV versus raw XRD, and 0.0000 eV versus locally shuffled peak XRD. The three registered criteria did not jointly pass.",
+  "figure_file": "e73_results.png",
+  "independent_audit_sha256": "0f65380808faecb14356b35cf5f15fc86a3fe6bfaeaa0157059278313c6fbf7a",
+  "contrasts": [
+    {
+      "arm": "Peak XRD intact",
+      "control": "Composition EI",
+      "mean_ev": 0.0,
+      "threshold_ev": -0.05,
+      "passes": false,
+      "better": 0,
+      "tied": 32,
+      "worse": 0,
+      "different_adaptive_sets": 29,
+      "different_ordered_paths": 32
+    },
+    {
+      "arm": "Peak XRD intact",
+      "control": "Raw XRD intact",
+      "mean_ev": -0.03187499999999999,
+      "threshold_ev": 0.0,
+      "passes": true,
+      "better": 2,
+      "tied": 30,
+      "worse": 0,
+      "different_adaptive_sets": 32,
+      "different_ordered_paths": 32
+    },
+    {
+      "arm": "Peak XRD intact",
+      "control": "Peak XRD shuffled",
+      "mean_ev": 0.0,
+      "threshold_ev": 0.0,
+      "passes": false,
+      "better": 0,
+      "tied": 32,
+      "worse": 0,
+      "different_adaptive_sets": 32,
+      "different_ordered_paths": 32
+    }
+  ],
+  "jointly_pass": false,
+  "representation_by_pairing_ev": -0.03187499999999999,
+  "raw_pairing_ev": 0.03187499999999999,
+  "arm_endpoints": [
+    {
+      "arm": "Composition EI",
+      "mean_ev": 0.0,
+      "optimum_reached": 32,
+      "adaptive_choices_with_nonzero_loading": 0
+    },
+    {
+      "arm": "Raw XRD intact",
+      "mean_ev": 0.03187499999999999,
+      "optimum_reached": 30,
+      "adaptive_choices_with_nonzero_loading": 422
+    },
+    {
+      "arm": "Peak XRD intact",
+      "mean_ev": 0.0,
+      "optimum_reached": 32,
+      "adaptive_choices_with_nonzero_loading": 421
+    },
+    {
+      "arm": "Raw XRD shuffled",
+      "mean_ev": 0.0,
+      "optimum_reached": 32,
+      "adaptive_choices_with_nonzero_loading": 427
+    },
+    {
+      "arm": "Peak XRD shuffled",
+      "mean_ev": 0.0,
+      "optimum_reached": 32,
+      "adaptive_choices_with_nonzero_loading": 424
+    }
+  ],
+  "initial_optimum": 2
+}

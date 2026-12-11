@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 72: Can initial measurements identify when acquired XRD improves optical-gap optimization?](0072-p5-fresh-wafer.md)
+[Experiment 73: Does a peak-based XRD representation improve optimization on the KIT oxide library?](0073-p5-kit-xrd-representation.md)
 
 Recorded status: `science_complete`.
 

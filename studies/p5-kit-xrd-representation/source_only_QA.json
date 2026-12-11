@@ -1,0 +1,30 @@
+{
+  "experiment_number": 73,
+  "complete_exact_three_way_ID_join": true,
+  "sample_count": 106,
+  "composition_order": [
+    "Y",
+    "Sm",
+    "La",
+    "Ce",
+    "Pr"
+  ],
+  "composition_storage": "measured central atomicpercent; normalize rowwise in model, absent-elementdash\u2192zero",
+  "unique_normalized_compositions": 106,
+  "experimental_xrd_curves": 106,
+  "bins_per_curve": 2678,
+  "all_axes_identical": true,
+  "angle_start_deg": 10.0,
+  "angle_end_deg": 50.155,
+  "negative_intensity_values": 0,
+  "nonfinite_intensity_values": 0,
+  "zero_total_curves": 0,
+  "intensity_preprocessing": "none: preserve released experimental curve values",
+  "physical_ID_rule": "Sample N in experimental XRD equals N in TableS1 measured composition and TableS2 own bandgap",
+  "target_source": "recorded direct opticalgap via Kubelka-Munk analogousTauc; source-reported uncertainty is provenance only",
+  "larger_pool_than44": true,
+  "raw_source_and_labels_publicly_redistributed": false,
+  "no_model_fits_or_optimization": true,
+  "endpoint_registry_sha256": "10c4c1c7de128e0af27f4257e2106130c83c6015d23b397f13cd2c1f106aff27",
+  "private_label_transcription_sha256": "0391cbf331517bffaf2c9a064711e041a407aefce00eaf2e1517703e775232ad"
+}

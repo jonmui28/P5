@@ -1,0 +1,197 @@
+{
+  "experiment_number": 73,
+  "worker_path": "data/kit_e73.npz",
+  "sha256": "b2b1f6b1faa2aab74f966e5d772733500108354505642adf89bac4a47fc15875",
+  "bytes": 692276,
+  "pool_size": 106,
+  "composition_order": [
+    "Y",
+    "Sm",
+    "La",
+    "Ce",
+    "Pr"
+  ],
+  "sample_ids": [
+    "Sample 1",
+    "Sample 2",
+    "Sample 3",
+    "Sample 4",
+    "Sample 5",
+    "Sample 6",
+    "Sample 7",
+    "Sample 8",
+    "Sample 9",
+    "Sample 10",
+    "Sample 11",
+    "Sample 12",
+    "Sample 13",
+    "Sample 14",
+    "Sample 15",
+    "Sample 16",
+    "Sample 17",
+    "Sample 18",
+    "Sample 19",
+    "Sample 20",
+    "Sample 21",
+    "Sample 22",
+    "Sample 23",
+    "Sample 24",
+    "Sample 25",
+    "Sample 26",
+    "Sample 27",
+    "Sample 28",
+    "Sample 29",
+    "Sample 30",
+    "Sample 31",
+    "Sample 32",
+    "Sample 33",
+    "Sample 34",
+    "Sample 35",
+    "Sample 36",
+    "Sample 37",
+    "Sample 38",
+    "Sample 39",
+    "Sample 40",
+    "Sample 41",
+    "Sample 42",
+    "Sample 43",
+    "Sample 44",
+    "Sample 45",
+    "Sample 46",
+    "Sample 47",
+    "Sample 48",
+    "Sample 49",
+    "Sample 50",
+    "Sample 51",
+    "Sample 52",
+    "Sample 53",
+    "Sample 54",
+    "Sample 55",
+    "Sample 56",
+    "Sample 57",
+    "Sample 58",
+    "Sample 59",
+    "Sample 60",
+    "Sample 61",
+    "Sample 62",
+    "Sample 63",
+    "Sample 64",
+    "Sample 65",
+    "Sample 66",
+    "Sample 67",
+    "Sample 68",
+    "Sample 69",
+    "Sample 70",
+    "Sample 71",
+    "Sample 72",
+    "Sample 73",
+    "Sample 74",
+    "Sample 75",
+    "Sample 76",
+    "Sample 77",
+    "Sample 78",
+    "Sample 79",
+    "Sample 80",
+    "Sample 81",
+    "Sample 82",
+    "Sample 83",
+    "Sample 84",
+    "Sample 85",
+    "Sample 86",
+    "Sample 87",
+    "Sample 88",
+    "Sample 89",
+    "Sample 90",
+    "Sample 91",
+    "Sample 92",
+    "Sample 93",
+    "Sample 94",
+    "Sample 95",
+    "Sample 96",
+    "Sample 97",
+    "Sample 98",
+    "Sample 99",
+    "Sample 100",
+    "Sample 101",
+    "Sample 102",
+    "Sample 103",
+    "Sample 104",
+    "Sample 105",
+    "Sample 106"
+  ],
+  "schema": {
+    "composition": {
+      "shape": [
+        106,
+        5
+      ],
+      "dtype": "float64"
+    },
+    "intensity": {
+      "shape": [
+        106,
+        2678
+      ],
+      "dtype": "float64"
+    },
+    "angle": {
+      "shape": [
+        2678
+      ],
+      "dtype": "float64"
+    },
+    "property_eV": {
+      "shape": [
+        106
+      ],
+      "dtype": "float64"
+    },
+    "sample_ids": {
+      "shape": [
+        106
+      ],
+      "dtype": "<U10"
+    },
+    "composition_uncertainty_atpct": {
+      "shape": [
+        106,
+        5
+      ],
+      "dtype": "float64"
+    },
+    "property_uncertainty_eV": {
+      "shape": [
+        106
+      ],
+      "dtype": "float64"
+    }
+  },
+  "composition_storage": "measured central atomicpercent; normalize rowwise in model, absent-elementdash\u2192zero",
+  "target_unit": "eV",
+  "target_source": "SupportingTableS2 own direct opticalgap central pointestimate",
+  "target_uncertainty_scope": "reported uncertainty retainedforprovenance; not used as calibrated measurementnoise",
+  "source_repository_commit": "047f3414e77cbdad2c0264e54f1395b699f7eb31",
+  "sources": {
+    "supporting_information.pdf": {
+      "url": "https://tuprints.ulb.tu-darmstadt.de/server/api/core/bitstreams/e05f7c28-b610-4b82-bfc1-006c1d4eb3aa/content",
+      "sha256": "5af173f925877b8e69d715f598ac19c2d45078f3ca42da5372a457711b1166f7",
+      "bytes": 2420234
+    },
+    "XRDdata.csv": {
+      "url": "https://raw.githubusercontent.com/aimat-lab/ML4HEOs/047f3414e77cbdad2c0264e54f1395b699f7eb31/data/XRDdata.csv",
+      "sha256": "e4696d42b76586b228834bbd4d57324dbc6784e03f6326d4731e5c86ed264390",
+      "bytes": 4069624
+    },
+    "chemical_composition_table.csv": {
+      "url": "https://raw.githubusercontent.com/aimat-lab/ML4HEOs/047f3414e77cbdad2c0264e54f1395b699f7eb31/data/chemical_composition_table.csv",
+      "sha256": "8f40a2e0bb9783c420031a146c0307b859e06e029e6056e40835fbe9bcd1a08f",
+      "bytes": 8773
+    }
+  },
+  "publication_pmcid": "PMC11469218",
+  "publication_doi": "10.1002/adma.202102301",
+  "endpoint_registry_sha256": "10c4c1c7de128e0af27f4257e2106130c83c6015d23b397f13cd2c1f106aff27",
+  "intake_qa_sha256": "2882cb873089f32582c9fe33ce748a3289808a3812423006613e1f70b477a429",
+  "source_license_note": "GitHub repository declares MIT. Publication/supporting information have their own publisher license; raw source files remain private and only approved links/hashes are public.",
+  "scope": "One physical KITmaterials library, 106 independently indexed synthesized powder specimens; repeated starts are dependent replays, not independent material-library replication."
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "p5_e73_independent_audit_v1",
+  "experiment_number": 73,
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "confirmatory_complete": true,
+  "case_count": 32,
+  "episode_count": 160,
+  "pool_size": 106,
+  "independent_library_count": 1,
+  "inference_scope": "fixed-library descriptive only; no confidence intervals or population tests",
+  "config_sha256": "43de092ad48c8bca1db4cf781b2769d31742437801ab85d0c719ac0fb143d43e",
+  "manifest_sha256": "b29e2c9562e42bccd6b3e3f8e0a32c9e6c229527e23f70711c3ed641948673e1",
+  "summary_sha256": "5517251ea0153fd8c30418b419e689b13cd2f95d6d29abdf703caaf90c0de236",
+  "archive_sha256": "b2b1f6b1faa2aab74f966e5d772733500108354505642adf89bac4a47fc15875",
+  "source_sha256": {
+    "lmc_model.py": "1a149b931cdff779fb6f739d2dac8103efacca86477c9f9e3d4329179f64ed4c",
+    "synthetic_bridge.py": "1cff218ed8ae16e300ee663ccca2f71a7517c04dcbfd62bc76b5ea4b0945218d",
+    "e71_runner.py": "9c663bc4b8e69da6ced09760e2fab8f6bd0141d09b9d6fab5db25efca8c61845",
+    "peak_features.py": "0fe7ae5005f4ccdf985d59b695f238bd0d90ab13fd9a89a41b1929299f43761e",
+    "e73_runner.py": "767d61caf8efc6b22273dd63225f0d646272b21362582c6360696ad07eb078f1"
+  },
+  "primary_recomputed": {
+    "A_peak_minus_composition": {
+      "mean": 0.0,
+      "threshold": -0.05,
+      "descriptive_support": false
+    },
+    "B_peak_minus_raw_pca1": {
+      "mean": -0.03187499999999999,
+      "threshold": 0.0,
+      "descriptive_support": true
+    },
+    "C_peak_minus_peak_shuffle": {
+      "mean": 0.0,
+      "threshold": 0.0,
+      "descriptive_support": false
+    }
+  },
+  "all_descriptive_conditions_met": false,
+  "pairing_difference_in_differences": -0.03187499999999999,
+  "numerical_replay": {
+    "CV_near_min_disagreements": 0,
+    "EI_near_max_disagreements": 0,
+    "replayed_decisions": 2240,
+    "property_receipts": 3200,
+    "source_receipts": 2560
+  },
+  "canonical_peak_receipts_checked": 1280,
+  "original_raw_receipts_checked": 2560,
+  "lazy_peak_accesses_checked": 5120,
+  "unique_canonical_peak_rows": 105,
+  "scope": "All paid inputs, independently reconstructed peak descriptors, canonical model histories, PCA/LOO/rho and eligible EI choices and full20 endpoints verified. Original raw spectra and target literals remain external. Dense forecast and reversible fitted-transform hashes are producing-host provenance; numerical consequences replay independently. Same scalar model and donor map isolate the fixed preprocessing comparison, not a physical mechanism or universal representation.",
+  "transport_audit": {
+    "status": "pass",
+    "job_id": "189220",
+    "freeze_sha256": "c422305bc7ae8e91b46bc80260718e59961df7aaf912b65e32f79a2b2b181534",
+    "returned_zip_sha256": "6a8be1d4f543614b1f6cc0e642304fa6c51f65d5c069c971564e35da4e6defe8",
+    "returned_zip_bytes": 2025373,
+    "verified_members": 14,
+    "delivery_receipt_sha256": "edeb2e7b168c1be5a362c883cda6a00bbc0e168092eb1d1b9f78519ccf8380fb",
+    "scheduler_receipt_sha256": "f42bf8a73df0d460168c9005927564dc70e1c782b4ec7d7224f88f777b4f251e",
+    "remote_queries": 0,
+    "scope": "Complete physical/source/job/CRC/SHA/inventory audit from saved terminal receipts."
+  },
+  "input_preflight_receipt_sha256": "4c5899628f9f70af9180053f89378d8ac15635f5da10da000bfaac85b6245eeb"
+}

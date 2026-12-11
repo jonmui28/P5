@@ -151,3 +151,10 @@ Experiment 74 tested two early XRD diagnostics on archived results from 31 HTEM 
 
 [Numbered report](experiments/0074-p5-xrd-dataset-conditions.md) · [Independent review](studies/p5-xrd-dataset-conditions/POST_RUN_REVIEW.md)
 
+
+## Experiment 75 closed — 2026-12-11
+
+Experiment 75 completed 3,072 synthetic optimization episodes across 512 paired libraries. At twenty measurements, the informative source changed mean regret by -0.0498 with a flat public mean and +0.0006 with a concentrated public mean. The difference between effects was -0.0504 in synthetic property units. The registered joint claim was not established.
+
+[Numbered report](experiments/0075-p5-structure-opportunity.md) · [Independent review](studies/p5-structure-opportunity/POST_RUN_REVIEW.md)
+

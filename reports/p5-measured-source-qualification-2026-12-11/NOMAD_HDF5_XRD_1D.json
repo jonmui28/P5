@@ -1,0 +1,47 @@
+{
+  "group": "/ESRF_3378_SmFeV/(-30.0,-20.0)/measurement/integrated",
+  "array_values_read": false,
+  "inventory": {
+    "counts": {
+      "shape": [
+        3000
+      ],
+      "dtype": "float32"
+    },
+    "intensity": {
+      "shape": [
+        3000
+      ],
+      "dtype": "float32"
+    },
+    "q": {
+      "shape": [
+        3000
+      ],
+      "dtype": "float64"
+    },
+    "tth": {
+      "shape": [
+        3000
+      ],
+      "dtype": "float64"
+    }
+  },
+  "source": "https://nomad-lab.eu/prod/v1/api/v1/uploads/CwW9Gn7iT5qVsfh9t0o0bA/raw/datasets/SmFeV_3378.hdf5",
+  "file_bytes": 1471049206,
+  "block_size": 65536,
+  "retrieved_block_count": 11,
+  "block_sha256": {
+    "0": "f5f057e31aef53d31824a7ab0c4d4e359d87e120b788f048bae97c9b3348293c",
+    "1545": "a46fa0e4d41381174f40ddcaae1845a74a7947e3f24f03141d66e905d8429107",
+    "3029": "55034ab36131f4a13f5fb9e4ea9f1118a2e6fe90bf88abeee65a76376c87fc86",
+    "3030": "7584a753a7a4f0bb27a62a3a6131bf3e3d76f3187b0ecd5b5e94ca618cc69433",
+    "3032": "80a1782b8339fcde6cce12099e68056de954ea5a56d269fa4217275ad7d806c9",
+    "3033": "345d4a58bdb92bea0fe3f0d7e1b9bf1833f138debc06931dacdc89c8a5faf228",
+    "3037": "769c820e88bebb0b5420ea4dbacf6c3421499cc803d61c5d5e156579db77e1c2",
+    "3094": "d06de3522004a2e01082e2c0b3765807b8d43819e5026b4f6eaea06e21f2cbfb",
+    "3998": "77b4d37cfbda3cc8750302c742302b6a3c85cff6d0f014e6975021d947a50760",
+    "12997": "05bf4dd6421e403acf1833ab7d195dd00d2834bd233b22144d61a5c8ed82391b",
+    "13830": "2b1b42a9e8921a3e62f6ac4969988af5febb14a9906ae63c27ff43612337326b"
+  }
+}

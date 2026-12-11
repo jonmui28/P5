@@ -1,0 +1,32 @@
+{
+  "experiment_number": 75,
+  "status": "science_complete",
+  "locust_job": "189537",
+  "submitted_jobs": 1,
+  "remaining_automatic_starts": 0,
+  "replacement_or_expansion_authorized": false,
+  "freeze_sha256": "d1b34998f0c323793510b7baedfa9a844a4682411613ba87a603b687101d48df",
+  "independent_audit_sha256": "2372c6260fdd3c1ebbc3d5b208778b4b175d59e829d46516a164006ca400aadb",
+  "post_run_review_bindings_sha256": "3880a3ce1d19cfa4921b984e3060b94764484cbfa632a5bc0e3e1c35bea70332",
+  "reviewed_overview": "Experiment 75 completed 3,072 synthetic optimization episodes across 512 paired libraries. At twenty measurements, the informative source changed mean regret by -0.0498 with a flat public mean and +0.0006 with a concentrated public mean. The difference between effects was -0.0504 in synthetic property units. The registered joint claim was not established.",
+  "publication_snapshots": [
+    "AUDIT_PLAN.md",
+    "AUTHORIZATION.md",
+    "DESIGN.md",
+    "FINDINGS.md",
+    "POST_RUN_REVIEW.md",
+    "delivery_receipt.json",
+    "e75_results.png",
+    "independent_audit.json",
+    "post_run_review_bindings.json",
+    "public_summary.json",
+    "result/evidence/artifact_manifest.json",
+    "result/evidence/known_information_diagnostics.json",
+    "result/evidence/primary_contrasts.json",
+    "result/evidence/summary.json",
+    "review_approval.json",
+    "run_state.json",
+    "scheduler_receipt.json",
+    "transport_spec.json"
+  ]
+}

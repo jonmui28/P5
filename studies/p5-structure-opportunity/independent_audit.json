@@ -1,0 +1,65 @@
+{
+  "schema_version": "p5_e75_independent_audit_v1",
+  "experiment_number": 75,
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "confirmatory_complete": true,
+  "library_count": 512,
+  "episode_count": 3072,
+  "config_sha256": "c2abaaccc5e9002ee58b573d1ebbafa761bdc94d2a515ed806a00f1042def85c",
+  "manifest_sha256": "0b2e7997056cc21836b47b14225fa90036a0b7282594f3b0215edb9279c215f0",
+  "summary_sha256": "01b32d5099e77e4a44a4de0cb633c8f88a758070320765690e9dc6ff68e9eb8f",
+  "source_sha256": {
+    "causal_gp.py": "68c699ece0a5497c479cf5b3c26ec37ef8160fcf4da8b99016c2d6d6c94ccf72",
+    "causal_worlds.py": "29703971af08a21a0386d291832c4c3b334f4f37c6b772f5ad421a6363386391",
+    "e75_runner.py": "09410764733bfa0ec99f729d2c537746d99e71f08f3a9036a83eec9e63659c68"
+  },
+  "primary_recomputed": {
+    "A_flat_informative_minus_composition": {
+      "mean": -0.04982107077276967,
+      "interval": [
+        -0.08637448455125875,
+        -0.01335968061747676
+      ],
+      "threshold": -0.05,
+      "supported": false,
+      "excluded": false
+    },
+    "J_flat_minus_concentrated_effect": {
+      "mean": -0.05041347080462274,
+      "interval": [
+        -0.08773670210463017,
+        -0.013869845040700445
+      ],
+      "threshold": 0.0,
+      "supported": true,
+      "excluded": false
+    }
+  },
+  "joint_claim": false,
+  "numerical_replay": {
+    "decisions": 43008,
+    "argmax_ID_disagreements_within_tolerance": 0,
+    "runnerup_ID_disagreements_within_tolerance": 0,
+    "property_receipts": 61440,
+    "source_receipts": 40960
+  },
+  "normal_replay": {
+    "values": 898560,
+    "different_values": 1,
+    "max_absolute_difference": 4.440892098500626e-16
+  },
+  "scope": "Complete paired known-Gaussian full20 factorial audit. Public mean concentration is an opportunity intervention, not uniquely catch-up; oracle-specified residual-information law is not learned measured-XRD validity. Canonical retained bytes/histories exact; absent forecast vectors remain producing-host commitments with independent numerical prediction/choice reconstruction.",
+  "transport_audit": {
+    "status": "pass",
+    "job_id": "189537",
+    "freeze_sha256": "d1b34998f0c323793510b7baedfa9a844a4682411613ba87a603b687101d48df",
+    "returned_zip_sha256": "b7edec923afa3e066d33a475c0c36af34ec92d4887745073e63cd5f12964075b",
+    "returned_zip_bytes": 22113917,
+    "verified_members": 14,
+    "delivery_receipt_sha256": "d0c9ab6aa0a403819c5dbfa66b17a8167ed61202830aff8eebd2ebabd844384e",
+    "scheduler_receipt_sha256": "2a3c675fa8a05ca8600c685fadb2513db3a5553dcd44d93fbb941fb2ffa1ac2e",
+    "remote_queries": 0,
+    "scope": "Complete physical/source/job/CRC/SHA/inventory audit from saved terminal receipts."
+  }
+}

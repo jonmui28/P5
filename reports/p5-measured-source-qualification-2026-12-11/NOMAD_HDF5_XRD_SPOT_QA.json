@@ -1,0 +1,76 @@
+{
+  "probes": [
+    {
+      "position_mm": [
+        -30.0,
+        -20.0
+      ],
+      "channels": 3000,
+      "intensity_finite": true,
+      "intensity_nonnegative": true,
+      "intensity_positive_sum": true,
+      "two_theta_finite_increasing": true,
+      "two_theta_sha256": "5b92c22ce99b888fc2c38b644fa42494c9b35654821c912ceb3860e5199d9fbb"
+    },
+    {
+      "position_mm": [
+        0.0,
+        0.0
+      ],
+      "channels": 3000,
+      "intensity_finite": true,
+      "intensity_nonnegative": true,
+      "intensity_positive_sum": true,
+      "two_theta_finite_increasing": true,
+      "two_theta_sha256": "5b92c22ce99b888fc2c38b644fa42494c9b35654821c912ceb3860e5199d9fbb"
+    },
+    {
+      "position_mm": [
+        30.0,
+        20.0
+      ],
+      "channels": 3000,
+      "intensity_finite": true,
+      "intensity_nonnegative": true,
+      "intensity_positive_sum": true,
+      "two_theta_finite_increasing": true,
+      "two_theta_sha256": "5b92c22ce99b888fc2c38b644fa42494c9b35654821c912ceb3860e5199d9fbb"
+    }
+  ],
+  "all_three_axes_identical": true,
+  "full_spectral_cohort_verified": false,
+  "property_values_read": false,
+  "source": "https://nomad-lab.eu/prod/v1/api/v1/uploads/CwW9Gn7iT5qVsfh9t0o0bA/raw/datasets/SmFeV_3378.hdf5",
+  "file_bytes": 1471049206,
+  "block_size": 65536,
+  "retrieved_block_count": 27,
+  "block_sha256": {
+    "0": "f5f057e31aef53d31824a7ab0c4d4e359d87e120b788f048bae97c9b3348293c",
+    "1545": "a46fa0e4d41381174f40ddcaae1845a74a7947e3f24f03141d66e905d8429107",
+    "3029": "55034ab36131f4a13f5fb9e4ea9f1118a2e6fe90bf88abeee65a76376c87fc86",
+    "3030": "7584a753a7a4f0bb27a62a3a6131bf3e3d76f3187b0ecd5b5e94ca618cc69433",
+    "3032": "80a1782b8339fcde6cce12099e68056de954ea5a56d269fa4217275ad7d806c9",
+    "3033": "345d4a58bdb92bea0fe3f0d7e1b9bf1833f138debc06931dacdc89c8a5faf228",
+    "3037": "769c820e88bebb0b5420ea4dbacf6c3421499cc803d61c5d5e156579db77e1c2",
+    "3094": "d06de3522004a2e01082e2c0b3765807b8d43819e5026b4f6eaea06e21f2cbfb",
+    "3095": "82c25f6b28b61e7eea332467d6af6fff92c940683bda6aa1ce0753f645202f76",
+    "3998": "77b4d37cfbda3cc8750302c742302b6a3c85cff6d0f014e6975021d947a50760",
+    "9756": "76dbc632ec20c9260261db8fffc49ae6cf542813bd351f2ad40201d68d8c6683",
+    "9758": "e8458bbed4a815562c80a666bf4ad1a5849400340b2e626854b147d2b4cd7de5",
+    "9759": "4be5f82ad674f42a9bfec18476a7de18b521942c707c128c6991ee489ae61cdc",
+    "9764": "d31e91f5d52fc848b58a1b6803920ae35d8e992514dad5bc7144d970f1afb5db",
+    "9821": "eda228e78be80fea4123ecd17c46423c9b0c2714024a26e0d86fa84b3179f4e5",
+    "9822": "c5794f388a1a2ed961b79bd5406c37fb7168674d16bf80004b9876574b326497",
+    "9968": "592571eaeccd6c796b9e095ea2743e65ddddde7b1440acb4f2c11f317073d646",
+    "12997": "05bf4dd6421e403acf1833ab7d195dd00d2834bd233b22144d61a5c8ed82391b",
+    "13830": "2b1b42a9e8921a3e62f6ac4969988af5febb14a9906ae63c27ff43612337326b",
+    "16390": "aeeec8c3ec21a21c9dfd709f12b3c0c353ee6e501eb21535f1da05961887e36c",
+    "16456": "e750191b358e0a8a2454819d84ad4030fc68cad22cc9e60a7d015dd9899e1072",
+    "16457": "73e3f36ed3b9729166dc997d54a9aa7142d4941c0f470e96dc499ff545e6240e",
+    "16459": "50e5cdd32219b9894135c78c34d38665a783d20bf082daddc0fbb7ae88024192",
+    "16460": "b5b941d304857cae820254d3d928cf5bb7ca1d142b89978c1ae90c57d6f4c1dd",
+    "16464": "5087b171f629e80ab1307443b8f2bca8a2315a42e44e715a68e4c0734caf1889",
+    "16520": "13d6a8468bab49e4ab5c127a67c9bf881cebec41780d0dc5ba20263879919ffa",
+    "16521": "f6714fa43d769d32da4c3b0305636d3cd8a2469e1c9b0ecf15be65fbf8515c36"
+  }
+}

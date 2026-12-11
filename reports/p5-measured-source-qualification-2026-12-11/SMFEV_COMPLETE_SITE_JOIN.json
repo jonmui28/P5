@@ -1,0 +1,2783 @@
+{
+  "dataset_doi": "10.17172/nomad.8wfe-0shj",
+  "dataset": "SmFeV_3378",
+  "upload_id": "CwW9Gn7iT5qVsfh9t0o0bA",
+  "physical_annealed_deposition_count": 1,
+  "index_sha256": "c2015c0a2adadc9130779a413baa81cadf989f21f9bc56c6b91e0389983a8c20",
+  "site_metadata_zip_sha256": "54d9d47cd938ddb42de0c8ed0ecef1f8ed239aab546fa5e37f7d3b39f1c24917",
+  "site_metadata_zip_bytes": 527819,
+  "hdf5_coordinate_index_sha256": {
+    "XRD": "5e8ad76e2a7f9d39d4f6e60b559a64746e1247ac49e29a03c46422a3c5cec198",
+    "MOKE": "ee992cbaf1a9b0a47a7269f1388c03962b47e3671416164ebfef8ea961eac651",
+    "EDX": "0210a3f61abb7f25e6ccb9b5805a74ad4031677544866fcf7414957bb8887c4c"
+  },
+  "hdf5_example_sha256": {
+    "NOMAD_HDF5_XRD_EXAMPLE.json": "9bfefa1187b8a568e33cf67f675a83687a47a3b11b6fd9bfc109214a461ebdde",
+    "NOMAD_HDF5_XRD_MEASUREMENT.json": "c9a32fd6d3ae7b91b93e1308a2a7da2294b6f89adb70903b7a1cdee5472fd247",
+    "NOMAD_HDF5_XRD_RESULTS.json": "0f2a17cfec05492f228f7bce95e1ea950f834b08e0eb059f24c29818ceb9985e",
+    "NOMAD_HDF5_XRD_1D.json": "bcdc2bb6bb26df92b5337d383f2c64e779bbdf341dc89d4b1f246c6e08ff862f"
+  },
+  "hdf5_coordinate_counts": {
+    "XRD": 229,
+    "MOKE": 221,
+    "EDX": 229
+  },
+  "nomad_index_site_count": 229,
+  "three_way_hdf5_site_count": 221,
+  "joint_complete_coercivity_and_composition_count": 221,
+  "three_way_missing_finite_coercivity_count": 0,
+  "three_way_missing_valid_composition_count": 0,
+  "all_spectrum_values_validated": false,
+  "optimization_started": false,
+  "scope": "Target-blind eligibility. Matches exact archived nominal wafer coordinates and verifies a measured XRD array schema at an exemplar. Full spectrum array verification before a future replay remains open.",
+  "site_receipts": [
+    {
+      "entry_id": "u_bxCXQuk7RueCI5_D29G1Z9EVQ8",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_-10.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        -10.0
+      ],
+      "sha256": "baa3fe3668f0e40a69f1db5a4e5b3510ff9bfb0fde131aeee55f1cef17bdad54",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "YcS5mY4IJiaqUkdFH1aYfvooYY9k",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_-15.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        -15.0
+      ],
+      "sha256": "4c8e34a5ae6888ccd8cdb7f057f5539e6f82df7efe51eec81019f5261c625c06",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "8dEsDY8cglmlc8m3aX4Vc7OVyYWH",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_-20.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        -20.0
+      ],
+      "sha256": "3dac0c0c46f9e52014f0717568ba2fa156bb4896dcb9e1fab1caa4e5101430ad",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "YtpXi0wAIyL5cNo_hclqKxLiL00S",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_-25.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        -25.0
+      ],
+      "sha256": "77f61a0fcb54aceca4d2f83a2fe450d3a15c1a5bc766a87099afdd036ff7b044",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "cOnIzTmwfxxB_sFGvWZpmQf7SkXv",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_-30.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        -30.0
+      ],
+      "sha256": "cee39cbccb9c7ee0418565fbc29213c6b14f3e00ce28a5078b7089fe311a0cdd",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "BxOnBr8Oaodtm6drO_XHz6bebf5w",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_-35.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        -35.0
+      ],
+      "sha256": "5119320f156e6e987c006a42873f5e45865362d6dfe20a4d700de382d81079ea",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "XJvXea2Nb3XGdcoEoeYIMBnhnkHi",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_-40.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        -40.0
+      ],
+      "sha256": "43e44e56bef542650aecf53eec92a8ab0acd0b23d3e4e7f5844933c823d744b4",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Tck1C1wypZ8AlzTzMCi-RHzJ3juO",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_-5.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        -5.0
+      ],
+      "sha256": "6f853b79b39f778a1c60b4f9680c92fdb4d0347958184bd56570a3cf5cc59a0e",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "oWBPsjHOPbwLQWrHI8Cpyijc-Kgl",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_0.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        0.0
+      ],
+      "sha256": "606e18f05d601e759a7d19ec49f12c12082c088fd8bb0e42c4455bf90a85a44b",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "XWnU9TXgu0h6dsI65wdRkFgIUWty",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_10.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        10.0
+      ],
+      "sha256": "00142d8e642ce08bc6127fc0fc8b8a00bf54f2ee25f48494a9a09a3c9ed17237",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "EYqEDWr5RxUFGc22FYuFF3kLB6rU",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_15.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        15.0
+      ],
+      "sha256": "4ca716c4218dce3af1952846ded0a101a9ed22430b2f12f62c83ce60505a84b6",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "yQ5wuuMjQbnLdPL8oc6EBqd5LnrJ",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_20.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        20.0
+      ],
+      "sha256": "fb52b21d97c13000d873ad3af6ae1c063d658bd682d218952ccca61822f909a7",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "1nx-XmAMzTl2dhCHe_5dCZwbMN0z",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_25.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        25.0
+      ],
+      "sha256": "21f45738382b014fa03193fa1a767a0351181152cb4953ffffe3742a5fd06dba",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "bfp1dGhrtPR9lBVIJ87EF1TEklL-",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_30.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        30.0
+      ],
+      "sha256": "45eb3f1e1599e10e584f88cdc155a4593f994c06e23777853f9730c8c970430a",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "zA5ylniuMVVTDagCsSiy1533y3nr",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_35.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        35.0
+      ],
+      "sha256": "84c07cea0bf34e4f40b35e65bd51187158f54f91164ad9a4bee21cc9dee787df",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "ukhyNf6LpkiCedIXuku4K7xmQL1z",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_40.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        40.0
+      ],
+      "sha256": "127c3e36cef43b614a1b399018de4a54778afc30f26e5b869df98711e17679e1",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "NDJ0kCYc2xOiFqxz3rBGHXYzaqyU",
+      "mainfile": "SmFeV_3378-NEEL_-10.0_5.0.archive.yaml",
+      "position_mm": [
+        -10.0,
+        5.0
+      ],
+      "sha256": "a1bffbb315e2e43de081ad6e778e1fcfb1e0dc02f332204f95487d368bbadadf",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "QY8NB6EFCtQ7726PBymmYIXVeTnQ",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_-10.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        -10.0
+      ],
+      "sha256": "75b41e82571f9f6b23f88cb9f15ef77bf74ece4e31e385c8cabc5746c442bbd8",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "U0fNya31sx0QC3bRfgPw4BGteq_i",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_-15.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        -15.0
+      ],
+      "sha256": "bd7bcae8681dff0a40b1aebc5d7d76eb48787f48386fd1c709709270400ed6f3",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Zni5Y95fLs7Kthz8xkVLxgCEB5jo",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_-20.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        -20.0
+      ],
+      "sha256": "fce1f8893ae12fb31cb8e41ef31a02046dc1325aa90d129ec2ba5a28a55e625c",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "I1Qv3ybdZAbN0_5ot7BJMGjTKPCA",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_-25.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        -25.0
+      ],
+      "sha256": "6d6aaf498d08f87034aa592ccfd8966184b5a2247e262dbd3daa0f63983eac52",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "G9uYETeGzhEc-ybkJPIvdRgVNIaa",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_-30.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        -30.0
+      ],
+      "sha256": "20e04466e7ab80bb3add93809693dd39da73cf4b15d69e7c7edc822e86a0c42c",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "8c6nItBmFB00eHR1LsRHbHIxoMtl",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_-35.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        -35.0
+      ],
+      "sha256": "d4d1b66890aa7ead720640a488ac63412286c2ed15394b0d6d61c3f271a14aef",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "VmJQOq3ezO6LeONGaIT27vX2ueOX",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_-40.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        -40.0
+      ],
+      "sha256": "a4145296efd7ae7a204b372dcb2125bb8ccfaa8e763bf7d324c892eda9bbbe39",
+      "finite_coercivity": false,
+      "valid_composition": true,
+      "has_hdf5_modalities": false
+    },
+    {
+      "entry_id": "VOUTM7Pv1IWEm4tJifgc3KvLMNrC",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_-5.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        -5.0
+      ],
+      "sha256": "4007a25dfb642b90cb82c37bdc2ef4726329aeb3a071e461a485fdea0c35203b",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "FrptT_ftFHMWNnIEWW6czLjW3OE_",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_0.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        0.0
+      ],
+      "sha256": "9b3aa24895b093d10d54642ff7efbf335ea67623b02927ba5e03270db0268be5",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "n2kp89E2VRZ3OF9kLIFOvZK5LkcR",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_10.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        10.0
+      ],
+      "sha256": "17b8715b0a25cc6205ea79ad79855e0c4cb93a113bd1b8244c806b159293dd90",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "nOqSbQfMjpUl4IwsLQ3Zv3KOVstz",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_15.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        15.0
+      ],
+      "sha256": "1c2fcde6b4fe33b9c7ffa5d40efd60432267adc07aac63f518389b01572ffebd",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "BkRt0KtrCH19m27v424lx9g5DUJm",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_20.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        20.0
+      ],
+      "sha256": "2491be4ad43cafd7fceed68025fc058d759099932166f97ca923252add8e6ddc",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "pAUKkUrBZfTrI6KqE6HD7yk4Z4zK",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_25.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        25.0
+      ],
+      "sha256": "a7f0e67c66fea378d9965ed7702ea02bdec50ed6835d1b3aac89907152661b5f",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "wKYYi7cyLAhDG1kvmFTOvepY6vqR",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_30.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        30.0
+      ],
+      "sha256": "707a61ac3132eb76b9d9ba84514e2c6004ba9cb8e0029e7dbaaaf5eea43ff6c2",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "_wCEl3l5Ps9z4NnUT_BX8C3xJx-V",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_35.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        35.0
+      ],
+      "sha256": "3ee21d64e5886c5ae630cce8f4f4bc8fd195e541db98624c1bf2a5c67c3a5d07",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "YJGcKTL_SAlw7YXmSJXW1JSQ2HfJ",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_40.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        40.0
+      ],
+      "sha256": "4fa08e285b9a760360cdf81cbc21bccc73545fc0db829b071aad07c84034969c",
+      "finite_coercivity": false,
+      "valid_composition": true,
+      "has_hdf5_modalities": false
+    },
+    {
+      "entry_id": "c8d6lzsejqpNX0kAnU2vdekj0yzI",
+      "mainfile": "SmFeV_3378-NEEL_-15.0_5.0.archive.yaml",
+      "position_mm": [
+        -15.0,
+        5.0
+      ],
+      "sha256": "c8fe01e9b4cb813b096faef855c343969e471c73bd822885f27c8dcaa51cf275",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "g5NzlEFGUNf1x1ycl4roZruukSaF",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_-10.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        -10.0
+      ],
+      "sha256": "87ec3b4c8d30fc8945712fc0b0acb9c5bfd37e099e99219ea470767d55cc64e0",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "m6ZgZqe9sRgrgVDpyiQrRt_5Mb5G",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_-15.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        -15.0
+      ],
+      "sha256": "7561a908f0db895288029dc2209cf35eedb0b5008feb66d2ccd14305fe12d9ea",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "DOG334mSYky9AWzx7VChkFBQil3q",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_-20.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        -20.0
+      ],
+      "sha256": "912e978e56126996844ab4c6035f64e32713aa802986b3943044bf907874158a",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "SNA1ThLTFTOaq7xSmxY5V4JGWMge",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_-25.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        -25.0
+      ],
+      "sha256": "23603c7ff0954153191c3a18df00393238f26c836a2b629eac2e9e7981241178",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "jKTWIQ8WMdz3Fsq6Q18xSmSAV7FI",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_-30.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        -30.0
+      ],
+      "sha256": "497141fb581d33235fae80b66e354a4633cd1577c338e6ef5e5e0904867ebe03",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "DiVZMQ2WiCpdo3l1sTyRt-5IFnpu",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_-35.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        -35.0
+      ],
+      "sha256": "1fab65ad9da99d4e8c499c1f6d1833cf690c9daaee45c5893861a650fd4656a0",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Qp3lNvIA8e_6rOcome8rDRFfP3Xp",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_-5.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        -5.0
+      ],
+      "sha256": "1b6a25480933eb2c693d32e6d533f0bad07eb792faefbbacb997d38112688d66",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "CMhNfT8LJ8waRZEsjIDZLJLHGesn",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_0.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        0.0
+      ],
+      "sha256": "609469928c7171772e33bd1776b8582cc5e0e96c7a042054f27718c528d1ab9f",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "OXi_8_Fc6i89c3y01XbQ9_uftX9E",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_10.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        10.0
+      ],
+      "sha256": "9357dba7d06d38d220f3c3a575d83787b79da711520ba5b0005ed656690f560d",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "f3wbYkzKz-yH-juuKaSEIKrFO1_Y",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_15.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        15.0
+      ],
+      "sha256": "f791319868e8099d530153f1866c791b1b085810a6b570276440a09c2d6899b3",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "OkBMajUtG7LPRdRl490LhtMppxSY",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_20.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        20.0
+      ],
+      "sha256": "0f18e8b906e0f73730f06bdb1d26de67ef3686735509efc2a52c76d453f2650b",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "fFCVXjzG9eqC8WdbzbODq5gAPOLE",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_25.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        25.0
+      ],
+      "sha256": "3efaa0983121a2cff758823094636bc8401635cc5ab61fe38a74f1bd2329d1d7",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "RcXtEXBF3_2W-gvx6KfCQiYAAV2Z",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_30.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        30.0
+      ],
+      "sha256": "2fb289b02e9afeb1c008996160208ce3fabcc53c8bdb7bbbda6b9a7fd4e76187",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "yYVSG9NYXtcXk8b8k_FIdo6abDVn",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_35.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        35.0
+      ],
+      "sha256": "f164839982fbc41e086dd8bb70f3bf17500d1ce29ef09d2ead3cd51df9d0cb49",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "QpdoF4cFrYGmSVi8ZQsPjGKoPqrG",
+      "mainfile": "SmFeV_3378-NEEL_-20.0_5.0.archive.yaml",
+      "position_mm": [
+        -20.0,
+        5.0
+      ],
+      "sha256": "91e3c18a3b0ea5ac66c27ba8cd7398086e16f0894412c85edc7539c396d8090f",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "DYXwb5b6pbPfXORqCocgvm29s18X",
+      "mainfile": "SmFeV_3378-NEEL_-25.0_-10.0.archive.yaml",
+      "position_mm": [
+        -25.0,
+        -10.0
+      ],
+      "sha256": "3c88f058c3b5f156374e3b371986866ed4e643c42b10d4ab800824d432b06683",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "IbCpRbA_5KqyfkKI3qDyhcFaKMH3",
+      "mainfile": "SmFeV_3378-NEEL_-25.0_-15.0.archive.yaml",
+      "position_mm": [
+        -25.0,
+        -15.0
+      ],
+      "sha256": "8d7c4be5e624706762835e5f186bb3a9143d4da1351235abf3b8b00e51c12e99",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "XNk1ME6LCiLjdwnjG2vCY65Jguo0",
+      "mainfile": "SmFeV_3378-NEEL_-25.0_-20.0.archive.yaml",
+      "position_mm": [
+        -25.0,
+        -20.0
+      ],
+      "sha256": "214ed9adcebcb6c0cbb2f776313257eb02fc9d993a473e979473335c059f9b98",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "hRCLUxfW6PbYK9YpmC6GnZJ3CoDS",
+      "mainfile": "SmFeV_3378-NEEL_-25.0_-25.0.archive.yaml",
+      "position_mm": [
+        -25.0,
+        -25.0
+      ],
+      "sha256": "da3a763a4d7e894c8a335954639568d21b3a99eb594283ed64aad92f5fd5b4fb",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "191sy4MLXG3Ya3k0QBI8cPZLFiya",
+      "mainfile": "SmFeV_3378-NEEL_-25.0_-30.0.archive.yaml",
+      "position_mm": [
+        -25.0,
+        -30.0
+      ],
+      "sha256": "a25e9dda50cc0b2c28d29580351093765ce2d3e0b4b30e6d10edd66c55501d19",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "gPr-Wldqb1SqwlrHnMEaWiorIEBp",
+      "mainfile": "SmFeV_3378-NEEL_-25.0_-5.0.archive.yaml",
+      "position_mm": [
+        -25.0,
+        -5.0
+      ],
+      "sha256": "e8e1d541b96a40639de18bf7fd3c8ea704fe037e455e948ebb4f86caf651bcd4",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "cbDV5E2LeEzhZhAZ3ZBwDAmj9RHN",
+      "mainfile": "SmFeV_3378-NEEL_-25.0_0.0.archive.yaml",
+      "position_mm": [
+        -25.0,
+        0.0
+      ],
+      "sha256": "dbd4bff89deb18e2c608e8063ae14081c6c584801d9f04a051ad40021dbd04a0",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "d7SxxcK8jKUsS8BoJ6bDmFdljKqw",
+      "mainfile": "SmFeV_3378-NEEL_-25.0_10.0.archive.yaml",
+      "position_mm": [
+        -25.0,
+        10.0
+      ],
+      "sha256": "2645b2744227b08d51a82232d60efecbcd64b428e0b3fb27eed8502c182038fc",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "dDvVLoXcwrjIZthSbovzAUkKDs-x",
+      "mainfile": "SmFeV_3378-NEEL_-25.0_15.0.archive.yaml",
+      "position_mm": [
+        -25.0,
+        15.0
+      ],
+      "sha256": "b374fec0800eb98352cc5f1a0aabd388a017038137b1ac8ff7c3f81f7fe6bb5d",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "IeTl_6n5oWQxgWG1ocPSaAzM3ckT",
+      "mainfile": "SmFeV_3378-NEEL_-25.0_20.0.archive.yaml",
+      "position_mm": [
+        -25.0,
+        20.0
+      ],
+      "sha256": "98de99b7abeeed15e028e27d0b3e8f5e12a1b26d854cace2c0f47e8208603f22",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "NPamI0lyeRANUsB518SWjpEmFely",
+      "mainfile": "SmFeV_3378-NEEL_-25.0_25.0.archive.yaml",
+      "position_mm": [
+        -25.0,
+        25.0
+      ],
+      "sha256": "cc862ad8cb3183682f253b18f752f41d1e7b26fc82d315912eb2bfe75e7de03b",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "o7cYRgEooyPNyS_7s2YTSiCEBjG2",
+      "mainfile": "SmFeV_3378-NEEL_-25.0_30.0.archive.yaml",
+      "position_mm": [
+        -25.0,
+        30.0
+      ],
+      "sha256": "eade77c0a50cc92cfe7e8ad46bc493a6a01aaf38883bee04593605b8ed84816e",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "XRGLo4VexFpeSKYql11Zoho8aOmA",
+      "mainfile": "SmFeV_3378-NEEL_-25.0_5.0.archive.yaml",
+      "position_mm": [
+        -25.0,
+        5.0
+      ],
+      "sha256": "5938f6ebef328fdaacee4c813ff85d7c35e2aab25756112c29248529aa597eff",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "SNzHJz8qaxE0mO11eu_7cH1yZeqJ",
+      "mainfile": "SmFeV_3378-NEEL_-30.0_-10.0.archive.yaml",
+      "position_mm": [
+        -30.0,
+        -10.0
+      ],
+      "sha256": "f39c6dea7ac31c43bbe11afb14588a49a3a69816b8c80caf6b0f8b1f1ed0f76e",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "lz8Qtk4UbOEgMUumd3II8fqzbnHW",
+      "mainfile": "SmFeV_3378-NEEL_-30.0_-15.0.archive.yaml",
+      "position_mm": [
+        -30.0,
+        -15.0
+      ],
+      "sha256": "e0fa84a9ca077d66e9f6a3ef8c985e96e7a248db4adf210ddfdcaf6f51eb2236",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "0307VoJvdg0ctsg2UGaUh-kkjNGs",
+      "mainfile": "SmFeV_3378-NEEL_-30.0_-20.0.archive.yaml",
+      "position_mm": [
+        -30.0,
+        -20.0
+      ],
+      "sha256": "e7d18de5d6300725cc8782f861648a6cc9f5de79113f7f7389b7320d8b398679",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Z0VJkp1TMKWpjBLeYQYZsbl4wALq",
+      "mainfile": "SmFeV_3378-NEEL_-30.0_-25.0.archive.yaml",
+      "position_mm": [
+        -30.0,
+        -25.0
+      ],
+      "sha256": "10f2f5338b3d869a67815579725731ca0f303521155ddca9528c66dc214c2804",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "AIqXAAW3SUVMPG77aSDGZYAb0UXV",
+      "mainfile": "SmFeV_3378-NEEL_-30.0_-5.0.archive.yaml",
+      "position_mm": [
+        -30.0,
+        -5.0
+      ],
+      "sha256": "37e234766a63981289c66acaefaac17d1f45fa8c9398c50fa9510ae622dc41d8",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "_K908XZgirir-XxiAZ2W_kuNq7Dr",
+      "mainfile": "SmFeV_3378-NEEL_-30.0_0.0.archive.yaml",
+      "position_mm": [
+        -30.0,
+        0.0
+      ],
+      "sha256": "2e11726a32efb46370c698510d61c986e429c0c784a4c76094a08010d262bc55",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "5-9w6mY5MbSZ5IXnZfNlw9J-PVUK",
+      "mainfile": "SmFeV_3378-NEEL_-30.0_10.0.archive.yaml",
+      "position_mm": [
+        -30.0,
+        10.0
+      ],
+      "sha256": "1209bac5d90899726175551c590cb7bb8aed48698f72abc55710fba5accdd703",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "py2SyjSgZwXh4vQOAdijjzyxRwbc",
+      "mainfile": "SmFeV_3378-NEEL_-30.0_15.0.archive.yaml",
+      "position_mm": [
+        -30.0,
+        15.0
+      ],
+      "sha256": "2d35071792b9e2a0d52cb3fa9fb293bb2cc9140abb6e62610dce3a18ceb9e1c6",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "uNlSEhTgpeOTvIswwMbA0NW_mRMq",
+      "mainfile": "SmFeV_3378-NEEL_-30.0_20.0.archive.yaml",
+      "position_mm": [
+        -30.0,
+        20.0
+      ],
+      "sha256": "42dc24f0d78a91c188da3b019410c4b2047c4cd38e9f9cf6f9c416c49cc3a2d2",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "nNyaWHJ0r_aeQTc-8tZVpdgIQXrB",
+      "mainfile": "SmFeV_3378-NEEL_-30.0_25.0.archive.yaml",
+      "position_mm": [
+        -30.0,
+        25.0
+      ],
+      "sha256": "9280a9462dc1d23c57583a4bdc8d1ea8d3c9cf9fe98306ae410aea76bcd458ca",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Xq_PXk_fk3kEW6L5CJSnMGJ3aYxU",
+      "mainfile": "SmFeV_3378-NEEL_-30.0_5.0.archive.yaml",
+      "position_mm": [
+        -30.0,
+        5.0
+      ],
+      "sha256": "9cccb8aa000d592fbd53de94d50ac2fea115370cf6967858420f803bd30326c2",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "_Te6CxNawe4khGTiCvbvDlP4l58F",
+      "mainfile": "SmFeV_3378-NEEL_-35.0_-10.0.archive.yaml",
+      "position_mm": [
+        -35.0,
+        -10.0
+      ],
+      "sha256": "033b02a66de350f42f02b65bff478fb8543c2d43f4cab6d6b015aa7941fa75c0",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Q9K3NE8qdRjUctZ5fmdBz8ekSxXa",
+      "mainfile": "SmFeV_3378-NEEL_-35.0_-15.0.archive.yaml",
+      "position_mm": [
+        -35.0,
+        -15.0
+      ],
+      "sha256": "e31bec73b1afd83d3e8f1e2210c70d6212d868eba8de7864d7e7792cb63ce0f2",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "njah_zBdyEZmlOvgS8MH7gdx6pc0",
+      "mainfile": "SmFeV_3378-NEEL_-35.0_-20.0.archive.yaml",
+      "position_mm": [
+        -35.0,
+        -20.0
+      ],
+      "sha256": "9e9f5851eb63e60485732c9d4d945e8871d834799564cf65645c47ba384a6c25",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "BRbtCvI4CytXx8Kb84xymCZ5N5qu",
+      "mainfile": "SmFeV_3378-NEEL_-35.0_-5.0.archive.yaml",
+      "position_mm": [
+        -35.0,
+        -5.0
+      ],
+      "sha256": "a4ed990f2f94c870e35817c1c7809da29cb51a51c7df1d4124cfdea8f256761d",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "1dKzjGbhoNJxUm63hc0KtMdrnT-K",
+      "mainfile": "SmFeV_3378-NEEL_-35.0_0.0.archive.yaml",
+      "position_mm": [
+        -35.0,
+        0.0
+      ],
+      "sha256": "e752045f4651808f6edf044931b813ccb2eb47223c08441e47022fbc80d7f2f2",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "MuCbKZ0bofbMcpScNVDQ98guVymq",
+      "mainfile": "SmFeV_3378-NEEL_-35.0_10.0.archive.yaml",
+      "position_mm": [
+        -35.0,
+        10.0
+      ],
+      "sha256": "ecaf10d996af4923c59ba065a243930fe05dc09ba40b88f9aad1d0e399fcd688",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "K5h5-x7L-0k2uN3i_2p8lg7wSQ_K",
+      "mainfile": "SmFeV_3378-NEEL_-35.0_15.0.archive.yaml",
+      "position_mm": [
+        -35.0,
+        15.0
+      ],
+      "sha256": "74e3aa439e94d253dad6bbcde3ef0564e17553ba747cb95c4497dd53e7bb1d1e",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "m2jDgsDV_uj1I875UZgqGj6JQjVt",
+      "mainfile": "SmFeV_3378-NEEL_-35.0_20.0.archive.yaml",
+      "position_mm": [
+        -35.0,
+        20.0
+      ],
+      "sha256": "1332aa426717e32325cc5349f3166e30f66b5b2b4488f8955f135f423e8550fd",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "hXIqMau6cloDfvfoejIa4gFqemGI",
+      "mainfile": "SmFeV_3378-NEEL_-35.0_5.0.archive.yaml",
+      "position_mm": [
+        -35.0,
+        5.0
+      ],
+      "sha256": "39e808802d2912e41d0f500ec5b58a04971bcc8ada76f41b8dbcb2966cfa147f",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "OfzQ7S642UmtvYTZe0idzSDrDqbO",
+      "mainfile": "SmFeV_3378-NEEL_-40.0_-10.0.archive.yaml",
+      "position_mm": [
+        -40.0,
+        -10.0
+      ],
+      "sha256": "9481b1ee632b4264b54cedc083aecbcb8d995f93d6b231bae76dfc5b65e47a6f",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "bBrqcZeVPnpnqOooVNztQNZ3DVbS",
+      "mainfile": "SmFeV_3378-NEEL_-40.0_-15.0.archive.yaml",
+      "position_mm": [
+        -40.0,
+        -15.0
+      ],
+      "sha256": "94109f5eb1332fdba239b8af9e12328b722cf7117d4740269333e5e0885871c7",
+      "finite_coercivity": false,
+      "valid_composition": true,
+      "has_hdf5_modalities": false
+    },
+    {
+      "entry_id": "vKWiT6MllEhPbtohAfY0apuv_ZpH",
+      "mainfile": "SmFeV_3378-NEEL_-40.0_-5.0.archive.yaml",
+      "position_mm": [
+        -40.0,
+        -5.0
+      ],
+      "sha256": "8008bda7ddc9368a5e6e9d12fbe983f9723022f4be31428319c4dc86788bb515",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "uvTHXizrVxQUYut6G8NpThgoNsLy",
+      "mainfile": "SmFeV_3378-NEEL_-40.0_0.0.archive.yaml",
+      "position_mm": [
+        -40.0,
+        0.0
+      ],
+      "sha256": "c47380d5fa11e43aa214b95231c5a734b926c1b9fef12d7b86c535706248e64e",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "DLo14wC5udguRpVFkLp2pm82F9eX",
+      "mainfile": "SmFeV_3378-NEEL_-40.0_10.0.archive.yaml",
+      "position_mm": [
+        -40.0,
+        10.0
+      ],
+      "sha256": "a7fa213f6f38c01e5a915e0f04a1cec399035e08b27fca5ac3acd09b6ac21780",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "umkHYOT-wt8eGbvxHJHWpdoUqGJL",
+      "mainfile": "SmFeV_3378-NEEL_-40.0_15.0.archive.yaml",
+      "position_mm": [
+        -40.0,
+        15.0
+      ],
+      "sha256": "190d020adca924e159d65db1ffef4eddf92cbf8f4b8910b828b89142ab0dce84",
+      "finite_coercivity": false,
+      "valid_composition": true,
+      "has_hdf5_modalities": false
+    },
+    {
+      "entry_id": "88AiqU994OVZwUQpu5zJrg-CwTjE",
+      "mainfile": "SmFeV_3378-NEEL_-40.0_5.0.archive.yaml",
+      "position_mm": [
+        -40.0,
+        5.0
+      ],
+      "sha256": "ae43269707e74bd521046953fa3749f485db419fd42832d0b46cf9162b488192",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Or3quPHDj5c5AZZqrB0vVLiJpYsU",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_-10.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        -10.0
+      ],
+      "sha256": "41da412d94006e2a9eefd430dc564701ab36eb4842959ab313fb3d26aa460a43",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "1A-TbiRuxaaBwvquNLrKobsBb_dt",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_-15.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        -15.0
+      ],
+      "sha256": "4959f537565fc49d0abf71074e7d938499d82c4de7f930eeb7515efda60450f6",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "RQb6_0HwXF1HXGyI2CfBGAjI54QU",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_-20.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        -20.0
+      ],
+      "sha256": "3e50c4ac59a8118c2141c3ebc26918bf4af9012221185783db0dfbf7530c2c97",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "TDfVdPFpbTm-w8355yA51hJpJb50",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_-25.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        -25.0
+      ],
+      "sha256": "33cefe73aba7b68a6c41c393512e260d6fef9e03c33964bf98cb570fd7d7ecb9",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "paWlqMlJUHu8sFEd_uz7rlCb_qeH",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_-30.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        -30.0
+      ],
+      "sha256": "73ad28e8f4f92575c7419176fbd4a1b4c5ca95f460f7eafbce9fd9a578bb4718",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "DsT8epjWHA32DdNk_IDXVieMdsuS",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_-35.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        -35.0
+      ],
+      "sha256": "4b9f247a58b2c8d1005ef210558fba6a173832cc9e2bbf975be358b58a9b4d7d",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "K_y4kpEMkA0VKl_YCxs4JBYb3s1y",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_-40.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        -40.0
+      ],
+      "sha256": "245e7cf2cbac6fe74c42bbf932bd366fe8a47cba087be849ba845accfe9b84c4",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Po4QBwkd2hKK7yW6KER2O-77QlTr",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_-5.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        -5.0
+      ],
+      "sha256": "b0931f79b819a1d9ad71650893def008107205218f016806754f7812ace0a960",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "yCzpNPH8ShQqhkBqjvyfdjGQABks",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_0.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        0.0
+      ],
+      "sha256": "5eaae394a9f39629d30f51920c7d128317cd44cb1646d1e3ead24dc7fe7ca9c8",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "h6pgZDpqAbAVFUavdRt0tbPjHR2_",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_10.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        10.0
+      ],
+      "sha256": "42440b36c5383c31d0932f04540856fee695df91ce0ca42566720795637d1bd1",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "LnBA9_bBhMBumoPsEpHYlf4OvAl8",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_15.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        15.0
+      ],
+      "sha256": "6cd15915d5763c6644a11f0f6438bd6603a827ac3a2e09335a7f7b80f493f10b",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "VvhP4b2mIZRz1_dMeUm33qefsWJ0",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_20.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        20.0
+      ],
+      "sha256": "ba64fd8946a8dd8f41d5c0e5ec13cbec3af7656798c7d8c16c0b68aefb788304",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "WEOYnWjvP9SlDNU5CK65w7ilKsW_",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_25.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        25.0
+      ],
+      "sha256": "4a4e2fa18f5b908d24330cd3fa53ceadf41deb1a78d78cdd6f02c39a40bebbf4",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "SYG2P3-9nEtz-FS85G-m3R4bj4eN",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_30.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        30.0
+      ],
+      "sha256": "381757854a17b0c558207800bc4a212361a4c08a83207f7c712ee9bc1c80ccc1",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "pgyF_16_qjB20f1zuCgkCcjLJX6y",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_35.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        35.0
+      ],
+      "sha256": "371cd2a499d91609fa69302c9a96e5829a90dd1d9356e791e7a886c026d81e85",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "WavhmkHv_OxiG3XHc7tH37_XdXmp",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_40.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        40.0
+      ],
+      "sha256": "df7a8988641c70f7733bbfbaf49083ceccedabc8a06c53d483bc93ddbf7bdf5d",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "ZAxz3OqtC-z-iFs1hlUa3HYpmhqk",
+      "mainfile": "SmFeV_3378-NEEL_-5.0_5.0.archive.yaml",
+      "position_mm": [
+        -5.0,
+        5.0
+      ],
+      "sha256": "938b5df519b329d86a5de72c530aa41ad27b591b7b06064ec47d340749c111ac",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "u46y4wtI5V2sl-OCQYGeFBaS451J",
+      "mainfile": "SmFeV_3378-NEEL_0.0_-10.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        -10.0
+      ],
+      "sha256": "24a4920a7ee3347ae67777e9637c97bcbebeba98a48fb6ded862085148046710",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "4plbz5FhCBsMBbEyijEwsGb3eOWJ",
+      "mainfile": "SmFeV_3378-NEEL_0.0_-15.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        -15.0
+      ],
+      "sha256": "050152dffb0e8d36481957f721adea877385cca255fc1e6d6ee24217e84c60e0",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "gzUSlJ4wMMRTrnrDJrO6EhhZTqid",
+      "mainfile": "SmFeV_3378-NEEL_0.0_-20.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        -20.0
+      ],
+      "sha256": "30dd9c2ae44e21eac0fa7f6b030844d9fec6fd1a689964626f6fe595ca2cba78",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "ZVz8qwUcWa1NGcwnr7RhgxgbpAgZ",
+      "mainfile": "SmFeV_3378-NEEL_0.0_-25.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        -25.0
+      ],
+      "sha256": "cf52e6f3a0e5cafb2ef0aa75b412295d6b3238517d4d3c1c5599ace0d4e29a56",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "EFA4S0e9zHu2YryLjVBh9La1pPA6",
+      "mainfile": "SmFeV_3378-NEEL_0.0_-30.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        -30.0
+      ],
+      "sha256": "52f5d57339c7c1cd02a68fca0da67f2d67696878d25224abfb2a5ea76f5c4a75",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "s5xiLX3ct0pFOUFXRA7d7qNgcI-v",
+      "mainfile": "SmFeV_3378-NEEL_0.0_-35.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        -35.0
+      ],
+      "sha256": "fcb88b9a3165f716f273acafb2d8ae2212f8c999bbf18d25999a7d7a3c546c75",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "KaFCh1yWFH9XEs5RugGsCJtfxTdt",
+      "mainfile": "SmFeV_3378-NEEL_0.0_-40.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        -40.0
+      ],
+      "sha256": "77a461c15a8529e2f103f4ae0fbc27fbee238047760a90aca62acf94f39f9ede",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "uJR2idruBBVl18qKiIoWN1Y9k7eh",
+      "mainfile": "SmFeV_3378-NEEL_0.0_-5.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        -5.0
+      ],
+      "sha256": "728e08caa0e3d385254ec30fdd1a3e4c6b88b22e455663f4d2f8e07576b15128",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "aTykLsUh4nhsLqahGsuEYMIziuGs",
+      "mainfile": "SmFeV_3378-NEEL_0.0_0.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        0.0
+      ],
+      "sha256": "1fed305676474e0ba18f7161023a1c158e1c89ab39ce5f6abc2573d969f0505a",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "SRnPJ8YK9GTJBb2FEX0aBgec-zm0",
+      "mainfile": "SmFeV_3378-NEEL_0.0_10.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        10.0
+      ],
+      "sha256": "ba27dcbfea2722f8726d6548d31a01a68c5e80cc014f12f4fae3c215eb9cecd6",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "tQwalhdOh65McDMT_IdBGZD1Bfvx",
+      "mainfile": "SmFeV_3378-NEEL_0.0_15.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        15.0
+      ],
+      "sha256": "301b9a77ce157d3668eb73f1c88d66ca16a1e958f837e4591c13df998f0be549",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "P46ETW8zXEeMgGgz9oDBoI6cBBCR",
+      "mainfile": "SmFeV_3378-NEEL_0.0_20.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        20.0
+      ],
+      "sha256": "5e063aa10734bbd32e4d98a855cc330c9034760c9da2fdb92a35de335c78a921",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "oK_J4kk-wcOc5P8O7RTLJAnfnqHs",
+      "mainfile": "SmFeV_3378-NEEL_0.0_25.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        25.0
+      ],
+      "sha256": "ed492120486b1ab5a6e60ae0ce0cb319170dc00eede952c7f28aef9601aec9e9",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "uevquFSR32GRpMeAim2vQKu2pB68",
+      "mainfile": "SmFeV_3378-NEEL_0.0_30.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        30.0
+      ],
+      "sha256": "45293b670a71c1044f07f81ca74a57677b8194ffa18592c6a556e8d8fa5a61c5",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "A2i7UE0qcedpHikr8_v7I9swIMDS",
+      "mainfile": "SmFeV_3378-NEEL_0.0_35.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        35.0
+      ],
+      "sha256": "0aa9d13e54f6d9eabf54fe6dc1f3e6366578c2fb6fadf98cacaf259d545acf48",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "OH2ueKB_yxot7ZsBdXij3zqlTNb4",
+      "mainfile": "SmFeV_3378-NEEL_0.0_40.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        40.0
+      ],
+      "sha256": "b9e402c42e0c7f0e8495272d213beba49da0cb2bbdfb1d941e82dfa55c3517ed",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "sFWWsVyDr4xBWk5niUMUN6bY_lPR",
+      "mainfile": "SmFeV_3378-NEEL_0.0_5.0.archive.yaml",
+      "position_mm": [
+        0.0,
+        5.0
+      ],
+      "sha256": "94800413ae95341a673a64b28f38b6a60fef002ebeaaa3ee98f41bed154331c6",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Mw6JLesBJCccES_ZGq4qb15o_y-R",
+      "mainfile": "SmFeV_3378-NEEL_10.0_-10.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        -10.0
+      ],
+      "sha256": "8a50581c1b330d15c2ac1a0a2d80d44851ae224f7594f866c0283a4e095a8496",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "lCPYqBm0yRzlPmdHXr0_VNrn0Dts",
+      "mainfile": "SmFeV_3378-NEEL_10.0_-15.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        -15.0
+      ],
+      "sha256": "6f3f874e4ba976fc0b5f74535e4f54d0df4e4bdf878d61bb38b06e8756fa6df1",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "UVVe7nYjFU4HmFMAK4eJrkdThY-9",
+      "mainfile": "SmFeV_3378-NEEL_10.0_-20.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        -20.0
+      ],
+      "sha256": "64af180d6a293708ebc7764f534cb7572724e7c4f7f9590a8cebafe3083464f5",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "in-Hludgy___Z_nDycdiyKEbHGZa",
+      "mainfile": "SmFeV_3378-NEEL_10.0_-25.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        -25.0
+      ],
+      "sha256": "b68effe63d3322cd191e6317662fc052803c360b8b9245a8ddc669d0309aaea4",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "xojnjaQYpM7s-xUGKE96YZmNKXE_",
+      "mainfile": "SmFeV_3378-NEEL_10.0_-30.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        -30.0
+      ],
+      "sha256": "cd76bc5d7feb6291d097fb52e907aac0cd628b3d7015a0b0c4f78d5581930fc6",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "0scsBaRmp4Z_LM3vLc6fbA4myMP-",
+      "mainfile": "SmFeV_3378-NEEL_10.0_-35.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        -35.0
+      ],
+      "sha256": "b8f9fc0dd038905c6646d401a6a7d4eacc6ed40414365d321173e1a4a9adebe6",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "b9sxtWqWrJcDdmVv2vrcwDmWj3GB",
+      "mainfile": "SmFeV_3378-NEEL_10.0_-40.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        -40.0
+      ],
+      "sha256": "8ab09418ce00d6fe1fcf843eed3bed079accb07052f9de544b77483e1a00744c",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "F_sr3jjv-FoRMawPFuGddOtCwoj-",
+      "mainfile": "SmFeV_3378-NEEL_10.0_-5.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        -5.0
+      ],
+      "sha256": "5cd9dc54cf4edf89aed66190acae2821eb7004fa03728585595221ba86ebe624",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "CBZdEbIexmoIUsljt_iEml4pvNIN",
+      "mainfile": "SmFeV_3378-NEEL_10.0_0.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        0.0
+      ],
+      "sha256": "2db846101d7f7d985835f10e6be679031eba397b8b9849753abe3fecce4cd7a4",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "q9T35GzkDk6iCshnrB30YmJoDKXK",
+      "mainfile": "SmFeV_3378-NEEL_10.0_10.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        10.0
+      ],
+      "sha256": "6466220947efff8f720372279405da2ff2a4a4cb89646dc41d253795160167c3",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "VI32Nn9OgnggiALcMnKB7oYWInhy",
+      "mainfile": "SmFeV_3378-NEEL_10.0_15.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        15.0
+      ],
+      "sha256": "2ffa660ec63d45b0e16364346f5e0d72ae6a3e6afd9e8dc34daefb70c8f2fea4",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "bnJ2T3HCzR2DTAdYEokDPnbCP5aH",
+      "mainfile": "SmFeV_3378-NEEL_10.0_20.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        20.0
+      ],
+      "sha256": "f96be7efda7e425bd9b344d265305e10c764a3019892f5abdd29e7d23d46d433",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "OGuJFF2UA9lIlygN7mFaNfvFpMBO",
+      "mainfile": "SmFeV_3378-NEEL_10.0_25.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        25.0
+      ],
+      "sha256": "a89a3e8900061e587466df3df4a54f99d3505c3025f62b032bf5d8fdbe370a56",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "mrjbYGu6FfXvaipV__O2Ow4fCEDm",
+      "mainfile": "SmFeV_3378-NEEL_10.0_30.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        30.0
+      ],
+      "sha256": "c081cdda05ac71caad5de05369d13ff21166e8d109f54275178de1cd39d44041",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "zlze6baC69nWZvAvnigRSnWl4ON2",
+      "mainfile": "SmFeV_3378-NEEL_10.0_35.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        35.0
+      ],
+      "sha256": "025df47325ccc27b420a25a8ee4b3cf9dcc171486bc7e01f145cfc466e246aa2",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Ul2WAaFpwr6QgkAHj6Oc33p_wvzB",
+      "mainfile": "SmFeV_3378-NEEL_10.0_40.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        40.0
+      ],
+      "sha256": "db41ceb438a274126a166443e72a5d8dae242f9f94df374f2a30b338fb680d43",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Tq2NUa9OXbCl5qs7nVy0brBG7H83",
+      "mainfile": "SmFeV_3378-NEEL_10.0_5.0.archive.yaml",
+      "position_mm": [
+        10.0,
+        5.0
+      ],
+      "sha256": "2b2bd73a2d5a710c3a2daf9f37e37d2153aa0f33116fe7ca8392ef95fd2d8a9d",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "881xPSA-6lQPmIyn_HHGIY9m77l6",
+      "mainfile": "SmFeV_3378-NEEL_15.0_-10.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        -10.0
+      ],
+      "sha256": "f6d8cd061a45928ee048fc44520ea4bc98f8fc066776f409fdc9861bbcef9fc9",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "ULG98R7um0AoRRtxEMD3mbhkQ_Fm",
+      "mainfile": "SmFeV_3378-NEEL_15.0_-15.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        -15.0
+      ],
+      "sha256": "ba42754aa840629ee6d3aa930fa7c02526d076dc4b26d5209d9c51487cc6f723",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "yn19dIzOMBcJvaA2zFbZzscg7hSk",
+      "mainfile": "SmFeV_3378-NEEL_15.0_-20.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        -20.0
+      ],
+      "sha256": "5273a87dd79ea0ac001ebd7e2de03ebcdb71d97733526646143159c5737e0818",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "HXxOg-1NBZZ4do5QhaTL8qutd2Qr",
+      "mainfile": "SmFeV_3378-NEEL_15.0_-25.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        -25.0
+      ],
+      "sha256": "9d6525be6e099439ae43fd3ccd2aec98c06d0a0284ea17e864c8affd2d51cd18",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "5QfCArgVU3FEIkxES6v-1dh2PCCY",
+      "mainfile": "SmFeV_3378-NEEL_15.0_-30.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        -30.0
+      ],
+      "sha256": "988b971064e12fcbe0a1b9170d4fa6acf1bceae4b50bd0be6409091aac3636c8",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "3KQSnFtxLpTKeCnwAyZcugScLZp6",
+      "mainfile": "SmFeV_3378-NEEL_15.0_-35.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        -35.0
+      ],
+      "sha256": "26252dddf2304fcf134cf20befe7b9fe0266a0d06eb16bca372f6a7fcbcc0f1a",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "bipVjNfA6LeKmWX2W2l70uLTaqJD",
+      "mainfile": "SmFeV_3378-NEEL_15.0_-40.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        -40.0
+      ],
+      "sha256": "8f7598ce304d6ae5f8c88d833801c96cd14dbf9965f3b29d94e6d511a552173a",
+      "finite_coercivity": false,
+      "valid_composition": true,
+      "has_hdf5_modalities": false
+    },
+    {
+      "entry_id": "OPOzJbplpGiddziC2I3TsOxcy_YZ",
+      "mainfile": "SmFeV_3378-NEEL_15.0_-5.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        -5.0
+      ],
+      "sha256": "16d4c43e48a7af962f27828957e261d41ee58887f00e0b99e8ea5897fbba7cad",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "SR7q93n_t7p0-PSGiTxFtAKB5Bt2",
+      "mainfile": "SmFeV_3378-NEEL_15.0_0.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        0.0
+      ],
+      "sha256": "9b1eab41ea190fbe79b5839c6133901f19751a6c656e9fe9eb24aa441bab31b5",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "h-RPS4m4reQmeazattatBE9fWu2U",
+      "mainfile": "SmFeV_3378-NEEL_15.0_10.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        10.0
+      ],
+      "sha256": "0a7f43082fcb10d239546f79d57fdee659dfeee7f9b790da1a160165aa2e434c",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "03q1hrvYIcv2Xouf7guKYD3h6c5F",
+      "mainfile": "SmFeV_3378-NEEL_15.0_15.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        15.0
+      ],
+      "sha256": "ec0021f9d564664401bc4fe2e6e015b62eaae4c181530744a32a8fce2163a609",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "ukc_FY4A9SPdVVVCt28GyFTsh39A",
+      "mainfile": "SmFeV_3378-NEEL_15.0_20.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        20.0
+      ],
+      "sha256": "dda471411ae3ab922ced86747f2b19660fcb344da9a37b88ec27d47ab6f7d331",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "ZouqFo0iUwJlvPdR3ZBMSuNGdx50",
+      "mainfile": "SmFeV_3378-NEEL_15.0_25.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        25.0
+      ],
+      "sha256": "0c6ce19efdeeca27413d436630f5b0d7ef0cbd3df4d2dc6e130fc652bf4eee25",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "z1odBxjWVaP1ljlxOZAbhqnDaBmA",
+      "mainfile": "SmFeV_3378-NEEL_15.0_30.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        30.0
+      ],
+      "sha256": "c38cb28ba4d3ba1d6191357e9ef956aa6dbdf6aae37ef88fc5c060a762085ff1",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "mhuRC8j0RZhBy0SSf0FrD1j2rkiM",
+      "mainfile": "SmFeV_3378-NEEL_15.0_35.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        35.0
+      ],
+      "sha256": "eaff95a92364633ff4988c12b97deeea2418e719b036d231f7bf34bca6c22e39",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "b50Yfh8XNCi3PLa5eQ-p_a5mRKQD",
+      "mainfile": "SmFeV_3378-NEEL_15.0_40.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        40.0
+      ],
+      "sha256": "16fb34378cebde3e528d02865abdfa2e9d59d8e363760b3454f348386ee0274e",
+      "finite_coercivity": false,
+      "valid_composition": true,
+      "has_hdf5_modalities": false
+    },
+    {
+      "entry_id": "ydMhb1EKy8f2FWfHjXteg4S_iTjg",
+      "mainfile": "SmFeV_3378-NEEL_15.0_5.0.archive.yaml",
+      "position_mm": [
+        15.0,
+        5.0
+      ],
+      "sha256": "2f94fa10543398cc249f6088f5d654fd4a07a64edae636268a07aa07fc1d7600",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "goNcVBgDTHCk7Q-qk4qLbEV6qKFL",
+      "mainfile": "SmFeV_3378-NEEL_20.0_-10.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        -10.0
+      ],
+      "sha256": "bfe80bd1eaace0ffb148c6386219e501be97d638c994efb82ace2a0ea23012eb",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "cPqeUZTDrQDwz5Qhk9k1IE8nqZBX",
+      "mainfile": "SmFeV_3378-NEEL_20.0_-15.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        -15.0
+      ],
+      "sha256": "7dcfd88725f1c37ec97bfd816565a310eee03bb8e1f4466e50cc75318db304d7",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "YwbCSXMsZ5mQIkC-m2qDRfuDpp6b",
+      "mainfile": "SmFeV_3378-NEEL_20.0_-20.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        -20.0
+      ],
+      "sha256": "adf66b240446cad8851ec30f67fbff7c6f15e692c4dd7465bb3ed715d25d7882",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "3Uy5efWhx1SbpxmY44mIuz_0JYbT",
+      "mainfile": "SmFeV_3378-NEEL_20.0_-25.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        -25.0
+      ],
+      "sha256": "4602e2c9cea0e64aa17e36cac9a82a215923aa8adad030dca8eb1ef3251fbcef",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "YN8ZQvc975owhh4InMiVyyLDkeDE",
+      "mainfile": "SmFeV_3378-NEEL_20.0_-30.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        -30.0
+      ],
+      "sha256": "5bdc5ff2c7702df77fe27d7da8e0c3ecde8bfd039e4f473dd877edd5e35d8c8e",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "p9Pk3oZpjGiFiqhwoXPyVjJoVFdw",
+      "mainfile": "SmFeV_3378-NEEL_20.0_-35.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        -35.0
+      ],
+      "sha256": "968021b1613bab2bba23c600c8c1a71b0e25f4fd673095a9e20aa7f164b620d1",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "5wjZ7E_iF1DqZEyhAdb-GiuG74kz",
+      "mainfile": "SmFeV_3378-NEEL_20.0_-5.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        -5.0
+      ],
+      "sha256": "2922e879a5cdb4e899c20704955b99ec02412088b6ee3362a214f93a1df80672",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "39l8ODZRZAe_nokHEu0kUz-AXjSk",
+      "mainfile": "SmFeV_3378-NEEL_20.0_0.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        0.0
+      ],
+      "sha256": "40c49ca1a961d9e550a5b5172327c60184643903d90500f6eb2264b5c431b594",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "2GvcHiZdOtEuefaHCi9jZ6ihHcMd",
+      "mainfile": "SmFeV_3378-NEEL_20.0_10.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        10.0
+      ],
+      "sha256": "4871826a6c636bf6b9dbee64d46870b2377e199908d9ecee51eb643e199ea31e",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "0PHHD819oPOJMXzZH9vjZQ3TQO6C",
+      "mainfile": "SmFeV_3378-NEEL_20.0_15.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        15.0
+      ],
+      "sha256": "fc78ad028a7cca83a69caa93e704ce7a21d5485ca77c828ca5e26c9c076ce29c",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Zr-XlIu0RBqh-tIvdKRVqgtEiJlG",
+      "mainfile": "SmFeV_3378-NEEL_20.0_20.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        20.0
+      ],
+      "sha256": "1bfa37c07ab25bb5f9f9c0177090fc8eac67f10e35ad9af8050954e1c038785f",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "fPCcs-OHJfFP0MbvWpQIVSPs24e2",
+      "mainfile": "SmFeV_3378-NEEL_20.0_25.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        25.0
+      ],
+      "sha256": "cfa42ecfcab45d31e30a1bf20f1fb966d3d4f660b00309566b7d5ec8fbb19832",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "30H8WtV0-xEtWMB3rnMy_J3fPGMB",
+      "mainfile": "SmFeV_3378-NEEL_20.0_30.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        30.0
+      ],
+      "sha256": "c644b2e3001ab12831ca718b181d44100ee8ddcaa272cad16b378e1857049c7d",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "VC6WVxdJraB7X4zCJm8ZEbcQqM4g",
+      "mainfile": "SmFeV_3378-NEEL_20.0_35.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        35.0
+      ],
+      "sha256": "53a2cec6ebb069a60c1721646ecbfa95a8c6406eb1e4c741a550afe65c020b33",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "qzSyi-Q8yffm_gamouALMjh13K5L",
+      "mainfile": "SmFeV_3378-NEEL_20.0_5.0.archive.yaml",
+      "position_mm": [
+        20.0,
+        5.0
+      ],
+      "sha256": "3aa4cc8c1d717fbd0b38b2377e0b8672da4ca2087d653b07920b6ef7a3d31843",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "3HyIH6aMwEQ6Maq56kB1gxHUdRST",
+      "mainfile": "SmFeV_3378-NEEL_25.0_-10.0.archive.yaml",
+      "position_mm": [
+        25.0,
+        -10.0
+      ],
+      "sha256": "8ae902702301e4684742159224188b05f8991ffa163c788e5a85755435b04dba",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "l66xZ3jF4Ugo34nNxem8TFD3dmx0",
+      "mainfile": "SmFeV_3378-NEEL_25.0_-15.0.archive.yaml",
+      "position_mm": [
+        25.0,
+        -15.0
+      ],
+      "sha256": "e3af095e8c2b89a3c38ca5c9e3cde79e6759b1dd1ee4d3ed055bcad33088e539",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "wbBjLvd6_sWSRfJ0MuTgI6PLpJqe",
+      "mainfile": "SmFeV_3378-NEEL_25.0_-20.0.archive.yaml",
+      "position_mm": [
+        25.0,
+        -20.0
+      ],
+      "sha256": "18f6ffa2152050528cd4c6867fbd9e1d30660cb5211b03bab4e5d485f12b8219",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "C_dXIAH-Cyw_OSYRCrMZw9emdDG4",
+      "mainfile": "SmFeV_3378-NEEL_25.0_-25.0.archive.yaml",
+      "position_mm": [
+        25.0,
+        -25.0
+      ],
+      "sha256": "acc12d28a82ba1797a4d9b4b9b7fd27c6d62fd2cfc5ad5d4d8435a79e59e9b04",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "lywfREAFAIKm12DZlypmD7M-NyjA",
+      "mainfile": "SmFeV_3378-NEEL_25.0_-30.0.archive.yaml",
+      "position_mm": [
+        25.0,
+        -30.0
+      ],
+      "sha256": "df9aec8c2fc0b43ced0d40f1e901254503449095f78b3e9c508c042e49c38e1f",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "kB9woUEUKxAZNMsZ-q-NWURaVPex",
+      "mainfile": "SmFeV_3378-NEEL_25.0_-5.0.archive.yaml",
+      "position_mm": [
+        25.0,
+        -5.0
+      ],
+      "sha256": "fcb32178f7af6aa8e6716b014748a947af88462d08bce5ceaf6c072ced5fe5d0",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "3-y9K-7QYg24Q-tARC4S5h_k7sui",
+      "mainfile": "SmFeV_3378-NEEL_25.0_0.0.archive.yaml",
+      "position_mm": [
+        25.0,
+        0.0
+      ],
+      "sha256": "a5095bb2243507e50293eb4801331c33f9d9b688dd51641492fc88d48effbd13",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "c8vYgtY9lg_KGY-E8_-HBNQosSdN",
+      "mainfile": "SmFeV_3378-NEEL_25.0_10.0.archive.yaml",
+      "position_mm": [
+        25.0,
+        10.0
+      ],
+      "sha256": "43eadfb543806d50a13e2b90fd93d64e8f5f2421a17df5b87e3dfa8df08b4143",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "9qWXcHlfcxubO1YRa-O6NvhDbLBm",
+      "mainfile": "SmFeV_3378-NEEL_25.0_15.0.archive.yaml",
+      "position_mm": [
+        25.0,
+        15.0
+      ],
+      "sha256": "2321dedc005457b35e726c171d28605e0797bbff6936877bd36099a2c0cd2b52",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "1oXIYt19U-Zoi2vNM1iXpKcSwKi7",
+      "mainfile": "SmFeV_3378-NEEL_25.0_20.0.archive.yaml",
+      "position_mm": [
+        25.0,
+        20.0
+      ],
+      "sha256": "1c41ab9ce92e77642c46a55faabee56f9882552901634e178db8cb456b0c6a52",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "CSLpLw3yeQQRpjv6isqSvEWtmPvs",
+      "mainfile": "SmFeV_3378-NEEL_25.0_25.0.archive.yaml",
+      "position_mm": [
+        25.0,
+        25.0
+      ],
+      "sha256": "7c654bd3b60e2ef2a31a7b5268c427dc3bdff4c26d327f6b04b6ba6d538e0e6d",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "6Hxwl4DiaC8yB_3ie1zaZxHmowtD",
+      "mainfile": "SmFeV_3378-NEEL_25.0_30.0.archive.yaml",
+      "position_mm": [
+        25.0,
+        30.0
+      ],
+      "sha256": "1d9d7053fa0085564b8d7e97d3ee3f3197e2847be8b4d802c473e02557e770a5",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "DdMAEEt1NsMF6qTVAGt0sPm0z0CP",
+      "mainfile": "SmFeV_3378-NEEL_25.0_5.0.archive.yaml",
+      "position_mm": [
+        25.0,
+        5.0
+      ],
+      "sha256": "ef185e4cb4fa1f9517b58d3ec3d9da76ad67a1f61458ada58a3cdcc52df9572e",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "c1MIcUpHuLS9xBOEQjvi706TFiDe",
+      "mainfile": "SmFeV_3378-NEEL_30.0_-10.0.archive.yaml",
+      "position_mm": [
+        30.0,
+        -10.0
+      ],
+      "sha256": "c15565030b71625c4d06d7dc383b4922d10173b19ba82595e2239bdb8cff71c5",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "xg6vNBvfqyGX_Ru2ZlovISKP1kXB",
+      "mainfile": "SmFeV_3378-NEEL_30.0_-15.0.archive.yaml",
+      "position_mm": [
+        30.0,
+        -15.0
+      ],
+      "sha256": "51a3337cbf5f353d1afc45438b5ee1208ae2c2d37d9e2a105af5672f6562c33c",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Pmm7aBggvtesyrU_qPa49DpHWZFu",
+      "mainfile": "SmFeV_3378-NEEL_30.0_-20.0.archive.yaml",
+      "position_mm": [
+        30.0,
+        -20.0
+      ],
+      "sha256": "b227a72be0b5b0aca804921628e5abc47f17013208d26255cd825c35a4661380",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "4iVRMUjjjA9_zhJ4bmVxEaA1yVWa",
+      "mainfile": "SmFeV_3378-NEEL_30.0_-25.0.archive.yaml",
+      "position_mm": [
+        30.0,
+        -25.0
+      ],
+      "sha256": "f384bac01ed9954615cef052468bc127cc12daf157e81fb9a5f471714b7d1f57",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Z4zTwkmEe5BU3n-g0foigPnYOPJk",
+      "mainfile": "SmFeV_3378-NEEL_30.0_-5.0.archive.yaml",
+      "position_mm": [
+        30.0,
+        -5.0
+      ],
+      "sha256": "769423c5f7ac2f6800c93d214593fbf97ee21d9c10bad0b41c41f343ef8e97b7",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "NJTIX7nYM2Vj4SxCnQ54tUixdQlQ",
+      "mainfile": "SmFeV_3378-NEEL_30.0_0.0.archive.yaml",
+      "position_mm": [
+        30.0,
+        0.0
+      ],
+      "sha256": "a411e3732f226254959260f3d07b15d36ccf2c9c5588e9932601810e9bd8e4b2",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "z690LiJdTK8rlYeJurkcwfTY5e7J",
+      "mainfile": "SmFeV_3378-NEEL_30.0_10.0.archive.yaml",
+      "position_mm": [
+        30.0,
+        10.0
+      ],
+      "sha256": "b309394783a3bf527bbc6d64b529c4f85582735036877054b3da37eac1a63ece",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Ee4igGnG9ZX7aoxVEGxrqr6VTKxg",
+      "mainfile": "SmFeV_3378-NEEL_30.0_15.0.archive.yaml",
+      "position_mm": [
+        30.0,
+        15.0
+      ],
+      "sha256": "a06bd17846bd41e63ca67af73a788f0b7c9ab8b5dcec8f90bbe43c4951656ca6",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "jDWFhBVVOLjWVFV0_qX4GmKqQCRP",
+      "mainfile": "SmFeV_3378-NEEL_30.0_20.0.archive.yaml",
+      "position_mm": [
+        30.0,
+        20.0
+      ],
+      "sha256": "c9c919c1ead8e3e1cf557f40b9338e7f37843d5f51df2649eea565fabffc7e72",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "YT1hf4hduwFZ4COpIaFLNin7kdn7",
+      "mainfile": "SmFeV_3378-NEEL_30.0_25.0.archive.yaml",
+      "position_mm": [
+        30.0,
+        25.0
+      ],
+      "sha256": "c17c183669136bf00692437a03d5545c8971c7266292613cae7532e5ff0c7e59",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "1s-gMH3gYPcMh_Yd6pPedEeJI_XW",
+      "mainfile": "SmFeV_3378-NEEL_30.0_5.0.archive.yaml",
+      "position_mm": [
+        30.0,
+        5.0
+      ],
+      "sha256": "b61ef7bf99f358438f8f8837c0a8d0bf2de69bc177e2393d9bef7676f69513ff",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "ooP6AlVSzQ1pXK_ni0QtTY0c3_Nj",
+      "mainfile": "SmFeV_3378-NEEL_35.0_-10.0.archive.yaml",
+      "position_mm": [
+        35.0,
+        -10.0
+      ],
+      "sha256": "97f5552c1f315bce016744cc26a8f671fca7f7b6c40f586445fbf0581f77d7d9",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "4JlZ2nsje8GqeeiOnf8qDCXvhC4J",
+      "mainfile": "SmFeV_3378-NEEL_35.0_-15.0.archive.yaml",
+      "position_mm": [
+        35.0,
+        -15.0
+      ],
+      "sha256": "35a0ac1b40776cf0e0ffe786986a65c97abe92189b44bbed95fa31173253c6f5",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "8eCiMQm7FDmdaW8OtilPH8-0IvTY",
+      "mainfile": "SmFeV_3378-NEEL_35.0_-20.0.archive.yaml",
+      "position_mm": [
+        35.0,
+        -20.0
+      ],
+      "sha256": "5304a77a1dd9cd1b2d3596b4683b08ebf7221d6b6fdf7f2320c08fa5b6de2dd4",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "pP9zQkoLCdjcSEPV2Ut0ZlmR0LH2",
+      "mainfile": "SmFeV_3378-NEEL_35.0_-5.0.archive.yaml",
+      "position_mm": [
+        35.0,
+        -5.0
+      ],
+      "sha256": "b5d3ae0b60b3604ffefcf3dcdcb8f8375e1ec935c89f99c3ad838452d1e34a08",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "VqxnpYN8xkJqHFKkYsL9X0ZeEq_7",
+      "mainfile": "SmFeV_3378-NEEL_35.0_0.0.archive.yaml",
+      "position_mm": [
+        35.0,
+        0.0
+      ],
+      "sha256": "c189cf87674904a0fd34f6cc772312346d84526df2a59ac8d7f27f42207cf11b",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "x2fwmQgflPFlxtp4fcToTeXC_waw",
+      "mainfile": "SmFeV_3378-NEEL_35.0_10.0.archive.yaml",
+      "position_mm": [
+        35.0,
+        10.0
+      ],
+      "sha256": "07128bc06da4eefcfa4407f111f056237e164444c6ffb537a1a9e504ce1a0e4b",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "NIYp0aSOEeo63t6iF6L6r-VZESmf",
+      "mainfile": "SmFeV_3378-NEEL_35.0_15.0.archive.yaml",
+      "position_mm": [
+        35.0,
+        15.0
+      ],
+      "sha256": "55e1fb9e402109875d53200685edc6fa3063c4291a6015a5e909b7ac9e1523d2",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "wKqnzXTzPPQqr44iZKSF2fCycki_",
+      "mainfile": "SmFeV_3378-NEEL_35.0_20.0.archive.yaml",
+      "position_mm": [
+        35.0,
+        20.0
+      ],
+      "sha256": "e28664a2145369f1924a43d3cee394aa6474ef977d0aeddf8f1672f31a05e006",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "jgZelssUoMmA9IOiQU6fZVdZULoE",
+      "mainfile": "SmFeV_3378-NEEL_35.0_5.0.archive.yaml",
+      "position_mm": [
+        35.0,
+        5.0
+      ],
+      "sha256": "e1142c7dfe946fc6c7781d5fb9f21895157a2b20d104950dc60c4ae7be0b8085",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "AaP0mATAqVOZZQxaRqkt6NltH4hf",
+      "mainfile": "SmFeV_3378-NEEL_40.0_-10.0.archive.yaml",
+      "position_mm": [
+        40.0,
+        -10.0
+      ],
+      "sha256": "51ba25567a7068d006aac236e4d764195ab795733a6d05c7271811e305509265",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "yv-EcMtOIzjpePl-ucfkLFHpZnwW",
+      "mainfile": "SmFeV_3378-NEEL_40.0_-15.0.archive.yaml",
+      "position_mm": [
+        40.0,
+        -15.0
+      ],
+      "sha256": "6cd896526197fa696000b3e0fe69071a326b93a7274a65f967b122b280bcb21a",
+      "finite_coercivity": false,
+      "valid_composition": true,
+      "has_hdf5_modalities": false
+    },
+    {
+      "entry_id": "L5TrIdUicMmPwAaRSa40ZYJjKVPS",
+      "mainfile": "SmFeV_3378-NEEL_40.0_-5.0.archive.yaml",
+      "position_mm": [
+        40.0,
+        -5.0
+      ],
+      "sha256": "48923cac0229cafe7fe8ce691c7a800a5adbda2ce212612436578dd814818073",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Nl0tMIjiGkwBAX3wnTV4BCGAmkaD",
+      "mainfile": "SmFeV_3378-NEEL_40.0_0.0.archive.yaml",
+      "position_mm": [
+        40.0,
+        0.0
+      ],
+      "sha256": "ea5f822b0202f766a2f0e0509ec4b97f11499d01fa4e0dcb525e49944e32b424",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "3xgV6Qc5ZfW9gkelfY2ZYU8Mc9Qg",
+      "mainfile": "SmFeV_3378-NEEL_40.0_10.0.archive.yaml",
+      "position_mm": [
+        40.0,
+        10.0
+      ],
+      "sha256": "8a839678206ea5416420203ae60569a75eae8990daeef3bb0283498eaf3101f4",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "_nKHkVbCZxGoq_jU_piiVMhEJx2n",
+      "mainfile": "SmFeV_3378-NEEL_40.0_15.0.archive.yaml",
+      "position_mm": [
+        40.0,
+        15.0
+      ],
+      "sha256": "d69999f60c210fdd5c95a8c0cf9c66ce52b5502ed4cc70ccce7a2d64e48b239d",
+      "finite_coercivity": false,
+      "valid_composition": true,
+      "has_hdf5_modalities": false
+    },
+    {
+      "entry_id": "UcyOWRbV9oh9CQejVeABrvMCSuUO",
+      "mainfile": "SmFeV_3378-NEEL_40.0_5.0.archive.yaml",
+      "position_mm": [
+        40.0,
+        5.0
+      ],
+      "sha256": "eb4071b3b242e8fc94dd7e864d650ad1856cedef0e635c216f379c2fb2b1324c",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "jVxyyKzAjfka_9cNWBrKjTFbQvh_",
+      "mainfile": "SmFeV_3378-NEEL_5.0_-10.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        -10.0
+      ],
+      "sha256": "186c91b1119ef7777afd2303709cc28c71fa7cc866c8c8ca0d992dbf284b52bf",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "nzLlu0BisGb7GGkOnOyM83tIK32t",
+      "mainfile": "SmFeV_3378-NEEL_5.0_-15.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        -15.0
+      ],
+      "sha256": "9ba7bbdad72d594ab6db5e22bc5d0d7780459eda2648322a97fcb327c33d6228",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "9ukOWNg2DoJI4g_JB4IKpwJ2MBEF",
+      "mainfile": "SmFeV_3378-NEEL_5.0_-20.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        -20.0
+      ],
+      "sha256": "560e4296c52e7b4de047a7ab9072ba23bf764534d7a221595dc7d42be241aa95",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "P7A7sXT8bMCJrtjHZGWbgh3r5EfA",
+      "mainfile": "SmFeV_3378-NEEL_5.0_-25.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        -25.0
+      ],
+      "sha256": "d72ca2710d8921ed8604436ee8a173416f570cf428a654dc48ab815154f9b52c",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "_GgKlechYdCQp_Bu-oX00fmTS8_I",
+      "mainfile": "SmFeV_3378-NEEL_5.0_-30.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        -30.0
+      ],
+      "sha256": "c0805d107e2af6101c720492a2c8b3674d3d0aaa0d4708d8252adcceba4fa19d",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "C1f5W3JVVhWTTtVllEiDX4r-Wjrt",
+      "mainfile": "SmFeV_3378-NEEL_5.0_-35.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        -35.0
+      ],
+      "sha256": "7a68eca76860b03c40a2bd802163e90f56af489f21f90bf3722dca5271546c31",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "b1aRibv-0RM1w3G-7Qp0_ljghgFP",
+      "mainfile": "SmFeV_3378-NEEL_5.0_-40.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        -40.0
+      ],
+      "sha256": "0ec070058f02d18d633670e7815b72f15b205b9b8e375f25724dd0bc324aa97d",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "b2AVq1R28OVN4HLIlju2vv29Ye38",
+      "mainfile": "SmFeV_3378-NEEL_5.0_-5.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        -5.0
+      ],
+      "sha256": "490db3280041f4e3023e7379589fe597f730818133b7e129181d9de3c682f412",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "GDkcmeVzNYZjpVq3UB59zVNN4v5D",
+      "mainfile": "SmFeV_3378-NEEL_5.0_0.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        0.0
+      ],
+      "sha256": "6b42f186fc8a58543efb330b9eee13f9e13e2828f3e378b5c4fe6d3ae4556ca5",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "y50fDoL_L9NmFerSonK4YvoJDplI",
+      "mainfile": "SmFeV_3378-NEEL_5.0_10.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        10.0
+      ],
+      "sha256": "a80e0fa3a95d940075008bf83020c9bf2a91f01788a8890cb24c23c064c3af60",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "VS6x94op-1J_Bv1KqJHAzE-fjL9L",
+      "mainfile": "SmFeV_3378-NEEL_5.0_15.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        15.0
+      ],
+      "sha256": "76e0ac8b49c52d929712bf2bac8d3e780d80bf668f4ef2055ce804b13bb8add9",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "crs2CZYp1lLsc4RZbJHUCzJiJWhg",
+      "mainfile": "SmFeV_3378-NEEL_5.0_20.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        20.0
+      ],
+      "sha256": "119786c169f6f8762adb9ae17270d13b258e53bf706d74bdd231b01e00c3e6e9",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "aIt9hJqiy47mbOYhwpQAQBTqSxb_",
+      "mainfile": "SmFeV_3378-NEEL_5.0_25.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        25.0
+      ],
+      "sha256": "789d267775233fcf1a0df882b433603d044029f2256de1ff4f905f2fdb60d356",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "yDrvYgZdTAkU3InwvVtjyP_D4T6Z",
+      "mainfile": "SmFeV_3378-NEEL_5.0_30.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        30.0
+      ],
+      "sha256": "d0c1cb26fdbc79210b03ebff43e6aa1ba9502cec767948cd165096027b20e26a",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "LDkgdg_rRx9hMgn4BiygwT14P--4",
+      "mainfile": "SmFeV_3378-NEEL_5.0_35.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        35.0
+      ],
+      "sha256": "71b53bec6e7f1d276115bcaeb563d95b02220b5410608f50cce2cf28052635c1",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "Ck2dOg27sTNI_FkR5ZPON7pvN3S0",
+      "mainfile": "SmFeV_3378-NEEL_5.0_40.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        40.0
+      ],
+      "sha256": "fb0a797054d98878c5f6bc86d4c340991b2e63a08c00128f8895031459c45885",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    },
+    {
+      "entry_id": "aC8q_8yk66dpNtSW8O8qZGESzY-3",
+      "mainfile": "SmFeV_3378-NEEL_5.0_5.0.archive.yaml",
+      "position_mm": [
+        5.0,
+        5.0
+      ],
+      "sha256": "4cc635a44cca1d9ebb75c85014f58873a2129ce9a1e0afd6e3a2a264006a26e1",
+      "finite_coercivity": true,
+      "valid_composition": true,
+      "has_hdf5_modalities": true
+    }
+  ]
+}

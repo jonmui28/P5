@@ -1,0 +1,47 @@
+{
+  "schema_version": "p5_fresh_measured_source_search_v1",
+  "date": "2026-12-11",
+  "target_magnitudes_inspected_or_ranked": false,
+  "optimization_or_model_fits": false,
+  "sources": [
+    {
+      "name": "SmFeV_3378",
+      "doi": "10.17172/nomad.8wfe-0shj",
+      "status": "promising_partial_metadata_coverage_raw_XRD_join_pending",
+      "independent_depositions": 1,
+      "indexed_site_records": 229,
+      "verified_numeric_site_records": 34,
+      "rate_limited_unverified": 195,
+      "coverage_receipt": "NOMAD_SMFEV_SITE_COVERAGE.json"
+    },
+    {
+      "name": "NIST CAMEO public demonstration",
+      "url": "https://catalog.data.gov/dataset/closed-loop-autonomous-materials-exploration-and-optimization-1-0-f03a3",
+      "status": "excluded_as_fresh_prior_P4_FeGaPd_reuse",
+      "commit": "f4f1ef44a4f9dcb8fd8adba2edbcd91fd10feab3",
+      "GST177_archive_qualified": false
+    },
+    {
+      "name": "Sun_Hartono_perovskite_AUTOXRD",
+      "url": "https://github.com/PV-Lab/autoXRD",
+      "status": "experimental_patterns_available_gap_specimen_join_pending",
+      "commit": "2fc398059ff16a5cab67b0afcbc69f68748586b8",
+      "experimental_files": 88,
+      "experimental_file_bytes": 2750996,
+      "files_not_equal_independent_specimens": true
+    }
+  ],
+  "private_source_response_hashes": {
+    "nomad_dataset.json": "2c10f5574aeb591c99a2cce40064f46e265bf86a1dffc720bcd255732dec64be",
+    "nomad_entry_index.json": "c2015c0a2adadc9130779a413baa81cadf989f21f9bc56c6b91e0389983a8c20",
+    "nomad_example_archive.json": "e396cb2f6e9159c16b683311f02c16197ba149bbe029741f6de081d1dc868438",
+    "hartono_autoxrd_tree.json": "e4a1114d310a609de358c35cfd2d230962b712a81ac5c6a1ed921d40d2e1deab",
+    "cameo_tree.json": "34c8ee6ad89bd2d93d0a92fd24f81a7d4d56818a2a7ea0e51bd7e7e3ebce58dc",
+    "cameo_zenodo.json": "0e15951563cb16f6979fb6d7204d829ae9b67c4bee4363979a4a39262e6b4ec6"
+  },
+  "public_receipt_hashes": {
+    "NOMAD_SMFEV_SITE_COVERAGE.json": "c79f99a27dc541fa06c010507a63066913c24b2990eb0c9a2065b110492ff12c",
+    "check_nomad_site_coverage.py": "f0c22920227e144c4cfb791c095e952c24aedf573a68e8bdf7985d418c6b3a88",
+    "FRESH_MEASURED_SOURCE_QUALIFICATION.md": "ccce594c2ae9f8e6f52f9766f11e8289a993510c98159ee733ac3c72b3c03013"
+  }
+}

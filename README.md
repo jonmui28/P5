@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 74 tested two early XRD diagnostics on archived results from 31 HTEM wafers. Training on 18 wafers from 2010 and evaluating on 13 from 2012, adding the XRD information score lowered mean absolute error versus headroom alone for 0 of the two terminal comparisons and versus the training mean for 0 of two. Composition-only EI had zero terminal regret on 14 of the 31 designated starts.
+Experiment 75 completed 3,072 synthetic optimization episodes across 512 paired libraries. At twenty measurements, the informative source changed mean regret by -0.0498 with a flat public mean and +0.0006 with a concentrated public mean. The difference between effects was -0.0504 in synthetic property units. The registered joint claim was not established.
 
+- [Experiment 75 report and figure](experiments/0075-p5-structure-opportunity.md)
+- [Current conclusions and scope](reports/current-state-2026-12-11-e75.md)
 - [Experiment 74 report and figure](experiments/0074-p5-xrd-dataset-conditions.md)
-- [Current conclusions and scope](reports/current-state-2026-12-11-e74.md)
 - [Experiment 73 report and figure](experiments/0073-p5-kit-xrd-representation.md)
 - [Experiment 72 report and figure](experiments/0072-p5-fresh-wafer.md)
 - [Experiment 71: Acquired XRD on two HTEM wafers](experiments/0071-p5-htem-xrd-bridge.md)
@@ -21,7 +22,7 @@ Experiment 74 tested two early XRD diagnostics on archived results from 31 HTEM 
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–74](experiments/INDEX.md)
+- [Numbered experiment reports 1–75](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

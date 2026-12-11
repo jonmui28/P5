@@ -1,0 +1,238 @@
+{
+  "experiment_number": 75,
+  "status": "science_complete",
+  "reviewed_overview": "Experiment 75 completed 3,072 synthetic optimization episodes across 512 paired libraries. At twenty measurements, the informative source changed mean regret by -0.0498 with a flat public mean and +0.0006 with a concentrated public mean. The difference between effects was -0.0504 in synthetic property units. The registered joint claim was not established.",
+  "figure_file": "e75_results.png",
+  "library_count": 512,
+  "episodes": 3072,
+  "primary": {
+    "bootstrap_unit": "512 independent paired libraries; both meanlevels/arms retained together",
+    "contrasts": {
+      "A_flat_informative_minus_composition": {
+        "approximate_simultaneous_interval": [
+          -0.08637448455125872,
+          -0.013359680617476749
+        ],
+        "excluded": false,
+        "mean": -0.04982107077276967,
+        "registered_threshold": -0.05,
+        "supported": false
+      },
+      "J_flat_minus_concentrated_effect": {
+        "approximate_simultaneous_interval": [
+          -0.08773670210463014,
+          -0.01386984504070044
+        ],
+        "excluded": false,
+        "mean": -0.05041347080462274,
+        "registered_threshold": 0.0,
+        "supported": true
+      }
+    },
+    "joint_claim": false,
+    "known_mean_intervention": "public objective concentration, not uniquely hidden-parameter statistical catch-up"
+  },
+  "conditions": {
+    "concentrated": {
+      "arm_mean_terminal_regret": {
+        "composition_ei": 0.010774494365115978,
+        "independent_source_ei": 0.010774494365115978,
+        "informative_ei": 0.011366894396969052
+      },
+      "changed_ordered_paths": 503,
+      "evaluator_baseline_ceiling": {
+        "mean_regret": 0.010774494365115978,
+        "regret_greater_than_005_count": 25,
+        "zero_regret_count": 480
+      },
+      "evaluator_optimum_in_cap_count": 511,
+      "informative_minus_composition_mean": 0.0005924000318530739,
+      "initial_optimum_count": 0,
+      "mean_regret_curves": {
+        "composition_ei": [
+          5.0897483064178575,
+          4.516971286244245,
+          4.248487675530845,
+          4.060527800322474,
+          3.923321322621254,
+          3.857881491067841,
+          0.9547874674808873,
+          0.5774485816438453,
+          0.3890905942433901,
+          0.28011235610407853,
+          0.19897391995927635,
+          0.1452144053200475,
+          0.10650530831379953,
+          0.08147368984933273,
+          0.058675684509485244,
+          0.04619525861423452,
+          0.03627780105089544,
+          0.023073277176309307,
+          0.015421354417184204,
+          0.010774494365115978
+        ],
+        "independent_source_ei": [
+          5.0897483064178575,
+          4.516971286244245,
+          4.248487675530845,
+          4.060527800322474,
+          3.923321322621254,
+          3.857881491067841,
+          0.9547874674808873,
+          0.5774485816438453,
+          0.3890905942433901,
+          0.28011235610407853,
+          0.19897391995927635,
+          0.1452144053200475,
+          0.10650530831379953,
+          0.08147368984933273,
+          0.058675684509485244,
+          0.04619525861423452,
+          0.03627780105089544,
+          0.023073277176309307,
+          0.015421354417184204,
+          0.010774494365115978
+        ],
+        "informative_ei": [
+          5.0897483064178575,
+          4.516971286244245,
+          4.248487675530845,
+          4.060527800322474,
+          3.923321322621254,
+          3.857881491067841,
+          0.8930434294247157,
+          0.5536680461753678,
+          0.37893705178267467,
+          0.2868702631067577,
+          0.2019965518704036,
+          0.1371389769271985,
+          0.10379981269043506,
+          0.0747646454194056,
+          0.058563688108527426,
+          0.046964176500506286,
+          0.037722438909756684,
+          0.026066717002067665,
+          0.015355601190671368,
+          0.01136689439696905
+        ]
+      },
+      "paired_better_tied_worse": {
+        "better": 12,
+        "tied": 485,
+        "worse": 15
+      },
+      "terminal_optimum_counts": {
+        "composition_ei": 480,
+        "independent_source_ei": 480,
+        "informative_ei": 478
+      }
+    },
+    "flat": {
+      "arm_mean_terminal_regret": {
+        "composition_ei": 0.2675703432373612,
+        "independent_source_ei": 0.2675703432373612,
+        "informative_ei": 0.21774927246459147
+      },
+      "changed_ordered_paths": 512,
+      "evaluator_baseline_ceiling": {
+        "mean_regret": 0.2675703432373612,
+        "regret_greater_than_005_count": 270,
+        "zero_regret_count": 222
+      },
+      "evaluator_optimum_in_cap_count": 24,
+      "informative_minus_composition_mean": -0.04982107077276967,
+      "initial_optimum_count": 22,
+      "mean_regret_curves": {
+        "composition_ei": [
+          2.3793100752478464,
+          1.8065330550742316,
+          1.5380494443608401,
+          1.3500895691524646,
+          1.2128830914512432,
+          1.1474432598978281,
+          0.973234031874283,
+          0.8716052208166022,
+          0.7734224030638444,
+          0.6776946105816772,
+          0.6006041292449986,
+          0.5392050493400196,
+          0.48679721444793983,
+          0.45080842337433225,
+          0.41632690560179164,
+          0.37719682695462015,
+          0.34356729555710336,
+          0.31490907245230815,
+          0.2883837043740153,
+          0.26757034323736106
+        ],
+        "independent_source_ei": [
+          2.3793100752478464,
+          1.8065330550742316,
+          1.5380494443608401,
+          1.3500895691524646,
+          1.2128830914512432,
+          1.1474432598978281,
+          0.973234031874283,
+          0.8716052208166022,
+          0.7734224030638444,
+          0.6776946105816772,
+          0.6006041292449986,
+          0.5392050493400196,
+          0.48679721444793983,
+          0.45080842337433225,
+          0.41632690560179164,
+          0.37719682695462015,
+          0.34356729555710336,
+          0.31490907245230815,
+          0.2883837043740153,
+          0.26757034323736106
+        ],
+        "informative_ei": [
+          2.3793100752478464,
+          1.8065330550742316,
+          1.5380494443608401,
+          1.3500895691524646,
+          1.2128830914512432,
+          1.1474432598978281,
+          0.9724021012453524,
+          0.8415256864483431,
+          0.7182330500504246,
+          0.6127425205024594,
+          0.5266494016853489,
+          0.47086451934871815,
+          0.4099401376054375,
+          0.36601442092704956,
+          0.3314509078021081,
+          0.29884706404262495,
+          0.2767627252707445,
+          0.25579605927389715,
+          0.23310146613392058,
+          0.2177492724645915
+        ]
+      },
+      "paired_better_tied_worse": {
+        "better": 129,
+        "tied": 288,
+        "worse": 95
+      },
+      "terminal_optimum_counts": {
+        "composition_ei": 222,
+        "independent_source_ei": 222,
+        "informative_ei": 244
+      }
+    }
+  },
+  "mean_cap_measurements": {
+    "flat": {
+      "composition_ei": 0.29296875,
+      "informative_ei": 0.375,
+      "independent_source_ei": 0.29296875
+    },
+    "concentrated": {
+      "composition_ei": 13.97265625,
+      "informative_ei": 13.982421875,
+      "independent_source_ei": 13.97265625
+    }
+  },
+  "independent_audit_sha256": "2372c6260fdd3c1ebbc3d5b208778b4b175d59e829d46516a164006ca400aadb"
+}

@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 74: Can six initial measurements predict when acquired XRD helps?](0074-p5-xrd-dataset-conditions.md)
+[Experiment 75: When does acquired structural information help at a fixed measurement budget?](0075-p5-structure-opportunity.md)
 
 Recorded status: `science_complete`.
 

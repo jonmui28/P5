@@ -1,0 +1,71 @@
+{
+  "purpose": "Aggregate data readiness checks only. No target transformation selected and no policy fit.",
+  "10669": {
+    "integrated_xrd": {
+      "total_curves": 342,
+      "distinct_angle_grids": 1,
+      "bins_per_curve": {
+        "6953": 342
+      },
+      "bad_curve_count": 0,
+      "angle_windows_degrees": [
+        {
+          "start": 13.539999961853,
+          "end": 83.0599984079599,
+          "curves": 342
+        }
+      ]
+    },
+    "resistance": {
+      "sites": 342,
+      "repeat_counts": {
+        "30": 342
+      },
+      "nonfinite_rows": 0,
+      "positive_R_rows": 8818,
+      "negative_R_rows": 1442,
+      "zero_R_rows": 0,
+      "sites_all_positive": 248,
+      "sites_all_negative": 7,
+      "sites_both_signs": 87,
+      "defined_voltage_current_ratio_rows": 10260,
+      "R_matches_instrument_V_over_I_rows": 10260
+    },
+    "sources": [
+      {
+        "url": "https://db.mdi.ruhr-uni-bochum.de/file/download/122319",
+        "bytes": 34642611,
+        "sha256": "ddd2a74382fcdb966b6908af53b8f960ad681a69d4fa5f9c23789ce5324acbba"
+      },
+      {
+        "url": "https://db.mdi.ruhr-uni-bochum.de/file/download/115585",
+        "bytes": 790540,
+        "sha256": "a51f4c32bb0c5a7fc00240be157f61ce543ccbab41a34b6656f8cbe7061a6ab7"
+      }
+    ]
+  },
+  "10408": {
+    "resistance": {
+      "sites": 342,
+      "repeat_counts": {
+        "30": 342
+      },
+      "nonfinite_rows": 0,
+      "positive_R_rows": 4059,
+      "negative_R_rows": 6201,
+      "zero_R_rows": 0,
+      "sites_all_positive": 4,
+      "sites_all_negative": 0,
+      "sites_both_signs": 338,
+      "defined_voltage_current_ratio_rows": 10260,
+      "R_matches_instrument_V_over_I_rows": 10260
+    },
+    "sources": [
+      {
+        "url": "https://db.mdi.ruhr-uni-bochum.de/file/download/83285",
+        "bytes": 808475,
+        "sha256": "02eaa0cf270e6e0ba37c216ac0228ff1818bf29222b619d76155715f3c3831d3"
+      }
+    ]
+  }
+}

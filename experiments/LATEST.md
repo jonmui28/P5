@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 70: Does acquired XRD improve optimization of archived FeCoNi coercivity?](0070-p5-feconi-acquired-xrd.md)
+[Experiment 71: Can acquired XRD improve optical-gap optimization across HTEM wafers?](0071-p5-htem-xrd-bridge.md)
 
 Recorded status: `science_complete`.
 

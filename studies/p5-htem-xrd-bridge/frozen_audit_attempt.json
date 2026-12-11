@@ -1,0 +1,17 @@
+{
+  "experiment_number": 71,
+  "job_id": "188761",
+  "original_frozen_auditor_sha256": "d1a1797d6f40784b88b00248442bf15b93c81568d2b862272809c43755a18e1b",
+  "status": "stopped_at_float_bit_equality",
+  "message": "ValueError: Registered independent channel residual tape",
+  "audit_numpy": "2.4.6",
+  "worker_numpy": "2.4.6",
+  "audit_host": "Windows",
+  "worker_host": "Linux",
+  "regenerated_epsilon_values": 501248,
+  "nonidentical_epsilon_values": 2,
+  "maximum_epsilon_absolute_difference": 4.440892098500626e-16,
+  "maximum_epsilon_ulp_difference": 1,
+  "frozen_sources_and_returned_artifacts_changed": false,
+  "additional_allocations": 0
+}

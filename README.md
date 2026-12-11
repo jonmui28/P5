@@ -7,17 +7,18 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 70 completed 96 full twenty-measurement replays on the 921-material FeCoNi archive. Across the 32 fixed starts, intact-XRD minus composition mean regret was +0.184613 mT (strict −0.05 mT engineering criterion unmet). Intact minus local-shuffled XRD was +0.074312 mT (strict zero criterion unmet). These are descriptive outcomes for one reused archive. The study tests history-only spectral covariance evidence with repeated empirical model fitting. Independent-material transfer and a physical structural mechanism remain open.
+Experiment 71 completed measured HTEM and controlled spectral-readout replays with twenty matched measurements. Wafer 6701 intact-minus-composition regret -0.079813 eV and intact-minus-local-shuffle -0.159625 eV (combined descriptive criterion met). All of its mean gain over composition comes from one of sixteen starts, with 15 terminal ties. Wafer 7269 intact-minus-composition regret +0.011000 eV and intact-minus-local-shuffle +0.011000 eV (combined descriptive criterion unmet). The adverse mean difference comes from one start, with 15 terminal ties. Composition reaches the recorded optimum in 15/16 starts. In the synthetic benchmark, the worthwhile visible-source gain was excluded, its independent-readout contrast was unresolved, and its visibility contrast was unresolved. Measured conclusions describe fixed starts on two related wafers. Synthetic conclusions concern the registered generator and fitted model.
 
+- [Experiment 71: Acquired XRD on two HTEM wafers](experiments/0071-p5-htem-xrd-bridge.md)
+- [Current conclusions and scope — 11 December 2026](reports/current-state-2026-12-11.md)
 - [Experiment 70: Acquired XRD and FeCoNi coercivity](experiments/0070-p5-feconi-acquired-xrd.md)
-- [Current conclusions and scope — 10 December 2026](reports/current-state-2026-12-10.md)
 - [Experiment 69: Regional covariance patterns](experiments/0069-p5-regional-pattern-transfer.md)
 - [Experiment 68: Structural information strength](experiments/0068-p5-information-strength.md)
 - [Experiment 67: Six paired measurements as a diagnostic](experiments/0067-p5-six-pair-diagnostic.md)
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–70](experiments/INDEX.md)
+- [Numbered experiment reports 1–71](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

@@ -1,0 +1,12 @@
+{
+  "schema": "p5_e71_auditor_compatibility_receipt_v1",
+  "status": "reviewed_supplemental_auditor",
+  "original_frozen_auditor_sha256": "d1a1797d6f40784b88b00248442bf15b93c81568d2b862272809c43755a18e1b",
+  "supplemental_auditor_sha256": "10ca1e1834fe0639895d914be41ab503904aad6319434ae1f834f560910b54a3",
+  "diff_sha256": "a5f25d21ffda0d32526a967cdb9fc035974ee47a9764e78212310b4bf2c67206",
+  "diagnosis_sha256": "8c914288e9848f0df14b14bc5f9b96c4ee019513c3157861a52f8ad90c36d50c",
+  "change": "Epsilon tape equality only accepts exact expected float64 value or one immediate representable neighbor; all six other innovation streams remain bit-exact; added explicit provenance/counts.",
+  "frozen_sources_and_outputs_modified": false,
+  "new_scientific_runs": 0,
+  "thresholds_models_and_outcomes_changed": false
+}

@@ -74,3 +74,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 68 | [Does stronger structural information improve optimization?](0068-p5-information-strength.md) | science_complete |
 | 69 | [Does structure help when covariance patterns vary by region?](0069-p5-regional-pattern-transfer.md) | science_complete |
 | 70 | [Does acquired XRD improve optimization of archived FeCoNi coercivity?](0070-p5-feconi-acquired-xrd.md) | science_complete |
+| 71 | [Can acquired XRD improve optical-gap optimization across HTEM wafers?](0071-p5-htem-xrd-bridge.md) | science_complete |

@@ -1,0 +1,72 @@
+{
+  "schema": "p5_e71_gaussian_replay_diagnosis_v1",
+  "status": "pass",
+  "all_streams_checked": true,
+  "streams": [
+    {
+      "stream": "g_short",
+      "values": 5632,
+      "different_values": 0,
+      "max_absolute_difference": 0.0,
+      "max_ULP_distance": 0,
+      "all_within_one_representable_neighbor": true
+    },
+    {
+      "stream": "u_long",
+      "values": 5632,
+      "different_values": 0,
+      "max_absolute_difference": 0.0,
+      "max_ULP_distance": 0,
+      "all_within_one_representable_neighbor": true
+    },
+    {
+      "stream": "v_short",
+      "values": 5632,
+      "different_values": 0,
+      "max_absolute_difference": 0.0,
+      "max_ULP_distance": 0,
+      "all_within_one_representable_neighbor": true
+    },
+    {
+      "stream": "h_nuisance",
+      "values": 5632,
+      "different_values": 0,
+      "max_absolute_difference": 0.0,
+      "max_ULP_distance": 0,
+      "all_within_one_representable_neighbor": true
+    },
+    {
+      "stream": "eta_y",
+      "values": 5632,
+      "different_values": 0,
+      "max_absolute_difference": 0.0,
+      "max_ULP_distance": 0,
+      "all_within_one_representable_neighbor": true
+    },
+    {
+      "stream": "eta_s",
+      "values": 5632,
+      "different_values": 0,
+      "max_absolute_difference": 0.0,
+      "max_ULP_distance": 0,
+      "all_within_one_representable_neighbor": true
+    },
+    {
+      "stream": "epsilon",
+      "values": 501248,
+      "different_values": 2,
+      "max_absolute_difference": 4.440892098500626e-16,
+      "max_ULP_distance": 1,
+      "all_within_one_representable_neighbor": true
+    }
+  ],
+  "all_six_other_streams_bit_equal": true,
+  "epsilon_one_neighbor_bound_pass": true,
+  "numpy_auditing_host": "2.4.6",
+  "numpy_producing_host": "2.4.6",
+  "frozen_auditor_sha256": "d1a1797d6f40784b88b00248442bf15b93c81568d2b862272809c43755a18e1b",
+  "synthetic_worlds_sha256": "4f9d512be5bcc27705ae8432785bcbb35294432cb5bcf9d5fbeb60ace1548a5c",
+  "outcomes_read": false,
+  "model_fits": 0,
+  "scope": "Only saved Gaussian innovation arrays decoded; no target/spectral fields or optimizer outcomes read."
+}

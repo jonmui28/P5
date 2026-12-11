@@ -1,0 +1,36 @@
+{
+  "sample": "0010669",
+  "quantity": "published per-reading four-point probe resistivity column roh",
+  "exact_pub_edx_htts_coordinate_matches": 342,
+  "coordinates_timestamps_and_R_match_mdi": true,
+  "maximum_abs_mdi_minus_zenodo_raw_channel_difference": {
+    "I": 1.282000000000236e-08,
+    "V": 6.0500000000031015e-09
+  },
+  "resistivity_repeat_count_per_site": {
+    "30": 342
+  },
+  "site_resistivity_sign_counts": {
+    "other_or_mixed": 87,
+    "all_positive": 248,
+    "all_negative": 7
+  },
+  "density_inference_or_target_aggregation_performed": false,
+  "input_files": {
+    "zenodo_edx": {
+      "url": "https://zenodo.org/records/15754300/files/EDX%20Data.zip?download=1",
+      "bytes": 986795,
+      "sha256": "19bf1110affe56014fd30adfca1b731694a029d88d14cc8c5aa9875d6137db3e"
+    },
+    "zenodo_htts": {
+      "url": "https://zenodo.org/records/15754300/files/HTTS%20Data.zip?download=1",
+      "bytes": 229961,
+      "sha256": "a94f769db435aac28d2add96863fdda5b309d1b09d98106bc074fcd430c2f4bd"
+    },
+    "mdi_raw_resistance": {
+      "url": "https://db.mdi.ruhr-uni-bochum.de/file/download/115585",
+      "bytes": 790540,
+      "sha256": "a51f4c32bb0c5a7fc00240be157f61ce543ccbab41a34b6656f8cbe7061a6ab7"
+    }
+  }
+}

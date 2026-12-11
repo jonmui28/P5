@@ -1,0 +1,117 @@
+{
+  "schema": "p5_e71_independent_audit_v1",
+  "experiment_number": 71,
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "confirmatory_complete": true,
+  "measured_case_count": 32,
+  "measured_episode_count": 96,
+  "synthetic_cluster_count": 64,
+  "synthetic_episode_count": 512,
+  "episode_count": 608,
+  "config_sha256": "2f35749c3acca30e70a7496a2998ac15ab4ed772d7a134b675576128a4808693",
+  "manifest_sha256": "fb79a402cc269a4de4619f64ad7c9272bc8235884503fafd61f63dfbed78bd06",
+  "summary_sha256": "b86a62db9a10667f0eb21d24f45f62060d0e4318c9115b49574d7e01d1f4f421",
+  "archive_sha256": "fbd03044d813062195c5c2ea2c35f7a6f6140d50d226769e0ef07b0b7bae8c06",
+  "source_sha256": {
+    "e71_runner.py": "9c663bc4b8e69da6ced09760e2fab8f6bd0141d09b9d6fab5db25efca8c61845",
+    "lmc_model.py": "1a149b931cdff779fb6f739d2dac8103efacca86477c9f9e3d4329179f64ed4c",
+    "synthetic_bridge.py": "1cff218ed8ae16e300ee663ccca2f71a7517c04dcbfd62bc76b5ea4b0945218d"
+  },
+  "primary_recomputed": {
+    "measured": {
+      "6701": {
+        "intact_minus_composition": {
+          "mean": -0.07981250000000001,
+          "threshold": -0.05,
+          "descriptive_criterion": true
+        },
+        "intact_minus_local_shuffle": {
+          "mean": -0.15962500000000002,
+          "threshold": 0.0,
+          "descriptive_criterion": true
+        },
+        "joint_claim": true
+      },
+      "7269": {
+        "intact_minus_composition": {
+          "mean": 0.01100000000000001,
+          "threshold": -0.05,
+          "descriptive_criterion": false
+        },
+        "intact_minus_local_shuffle": {
+          "mean": 0.01100000000000001,
+          "threshold": 0.0,
+          "descriptive_criterion": false
+        },
+        "joint_claim": false
+      }
+    },
+    "synthetic": {
+      "visible_minus_composition": {
+        "mean": -0.0025469288543996374,
+        "interval": [
+          -0.0084049204675237,
+          0.00155050861145597
+        ],
+        "threshold": -0.05,
+        "supported": false,
+        "excluded": true
+      },
+      "visible_minus_independent": {
+        "mean": -0.0015883660666273945,
+        "interval": [
+          -0.006444121170754441,
+          0.0012679332033194539
+        ],
+        "threshold": 0.0,
+        "supported": false,
+        "excluded": false
+      },
+      "visible_minus_obscured": {
+        "mean": -0.003577465975081728,
+        "interval": [
+          -0.012149497198630472,
+          0.0014170992733852882
+        ],
+        "threshold": 0.0,
+        "supported": false,
+        "excluded": false
+      },
+      "joint_claim": false
+    }
+  },
+  "numerical_replay": {
+    "CV_near_min_disagreements": 0,
+    "EI_near_max_disagreements": 0,
+    "replayed_decisions": 8512,
+    "property_receipts": 12160,
+    "source_receipts": 8960
+  },
+  "scope": "All paid receipts, scalar decisions, legal histories, fold-refitted LMC/PCA/LOO and all eligible EI recomputed independently. All saved synthetic innovations/readouts and registered bootstrap audited. Dense forecast and reversible-fit-transform hashes remain producing-host provenance; numeric replay is tolerance-based. Measured starts are descriptive and not independent dataset replicates.",
+  "auditor_compatibility": {
+    "original_frozen_auditor_sha256": "d1a1797d6f40784b88b00248442bf15b93c81568d2b862272809c43755a18e1b",
+    "supplemental_auditor_sha256": "10ca1e1834fe0639895d914be41ab503904aad6319434ae1f834f560910b54a3",
+    "correction_receipt_sha256": "d3d0681b0177ea7a0e409be5c0663bfda072b57012a0edd2b8a66bbf8dca1f0a",
+    "failed_frozen_attempt_sha256": "e23f280f344767562fa61d31fb5db268302ac549b77553a9fa55c53ac2c4405c",
+    "channel_values_checked": 501248,
+    "different_channel_values": 2,
+    "maximum_absolute_channel_difference": 4.440892098500626e-16,
+    "epsilon_limit": "each float64 value must equal expected or its immediate nextafter neighbor; finite same-shape only",
+    "other_six_streams": "exact array equality remains unchanged",
+    "scientific_checks": "all original field construction, posterior/LOO/EI, observations, endpoints, bootstrap and transport checks unchanged"
+  },
+  "transport_audit": {
+    "status": "pass",
+    "job_id": "188761",
+    "freeze_sha256": "9829c7871499ba1f4e22f0dfc1044145b2dd25910b24c8ff63c94cf12b61cf01",
+    "returned_zip_sha256": "11eafa59cc6f36f83275db4083fc1ade845ab56e8f05332a3a07725c90d0ffd6",
+    "returned_zip_bytes": 21334840,
+    "verified_members": 17,
+    "delivery_receipt_sha256": "e28234db6f152d5f910223f9aa08dd686532fb614013df663c99962ff5c7563e",
+    "scheduler_receipt_sha256": "1a48c9ae7ab3699f83db1fb4621c56e57dca2f09dbc5d8080494476f998b806a",
+    "remote_queries": 0,
+    "scope": "Complete physical/source/job/CRC/SHA/inventory audit from saved terminal receipts."
+  },
+  "input_preflight_receipt_sha256": "7b923d70e94b98a62d618e2937eade756c78fed38601ea0beb09b11db38c4ffd"
+}

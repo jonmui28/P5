@@ -1,0 +1,73 @@
+{
+  "experiment_number": 71,
+  "status": "science_complete",
+  "reviewed_overview": "Experiment 71 completed measured HTEM and controlled spectral-readout replays with twenty matched measurements. Wafer 6701 intact-minus-composition regret -0.079813 eV and intact-minus-local-shuffle -0.159625 eV (combined descriptive criterion met). All of its mean gain over composition comes from one of sixteen starts, with 15 terminal ties. Wafer 7269 intact-minus-composition regret +0.011000 eV and intact-minus-local-shuffle +0.011000 eV (combined descriptive criterion unmet). The adverse mean difference comes from one start, with 15 terminal ties. Composition reaches the recorded optimum in 15/16 starts. In the synthetic benchmark, the worthwhile visible-source gain was excluded, its independent-readout contrast was unresolved, and its visibility contrast was unresolved. Measured conclusions describe fixed starts on two related wafers. Synthetic conclusions concern the registered generator and fitted model.",
+  "independent_audit_file": "independent_audit.json",
+  "independent_audit_sha256": "66afc2a763e4b871162a717a4f8e78a444a874cfddbb238d9aa4982ebfa67ecf",
+  "findings_file": "FINDINGS.md",
+  "figure_file": "e71_results.png",
+  "primary": {
+    "measured": {
+      "6701": {
+        "intact_minus_composition": {
+          "mean": -0.07981250000000001,
+          "threshold": -0.05,
+          "descriptive_criterion": true
+        },
+        "intact_minus_local_shuffle": {
+          "mean": -0.15962500000000002,
+          "threshold": 0.0,
+          "descriptive_criterion": true
+        },
+        "joint_claim": true
+      },
+      "7269": {
+        "intact_minus_composition": {
+          "mean": 0.01100000000000001,
+          "threshold": -0.05,
+          "descriptive_criterion": false
+        },
+        "intact_minus_local_shuffle": {
+          "mean": 0.01100000000000001,
+          "threshold": 0.0,
+          "descriptive_criterion": false
+        },
+        "joint_claim": false
+      }
+    },
+    "synthetic": {
+      "visible_minus_composition": {
+        "mean": -0.0025469288543996374,
+        "interval": [
+          -0.0084049204675237,
+          0.00155050861145597
+        ],
+        "threshold": -0.05,
+        "supported": false,
+        "excluded": true
+      },
+      "visible_minus_independent": {
+        "mean": -0.0015883660666273945,
+        "interval": [
+          -0.006444121170754441,
+          0.0012679332033194539
+        ],
+        "threshold": 0.0,
+        "supported": false,
+        "excluded": false
+      },
+      "visible_minus_obscured": {
+        "mean": -0.003577465975081728,
+        "interval": [
+          -0.012149497198630472,
+          0.0014170992733852882
+        ],
+        "threshold": 0.0,
+        "supported": false,
+        "excluded": false
+      },
+      "joint_claim": false
+    }
+  },
+  "scope": "Two related measured wafers, fixed dependent starts; synthetic conditional-generator evidence."
+}

@@ -1,0 +1,33 @@
+{
+  "experiment_number": 71,
+  "status": "science_complete",
+  "locust_job": "188761",
+  "submitted_jobs": 1,
+  "remaining_automatic_starts": 0,
+  "replacement_or_expansion_authorized": false,
+  "freeze_sha256": "9829c7871499ba1f4e22f0dfc1044145b2dd25910b24c8ff63c94cf12b61cf01",
+  "independent_audit_sha256": "66afc2a763e4b871162a717a4f8e78a444a874cfddbb238d9aa4982ebfa67ecf",
+  "post_run_review_bindings_sha256": "fc8bac00804efd0ece04c054b5a4b01ebbfe808875ea4785f9f77f3f2eeae5ac",
+  "reviewed_overview": "Experiment 71 completed measured HTEM and controlled spectral-readout replays with twenty matched measurements. Wafer 6701 intact-minus-composition regret -0.079813 eV and intact-minus-local-shuffle -0.159625 eV (combined descriptive criterion met). All of its mean gain over composition comes from one of sixteen starts, with 15 terminal ties. Wafer 7269 intact-minus-composition regret +0.011000 eV and intact-minus-local-shuffle +0.011000 eV (combined descriptive criterion unmet). The adverse mean difference comes from one start, with 15 terminal ties. Composition reaches the recorded optimum in 15/16 starts. In the synthetic benchmark, the worthwhile visible-source gain was excluded, its independent-readout contrast was unresolved, and its visibility contrast was unresolved. Measured conclusions describe fixed starts on two related wafers. Synthetic conclusions concern the registered generator and fitted model.",
+  "publication_snapshots": [
+    "AUDITOR_COMPATIBILITY.md",
+    "FINDINGS.md",
+    "POST_RUN_REVIEW.md",
+    "REPORTING_CHANGES.md",
+    "auditor_compatibility_receipt.json",
+    "auditor_compatibility_tests.json",
+    "delivery_receipt.json",
+    "e71_results.png",
+    "frozen_audit_attempt.json",
+    "gaussian_replay_diagnosis.json",
+    "independent_audit.json",
+    "input_binding.json",
+    "input_preflight_receipt.json",
+    "post_run_review_bindings.json",
+    "public_summary.json",
+    "review_approval.json",
+    "run_state.json",
+    "scheduler_receipt.json",
+    "transport_spec.json"
+  ]
+}

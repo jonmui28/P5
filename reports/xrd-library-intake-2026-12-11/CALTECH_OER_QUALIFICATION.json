@@ -1,0 +1,156 @@
+{
+  "qualification_status": "not_eligible_for_exact_same_site_BO",
+  "candidate": "https://data.caltech.edu/records/tg041-j4g80",
+  "doi": "10.22002/tg041-j4g80",
+  "archive": {
+    "public_content_url": "https://data.caltech.edu/api/records/tg041-j4g80/files/AcidOER-MnSbSnTiCo.zip/content",
+    "bytes": 7688060,
+    "sha256": "f06152021cbbe0008d50ecf4cf4a8a16cd502f9b86033cb80d3d999700eb69b3",
+    "published_md5": "280ec6b569246f8e3a714900c1645e0c"
+  },
+  "plate_count": 5,
+  "plate_independence_scope": "Distinct physical plate IDs in one related sputtering/annealing/electrochemistry campaign; not five independent research corpora.",
+  "plate_checks": [
+    {
+      "plate": 5029,
+      "xrd_N": 296,
+      "raw_OER_sites": 64,
+      "raw_OER_XRD_ID_intersection": 1,
+      "raw_OER_XRD_coordinate_mismatch_gt011": 0,
+      "fom_rows": 63,
+      "fom_unique_comp_match_counts_tol1e-5": {
+        "0": 63
+      },
+      "fom_nearest_composition_residual_minmax": [
+        0.0007000000000000062,
+        0.02079999999999993
+      ],
+      "fom_matched_unique_sample_count": 0,
+      "xrd_bins": 769,
+      "xrd_axis_increasing": true,
+      "xrd_all_finite": true,
+      "negative_intensity_curve_count": 258,
+      "zero_or_negative_total_curves": 0
+    },
+    {
+      "plate": 5411,
+      "xrd_N": 66,
+      "raw_OER_sites": 64,
+      "raw_OER_XRD_ID_intersection": 0,
+      "raw_OER_XRD_coordinate_mismatch_gt011": 0,
+      "fom_rows": 64,
+      "fom_unique_comp_match_counts_tol1e-5": {
+        "0": 64
+      },
+      "fom_nearest_composition_residual_minmax": [
+        0.01760000000000006,
+        0.046699999999999964
+      ],
+      "fom_matched_unique_sample_count": 0,
+      "xrd_bins": 769,
+      "xrd_axis_increasing": true,
+      "xrd_all_finite": true,
+      "negative_intensity_curve_count": 50,
+      "zero_or_negative_total_curves": 0
+    },
+    {
+      "plate": 5412,
+      "xrd_N": 63,
+      "raw_OER_sites": 64,
+      "raw_OER_XRD_ID_intersection": 0,
+      "raw_OER_XRD_coordinate_mismatch_gt011": 0,
+      "fom_rows": 62,
+      "fom_unique_comp_match_counts_tol1e-5": {
+        "0": 62
+      },
+      "fom_nearest_composition_residual_minmax": [
+        0.011700000000000044,
+        0.046599999999999975
+      ],
+      "fom_matched_unique_sample_count": 0,
+      "xrd_bins": 769,
+      "xrd_axis_increasing": true,
+      "xrd_all_finite": true,
+      "negative_intensity_curve_count": 53,
+      "zero_or_negative_total_curves": 0
+    },
+    {
+      "plate": 5413,
+      "xrd_N": 66,
+      "raw_OER_sites": 66,
+      "raw_OER_XRD_ID_intersection": 0,
+      "raw_OER_XRD_coordinate_mismatch_gt011": 0,
+      "fom_rows": 48,
+      "fom_unique_comp_match_counts_tol1e-5": {
+        "0": 48
+      },
+      "fom_nearest_composition_residual_minmax": [
+        0.02410000000000001,
+        0.05740000000000001
+      ],
+      "fom_matched_unique_sample_count": 0,
+      "xrd_bins": 769,
+      "xrd_axis_increasing": true,
+      "xrd_all_finite": true,
+      "negative_intensity_curve_count": 50,
+      "zero_or_negative_total_curves": 0
+    },
+    {
+      "plate": 5414,
+      "xrd_N": 8,
+      "raw_OER_sites": 8,
+      "raw_OER_XRD_ID_intersection": 0,
+      "raw_OER_XRD_coordinate_mismatch_gt011": 0,
+      "fom_rows": 8,
+      "fom_unique_comp_match_counts_tol1e-5": {
+        "0": 8
+      },
+      "fom_nearest_composition_residual_minmax": [
+        0.007900000000000018,
+        0.028299999999999992
+      ],
+      "fom_matched_unique_sample_count": 0,
+      "xrd_bins": 769,
+      "xrd_axis_increasing": true,
+      "xrd_all_finite": true,
+      "negative_intensity_curve_count": 7,
+      "zero_or_negative_total_curves": 0
+    }
+  ],
+  "exact_raw_sample_ID_join_counts_by_plate": {
+    "5029": 1,
+    "5411": 0,
+    "5412": 0,
+    "5413": 0,
+    "5414": 0
+  },
+  "all_FOM_sample_ID_columns_absent": true,
+  "FOM_columns": [
+    "plate",
+    "elements",
+    "Mn",
+    "Sb",
+    "Sn",
+    "Ti",
+    "Co",
+    "J_t20",
+    "J_t200",
+    "Jmax_post",
+    "Jmax_pre"
+  ],
+  "raw_metadata_columns_used": [
+    "Sample",
+    "x",
+    "y",
+    "plate",
+    "tech"
+  ],
+  "raw_property_magnitudes_parsed_or_ranked": false,
+  "endpoint_selected": false,
+  "spectra_note": "Released experimental patterns identify sub-background/resampled processing and contain negative entries. No clipping or shifted transforms applied.",
+  "no_nearest_composition_or_coordinate_imputation": true,
+  "scientific_NPZ_staged": false,
+  "no_optimizer_or_model_run": true,
+  "eligibility_reason": "Only one exact plate/sample ID overlap across all five XRD/OER grids; no larger exact specimen pool. FOM compositions cannot establish physical identity.",
+  "comparison_scope": "A continuous-film interpolated-structure study would be a different explicit observation model, not this exact-joined qualification."
+}

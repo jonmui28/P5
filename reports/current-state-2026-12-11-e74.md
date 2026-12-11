@@ -8,3 +8,4 @@ P5 seeks conditions under which structural characterization improves full-budget
 - [Independent review](../studies/p5-xrd-dataset-conditions/POST_RUN_REVIEW.md)
 - [Experiment 73 and the KIT spectral comparison](current-state-2026-12-11-e73.md)
 - [Verified evidence inventory](../artifacts/manifest.json)
+- [Fresh measured-library qualification](xrd-library-intake-2026-12-11/FRESH_SOURCE_QUALIFICATION.md)

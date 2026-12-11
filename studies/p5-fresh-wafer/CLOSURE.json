@@ -1,0 +1,30 @@
+{
+  "experiment_number": 72,
+  "status": "science_complete",
+  "locust_job": "188801",
+  "submitted_jobs": 1,
+  "remaining_automatic_starts": 0,
+  "replacement_or_expansion_authorized": false,
+  "freeze_sha256": "28c6aec95bddcc4c0f21e157cc4cd87a0446dfcb0c1a9cadfe2b95e2b6b65241",
+  "independent_audit_sha256": "d77109ebc88cf9703ea4f640bae4431c27551ebcf66c49a2f0f76876c44b867b",
+  "post_run_review_bindings_sha256": "9234db0472223c01b0261375dc29c595706c78bd639539bfbd767f53be413837",
+  "reviewed_overview": "Experiment 72 completed 744 matched optimization episodes across 31 fresh HTEM Co\u2013Ni\u2013Zn\u2013O depositions. On the designated starts, 2 wafers met the initial XRD information and headroom condition and 29 did not. Intact-minus-composition regret averaged -0.1075 eV and intact-minus-shuffle regret averaged -0.1075 eV in the condition-positive category. One condition-positive wafer accounts for the mean difference against composition. The difference in intact-minus-composition regret between condition categories was -0.0680 eV (positive category minus negative category). The category counts limited the analysis to descriptive comparisons. The study covers one HTEM chemistry and provider lineage.",
+  "publication_snapshots": [
+    "AUDIT_PLAN.md",
+    "DESIGN.md",
+    "FINDINGS.md",
+    "POST_RUN_REVIEW.md",
+    "delivery_receipt.json",
+    "e72_results.png",
+    "independent_audit.json",
+    "input_binding.json",
+    "input_preflight_receipt.json",
+    "post_run_review_bindings.json",
+    "public_summary.json",
+    "review_approval.json",
+    "run_state.json",
+    "scheduler_receipt.json",
+    "source_only_QA.json",
+    "transport_spec.json"
+  ]
+}

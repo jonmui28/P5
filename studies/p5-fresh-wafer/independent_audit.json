@@ -1,0 +1,78 @@
+{
+  "schema_version": "p5_e72_independent_audit_v1",
+  "experiment_number": 72,
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "confirmatory_complete": true,
+  "wafer_count": 31,
+  "case_count": 248,
+  "episode_count": 744,
+  "primary_case_index": 0,
+  "independent_unit_count": 31,
+  "condition_counts": {
+    "high": 2,
+    "low": 29
+  },
+  "inference_eligible": false,
+  "inference_ineligible_reasons": [
+    "fewer_than8_condition_high"
+  ],
+  "primary_recomputed": {
+    "A_high_intact_minus_composition": {
+      "mean": -0.10749999999999993,
+      "threshold": -0.05
+    },
+    "B_high_intact_minus_local_shuffle": {
+      "mean": -0.10749999999999993,
+      "threshold": 0.0
+    },
+    "J_high_minus_low_composition_effect": {
+      "mean": -0.06801724137931027,
+      "threshold": 0.0
+    }
+  },
+  "joint_claim": null,
+  "config_sha256": "8c65184df898344ce1b27e39630755750bbf9469b554a26fcf99fbed9af8fd36",
+  "manifest_sha256": "c5417a05f5f70a7cadb6bbbbc14d1639e8a4fc5edd5c73ff65445a01ee4f75b5",
+  "summary_sha256": "6792fe62616342052f0fe28870724aa4eb6ce59d77e04500e4823c25d03fd8b9",
+  "archive_sha256": "16785183691324ec17476e307ed2f47386451672f7730fac63fb51c41c1d6dae",
+  "source_sha256": {
+    "lmc_model.py": "1a149b931cdff779fb6f739d2dac8103efacca86477c9f9e3d4329179f64ed4c",
+    "synthetic_bridge.py": "1cff218ed8ae16e300ee663ccca2f71a7517c04dcbfd62bc76b5ea4b0945218d",
+    "e71_runner.py": "9c663bc4b8e69da6ced09760e2fab8f6bd0141d09b9d6fab5db25efca8c61845",
+    "initial_diagnostics.py": "aa6ec0eacc55bcfb1ab974972db2145f65db6bd911ee60f161cc38e8071f0c5b",
+    "e72_runner.py": "9b22da0ae18fff587e07d942569e156e1978d043972c3b5a89efa9c2461f385d"
+  },
+  "initial_diagnostics_sha256": "353047e351f98d9b4ac61332cce8328e6060ff040eeedd52d3fb32827a087270",
+  "diagnostic_seal_sha256": "b8fc0d46a0bee1afcbdc2d1a035c1b40534757f9a77e65e9a5a28914e3f229b2",
+  "input_binding_sha256": "676b4d409cbc94571fb929a42aa67e6276e8ea35cea825da4c0eb5ea1f5c578b",
+  "numerical_replay": {
+    "CV_near_min_disagreements": 0,
+    "EI_near_max_disagreements": 0,
+    "replayed_decisions": 10416,
+    "property_receipts": 14880,
+    "source_receipts": 9920
+  },
+  "initial_replay": {
+    "outer_folds": 186,
+    "headroom_joint_draws_per_wafer": 4096,
+    "nested_loading_near_min_disagreements": 0,
+    "threshold_side_disagreements": 0,
+    "normal_witness_values_checked": 3534,
+    "normal_witness_different_values": 0
+  },
+  "scope": "One start0 six-pair condition and matched20 primary endpoint per fresh physical deposition; seven other starts descriptive only. Conditional wafer bootstrap is approximate and does not remove shared provider/chemistry/campaign dependence. All full20 fits/receipts/choices are independently replayed; unsaved dense vectors, reversible transformations and full integration-tape hashes are producing-host provenance, with all integration draws reconstructed numerically.",
+  "transport_audit": {
+    "status": "pass",
+    "job_id": "188801",
+    "freeze_sha256": "28c6aec95bddcc4c0f21e157cc4cd87a0446dfcb0c1a9cadfe2b95e2b6b65241",
+    "returned_zip_sha256": "49d1a05b457a0686e9520eaf19c5c646c90c5862ec321806b80117b7ec174a25",
+    "returned_zip_bytes": 8656643,
+    "verified_members": 15,
+    "delivery_receipt_sha256": "3a5902dd3f9e8efd5a43059dcb1428fcf101d05ca2aed7914adf627e311692ad",
+    "scheduler_receipt_sha256": "af9096eeb3537586f822981f1bc0d617055a1ac1d3a28394d69e968941d90fdb",
+    "remote_queries": 0,
+    "scope": "Complete physical/source/job/CRC/SHA/inventory audit from saved terminal receipts."
+  },
+  "input_preflight_receipt_sha256": "59a664a74ad011be7af1cda99cda627c6b0ec423503b7ef9fa491fbf6ea3dc93"
+}

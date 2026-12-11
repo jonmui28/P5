@@ -180,6 +180,12 @@
       "zip_crc_verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0072-fresh-wafer.zip",
+      "bytes": 9519861,
+      "sha256": "94165d10828e48846f11cd5ccc7155f09e8ed7981aa98e73e8dd373b13d72ad1",
+      "zip_crc_verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -4011,10 +4017,105 @@
       "path": "experiments/0071-p5-htem-xrd-bridge.md",
       "bytes": 9634,
       "sha256": "76f4133cc384903f67f0b8f1d39e1317f6f648bfa5dfcd4528fa80591bb845ad"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/AUDIT_PLAN.md",
+      "bytes": 6744,
+      "sha256": "1a78db2cfdf7e9d49d15bdbaf6b6b66d823f12425aa16ba4fe2fea57d2a9656e"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/AUTHORIZATION.md",
+      "bytes": 1120,
+      "sha256": "c7b756dd974b015d7e0379c1d68b2e6f0aa3c0984614c7d08679bce267a1bfeb"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/CLOSURE.json",
+      "bytes": 1681,
+      "sha256": "c3df2d4fc24afd4e6f787c2d65de857226c511dbdac3221812759507e1c8e183"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/DESIGN.md",
+      "bytes": 7861,
+      "sha256": "f69f3b6942d8fbb966acd33c79072fb7428e8e97083e2e7c83fe802d3ee460d7"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/FINDINGS.md",
+      "bytes": 6972,
+      "sha256": "c6ca9c78e5f3d98d0236f446ec5bb1da6b4ea13f8d8440a6e81a9041dd0cedf7"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/POST_RUN_REVIEW.md",
+      "bytes": 3148,
+      "sha256": "777468dbce0e287bd34cc9df73ecccfde8655d2152d75716311063312279f425"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/delivery_receipt.json",
+      "bytes": 496,
+      "sha256": "3a5902dd3f9e8efd5a43059dcb1428fcf101d05ca2aed7914adf627e311692ad"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/e72_results.png",
+      "bytes": 260812,
+      "sha256": "0afe6412120933fffd5968bfb0e1e9b864206848a926c6033fa1424793b93b1b"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/independent_audit.json",
+      "bytes": 3736,
+      "sha256": "d77109ebc88cf9703ea4f640bae4431c27551ebcf66c49a2f0f76876c44b867b"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/input_binding.json",
+      "bytes": 343066,
+      "sha256": "676b4d409cbc94571fb929a42aa67e6276e8ea35cea825da4c0eb5ea1f5c578b"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/input_preflight_receipt.json",
+      "bytes": 295,
+      "sha256": "59a664a74ad011be7af1cda99cda627c6b0ec423503b7ef9fa491fbf6ea3dc93"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/post_run_review_bindings.json",
+      "bytes": 1989,
+      "sha256": "9234db0472223c01b0261375dc29c595706c78bd639539bfbd767f53be413837"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/public_summary.json",
+      "bytes": 2117,
+      "sha256": "e742069a50251bdc32e63020e1724ea9cd7bd15e1d357b6481b51cb1c76d52a6"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/review_approval.json",
+      "bytes": 3422,
+      "sha256": "19a8c9bb1ed4a40e91b82ffc7251008c11ae02a2651edd98fa1f4693dde5d696"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/run_state.json",
+      "bytes": 517,
+      "sha256": "5901c25e82618ffbc40f3934f56365d34cf632734a34ca4d42d7baa9b18e313c"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/scheduler_receipt.json",
+      "bytes": 137,
+      "sha256": "af9096eeb3537586f822981f1bc0d617055a1ac1d3a28394d69e968941d90fdb"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/source_only_QA.json",
+      "bytes": 1541,
+      "sha256": "a331a71bcd313dd567faa6bb21eda503a23fc7a2c47ce9324b1b7cfa45d855f8"
+    },
+    {
+      "path": "studies/p5-fresh-wafer/transport_spec.json",
+      "bytes": 340,
+      "sha256": "445f0f44dc243694e14a6abd46a450b8dd4499fc86a3a0bdba933395954f7dd5"
+    },
+    {
+      "path": "experiments/0072-p5-fresh-wafer.md",
+      "bytes": 7489,
+      "sha256": "cfcaad77184a38c7e974c560c23f7bd3b6b99ccf40e951fa2365f5e8aa67a309"
     }
   ],
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 34,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "34/34 archives covered by recorded GitHub verification. Local CRC/SHA256 checks pass."
+  "status": "34/35 archives covered by the prior GitHub verification. Experiment 72 local CRC/SHA256 checks pass."
 }

@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 71: Can acquired XRD improve optical-gap optimization across HTEM wafers?](0071-p5-htem-xrd-bridge.md)
+[Experiment 72: Can initial measurements identify when acquired XRD improves optical-gap optimization?](0072-p5-fresh-wafer.md)
 
 Recorded status: `science_complete`.
 

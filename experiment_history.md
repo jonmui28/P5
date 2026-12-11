@@ -130,3 +130,10 @@ The researcher authorized the acquired-XRD feasibility comparison. See the [numb
 Experiment 71 completed measured HTEM and controlled spectral-readout replays with twenty matched measurements. Wafer 6701 intact-minus-composition regret -0.079813 eV and intact-minus-local-shuffle -0.159625 eV (combined descriptive criterion met). All of its mean gain over composition comes from one of sixteen starts, with 15 terminal ties. Wafer 7269 intact-minus-composition regret +0.011000 eV and intact-minus-local-shuffle +0.011000 eV (combined descriptive criterion unmet). The adverse mean difference comes from one start, with 15 terminal ties. Composition reaches the recorded optimum in 15/16 starts. In the synthetic benchmark, the worthwhile visible-source gain was excluded, its independent-readout contrast was unresolved, and its visibility contrast was unresolved. Measured conclusions describe fixed starts on two related wafers. Synthetic conclusions concern the registered generator and fitted model.
 
 The researcher authorized the HTEM replay and synthetic benchmark. See the [numbered report](experiments/0071-p5-htem-xrd-bridge.md), [design](studies/p5-htem-xrd-bridge/DESIGN.md) and [final review](studies/p5-htem-xrd-bridge/POST_RUN_REVIEW.md).
+
+## Experiment 72 closed — 2026-12-11
+
+Experiment 72 completed 744 matched optimization episodes across 31 fresh HTEM Co–Ni–Zn–O depositions. On the designated starts, 2 wafers met the initial XRD information and headroom condition and 29 did not. Intact-minus-composition regret averaged -0.1075 eV and intact-minus-shuffle regret averaged -0.1075 eV in the condition-positive category. One condition-positive wafer accounts for the mean difference against composition. The difference in intact-minus-composition regret between condition categories was -0.0680 eV (positive category minus negative category). The category counts limited the analysis to descriptive comparisons. The study covers one HTEM chemistry and provider lineage.
+
+[Numbered report](experiments/0072-p5-fresh-wafer.md) · [Independent review](studies/p5-fresh-wafer/POST_RUN_REVIEW.md)
+

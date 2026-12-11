@@ -1,0 +1,72 @@
+{
+  "experiment_number": 72,
+  "status": "science_complete",
+  "reviewed_overview": "Experiment 72 completed 744 matched optimization episodes across 31 fresh HTEM Co\u2013Ni\u2013Zn\u2013O depositions. On the designated starts, 2 wafers met the initial XRD information and headroom condition and 29 did not. Intact-minus-composition regret averaged -0.1075 eV and intact-minus-shuffle regret averaged -0.1075 eV in the condition-positive category. One condition-positive wafer accounts for the mean difference against composition. The difference in intact-minus-composition regret between condition categories was -0.0680 eV (positive category minus negative category). The category counts limited the analysis to descriptive comparisons. The study covers one HTEM chemistry and provider lineage.",
+  "figure_file": "e72_results.png",
+  "audit_sha256": "d77109ebc88cf9703ea4f640bae4431c27551ebcf66c49a2f0f76876c44b867b",
+  "primary": {
+    "condition_counts": {
+      "high": 2,
+      "low": 29
+    },
+    "contrasts": {
+      "A_high_intact_minus_composition": {
+        "mean": -0.10749999999999993,
+        "threshold": -0.05
+      },
+      "B_high_intact_minus_local_shuffle": {
+        "mean": -0.10749999999999993,
+        "threshold": 0.0
+      },
+      "J_high_minus_low_composition_effect": {
+        "mean": -0.06801724137931027,
+        "threshold": 0.0
+      }
+    },
+    "high_wafer_indices": [
+      25,
+      26
+    ],
+    "independent_unit_count": 31,
+    "inference_eligible": false,
+    "inference_ineligible_reasons": [
+      "fewer_than8_condition_high"
+    ],
+    "joint_claim": null,
+    "low_wafer_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      27,
+      28,
+      29,
+      30
+    ],
+    "primary_start_index": 0,
+    "scope": "onepredeclaredsixpair/start0perphysicalwafer; other7startsnotprimary; campaign/providerdependence remains"
+  },
+  "episodes": 744,
+  "wafer_count": 31
+}

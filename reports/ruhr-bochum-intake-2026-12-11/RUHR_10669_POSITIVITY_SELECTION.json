@@ -1,0 +1,401 @@
+{
+  "sample": "0010669",
+  "filter": "Retain a site only if all30 recorded R values are strictlypositive",
+  "site_count": 342,
+  "retained": 248,
+  "removed": 94,
+  "removed_fraction": 0.27485380116959063,
+  "removed_sign_groups": {
+    "mixed": 87,
+    "all_negative": 7
+  },
+  "sources": {
+    "normalized_composition": {
+      "url": "https://zenodo.org/records/15754300/files/EDX%20Data.zip?download=1",
+      "bytes": 986795,
+      "sha256": "19bf1110affe56014fd30adfca1b731694a029d88d14cc8c5aa9875d6137db3e"
+    },
+    "resistance": {
+      "url": "https://db.mdi.ruhr-uni-bochum.de/file/download/115585",
+      "bytes": 790540,
+      "sha256": "a51f4c32bb0c5a7fc00240be157f61ce543ccbab41a34b6656f8cbe7061a6ab7"
+    }
+  },
+  "composition_order": [
+    "Co",
+    "Ni",
+    "La"
+  ],
+  "composition_summaries": {
+    "all": {
+      "count": 331,
+      "mean_metal_fraction": [
+        0.34897922243541596,
+        0.15983019157037273,
+        0.49119058599421134
+      ],
+      "min_metal_fraction": [
+        0.0009990009990009992,
+        0.07692307692307693,
+        0.1781781781781782
+      ],
+      "max_metal_fraction": [
+        0.7032967032967034,
+        0.253,
+        0.912
+      ],
+      "fraction_quantiles_0_25_50_75_100": [
+        [
+          0.0009990009990009992,
+          0.07692307692307693,
+          0.1781781781781782
+        ],
+        [
+          0.22,
+          0.1305,
+          0.349
+        ],
+        [
+          0.36200000000000004,
+          0.15684315684315683,
+          0.488
+        ],
+        [
+          0.478,
+          0.1855925925925926,
+          0.5927972972972972
+        ],
+        [
+          0.7032967032967034,
+          0.253,
+          0.912
+        ]
+      ]
+    },
+    "retained": {
+      "count": 248,
+      "mean_metal_fraction": [
+        0.42834262982650095,
+        0.15893633287181672,
+        0.41272103730168247
+      ],
+      "min_metal_fraction": [
+        0.158,
+        0.1008991008991009,
+        0.1781781781781782
+      ],
+      "max_metal_fraction": [
+        0.7032967032967034,
+        0.253,
+        0.619
+      ],
+      "fraction_quantiles_0_25_50_75_100": [
+        [
+          0.158,
+          0.1008991008991009,
+          0.1781781781781782
+        ],
+        [
+          0.3255057442557443,
+          0.126,
+          0.30382582582582585
+        ],
+        [
+          0.4112057057057057,
+          0.15392307692307694,
+          0.4365
+        ],
+        [
+          0.52425,
+          0.185,
+          0.50975
+        ],
+        [
+          0.7032967032967034,
+          0.253,
+          0.619
+        ]
+      ]
+    },
+    "removed": {
+      "count": 83,
+      "mean_metal_fraction": [
+        0.11184518589337863,
+        0.16250099828413078,
+        0.7256538158224902
+      ],
+      "min_metal_fraction": [
+        0.0009990009990009992,
+        0.07692307692307693,
+        0.5710000000000001
+      ],
+      "max_metal_fraction": [
+        0.267,
+        0.221,
+        0.912
+      ],
+      "fraction_quantiles_0_25_50_75_100": [
+        [
+          0.0009990009990009992,
+          0.07692307692307693,
+          0.5710000000000001
+        ],
+        [
+          0.02148951048951049,
+          0.1375,
+          0.6436768231768232
+        ],
+        [
+          0.109,
+          0.166,
+          0.7240000000000001
+        ],
+        [
+          0.1789105894105894,
+          0.1904050949050949,
+          0.8034024024024025
+        ],
+        [
+          0.267,
+          0.221,
+          0.912
+        ]
+      ]
+    }
+  },
+  "position_summaries_mm": {
+    "all": {
+      "centroid": [
+        0.0,
+        0.9210526315789473
+      ],
+      "min": [
+        -45.0,
+        -40.5
+      ],
+      "max": [
+        45.0,
+        45.0
+      ]
+    },
+    "retained": {
+      "centroid": [
+        8.51008064516129,
+        7.747983870967742
+      ],
+      "min": [
+        -45.0,
+        -40.5
+      ],
+      "max": [
+        45.0,
+        45.0
+      ]
+    },
+    "removed": {
+      "centroid": [
+        -22.45212765957447,
+        -17.090425531914892
+      ],
+      "min": [
+        -45.0,
+        -40.5
+      ],
+      "max": [
+        0.0,
+        9.0
+      ]
+    }
+  },
+  "composition_tercile_retention": {
+    "Co": {
+      "cutpoints": [
+        0.275,
+        0.426
+      ],
+      "groups": [
+        {
+          "tercile": 1,
+          "sites": 110,
+          "retained": 27,
+          "removed": 83,
+          "retained_fraction": 0.24545454545454545
+        },
+        {
+          "tercile": 2,
+          "sites": 110,
+          "retained": 110,
+          "removed": 0,
+          "retained_fraction": 1.0
+        },
+        {
+          "tercile": 3,
+          "sites": 111,
+          "retained": 111,
+          "removed": 0,
+          "retained_fraction": 1.0
+        }
+      ]
+    },
+    "Ni": {
+      "cutpoints": [
+        0.13813813813813816,
+        0.174
+      ],
+      "groups": [
+        {
+          "tercile": 1,
+          "sites": 110,
+          "retained": 89,
+          "removed": 21,
+          "retained_fraction": 0.8090909090909091
+        },
+        {
+          "tercile": 2,
+          "sites": 108,
+          "retained": 79,
+          "removed": 29,
+          "retained_fraction": 0.7314814814814815
+        },
+        {
+          "tercile": 3,
+          "sites": 113,
+          "retained": 80,
+          "removed": 33,
+          "retained_fraction": 0.7079646017699115
+        }
+      ]
+    },
+    "La": {
+      "cutpoints": [
+        0.41600000000000004,
+        0.5655655655655656
+      ],
+      "groups": [
+        {
+          "tercile": 1,
+          "sites": 110,
+          "retained": 110,
+          "removed": 0,
+          "retained_fraction": 1.0
+        },
+        {
+          "tercile": 2,
+          "sites": 110,
+          "retained": 110,
+          "removed": 0,
+          "retained_fraction": 1.0
+        },
+        {
+          "tercile": 3,
+          "sites": 111,
+          "retained": 28,
+          "removed": 83,
+          "retained_fraction": 0.25225225225225223
+        }
+      ]
+    }
+  },
+  "spatial_quartile_retention": {
+    "x": {
+      "cutpoints_mm": [
+        -18.0,
+        0.0,
+        18.0
+      ],
+      "groups": [
+        {
+          "quartile": 1,
+          "sites": 82,
+          "retained": 30,
+          "removed": 52,
+          "retained_fraction": 0.36585365853658536
+        },
+        {
+          "quartile": 2,
+          "sites": 79,
+          "retained": 43,
+          "removed": 36,
+          "retained_fraction": 0.5443037974683544
+        },
+        {
+          "quartile": 3,
+          "sites": 80,
+          "retained": 74,
+          "removed": 6,
+          "retained_fraction": 0.925
+        },
+        {
+          "quartile": 4,
+          "sites": 101,
+          "retained": 101,
+          "removed": 0,
+          "retained_fraction": 1.0
+        }
+      ]
+    },
+    "y": {
+      "cutpoints_mm": [
+        -18.0,
+        0.0,
+        18.0
+      ],
+      "groups": [
+        {
+          "quartile": 1,
+          "sites": 75,
+          "retained": 35,
+          "removed": 40,
+          "retained_fraction": 0.4666666666666667
+        },
+        {
+          "quartile": 2,
+          "sites": 82,
+          "retained": 44,
+          "removed": 38,
+          "retained_fraction": 0.5365853658536586
+        },
+        {
+          "quartile": 3,
+          "sites": 84,
+          "retained": 68,
+          "removed": 16,
+          "retained_fraction": 0.8095238095238095
+        },
+        {
+          "quartile": 4,
+          "sites": 101,
+          "retained": 101,
+          "removed": 0,
+          "retained_fraction": 1.0
+        }
+      ]
+    }
+  },
+  "composition_validity": {
+    "finite_nonnegative_positive_sum": 331,
+    "all_three_metals_strictly_positive": 331,
+    "negative_entry_counts_by_element": {
+      "Co": 11,
+      "Ni": 0,
+      "La": 0
+    },
+    "R_allpositive_with_valid_composition": 248,
+    "joint_R_and_all_metals_strictpositive_retained": 248
+  },
+  "composition_coverage_population": "Only finite nonnegative positive-total metal-composition rows; resistance-only counts/positions retain all342sites",
+  "no_model_fit": true,
+  "no_resistance_target_or_site_aggregation_defined": true,
+  "retained_convex_hull_area_fraction": {
+    "composition_Co_Ni_plane_valid_rows_only": 0.5928385745346519,
+    "wafer_xy_plane": 0.8322784810126582
+  },
+  "limitations": [
+    "All-positive is a hypothetical eligibility rule, not a validated instrument-quality criterion.",
+    "Sign changes can reflect voltage offset/contact/current-level behavior; this audit does not establish their cause.",
+    "Composition and wafer position covary in this gradient library, so their associations are not independent explanations.",
+    "Published normalized metal entries include negatives; none are clipped, and composition-coverage summaries explicitly condition on valid composition rows.",
+    "Convex-hull coverage measures outer envelope only and does not detect every interior hole.",
+    "No performance comparison, target transformation or recommendation to discard these sites is made."
+  ]
+}

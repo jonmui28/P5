@@ -1,0 +1,5 @@
+# Experiment 72 authorization
+
+The researcher authorized the proposed measured replication on fresh independently deposited HTEM wafers. Use the recorded direct optical gap, with the same property budget and matched initial measurements across composition expected improvement, intact acquired-XRD expected improvement and the composition-local reassignment control. Compare terminal outcomes after the full twenty measurements. Use only the initial acquired observations to estimate the extra predictive information from spectra and the composition-only policy's room to improve.
+
+Freeze the physical specimen joins, eligibility rule, complete cohort, decision policy, diagnostic definitions and inferential scope before evaluating replay outcomes. Additional starts on a wafer share that wafer. The study uses independently reviewed code and at most one 45-minute Locust allocation with eight CPUs and 16 GiB. The worker has a 2,400-second limit and the evidence has fixed bounds. Approval of an exact packet is required within three review iterations. Close with a numbered report and verified P5 GitHub publication.

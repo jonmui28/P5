@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "8183fa17d8cb7e011fcdeaadeaf8c80a48e52649a51a35235ad9c902e279bb60",
+  "created_at": "2026-12-12T08:52:36.518162+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "412feabf523995293d967d7ad3c22136209f49ac892bf10f30c6e00b1ae315bf",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Recommend Experiment 85 as a matched comparison of fixed E73 peak descriptors and acquired-only raw PCA1 on the two measured Ba–Cu–S pools from Experiment 83. Predeclare pool A as primary because composition-only expected improvement (EI) left 0.09178 eV of mean regret there at measurement 20. Report pool B descriptively. Its corresponding mean regret was 0.00156 eV. This design tests whether the choice of XRD representation changes the value of correct site pairing on a measured task with room for improvement.\",\n      \"evidence_ids\": [\"p5:e83:published-result\"]\n    },\n    {\n      \"claim\": \"In Experiment 83 pool A, intact PCA1 reduced mean final regret by 0.07728 eV versus composition EI and by 0.00849 eV versus the mean of eight within-wafer shuffles. Both registered margins held after omitting any one start. The pairing advantage was concentrated: intact beat the shuffle average on 4 of 32 starts and tied it on the other 28. Within each start, all policies shared six initial observations and a budget of 20 property measurements.\",\n      \"evidence_ids\": [\"p5:e83:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 84 found a small pairing advantage on the joint seven-wafer task. Intact XRD reduced final regret by 0.00051 eV versus the shuffle average and 0.00094 eV versus composition EI. Composition EI left only 0.00437 eV of mean regret, making a 0.05 eV direct gain impossible on those starts. Experiment 84 reused Experiment 83’s wafers and XRD processing but changed the candidate pool, optimum and starting design. The difference between experiments cannot isolate an effect of pooling wafers.\",\n      \"evidence_ids\": [\"p5:e83:published-result\", \"p5:e84:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 82 showed that coupling strength can change final regret under a controlled synthetic law. Raising coupling from 0.80 to 0.96 increased the learned policy’s gain over composition EI by 0.0300 generating-target standard deviations on matched worlds, with a paired 95% interval of 0.0200 to 0.0405. Both strengths shared targets, starting sites, underlying innovations and measurement budgets. Whether measured XRD descriptors reveal a comparable relationship remains open.\",\n      \"evidence_ids\": [\"p5:e82:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"For Experiment 85, use 16 fresh starts per pool. Within each start, give all 19 arms the same six initial sites and observations, the same 20-measurement budget and matched random seeds for any shared randomized steps. Retain the wafer-blocked covariance and the same eight within-wafer maps for both representations. Freeze feature processing before replay and expose XRD only after site commitment. The proposed 608 replays still require a representation-wrapper audit and a study-specific runtime bound.\",\n    \"At measurement 20, compute each representation’s pairing gain as mean shuffled regret minus intact regret, averaging the eight maps within each start. The primary comparison is peak pairing gain minus PCA1 pairing gain on the same pool A starts. Report absolute regrets and each intact arm’s gain over composition alongside that difference. These observations distinguish better intact decisions from a larger contrast caused by worse shuffled decisions.\",\n    \"Pool A was chosen using Experiment 83 outcomes. Fresh starts test sensitivity on the same measured surface, and the eight maps reuse the same spectra. Report per-start and per-map results and leave-one-start-out means. Independent measured tasks would be needed to establish whether the preferred representation transfers.\"\n  ],\n  \"competing_explanations\": [\n    \"Fixed peaks may retain property-relevant diffraction features that raw PCA1 underweights. A larger peak pairing gain accompanied by lower intact peak regret than intact PCA1 regret would support that explanation on pool A.\",\n    \"Both representations may exploit information that survives within-wafer shuffling, including composition-associated spectral variation. Similar gains over composition for intact and shuffled arms, with little difference between their pairing gains, would support that account.\",\n    \"A few starts may determine the apparent representation advantage, or composition EI may already reach the optimum on most fresh starts. Concentrated per-start gains would identify start sensitivity. Low composition regret would place a numerical ceiling on the direct gain the comparison could reveal.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "c8a0629314970df01237fd6d2955cedbcd5208fb5593be4e1364e20e5c014757",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"bacus-fixed-peak-visibility-test\",\n  \"question\": null,\n  \"rationale\": \"Use one of the two remaining slots for Experiment 85 to compare fixed E73 peak descriptors with acquired-only raw PCA1 on the same measured Ba–Cu–S pools. Predeclare pool A as primary based on E83. Composition-only EI left 0.09178 eV of mean final regret there. Intact PCA1 gained 0.07728 eV over composition but only 0.00849 eV over the shuffle average, with that pairing gain coming from 4 of 32 starts. Report pool B descriptively. Its composition regret was 0.00156 eV, and E84’s seven-wafer task also left little room for improvement at 0.00437 eV.\\n\\nUse 16 fresh starts per pool and 19 arms per start: composition EI, each intact representation, and the same eight within-wafer shuffle maps for each representation. Match the six initial sites and property observations, shared random seeds, wafer-blocked covariance, and 20-measurement budget. Freeze feature-processing rules before replay, fit PCA1 only on acquired spectra, and reveal XRD only after site commitment. Audit both representation implementations and verify the runtime bound for all 608 replays before execution.\\n\\nUse final simple regret at measurement 20 as the sole endpoint. Within each start, compute each representation’s pairing gain as mean regret across its eight shuffles minus its intact regret. The primary contrast is the mean of peak minus PCA1 pairing gain across pool A starts. Report absolute arm regrets, each intact arm’s gain over composition, per-start and per-map effects, and leave-one-start-out means. Fresh starts assess sensitivity on these reused surfaces. Transfer to independent measured tasks remains open.\",\n  \"evidence_ids\": [\n    \"p5:e83:published-result\",\n    \"p5:e84:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"A larger positive pairing gain for peaks, together with lower intact regret than both PCA1 and composition EI, would support using fixed peaks to exploit site-specific XRD on pool A. The reverse pattern would favor PCA1.\",\n    \"If peaks have a larger pairing gain solely because their shuffled arms perform worse, the contrast would show greater sensitivity to mispairing without an improvement in intact search.\",\n    \"If intact and shuffled arms improve similarly over composition for both representations, the result would be consistent with useful spectral information surviving within-wafer shuffling, including composition-associated variation.\",\n    \"A contrast driven by one start or one map would make the apparent ranking sensitive to that choice. If fresh-start composition regret is small, its measured value bounds the direct gain either representation could achieve.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Recommend Experiment 85 as a matched comparison of fixed E73 peak descriptors and acquired-only raw PCA1 on the two measured Ba–Cu–S pools from Experiment 83. Predeclare pool A as primary because composition-only expected improvement (EI) left 0.09178 eV of mean regret there at measurement 20. Report pool B descriptively. Its corresponding mean regret was 0.00156 eV. This design tests whether the choice of XRD representation changes the value of correct site pairing on a measured task with room for improvement.",
+        "evidence_ids": [
+          "p5:e83:published-result"
+        ]
+      },
+      {
+        "claim": "In Experiment 83 pool A, intact PCA1 reduced mean final regret by 0.07728 eV versus composition EI and by 0.00849 eV versus the mean of eight within-wafer shuffles. Both registered margins held after omitting any one start. The pairing advantage was concentrated: intact beat the shuffle average on 4 of 32 starts and tied it on the other 28. Within each start, all policies shared six initial observations and a budget of 20 property measurements.",
+        "evidence_ids": [
+          "p5:e83:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 84 found a small pairing advantage on the joint seven-wafer task. Intact XRD reduced final regret by 0.00051 eV versus the shuffle average and 0.00094 eV versus composition EI. Composition EI left only 0.00437 eV of mean regret, making a 0.05 eV direct gain impossible on those starts. Experiment 84 reused Experiment 83’s wafers and XRD processing but changed the candidate pool, optimum and starting design. The difference between experiments cannot isolate an effect of pooling wafers.",
+        "evidence_ids": [
+          "p5:e83:published-result",
+          "p5:e84:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 82 showed that coupling strength can change final regret under a controlled synthetic law. Raising coupling from 0.80 to 0.96 increased the learned policy’s gain over composition EI by 0.0300 generating-target standard deviations on matched worlds, with a paired 95% interval of 0.0200 to 0.0405. Both strengths shared targets, starting sites, underlying innovations and measurement budgets. Whether measured XRD descriptors reveal a comparable relationship remains open.",
+        "evidence_ids": [
+          "p5:e82:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "For Experiment 85, use 16 fresh starts per pool. Within each start, give all 19 arms the same six initial sites and observations, the same 20-measurement budget and matched random seeds for any shared randomized steps. Retain the wafer-blocked covariance and the same eight within-wafer maps for both representations. Freeze feature processing before replay and expose XRD only after site commitment. The proposed 608 replays still require a representation-wrapper audit and a study-specific runtime bound.",
+      "At measurement 20, compute each representation’s pairing gain as mean shuffled regret minus intact regret, averaging the eight maps within each start. The primary comparison is peak pairing gain minus PCA1 pairing gain on the same pool A starts. Report absolute regrets and each intact arm’s gain over composition alongside that difference. These observations distinguish better intact decisions from a larger contrast caused by worse shuffled decisions.",
+      "Pool A was chosen using Experiment 83 outcomes. Fresh starts test sensitivity on the same measured surface, and the eight maps reuse the same spectra. Report per-start and per-map results and leave-one-start-out means. Independent measured tasks would be needed to establish whether the preferred representation transfers."
+    ],
+    "competing_explanations": [
+      "Fixed peaks may retain property-relevant diffraction features that raw PCA1 underweights. A larger peak pairing gain accompanied by lower intact peak regret than intact PCA1 regret would support that explanation on pool A.",
+      "Both representations may exploit information that survives within-wafer shuffling, including composition-associated spectral variation. Similar gains over composition for intact and shuffled arms, with little difference between their pairing gains, would support that account.",
+      "A few starts may determine the apparent representation advantage, or composition EI may already reach the optimum on most fresh starts. Concentrated per-start gains would identify start sensitivity. Low composition regret would place a numerical ceiling on the direct gain the comparison could reveal."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "bacus-fixed-peak-visibility-test",
+    "question": null,
+    "rationale": "Use one of the two remaining slots for Experiment 85 to compare fixed E73 peak descriptors with acquired-only raw PCA1 on the same measured Ba–Cu–S pools. Predeclare pool A as primary based on E83. Composition-only EI left 0.09178 eV of mean final regret there. Intact PCA1 gained 0.07728 eV over composition but only 0.00849 eV over the shuffle average, with that pairing gain coming from 4 of 32 starts. Report pool B descriptively. Its composition regret was 0.00156 eV, and E84’s seven-wafer task also left little room for improvement at 0.00437 eV.\n\nUse 16 fresh starts per pool and 19 arms per start: composition EI, each intact representation, and the same eight within-wafer shuffle maps for each representation. Match the six initial sites and property observations, shared random seeds, wafer-blocked covariance, and 20-measurement budget. Freeze feature-processing rules before replay, fit PCA1 only on acquired spectra, and reveal XRD only after site commitment. Audit both representation implementations and verify the runtime bound for all 608 replays before execution.\n\nUse final simple regret at measurement 20 as the sole endpoint. Within each start, compute each representation’s pairing gain as mean regret across its eight shuffles minus its intact regret. The primary contrast is the mean of peak minus PCA1 pairing gain across pool A starts. Report absolute arm regrets, each intact arm’s gain over composition, per-start and per-map effects, and leave-one-start-out means. Fresh starts assess sensitivity on these reused surfaces. Transfer to independent measured tasks remains open.",
+    "evidence_ids": [
+      "p5:e83:published-result",
+      "p5:e84:published-result"
+    ],
+    "expected_outcomes": [
+      "A larger positive pairing gain for peaks, together with lower intact regret than both PCA1 and composition EI, would support using fixed peaks to exploit site-specific XRD on pool A. The reverse pattern would favor PCA1.",
+      "If peaks have a larger pairing gain solely because their shuffled arms perform worse, the contrast would show greater sensitivity to mispairing without an improvement in intact search.",
+      "If intact and shuffled arms improve similarly over composition for both representations, the result would be consistent with useful spectral information surviving within-wafer shuffling, including composition-associated variation.",
+      "A contrast driven by one start or one map would make the apparent ranking sensitive to that choice. If fresh-start composition regret is small, its measured value bounds the direct gain either representation could achieve."
+    ],
+    "method_proposal": null
+  }
+}

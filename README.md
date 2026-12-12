@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 84 completed 320 replays on one 308-site Ba–Cu–S search task. Intact-minus-composition mean final regret was -0.00094 eV, and intact-minus-shuffled mean final regret was -0.00051 eV. Composition EI mean final regret was 0.00437 eV. Composition EI left too little mean final regret to reach the registered direct margin.
+Experiment 85 completed 608 matched replays comparing fixed peak descriptors and raw PCA1. In primary pool A, peak minus raw pairing gain was -0.01828 eV. The intact-search contribution was -0.00725 eV and the shuffle-control contribution was -0.01103 eV. Raw PCA1 had the larger pairing gain and lower intact final regret in pool A. In descriptive pool B, peak minus raw pairing gain was +0.00141 eV.
 
+- [Experiment 85 report and evidence](experiments/0085-p5-bacus-peak-visibility.md)
+- [Current conclusions and scope](reports/current-state-e85.md)
 - [Experiment 84 report and evidence](experiments/0084-p5-bacus-seven-context-search.md)
-- [Current conclusions and scope](reports/current-state-e84.md)
 - [Experiment 83 report and evidence](experiments/0083-p5-bacus-cross-process-search.md)
 - [Experiment 82 report and evidence](experiments/0082-p5-conditional-coupling-strength.md)
 - [Experiment 81 report and evidence](experiments/0081-p5-batch-transfer-opportunity.md)
@@ -31,7 +32,7 @@ Experiment 84 completed 320 replays on one 308-site Ba–Cu–S search task. Int
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–84](experiments/INDEX.md)
+- [Numbered experiment reports 1–85](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 84: Can acquired XRD help a joint search across seven measured Ba–Cu–S wafers?](0084-p5-bacus-seven-context-search.md)
+[Experiment 85: Do fixed diffraction peak descriptors improve acquired XRD optimization on measured Ba–Cu–S?](0085-p5-bacus-peak-visibility.md)
 
 Recorded status: `science_complete`.
 

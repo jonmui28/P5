@@ -1,8 +1,8 @@
 {
   "verified": true,
   "repository": "https://github.com/jonmui28/P5",
-  "verified_commit": "98c7839d16489f919c1856cc8e0d035a6a0b853b",
-  "remote_tree_sha": "b4abfcbaf07968d4d4d7d791b5eb03673c0b6729",
+  "verified_commit": "4616c9e9e2fd12e402ab22e538597cf1b04d1e81",
+  "remote_tree_sha": "ce95a5a05c131bec9c740dc81d07633b6fb4817b",
   "archives": [
     {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
@@ -243,6 +243,13 @@
       "verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0080-coupling-learnability.zip",
+      "bytes": 41857460,
+      "sha256": "6fd730fb7415fb4009e8010705acd5bb87e72af49281303fac81a6a6b05e2fe0",
+      "git_blob_sha": "cfc89b48b617fb42dfe54369cc05041a34d290b7",
+      "verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -299,7 +306,7 @@
       "verified": true
     }
   ],
-  "archive_count": 42,
-  "total_archive_bytes": 1451768444,
+  "archive_count": 43,
+  "total_archive_bytes": 1493625904,
   "verification_method": "GitHub commit-bound tree blob hashes and bytes match local Git blobs and SHA-256 manifests."
 }

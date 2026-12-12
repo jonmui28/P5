@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 90 compared fixed partial pooling on 1,024 paired synthetic worlds. Partial pooling gained +0.03418 target SD over separate fits with uniform signs and +0.02235 over full pooling with mixed signs. The registered compromise was supported. Its practical direct-and-pairing gain was unresolved under uniform signs and excluded under mixed signs.
+Experiment 91 completed 384 measured replays on the two reused Co–Sn–Ta pools. In primary pool A, partial pooling gained +0.18825 eV over composition, -0.07654 eV over its shuffles, +0.00000 eV over pooled XRD, and +0.22025 eV over separate fits. At least one registered primary margin fell short on the full means. The full pooled fit gained +0.18825 eV over composition on those starts.
 
+- [Experiment 91 report and evidence](experiments/0091-p5-cosnta-measured-partial-pooling.md)
+- [Current conclusions and scope](reports/current-state-e91.md)
 - [Experiment 90 report and evidence](experiments/0090-p5-partial-pooling-sign-variation.md)
-- [Current conclusions and scope](reports/current-state-e90.md)
 - [Experiment 89 report and evidence](experiments/0089-p5-cosnta-context-transfer.md)
 - [Experiment 88 report and evidence](experiments/0088-p5-znsnn-grouped-context-transfer.md)
 - [Experiment 87 report and evidence](experiments/0087-p5-cuzno-context-coupling.md)
@@ -37,7 +38,7 @@ Experiment 90 compared fixed partial pooling on 1,024 paired synthetic worlds. P
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–90](experiments/INDEX.md)
+- [Numbered experiment reports 1–91](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

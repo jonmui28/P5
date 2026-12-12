@@ -1,8 +1,8 @@
 {
   "verified": true,
   "repository": "https://github.com/jonmui28/P5",
-  "verified_commit": "5769d2e4de5de85680d26380f5e0fd7bde6f4040",
-  "remote_tree_sha": "b0c76970bad2b24072cf79de783b62b789ef74a8",
+  "verified_commit": "5f8b79909bc70bc2d27ba051403949fc835d584b",
+  "remote_tree_sha": "ca7044db7d6f53bcd7f3e105e27fa79224d65434",
   "archives": [
     {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
@@ -348,6 +348,13 @@
       "verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0095-cosnta-unused-deposition-holdout.zip",
+      "bytes": 3482566,
+      "sha256": "eb1607200480da8f3b8c45bb251c98194c8b887dcd6a54a3b106ad74b20fc6b8",
+      "git_blob_sha": "4e33367d4606cfc00ef958750c6da9e4ab743761",
+      "verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -404,7 +411,7 @@
       "verified": true
     }
   ],
-  "archive_count": 57,
-  "total_archive_bytes": 1670689497,
+  "archive_count": 58,
+  "total_archive_bytes": 1674172063,
   "verification_method": "GitHub commit-bound tree blob hashes and bytes match local Git blobs and SHA-256 manifests."
 }

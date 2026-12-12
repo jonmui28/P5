@@ -1,8 +1,8 @@
 {
   "verified": true,
   "repository": "https://github.com/jonmui28/P5",
-  "verified_commit": "e16c5b6436b54398f7bc8571321dafd216317958",
-  "remote_tree_sha": "902b1b7533dab94a33e7c810dfc6e52e9afbf9e4",
+  "verified_commit": "26a4fc9cffb4ea07d9ac407f433c072197052513",
+  "remote_tree_sha": "b88958066608f3a6625f67cf3bcfeaae924ea669",
   "archives": [
     {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
@@ -257,6 +257,13 @@
       "verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0082-conditional-coupling-strength.zip",
+      "bytes": 18764888,
+      "sha256": "d290b02a9b0063305724e7dab67ea7d56cbf02842a537dfbbe867c87798932ad",
+      "git_blob_sha": "7753d6c9dae07527ef319aa6fb807d8842436215",
+      "verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -313,7 +320,7 @@
       "verified": true
     }
   ],
-  "archive_count": 44,
-  "total_archive_bytes": 1518562686,
+  "archive_count": 45,
+  "total_archive_bytes": 1537327574,
   "verification_method": "GitHub commit-bound tree blob hashes and bytes match local Git blobs and SHA-256 manifests."
 }

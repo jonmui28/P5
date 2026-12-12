@@ -1,0 +1,102 @@
+{
+  "status": "budget_exhausted",
+  "remaining_experiments": 0,
+  "evidence_sha256": "6c85648c0fac014bd73b6c53cbe10b68a50a05f8ca38a85630058ce4c1699d3a",
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiments 97–106 found cases where acquired XRD lowered final best-observed simple regret at 20 property measurements. They did not validate an acquired-only rule for identifying those cases prospectively. Three conditions mattered: composition-only search had to leave room for a practical gain, correctly paired site spectra had to improve on matched controls, and the policy had to learn enough from spectra at committed sites to improve its remaining choices. The campaign established these as retrospective checks. It did not establish a cutoff that predicts all three from the six initial observations.",
+        "evidence_ids": [
+          "p5:e97:published-result",
+          "p5:e99:published-result",
+          "p5:e101:published-result",
+          "p5:e102:published-result",
+          "p5:e103:published-result",
+          "p5:e104:published-result",
+          "p5:e105:published-result",
+          "p5:e106:published-result"
+        ]
+      },
+      {
+        "claim": "Experiments 97 and 98 show why the composition baseline and pairing control answer different questions. In Experiment 97’s Co–Sn–Ta pool A, raw XRD lowered regret by 0.15636 eV versus remapped spectra but raised it by 0.02525 eV versus composition. Fixed peaks also fell short, and none of the four pool–representation combinations met the joint criterion. In Experiment 98, peaks improved on raw XRD by 0.00713 eV on unused Zn–Sn–N depositions. Composition-only regret was already 0.04113 eV, which put a 0.05 eV direct gain out of reach.",
+        "evidence_ids": [
+          "p5:e97:published-result",
+          "p5:e98:published-result"
+        ]
+      },
+      {
+        "claim": "The frozen six-pair rule missed all three practical margins taken together on all 12 previously studied tasks in Experiment 99 and both unused-deposition Cr–Mn–O tasks in Experiment 100. Composition left more than 0.05 eV of regret on 9 of 12 and 1 of 2 tasks, respectively. Always using raw XRD cleared its own direct and pairing margins on two Experiment 99 tasks. The rule selected XRD on 38 of 96 starts in Experiment 99 and 23 of 32 in Experiment 100, so it was exercised on both sets.",
+        "evidence_ids": [
+          "p5:e99:published-result",
+          "p5:e100:published-result"
+        ]
+      },
+      {
+        "claim": "In Experiment 101, the six- and ten-pair rules chose between the same two continuations, each with ten property measurements remaining. The ten-pair rule lowered mean final regret on 2 of 12 tasks, and only one advantage survived omission of every individual start. Neither rule met the practical criterion. Even an evaluator choosing the better continuation in hindsight had a bound above 0.05 eV on only 1 of 12 tasks. On Co–Sn–Ta A, the ten-pair rule gained 0.28500 eV over the six-pair rule but only 0.00600 eV over composition.",
+        "evidence_ids": [
+          "p5:e101:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 102’s clearest representation benefit occurred on Zn–Sn–N D. Removing the composition-associated component of XRD lowered final regret by 0.06225 eV versus composition, 0.05137 eV versus matched maps and 0.05900 eV versus intact raw XRD. This was the only one of six tasks where residual XRD met both practical and incremental criteria. In Experiment 103 it met both on 0 of 4 disjoint holdouts. Three holdouts lacked 0.05 eV of room. On the fourth, Cr–Mn–O A, residual XRD gained 0.00892 eV over composition despite 0.07533 eV of room.",
+        "evidence_ids": [
+          "p5:e102:published-result",
+          "p5:e103:published-result"
+        ]
+      },
+      {
+        "claim": "A six-scan reconstruction score did not reliably select the better XRD representation. In Experiment 103, positive scores accompanied larger residual-over-raw gains on all three holdouts containing both score signs. In Experiment 104, the corresponding difference averaged −0.01699 eV across seven tasks containing both signs. The frozen selector met its practical criterion on 2 of 10 tasks, tied a fixed fit on both, and beat both fixed fits on none. One of the two practical results survived every single-start and single-map omission.",
+        "evidence_ids": [
+          "p5:e103:published-result",
+          "p5:e104:published-result"
+        ]
+      },
+      {
+        "claim": "In Experiment 105, calibrating the six-pair cutoff on two materials selected composition only for the third in all three held-out folds. With materials weighted equally, calibration lowered regret by 0.00571 eV versus the zero-cutoff rule and exactly 0 eV versus composition. All 12 tasks missed the practical criterion. The observed improvement came from avoiding some XRD choices.",
+        "evidence_ids": [
+          "p5:e105:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 106 isolated initial coverage in 512 paired synthetic worlds. Informative and independent sources shared the target field, source marginal covariance and paid panel inputs. Each schedule used its own matched composition baseline and the same 20-property budget, including six starts. Panel-only gate decisions were identical in every pair. With dispersed starts, the gate adopted informative XRD in 280 worlds and independent XRD in 156. Dispersion changed the gate’s final-regret gain by +0.00150 target SD over composition and −0.00812 over the independent source. Both paired 95% intervals crossed zero. Dispersion improved source discrimination, while the joint criterion requiring improved final regret remained unmet.",
+        "evidence_ids": [
+          "p5:e106:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 106 also distinguished available information from what the tested policies could learn. With dispersed starts, the evaluator-only exact-covariance benchmark gained 0.08101 target SD over composition, with a paired 95% interval of [0.05745, 0.10546]. Its known-zero control reproduced composition in every world. The benchmark cleared the 0.05 target-SD practical margin with dispersed starts and remained unresolved with panel-only starts. The joint practical gain was excluded for both the pooled learner and the six-pair gate under both schedules.",
+        "evidence_ids": [
+          "p5:e106:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The decision-changing question is whether information available at site commitment can identify a task where exact XRD pairing yields a practical gain. Evidence that would change the conclusion is a frozen rule that succeeds on disjoint measured depositions with sufficient composition-only regret, improves on the fixed alternatives and independently scored matched controls, and retains the advantage across start and map omissions.",
+      "Measured holdout coverage is thin where a practical gain is attainable. Only one of Experiment 103’s four holdouts could support a direct gain above 0.05 eV. The other three establish a ceiling on improvement but leave the usefulness of their spectra on a harder search task unresolved.",
+      "The measured summaries report within-experiment controls and varying numbers of starts, but do not enumerate every initial site and random seed across experiments. Reused pools therefore support comparisons within their replay blocks. Differences between block means cannot be attributed solely to the policy change, and repeated uses of one pool do not provide independent material replications.",
+      "The exact-covariance benchmark uses generator knowledge. Its result establishes an opportunity in the specified synthetic worlds. Whether a measured-material learner can recover a comparably useful relationship from acquired observations remains open."
+    ],
+    "competing_explanations": [
+      "Some searches finish too close to the archive optimum for XRD to deliver a practical gain. Others have ample room but weak or unusable pairing information. Composition-only final regret distinguishes the first case. On tasks with room, paired comparisons of intact XRD against both composition and remapped spectra distinguish a useful site-specific contribution.",
+      "A representation can appear to improve pairing because its mapped controls perform worse. In Experiment 102’s Co–Sn–Ta A, raw and residual XRD had identical intact regret while the pairing contrast shifted by −0.22897 eV. The intact-policy and mapped-control regrets must both be examined to attribute a change to better search.",
+      "A six-site panel can miss an informative region, or the learner can detect a relationship yet fail to exploit it in the remaining measurements. Experiment 106 observed better adoption discrimination after dispersing the starts and a persistent final-regret gap to exact covariance. In measured data, stable gains over both composition and matched controls on new starts would distinguish actionable learning from detection alone.",
+      "Apparent selector success can come from copying a strong fixed policy or avoiding a harmful choice. Experiments 104 and 105 observed both patterns. A repeatable advantage over each fixed alternative on held-out tasks would distinguish useful prospective selection from those explanations."
+    ]
+  },
+  "invocation": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 2,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+    "web_search": "disabled",
+    "input_sha256": "dcdde46547f58cb324b274fe929812a72bfeec26ef697aac9b25e3fd576da453",
+    "timeout_seconds": 420,
+    "exit_code": 0
+  }
+}

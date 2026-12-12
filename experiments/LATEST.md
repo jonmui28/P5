@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 76: Does acquired XRD help optimize coercivity on the Sm–Fe–V wafer?](0076-p5-smfev-xrd.md)
+[Experiment 77: Does correct XRD pairing improve terminal regret on Sm–Fe–V?](0077-p5-pairing-replication.md)
 
 Recorded status: `science_complete`.
 

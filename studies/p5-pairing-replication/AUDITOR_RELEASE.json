@@ -1,0 +1,17 @@
+{
+  "schema_version": "p5_e77_postlaunch_auditor_release_v1",
+  "experiment_number": 77,
+  "status": "fixed_before_outcome_unblinding",
+  "config_sha256": "944796708292d4fdb6c679dc1762e682415195aebb1f85822a36c2e315c73a24",
+  "prelaunch_approval_sha256": "4c33974b15f83ff48a455a12ae25f810786d19fa81b64e3c093301a1743bb469",
+  "prelaunch_freeze_sha256": "be69f7faef117bac6c325685ebe9855e46fbc90ef79304c78dfdd7acc5569f29",
+  "files_sha256": {
+    "audit_e77.py": "1afd6397240df8783a4e2e975fb8e2abe6a862bf73085e44ef901f86f1f3e56a",
+    "e76_audit_math.py": "a83ddc63e6c9b8e48f42e2cde7067c570922f9c961545593310430d18fc0a8c5",
+    "e77_audit_math.py": "0945588f7f5e2aefb9c631953b870d8afc0c348746a094cec2c8afbf2df49e78",
+    "e77_transport_audit.py": "7855b7d08346e45a2a283cd61307ac0f34d01e033d2ff7bce547e344ce21fab0",
+    "test_audit_e77_wrapper.py": "5c9ea874c8fdbeb8e18dc0e89c6a1a63561fe00790822af8a8a4c41d36fd498b",
+    "auditor_wrapper_test_receipt.json": "a8b89e4c7e1afc73012e7815cf809e249f05033286ff2ea845be72355797e328"
+  },
+  "scope": "CLI wrapper completed after launch under root permission, before reviewer sees new E77 results. Core mathematics and statistical/assignment methods identical to prelaunch frozen plan. Wrapper sources separately bound for post-run review."
+}

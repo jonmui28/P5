@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 76 ran 160 full-budget replays on 221 matched sites of one Sm–Fe–V wafer. At 20 measurements, raw and peak XRD changed mean regret relative to composition EI by -36.894 and -36.132 kA/m. Their differences from their own locally shuffled controls were +0.633 and +0.484 kA/m.
+Experiment 77 completed 320 replays on one Sm–Fe–V wafer. After 20 measurements, mean intact-minus-composition regret was -36.894 kA/m and intact-minus-mean-local-shuffle regret was +0.679 kA/m. The joint descriptive criterion was not met.
 
+- [Experiment 77 report and figure](experiments/0077-p5-pairing-replication.md)
+- [Current conclusions and scope](reports/current-state-e77.md)
 - [Experiment 76 report and figure](experiments/0076-p5-smfev-xrd.md)
-- [Current conclusions and scope](reports/current-state-2026-12-11-e76.md)
 - [Experiment 75 report and figure](experiments/0075-p5-structure-opportunity.md)
 - [Experiment 74 report and figure](experiments/0074-p5-xrd-dataset-conditions.md)
 - [Experiment 73 report and figure](experiments/0073-p5-kit-xrd-representation.md)
@@ -23,7 +24,7 @@ Experiment 76 ran 160 full-budget replays on 221 matched sites of one Sm–Fe–
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–76](experiments/INDEX.md)
+- [Numbered experiment reports 1–77](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

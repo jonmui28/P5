@@ -165,3 +165,10 @@ Experiment 76 ran 160 full-budget replays on 221 matched sites of one Sm–Fe–
 
 [Numbered report](experiments/0076-p5-smfev-xrd.md) · [Independent review](studies/p5-smfev-xrd/POST_RUN_REVIEW.md)
 
+
+## Experiment 77 closed
+
+Experiment 77 completed 320 replays on one Sm–Fe–V wafer. After 20 measurements, mean intact-minus-composition regret was -36.894 kA/m and intact-minus-mean-local-shuffle regret was +0.679 kA/m. The joint descriptive criterion was not met.
+
+[Numbered report](experiments/0077-p5-pairing-replication.md) · [Independent review](studies/p5-pairing-replication/POST_RUN_REVIEW.md)
+

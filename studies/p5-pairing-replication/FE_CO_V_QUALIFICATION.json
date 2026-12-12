@@ -1,0 +1,79 @@
+{
+  "source_workbook_url": "https://docs.google.com/spreadsheets/d/18Q9ozAMmhqF6PGLbnEwqCTmMCq7WA-3LEF6khQN9WmE/export?format=xlsx",
+  "workbook_sha256": "3a1b6e5d61e3d83408c00826f55342d0d65a5b4d05182fe641f680dd4d943346",
+  "workbook_bytes": 29285,
+  "sheets": [
+    {
+      "sheet": "MOKE",
+      "data_rows": 115,
+      "headers": [
+        "Fe (6c)",
+        "V (6c)",
+        "Co (6c)",
+        "thickness (nm) (6c)",
+        "MOKE IP Hc (Oe)"
+      ],
+      "finite_endpoint_rows": 115
+    },
+    {
+      "sheet": "VSM",
+      "data_rows": 68,
+      "headers": [
+        "Fe (6d)",
+        "V (6d)",
+        "Co (6d)",
+        "thickness (nm) (6d)",
+        "VSM IP Hc (Oe)"
+      ],
+      "finite_endpoint_rows": 68
+    },
+    {
+      "sheet": "IP Energy Product",
+      "data_rows": 146,
+      "headers": [
+        "IP Energy product (kJ/m3)",
+        "Fe (at%)",
+        "V (at%)",
+        "Co (at%)"
+      ],
+      "finite_endpoint_rows": 146
+    },
+    {
+      "sheet": "total",
+      "data_rows": 177,
+      "headers": [
+        "Fe (tot)",
+        "V (tot)",
+        "Co (tot)"
+      ],
+      "finite_endpoint_rows": null
+    },
+    {
+      "sheet": "formula",
+      "data_rows": 1,
+      "headers": [
+        "Fe (5a)",
+        "Co (5a)",
+        "V (5a)"
+      ],
+      "finite_endpoint_rows": null
+    },
+    {
+      "sheet": "Kondorsky",
+      "data_rows": 16,
+      "headers": [
+        "Angle",
+        "Kondorsky Model (T)",
+        "Experiment (T)"
+      ],
+      "finite_endpoint_rows": 16
+    }
+  ],
+  "raw_xrd_tab_count": 0,
+  "physical_wafer_site_id_fields_found": false,
+  "exact_same_specimen_xrd_property_join_proved": false,
+  "property_magnitudes_or_ranks_inspected": false,
+  "importer_url": "https://github.com/materialsproject/MPContribsUsers/blob/c6b0d657ef2957de950b8a7755776cd6dcbec228/mpcontribs-users/mpcontribs/users/swf/pre_submission.py",
+  "importer_sha256": "4d9ab8e219281f8e657ede2d8092a5045b33be173e835479802f7751d786d09d",
+  "scope": "Source qualification only. Importer rounds composition as identity and does not import XRD; this is not a physical specimen join."
+}

@@ -1,5 +1,11 @@
 # P5 current research direction
 
+## Experiment 77 closed
+
+Experiment 77 completed 320 replays on one Sm–Fe–V wafer. After 20 measurements, mean intact-minus-composition regret was -36.894 kA/m and intact-minus-mean-local-shuffle regret was +0.679 kA/m. The joint descriptive criterion was not met.
+
+[Numbered report](experiments/0077-p5-pairing-replication.md) · [Independent review](studies/p5-pairing-replication/POST_RUN_REVIEW.md)
+
 ## Experiment 76 closed — 2026-12-11
 
 Experiment 76 ran 160 full-budget replays on 221 matched sites of one Sm–Fe–V wafer. At 20 measurements, raw and peak XRD changed mean regret relative to composition EI by -36.894 and -36.132 kA/m. Their differences from their own locally shuffled controls were +0.633 and +0.484 kA/m.

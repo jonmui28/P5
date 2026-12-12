@@ -80,3 +80,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 74 | [Can six initial measurements predict when acquired XRD helps?](0074-p5-xrd-dataset-conditions.md) | science_complete |
 | 75 | [When does acquired structural information help at a fixed measurement budget?](0075-p5-structure-opportunity.md) | science_complete |
 | 76 | [Does acquired XRD help optimize coercivity on the Sm–Fe–V wafer?](0076-p5-smfev-xrd.md) | science_complete |
+| 77 | [Does correct XRD pairing improve terminal regret on Sm–Fe–V?](0077-p5-pairing-replication.md) | science_complete |

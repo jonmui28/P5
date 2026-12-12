@@ -1,0 +1,2154 @@
+{
+  "schema_version": "p5_cuzno_qualified_pair_v1",
+  "status": "qualified_exploratory_only",
+  "source_pilot_receipt_sha256": "a2f24503c98f2bc22cbe4d2c1da17d996689eaf6e64dbf5c9c18a06c6f099637",
+  "source_extension_receipt_sha256": "d9d73fc8c261ea02f4688bde79f044fe9207869c388da08400ba91906f0769d1",
+  "library_ids": [
+    6741,
+    7162
+  ],
+  "site_count": 88,
+  "independent_deposition_keys": [
+    [
+      "3",
+      215
+    ],
+    [
+      "3",
+      213
+    ]
+  ],
+  "common_date": "2012-12-10",
+  "initial_temperature_c": 500,
+  "lineage": "same HTEM apparatus3/process lineage; two distinct library/sample record sets, not independent campaigns",
+  "target_field": "opt_direct_bandgap",
+  "target_unit": "eV",
+  "composition_named_channels": [
+    "Cu2O",
+    "Zn2O2"
+  ],
+  "composition_semantics": "Source XRF named compound-concentration channels; no inferred oxygen stoichiometry or unmeasured third component.",
+  "geometry_adaptation": "Normalize the two measured channels per row; optional append exact geometric0, not an inferred chemical concentration. Pairwise squared Euclidean distances verified unchanged.",
+  "common_axis": {
+    "channels": 661,
+    "minimum_degrees": 19.0,
+    "maximum_degrees": 52.0,
+    "sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5"
+  },
+  "private_npz": {
+    "filename": "cuzno_2wafer_canonical.npz",
+    "sha256": "26a9559189fbf2dd3772aa52652b56540ea8e30afe91242306652277f7988c9d",
+    "bytes": 141467,
+    "array_bytes": 474168,
+    "schema": {
+      "library_ids": {
+        "shape": [
+          2
+        ],
+        "dtype": "int64"
+      },
+      "sample_ids": {
+        "shape": [
+          2,
+          44
+        ],
+        "dtype": "int64"
+      },
+      "source_positions": {
+        "shape": [
+          2,
+          44
+        ],
+        "dtype": "<U2"
+      },
+      "composition": {
+        "shape": [
+          2,
+          44,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "intensity": {
+        "shape": [
+          2,
+          44,
+          661
+        ],
+        "dtype": "float64"
+      },
+      "angle": {
+        "shape": [
+          661
+        ],
+        "dtype": "float64"
+      },
+      "property_eV": {
+        "shape": [
+          2,
+          44
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  "wafer_checks": [
+    {
+      "library_id": 6741,
+      "metadata_chemistry": "Cu-Zn-O",
+      "metadata": {
+        "id": 6741,
+        "pdac": "3",
+        "num": 215,
+        "sample_date": "2012-12-10T00:00:00.000Z",
+        "elements": [
+          "O",
+          "Cu",
+          "Zn"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 500,
+        "deposition_substrate_material": null
+      },
+      "library_response_sha256": "768f737402d9a1412f935f7712ad50b5a7cdaad71138940f0d0ec6f34e3c868e",
+      "sample_ids": [
+        210317,
+        210319,
+        210318,
+        210321,
+        210320,
+        210323,
+        210322,
+        210325,
+        210324,
+        210329,
+        210328,
+        210331,
+        210330,
+        210333,
+        210332,
+        210335,
+        210334,
+        210337,
+        210336,
+        210308,
+        210309,
+        210310,
+        210311,
+        210304,
+        210305,
+        210306,
+        210307,
+        210313,
+        210314,
+        210339,
+        210338,
+        210345,
+        210344,
+        210343,
+        210342,
+        210341,
+        210340,
+        210327,
+        210326,
+        210315,
+        210316,
+        210302,
+        210303,
+        210312
+      ],
+      "sample_count": 44,
+      "jointly_complete_site_count": 44,
+      "site_failure_counts": {},
+      "library_failures": [],
+      "complete44_schema_eligible": true,
+      "composition_channel_schemas": [
+        [
+          "Zn2O2",
+          "Cu2O"
+        ]
+      ],
+      "named_cations_for_schema_QA_only": [
+        "Cu",
+        "Zn"
+      ],
+      "catalog_cations": [
+        "Cu",
+        "Zn"
+      ],
+      "reference_unique_counts": {
+        "xrd_raw_file": 44,
+        "xrf_file": 44,
+        "opt_uvit_file": 44,
+        "opt_uvir_file": 44
+      },
+      "axis": {
+        "channels": 661,
+        "minimum_degrees": 19.0,
+        "maximum_degrees": 52.0,
+        "sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5"
+      },
+      "site_checks": [
+        {
+          "sample_id": 210317,
+          "sample_library_id": 6741,
+          "position": 1,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "461d3d44afcf3c4c8abb9a57728f681fc6c1bd6c6f9c3604bc068027468e446a",
+          "source_bytes": 61825,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210317/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210317/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210317/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210317/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210319,
+          "sample_library_id": 6741,
+          "position": 2,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "1881818ad31f9474e7cc6999bc22c4e328dea793f238ebaf699040cda2dba5f4",
+          "source_bytes": 61428,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210319/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210319/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210319/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210319/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210318,
+          "sample_library_id": 6741,
+          "position": 3,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "6a21d9bd8711293724a9cac5d51db2b1ec96305791e743a076e9d2a8df7ec24a",
+          "source_bytes": 61492,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210318/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210318/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210318/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210318/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210321,
+          "sample_library_id": 6741,
+          "position": 4,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "b3533152ce712251a98a844a07b7241c6c507b300f15c45be0b60ad0547651e1",
+          "source_bytes": 61481,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210321/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210321/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210321/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210321/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210320,
+          "sample_library_id": 6741,
+          "position": 5,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "097bd1de0e275b6a0941018071259de48a1411eecf16641e1fdc517f622ae8b7",
+          "source_bytes": 61568,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210320/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210320/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210320/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210320/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210323,
+          "sample_library_id": 6741,
+          "position": 6,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "1b4e7ff70a4ee667678ff58c5536d870b9f748f31b41d8949430531b6892d1c8",
+          "source_bytes": 61485,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210323/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210323/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210323/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210323/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210322,
+          "sample_library_id": 6741,
+          "position": 7,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "e895bacbb60dfb538edd49e3c2e0b0ab50ea2fbe853b67886e6269c60c22574b",
+          "source_bytes": 61444,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210322/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210322/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210322/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210322/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210325,
+          "sample_library_id": 6741,
+          "position": 8,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "25998f79bab1b5dc8cd9f3145d58bacc9c81fba3b69f96ba817e2fd312cb6231",
+          "source_bytes": 61447,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210325/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210325/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210325/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210325/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210324,
+          "sample_library_id": 6741,
+          "position": 9,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "aac8ee08afba7c28d34b3a2baa9c28cd9b0e072779087945f596a8998f306d85",
+          "source_bytes": 61433,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210324/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210324/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210324/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210324/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210329,
+          "sample_library_id": 6741,
+          "position": 10,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "61726854c22465da3cd873636f5ea2f3ded4cea131d2689b94a90d064adc1e4d",
+          "source_bytes": 61356,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210329/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210329/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210329/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210329/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210328,
+          "sample_library_id": 6741,
+          "position": 11,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "6ac3176b52d0accc99d0a9b70dc7f0c12214237c4db01911fb97d9aed33ba433",
+          "source_bytes": 61363,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210328/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210328/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210328/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210328/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210331,
+          "sample_library_id": 6741,
+          "position": 12,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "54f83bcc4728ed6363689b0f77d157e008fa6591efa119c2432cd1ec8a64f2a4",
+          "source_bytes": 61437,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210331/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210331/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210331/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210331/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210330,
+          "sample_library_id": 6741,
+          "position": 13,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "6aec339b464b860d4a12baefcd87bc3643af76097652538651295445bfa2a38e",
+          "source_bytes": 61518,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210330/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210330/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210330/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210330/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210333,
+          "sample_library_id": 6741,
+          "position": 14,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "1b50767d81698f2071e69273920b8dd86c9fe049604fdf6b12fab01eb80afd58",
+          "source_bytes": 61477,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210333/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210333/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210333/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210333/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210332,
+          "sample_library_id": 6741,
+          "position": 15,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "6242488cdbeb2d8ef458af8a0bde16a52665b0b25b94cba755527aa270927530",
+          "source_bytes": 61542,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210332/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210332/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210332/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210332/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210335,
+          "sample_library_id": 6741,
+          "position": 16,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "626e39de169210f2334f06abc16329c0d00537cb331b0a7bbc0f6c36f85b27ba",
+          "source_bytes": 61564,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210335/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210335/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210335/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210335/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210334,
+          "sample_library_id": 6741,
+          "position": 17,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "ef6d2996802b042d1f59c1d0732d47fbe8ef10bed7fd83255b47e7b0148508ea",
+          "source_bytes": 61618,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210334/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210334/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210334/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210334/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210337,
+          "sample_library_id": 6741,
+          "position": 18,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "f830be9bf43bbb9475e74fe626baf5416e9d12198929b2d06f8b514f87d13a7b",
+          "source_bytes": 61833,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210337/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210337/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210337/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210337/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210336,
+          "sample_library_id": 6741,
+          "position": 19,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "2a11acbf28e415244fc7a002fbda8e20a4020ec8ebbe43d4bc4624f15666093d",
+          "source_bytes": 61779,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210336/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210336/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210336/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210336/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210308,
+          "sample_library_id": 6741,
+          "position": 20,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "007d43b552cc8a3ee4fb31bda4e422b61e9f5783a37ed9382c016a2be4ce1250",
+          "source_bytes": 61528,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210308/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210308/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210308/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210308/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210309,
+          "sample_library_id": 6741,
+          "position": 21,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "8cca19852c02ede726c652beb85e2d0202ee5a31cd79588565928e077272480c",
+          "source_bytes": 61444,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210309/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210309/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210309/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210309/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210310,
+          "sample_library_id": 6741,
+          "position": 22,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "33889e64be2ffaa02d787cc63d92450cdb78a723a35a497fb57bd9b7f55c632b",
+          "source_bytes": 61406,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210310/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210310/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210310/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210310/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210311,
+          "sample_library_id": 6741,
+          "position": 23,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "39203ed8201195ab1e368ed9d7d601ba3f56b6732a89de5fa72b7626edabfb7c",
+          "source_bytes": 61334,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210311/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210311/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210311/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210311/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210304,
+          "sample_library_id": 6741,
+          "position": 24,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "7f9d3f352aa55880ce99c629b18d99f2fb6864bd67b032ea7188fda33a0673c8",
+          "source_bytes": 61485,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210304/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210304/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210304/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210304/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210305,
+          "sample_library_id": 6741,
+          "position": 25,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "87ec648fe7e84408d350b8fae0fd7be137665c3aa6a66045d55edacdd8c66014",
+          "source_bytes": 61519,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210305/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210305/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210305/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210305/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210306,
+          "sample_library_id": 6741,
+          "position": 26,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "bb2ed23964014c0c1ef2f1320cc37e0df4ea09b02c3ab6d0c0297e8d5746081e",
+          "source_bytes": 61538,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210306/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210306/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210306/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210306/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210307,
+          "sample_library_id": 6741,
+          "position": 27,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "db70c2e10b1c671825c3140c029c925dc481cf9dce7d6bd5efa3f8c70e75306d",
+          "source_bytes": 61665,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210307/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210307/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210307/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210307/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210313,
+          "sample_library_id": 6741,
+          "position": 28,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "536aef6536227572da64974cf56a04c491b24adaf910d4a6a3fc04d16f2375f6",
+          "source_bytes": 62195,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210313/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210313/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210313/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210313/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210314,
+          "sample_library_id": 6741,
+          "position": 29,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "4f81b3a60d2037a6296fa2d2c587aa95f043dcddc2faaa3d0ab46fab62fe7742",
+          "source_bytes": 62444,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210314/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210314/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210314/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210314/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210339,
+          "sample_library_id": 6741,
+          "position": 30,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "d39b470e612a280573feff9bbbe316507ea6f9331a158d992640684b825a0191",
+          "source_bytes": 62339,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210339/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210339/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210339/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210339/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210338,
+          "sample_library_id": 6741,
+          "position": 31,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "f8b8a13abb626fa9f024e4796a90469cc9e320ae3649901c941258f848eb18ad",
+          "source_bytes": 62277,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210338/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210338/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210338/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210338/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210345,
+          "sample_library_id": 6741,
+          "position": 32,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "ae99bd6011c7d769ffc9bfdf13dbe5bdceb185bdf1f1391c4cf2124771cb4d39",
+          "source_bytes": 62060,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210345/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210345/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210345/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210345/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210344,
+          "sample_library_id": 6741,
+          "position": 33,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "645e0566696da051500b11e5ae9799f6085f392104f4aa9ee52f3f32a18c0f86",
+          "source_bytes": 61668,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210344/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210344/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210344/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210344/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210343,
+          "sample_library_id": 6741,
+          "position": 34,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "1f740ae8e7b376e3aa081d4e4bdfb3146c45495bac9203c6ca90d4456c72ba7c",
+          "source_bytes": 61583,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210343/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210343/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210343/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210343/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210342,
+          "sample_library_id": 6741,
+          "position": 35,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "59e19178d935be413ba5b7f064e7defc8b14dc0ceafb7b2b40c756ca6042d337",
+          "source_bytes": 61371,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210342/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210342/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210342/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210342/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210341,
+          "sample_library_id": 6741,
+          "position": 36,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "bc48a4f3bccbbf4e6982875e34f659d7fa53a3104d6f79d87ee80a534e2d3dd7",
+          "source_bytes": 61369,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210341/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210341/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210341/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210341/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210340,
+          "sample_library_id": 6741,
+          "position": 37,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "c8c95114cf0ec06647bac79825baac25d98265090c9a1a941b32905547dc88f4",
+          "source_bytes": 61358,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210340/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210340/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210340/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210340/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210327,
+          "sample_library_id": 6741,
+          "position": 38,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "ebcd8866fc057402d81e68bf86666dfc4fe1de6f34f1a1902b24b52a2b4c60be",
+          "source_bytes": 61473,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210327/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210327/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210327/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210327/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210326,
+          "sample_library_id": 6741,
+          "position": 39,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "261bd2054095f31625569371f7a06572f2187dce777e76ed9250bdf19dec5743",
+          "source_bytes": 62088,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210326/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210326/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210326/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210326/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210315,
+          "sample_library_id": 6741,
+          "position": 40,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "d773995015cca35b4e50ae30655f310bb07d631d8b047e626190e04f5071c8c4",
+          "source_bytes": 62320,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210315/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210315/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210315/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210315/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210316,
+          "sample_library_id": 6741,
+          "position": 41,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "6b1b211f6f5d4a555f69d69d057aeac7ddd661e0abad1797cdd38b8c9b017cda",
+          "source_bytes": 62346,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210316/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210316/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210316/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210316/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210302,
+          "sample_library_id": 6741,
+          "position": 42,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "e9f372ab75fe3da109c2d7e13639c847bb9cd92520a84efb02b66254e1b2194e",
+          "source_bytes": 62287,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210302/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210302/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210302/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210302/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210303,
+          "sample_library_id": 6741,
+          "position": 43,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "149cca4577a45e35a2a55d83cb343d892ded564a1786f718e97c47417a34b18d",
+          "source_bytes": 62202,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210303/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210303/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210303/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210303/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 210312,
+          "sample_library_id": 6741,
+          "position": 44,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "e7314808243034e402983c11a78d96d161d9e046898f6d9053c05feea53f70c2",
+          "source_bytes": 61866,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/210312/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/210312/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/210312/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/210312/file?which=opt_uvir"
+          }
+        }
+      ]
+    },
+    {
+      "library_id": 7162,
+      "metadata_chemistry": "Cu-Zn-O",
+      "metadata": {
+        "id": 7162,
+        "pdac": "3",
+        "num": 213,
+        "sample_date": "2012-12-10T00:00:00.000Z",
+        "elements": [
+          "O",
+          "Cu",
+          "Zn"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 500,
+        "deposition_substrate_material": null
+      },
+      "library_response_sha256": "240681dce8a63eb6fde169c936e46d3ae5e117d13ca6230d63cf18493e140368",
+      "sample_ids": [
+        221326,
+        221328,
+        221327,
+        221330,
+        221329,
+        221332,
+        221331,
+        221334,
+        221333,
+        221338,
+        221337,
+        221340,
+        221339,
+        221342,
+        221341,
+        221344,
+        221343,
+        221346,
+        221345,
+        221317,
+        221318,
+        221319,
+        221320,
+        221313,
+        221314,
+        221315,
+        221316,
+        221322,
+        221323,
+        221348,
+        221347,
+        221354,
+        221353,
+        221352,
+        221351,
+        221350,
+        221349,
+        221336,
+        221335,
+        221324,
+        221325,
+        221311,
+        221312,
+        221321
+      ],
+      "sample_count": 44,
+      "jointly_complete_site_count": 44,
+      "site_failure_counts": {},
+      "library_failures": [],
+      "complete44_schema_eligible": true,
+      "composition_channel_schemas": [
+        [
+          "Zn2O2",
+          "Cu2O"
+        ]
+      ],
+      "named_cations_for_schema_QA_only": [
+        "Cu",
+        "Zn"
+      ],
+      "catalog_cations": [
+        "Cu",
+        "Zn"
+      ],
+      "reference_unique_counts": {
+        "xrd_raw_file": 44,
+        "xrf_file": 44,
+        "opt_uvit_file": 44,
+        "opt_uvir_file": 44
+      },
+      "axis": {
+        "channels": 661,
+        "minimum_degrees": 19.0,
+        "maximum_degrees": 52.0,
+        "sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5"
+      },
+      "site_checks": [
+        {
+          "sample_id": 221326,
+          "sample_library_id": 7162,
+          "position": 1,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "1013c16137bca69ea43720e81eacdd1e1ca062fb4efb3269e1a891b93f4fa0f9",
+          "source_bytes": 63471,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221326/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221326/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221326/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221326/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221328,
+          "sample_library_id": 7162,
+          "position": 2,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "e7aca3f1658c712aadd6bb08f8b5e05506b42f73b0d543f2448ebc5c2da18d43",
+          "source_bytes": 63520,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221328/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221328/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221328/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221328/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221327,
+          "sample_library_id": 7162,
+          "position": 3,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "3bf4647ebcb2de8352a6fb26f0622a0ea269e338bbb60f48498a06a42a8c65a7",
+          "source_bytes": 63433,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221327/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221327/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221327/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221327/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221330,
+          "sample_library_id": 7162,
+          "position": 4,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "842a81b8db8763b4e5bdad01e38fdddf93f38d22a67e51f84e54311257be5e95",
+          "source_bytes": 63231,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221330/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221330/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221330/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221330/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221329,
+          "sample_library_id": 7162,
+          "position": 5,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "c8b36233e3e40b81926b27d67673c8bc3518d17f37164456da934d342019dec6",
+          "source_bytes": 63173,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221329/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221329/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221329/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221329/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221332,
+          "sample_library_id": 7162,
+          "position": 6,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "995d5862a581b21860c7fc2442736576dccdb20e7ff4518747026811e07c9aa7",
+          "source_bytes": 62920,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221332/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221332/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221332/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221332/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221331,
+          "sample_library_id": 7162,
+          "position": 7,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "2db007efc1f9957d7f74126adf3340cf4b04d21033166bb35a422d615fe03568",
+          "source_bytes": 62790,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221331/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221331/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221331/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221331/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221334,
+          "sample_library_id": 7162,
+          "position": 8,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "fc790b4ad2bb8beb4c53b6d959b4f99e574f1695394b0061551d249506ae90e5",
+          "source_bytes": 62493,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221334/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221334/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221334/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221334/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221333,
+          "sample_library_id": 7162,
+          "position": 9,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "bc8c641d4e1a5b51efa2639f40b9c984096addbee76ca783f03366bf078c6ac6",
+          "source_bytes": 62162,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221333/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221333/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221333/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221333/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221338,
+          "sample_library_id": 7162,
+          "position": 10,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "dfcef343605d3323bcb253da20debac25c832d95ddf6737c77df0105af46d1cc",
+          "source_bytes": 61951,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221338/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221338/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221338/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221338/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221337,
+          "sample_library_id": 7162,
+          "position": 11,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "869b0acd464dd41af7450a013ad351e7e4ff2725f1fdc4a17181d340524b662d",
+          "source_bytes": 61796,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221337/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221337/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221337/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221337/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221340,
+          "sample_library_id": 7162,
+          "position": 12,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "e52090072b415a4f5288a732af225ec655ecf0f6b717adc853d9051b5938a683",
+          "source_bytes": 63427,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221340/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221340/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221340/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221340/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221339,
+          "sample_library_id": 7162,
+          "position": 13,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "004f403886de09d01dfb81606990651b8557cc101e6e1b2cab4bb11caef1472e",
+          "source_bytes": 63509,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221339/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221339/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221339/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221339/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221342,
+          "sample_library_id": 7162,
+          "position": 14,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "8955d017840afcc95a9f1028d3b41edacd5d629d745bf82204d50f415048c93e",
+          "source_bytes": 63463,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221342/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221342/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221342/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221342/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221341,
+          "sample_library_id": 7162,
+          "position": 15,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "437cc55024759f36dcbbcf1496ae970baf22ed7f4e336a3975d350978bcc830d",
+          "source_bytes": 63219,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221341/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221341/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221341/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221341/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221344,
+          "sample_library_id": 7162,
+          "position": 16,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "988d9c603e30a28946195faa771e94784dd3fa6819930321dc14da1e46a548e6",
+          "source_bytes": 63147,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221344/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221344/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221344/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221344/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221343,
+          "sample_library_id": 7162,
+          "position": 17,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "62bcd469d7d70951864de92bd34d3d1d653968c79a43844cd59d5d14c19dcf24",
+          "source_bytes": 63125,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221343/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221343/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221343/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221343/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221346,
+          "sample_library_id": 7162,
+          "position": 18,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "d8a33e59634d73dc733459c210c80a5ba42813ee722ec9c4dbf23f071428ec82",
+          "source_bytes": 63070,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221346/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221346/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221346/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221346/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221345,
+          "sample_library_id": 7162,
+          "position": 19,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "143b323ded4ab3ae34ae8c2598172efcfcaea75f1fb3264e0edf2c9c4563bcc1",
+          "source_bytes": 62830,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221345/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221345/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221345/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221345/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221317,
+          "sample_library_id": 7162,
+          "position": 20,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "f2c13441c0ede69a4deae73135463874e75a56f6d1a13f36b90caa9b1f1416a3",
+          "source_bytes": 62438,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221317/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221317/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221317/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221317/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221318,
+          "sample_library_id": 7162,
+          "position": 21,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "ba447ec98a51b5f96018f343f0acce6c86097722c31537ce490835c004028b3f",
+          "source_bytes": 61908,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221318/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221318/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221318/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221318/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221319,
+          "sample_library_id": 7162,
+          "position": 22,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "009a1993f191369c892b7cd61e8191de8a918a141c72c04d1cf9aff65ee07a41",
+          "source_bytes": 61739,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221319/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221319/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221319/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221319/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221320,
+          "sample_library_id": 7162,
+          "position": 23,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "30cc0c8c292841945f8fd4f60c0b3358af72c8d933ba76c04af964ee17fbe5c1",
+          "source_bytes": 63169,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221320/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221320/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221320/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221320/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221313,
+          "sample_library_id": 7162,
+          "position": 24,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "eb13069cf8fde46f596930285c4c8fde06c0a613cb64d34bf2a29439a487384c",
+          "source_bytes": 63267,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221313/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221313/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221313/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221313/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221314,
+          "sample_library_id": 7162,
+          "position": 25,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "9762958285c40f6a23838220ace9e301c911cba216b61e4df4928856679ccd69",
+          "source_bytes": 63362,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221314/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221314/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221314/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221314/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221315,
+          "sample_library_id": 7162,
+          "position": 26,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "58c89757742bb93ebdbdd7d10f514592ae037aa38fd900d3223d403561f97888",
+          "source_bytes": 63062,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221315/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221315/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221315/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221315/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221316,
+          "sample_library_id": 7162,
+          "position": 27,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "8d90c2364466d35908cf64f0f389eda5157f6f133be05a2f4e97819c47dff340",
+          "source_bytes": 62989,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221316/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221316/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221316/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221316/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221322,
+          "sample_library_id": 7162,
+          "position": 28,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "279007001f748ad98f45b7e4488bff9502600fbbba27e4df535f58d4ef9d66cd",
+          "source_bytes": 63171,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221322/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221322/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221322/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221322/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221323,
+          "sample_library_id": 7162,
+          "position": 29,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "48a3b07cac9c533c614a14873f7e335c87a18fa7a5ef651e618ea91ca23e6bfb",
+          "source_bytes": 63167,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221323/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221323/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221323/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221323/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221348,
+          "sample_library_id": 7162,
+          "position": 30,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "bc401e57f0944a0b1606de5de119ba8d6563d3cd4e652fea4cb1e2bfa4e2492f",
+          "source_bytes": 63111,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221348/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221348/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221348/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221348/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221347,
+          "sample_library_id": 7162,
+          "position": 31,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "3312c6e4aa34bec849da3af50b2d229dbd922cbd262375a3dd8d8c8cc09a4b69",
+          "source_bytes": 62682,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221347/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221347/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221347/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221347/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221354,
+          "sample_library_id": 7162,
+          "position": 32,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "8ecc57ebbc28096768f826c0b55351e063a9acaedcca11f7249931dd62f7ae0f",
+          "source_bytes": 62036,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221354/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221354/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221354/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221354/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221353,
+          "sample_library_id": 7162,
+          "position": 33,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "7eae514dd5bea3ba7f73a31f60f2eb55a49955b57415d670dceca0580bb67388",
+          "source_bytes": 61726,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221353/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221353/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221353/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221353/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221352,
+          "sample_library_id": 7162,
+          "position": 34,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "a05d6420d1b2e3a4a731ea8d0c110d7076562d898cb5e8d72c0cf54609170dd6",
+          "source_bytes": 62378,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221352/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221352/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221352/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221352/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221351,
+          "sample_library_id": 7162,
+          "position": 35,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "e31eafeb2fa7d19880943b2b06cc7fd2df135cb74c674d7f077c9f6784caf600",
+          "source_bytes": 62259,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221351/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221351/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221351/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221351/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221350,
+          "sample_library_id": 7162,
+          "position": 36,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "b1b17155c38e1f832b84ea10f5bfe57f14d9d7cb803dc48612209da2e562cd70",
+          "source_bytes": 62245,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221350/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221350/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221350/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221350/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221349,
+          "sample_library_id": 7162,
+          "position": 37,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "fbf969ac8cfe3c2598817b76fe9739701d1ca242ee24157253a70f56484a634c",
+          "source_bytes": 62059,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221349/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221349/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221349/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221349/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221336,
+          "sample_library_id": 7162,
+          "position": 38,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "a41bfdc3fbc6bb739fbbedf48081ea34078ad6c5c078c2c1db2697753d61c0af",
+          "source_bytes": 62480,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221336/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221336/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221336/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221336/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221335,
+          "sample_library_id": 7162,
+          "position": 39,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "101c6e7107599307af4e2fcd803358d74b67ca20176e11ca6a15991d5d4ac1d0",
+          "source_bytes": 62921,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221335/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221335/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221335/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221335/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221324,
+          "sample_library_id": 7162,
+          "position": 40,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "fb06d6f4eb7bff58b59dd1e09eb68747eb8bf44ba2951243ce64736f0173ecd6",
+          "source_bytes": 62979,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221324/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221324/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221324/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221324/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221325,
+          "sample_library_id": 7162,
+          "position": 41,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "7233b64defcc00e6cd62880120f626d95e8a86b8e6486d73ee609f95d395dbed",
+          "source_bytes": 62837,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221325/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221325/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221325/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221325/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221311,
+          "sample_library_id": 7162,
+          "position": 42,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "38c7cb610d34e7e378312465d935077ba6c41db591763d37778f92c73e59b2e1",
+          "source_bytes": 62237,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221311/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221311/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221311/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221311/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221312,
+          "sample_library_id": 7162,
+          "position": 43,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "2c6fb7c2f94203f5d0a4fcc6cdb3864e39fa3d847d8ddc6dc55181bf47b171df",
+          "source_bytes": 61780,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221312/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221312/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221312/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221312/file?which=opt_uvir"
+          }
+        },
+        {
+          "sample_id": 221321,
+          "sample_library_id": 7162,
+          "position": 44,
+          "finite_scalar_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "Zn2O2",
+            "Cu2O"
+          ],
+          "spectrum_channels": 661,
+          "paired_sort_changed": false,
+          "source_sha256": "1339faf810c436d9758dfa71d2fa342c04d8283221f678e556c7dda7748f4b0f",
+          "source_bytes": 61758,
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/221321/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/221321/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/221321/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/221321/file?which=opt_uvir"
+          }
+        }
+      ]
+    }
+  ],
+  "no_target_magnitude_rank_or_range_screening": true,
+  "model_fits": 0,
+  "optimizer_runs": 0,
+  "e84_outcomes_accessed": false,
+  "limitations": [
+    "One88-site pooled task or two44-site tasks; no replicated3/4batch cohort.",
+    "Same-day same-temperature related depositions offer limited external generalization.",
+    "No forced measured allocation is recommended from this pair."
+  ]
+}

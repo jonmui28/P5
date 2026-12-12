@@ -1,0 +1,5 @@
+# Cu–Zn–O archive used in Experiment 87
+
+HTEM libraries 6741 and 7162 provide 44 exactly joined composition, diffraction and direct optical-gap records each. The two apparatus-3 depositions share a recorded date and temperature. Their sample IDs and raw measurement references are disjoint. The joint 88-site replay is one measured task from this deposition campaign. [Official HTEM catalog](https://htem-api.nlr.gov/api/sample_library) · [Pair qualification](CUZNO_QUALIFIED_PAIR_QA.json) · [Source lineage](CUZNO_PAIR_INDEPENDENCE_QA.json)
+
+Both wafers have the same 661-channel native diffraction axis from 19° to 52°. The model retains both named measured XRF channels and appends an exact zero after row normalization, preserving the geometry expected by the kernel. The target is the recorded direct optical gap in eV. Earlier source qualification checked identity, presence, channel compatibility and schema without inspecting target magnitudes or running an optimizer. [Geometry qualification](CUZNO_GEOMETRY_QA.json) · [Exact archive binding](input_binding.json)

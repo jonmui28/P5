@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 86 compared uniform and opposite-sign couplings on 2,048 matched synthetic worlds. The estimated pooled direct loss from reversal was +0.0515 target SD. Block-specific fitting changed direct gain by +0.0320 over pooling under reversal. The registered cancellation mechanism was supported. The block-specific direct gain at the 0.05 practical margin was excluded.
+Experiment 87 completed 608 measured replays on one 88-site Cu–Zn–O search. Contextual XRD gained +0.00000 eV versus composition, +0.00174 eV versus its shuffle mean and -0.00278 eV versus pooled intact XRD. Composition EI left 0.01391 eV of mean final regret. Composition EI left insufficient final regret to clear the practical direct-gain margin.
 
+- [Experiment 87 report and evidence](experiments/0087-p5-cuzno-context-coupling.md)
+- [Current conclusions and scope](reports/current-state-e87.md)
 - [Experiment 86 report and evidence](experiments/0086-p5-cross-context-stationarity.md)
-- [Current conclusions and scope](reports/current-state-e86.md)
 - [Experiment 85 report and evidence](experiments/0085-p5-bacus-peak-visibility.md)
 - [Experiment 84 report and evidence](experiments/0084-p5-bacus-seven-context-search.md)
 - [Experiment 83 report and evidence](experiments/0083-p5-bacus-cross-process-search.md)
@@ -33,7 +34,7 @@ Experiment 86 compared uniform and opposite-sign couplings on 2,048 matched synt
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–86](experiments/INDEX.md)
+- [Numbered experiment reports 1–87](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

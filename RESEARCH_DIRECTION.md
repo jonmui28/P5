@@ -1,5 +1,11 @@
 # P5 current research direction
 
+## Experiment 87 closed
+
+Experiment 87 completed 608 measured replays on one 88-site Cu–Zn–O search. Contextual XRD gained +0.00000 eV versus composition, +0.00174 eV versus its shuffle mean and -0.00278 eV versus pooled intact XRD. Composition EI left 0.01391 eV of mean final regret. Composition EI left insufficient final regret to clear the practical direct-gain margin.
+
+[Numbered report](experiments/0087-p5-cuzno-context-coupling.md) · [Independent review](studies/p5-cuzno-context-coupling/POST_RUN_REVIEW.md)
+
 ## Experiment 86 closed
 
 Experiment 86 compared uniform and opposite-sign couplings on 2,048 matched synthetic worlds. The estimated pooled direct loss from reversal was +0.0515 target SD. Block-specific fitting changed direct gain by +0.0320 over pooling under reversal. The registered cancellation mechanism was supported. The block-specific direct gain at the 0.05 practical margin was excluded.

@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "09b837518db24031217c8091d5147dc5e3c31b2ee3cde7067dc6457ea8d8f089",
+  "created_at": "2026-12-12T10:31:50.619287+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "e3ab2c5e02804a5fd4501af501b593e0e944ffcc48144d048862409cb5d87dc3",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Experiment 87 has a qualified Cu–Zn–O input. Libraries 6741 and 7162 each contribute 44 matched sites with recorded direct optical gap and XRD on 661 common angle channels. The wafers are distinct depositions from the same campaign, date and temperature, so they form one joint search task. Qualification did not inspect target magnitudes or optimizer outcomes. The effect of fitting XRD coupling separately by wafer remains unmeasured in this snapshot.\",\n      \"evidence_ids\": [\"p5:e87:cuzno-source-qualification\"]\n    },\n    {\n      \"claim\": \"Experiment 83 provides a measured example of practical improvement. On Ba–Cu–S pool A, intact XRD reduced mean simple regret after 20 observations by 0.07728 eV versus composition-only expected improvement (EI) and by 0.00849 eV versus the mean of eight within-wafer shuffles. Policies shared six initial sites and the same budget within each of 32 starts. Both margins survived every single-start omission, although intact XRD tied four of the eight individual map means. This establishes a descriptive gain on that pool and those starts.\",\n      \"evidence_ids\": [\"p5:e83:published-result\"]\n    },\n    {\n      \"claim\": \"The composition baseline set very different limits on achievable improvement. Its mean terminal regret was 0.09178 eV in Experiment 83 pool A, 0.00156 eV in pool B, and 0.00437 eV in Experiment 84’s joint seven-wafer search. Because regret is nonnegative, a strict 0.05 eV reduction was impossible on the latter two sets of starts. Experiment 84 still observed a 0.00051 eV advantage over the shuffled controls.\",\n      \"evidence_ids\": [\"p5:e83:published-result\", \"p5:e84:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 86 isolated the effect of coupling consistency on 2,048 matched synthetic worlds. Reversing the coupling sign in two blocks preserved the information available to a learner given the correct coupling and reduced the pooled learner’s direct gain by 0.05149 target SD. Separate block fits beat pooling by 0.03196 target SD under reversal and trailed pooling by 0.01953 under uniform signs. Under reversal, their gain over composition was 0.03601 target SD, with a paired 95% interval of 0.02324 to 0.04885. Their larger 0.05396 pairing gain included the cost of fitting an independent source. These results support cancellation under pooling in the generated setting.\",\n      \"evidence_ids\": [\"p5:e86:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 82 showed that stronger coupling can improve decisions even when it must be learned from acquired observations. Raising synthetic coupling from 0.80 to 0.96 increased the learned policy’s gain over composition by 0.02998 target SD on matched worlds sharing targets, six starting sites, random innovations and 20-observation budgets. At 0.96, the gain was 0.05312 target SD, with a paired 95% interval of 0.03929 to 0.06694. The strength effect was resolved, while the practical threshold remained uncertain.\",\n      \"evidence_ids\": [\"p5:e82:published-result\"]\n    },\n    {\n      \"claim\": \"The magnitude of the measured benefit changed with the starts. Experiment 85 reused Experiment 83’s pool A surface and donor maps with 16 new matched starts. Raw PCA1 gained 0.00725 eV over composition, and one start accounted for the entire direct gain. Fixed peak descriptors gained 0.00000 eV. The earlier 0.07728 eV gain therefore has limited reach even on the same measured surface.\",\n      \"evidence_ids\": [\"p5:e83:published-result\", \"p5:e85:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The first decision-changing quantity for Experiment 87 is composition EI’s mean simple regret at observation 20 across the 32 specified starts. A value at or below 0.05 eV rules out the strict practical gain on this replay. A value above 0.05 eV leaves the question open.\",\n    \"Experiment 87 has no supplied execution or audit record. Interpreting differences requires verification that all 19 arms used the same frozen 88-site input, the same ordered six initial sites per start, matched seeds or deterministic choices where applicable, and 20 distinct property observations. Both learners must use the same eight frozen donor maps, preprocessing and wafer-blocked marginal models, with candidate XRD revealed only after site commitment.\",\n    \"The decisive Experiment 87 observations are the paired terminal regrets for all arms. The intact wafer-specific learner must reduce mean regret by strictly more than 0.05 eV versus composition, by more than zero versus its shuffled controls, and by more than zero versus intact pooling. Averaging maps within each start, then inspecting individual maps and single-start omissions, would show how much each comparison depends on particular starts or controls.\",\n    \"Even a favorable Experiment 87 result would describe one measured campaign. Transfer to other campaigns, and whether coupling consistency can be recognized early enough to choose a learner prospectively, remain unresolved.\"\n  ],\n  \"competing_explanations\": [\n    \"If the wafers have different residual XRD–gap relationships, pooling could cancel useful information. If they share a relationship, pooling could estimate it more accurately from sparse observations. The intact wafer-specific versus intact pooled contrast tests the decision consequence. Consistent fitted signs across matched histories could help interpret that contrast, although terminal regret alone cannot establish a physical sign reversal.\",\n    \"A small direct gain could arise because composition already finds near-optimal sites or because raw PCA1 supplies little usable information. The composition regret ceiling distinguishes the first limitation. With sufficient headroom, intact-versus-shuffled and wafer-specific-versus-pooled contrasts can test whether either learner exploits the acquired pairing.\",\n    \"A favorable pairing contrast could reflect poor decisions by the shuffled learner. Conversely, a small pairing contrast could arise because composition-local shuffles retain informative spectral structure. Absolute regret for composition, both intact learners and each shuffled arm would show which policies account for the difference.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "2dd6db14efea80e9c668159ce0b02f6b7f09b216a39290ff92861b80fd3f73a3",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"cuzno-acquired-xrd-coupling-context\",\n  \"question\": null,\n  \"rationale\": \"Use one of the ten remaining replay slots for E87. Libraries 6741 and 7162 each provide 44 sites with paired XRD and direct optical gap, qualified without inspecting gap magnitudes or optimizer outcomes. E86 found that separate fits beat pooling under synthetic sign reversal and lost to pooling under uniform signs. E87 tests the decision consequence on one measured Cu–Zn–O campaign. Across 32 geometry-selected starts, give all 19 arms the same ordered six initial sites and 20 distinct property observations per arm. Reveal XRD only after site commitment. Give both XRD learners the same raw PCA1 preprocessing, wafer-blocked marginal models and eight frozen within-wafer, composition-local donor maps. Vary only whether the signed coupling is fitted separately by wafer. Report absolute terminal simple regret for every arm, average the eight shuffled regrets within each start before comparing policies, and show individual-map and leave-one-start-out results. E83 and E85 found substantially different direct gains on the same measured surface with different starts.\",\n  \"evidence_ids\": [\n    \"p5:e87:cuzno-source-qualification\",\n    \"p5:e86:published-result\",\n    \"p5:e83:published-result\",\n    \"p5:e85:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"If composition-only EI has mean terminal regret at or below 0.05 eV, even finding the recorded maximum on every start cannot clear the strict practical margin. The pairing and pooling comparisons remain interpretable.\",\n    \"If the intact wafer-specific learner reduces mean terminal regret by more than 0.05 eV versus composition, by more than zero versus its mean shuffled control, and by more than zero versus intact pooling, all three criteria support wafer-specific fitting on this joint search. A physical reversal of the XRD–gap relationship would require separate evidence.\",\n    \"If intact pooling ties or beats the intact wafer-specific learner, separate fits provide no observed mean advantage at this budget. If pooling also beats composition and its own shuffles, the result supports using a shared coupling on these starts.\",\n    \"If composition leaves more than 0.05 eV of headroom but the wafer-specific learner beats only its shuffles, inspect the shuffled arms’ absolute regrets against composition. Poor shuffled decisions can produce a pairing advantage even when intact XRD delivers little direct gain.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": false,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 87 has a qualified Cu–Zn–O input. Libraries 6741 and 7162 each contribute 44 matched sites with recorded direct optical gap and XRD on 661 common angle channels. The wafers are distinct depositions from the same campaign, date and temperature, so they form one joint search task. Qualification did not inspect target magnitudes or optimizer outcomes. The effect of fitting XRD coupling separately by wafer remains unmeasured in this snapshot.",
+        "evidence_ids": [
+          "p5:e87:cuzno-source-qualification"
+        ]
+      },
+      {
+        "claim": "Experiment 83 provides a measured example of practical improvement. On Ba–Cu–S pool A, intact XRD reduced mean simple regret after 20 observations by 0.07728 eV versus composition-only expected improvement (EI) and by 0.00849 eV versus the mean of eight within-wafer shuffles. Policies shared six initial sites and the same budget within each of 32 starts. Both margins survived every single-start omission, although intact XRD tied four of the eight individual map means. This establishes a descriptive gain on that pool and those starts.",
+        "evidence_ids": [
+          "p5:e83:published-result"
+        ]
+      },
+      {
+        "claim": "The composition baseline set very different limits on achievable improvement. Its mean terminal regret was 0.09178 eV in Experiment 83 pool A, 0.00156 eV in pool B, and 0.00437 eV in Experiment 84’s joint seven-wafer search. Because regret is nonnegative, a strict 0.05 eV reduction was impossible on the latter two sets of starts. Experiment 84 still observed a 0.00051 eV advantage over the shuffled controls.",
+        "evidence_ids": [
+          "p5:e83:published-result",
+          "p5:e84:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 86 isolated the effect of coupling consistency on 2,048 matched synthetic worlds. Reversing the coupling sign in two blocks preserved the information available to a learner given the correct coupling and reduced the pooled learner’s direct gain by 0.05149 target SD. Separate block fits beat pooling by 0.03196 target SD under reversal and trailed pooling by 0.01953 under uniform signs. Under reversal, their gain over composition was 0.03601 target SD, with a paired 95% interval of 0.02324 to 0.04885. Their larger 0.05396 pairing gain included the cost of fitting an independent source. These results support cancellation under pooling in the generated setting.",
+        "evidence_ids": [
+          "p5:e86:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 82 showed that stronger coupling can improve decisions even when it must be learned from acquired observations. Raising synthetic coupling from 0.80 to 0.96 increased the learned policy’s gain over composition by 0.02998 target SD on matched worlds sharing targets, six starting sites, random innovations and 20-observation budgets. At 0.96, the gain was 0.05312 target SD, with a paired 95% interval of 0.03929 to 0.06694. The strength effect was resolved, while the practical threshold remained uncertain.",
+        "evidence_ids": [
+          "p5:e82:published-result"
+        ]
+      },
+      {
+        "claim": "The magnitude of the measured benefit changed with the starts. Experiment 85 reused Experiment 83’s pool A surface and donor maps with 16 new matched starts. Raw PCA1 gained 0.00725 eV over composition, and one start accounted for the entire direct gain. Fixed peak descriptors gained 0.00000 eV. The earlier 0.07728 eV gain therefore has limited reach even on the same measured surface.",
+        "evidence_ids": [
+          "p5:e83:published-result",
+          "p5:e85:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The first decision-changing quantity for Experiment 87 is composition EI’s mean simple regret at observation 20 across the 32 specified starts. A value at or below 0.05 eV rules out the strict practical gain on this replay. A value above 0.05 eV leaves the question open.",
+      "Experiment 87 has no supplied execution or audit record. Interpreting differences requires verification that all 19 arms used the same frozen 88-site input, the same ordered six initial sites per start, matched seeds or deterministic choices where applicable, and 20 distinct property observations. Both learners must use the same eight frozen donor maps, preprocessing and wafer-blocked marginal models, with candidate XRD revealed only after site commitment.",
+      "The decisive Experiment 87 observations are the paired terminal regrets for all arms. The intact wafer-specific learner must reduce mean regret by strictly more than 0.05 eV versus composition, by more than zero versus its shuffled controls, and by more than zero versus intact pooling. Averaging maps within each start, then inspecting individual maps and single-start omissions, would show how much each comparison depends on particular starts or controls.",
+      "Even a favorable Experiment 87 result would describe one measured campaign. Transfer to other campaigns, and whether coupling consistency can be recognized early enough to choose a learner prospectively, remain unresolved."
+    ],
+    "competing_explanations": [
+      "If the wafers have different residual XRD–gap relationships, pooling could cancel useful information. If they share a relationship, pooling could estimate it more accurately from sparse observations. The intact wafer-specific versus intact pooled contrast tests the decision consequence. Consistent fitted signs across matched histories could help interpret that contrast, although terminal regret alone cannot establish a physical sign reversal.",
+      "A small direct gain could arise because composition already finds near-optimal sites or because raw PCA1 supplies little usable information. The composition regret ceiling distinguishes the first limitation. With sufficient headroom, intact-versus-shuffled and wafer-specific-versus-pooled contrasts can test whether either learner exploits the acquired pairing.",
+      "A favorable pairing contrast could reflect poor decisions by the shuffled learner. Conversely, a small pairing contrast could arise because composition-local shuffles retain informative spectral structure. Absolute regret for composition, both intact learners and each shuffled arm would show which policies account for the difference."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "cuzno-acquired-xrd-coupling-context",
+    "question": null,
+    "rationale": "Use one of the ten remaining replay slots for E87. Libraries 6741 and 7162 each provide 44 sites with paired XRD and direct optical gap, qualified without inspecting gap magnitudes or optimizer outcomes. E86 found that separate fits beat pooling under synthetic sign reversal and lost to pooling under uniform signs. E87 tests the decision consequence on one measured Cu–Zn–O campaign. Across 32 geometry-selected starts, give all 19 arms the same ordered six initial sites and 20 distinct property observations per arm. Reveal XRD only after site commitment. Give both XRD learners the same raw PCA1 preprocessing, wafer-blocked marginal models and eight frozen within-wafer, composition-local donor maps. Vary only whether the signed coupling is fitted separately by wafer. Report absolute terminal simple regret for every arm, average the eight shuffled regrets within each start before comparing policies, and show individual-map and leave-one-start-out results. E83 and E85 found substantially different direct gains on the same measured surface with different starts.",
+    "evidence_ids": [
+      "p5:e87:cuzno-source-qualification",
+      "p5:e86:published-result",
+      "p5:e83:published-result",
+      "p5:e85:published-result"
+    ],
+    "expected_outcomes": [
+      "If composition-only EI has mean terminal regret at or below 0.05 eV, even finding the recorded maximum on every start cannot clear the strict practical margin. The pairing and pooling comparisons remain interpretable.",
+      "If the intact wafer-specific learner reduces mean terminal regret by more than 0.05 eV versus composition, by more than zero versus its mean shuffled control, and by more than zero versus intact pooling, all three criteria support wafer-specific fitting on this joint search. A physical reversal of the XRD–gap relationship would require separate evidence.",
+      "If intact pooling ties or beats the intact wafer-specific learner, separate fits provide no observed mean advantage at this budget. If pooling also beats composition and its own shuffles, the result supports using a shared coupling on these starts.",
+      "If composition leaves more than 0.05 eV of headroom but the wafer-specific learner beats only its shuffles, inspect the shuffled arms’ absolute regrets against composition. Poor shuffled decisions can produce a pairing advantage even when intact XRD delivers little direct gain."
+    ],
+    "method_proposal": null
+  }
+}

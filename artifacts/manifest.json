@@ -306,6 +306,12 @@
       "zip_crc_verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0093-fixed-capacity-context-grouping.zip",
+      "bytes": 18073389,
+      "sha256": "96514bdb92a71d35c0131102d1f41837a0e78e65dc8838af88db88f15963ce0e",
+      "zip_crc_verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -7107,10 +7113,155 @@
       "path": "experiments/0092-p5-conizno-grouped-transfer.md",
       "bytes": 8710,
       "sha256": "76e0b446772062e1d35adb222a105eab1ef226171b8efc1c93cb8c15aff48bea"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/AUDITOR_RELEASE.json",
+      "bytes": 1193,
+      "sha256": "2c719f695748bf3d45839c98dfb1dc3442ddd1d2f3b1143bb39aabbdfac238d1"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/AUDIT_PLAN.md",
+      "bytes": 2554,
+      "sha256": "09b870f48207f22210d7f4bfcf3917189ca04b3f82551468234c2a95d3e8a013"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/AUDIT_SUBSET.json",
+      "bytes": 439,
+      "sha256": "360a90a7c70756cb1bff40f6a251c46524a44578938b7c6abd5accc9cb5a0979"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/AUTHORIZATION.md",
+      "bytes": 340,
+      "sha256": "01a5490294bac286b00d3d406fbdb91948f266b6f9bdbfaf2c580217c5a2b187"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/CLOSURE.json",
+      "bytes": 857,
+      "sha256": "7a15219e51b04913a1e76f16d3f897b150cc9d733c1bd0d2c87d113eb975368f"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/DESIGN.md",
+      "bytes": 3146,
+      "sha256": "ef5840a2d21ae942db7143d4994159e58f1103352819c52e038c6b98d7d6d020"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/FACTORY_EVIDENCE.json",
+      "bytes": 518898,
+      "sha256": "72c2b17780faeaabb730954b5d50e1f3c91265cc9bd460d7ebec1d4a2f4cb860"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/FACTORY_PROPOSAL.json",
+      "bytes": 18967,
+      "sha256": "f3fef84f4671b7e21d6ab0eec35cb4dfc5fe2e54da80bffa1ab177e2e3aee469"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/FACTORY_STAGED_REVIEW.json",
+      "bytes": 748211,
+      "sha256": "bf040abf1714a93b8ee6c844e4756b80ab91f5e5d4053548799c053f1c661545"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/FINDINGS.md",
+      "bytes": 4946,
+      "sha256": "b709b9f6088ec8f773bb2f89128544c5c834e45632e0db282bc541ddd97125bf"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/POST_RUN_REVIEW.md",
+      "bytes": 2285,
+      "sha256": "faaae0d8647fbf9f0b43427317da86a0e9a66342a4d7d053afdae5409377187b"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/STAGED_WORKER.json",
+      "bytes": 83975,
+      "sha256": "424e33faa7e9940687ed1445f2d679dbddf2cb147f34e5523c32cfa6936cd12d"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/delivery_receipt.json",
+      "bytes": 498,
+      "sha256": "dc7a817d4dad1f04d9d2a48e5f5dd1b70b5bf9a3ecd4dac2fc33a6a79f4144e5"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/e93_results.png",
+      "bytes": 79578,
+      "sha256": "dfee0d65cc8ca078a6dc5ecb577cd2141d137a85eee92e733c3ebf2d4e5bd678"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/independent_audit.json",
+      "bytes": 7297,
+      "sha256": "0b16c5e95f632576ad809295f7f243f6f55f1bc8326bdb77886c8b418ef7e5e1"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/independent_fixture_e93.json",
+      "bytes": 302,
+      "sha256": "e6bd0bfca7b3f315d9e6c3a360ee539f163c7b77cefe67938137963d8146b569"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/independent_preflight_e93.json",
+      "bytes": 3512,
+      "sha256": "3e840e7841ce81084f7b1e9bef6022a3f317be19ff7be498bb022dc7644b7d5b"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/input_binding.json",
+      "bytes": 201,
+      "sha256": "5736797767fe38fdb4c31bfb354a0853b62120389ef5cf66e2a903ef68b0de03"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/post_run_review_bindings.json",
+      "bytes": 4286,
+      "sha256": "2d16bfd0545f1d3fd7ac81e30648b808f365e6a94daa14e527437e77829010dc"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/producer_checks.json",
+      "bytes": 1082,
+      "sha256": "e67fc3790943d9610a7eb49d76036ef9527b23ced68a69b86e6bd879c84368cf"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/public_summary.json",
+      "bytes": 612,
+      "sha256": "e243185d9261f0ad35829ea377440040fed7582652f1ac056622374da509af21"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/result/evidence/artifact_manifest.json",
+      "bytes": 2652,
+      "sha256": "1b120b32ddac58999790b243ae1dd5a5ecb8cf9269408699b50d6f75b82d579a"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/result/evidence/grouping_grid_receipt.json",
+      "bytes": 958,
+      "sha256": "ed663b4f37ab536401d4ce8f6448850dc7660e7829a7e21daa4fed5896278f8c"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/result/evidence/primary_contrasts.json",
+      "bytes": 5656,
+      "sha256": "1c5d5f13d89faa1a2351db99885e3ca74c282ba219783291ae3cfde9e521f496"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/result/evidence/summary.json",
+      "bytes": 1729,
+      "sha256": "e0f84c0eb4ae1c90cc52645be53cce3b5458b369860ba8e581763f9551aa2475"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/review_approval.json",
+      "bytes": 2594,
+      "sha256": "b1d17f561743dd783a31c14363cb4d2fa3169dcc36b0b53e2f07cdd0353c96a2"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/run_state.json",
+      "bytes": 517,
+      "sha256": "4136d17d852b6514d21243e70795aff11256bb7cf3439f131d679d2ec675278b"
+    },
+    {
+      "path": "studies/p5-fixed-capacity-context-grouping/scheduler_receipt.json",
+      "bytes": 137,
+      "sha256": "6f51b3d30016e07c23cceb58b9fd42806a9cdd1391890aaddc2a25afe2badde3"
+    },
+    {
+      "path": "experiments/0093-p5-fixed-capacity-context-grouping.md",
+      "bytes": 5611,
+      "sha256": "30a3ff8e7ddd15d28b489e19022cb96653f121f21735d4aec13970ba6ee23f01"
     }
   ],
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 55,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "55/55 archives covered by recorded GitHub verification. Local CRC/SHA256 checks pass."
+  "status": "55/56 archives covered by prior GitHub verification."
 }

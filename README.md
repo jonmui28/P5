@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 92 completed 264 measured replays on 6 disjoint Co–Ni–Zn–O tasks. Composition regret left room above 0.05 eV in 4 of 6 pools. Contextual fitting cleared all three registered margins in 0 of 6 pools, with 0 retaining all three under every single-start omission. The equal-pool mean contextual gains were -0.00050 eV over composition, +0.00559 eV over matched shuffles and +0.01212 eV over intact pooling. Pooling gained -0.01262 eV over composition on the same equal-pool scale. Pooling cleared the practical direct and pairing margins in 0 of 6 pools, with 0 retaining both after every single-start and single-map omission. Contextual fitting had lower intact regret in 4, pooling in 1, and 1 tied.
+Experiment 93 compared three groupings with exactly two fitted loadings in 1,024 paired synthetic worlds. Aligned grouping gained +0.06744 and +0.07406 target SD over the two mixed groupings. Both gains had positive lower confidence bounds. Its mean gains over composition and its independent source were +0.05936 and +0.08865 target SD. The two aligned gains over composition and its independent source left the 0.05 target-SD joint criterion unresolved.
 
+- [Experiment 93 report and evidence](experiments/0093-p5-fixed-capacity-context-grouping.md)
+- [Current conclusions and scope](reports/current-state-e93.md)
 - [Experiment 92 report and evidence](experiments/0092-p5-conizno-grouped-transfer.md)
-- [Current conclusions and scope](reports/current-state-e92.md)
 - [Experiment 91 report and evidence](experiments/0091-p5-cosnta-measured-partial-pooling.md)
 - [Experiment 90 report and evidence](experiments/0090-p5-partial-pooling-sign-variation.md)
 - [Experiment 89 report and evidence](experiments/0089-p5-cosnta-context-transfer.md)
@@ -39,7 +40,7 @@ Experiment 92 completed 264 measured replays on 6 disjoint Co–Ni–Zn–O task
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–92](experiments/INDEX.md)
+- [Numbered experiment reports 1–93](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

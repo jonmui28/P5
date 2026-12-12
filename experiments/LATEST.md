@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 92: Does pooled XRD loading recur across six Co–Ni–Zn–O joint searches?](0092-p5-conizno-grouped-transfer.md)
+[Experiment 93: Does compatible context grouping improve acquired-source BO at fixed fitting capacity?](0093-p5-fixed-capacity-context-grouping.md)
 
 Recorded status: `science_complete`.
 

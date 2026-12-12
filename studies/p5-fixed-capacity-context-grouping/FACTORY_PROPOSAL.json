@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "6a959dc15457768dbfc2fb50b04f2f979cbf58c33a9e04ca50744d6814e1c228",
+  "created_at": "2026-12-12T11:46:10.849667+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "256c23ec5db45787ddc7d96c053670a9cee413b0de195f1a1dcfea91c3a9037a",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Acquired XRD reduced final simple regret in some measured searches. In Experiment 83, Ba–Cu–S pool A, intact XRD lowered regret by 0.07728 eV versus composition-only expected improvement (EI) and by 0.00849 eV versus the mean of eight within-wafer shuffles. Both comparisons cleared their registered margins after omitting any one of 32 matched starts. In pool B, composition EI left only 0.00156 eV of mean regret, so a 0.05 eV gain was impossible on those starts.\",\n      \"evidence_ids\": [\"p5:e83:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 92 shows why beating pooled XRD is insufficient to establish an optimization gain. Across six Co–Ni–Zn–O pools, fitting a separate loading per wafer lowered mean regret by 0.01212 eV versus pooled XRD and by 0.00559 eV versus its own shuffles, yet raised it by 0.00050 eV versus composition EI. Separate fitting beat pooling in four pools, tied in one and lost in one. Four pools had room for a gain above 0.05 eV. Neither fit met its full registered criteria in any pool. Within each pool, methods shared four starts, six initial observations and a 20-property budget. The XRD fits used the same raw-PCA1 procedure and four within-wafer maps.\",\n      \"evidence_ids\": [\"p5:e92:published-result\"]\n    },\n    {\n      \"claim\": \"The measured evidence for sharing a loading depends on the task and starting sites. In Experiment 89, Co–Sn–Ta pool A, pooling gained 0.59450 eV over composition and 0.16356 eV over its shuffles. Both margins held under every single-start omission. Experiment 91 reused the surface and maps with 12 new starts. The pooled direct gain was still positive at 0.18825 eV, but its pairing gain reversed to −0.07658 eV. Partial and full pooling reached identical terminal regret on all 24 starts across the two pools. In Experiment 88, separate fitting cleared all three margins in one of four Zn–Sn–N pools, and that result depended on which starts were included.\",\n      \"evidence_ids\": [\"p5:e88:published-result\", \"p5:e89:published-result\", \"p5:e91:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 86 isolated the effect of consistency across contexts on 2,048 paired synthetic worlds. Reversing the source sign in two of four blocks preserved the target and the information available to a model that knew the signs. Its gain over composition stayed at 0.06851 target SD, with a paired 95% interval of [0.05484, 0.08235]. The pooled learner’s gain fell from 0.05554 to 0.00405. Separate fits recovered 0.03196 over pooling under reversal, but their direct gain was 0.03601 [0.02324, 0.04885], below the 0.05 practical margin. Their larger gain of 0.05396 against a matched independent source included the cost of fitting that source.\",\n      \"evidence_ids\": [\"p5:e86:published-result\"]\n    },\n    {\n      \"claim\": \"Stronger coupling and partial pooling each helped a learner under controlled conditions. In Experiment 82, raising coupling from 0.80 to 0.96 added 0.02998 target SD to the learned direct gain on the same target worlds, innovations, six starting sites and 20-observation budgets. At 0.96 the gain was 0.05312 [0.03929, 0.06694], leaving the practical margin unresolved. On fresh paired worlds in Experiment 90, partial pooling gained 0.03418 over separate fits with uniform signs and 0.02235 over full pooling with mixed signs. Under mixed signs its direct gain over composition was 0.02880 [0.01093, 0.04723].\",\n      \"evidence_ids\": [\"p5:e82:published-result\", \"p5:e90:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The main open decision is whether public process labels can identify contexts that should share a loading before property outcomes are known. Experiment 93 has no terminal result in the supplied snapshot. A paired comparison of sign-aligned labels with each of two mixed partitions, all fitting two loadings on identical worlds, starts and budgets, would isolate the value of label alignment. Gains over composition and over each fit’s own independent-source control would answer separate questions.\",\n    \"Transfer to measured XRD requires testing a grouping fixed in advance on fresh measured tasks. Experiment 92 reused specimens, and year covaried with deposition conditions. Its four starts per pool describe sensitivity on fixed surfaces. The snapshot documents matched starts and maps within experiments but does not supply literal seed values for an independent check.\",\n    \"The measured practical margin is 0.05 eV. The synthetic margin is 0.05 generating-target SD. The synthetic results establish a mechanism under the specified law and leave its magnitude on measured materials open.\"\n  ],\n  \"competing_explanations\": [\n    \"A shared fit can cancel opposing relationships across contexts. A separate fit can also waste scarce observations estimating several compatible relationships. An aligned grouping that beats both mixed groupings at the same parameter count would favor the cancellation explanation. A large remaining gap to the known-loading benchmark would indicate a cost of learning from acquired pairs.\",\n    \"Even with enough composition regret left to improve, XRD may describe variation that composition already resolves, or its useful signal may occur in only a few contexts. Matching targets and starts while varying which target component the source informs, or where its reliability is concentrated, would distinguish these possibilities. Comparing known and learned loadings would show how much of each difference survives estimation.\",\n    \"Within-wafer shuffles can preserve composition-associated spectral information, and a fitted control can itself worsen the search. Either can change the intact-versus-shuffle contrast. Strong dependence on a few starting sites offers another explanation for the reversal between Experiments 89 and 91. Absolute terminal regret, paired gains against both comparators and replication on independent measured surfaces would distinguish these effects.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "fe9e0c790343d7e98efaf10a94eff844e548137b1e747c034e1e3963b53b2af0",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"synthetic-context-group-label-alignment\",\n  \"question\": null,\n  \"rationale\": \"Use one of the four remaining replay slots for E93. Across E92’s six measured pools, fitting each wafer separately lowered mean regret by 0.01212 eV versus pooled XRD, yet raised it by 0.00050 eV versus composition EI. In E86, reversing two blocks’ coupling signs reduced the pooled gain from 0.05554 to 0.00405 target SD, while the known-loading gain stayed at 0.06851. E90’s partial pooling recovered some of that loss, but its mixed-sign direct gain was only 0.02880 target SD. The missing comparison holds the number of fitted loadings at two and varies which blocks share them. On 1,024 fresh paired worlds with signs (+,−,+,−), compare the aligned partition (0,2)/(1,3) with both mixed partitions, (0,1)/(2,3) and (0,3)/(1,2). Match the target and source fields, four covariance blocks, and six starting sites within each world. Give learners the predeclared labels and fit each policy from its own acquired pairs. Score only final best-observed simple regret at observation 20. The aligned labels represent idealized process metadata. Transfer to measured XRD would require a grouping fixed before property outcomes are known and validated on fresh measured surfaces.\",\n  \"evidence_ids\": [\n    \"p5:e92:published-result\",\n    \"p5:e86:published-result\",\n    \"p5:e90:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"Lower aligned regret against each mixed partition would support cancellation when opposite-sign blocks share a loading. Report both paired contrasts and their within-world mean. An advantage confined to one partition would leave alignment as a general explanation unresolved.\",\n    \"Lower aligned regret than the four separate fits would support sharing scarce observations across compatible blocks. A substantial gap between the aligned fit and the evaluator-only known-loading benchmark would quantify the remaining cost of estimating the loadings.\",\n    \"Report absolute terminal regret and paired gains over composition EI and each fit’s own independent-source control. Lower 95% bounds above 0.05 generating-target SD for both gains would support practical benefit under this synthetic law. If only the independent-source gain clears the margin, its absolute regret relative to composition shows how much fitting an uninformative source contributed.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Acquired XRD reduced final simple regret in some measured searches. In Experiment 83, Ba–Cu–S pool A, intact XRD lowered regret by 0.07728 eV versus composition-only expected improvement (EI) and by 0.00849 eV versus the mean of eight within-wafer shuffles. Both comparisons cleared their registered margins after omitting any one of 32 matched starts. In pool B, composition EI left only 0.00156 eV of mean regret, so a 0.05 eV gain was impossible on those starts.",
+        "evidence_ids": [
+          "p5:e83:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 92 shows why beating pooled XRD is insufficient to establish an optimization gain. Across six Co–Ni–Zn–O pools, fitting a separate loading per wafer lowered mean regret by 0.01212 eV versus pooled XRD and by 0.00559 eV versus its own shuffles, yet raised it by 0.00050 eV versus composition EI. Separate fitting beat pooling in four pools, tied in one and lost in one. Four pools had room for a gain above 0.05 eV. Neither fit met its full registered criteria in any pool. Within each pool, methods shared four starts, six initial observations and a 20-property budget. The XRD fits used the same raw-PCA1 procedure and four within-wafer maps.",
+        "evidence_ids": [
+          "p5:e92:published-result"
+        ]
+      },
+      {
+        "claim": "The measured evidence for sharing a loading depends on the task and starting sites. In Experiment 89, Co–Sn–Ta pool A, pooling gained 0.59450 eV over composition and 0.16356 eV over its shuffles. Both margins held under every single-start omission. Experiment 91 reused the surface and maps with 12 new starts. The pooled direct gain was still positive at 0.18825 eV, but its pairing gain reversed to −0.07658 eV. Partial and full pooling reached identical terminal regret on all 24 starts across the two pools. In Experiment 88, separate fitting cleared all three margins in one of four Zn–Sn–N pools, and that result depended on which starts were included.",
+        "evidence_ids": [
+          "p5:e88:published-result",
+          "p5:e89:published-result",
+          "p5:e91:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 86 isolated the effect of consistency across contexts on 2,048 paired synthetic worlds. Reversing the source sign in two of four blocks preserved the target and the information available to a model that knew the signs. Its gain over composition stayed at 0.06851 target SD, with a paired 95% interval of [0.05484, 0.08235]. The pooled learner’s gain fell from 0.05554 to 0.00405. Separate fits recovered 0.03196 over pooling under reversal, but their direct gain was 0.03601 [0.02324, 0.04885], below the 0.05 practical margin. Their larger gain of 0.05396 against a matched independent source included the cost of fitting that source.",
+        "evidence_ids": [
+          "p5:e86:published-result"
+        ]
+      },
+      {
+        "claim": "Stronger coupling and partial pooling each helped a learner under controlled conditions. In Experiment 82, raising coupling from 0.80 to 0.96 added 0.02998 target SD to the learned direct gain on the same target worlds, innovations, six starting sites and 20-observation budgets. At 0.96 the gain was 0.05312 [0.03929, 0.06694], leaving the practical margin unresolved. On fresh paired worlds in Experiment 90, partial pooling gained 0.03418 over separate fits with uniform signs and 0.02235 over full pooling with mixed signs. Under mixed signs its direct gain over composition was 0.02880 [0.01093, 0.04723].",
+        "evidence_ids": [
+          "p5:e82:published-result",
+          "p5:e90:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The main open decision is whether public process labels can identify contexts that should share a loading before property outcomes are known. Experiment 93 has no terminal result in the supplied snapshot. A paired comparison of sign-aligned labels with each of two mixed partitions, all fitting two loadings on identical worlds, starts and budgets, would isolate the value of label alignment. Gains over composition and over each fit’s own independent-source control would answer separate questions.",
+      "Transfer to measured XRD requires testing a grouping fixed in advance on fresh measured tasks. Experiment 92 reused specimens, and year covaried with deposition conditions. Its four starts per pool describe sensitivity on fixed surfaces. The snapshot documents matched starts and maps within experiments but does not supply literal seed values for an independent check.",
+      "The measured practical margin is 0.05 eV. The synthetic margin is 0.05 generating-target SD. The synthetic results establish a mechanism under the specified law and leave its magnitude on measured materials open."
+    ],
+    "competing_explanations": [
+      "A shared fit can cancel opposing relationships across contexts. A separate fit can also waste scarce observations estimating several compatible relationships. An aligned grouping that beats both mixed groupings at the same parameter count would favor the cancellation explanation. A large remaining gap to the known-loading benchmark would indicate a cost of learning from acquired pairs.",
+      "Even with enough composition regret left to improve, XRD may describe variation that composition already resolves, or its useful signal may occur in only a few contexts. Matching targets and starts while varying which target component the source informs, or where its reliability is concentrated, would distinguish these possibilities. Comparing known and learned loadings would show how much of each difference survives estimation.",
+      "Within-wafer shuffles can preserve composition-associated spectral information, and a fitted control can itself worsen the search. Either can change the intact-versus-shuffle contrast. Strong dependence on a few starting sites offers another explanation for the reversal between Experiments 89 and 91. Absolute terminal regret, paired gains against both comparators and replication on independent measured surfaces would distinguish these effects."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "synthetic-context-group-label-alignment",
+    "question": null,
+    "rationale": "Use one of the four remaining replay slots for E93. Across E92’s six measured pools, fitting each wafer separately lowered mean regret by 0.01212 eV versus pooled XRD, yet raised it by 0.00050 eV versus composition EI. In E86, reversing two blocks’ coupling signs reduced the pooled gain from 0.05554 to 0.00405 target SD, while the known-loading gain stayed at 0.06851. E90’s partial pooling recovered some of that loss, but its mixed-sign direct gain was only 0.02880 target SD. The missing comparison holds the number of fitted loadings at two and varies which blocks share them. On 1,024 fresh paired worlds with signs (+,−,+,−), compare the aligned partition (0,2)/(1,3) with both mixed partitions, (0,1)/(2,3) and (0,3)/(1,2). Match the target and source fields, four covariance blocks, and six starting sites within each world. Give learners the predeclared labels and fit each policy from its own acquired pairs. Score only final best-observed simple regret at observation 20. The aligned labels represent idealized process metadata. Transfer to measured XRD would require a grouping fixed before property outcomes are known and validated on fresh measured surfaces.",
+    "evidence_ids": [
+      "p5:e92:published-result",
+      "p5:e86:published-result",
+      "p5:e90:published-result"
+    ],
+    "expected_outcomes": [
+      "Lower aligned regret against each mixed partition would support cancellation when opposite-sign blocks share a loading. Report both paired contrasts and their within-world mean. An advantage confined to one partition would leave alignment as a general explanation unresolved.",
+      "Lower aligned regret than the four separate fits would support sharing scarce observations across compatible blocks. A substantial gap between the aligned fit and the evaluator-only known-loading benchmark would quantify the remaining cost of estimating the loadings.",
+      "Report absolute terminal regret and paired gains over composition EI and each fit’s own independent-source control. Lower 95% bounds above 0.05 generating-target SD for both gains would support practical benefit under this synthetic law. If only the independent-source gain clears the margin, its absolute regret relative to composition shows how much fitting an uninformative source contributed."
+    ],
+    "method_proposal": null
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "status": "qualified_archive_reuse_feasible_after_loader_and_new_resource_review",
+  "input_path": "tmp/p5-fresh-wafer/private/htem_e72.npz",
+  "input_sha256": "16785183691324ec17476e307ed2f47386451672f7730fac63fb51c41c1d6dae",
+  "input_bytes": 3829566,
+  "input_binding_sha256": "676b4d409cbc94571fb929a42aa67e6276e8ea35cea825da4c0eb5ea1f5c578b",
+  "source_only_QA_sha256": "a331a71bcd313dd567faa6bb21eda503a23fc7a2c47ce9324b1b7cfa45d855f8",
+  "catalog_screen_sha256": "16b8204818ed76a26866a94dc136fb2dd99139140639126069d1f1e173f0f735",
+  "array_headers": {
+    "composition": {
+      "shape": [
+        31,
+        44,
+        3
+      ],
+      "dtype": "<f8"
+    },
+    "intensity": {
+      "shape": [
+        31,
+        44,
+        661
+      ],
+      "dtype": "<f8"
+    },
+    "angle": {
+      "shape": [
+        31,
+        44,
+        661
+      ],
+      "dtype": "<f8"
+    },
+    "background": {
+      "shape": [
+        31,
+        44,
+        661
+      ],
+      "dtype": "<f8"
+    },
+    "property_eV": {
+      "shape": [
+        31,
+        44
+      ],
+      "dtype": "<f8"
+    },
+    "sample_ids": {
+      "shape": [
+        31,
+        44
+      ],
+      "dtype": "<i8"
+    },
+    "positions": {
+      "shape": [
+        31,
+        44
+      ],
+      "dtype": "<i8"
+    },
+    "library_ids": {
+      "shape": [
+        31
+      ],
+      "dtype": "<i8"
+    }
+  },
+  "shared_native_axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+  "all_original_position_rows_increasing": true,
+  "distinct_site_count": 1364,
+  "group_rule": "Sort admitted IDs numerically inside each recorded year. Consecutive fixed groups 6/6/6 in 2010 and 5/4/4 in 2012.",
+  "groups": [
+    [
+      6651,
+      6710,
+      6876,
+      6923,
+      6931,
+      6940
+    ],
+    [
+      7113,
+      7123,
+      7150,
+      7188,
+      7360,
+      7523
+    ],
+    [
+      7536,
+      7540,
+      7541,
+      7542,
+      7561,
+      7564
+    ],
+    [
+      6662,
+      6719,
+      6861,
+      6908,
+      6943
+    ],
+    [
+      7097,
+      7167,
+      7182,
+      7291
+    ],
+    [
+      7392,
+      7421,
+      7579,
+      7580
+    ]
+  ],
+  "group_years": [
+    2010,
+    2010,
+    2010,
+    2012,
+    2012,
+    2012
+  ],
+  "group_sizes": [
+    264,
+    264,
+    264,
+    220,
+    176,
+    176
+  ],
+  "composition_channel_order": [
+    "CoO",
+    "NiO",
+    "ZnO"
+  ],
+  "scoped_overlap_checks": {
+    "p5-measured-followon-qualification/CUZNO_QUALIFIED_PAIR_QA.json": {
+      "library_overlap": 0,
+      "sample_overlap": 0,
+      "source_qa_sha256": "ff310229ace9ca71a64f94aace3317fe36496f43e12f248c064ba36d0ac90ece"
+    },
+    "p5-measured-followon-qualification/BACUS_SOURCE_QA.json": {
+      "library_overlap": 0,
+      "sample_overlap": 0,
+      "source_qa_sha256": "598b460a75d2f5a0ef3154c900ed6751e06004b94782caec120067ab12f848a1"
+    },
+    "p5-znsnn-cohort-replication/SOURCE_COHORT_QA.json": {
+      "library_overlap": 0,
+      "sample_overlap": 0,
+      "source_qa_sha256": "72426c0a4d74d3b584b959b7a9d83a87cbb3b6cd13baf0adbfaca4301c3eaec2"
+    },
+    "cosnta-2012/SOURCE_QA.json": {
+      "library_overlap": 0,
+      "sample_overlap": 0,
+      "source_qa_sha256": "f17d9c2228ff51e0ce0b2330bc7c2b9e79a250f239ea07c9a8a03fa8d385ab0e"
+    }
+  },
+  "loaded_safe_arrays": [
+    "library_ids",
+    "sample_ids",
+    "positions",
+    "angle",
+    "composition"
+  ],
+  "property_and_intensity_values_read": false,
+  "any_fit_or_replay_run": false,
+  "resource_comparator_e88": {
+    "cases": 24,
+    "arms_per_case": 11,
+    "max_pool_size": 264,
+    "spectrum_bins": 661,
+    "approved_profile_sha256": "49dfcad235c95cda020b64be7ab30c09a676bf23dcef7d857dfb80a11b2b3f68",
+    "prior_literal_bytes": 31761088,
+    "prior_projected_seconds": 343.6559627999668,
+    "scope": "Comparable fabricated E88 workload only; selected E72 adapter, metadata and dimension-specific evidence must receive new source-bound independent proof."
+  }
+}

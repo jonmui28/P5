@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "dcb0551470416d97bc21117abef8140d1b9d6b17de4b65cbb762c98409831d30",
+  "created_at": "2026-12-12T15:40:08.717528+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "648aea87ce54ca55112359fef70322d6f407cb29eb39ab5ca37606d03b967317",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Experiment 99 found no measured task on which the six-pair rule met all three practical criteria. Across 12 previously studied tasks, the comparisons used eight matched starts per task, six initial observations and the same budget of 20 paid property measurements. The rule selected raw XRD on 38 of 96 starts. On no task did it reduce mean final simple regret by more than 0.05 eV versus composition EI while also beating always-use raw XRD and the four matched controls, each of which made its own six-pair decision.\",\n      \"evidence_ids\": [\"p5:e99:published-result\"]\n    },\n    {\n      \"claim\": \"Composition-only final regret above 0.05 eV is necessary for an improvement of that size. Nine of the 12 tasks in Experiment 99 had that much room, and always-use raw XRD cleared both the direct and specimen-pairing margins on two. This headroom can be measured retrospectively against the archive optimum. Its presence alone did not identify the successful tasks.\",\n      \"evidence_ids\": [\"p5:e99:published-result\"]\n    },\n    {\n      \"claim\": \"Zn–Sn–N pool C gave the clearest measured example in Experiment 99. Always-use raw XRD reduced mean final regret by 0.08825 eV versus composition and 0.04725 eV versus its composition-local shuffles. Both margins held after omitting any single start or map. The gate selected XRD on only 3 of 8 starts and finished 0.03062 eV worse than always-use raw. In pool A, the gate selected XRD on 0 of 8 starts despite a raw-XRD gain of 0.08925 eV over composition. Pool A’s smaller pairing gain of 0.00744 eV changed sign under some omissions.\",\n      \"evidence_ids\": [\"p5:e99:published-result\"]\n    },\n    {\n      \"claim\": \"An improved pairing contrast can come from worse shuffled controls. In Experiment 98 on four unused Zn–Sn–N depositions, fixed peaks increased the pairing gain over raw XRD by 0.02377 eV. Of that change, 0.01664 eV came from higher regret on the peak controls and 0.00713 eV from lower regret with intact peaks. The intact advantage changed sign under single-start omissions. Composition regret of 0.04113 eV capped the possible direct gain below the practical threshold.\",\n      \"evidence_ids\": [\"p5:e98:published-result\"]\n    },\n    {\n      \"claim\": \"Controlled experiments identify candidate conditions for useful XRD. In Experiment 82, stronger source–target coupling increased learned final-regret gain by 0.0300 target SD on matched worlds. In Experiment 93, grouping contexts with compatible coupling signs gained 0.06744 to 0.07406 target SD over mixed groupings with the same number of fitted loadings. Both experiments left their joint practical criteria unresolved. These results motivate testing coupling strength and compatibility as predictors on measured materials.\",\n      \"evidence_ids\": [\"p5:e82:published-result\", \"p5:e93:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The decision-changing question is whether the frozen six-pair rule can recognize a useful raw-XRD policy on fresh material. The proposed Experiment 100 Cr–Mn–O holdout would test that directly on two pools. Retaining both pools regardless of headroom, the decisive observations would be a gain above 0.05 eV over composition and positive gains over always-use raw and independently gated donor controls at observation 20. The snapshot contains no Experiment 100 outcome.\",\n    \"Experiment 99 documents paired comparisons within starts and a common budget. The snapshot omits literal seed values and initial site lists, limiting independent verification of seed matching. Repeated starts measure sensitivity on fixed surfaces. Transfer across depositions and chemistries remains uncertain.\",\n    \"Whether composition-predictable spectral variation obscures useful specimen-level information remains open. On identical starts and donor maps, a residualized spectrum would need to improve both intact terminal regret and pairing gain over raw XRD to support that explanation. A six-pair spectral reconstruction score alone would establish only how well composition predicts the spectra.\"\n  ],\n  \"competing_explanations\": [\n    \"The six-pair score may miss a useful source, as in Zn–Sn–N pool C. On other tasks, even choosing the better fixed policy offers little reward. In Experiment 99, composition and always-use raw XRD had identical terminal regret on every start in Co–Ni–Zn–O pool A despite 0.65437 eV of mean headroom. Paired fixed-policy outcomes on the same starts distinguish a poor choice from a choice with no endpoint consequence.\",\n    \"A spectrum may contribute specimen-specific information, or a local donor spectrum may retain enough composition-associated structure to guide similar queries. Comparing intact and mapped policies against the same composition baseline reveals which policy moved. Experiments 98 and 99 show why the pairing contrast alone cannot settle the mechanism.\",\n    \"A source may be informative yet difficult to learn from six pairs, or its information may concern target variation that rarely changes the final best observation. Comparing known and learned couplings with model-matched independent controls on the same synthetic targets would help distinguish these explanations. Moving information between broad and short target components can also change the total conditional signal, which limits attribution to its location.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "2b98079b052c0978afea263070cd4760c67aea7477b0644bf31e01828b41a95f",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"crmno-fresh-six-pair-structure-use-gate\",\n  \"question\": null,\n  \"rationale\": \"Use one of the seven remaining replay slots to test the frozen six-pair rule on two Cr–Mn–O pools from eight unused depositions. In Experiment 99, the rule met all three practical criteria on 0 of 12 previously studied tasks. In Zn–Sn–N pool C, always-use raw XRD reduced mean final regret by 0.08825 eV versus composition and 0.04725 eV versus its local donor controls, yet the rule selected XRD on only 3 of 8 starts. In Co–Ni–Zn–O pool A, the two fixed policies tied on every start despite 0.65437 eV of mean composition regret. The holdout distinguishes a missed opportunity from a choice with little effect on the endpoint. Use 16 matched starts per pool. After six common paid pairs, apply the frozen rule to the intact history and independently to each of four local donor histories, then follow each selected policy for 14 more measurements. Retain both pools regardless of headroom and report each pool, their equally weighted mean, and sensitivity to omitting one start or donor map.\",\n  \"evidence_ids\": [\"p5:e99:published-result\"],\n  \"expected_outcomes\": [\n    \"On a pool where the rule reduces mean final simple regret at measurement 20 by more than 0.05 eV versus composition, beats always-use raw XRD, and beats the mean of the four independently gated donor controls, the result supports prospective selection on that pool. Meeting all three margins in both pools would replicate the finding across the holdout.\",\n    \"If always-use raw XRD clears the direct margin and beats its own donor controls, but the rule selects composition on starts where raw XRD finishes better and trails raw XRD overall, the six-pair rule missed a useful source.\",\n    \"If the fixed policies finish with nearly identical regret on each matched start, selecting between them has little endpoint value on those starts. If mean composition regret is at most 0.05 eV, that pool cannot clear the strict direct-gain margin even with perfect selection.\",\n    \"If the intact and donor-gated policies improve similarly over composition, the gain is compatible with spectral information retained by the local donor maps. The contribution of exact specimen pairing would remain unresolved.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 99 found no measured task on which the six-pair rule met all three practical criteria. Across 12 previously studied tasks, the comparisons used eight matched starts per task, six initial observations and the same budget of 20 paid property measurements. The rule selected raw XRD on 38 of 96 starts. On no task did it reduce mean final simple regret by more than 0.05 eV versus composition EI while also beating always-use raw XRD and the four matched controls, each of which made its own six-pair decision.",
+        "evidence_ids": [
+          "p5:e99:published-result"
+        ]
+      },
+      {
+        "claim": "Composition-only final regret above 0.05 eV is necessary for an improvement of that size. Nine of the 12 tasks in Experiment 99 had that much room, and always-use raw XRD cleared both the direct and specimen-pairing margins on two. This headroom can be measured retrospectively against the archive optimum. Its presence alone did not identify the successful tasks.",
+        "evidence_ids": [
+          "p5:e99:published-result"
+        ]
+      },
+      {
+        "claim": "Zn–Sn–N pool C gave the clearest measured example in Experiment 99. Always-use raw XRD reduced mean final regret by 0.08825 eV versus composition and 0.04725 eV versus its composition-local shuffles. Both margins held after omitting any single start or map. The gate selected XRD on only 3 of 8 starts and finished 0.03062 eV worse than always-use raw. In pool A, the gate selected XRD on 0 of 8 starts despite a raw-XRD gain of 0.08925 eV over composition. Pool A’s smaller pairing gain of 0.00744 eV changed sign under some omissions.",
+        "evidence_ids": [
+          "p5:e99:published-result"
+        ]
+      },
+      {
+        "claim": "An improved pairing contrast can come from worse shuffled controls. In Experiment 98 on four unused Zn–Sn–N depositions, fixed peaks increased the pairing gain over raw XRD by 0.02377 eV. Of that change, 0.01664 eV came from higher regret on the peak controls and 0.00713 eV from lower regret with intact peaks. The intact advantage changed sign under single-start omissions. Composition regret of 0.04113 eV capped the possible direct gain below the practical threshold.",
+        "evidence_ids": [
+          "p5:e98:published-result"
+        ]
+      },
+      {
+        "claim": "Controlled experiments identify candidate conditions for useful XRD. In Experiment 82, stronger source–target coupling increased learned final-regret gain by 0.0300 target SD on matched worlds. In Experiment 93, grouping contexts with compatible coupling signs gained 0.06744 to 0.07406 target SD over mixed groupings with the same number of fitted loadings. Both experiments left their joint practical criteria unresolved. These results motivate testing coupling strength and compatibility as predictors on measured materials.",
+        "evidence_ids": [
+          "p5:e82:published-result",
+          "p5:e93:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The decision-changing question is whether the frozen six-pair rule can recognize a useful raw-XRD policy on fresh material. The proposed Experiment 100 Cr–Mn–O holdout would test that directly on two pools. Retaining both pools regardless of headroom, the decisive observations would be a gain above 0.05 eV over composition and positive gains over always-use raw and independently gated donor controls at observation 20. The snapshot contains no Experiment 100 outcome.",
+      "Experiment 99 documents paired comparisons within starts and a common budget. The snapshot omits literal seed values and initial site lists, limiting independent verification of seed matching. Repeated starts measure sensitivity on fixed surfaces. Transfer across depositions and chemistries remains uncertain.",
+      "Whether composition-predictable spectral variation obscures useful specimen-level information remains open. On identical starts and donor maps, a residualized spectrum would need to improve both intact terminal regret and pairing gain over raw XRD to support that explanation. A six-pair spectral reconstruction score alone would establish only how well composition predicts the spectra."
+    ],
+    "competing_explanations": [
+      "The six-pair score may miss a useful source, as in Zn–Sn–N pool C. On other tasks, even choosing the better fixed policy offers little reward. In Experiment 99, composition and always-use raw XRD had identical terminal regret on every start in Co–Ni–Zn–O pool A despite 0.65437 eV of mean headroom. Paired fixed-policy outcomes on the same starts distinguish a poor choice from a choice with no endpoint consequence.",
+      "A spectrum may contribute specimen-specific information, or a local donor spectrum may retain enough composition-associated structure to guide similar queries. Comparing intact and mapped policies against the same composition baseline reveals which policy moved. Experiments 98 and 99 show why the pairing contrast alone cannot settle the mechanism.",
+      "A source may be informative yet difficult to learn from six pairs, or its information may concern target variation that rarely changes the final best observation. Comparing known and learned couplings with model-matched independent controls on the same synthetic targets would help distinguish these explanations. Moving information between broad and short target components can also change the total conditional signal, which limits attribution to its location."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "crmno-fresh-six-pair-structure-use-gate",
+    "question": null,
+    "rationale": "Use one of the seven remaining replay slots to test the frozen six-pair rule on two Cr–Mn–O pools from eight unused depositions. In Experiment 99, the rule met all three practical criteria on 0 of 12 previously studied tasks. In Zn–Sn–N pool C, always-use raw XRD reduced mean final regret by 0.08825 eV versus composition and 0.04725 eV versus its local donor controls, yet the rule selected XRD on only 3 of 8 starts. In Co–Ni–Zn–O pool A, the two fixed policies tied on every start despite 0.65437 eV of mean composition regret. The holdout distinguishes a missed opportunity from a choice with little effect on the endpoint. Use 16 matched starts per pool. After six common paid pairs, apply the frozen rule to the intact history and independently to each of four local donor histories, then follow each selected policy for 14 more measurements. Retain both pools regardless of headroom and report each pool, their equally weighted mean, and sensitivity to omitting one start or donor map.",
+    "evidence_ids": [
+      "p5:e99:published-result"
+    ],
+    "expected_outcomes": [
+      "On a pool where the rule reduces mean final simple regret at measurement 20 by more than 0.05 eV versus composition, beats always-use raw XRD, and beats the mean of the four independently gated donor controls, the result supports prospective selection on that pool. Meeting all three margins in both pools would replicate the finding across the holdout.",
+      "If always-use raw XRD clears the direct margin and beats its own donor controls, but the rule selects composition on starts where raw XRD finishes better and trails raw XRD overall, the six-pair rule missed a useful source.",
+      "If the fixed policies finish with nearly identical regret on each matched start, selecting between them has little endpoint value on those starts. If mean composition regret is at most 0.05 eV, that pool cannot clear the strict direct-gain margin even with perfect selection.",
+      "If the intact and donor-gated policies improve similarly over composition, the gain is compatible with spectral information retained by the local donor maps. The contribution of exact specimen pairing would remain unresolved."
+    ],
+    "method_proposal": null
+  }
+}

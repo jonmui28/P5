@@ -348,6 +348,12 @@
       "zip_crc_verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0100-crmno-six-pair-xrd-use.zip",
+      "bytes": 4239326,
+      "sha256": "a614dc98a7e3cb413a46ef22333d4f7e2215336c120217af882e6e9d87cecacc",
+      "zip_crc_verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -8264,10 +8270,220 @@
       "path": "experiments/0099-p5-measured-six-pair-xrd-use.md",
       "bytes": 15865,
       "sha256": "b49e4ed3522a1c096c83b89a67e2853c9416acc392b6c395b460863605619d2c"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/AUDITOR_RELEASE.json",
+      "bytes": 2383,
+      "sha256": "97ac76621f2b8e31c683750c35971b86274555911e83c3b0fd4e5a6c3dde2b2a"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/AUDIT_PLAN.md",
+      "bytes": 1666,
+      "sha256": "05d41b5e80eeedf386d8e40f1aef1d9a204b7f3526400b9a71629a7cf0070a22"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/AUDIT_SUBSET.json",
+      "bytes": 200,
+      "sha256": "7170de31fa8c39565a8258010d97d17f663acc1dff6d907f7a7142b21f992cc7"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/AUTHORIZATION.md",
+      "bytes": 321,
+      "sha256": "d503155a78d44ca37a860cb896ae2d3458c379d3765501c1b4d0b08d2c523ef3"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/CLOSURE.json",
+      "bytes": 1008,
+      "sha256": "119f09a0bd04776d1a985054aaa7c2502a3c4e4ddf35b50803e05c2784631899"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/DATA_PROVENANCE.md",
+      "bytes": 1674,
+      "sha256": "03bdd3e6628fb3b9f190b57e9c2717449a5cc5d1b629a61fefd6f2bd092903fd"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/DESIGN.md",
+      "bytes": 2823,
+      "sha256": "7edb30ff3c687bb4a8c43fdb4ca55ee0ad665814fce0b975f5db09116cb25e57"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/FACTORY_EVIDENCE.json",
+      "bytes": 387878,
+      "sha256": "8e05e83cc720ffa95dc32ca21f768a395f97274b7f8f2ef056fe0f319c9ac135"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/FACTORY_PROPOSAL.json",
+      "bytes": 17491,
+      "sha256": "069a6f6d4ba21de3d451b2b69e58b9bbd7cfcd185f301247167e3b6e02d5adc6"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/FACTORY_STAGED_REVIEW.json",
+      "bytes": 574983,
+      "sha256": "75420ecef4ac232d9d46ee2370867ca2e4739dcdf23b32393a240d6d0fe07fb6"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/FINDINGS.md",
+      "bytes": 5034,
+      "sha256": "23eadcd0ffca899bbef1b5d97c0aaab5dc73945f369db333ff1984fd981d7ad9"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/FULL_INTAKE_FREEZE.json",
+      "bytes": 1141,
+      "sha256": "e1223595ae70cba57633d8841990ec307f9baffe0f2a31fd3c121c20f6950e56"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/HOLDOUT_PACKING_RECEIPT.json",
+      "bytes": 505,
+      "sha256": "16cf35b3adcdfda06f1d3f0e44ef11cae470bfc66143091aa6a09a5a7424a253"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/INITIAL_SCHEDULE_WITNESS.json",
+      "bytes": 1984,
+      "sha256": "6ec22611d676eac4d36ed974d8ffea390de7511cf75b8e58c2241e628f99ad74"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/PILOT_SOURCE_QA.json",
+      "bytes": 9917,
+      "sha256": "d4ed68005f4e7b9e83a837789ceba51ac5418f03349b55b1e6eee2e76fd4592b"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/PILOT_TWO_CHANNEL_QA.json",
+      "bytes": 9587,
+      "sha256": "91776702f7082a87d95b1a5ffdd4ac7c0844308d1c054f559b48893885a0cd75"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/POST_RUN_REVIEW.md",
+      "bytes": 2726,
+      "sha256": "c965b9574b1e5526ddaadabecde5727c3d78b1877f1f84d89290acb46a77352e"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/QUALIFICATION_FREEZE.json",
+      "bytes": 408,
+      "sha256": "92f8e9da9c6685f7e2ee83c6eac489a4af8a86d328409e58e35e9f5af668d554"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/QUALIFICATION_PLAN.json",
+      "bytes": 3816,
+      "sha256": "7aa0121c92fab7d076da2e6fa9d96d3419c3d908f6885a2312e5d0d701e7cefa"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/SOURCE_QA.json",
+      "bytes": 314766,
+      "sha256": "8e1d681164551fdc1204322126e496085534fb31dea26ed536ee1f31ff9ec57e"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/SOURCE_READINESS.json",
+      "bytes": 3663,
+      "sha256": "1a18fbd479c983adf5b534d7a7980b756321d04d582866042b5a5a5d8bd9cbf0"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/STAGED_WORKER.json",
+      "bytes": 142848,
+      "sha256": "08c42c3977128158469632f42a387f2d272fd21d64c1ee7d597130f62377967e"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/TWO_CHANNEL_CHECK_FREEZE.json",
+      "bytes": 792,
+      "sha256": "5d22dff7a9e59bd2c303d292ea4f8ec9e325ca3a6cdea27a14fa139986ffa50d"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/delivery_receipt.json",
+      "bytes": 496,
+      "sha256": "d5c667a8d55cbc93b6c54f7f6f3051d63154f40dd5312f42e4f3982243a49063"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/e100_results.png",
+      "bytes": 55093,
+      "sha256": "d40936f8cc09ff90ec4d111c364f76076a09568a0d68dc4cb4810efca44f904b"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/independent_audit.json",
+      "bytes": 6249,
+      "sha256": "2d2980e5384562e5d82eb2f6c7db740587c904fd9492aa71a027f7eb4a668afa"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/independent_fixture_e100.json",
+      "bytes": 314,
+      "sha256": "a8b9dae3e2b5262b1410802ecbde65573e91411f6a01a794732628bf20dfff2c"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/independent_preflight_e100.json",
+      "bytes": 5278,
+      "sha256": "7a78ee617db53e8100c83e03a843b970bbd08fcdbacf2aba153c864c2f981a50"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/independent_source_attachment_receipt.json",
+      "bytes": 752,
+      "sha256": "dcb2d702d499474e3cc068ad3965a7d9c6d91ff37e3f0626401bb58dd6595654"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/input_binding.json",
+      "bytes": 228,
+      "sha256": "5bb08e1a14dad1eacf4b2c84aaeefc8ca569ab47ec7dd2f96e1d973ab6db2a81"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/post_run_review_bindings.json",
+      "bytes": 6532,
+      "sha256": "ab734f6d2c17d69d74ab6d29dcf587149dc25917a0ce22d41bd45567a674d052"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/producer_checks.json",
+      "bytes": 1676,
+      "sha256": "0f9d0a36ecf42de67dc5e69c31baa31a6b5861635fa754feef742e70642aaf0a"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/public_summary.json",
+      "bytes": 1195,
+      "sha256": "4d95466c1a05d6d2a837a37a62f5326cc347ef7eceface9d6b711e9bcb7e11e6"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/result/evidence/artifact_manifest.json",
+      "bytes": 4020,
+      "sha256": "ba7ed46fb01c582a6a72ae8c7fd392916b3b969106589f55a5e6be1a406f608c"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/result/evidence/gate_traces.npz",
+      "bytes": 13663,
+      "sha256": "37d780a325fbf4713dca44bf18cbccffc7dcb4197f929f31bbb3a3a54031468f"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/result/evidence/primary_contrasts.json",
+      "bytes": 29584,
+      "sha256": "36b39ad1c7eadffd22222366968935253221b1c0a682b569a001ce52ecb20af0"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/result/evidence/public_pool_index.json",
+      "bytes": 274,
+      "sha256": "9f87810409e686b1f857af8bff955c1df925032d919b4df62d9167d7e0f39c20"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/result/evidence/summary.json",
+      "bytes": 17681,
+      "sha256": "c2e269ba87c84489a5ce631598572cc7df2c480c86cb58147df664156d49688d"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/review_approval.json",
+      "bytes": 3924,
+      "sha256": "d6de0372f35fd224b1a8ee798b0bc3ebaf0d29ca64956aff003eed1b36047c81"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/run_state.json",
+      "bytes": 519,
+      "sha256": "ee70c5198bea5fef1c1a53148a7d10a1aa0e30c22a076c81287d6f157d2ef4c2"
+    },
+    {
+      "path": "studies/p5-crmno-six-pair-xrd-use/scheduler_receipt.json",
+      "bytes": 137,
+      "sha256": "21ecc7b1ed34b7c1c2680b007b0aa2a00082a6bdc3d8eda093d3d221a28cb70b"
+    },
+    {
+      "path": "experiments/0100-p5-crmno-six-pair-xrd-use.md",
+      "bytes": 5627,
+      "sha256": "c23024abafcc7294e32c050182471c1442572ad97e01248ef60d96883661a837"
     }
   ],
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 62,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "62/62 archives covered by recorded GitHub verification. Local CRC/SHA256 checks pass."
+  "status": "62/63 archives covered by prior GitHub verification."
 }

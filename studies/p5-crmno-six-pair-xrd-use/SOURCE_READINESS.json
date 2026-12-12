@@ -1,0 +1,125 @@
+{
+  "state": "fresh_qualified_unselected",
+  "plan_sha256": "7aa0121c92fab7d076da2e6fa9d96d3419c3d908f6885a2312e5d0d701e7cefa",
+  "full_source_qa_sha256": "8e1d681164551fdc1204322126e496085534fb31dea26ed536ee1f31ff9ec57e",
+  "raw_source_archive_sha256": "92177a669aa871abf453f002bc34a213c805442ac071c8fb7efd201f0ca5d5a4",
+  "raw_source_archive_bytes": 5393500,
+  "opaque_members_verified": 360,
+  "prior_source_identity_matches": {
+    "library_ids": 0,
+    "deposition_keys": 0,
+    "sample_ids": 0,
+    "attachment_references": 0
+  },
+  "prior_archives_checked": [
+    {
+      "path": "tmp/p5-htem-cohort-qualification/private/source_responses.zip",
+      "sha256": "9d393b17f3b6a15ede128fd04bac01db52ba97c12b5d97a12429b191eb12df47",
+      "library_members": 32,
+      "deposition_keys": 32,
+      "sample_members": 1408,
+      "attachment_fields": 5632
+    },
+    {
+      "path": "tmp/p5-fresh-wafer/private/source_responses.zip",
+      "sha256": "f2c2a160c0b6b61b003acdee49dc924aa70254b940fdc87a8415016387eb0124",
+      "library_members": 32,
+      "deposition_keys": 32,
+      "sample_members": 1408,
+      "attachment_fields": 5632
+    },
+    {
+      "path": "tmp/p5-adaptive-87-96/source-qualification/cosnta-2012/private/source_responses.zip",
+      "sha256": "6bc09804c23f4719b3a9b4ed2281bbea428c452ef716b4b33a295a64f9e5a68c",
+      "library_members": 13,
+      "deposition_keys": 13,
+      "sample_members": 572,
+      "attachment_fields": 2288
+    },
+    {
+      "path": "tmp/p5-measured-followon-qualification/private/bacus_source_responses.zip",
+      "sha256": "dd9649b81af10fade8cc7c1d9e1b3c5a0ebc438f634729b86d4e5a1852b2e62d",
+      "library_members": 8,
+      "deposition_keys": 8,
+      "sample_members": 352,
+      "attachment_fields": 1408
+    },
+    {
+      "path": "tmp/p5-measured-followon-qualification/private/fresh_pilot_source_responses.zip",
+      "sha256": "956ce6060ea5362d88645e253a89b014cc6fb7782306daaac2faa95b40a6f302",
+      "library_members": 4,
+      "deposition_keys": 4,
+      "sample_members": 176,
+      "attachment_fields": 616
+    },
+    {
+      "path": "tmp/p5-measured-followon-qualification/cuzno-pdac3/private/fresh_pilot_source_responses.zip",
+      "sha256": "fb4d6653748d3e9959b0dc85f56138b953f42f10472705b8e23bb0d0f2d0ee9b",
+      "library_members": 6,
+      "deposition_keys": 6,
+      "sample_members": 264,
+      "attachment_fields": 1056
+    },
+    {
+      "path": "tmp/p5-zn-snti-o-intake/private/htem_10793_responses.zip",
+      "sha256": "b27ed90e278af595f26aa3e6c5288cb82878c40e5087fc254578191466521c21",
+      "library_members": 1,
+      "deposition_keys": 0,
+      "sample_members": 177,
+      "attachment_fields": 708
+    },
+    {
+      "path": "tmp/p5-htem-xrd-bridge/private/htem_6701_7269.npz",
+      "sha256": "fbd03044d813062195c5c2ea2c35f7a6f6140d50d226769e0ef07b0b7bae8c06",
+      "library_members": 2,
+      "deposition_keys": 2,
+      "scope": "Public library/sample descriptors and catalog deposition only. Raw bridge attachment names are unavailable."
+    }
+  ],
+  "admitted_libraries": [
+    9912,
+    9824,
+    8377,
+    8378,
+    8381,
+    8382,
+    8462,
+    8468
+  ],
+  "exact_sites_per_wafer": [
+    44,
+    43,
+    44,
+    44,
+    44,
+    44,
+    43,
+    44
+  ],
+  "library_offsets": [
+    0,
+    44,
+    87,
+    131,
+    175,
+    219,
+    263,
+    306,
+    350
+  ],
+  "pool_offsets_in_library_rows": [
+    0,
+    4,
+    8
+  ],
+  "exact_sites_per_pool": [
+    175,
+    175
+  ],
+  "registered_exact_compounds": [
+    "CrO",
+    "MnO"
+  ],
+  "axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+  "target_magnitude_or_rank_read_for_verification": false
+}

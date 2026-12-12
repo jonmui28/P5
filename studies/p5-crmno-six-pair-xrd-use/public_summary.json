@@ -1,0 +1,19 @@
+{
+  "experiment_number": 100,
+  "locust_job": "190200",
+  "reviewed_overview": "Experiment 100 tested the frozen six-pair XRD decision rule on two 175-site Cr\u2013Mn\u2013O tasks with unused depositions. Composition EI left more than 0.05 eV of regret in 1 of two tasks. The gate met all three practical margins in 0 of two tasks, retaining the result through every single-start omission in 0 and every single-map omission in 0. Always-use raw XRD met its own direct and pairing margins in 0 of two tasks. The intact gate used raw XRD in 23 of 32 starts. In Cr\u2013Mn\u2013O, equal-pool gains were -0.00722 eV over composition, +0.00094 eV over always-use raw and -0.00584 eV over matched gates.",
+  "tasks_with_headroom": 1,
+  "tasks_practical": 0,
+  "tasks_raw_practical": 0,
+  "cohort_contrasts_eV": {
+    "Cr\u2013Mn\u2013O": {
+      "gate_over_composition": -0.00721875000000001,
+      "gate_over_raw": 0.0009374999999999939,
+      "raw_over_composition": -0.008156250000000004,
+      "gate_pairing": -0.005843749999999995,
+      "raw_pairing": -0.0071562499999999925,
+      "gate_minus_raw_pairing": 0.0013124999999999977,
+      "gated_shuffle_change": 0.0003750000000000038
+    }
+  }
+}

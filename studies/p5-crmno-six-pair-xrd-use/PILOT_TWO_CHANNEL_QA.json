@@ -1,0 +1,277 @@
+{
+  "plan_sha256": "7aa0121c92fab7d076da2e6fa9d96d3419c3d908f6885a2312e5d0d701e7cefa",
+  "pilot_program_sha256": "32cc52f5297cf5fea2f561de82af4508aa4a337e6600c172417eedb1343f618b",
+  "inherited_crmno_check_source_sha256": "94d5e7918c373dd1f77ec77e88490574c82934a6cef63c6cd7988ecceeadb4b4",
+  "two_channel_adapter_sha256": "af39c419b83cc3fd8983d35c1751674075b03bd7d1a6c007e290ccb9789f1325",
+  "original_pilot_source_qa_sha256": "d4ed68005f4e7b9e83a837789ceba51ac5418f03349b55b1e6eee2e76fd4592b",
+  "original_frozen_scope_sha256": "92f8e9da9c6685f7e2ee83c6eac489a4af8a86d328409e58e35e9f5af668d554",
+  "frozen_at_utc": "2026-12-12T15:23:59.672130+00:00",
+  "correction": "Inherited E89 XRF check hard-coded three coordinates. Reapply the fixed intended two-channel rule to unchanged records.",
+  "state": "full_intake_feasible",
+  "passed_site_counts_in_order": [
+    4,
+    4
+  ],
+  "shared_qualified_provider_pairs": [
+    [
+      "CrO",
+      "MnO"
+    ]
+  ],
+  "wafer_checks": [
+    {
+      "library_id": 9912,
+      "source_library_sha256": "1379bf44679308057458db7843c1322bfd7193f43b1aaf70f6c7cf7d3270598a",
+      "metadata": {
+        "id": 9912,
+        "num": 957,
+        "pdac": "1",
+        "sample_date": "2011-03-30T00:00:00.000Z",
+        "deposition_compounds": [
+          "Mn2O3",
+          "Cr2O3",
+          null
+        ],
+        "deposition_initial_temp_c": 30,
+        "deposition_substrate_material": "Eagle 2k",
+        "elements": [
+          "Mn",
+          "O",
+          "Cr"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44
+      },
+      "mismatches": [],
+      "selected_site_ids_in_source_order": [
+        313634,
+        313645,
+        313656,
+        313667
+      ],
+      "site_checks": [
+        {
+          "sample_id": 313634,
+          "wafer_id": 9912,
+          "position": 1,
+          "finite_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "MnO",
+            "CrO"
+          ],
+          "axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/313634/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/313634/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/313634/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/313634/file?which=opt_uvir"
+          },
+          "source_sha256": "40950d9b2f24cd4209dbfe262289834244fa0c5c82be349e954786a024598100",
+          "registered_channel_pair": [
+            "CrO",
+            "MnO"
+          ]
+        },
+        {
+          "sample_id": 313645,
+          "wafer_id": 9912,
+          "position": 12,
+          "finite_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "MnO",
+            "CrO"
+          ],
+          "axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/313645/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/313645/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/313645/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/313645/file?which=opt_uvir"
+          },
+          "source_sha256": "ec6f3876c4ff8acf408b0f1338da448ed715831841f0e511186cf0e87f0926b6",
+          "registered_channel_pair": [
+            "CrO",
+            "MnO"
+          ]
+        },
+        {
+          "sample_id": 313656,
+          "wafer_id": 9912,
+          "position": 23,
+          "finite_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "MnO",
+            "CrO"
+          ],
+          "axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/313656/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/313656/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/313656/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/313656/file?which=opt_uvir"
+          },
+          "source_sha256": "b65d1fea8e4cf1e67085690d42c884ee4d7147f5d3feaf2659deb90be366f315",
+          "registered_channel_pair": [
+            "CrO",
+            "MnO"
+          ]
+        },
+        {
+          "sample_id": 313667,
+          "wafer_id": 9912,
+          "position": 34,
+          "finite_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "MnO",
+            "CrO"
+          ],
+          "axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/313667/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/313667/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/313667/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/313667/file?which=opt_uvir"
+          },
+          "source_sha256": "1db6aa7ae085e8289f944c5834b5ff3cac3e17174131917f2a4585aad263b240",
+          "registered_channel_pair": [
+            "CrO",
+            "MnO"
+          ]
+        }
+      ]
+    },
+    {
+      "library_id": 8381,
+      "source_library_sha256": "852da20618763134725cfea2c16ce62becabed2358f0cf41499b09fc4e78434f",
+      "metadata": {
+        "id": 8381,
+        "num": 963,
+        "pdac": "1",
+        "sample_date": "2011-04-04T00:00:00.000Z",
+        "deposition_compounds": [
+          "Mn2O3",
+          "Cr2O3",
+          null
+        ],
+        "deposition_initial_temp_c": 600,
+        "deposition_substrate_material": "Eagle 2k",
+        "elements": [
+          "Mn",
+          "O",
+          "Cr"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44
+      },
+      "mismatches": [],
+      "selected_site_ids_in_source_order": [
+        304334,
+        304345,
+        304356,
+        304367
+      ],
+      "site_checks": [
+        {
+          "sample_id": 304334,
+          "wafer_id": 8381,
+          "position": 1,
+          "finite_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "MnO",
+            "CrO"
+          ],
+          "axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/304334/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/304334/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/304334/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/304334/file?which=opt_uvir"
+          },
+          "source_sha256": "cb9bbd95fd6cd55b9f88813fa3249fadfe5ec3b3bddad2f5183063df062debae",
+          "registered_channel_pair": [
+            "CrO",
+            "MnO"
+          ]
+        },
+        {
+          "sample_id": 304345,
+          "wafer_id": 8381,
+          "position": 12,
+          "finite_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "MnO",
+            "CrO"
+          ],
+          "axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/304345/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/304345/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/304345/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/304345/file?which=opt_uvir"
+          },
+          "source_sha256": "e0e58e64da69ac8a8ef13a23861717ccd9bac76a371c28944f82eac5a1035a8c",
+          "registered_channel_pair": [
+            "CrO",
+            "MnO"
+          ]
+        },
+        {
+          "sample_id": 304356,
+          "wafer_id": 8381,
+          "position": 23,
+          "finite_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "MnO",
+            "CrO"
+          ],
+          "axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/304356/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/304356/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/304356/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/304356/file?which=opt_uvir"
+          },
+          "source_sha256": "d15fdeee8a385d08f0cd39c5a9d824b0789dfe223b6814572effa56fdd98fab2",
+          "registered_channel_pair": [
+            "CrO",
+            "MnO"
+          ]
+        },
+        {
+          "sample_id": 304367,
+          "wafer_id": 8381,
+          "position": 34,
+          "finite_direct_gap": true,
+          "failures": [],
+          "composition_channels": [
+            "MnO",
+            "CrO"
+          ],
+          "axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+          "measurement_references": {
+            "xrd_raw_file": "/xrd/api/sample/304367/file?which=xrd_raw",
+            "xrf_file": "/xrd/api/sample/304367/file?which=xrf",
+            "opt_uvit_file": "/xrd/api/sample/304367/file?which=opt_uvit",
+            "opt_uvir_file": "/xrd/api/sample/304367/file?which=opt_uvir"
+          },
+          "source_sha256": "4351de5d1ae658662ebd1d6e181c9e0d7a1fb4fc7fe8b83dc298170c4208af5a",
+          "registered_channel_pair": [
+            "CrO",
+            "MnO"
+          ]
+        }
+      ]
+    }
+  ],
+  "new_network_requests": 0,
+  "target_magnitude_rank_screening": false
+}

@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 99: Can six acquired pairs guide XRD use on measured search tasks?](0099-p5-measured-six-pair-xrd-use.md)
+[Experiment 100: Does the six-pair XRD decision rule transfer to unused Cr–Mn–O depositions?](0100-p5-crmno-six-pair-xrd-use.md)
 
 Recorded status: `science_complete`.
 

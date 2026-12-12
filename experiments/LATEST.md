@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 104: Can six acquired scans choose between raw and composition-residual XRD?](0104-p5-six-scan-residual-xrd-choice.md)
+[Experiment 105: Does six-pair XRD threshold calibration generalize across held-out materials?](0105-p5-cross-material-xrd-gate-calibration.md)
 
 Recorded status: `science_complete`.
 

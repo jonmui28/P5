@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "fd6e5afc09033d89f564ee3e6c2e462be26e5bc9c361f6584bf2af784df11faa",
+  "created_at": "2026-12-12T17:06:53.924501+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "97751f0d51a2549d4b5000158bd8bc8114bbddc5288b3fa04705ace1f3af13f6",
+      "timeout_seconds": 420,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Acquired XRD lowered final regret on some measured tasks. The clearest example was Experiment 83, Ba–Cu–S pool A. At 20 measurements, intact XRD reduced mean simple regret by 0.07728 eV versus composition-only expected improvement and by 0.00849 eV versus shuffled XRD. Both registered margins survived omission of any single start. On pool B, composition-only regret was already too low to allow a practical direct gain.\",\n      \"evidence_ids\": [\"p5:e83:published-result\"]\n    },\n    {\n      \"claim\": \"Composition-only mean final regret above 0.05 eV is necessary for a strict gain above 0.05 eV, but that condition alone predicts little. In Experiment 99, nine of 12 tasks had that much room. Always using raw XRD met its direct-gain and pairing criteria on two tasks, and the six-pair rule met all three of its criteria on none. The headroom calculation uses completed replay outcomes, so its value as an early predictor remains unestablished.\",\n      \"evidence_ids\": [\"p5:e99:published-result\", \"p5:e96:campaign-closeout\"]\n    },\n    {\n      \"claim\": \"Correct site pairing can matter even when using XRD worsens the search. In Experiment 97, Co–Sn–Ta pool A, intact raw XRD lowered final regret by 0.15636 eV relative to its mapped controls but raised it by 0.02525 eV relative to composition. The paired-control comparison and the composition comparison answer different questions, and both are needed to attribute a practical gain to acquired XRD.\",\n      \"evidence_ids\": [\"p5:e97:published-result\"]\n    },\n    {\n      \"claim\": \"Controlled experiments identify two conditions that can increase the value of a source. Stronger source–target coupling increased the learned policy’s mean final-regret gain by 0.0300 target SD in Experiment 82. In Experiment 93, grouping contexts with aligned coupling signs improved final regret by 0.06744 and 0.07406 target SD over two mixed groupings with the same number of fitted parameters. Both experiments used paired worlds. Their joint practical criteria remained unresolved, and neither supplies a measured-wafer selection rule.\",\n      \"evidence_ids\": [\"p5:e82:published-result\", \"p5:e93:published-result\"]\n    },\n    {\n      \"claim\": \"The measured experiments have yet to validate an acquired-only rule for deciding when to use XRD. The frozen six-pair rule met its full criterion on zero of 12 previously studied tasks in Experiment 99 and zero of two unused-deposition Cr–Mn–O tasks in Experiment 100. Experiment 101 compared six- and ten-pair decisions using the same two ten-property continuation options. Waiting for ten pairs lowered mean final regret on two of 12 tasks, and neither rule met its practical criterion on any task.\",\n      \"evidence_ids\": [\"p5:e99:published-result\", \"p5:e100:published-result\", \"p5:e101:published-result\"]\n    },\n    {\n      \"claim\": \"A six-scan score also failed to establish when to choose composition-residual XRD over raw XRD. In Experiment 103, positive scores accompanied larger residual-over-raw gains in all three holdout tasks with both score signs. In Experiment 104, the corresponding mean within-task difference was −0.01699 eV across seven tasks with both signs. The frozen choice achieved practical gains on two of ten tasks. It tied both fixed representations on Zn–Sn–N A, tied fixed residual XRD on Zn–Sn–N C, and beat both fixed representations on zero tasks.\",\n      \"evidence_ids\": [\"p5:e103:published-result\", \"p5:e104:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The main decision question for Experiment 105 is whether a cutoff learned on other materials can identify a useful raw-XRD continuation from six paid pairs. The snapshot contains results through Experiment 104. A discriminating observation would be a held-out reduction in final regret versus the frozen zero cutoff and always-use raw XRD, together with a gain above 0.05 eV versus composition and positive gain over independently scored donor controls. Each material’s result matters because an average can conceal a failed transfer.\",\n    \"The program fixes the budget at 20 property measurements including six initial points. The summaries report within-study paired worlds, mapped controls or shared continuations where specified, but do not enumerate every seed and starting-site identity. Cross-experiment changes on reused surfaces therefore cannot be interpreted as paired method effects. A cutoff comparison needs identical paid starts, seeds, candidate sets and budgets across policies within each held-out task.\",\n    \"Geographic coverage by the six starting sites remains unresolved on measured wafers. A controlled comparison could hold the target and source marginals fixed, vary whether the starts cover the informative region, and compare each schedule against its own composition and independent-source baselines. Final regret from an oracle using the known covariance would show whether useful information was available under that law.\"\n  ],\n  \"competing_explanations\": [\n    \"Some tasks leave too little room for any practical improvement. In Experiment 103 this accounted for three of four holdouts. Cr–Mn–O A did leave 0.07533 eV of room, yet residual XRD gained only 0.00892 eV over composition, so headroom alone cannot explain that outcome.\",\n    \"The early score may contain useful information with a poorly calibrated cutoff, or it may weakly distinguish which continuation will win. A cutoff frozen on other materials can test calibration. Experiment 101 also shows a limit on either explanation: even choosing the better continuation with hindsight offered more than 0.05 eV on only one of 12 tasks under its continuation design.\",\n    \"The source–property relation may vary across contexts, or six observations may miss a useful region. Start sensitivity provides another explanation for apparent changes across studies. On the same Co–Sn–Ta pool A, intact pooling beat local shuffles in Experiment 89, while the shuffles had lower regret on new starts in Experiment 91. That reversal limits what one set of starts can establish about the material.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "d3d880a2f853f76310d1e36233b4cc9e27d3a26c10891c0d2c3a5ebc4dc36ecb",
+      "timeout_seconds": 420,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"measured-material-heldout-gate-calibration\",\n  \"question\": null,\n  \"rationale\": \"Use one of the two remaining slots to test whether changing the six-pair cutoff improves the decision to use raw XRD. In E99, nine of 12 pools had room for a gain above 0.05 eV. Always using raw XRD met its direct-gain and pairing criteria on two pools, while the zero-cutoff rule met its full criterion on none. E97 shows why both comparisons matter: on Co–Sn–Ta A, intact raw XRD beat its donor controls by 0.15636 eV yet increased regret by 0.02525 eV versus composition. Hold out Zn–Sn–N, Co–Sn–Ta and Co–Ni–Zn–O in turn. Select the cutoff using only the other two materials’ outcomes, then freeze it before scoring the held-out material’s six paid pairs and each of its four donor histories independently. Include all 12 pools, with eight newly seeded starts per pool and identical starts, candidate sets and continuation options across policies. Report mean final simple regret in eV at 20 property measurements, including the initial six, for each pool and material.\",\n  \"evidence_ids\": [\n    \"p5:e99:published-result\",\n    \"p5:e97:published-result\",\n    \"p5:e101:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"Lower held-out regret than both the zero-cutoff rule and always-use raw XRD, together with a gain above 0.05 eV over composition and a positive gain over the independently scored donor controls, would support practical value from calibration on that pool. Recurrence across material holdouts would support transfer within these archived cohorts.\",\n    \"If calibration beats the zero cutoff by choosing composition more often but misses the practical gain over composition, it would show that the cutoff can avoid harmful XRD use. A direct gain without a positive donor-control gain would leave the contribution of correct site pairing unresolved.\",\n    \"If neither cutoff helps where the two continuations yield materially different regrets across starts, the tested six-pair rule would show limited ability to select the better continuation on held-out materials. Where the continuations perform similarly, a tie is less informative. Under E101’s shorter continuation design, even hindsight offered a gain above 0.05 eV on only one of 12 tasks.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Acquired XRD lowered final regret on some measured tasks. The clearest example was Experiment 83, Ba–Cu–S pool A. At 20 measurements, intact XRD reduced mean simple regret by 0.07728 eV versus composition-only expected improvement and by 0.00849 eV versus shuffled XRD. Both registered margins survived omission of any single start. On pool B, composition-only regret was already too low to allow a practical direct gain.",
+        "evidence_ids": [
+          "p5:e83:published-result"
+        ]
+      },
+      {
+        "claim": "Composition-only mean final regret above 0.05 eV is necessary for a strict gain above 0.05 eV, but that condition alone predicts little. In Experiment 99, nine of 12 tasks had that much room. Always using raw XRD met its direct-gain and pairing criteria on two tasks, and the six-pair rule met all three of its criteria on none. The headroom calculation uses completed replay outcomes, so its value as an early predictor remains unestablished.",
+        "evidence_ids": [
+          "p5:e99:published-result",
+          "p5:e96:campaign-closeout"
+        ]
+      },
+      {
+        "claim": "Correct site pairing can matter even when using XRD worsens the search. In Experiment 97, Co–Sn–Ta pool A, intact raw XRD lowered final regret by 0.15636 eV relative to its mapped controls but raised it by 0.02525 eV relative to composition. The paired-control comparison and the composition comparison answer different questions, and both are needed to attribute a practical gain to acquired XRD.",
+        "evidence_ids": [
+          "p5:e97:published-result"
+        ]
+      },
+      {
+        "claim": "Controlled experiments identify two conditions that can increase the value of a source. Stronger source–target coupling increased the learned policy’s mean final-regret gain by 0.0300 target SD in Experiment 82. In Experiment 93, grouping contexts with aligned coupling signs improved final regret by 0.06744 and 0.07406 target SD over two mixed groupings with the same number of fitted parameters. Both experiments used paired worlds. Their joint practical criteria remained unresolved, and neither supplies a measured-wafer selection rule.",
+        "evidence_ids": [
+          "p5:e82:published-result",
+          "p5:e93:published-result"
+        ]
+      },
+      {
+        "claim": "The measured experiments have yet to validate an acquired-only rule for deciding when to use XRD. The frozen six-pair rule met its full criterion on zero of 12 previously studied tasks in Experiment 99 and zero of two unused-deposition Cr–Mn–O tasks in Experiment 100. Experiment 101 compared six- and ten-pair decisions using the same two ten-property continuation options. Waiting for ten pairs lowered mean final regret on two of 12 tasks, and neither rule met its practical criterion on any task.",
+        "evidence_ids": [
+          "p5:e99:published-result",
+          "p5:e100:published-result",
+          "p5:e101:published-result"
+        ]
+      },
+      {
+        "claim": "A six-scan score also failed to establish when to choose composition-residual XRD over raw XRD. In Experiment 103, positive scores accompanied larger residual-over-raw gains in all three holdout tasks with both score signs. In Experiment 104, the corresponding mean within-task difference was −0.01699 eV across seven tasks with both signs. The frozen choice achieved practical gains on two of ten tasks. It tied both fixed representations on Zn–Sn–N A, tied fixed residual XRD on Zn–Sn–N C, and beat both fixed representations on zero tasks.",
+        "evidence_ids": [
+          "p5:e103:published-result",
+          "p5:e104:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The main decision question for Experiment 105 is whether a cutoff learned on other materials can identify a useful raw-XRD continuation from six paid pairs. The snapshot contains results through Experiment 104. A discriminating observation would be a held-out reduction in final regret versus the frozen zero cutoff and always-use raw XRD, together with a gain above 0.05 eV versus composition and positive gain over independently scored donor controls. Each material’s result matters because an average can conceal a failed transfer.",
+      "The program fixes the budget at 20 property measurements including six initial points. The summaries report within-study paired worlds, mapped controls or shared continuations where specified, but do not enumerate every seed and starting-site identity. Cross-experiment changes on reused surfaces therefore cannot be interpreted as paired method effects. A cutoff comparison needs identical paid starts, seeds, candidate sets and budgets across policies within each held-out task.",
+      "Geographic coverage by the six starting sites remains unresolved on measured wafers. A controlled comparison could hold the target and source marginals fixed, vary whether the starts cover the informative region, and compare each schedule against its own composition and independent-source baselines. Final regret from an oracle using the known covariance would show whether useful information was available under that law."
+    ],
+    "competing_explanations": [
+      "Some tasks leave too little room for any practical improvement. In Experiment 103 this accounted for three of four holdouts. Cr–Mn–O A did leave 0.07533 eV of room, yet residual XRD gained only 0.00892 eV over composition, so headroom alone cannot explain that outcome.",
+      "The early score may contain useful information with a poorly calibrated cutoff, or it may weakly distinguish which continuation will win. A cutoff frozen on other materials can test calibration. Experiment 101 also shows a limit on either explanation: even choosing the better continuation with hindsight offered more than 0.05 eV on only one of 12 tasks under its continuation design.",
+      "The source–property relation may vary across contexts, or six observations may miss a useful region. Start sensitivity provides another explanation for apparent changes across studies. On the same Co–Sn–Ta pool A, intact pooling beat local shuffles in Experiment 89, while the shuffles had lower regret on new starts in Experiment 91. That reversal limits what one set of starts can establish about the material."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "measured-material-heldout-gate-calibration",
+    "question": null,
+    "rationale": "Use one of the two remaining slots to test whether changing the six-pair cutoff improves the decision to use raw XRD. In E99, nine of 12 pools had room for a gain above 0.05 eV. Always using raw XRD met its direct-gain and pairing criteria on two pools, while the zero-cutoff rule met its full criterion on none. E97 shows why both comparisons matter: on Co–Sn–Ta A, intact raw XRD beat its donor controls by 0.15636 eV yet increased regret by 0.02525 eV versus composition. Hold out Zn–Sn–N, Co–Sn–Ta and Co–Ni–Zn–O in turn. Select the cutoff using only the other two materials’ outcomes, then freeze it before scoring the held-out material’s six paid pairs and each of its four donor histories independently. Include all 12 pools, with eight newly seeded starts per pool and identical starts, candidate sets and continuation options across policies. Report mean final simple regret in eV at 20 property measurements, including the initial six, for each pool and material.",
+    "evidence_ids": [
+      "p5:e99:published-result",
+      "p5:e97:published-result",
+      "p5:e101:published-result"
+    ],
+    "expected_outcomes": [
+      "Lower held-out regret than both the zero-cutoff rule and always-use raw XRD, together with a gain above 0.05 eV over composition and a positive gain over the independently scored donor controls, would support practical value from calibration on that pool. Recurrence across material holdouts would support transfer within these archived cohorts.",
+      "If calibration beats the zero cutoff by choosing composition more often but misses the practical gain over composition, it would show that the cutoff can avoid harmful XRD use. A direct gain without a positive donor-control gain would leave the contribution of correct site pairing unresolved.",
+      "If neither cutoff helps where the two continuations yield materially different regrets across starts, the tested six-pair rule would show limited ability to select the better continuation on held-out materials. Where the continuations perform similarly, a tie is less informative. Under E101’s shorter continuation design, even hindsight offered a gain above 0.05 eV on only one of 12 tasks."
+    ],
+    "method_proposal": null
+  }
+}

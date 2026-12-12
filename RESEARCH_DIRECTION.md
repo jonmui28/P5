@@ -1,5 +1,11 @@
 # P5 current research direction
 
+## Experiment 105 closed
+
+Experiment 105 calibrated the E99 six-pair cutoff on two materials and tested it on the third in each of three folds. The frozen choices were composition only for Zn–Sn–N, composition only for Co–Sn–Ta, composition only for Co–Ni–Zn–O. Calibration improved mean final regret over zero cutoff on 6 of 12 tasks. It met its practical criterion in 0 tasks and met that criterion together with a gain over zero in 0 tasks. Across whole-material means, 0 of 3 met the joint transfer criterion. In 0 tasks the latter conclusion survived every single-start and single-map omission. Across material means weighted equally, calibration gained +0.00571 eV over zero and +0.00000 eV over composition.
+
+[Numbered report](experiments/0105-p5-cross-material-xrd-gate-calibration.md) · [Independent review](studies/p5-cross-material-xrd-gate-calibration/POST_RUN_REVIEW.md)
+
 ## Experiment 104 closed
 
 Experiment 104 tested the frozen six-scan choice between raw and composition-residual XRD on ten archived tasks. The rule met the practical criterion on 2 of 10 tasks and beat both fixed fits on 0. Its incremental criterion over raw was met on 2 tasks. Composition left more than 0.05 eV of mean regret on 7 tasks, and 7 tasks showed both intact score signs across their five starting sets. Equal-task gains were -0.03606 eV over composition, +0.00070 eV over fixed raw, -0.00320 eV over fixed residual, and +0.00254 eV over independently scored matched controls. The practical tasks were Zn–Sn–N A and Zn–Sn–N C. In 1 of them the result survived all single-start and single-map omissions. The rule tied fixed raw and fixed residual in Zn–Sn–N A. The rule tied fixed residual in Zn–Sn–N C. Across the 7 mixed-sign tasks, the mean within-task difference in fixed residual-over-raw gain between positive and nonpositive scores was -0.01699 eV.

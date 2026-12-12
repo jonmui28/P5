@@ -1,0 +1,50 @@
+{
+  "experiment_number": 105,
+  "locust_job": "190258",
+  "reviewed_overview": "Experiment 105 calibrated the E99 six-pair cutoff on two materials and tested it on the third in each of three folds. The frozen choices were composition only for Zn\u2013Sn\u2013N, composition only for Co\u2013Sn\u2013Ta, composition only for Co\u2013Ni\u2013Zn\u2013O. Calibration improved mean final regret over zero cutoff on 6 of 12 tasks. It met its practical criterion in 0 tasks and met that criterion together with a gain over zero in 0 tasks. Across whole-material means, 0 of 3 met the joint transfer criterion. In 0 tasks the latter conclusion survived every single-start and single-map omission. Across material means weighted equally, calibration gained +0.00571 eV over zero and +0.00000 eV over composition.",
+  "thresholds": {
+    "Zn\u2013Sn\u2013N": null,
+    "Co\u2013Sn\u2013Ta": null,
+    "Co\u2013Ni\u2013Zn\u2013O": null
+  },
+  "tasks_beating_zero": 6,
+  "tasks_practical": 0,
+  "tasks_with_practical_calibration_gain": 0,
+  "material_contrasts_eV": {
+    "Zn\u2013Sn\u2013N": {
+      "calibrated_over_composition": 0.0,
+      "calibrated_over_zero": 0.0031562499999999993,
+      "calibrated_over_raw": 0.02943749999999999,
+      "calibrated_pairing": 0.0
+    },
+    "Co\u2013Sn\u2013Ta": {
+      "calibrated_over_composition": 0.0,
+      "calibrated_over_zero": -0.0027500000000000024,
+      "calibrated_over_raw": -0.0085625,
+      "calibrated_pairing": 0.0
+    },
+    "Co\u2013Ni\u2013Zn\u2013O": {
+      "calibrated_over_composition": 0.0,
+      "calibrated_over_zero": 0.016729166666666646,
+      "calibrated_over_raw": 0.009541666666666643,
+      "calibrated_pairing": 0.0
+    }
+  },
+  "material_transfer_support": {
+    "Zn\u2013Sn\u2013N": false,
+    "Co\u2013Sn\u2013Ta": false,
+    "Co\u2013Ni\u2013Zn\u2013O": false
+  },
+  "equal_task_contrasts_eV": {
+    "calibrated_over_composition": 0.0,
+    "calibrated_over_zero": 0.008958333333333323,
+    "calibrated_over_raw": 0.013156249999999986,
+    "calibrated_pairing": 0.0
+  },
+  "equal_material_contrasts_eV": {
+    "calibrated_over_composition": 0.0,
+    "calibrated_over_zero": 0.005711805555555547,
+    "calibrated_over_raw": 0.010138888888888878,
+    "calibrated_pairing": 0.0
+  }
+}

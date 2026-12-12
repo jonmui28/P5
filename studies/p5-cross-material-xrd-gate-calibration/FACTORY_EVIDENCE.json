@@ -1,0 +1,1554 @@
+{
+  "schema_version": 1,
+  "source": "replay",
+  "question": "Which measurable conditions make acquired XRD useful for lowering final Bayesian optimization regret, and can an acquired-only rule identify this benefit prospectively?",
+  "remaining_measurements": 2,
+  "context": {
+    "program_id": "p5-adaptive-97-106",
+    "experiment_number": 105,
+    "unit": "one budget slot is one reviewed retrospective Locust replay block; all BO episodes have 20 measured property values including six initial points",
+    "authorization": "Ten slots E97–106 are authorized. A null result informs the next design. Stop at the budget, three reviewed passes without approval, or a genuine blocker.",
+    "endpoint_and_controls": "Final best-observed simple regret at 20 is the sole BO performance metric. No immediate-next scoring or economic analysis. Prefer existing qualified inputs or controlled generators when measured provenance unavailable. Candidate XRD is acquired only after a site is committed for deployable policies; explicitly label any evaluator-only upper bound.",
+    "workflow": "Choose from verified evidence, bind and review the worker, run one Locust job, independently audit, publish to GitHub, then analyze and select the next experiment. Pursue measured validation and use controlled synthetic studies where they distinguish competing mechanisms.",
+    "latest_verified_study": 104
+  },
+  "evidence": [
+    {
+      "id": "p5:e79-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-cohort-replication/result/evidence/summary.json",
+        "published_sha256": "da5aa5d0c5d3a96e38132cf638b725869da2e093c78f0f99103728941b1ae0ac",
+        "study": 79,
+        "wafers": 22,
+        "episodes": 880,
+        "sites_per_wafer": 44,
+        "initial": 6,
+        "total_per_episode": 20,
+        "mean_contrasts": {
+          "A_intact_minus_composition": 0.002034090909090912,
+          "B_intact_minus_mean8maps": 0.004720170454545455
+        },
+        "wafer_sign_counts": {
+          "intact_minus_composition": {
+            "better": 5,
+            "tied": 14,
+            "worse": 3
+          },
+          "intact_minus_mean8maps": {
+            "better": 5,
+            "tied": 8,
+            "worse": 9
+          }
+        },
+        "baseline_optimum_starts": 61,
+        "starts": 88,
+        "within_wafer_shuffles": 8,
+        "interpretation": "Descriptive reused source lineage, raw PCA1 LMC with adaptive LOO loading; XRD at committed sites; public cation composition."
+      }
+    },
+    {
+      "id": "p5:e79-forecast",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-cohort-replication/result/evidence/frozen_predictor_evaluation.json",
+        "published_sha256": "30dd3dad468a3768bcb60630734ba2d12d52ce8a82b9ffaab1d79a1ce51927f2",
+        "study": 79,
+        "case0_wafers": 22,
+        "meaning": "Original E74 predictive equations learned on 2010 Co–Ni–Zn–O; test on Zn–Sn–N. Fixed six paired observations, forecast terminal intact minus composition effect. Forecast MAE is not BO efficacy.",
+        "MAE_eV": {
+          "H_only": 0.10518328305067683,
+          "IH": 0.10909298744581877,
+          "constant": 0.10336363636363634
+        },
+        "observed_mean_effect_eV": -0.0019545454545454814,
+        "mean_frozen_predicted_effects_eV": {
+          "IH": -0.08761806109688261,
+          "H_only": -0.08609098261600924,
+          "constant": -0.08594444444444439
+        }
+      }
+    },
+    {
+      "id": "p5:e78-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0078-p5-htem-10793-pairing.md",
+        "published_sha256": "2732d73a8ba98f648d9018aa563c4a7ecc48f3f96ba025689fd88c323e8a8d66",
+        "study": 78,
+        "pool": 177,
+        "starts": 32,
+        "model": "same acquired raw PCA1 EI",
+        "intact_minus_composition_eV": -0.0010625,
+        "intact_minus_average_8_local_foils_eV": -0.0006640625,
+        "leave_one_start_sign_reversal": "both",
+        "composition_optimum_starts": 2
+      }
+    },
+    {
+      "id": "p5:e77-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0077-p5-pairing-replication.md",
+        "published_sha256": "3e91cde0eb73ee908ed77e9caf60ce9df1f5ea0c5279dd903ee6b5819c791651",
+        "study": 77,
+        "pool": 221,
+        "starts": 32,
+        "intact_minus_comp_kA_per_m": -36.8937076,
+        "intact_minus_shuffles_kA_per_m": 0.6794953,
+        "largest_abs_contribution_comp_share": 0.918,
+        "observed": "Intact tied one and was worse than seven controls; local shuffles may preserve composition-associated spectra."
+      }
+    },
+    {
+      "id": "p5:e75-controlled",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0075-p5-structure-opportunity.md",
+        "published_sha256": "74ad822248717231dd2358d04bccb86b51ab12e0a150b014d914ada21f47e237",
+        "study": 75,
+        "controlled_synthetic": true,
+        "terminals": "True residual source improved mean regret by 0.0498 under a flat known public mean; practically worthwhile threshold 0.05 unresolved. Under a concentrated known mean effect +0.0006; baseline optimum 480/512. Known covariance separates decision opportunity but not unknown loading or spectrum-to-property learning."
+      }
+    },
+    {
+      "id": "p5:e74-forecast",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0074-p5-xrd-dataset-conditions.md",
+        "published_sha256": "333982ccb1ce7d66413ee4b435e75acc737fb1d8e732b986cf570356509649f7",
+        "study": 74,
+        "observed": "Six-pair information + headroom lost to frozen H-only and training-mean baseline in historical forward-era validation, subsequently also in E79. Measuring more headroom or recalibrating in-sample alone cannot establish a prospective rule."
+      }
+    },
+    {
+      "id": "p5:e80:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 80,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-coupling-learnability/FINDINGS.md",
+        "github_commit": "4616c9e9e2fd12e402ab22e538597cf1b04d1e81",
+        "report_sha256": "dd0b6890979a277fae80924d9950a700de478eaa19b8e6507628c8c995886eb5",
+        "independent_audit_sha256": "d28f35fd5ecdd367c584a03a9056b8e5aa514ae688ad795cfd54025fa0c713a0",
+        "reviewed_overview": "Experiment 80 completed 4,096 independent synthetic worlds and 20,480 full-budget replays. With known coupling, the coupled source changed mean final regret by -0.0009 versus composition EI. Fitting coupling from acquired observations raised mean regret by 0.0026. Known capability was excluded at the registered 0.05 threshold, and learned benefit was excluded at the registered 0.05 threshold."
+      }
+    },
+    {
+      "id": "p5:e81:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 81,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-batch-transfer-opportunity/FINDINGS.md",
+        "github_commit": "e16c5b6436b54398f7bc8571321dafd216317958",
+        "report_sha256": "9a43af00c5abdae3e7e9969970fae053eb7f18cbaed8953db8b59693cb743a92",
+        "independent_audit_sha256": "a814f1c86b3e0e8222ea6c268e00df222ef9b6f55d70775d8baeab64b08a8ab2",
+        "reviewed_overview": "Experiment 81 completed 4,096 independent synthetic worlds and 20,480 full-budget replays. With known coupling, the coupled source changed mean final regret by -0.0360 versus composition EI. Fitting coupling from acquired observations lowered mean regret by 0.0213. Known capability was excluded at the registered 0.05 threshold, and learned benefit was excluded at the registered 0.05 threshold."
+      }
+    },
+    {
+      "id": "p5:e82:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 82,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-conditional-coupling-strength/FINDINGS.md",
+        "github_commit": "26a4fc9cffb4ea07d9ac407f433c072197052513",
+        "report_sha256": "e3a90cab2a67cfe77ddfd3445a0d30d3abea92dd44b1f49288da935f5520650b",
+        "independent_audit_sha256": "21c09bddd66b293318700d380462a8afa7db3ab2e41c9d47a74bd48be8472a0f",
+        "reviewed_overview": "Experiment 82 compared 0.80 and 0.96 coupling on 2,048 matched synthetic worlds. The increase in coupling added +0.0231 in mean final-regret gain with known coupling and +0.0300 with learned coupling. Both paired 95% intervals excluded zero. At 0.96, gains over composition EI were +0.0586 for known coupling and +0.0531 for learned coupling. The registered joint strength and practical-gain criterion was unresolved for known coupling and unresolved for learned coupling at the 0.05 margin."
+      }
+    },
+    {
+      "id": "p5:e83:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 83,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-bacus-cross-process-search/FINDINGS.md",
+        "github_commit": "75173c0c766585895ffd42a9e9e2d9357ef10eef",
+        "report_sha256": "d55ac532e6479c63c0e5c8faa2db3e4ef56f74a4f4d092bac9b7b098bd7fee75",
+        "independent_audit_sha256": "dd0ef33ce7a2f245f0652398d5ae091fc540718fc58df4f76cf825d4f1868300",
+        "reviewed_overview": "Experiment 83 completed 640 replays on two disjoint measured Ba–Cu–S pools. At measurement 20, intact-minus-composition mean regret was -0.07728 eV in pool A and +0.00031 eV in pool B. Intact-minus-shuffled mean regret was -0.00849 and +0.00025 eV. Pool A cleared both registered margins after every single-start omission. Composition EI left insufficient room to clear the direct margin in pool B."
+      }
+    },
+    {
+      "id": "p5:e84:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 84,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-bacus-seven-context-search/FINDINGS.md",
+        "github_commit": "a638351543aaa1444b04ba114fb478b1f9cd9cc0",
+        "report_sha256": "5dad16c11b473b7fbc63f9a2e80920cfa8cdcfbf908f2135620854b94544ad5a",
+        "independent_audit_sha256": "89deaf60d0c21b5b37c13fa357cd055105784f5709d690550d1d9c9a5076118a",
+        "reviewed_overview": "Experiment 84 completed 320 replays on one 308-site Ba–Cu–S search task. Intact-minus-composition mean final regret was -0.00094 eV, and intact-minus-shuffled mean final regret was -0.00051 eV. Composition EI mean final regret was 0.00437 eV. Composition EI left too little mean final regret to reach the registered direct margin."
+      }
+    },
+    {
+      "id": "p5:e85:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 85,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-bacus-peak-visibility/FINDINGS.md",
+        "github_commit": "6789a25b96769025185f399a96bff72a613b4a1e",
+        "report_sha256": "b77d54ea9c2fa12488c0e6e0abe298d5b37e358bfbaf42f7bc0d43318374fabc",
+        "independent_audit_sha256": "1750ff8125f915cadbf858968146140a9d046d9e7b24c6123a004e7fbe868448",
+        "reviewed_overview": "Experiment 85 completed 608 matched replays comparing fixed peak descriptors and raw PCA1. In primary pool A, peak minus raw pairing gain was -0.01828 eV. The intact-search contribution was -0.00725 eV and the shuffle-control contribution was -0.01103 eV. Raw PCA1 had the larger pairing gain and lower intact final regret in pool A. In descriptive pool B, peak minus raw pairing gain was +0.00141 eV."
+      }
+    },
+    {
+      "id": "p5:e86:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 86,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cross-context-stationarity/FINDINGS.md",
+        "github_commit": "0620e22c3f7b4630fbf5559a5585d288387a5e07",
+        "report_sha256": "1f008bc6968747c6ca82fc46d0a8c1f4815f0a9446c7ef9aec39bc59ea0d6ccd",
+        "independent_audit_sha256": "1f1bff3b267ddb4eaca11553d4b0a58a4d9aea63e9831ad86a8bf9badeb6d44a",
+        "reviewed_overview": "Experiment 86 compared uniform and opposite-sign couplings on 2,048 matched synthetic worlds. The estimated pooled direct loss from reversal was +0.0515 target SD. Block-specific fitting changed direct gain by +0.0320 over pooling under reversal. The registered cancellation mechanism was supported. The block-specific direct gain at the 0.05 practical margin was excluded."
+      }
+    },
+    {
+      "id": "p5:e87:cuzno-source-qualification",
+      "kind": "diagnostic",
+      "details": {
+        "libraries": [
+          6741,
+          7162
+        ],
+        "matched_sites": 88,
+        "sites_per_wafer": 44,
+        "qualifying_archive_sha256": "26a9559189fbf2dd3772aa52652b56540ea8e30afe91242306652277f7988c9d",
+        "public_common_native_angle_channels": 661,
+        "recorded_target": "direct optical gap, eV",
+        "independence_scope": "distinct deposition records and site identifiers; both wafers share the same campaign, date and temperature",
+        "target_magnitude_or_optimizer_results_inspected": false
+      }
+    },
+    {
+      "id": "p5:e87:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 87,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cuzno-context-coupling/FINDINGS.md",
+        "github_commit": "70214e8f9938c3eae98758853563d5a5fb70d197",
+        "report_sha256": "1665951673a77b008cda4da16c80d57b4cabc3c7e9c377b0602981a53b8be5a4",
+        "independent_audit_sha256": "6026b2cebc1389fb621098392b87192c8a92d5222b61be31b0925609a4896d6f",
+        "reviewed_overview": "Experiment 87 completed 608 measured replays on one 88-site Cu–Zn–O search. Contextual XRD gained +0.00000 eV versus composition, +0.00174 eV versus its shuffle mean and -0.00278 eV versus pooled intact XRD. Composition EI left 0.01391 eV of mean final regret. Composition EI left insufficient final regret to clear the practical direct-gain margin."
+      }
+    },
+    {
+      "id": "p5:e88:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 88,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-grouped-context-transfer/FINDINGS.md",
+        "github_commit": "53e8b74e30c4682b82212007e2bc0adb4b10ff8b",
+        "report_sha256": "419676833ded7c82687b9fe82d2807a501ea49b56316d94dd6bef435407dc1c2",
+        "independent_audit_sha256": "ba50468da6b664f0d5acf14a78724db173088fcf0dcbb2bffa84cea98f83c1f1",
+        "reviewed_overview": "Experiment 88 completed 264 measured replays on 4 disjoint Zn–Sn–N tasks. Composition regret left room above 0.05 eV in 4 of 4 pools. Contextual fitting cleared all three registered margins in 1 of 4 pools, with 0 retaining all three under every single-start omission. The equal-pool mean contextual gains were +0.01133 eV over composition, +0.02872 eV over matched shuffles and -0.02083 eV over intact pooling."
+      }
+    },
+    {
+      "id": "p5:e89:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 89,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cosnta-context-transfer/FINDINGS.md",
+        "github_commit": "21b0653f42d11df681f131960fe658e1e0d085f8",
+        "report_sha256": "3398453318e5ad2a011e74e19270274c2ca3fa37274d6eed07e62b890cc848c3",
+        "independent_audit_sha256": "b5c62f441701d80b55f152ac7d40cb3f78e1dbcde37f5471bd52c2cd63f264d9",
+        "reviewed_overview": "Experiment 89 completed 352 measured replays on 2 disjoint Co–Sn–Ta tasks. Composition regret left room above 0.05 eV in 1 of 2 pools. Contextual fitting cleared all three registered margins in 0 of 2 pools, with 0 retaining all three under every single-start omission. The equal-pool mean contextual gains were -0.03803 eV over composition, +0.00127 eV over matched shuffles and -0.33547 eV over intact pooling. Pooling gained +0.29744 eV over composition on the same equal-pool scale."
+      }
+    },
+    {
+      "id": "p5:e90:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 90,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-partial-pooling-sign-variation/FINDINGS.md",
+        "github_commit": "1a2948eac1307e8034a0abfb97821686b529ab32",
+        "report_sha256": "c32c98e3c1705886ad09e7808c5c90fd21c6b16907e0fd7d5791fbca28805bc8",
+        "independent_audit_sha256": "81503184c0ecf279eabd6269eb9bbb3b0ea124e57281486ee293ddecc81b2c49",
+        "reviewed_overview": "Experiment 90 compared fixed partial pooling on 1,024 paired synthetic worlds. Partial pooling gained +0.03418 target SD over separate fits with uniform signs and +0.02235 over full pooling with mixed signs. The registered compromise was supported. Its practical direct-and-pairing gain was unresolved under uniform signs and excluded under mixed signs."
+      }
+    },
+    {
+      "id": "p5:e91:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 91,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cosnta-measured-partial-pooling/FINDINGS.md",
+        "github_commit": "9503ce92cc3ad4da0c9b688b1883914062a5e1df",
+        "report_sha256": "b04221c998400e0a9082b99ce1b16997c612ed0ea35439bce0377bf5824f26c7",
+        "independent_audit_sha256": "80d1a1562d9e36e368f38268342e5434f6e8109989ec22b12c4b3c0a2b79ec8b",
+        "reviewed_overview": "Experiment 91 completed 384 measured replays on the two reused Co–Sn–Ta pools. In primary pool A, partial pooling gained +0.18825 eV over composition, -0.07654 eV over its shuffles, +0.00000 eV over pooled XRD, and +0.22025 eV over separate fits. At least one registered primary margin fell short on the full means. The full pooled fit gained +0.18825 eV over composition on those starts."
+      }
+    },
+    {
+      "id": "p5:e92:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 92,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-conizno-grouped-transfer/FINDINGS.md",
+        "github_commit": "79f5375525afa99d6d3c2c9312763090285728fa",
+        "report_sha256": "54351c6ded343a2663ea6fcdd21c3be9529eae6992f012103914a70ec560ca37",
+        "independent_audit_sha256": "5c3221dba70a0f2d4c3fe8cb4867cc01387c0f956c2397995900a8fe34459185",
+        "reviewed_overview": "Experiment 92 completed 264 measured replays on 6 disjoint Co–Ni–Zn–O tasks. Composition regret left room above 0.05 eV in 4 of 6 pools. Contextual fitting cleared all three registered margins in 0 of 6 pools, with 0 retaining all three under every single-start omission. The equal-pool mean contextual gains were -0.00050 eV over composition, +0.00559 eV over matched shuffles and +0.01212 eV over intact pooling. Pooling gained -0.01262 eV over composition on the same equal-pool scale. Pooling cleared the practical direct and pairing margins in 0 of 6 pools, with 0 retaining both after every single-start and single-map omission. Contextual fitting had lower intact regret in 4, pooling in 1, and 1 tied."
+      }
+    },
+    {
+      "id": "p5:e93:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 93,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-fixed-capacity-context-grouping/FINDINGS.md",
+        "github_commit": "53dd50b380159a89ed24208435045befe9034534",
+        "report_sha256": "b709b9f6088ec8f773bb2f89128544c5c834e45632e0db282bc541ddd97125bf",
+        "independent_audit_sha256": "0b16c5e95f632576ad809295f7f243f6f55f1bc8326bdb77886c8b418ef7e5e1",
+        "reviewed_overview": "Experiment 93 compared three groupings with exactly two fitted loadings in 1,024 paired synthetic worlds. Aligned grouping gained +0.06744 and +0.07406 target SD over the two mixed groupings. Both gains had positive lower confidence bounds. Its mean gains over composition and its independent source were +0.05936 and +0.08865 target SD. The two aligned gains over composition and its independent source left the 0.05 target-SD joint criterion unresolved."
+      }
+    },
+    {
+      "id": "p5:e94:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 94,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-six-pair-prospective-scope/FINDINGS.md",
+        "github_commit": "5769d2e4de5de85680d26380f5e0fd7bde6f4040",
+        "report_sha256": "f9a5c614c52bb4871fdb941ab8a4aa786b1b9b8ca0f51834396c73c3a16709d4",
+        "independent_audit_sha256": "93df586b94ba87b79bdc6635f8098fe9d835db2b8e7e427777182ec28f53f6b8",
+        "reviewed_overview": "Experiment 94 tested the six-pair scope rule in 1,024 paired synthetic worlds. With both sign regimes weighted equally, its mean gains over full pooling and separate fits were +0.01389 and +0.00885 target SD. The registered advantage over both fixed fits was supported. The joint practical criterion was supported under uniform signs and unresolved under mixed signs."
+      }
+    },
+    {
+      "id": "p5:e95:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 95,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cosnta-unused-deposition-holdout/FINDINGS.md",
+        "github_commit": "5f8b79909bc70bc2d27ba051403949fc835d584b",
+        "report_sha256": "6f1b58d182ff93cbd044578575b5d0d5eda7e09a8f6c209ce5d13d435e8fe1de",
+        "independent_audit_sha256": "aa520765429ff35b2472ec381c0bb6da164b4d7b7eb3a5021478f50f3a6e212c",
+        "reviewed_overview": "Experiment 95 completed 176 measured replays on one Co–Sn–Ta holdout with 124 eligible sites. Composition EI had 0.000375 eV of mean final regret. Pooling gained -0.00037 eV over composition and +0.00009 eV over its matched shuffles. Wafer-specific fitting gained +0.00013 eV over composition, +0.00056 eV over its shuffles and +0.00050 eV over pooling. Pooling fell short of its joint practical criterion. Wafer-specific fitting fell short of its joint practical criterion. Composition-only regret capped the possible direct gain below the strict practical margin."
+      }
+    },
+    {
+      "id": "p5:e96:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 96,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-structural-signal-coverage/FINDINGS.md",
+        "github_commit": "783909f928553867170c7cc25578abad21de5d61",
+        "report_sha256": "be554ea2438f6bcc6deaaf59f6a678453d5b9ea07b1c401e64f5676912315c0f",
+        "independent_audit_sha256": "ddd8c4bc87286228f0300dbf832fe8e86cd6e6b9258aa5ec556128f17917c1ca",
+        "reviewed_overview": "Experiment 96 compared uniform reliability with two fixed concentration masks in 1,024 paired synthetic worlds. Averaged across masks, concentration changed direct gain by -0.00922 target SD with known loadings, -0.00300 under full pooling, and +0.01997 under separate fits. The corresponding known-to-learned gap changes were -0.00622 and -0.02919 target SD. The joint practical criterion was supported in 0 of six profile and fitting-scope combinations, and excluded in 6."
+      }
+    },
+    {
+      "id": "p5:e96:campaign-closeout",
+      "kind": "comparison",
+      "details": {
+        "report_url": "https://github.com/jonmui28/P5/blob/main/reports/current-state-e96.md",
+        "sha256": "a717d519d1a3a5cb2b76d3e4394a961445c0d4b383f5994aa0aa3a473ff8cbf9",
+        "github_commit": "410696b218457fb1dd69672ecec4b21beb547968",
+        "reviewed_findings": "- **Opportunity for improvement matters.** Composition-only final regret exceeded 0.05 eV on nine of the 14 distinct measured search tasks. E95's held-out Co–Sn–Ta task finished within 0.000375 eV of the archive optimum on average, so a 0.05 eV gain was unattainable there. E92 had sufficient opportunity in four pools, and neither XRD fit met its practical criterion in any of them. This is a retrospective bound from these fully measured archives. [E92](../experiments/0092-p5-conizno-grouped-transfer.md) · [E95](../experiments/0095-p5-cosnta-unused-deposition-holdout.md)\n- **Measured improvement from exact XRD pairing varied across starts.** On Co–Sn–Ta pool A, pooled XRD reduced mean final regret by 0.59450 eV over composition and by 0.16356 eV over composition-local shuffles in E89. On new starts on that surface in E91, full and partial pooling tied. They retained a positive mean gain over composition while local shuffles had lower regret than intact XRD. The local controls probe the contribution of correct site pairing under the registered maps. [E89](../experiments/0089-p5-cosnta-context-transfer.md) · [E91](../experiments/0091-p5-cosnta-measured-partial-pooling.md)\n- **Compatible groups helped under the controlled synthetic relation.** With two loadings in every grouping, E93's sign-aligned grouping reduced regret by about 0.07 target SD versus each mixed grouping. The two grouping effects had positive lower confidence bounds. The joint practical result over composition and the independent source remained unresolved. Useful metadata for grouping measured wafers still requires prospective validation. [E93](../experiments/0093-p5-fixed-capacity-context-grouping.md)\n- **The six-pair rule improved on either single fixed choice across the two synthetic regimes.** Its equal-regime gains were 0.01389 target SD over always pooling and 0.00885 over always fitting separately. Its mean regret was higher than the stronger fixed fit within each regime. Gains over composition and the independent source passed the joint margin under uniform signs. [E94](../experiments/0094-p5-six-pair-prospective-scope.md)\n- **Reliability coverage changed the performance of separate fits in E96.** At the same block-average squared coupling, concentrating reliable signal in two blocks increased the mean direct gain of separate fits by 0.01997 target SD versus uniform reliability. Its paired interval was [0.00318, 0.03701]. The corresponding changes with known loadings and full pooling had intervals crossing zero. All six tested learned fit and profile combinations fell below the registered joint practical criterion. [E96](../experiments/0096-p5-structural-signal-coverage.md)\n\nThe results provide conditions to check in prospective work, including room to improve over composition EI, useful specimen-level pairing and a source–property relationship that can be learned at the acquisition budget. P5 has yet to validate a rule for identifying such measured datasets in advance."
+      }
+    },
+    {
+      "id": "p5:e97:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 97,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cosnta-acquired-peak-representation/FINDINGS.md",
+        "github_commit": "3e67b29dd820c2fd54bb520697eb7eb64f2a1edf",
+        "report_sha256": "704b25e7b9e2b42bbdfc0fc4993c2a78101451df4bbf34edad0bab604caf9615",
+        "independent_audit_sha256": "103500d5be36a7ffee8bc892c579bac65bd34a1c4b80ea2877cbecf32201fc88",
+        "reviewed_overview": "Experiment 97 completed 352 measured replays comparing fixed peaks with raw XRD on both earlier Co–Sn–Ta pools. In pool A, composition EI regret was 0.25631 eV. Raw XRD gained -0.02525 eV over composition and +0.15636 eV over its maps. Peaks gained -0.04131 eV over composition and -0.03542 eV over their maps. Intact peaks gained -0.01606 eV over intact raw XRD, with a -0.19178 eV pairing shift and a -0.17572 eV change in mapped regret. In pool B, composition EI regret was 0.00238 eV. Raw XRD gained -0.00025 eV over composition and +0.00153 eV over its maps. Peaks gained +0.00025 eV over composition and +0.01459 eV over their maps. Intact peaks gained +0.00050 eV over intact raw XRD, with a +0.01306 eV pairing shift and a +0.01256 eV change in mapped regret. The joint practical criterion was met in 0 of four pool and representation combinations."
+      }
+    },
+    {
+      "id": "p5:e98:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 98,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-unused-peak-representation/FINDINGS.md",
+        "github_commit": "2d52f843cb5ad15dd1d01dea7f163769208184d6",
+        "report_sha256": "5df7eb24e72b8da2c63fda4434ec769bc68645379bed5e2373d7647f597b636c",
+        "independent_audit_sha256": "e0ed190f86d8206aef8c016a1cb997dd359872671872fad90548eae6fcc2ad22",
+        "reviewed_overview": "Experiment 98 completed 176 measured replays comparing fixed peaks with raw XRD on one 156-site Zn–Sn–N task on four unused depositions. In pool A, composition EI regret was 0.04113 eV. Raw XRD gained +0.00319 eV over composition and -0.01506 eV over its maps. Peaks gained +0.01031 eV over composition and +0.00870 eV over their maps. Intact peaks gained +0.00713 eV over intact raw XRD, with a +0.02377 eV pairing shift and a +0.01664 eV change in mapped regret. The joint practical criterion was met in 0 of 2 task and representation combinations."
+      }
+    },
+    {
+      "id": "p5:e99:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 99,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-measured-six-pair-xrd-use/FINDINGS.md",
+        "github_commit": "438c130b2426d44f07e4156699462389f376dafe",
+        "report_sha256": "fde2105bb1b580bffd516cc3e962b317d164c82e77f8de26bbe1443cd3df1640",
+        "independent_audit_sha256": "e18122627ae174f18af16d89bd0182ee60c7219b3d87bbcb44ab751e722661a1",
+        "reviewed_overview": "Experiment 99 compared the six-pair XRD decision rule with fixed policies on 12 previously studied measured tasks in three material cohorts. Composition EI left more than 0.05 eV of regret in 9 tasks. The gate met all three practical margins in 0 tasks, retaining the result through every single-start omission in 0 and every single-map omission in 0. Always-use raw XRD met its own direct and pairing margins in 2 tasks. The intact gate used raw XRD in 38 of 96 starts. In Zn–Sn–N, equal-pool gains were -0.00956 eV over composition, -0.04147 eV over always-use raw and -0.01494 eV over matched gates. In Co–Sn–Ta, equal-pool gains were -0.02369 eV over composition, -0.01106 eV over always-use raw and -0.02641 eV over matched gates. In Co–Ni–Zn–O, equal-pool gains were +0.00356 eV over composition, +0.00142 eV over always-use raw and -0.00208 eV over matched gates."
+      }
+    },
+    {
+      "id": "p5:e100:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 100,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-crmno-six-pair-xrd-use/FINDINGS.md",
+        "github_commit": "a0178c97342093e721ed97de64afa8265eb96a29",
+        "report_sha256": "23eadcd0ffca899bbef1b5d97c0aaab5dc73945f369db333ff1984fd981d7ad9",
+        "independent_audit_sha256": "2d2980e5384562e5d82eb2f6c7db740587c904fd9492aa71a027f7eb4a668afa",
+        "reviewed_overview": "Experiment 100 tested the frozen six-pair XRD decision rule on two 175-site Cr–Mn–O tasks with unused depositions. Composition EI left more than 0.05 eV of regret in 1 of two tasks. The gate met all three practical margins in 0 of two tasks, retaining the result through every single-start omission in 0 and every single-map omission in 0. Always-use raw XRD met its own direct and pairing margins in 0 of two tasks. The intact gate used raw XRD in 23 of 32 starts. In Cr–Mn–O, equal-pool gains were -0.00722 eV over composition, +0.00094 eV over always-use raw and -0.00584 eV over matched gates."
+      }
+    },
+    {
+      "id": "p5:e101:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 101,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-six-vs-ten-pair-xrd-use/FINDINGS.md",
+        "github_commit": "0f84cfdc55a1ddd2204b95639927b88703b20482",
+        "report_sha256": "1b5375f59d618a9bc39018c167db0ea3e2bf790e46e0f264f0765628a9e32605",
+        "independent_audit_sha256": "f9ca88521fc2d3e312f77a6847fd6b769f76f71b217a0010e3773156be16c7fc",
+        "reviewed_overview": "Experiment 101 compared six- and ten-pair XRD choices with the same two 10-property continuation options on 12 fixed tasks. The ten-pair rule had lower mean final regret than the six-pair rule in 2 of 12 tasks, with 1 retaining the advantage after every single-start omission. The best-of-two continuation bound exceeded 0.05 eV in 1 of 12 tasks. The six-pair and ten-pair rules met the practical criterion in 0 and 0 tasks respectively. The equal-pool ten-minus-six final gain was -0.00812 eV in Zn–Sn–N. The equal-pool ten-minus-six final gain was +0.14250 eV in Co–Sn–Ta. The equal-pool ten-minus-six final gain was -0.00060 eV in Co–Ni–Zn–O. The largest ten-over-six gain was +0.28500 eV in Co–Sn–Ta A, where the ten-pair gain over composition was +0.00600 eV."
+      }
+    },
+    {
+      "id": "p5:e102:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 102,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-composition-residual-xrd/FINDINGS.md",
+        "github_commit": "0212f19f9ea5539c3b59722552f558125d78a39c",
+        "report_sha256": "170a571e100ca7e469e345e0b4668ae505593e1e5a9739df40e5c12d6940b1af",
+        "independent_audit_sha256": "45f3c3d67ec80d3ca88c10aaaa75fe123f9aefa2196eae3ac9f754268ad6f4c6",
+        "reviewed_overview": "Experiment 102 completed 528 measured replays comparing composition-residual XRD with raw XRD on six archived Zn–Sn–N and Co–Sn–Ta pools. In pool Zn–Sn–N A, composition EI regret was 0.17425 eV. Raw XRD gained -0.08712 eV over composition and -0.01625 eV over its maps. Residuals gained -0.06825 eV over composition and +0.02250 eV over their maps. Intact residuals gained +0.01887 eV over intact raw XRD, with a +0.03875 eV pairing shift and a +0.01987 eV change in mapped regret. In pool Zn–Sn–N B, composition EI regret was 0.44337 eV. Raw XRD gained +0.08788 eV over composition and -0.04937 eV over its maps. Residuals gained +0.03300 eV over composition and -0.03309 eV over their maps. Intact residuals gained -0.05488 eV over intact raw XRD, with a +0.01628 eV pairing shift and a +0.07116 eV change in mapped regret. In pool Zn–Sn–N C, composition EI regret was 0.34987 eV. Raw XRD gained -0.06663 eV over composition and -0.06094 eV over its maps. Residuals gained -0.05200 eV over composition and -0.02397 eV over their maps. Intact residuals gained +0.01463 eV over intact raw XRD, with a +0.03697 eV pairing shift and a +0.02234 eV change in mapped regret. In pool Zn–Sn–N D, composition EI regret was 0.33650 eV. Raw XRD gained +0.00325 eV over composition and -0.00206 eV over its maps. Residuals gained +0.06225 eV over composition and +0.05137 eV over their maps. Intact residuals gained +0.05900 eV over intact raw XRD, with a +0.05344 eV pairing shift and a -0.00556 eV change in mapped regret. In pool Co–Sn–Ta A, composition EI regret was 0.47700 eV. Raw XRD gained -0.32412 eV over composition and +0.10516 eV over its maps. Residuals gained -0.32412 eV over composition and -0.12381 eV over their maps. Intact residuals gained +0.00000 eV over intact raw XRD, with a -0.22897 eV pairing shift and a -0.22897 eV change in mapped regret. In pool Co–Sn–Ta B, composition EI regret was 0.01625 eV. Raw XRD gained +0.01450 eV over composition and -0.00038 eV over its maps. Residuals gained +0.01475 eV over composition and -0.00019 eV over their maps. Intact residuals gained +0.00025 eV over intact raw XRD, with a +0.00019 eV pairing shift and a -0.00006 eV change in mapped regret. The joint practical criterion was met in 1 of 12 task and representation combinations. Residual XRD met the practical and incremental criteria together in 1 of six tasks. In Zn–Sn–N D, the residua"
+      }
+    },
+    {
+      "id": "p5:e103:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 103,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-residual-xrd-heldout-transfer/FINDINGS.md",
+        "github_commit": "cafa4e88c8d186ab414b344171f2ab57a025046e",
+        "report_sha256": "0fbb2696e6487d44aca19fe0a34fdd494939fec0ad4a52ee454e26d189aaa34a",
+        "independent_audit_sha256": "853f81b2dd9b12e3771ad6881e74bbd0872dd3e81fc883337b914467794cfadc",
+        "terminal_outcome": "Experiment 103 completed 528 measured replays comparing composition-residual XRD with raw XRD on four measured holdouts disjoint from the E102 inputs. In pool Zn–Sn–N A, composition EI regret was 0.01100 eV. Raw XRD gained +0.00933 eV over composition and +0.00946 eV over its maps. Residuals gained +0.00933 eV over composition and +0.01210 eV over their maps. Intact residuals gained +0.00000 eV over intact raw XRD, with a +0.00265 eV pairing shift and a +0.00265 eV change in mapped regret. In pool Cr–Mn–O A, composition EI regret was 0.07533 eV. Raw XRD gained -0.00267 eV over composition and -0.00033 eV over its maps. Residuals gained +0.00892 eV over composition and +0.00394 eV over their maps. Intact residuals gained +0.01158 eV over intact raw XRD, with a +0.00427 eV pairing shift and a -0.00731 eV change in mapped regret. In pool Cr–Mn–O B, composition EI regret was 0.01358 eV. Raw XRD gained +0.00367 eV over composition and +0.01202 eV over its maps. Residuals gained -0.00017 eV over composition and +0.00517 eV over their maps. Intact residuals gained -0.00383 eV over intact raw XRD, with a -0.00685 eV pairing shift and a -0.00302 eV change in mapped regret. In pool Co–Sn–Ta A, composition EI regret was 0.00017 eV. Raw XRD gained -0.00033 eV over composition and +0.00033 eV over its maps. Residuals gained -0.00042 eV over composition and +0.00021 eV over their maps. Intact residuals gained -0.00008 eV over intact raw XRD, with a -0.00012 eV pairing shift and a -0.00004 eV change in mapped regret. The joint practical criterion was met in 0 of 8 task and representation combinations. Residual XRD met the practical and incremental criteria together in 0 of four tasks. Composition regret exceeded 0.05 eV in 1 of four tasks. The preregistered source-only reconstruction score was positive in 15 of 48 starts. Within-task residual-over-raw gains were higher in the positive stratum in 3 of the 3 tasks with both strata represented. Equal-task gains for residual XRD were +0.00442 eV over composition, +0.00192 eV over raw, and +0.00535 eV over matched maps.",
+        "primary_contrasts": {
+          "task_means_and_criteria": [
+            {
+              "cohort_id": "znsnn",
+              "composition_headroom_eV": 0.011000000000000195,
+              "pool_id": "znsnn-A",
+              "pool_index": 0,
+              "pool_size": 156,
+              "strict_practical_gain_possible": false,
+              "contrasts": {
+                "pairing_interaction": 0.002645833333333338,
+                "raw_over_composition": 0.009333333333333341,
+                "raw_pairing": 0.009458333333333338,
+                "residual_over_composition": 0.009333333333333341,
+                "residual_over_raw": 0.0,
+                "residual_pairing": 0.012104166666666675,
+                "shuffle_change": 0.002645833333333338
+              },
+              "criteria": {
+                "raw_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                }
+              }
+            },
+            {
+              "cohort_id": "crmno",
+              "composition_headroom_eV": 0.07533333333333347,
+              "pool_id": "crmno-A",
+              "pool_index": 1,
+              "pool_size": 175,
+              "strict_practical_gain_possible": true,
+              "contrasts": {
+                "pairing_interaction": 0.004270833333333363,
+                "raw_over_composition": -0.002666666666666706,
+                "raw_pairing": -0.00033333333333335213,
+                "residual_over_composition": 0.008916666666666647,
+                "residual_over_raw": 0.011583333333333353,
+                "residual_pairing": 0.0039375000000000104,
+                "shuffle_change": -0.00731249999999999
+              },
+              "criteria": {
+                "raw_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": true
+                }
+              }
+            },
+            {
+              "cohort_id": "crmno",
+              "composition_headroom_eV": 0.013583333333333355,
+              "pool_id": "crmno-B",
+              "pool_index": 2,
+              "pool_size": 175,
+              "strict_practical_gain_possible": false,
+              "contrasts": {
+                "pairing_interaction": -0.0068541666666666985,
+                "raw_over_composition": 0.003666666666666707,
+                "raw_pairing": 0.012020833333333406,
+                "residual_over_composition": -0.0001666666666666483,
+                "residual_over_raw": -0.0038333333333333552,
+                "residual_pairing": 0.005166666666666708,
+                "shuffle_change": -0.003020833333333343
+              },
+              "criteria": {
+                "raw_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                }
+              }
+            },
+            {
+              "cohort_id": "cosnta",
+              "composition_headroom_eV": 0.0001666666666666483,
+              "pool_id": "cosnta-A",
+              "pool_index": 3,
+              "pool_size": 124,
+              "strict_practical_gain_possible": false,
+              "contrasts": {
+                "pairing_interaction": -0.00012499999999998623,
+                "raw_over_composition": -0.00033333333333333365,
+                "raw_pairing": 0.0003333333333333244,
+                "residual_over_composition": -0.0004166666666666578,
+                "residual_over_raw": -8.333333333332416e-05,
+                "residual_pairing": 0.00020833333333333814,
+                "shuffle_change": -4.166666666666208e-05
+              },
+              "criteria": {
+                "raw_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                }
+              }
+            }
+          ],
+          "cohorts": {
+            "znsnn": {
+              "pairing_interaction": 0.002645833333333338,
+              "raw_over_composition": 0.009333333333333341,
+              "raw_pairing": 0.009458333333333338,
+              "residual_over_composition": 0.009333333333333341,
+              "residual_over_raw": 0.0,
+              "residual_pairing": 0.012104166666666675,
+              "shuffle_change": 0.002645833333333338
+            },
+            "crmno": {
+              "pairing_interaction": -0.001291666666666668,
+              "raw_over_composition": 0.0005000000000000004,
+              "raw_pairing": 0.005843750000000027,
+              "residual_over_composition": 0.0043749999999999995,
+              "residual_over_raw": 0.003874999999999999,
+              "residual_pairing": 0.004552083333333359,
+              "shuffle_change": -0.005166666666666667
+            },
+            "cosnta": {
+              "pairing_interaction": -0.00012499999999998623,
+              "raw_over_composition": -0.00033333333333333365,
+              "raw_pairing": 0.0003333333333333244,
+              "residual_over_composition": -0.0004166666666666578,
+              "residual_over_raw": -8.333333333332416e-05,
+              "residual_pairing": 0.00020833333333333814,
+              "shuffle_change": -4.166666666666208e-05
+            }
+          },
+          "equal_task": {
+            "pairing_interaction": -1.5624999999996002e-05,
+            "raw_over_composition": 0.0025000000000000022,
+            "raw_pairing": 0.005369791666666679,
+            "residual_over_composition": 0.00441666666666667,
+            "residual_over_raw": 0.0019166666666666685,
+            "residual_pairing": 0.005354166666666682,
+            "shuffle_change": -0.0019322916666666642
+          }
+        },
+        "table_scope": "Audited final-regret means and criteria are included. Exact full omissions and per-start evidence are preserved in the linked numbered publication."
+      }
+    },
+    {
+      "id": "p5:e104:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 104,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-six-scan-residual-xrd-choice/FINDINGS.md",
+        "github_commit": "623191796bc96abcfdabb1b6d020424b9cc39da0",
+        "report_sha256": "192b6c9b2bb9ab1fdc5a4643a3a99acf03b5ccb0413cd8f52e98ed164669fcb6",
+        "independent_audit_sha256": "9a2a5001ff9cacc2394ac8462d86ce14e01c07506cd71709486757cf0dfb329e",
+        "terminal_outcome": "Experiment 104 tested the frozen six-scan choice between raw and composition-residual XRD on ten archived tasks. The rule met the practical criterion on 2 of 10 tasks and beat both fixed fits on 0. Its incremental criterion over raw was met on 2 tasks. Composition left more than 0.05 eV of mean regret on 7 tasks, and 7 tasks showed both intact score signs across their five starting sets. Equal-task gains were -0.03606 eV over composition, +0.00070 eV over fixed raw, -0.00320 eV over fixed residual, and +0.00254 eV over independently scored matched controls. The practical tasks were Zn–Sn–N A and Zn–Sn–N C. In 1 of them the result survived all single-start and single-map omissions. The rule tied fixed raw and fixed residual in Zn–Sn–N A. The rule tied fixed residual in Zn–Sn–N C. Across the 7 mixed-sign tasks, the mean within-task difference in fixed residual-over-raw gain between positive and nonpositive scores was -0.01699 eV.",
+        "primary_contrasts": {
+          "task_means_and_criteria": [
+            {
+              "cohort_id": "znsnn_discovery",
+              "composition_headroom_eV": 0.36979999999999996,
+              "origin_group": "discovery",
+              "pool_id": "znsnn_discovery-A",
+              "pool_index": 0,
+              "pool_size": 264,
+              "strict_practical_gain_possible": true,
+              "contrasts": {
+                "gate_minus_raw_pairing": 0.0,
+                "gate_minus_raw_shuffle_regret": 0.0,
+                "gate_minus_residual_pairing": 0.004449999999999998,
+                "gate_minus_residual_shuffle_regret": 0.004449999999999998,
+                "gate_over_composition": 0.10200000000000005,
+                "gate_over_raw": 0.0,
+                "gate_over_residual": 0.0,
+                "gate_pairing": 0.06659999999999996,
+                "pairing_interaction": -0.004449999999999998,
+                "raw_over_composition": 0.10200000000000005,
+                "raw_pairing": 0.06659999999999996,
+                "residual_over_composition": 0.10200000000000005,
+                "residual_over_raw": 0.0,
+                "residual_pairing": 0.06214999999999997,
+                "shuffle_change": -0.004449999999999998
+              },
+              "criteria": {
+                "gate_incremental_over_raw": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_over_both_fixed": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_practical": {
+                  "stable_to_map_omission": true,
+                  "stable_to_start_omission": true,
+                  "supported": true
+                },
+                "raw_practical": {
+                  "stable_to_map_omission": true,
+                  "stable_to_start_omission": true,
+                  "supported": true
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": true,
+                  "stable_to_start_omission": true,
+                  "supported": true
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                }
+              }
+            },
+            {
+              "cohort_id": "znsnn_discovery",
+              "composition_headroom_eV": 0.19699999999999998,
+              "origin_group": "discovery",
+              "pool_id": "znsnn_discovery-B",
+              "pool_index": 1,
+              "pool_size": 264,
+              "strict_practical_gain_possible": true,
+              "contrasts": {
+                "gate_minus_raw_pairing": 0.023550000000000005,
+                "gate_minus_raw_shuffle_regret": 0.023550000000000005,
+                "gate_minus_residual_pairing": 0.026049999999999997,
+                "gate_minus_residual_shuffle_regret": 0.026049999999999997,
+                "gate_over_composition": -0.14279999999999998,
+                "gate_over_raw": 0.0,
+                "gate_over_residual": 0.0,
+                "gate_pairing": 0.10615000000000001,
+                "pairing_interaction": -0.002499999999999991,
+                "raw_over_composition": -0.14279999999999998,
+                "raw_pairing": 0.0826,
+                "residual_over_composition": -0.14279999999999998,
+                "residual_over_raw": 0.0,
+                "residual_pairing": 0.08010000000000002,
+                "shuffle_change": -0.002499999999999991
+              },
+              "criteria": {
+                "gate_incremental_over_raw": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_over_both_fixed": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "raw_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                }
+              }
+            },
+            {
+              "cohort_id": "znsnn_discovery",
+              "composition_headroom_eV": 0.2841999999999999,
+              "origin_group": "discovery",
+              "pool_id": "znsnn_discovery-C",
+              "pool_index": 2,
+              "pool_size": 220,
+              "strict_practical_gain_possible": true,
+              "contrasts": {
+                "gate_minus_raw_pairing": 0.026700000000000123,
+                "gate_minus_raw_shuffle_regret": 0.010099999999999998,
+                "gate_minus_residual_pairing": 0.0,
+                "gate_minus_residual_shuffle_regret": 0.0,
+                "gate_over_composition": 0.055600000000000004,
+                "gate_over_raw": 0.016600000000000125,
+                "gate_over_residual": 0.0,
+                "gate_pairing": 0.050450000000000016,
+                "pairing_interaction": 0.026700000000000123,
+                "raw_over_composition": 0.03899999999999988,
+                "raw_pairing": 0.023749999999999893,
+                "residual_over_composition": 0.055600000000000004,
+                "residual_over_raw": 0.016600000000000125,
+                "residual_pairing": 0.050450000000000016,
+                "shuffle_change": 0.010099999999999998
+              },
+              "criteria": {
+                "gate_incremental_over_raw": {
+                  "stable_to_map_omission": true,
+                  "stable_to_start_omission": false,
+                  "supported": true
+                },
+                "gate_over_both_fixed": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_practical": {
+                  "stable_to_map_omission": true,
+                  "stable_to_start_omission": false,
+                  "supported": true
+                },
+                "raw_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": true,
+                  "stable_to_start_omission": false,
+                  "supported": true
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": true,
+                  "stable_to_start_omission": false,
+                  "supported": true
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": true,
+                  "stable_to_start_omission": false,
+                  "supported": true
+                }
+              }
+            },
+            {
+              "cohort_id": "znsnn_discovery",
+              "composition_headroom_eV": 0.3982000000000001,
+              "origin_group": "discovery",
+              "pool_id": "znsnn_discovery-D",
+              "pool_index": 3,
+              "pool_size": 220,
+              "strict_practical_gain_possible": true,
+              "contrasts": {
+                "gate_minus_raw_pairing": 0.0008499999999999952,
+                "gate_minus_raw_shuffle_regret": 0.0008499999999999952,
+                "gate_minus_residual_pairing": -0.017300000000000003,
+                "gate_minus_residual_shuffle_regret": -0.017300000000000003,
+                "gate_over_composition": 0.0403999999999999,
+                "gate_over_raw": 0.0,
+                "gate_over_residual": 0.0,
+                "gate_pairing": -0.052100000000000056,
+                "pairing_interaction": 0.01815,
+                "raw_over_composition": 0.0403999999999999,
+                "raw_pairing": -0.05295000000000005,
+                "residual_over_composition": 0.0403999999999999,
+                "residual_over_raw": 0.0,
+                "residual_pairing": -0.03480000000000005,
+                "shuffle_change": 0.01815
+              },
+              "criteria": {
+                "gate_incremental_over_raw": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_over_both_fixed": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "raw_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                }
+              }
+            },
+            {
+              "cohort_id": "cosnta_discovery",
+              "composition_headroom_eV": 0.616,
+              "origin_group": "discovery",
+              "pool_id": "cosnta_discovery-A",
+              "pool_index": 4,
+              "pool_size": 170,
+              "strict_practical_gain_possible": true,
+              "contrasts": {
+                "gate_minus_raw_pairing": 0.0,
+                "gate_minus_raw_shuffle_regret": 0.0,
+                "gate_minus_residual_pairing": 0.13825000000000004,
+                "gate_minus_residual_shuffle_regret": 0.11925,
+                "gate_over_composition": -0.41740000000000005,
+                "gate_over_raw": 0.0,
+                "gate_over_residual": 0.019000000000000038,
+                "gate_pairing": -0.06295000000000002,
+                "pairing_interaction": -0.13825000000000004,
+                "raw_over_composition": -0.41740000000000005,
+                "raw_pairing": -0.06295000000000002,
+                "residual_over_composition": -0.43640000000000007,
+                "residual_over_raw": -0.019000000000000038,
+                "residual_pairing": -0.20120000000000005,
+                "shuffle_change": -0.11925
+              },
+              "criteria": {
+                "gate_incremental_over_raw": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_over_both_fixed": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "raw_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                }
+              }
+            },
+            {
+              "cohort_id": "cosnta_discovery",
+              "composition_headroom_eV": 0.0028000000000001357,
+              "origin_group": "discovery",
+              "pool_id": "cosnta_discovery-B",
+              "pool_index": 5,
+              "pool_size": 147,
+              "strict_practical_gain_possible": false,
+              "contrasts": {
+                "gate_minus_raw_pairing": 0.0,
+                "gate_minus_raw_shuffle_regret": 0.0,
+                "gate_minus_residual_pairing": -0.00040000000000000034,
+                "gate_minus_residual_shuffle_regret": -0.00040000000000000034,
+                "gate_over_composition": -0.00040000000000004474,
+                "gate_over_raw": 0.0,
+                "gate_over_residual": 0.0,
+                "gate_pairing": -0.0007000000000000339,
+                "pairing_interaction": 0.00040000000000000034,
+                "raw_over_composition": -0.00040000000000004474,
+                "raw_pairing": -0.0007000000000000339,
+                "residual_over_composition": -0.00040000000000004474,
+                "residual_over_raw": 0.0,
+                "residual_pairing": -0.0003000000000000336,
+                "shuffle_change": 0.00040000000000000034
+              },
+              "criteria": {
+                "gate_incremental_over_raw": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_over_both_fixed": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "raw_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                }
+              }
+            },
+            {
+              "cohort_id": "znsnn_transfer",
+              "composition_headroom_eV": 0.06240000000000014,
+              "origin_group": "transfer",
+              "pool_id": "znsnn_transfer-A",
+              "pool_index": 6,
+              "pool_size": 156,
+              "strict_practical_gain_possible": true,
+              "contrasts": {
+                "gate_minus_raw_pairing": 0.0,
+                "gate_minus_raw_shuffle_regret": 0.0,
+                "gate_minus_residual_pairing": -0.005499999999999994,
+                "gate_minus_residual_shuffle_regret": -0.005499999999999994,
+                "gate_over_composition": 0.019999999999999928,
+                "gate_over_raw": 0.0,
+                "gate_over_residual": 0.0,
+                "gate_pairing": -0.029400000000000003,
+                "pairing_interaction": 0.005499999999999994,
+                "raw_over_composition": 0.019999999999999928,
+                "raw_pairing": -0.029400000000000003,
+                "residual_over_composition": 0.019999999999999928,
+                "residual_over_raw": 0.0,
+                "residual_pairing": -0.02390000000000001,
+                "shuffle_change": 0.005499999999999994
+              },
+              "criteria": {
+                "gate_incremental_over_raw": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_over_both_fixed": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "raw_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                }
+              }
+            },
+            {
+              "cohort_id": "crmno_transfer",
+              "composition_headroom_eV": 0.0750000000000001,
+              "origin_group": "transfer",
+              "pool_id": "crmno_transfer-A",
+              "pool_index": 7,
+              "pool_size": 175,
+              "strict_practical_gain_possible": true,
+              "contrasts": {
+                "gate_minus_raw_pairing": -0.006050000000000022,
+                "gate_minus_raw_shuffle_regret": 0.005149999999999988,
+                "gate_minus_residual_pairing": -0.049349999999999984,
+                "gate_minus_residual_shuffle_regret": -0.01174999999999995,
+                "gate_over_composition": 0.0,
+                "gate_over_raw": -0.01120000000000001,
+                "gate_over_residual": -0.037600000000000036,
+                "gate_pairing": -0.03254999999999995,
+                "pairing_interaction": 0.043299999999999964,
+                "raw_over_composition": 0.01120000000000001,
+                "raw_pairing": -0.026499999999999923,
+                "residual_over_composition": 0.037600000000000036,
+                "residual_over_raw": 0.026400000000000024,
+                "residual_pairing": 0.016800000000000037,
+                "shuffle_change": 0.016899999999999936
+              },
+              "criteria": {
+                "gate_incremental_over_raw": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_over_both_fixed": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "raw_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": true,
+                  "stable_to_start_omission": true,
+                  "supported": true
+                }
+              }
+            },
+            {
+              "cohort_id": "crmno_transfer",
+              "composition_headroom_eV": 0.008000000000000007,
+              "origin_group": "transfer",
+              "pool_id": "crmno_transfer-B",
+              "pool_index": 8,
+              "pool_size": 175,
+              "strict_practical_gain_possible": false,
+              "contrasts": {
+                "gate_minus_raw_pairing": -0.004400000000000026,
+                "gate_minus_raw_shuffle_regret": -0.005000000000000049,
+                "gate_minus_residual_pairing": -0.017400000000000037,
+                "gate_minus_residual_shuffle_regret": -0.0040000000000000036,
+                "gate_over_composition": -0.01820000000000004,
+                "gate_over_raw": 0.0006000000000000227,
+                "gate_over_residual": -0.013400000000000033,
+                "gate_pairing": -0.020400000000000085,
+                "pairing_interaction": 0.013000000000000012,
+                "raw_over_composition": -0.01880000000000006,
+                "raw_pairing": -0.01600000000000006,
+                "residual_over_composition": -0.004800000000000004,
+                "residual_over_raw": 0.014000000000000058,
+                "residual_pairing": -0.003000000000000047,
+                "shuffle_change": -0.0010000000000000453
+              },
+              "criteria": {
+                "gate_incremental_over_raw": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_over_both_fixed": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "raw_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": true,
+                  "stable_to_start_omission": false,
+                  "supported": true
+                }
+              }
+            },
+            {
+              "cohort_id": "cosnta_transfer",
+              "composition_headroom_eV": 0.0011999999999999567,
+              "origin_group": "transfer",
+              "pool_id": "cosnta_transfer-A",
+              "pool_index": 9,
+              "pool_size": 124,
+              "strict_practical_gain_possible": false,
+              "contrasts": {
+                "gate_minus_raw_pairing": 0.0009999999999999788,
+                "gate_minus_raw_shuffle_regret": 0.0,
+                "gate_minus_residual_pairing": 9.999999999998899e-05,
+                "gate_minus_residual_shuffle_regret": 9.999999999998899e-05,
+                "gate_over_composition": 0.00019999999999997797,
+                "gate_over_raw": 0.0009999999999999788,
+                "gate_over_residual": 0.0,
+                "gate_pairing": 0.0003499999999999837,
+                "pairing_interaction": 0.0008999999999999897,
+                "raw_over_composition": -0.0008000000000000007,
+                "raw_pairing": -0.000649999999999995,
+                "residual_over_composition": 0.00019999999999997797,
+                "residual_over_raw": 0.0009999999999999788,
+                "residual_pairing": 0.0002499999999999947,
+                "shuffle_change": -9.999999999998899e-05
+              },
+              "criteria": {
+                "gate_incremental_over_raw": {
+                  "stable_to_map_omission": true,
+                  "stable_to_start_omission": false,
+                  "supported": true
+                },
+                "gate_over_both_fixed": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "gate_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "raw_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_practical_incremental": {
+                  "stable_to_map_omission": false,
+                  "stable_to_start_omission": false,
+                  "supported": false
+                },
+                "residual_representation_advantage": {
+                  "stable_to_map_omission": true,
+                  "stable_to_start_omission": false,
+                  "supported": true
+                }
+              }
+            }
+          ],
+          "origins": {
+            "discovery": {
+              "gate_minus_raw_pairing": 0.008516666666666688,
+              "gate_minus_raw_shuffle_regret": 0.00575,
+              "gate_minus_residual_pairing": 0.025175000000000006,
+              "gate_minus_residual_shuffle_regret": 0.02200833333333333,
+              "gate_over_composition": -0.06043333333333335,
+              "gate_over_raw": 0.0027666666666666877,
+              "gate_over_residual": 0.003166666666666673,
+              "gate_pairing": 0.017908333333333314,
+              "pairing_interaction": -0.016658333333333317,
+              "raw_over_composition": -0.06320000000000003,
+              "raw_pairing": 0.009391666666666626,
+              "residual_over_composition": -0.06360000000000002,
+              "residual_over_raw": -0.00039999999999998544,
+              "residual_pairing": -0.007266666666666688,
+              "shuffle_change": -0.01625833333333333
+            },
+            "transfer": {
+              "gate_minus_raw_pairing": -0.0023625000000000174,
+              "gate_minus_raw_shuffle_regret": 3.749999999998481e-05,
+              "gate_minus_residual_pairing": -0.018037500000000005,
+              "gate_minus_residual_shuffle_regret": -0.005287499999999989,
+              "gate_over_composition": 0.0004999999999999666,
+              "gate_over_raw": -0.0024000000000000024,
+              "gate_over_residual": -0.012750000000000018,
+              "gate_pairing": -0.02050000000000001,
+              "pairing_interaction": 0.01567499999999999,
+              "raw_over_composition": 0.0028999999999999694,
+              "raw_pairing": -0.018137499999999994,
+              "residual_over_composition": 0.013249999999999984,
+              "residual_over_raw": 0.010350000000000015,
+              "residual_pairing": -0.002462500000000007,
+              "shuffle_change": 0.005324999999999974
+            }
+          },
+          "cohorts": {
+            "znsnn_discovery": {
+              "gate_minus_raw_pairing": 0.012775000000000031,
+              "gate_minus_raw_shuffle_regret": 0.008624999999999999,
+              "gate_minus_residual_pairing": 0.0032999999999999982,
+              "gate_minus_residual_shuffle_regret": 0.0032999999999999982,
+              "gate_over_composition": 0.013799999999999993,
+              "gate_over_raw": 0.004150000000000031,
+              "gate_over_residual": 0.0,
+              "gate_pairing": 0.04277499999999998,
+              "pairing_interaction": 0.009475000000000034,
+              "raw_over_composition": 0.009649999999999962,
+              "raw_pairing": 0.029999999999999954,
+              "residual_over_composition": 0.013799999999999993,
+              "residual_over_raw": 0.004150000000000031,
+              "residual_pairing": 0.03947499999999999,
+              "shuffle_change": 0.005325000000000002
+            },
+            "cosnta_discovery": {
+              "gate_minus_raw_pairing": 0.0,
+              "gate_minus_raw_shuffle_regret": 0.0,
+              "gate_minus_residual_pairing": 0.06892500000000001,
+              "gate_minus_residual_shuffle_regret": 0.059425,
+              "gate_over_composition": -0.20890000000000006,
+              "gate_over_raw": 0.0,
+              "gate_over_residual": 0.009500000000000019,
+              "gate_pairing": -0.03182500000000003,
+              "pairing_interaction": -0.06892500000000001,
+              "raw_over_composition": -0.20890000000000006,
+              "raw_pairing": -0.03182500000000003,
+              "residual_over_composition": -0.21840000000000007,
+              "residual_over_raw": -0.009500000000000019,
+              "residual_pairing": -0.10075000000000003,
+              "shuffle_change": -0.059425
+            },
+            "znsnn_transfer": {
+              "gate_minus_raw_pairing": 0.0,
+              "gate_minus_raw_shuffle_regret": 0.0,
+              "gate_minus_residual_pairing": -0.005499999999999994,
+              "gate_minus_residual_shuffle_regret": -0.005499999999999994,
+              "gate_over_composition": 0.019999999999999928,
+              "gate_over_raw": 0.0,
+              "gate_over_residual": 0.0,
+              "gate_pairing": -0.029400000000000003,
+              "pairing_interaction": 0.005499999999999994,
+              "raw_over_composition": 0.019999999999999928,
+              "raw_pairing": -0.029400000000000003,
+              "residual_over_composition": 0.019999999999999928,
+              "residual_over_raw": 0.0,
+              "residual_pairing": -0.02390000000000001,
+              "shuffle_change": 0.005499999999999994
+            },
+            "crmno_transfer": {
+              "gate_minus_raw_pairing": -0.005225000000000025,
+              "gate_minus_raw_shuffle_regret": 7.499999999996962e-05,
+              "gate_minus_residual_pairing": -0.03337500000000001,
+              "gate_minus_residual_shuffle_regret": -0.007874999999999976,
+              "gate_over_composition": -0.00910000000000002,
+              "gate_over_raw": -0.005299999999999994,
+              "gate_over_residual": -0.025500000000000037,
+              "gate_pairing": -0.026475000000000016,
+              "pairing_interaction": 0.028149999999999988,
+              "raw_over_composition": -0.0038000000000000247,
+              "raw_pairing": -0.02124999999999999,
+              "residual_over_composition": 0.016400000000000015,
+              "residual_over_raw": 0.02020000000000004,
+              "residual_pairing": 0.006899999999999995,
+              "shuffle_change": 0.007949999999999945
+            },
+            "cosnta_transfer": {
+              "gate_minus_raw_pairing": 0.0009999999999999788,
+              "gate_minus_raw_shuffle_regret": 0.0,
+              "gate_minus_residual_pairing": 9.999999999998899e-05,
+              "gate_minus_residual_shuffle_regret": 9.999999999998899e-05,
+              "gate_over_composition": 0.00019999999999997797,
+              "gate_over_raw": 0.0009999999999999788,
+              "gate_over_residual": 0.0,
+              "gate_pairing": 0.0003499999999999837,
+              "pairing_interaction": 0.0008999999999999897,
+              "raw_over_composition": -0.0008000000000000007,
+              "raw_pairing": -0.000649999999999995,
+              "residual_over_composition": 0.00019999999999997797,
+              "residual_over_raw": 0.0009999999999999788,
+              "residual_pairing": 0.0002499999999999947,
+              "shuffle_change": -9.999999999998899e-05
+            }
+          },
+          "equal_task": {
+            "gate_minus_raw_pairing": 0.0041650000000000055,
+            "gate_minus_raw_shuffle_regret": 0.0034649999999999937,
+            "gate_minus_residual_pairing": 0.007890000000000001,
+            "gate_minus_residual_shuffle_regret": 0.011090000000000003,
+            "gate_over_composition": -0.03606000000000002,
+            "gate_over_raw": 0.0007000000000000116,
+            "gate_over_residual": -0.003200000000000003,
+            "gate_pairing": 0.002544999999999983,
+            "pairing_interaction": -0.003724999999999995,
+            "raw_over_composition": -0.036760000000000036,
+            "raw_pairing": -0.0016200000000000222,
+            "residual_over_composition": -0.03286000000000002,
+            "residual_over_raw": 0.0039000000000000146,
+            "residual_pairing": -0.0053450000000000155,
+            "shuffle_change": -0.007625000000000009
+          }
+        },
+        "table_scope": "Audited final-regret means and criteria are included. Exact full omissions and per-start evidence are preserved in the linked numbered publication."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "marginal-matched-target-component-alignment",
+      "description": "Test whether acquired structural information about broad versus short target variation yields different final gains. Use paired fresh four-block E82-style worlds with Y=(AzL+BzH)/sqrt(2), where A and B are the symmetric roots of the broad and short covariances. Hold Y, the source marginal Klong, public block geometry, matched starts, and the full 20-observation horizon fixed. Use A(.96zL+.28zU) versus A(.96zH+.28zU) for the two informative sources. Use AzU for each model-matched independent control. Compare composition EI, both known and learned informative fits, and the two separately learned null fits. Use the exact cross-covariances, including B times the transpose of A divided by sqrt(2) for the short-innovation family before loading. Retain paired direct and matched-null effects, including the strict 0.05 target-SD practical margin.",
+      "measurement_cost": 1,
+      "parameters": {
+        "eligible_if": "E96 separated source coverage from learnability, yet supported none of six practical profile/fit comparisons. Here the independent variable is where source information lies in target variation, holding the source marginal and target realization fixed.",
+        "implementation": "Reuse the fabricated-tested covariance construction and seven full-budget policies in tmp/p5-adaptive-80-86/reusable_alignment/alignment_support.py. Separate the two learned null fit families and prove both model-specific known-zero controls. Register a bounded fresh world count and new seeds after selection and verify covariance, numerical replay, runtime and literal evidence before any simulated draws.",
+        "scope": "A controlled information-location diagnostic. Holding source and target marginals fixes matched baseline headroom, while the cross-covariance can change total useful information.",
+        "source_proof": "No measured targets or spectra are required. Reuse the public four-block E82 geometry and common broad/short marginal bank. The existing alignment_support.py SHA-256 is 60b678cec4c6abe9b83557fda612aa25d9f580af6cc7485b25b83a7d4917dac8. Thirteen fabricated tests cover the nonsymmetric cross-block, shared marginals, paid-only acquisition, independently learned matched nulls, and known-zero paths.",
+        "resource_scope": "Propose 1,024 newly seeded matched worlds and seven terminal20 policies (7,168 paths). Lock deterministic starts, seeds, learning grids, null replay, interval method and caps before any scientific draws. Use six common initial observations, then one acquired property/source pair per committed query to 20.",
+        "limits": "The equal Y and source marginals hold baseline headroom and marginal covariance fixed. The two cross-covariances may differ in total conditional signal as well as its location. Conclusions apply to the specified Gaussian families. No data acceptance rule for measured XRD follows directly."
+      }
+    },
+    {
+      "id": "measured-material-heldout-gate-calibration",
+      "description": "Compare a material-heldout calibrated six-pair structure-use threshold with the fixed zero-cutoff gate, always-use pooled XRD, and composition EI. For each of three fixed material holdouts, learn the cutoff using only terminal20 replay outcomes and paid-only gate evidence from the other two full material cohorts. Apply the frozen cutoff to the held-out material using its own six paid pairs, plus independent applications to its four matched donor histories. All variants use the same predeclared paid starts, candidate sets, raw acquired-only source model, fixed branches, and 20-property budget. Assess untransformed final simple regret and pairing on all held-out surfaces.",
+      "measurement_cost": 1,
+      "parameters": {
+        "eligible_if": "Use if a later review asks whether uncertainty in the decision threshold, rather than changing XRD representations or choosing among model scopes, limits interpretation of the fixed six-pair rule. E97 showed a positive raw pairing contrast with no direct gain on the higher-headroom Co-Sn-Ta pool. E98 showed weak direct measured gains below the practical margin. These motivate training with both pairing and direct terminal behavior and keeping low-headroom tasks.",
+        "exact_inputs": [
+          {
+            "path": "tmp/p5-adaptive-87-96/e88/private/htem_znsnn_canonical.npz",
+            "sha256": "fa1495496b410573b9052fdff0ba9914a8d9ed0d5450148015a26690f2b9ffc0",
+            "bytes": 1463654,
+            "layout": "All four E88 groups, 264/264/220/220 sites, exact archived group ordering.",
+            "layout_source": "tmp/p5-adaptive-87-96/e88/e88_science.py"
+          },
+          {
+            "path": "tmp/p5-adaptive-87-96/e89/private/cosnta_exact_pair_canonical.npz",
+            "sha256": "3bdc69582c2fc73552c1a77af37abbe7aed14bb91e43ad473b7332a9228f4209",
+            "bytes": 475461,
+            "layout": "Both E89 groups, 170/147 exact pairs, inherited ragged offsets and ordering.",
+            "layout_source": "tmp/p5-adaptive-87-96/e89/e89_science.py"
+          },
+          {
+            "path": "tmp/p5-adaptive-87-96/e92/private/htem_e72.npz",
+            "sha256": "16785183691324ec17476e307ed2f47386451672f7730fac63fb51c41c1d6dae",
+            "bytes": 3829566,
+            "layout": "All six E92 groups, 264/264/264/220/176/176 sites, exact archived group ordering.",
+            "layout_source": "tmp/p5-adaptive-87-96/e92/e92_science.py"
+          }
+        ],
+        "fixed_partitions": "Hold out the entire E88 Zn-Sn-N, E89 Co-Sn-Ta or E92 Co-Ni-Zn-O material at each fold. Use every one of the 12 fixed pools and eight newly seeded matched starts. No material, pool, trajectory or cutoff depends on any held-out target, prior target rank or baseline headroom. Seal archive membership and training-versus-held-out partitions before worker access.",
+        "fixed_rules": "Fit no new regressor. Calibrate only the cutoff over [4,2,1,0.5,0] on the same existing six-pair conditional log evidence and active PCA1 flag. For each training material average clipped direct regret20 gain divided by 0.05 eV equally over tasks and starts. Average materials equally. Require strictly positive training pairing gain in each training material and positive training utility. Ties favor the higher cutoff. If no threshold qualifies, use composition. Use scores strictly greater than cutoff, separately for intact and each mapped prefix.",
+        "score_and_role_isolation": "Only the two training materials' terminal regrets can appear in the cutoff selector input. The held-out selector accepts paired-prefix score/activity and the already sealed cutoff with no regret fields. The auditor verifies hashes and per-fold separation before reading held-out terminal effects. Compare to fixed score>0, always-use pooled XRD, never-use composition and own matched gate shuffles. Clipped utility selects the cutoff only. All reported BO performance uses final untransformed eV regret20.",
+        "resources": "12 fixed pools x 8 starts x (composition + intact pooled + four mapped) = 576 actual paid-only paths. The fixed and calibrated variants each bind to five audited deterministic branch selections per case (960 selector records total). The fabricated-tested shared gate performs the fixed traces. Check bounded literal artifacts, runtime and exact training/held-out data flow before scheduling one Locust job.",
+        "calibration_helper": "tmp/p5-adaptive-97-106/reusable_gate_calibration.py",
+        "calibration_helper_sha256": "6cc14b3670936a075a7c53420d25df5346a066040154f9336ab4d759739f815d",
+        "readiness": "Fabricated tests confirmed conservative threshold tie resolution, off fallback when one training material lacks pairing, and score-only held-out branch selection. reuse reusable_measured_gate/gate_evidence.py and gate_replay.py. All three exact original inputs are available as opaque-verified archives.",
+        "practical_interpretation": "A held-out practical improvement requires >0.05 eV over composition, positive gain over always-use raw and positive matched pairing. Compare calibrated minus original threshold directly and show each material. Three predefined transfers on previously optimized same-provider cohorts test generalization across these archived materials. They cannot establish external calibration or a rule to choose new datasets."
+      }
+    },
+    {
+      "id": "synthetic-paid-panel-coupling-blind-spot",
+      "description": "Test whether a six-pair score can miss valuable structural residual information because the starting geography does not cover it. Freeze a public panel of three lowest-composition ordered candidates per block from the E96 177-site geometry before any worlds. In paired Gaussian worlds share the entire target, both source marginals, and exact source values on the fixed panel. Couple source and target residual innovations only on the complement in one world and keep a matched independent-source world. Compare the same six-paid-pair zero-versus-nonzero gate with pooled learned XRD, composition EI, and an oracle that uses the exact nonstationary covariance. Run a panel-only start schedule and a balanced dispersed schedule with equal six-pair cost. Retain final confirmed regret at 20 properties and paired independent-source effects.",
+      "measurement_cost": 1,
+      "parameters": {
+        "eligible_if": "Use if later analysis sees a weak or unstable six-pair gate and needs to distinguish genuinely absent conditional information from lack of acquired coverage. This tests equality of available early evidence under different useful source laws, distinct from E96 coverage profiles with information distributed across all potential starts, and distinct from the unspent target-component alignment contrast.",
+        "public_geometry": "tmp/p5-adaptive-87-96/e96/private/geometry.npz",
+        "public_geometry_sha256": "21d71b1e28acb3694f08cab0c92cf66f6125aacdf57d7165ed145a06bc74d2b9",
+        "public_geometry_bytes": 4573,
+        "fixed_panel": "Use exact E86/E96 blocked geometry and marginal banks. Order by composition columns 0 through 2 then canonical physical ID. In each existing public block take its first three ordered sites into P. P is fixed across all worlds before target/source draw and never changes with the acquired history. The other 165 sites are Q.",
+        "matched_law": "Draw one target using K_T=(K_long+K_short)/2. Draw common independent source S_P with marginal K_long[P,P]. On Q use the exact conditional source mean and Cholesky root. The informative source uses 0.96 times whitened target Q residual conditional on Y_P plus independent weight 0.28, while the null uses the same full independent Q innovations. Hold source marginal K_long and complete target field fixed. Exact target/source cross is zero whenever either index is in P and equals 0.96 L_T L_S^T on Q by Q. Retain both generative laws and both schedules for every world.",
+        "start_schedules": "Panel-only pays one uniform P site from every public block and then two further distinct P sites. Dispersed pays one uniform Q site from each block and then two further distinct sites from the full pool. The same starts serve every branch within each registered schedule and are always counted toward terminal20. Use common uniforms by block across schedules where applicable. The informative and null worlds must give bit-identical paid inputs, evidence and choices under panel-only starts and are identical on all target values under each schedule.",
+        "gate_and_benchmarks": "Evaluate the same signed grid [0,-0.5,+0.5,-0.9,+0.9] using only the six observed scalar-source/target rows and matching covariance subblocks under the nominal E86 pooled long-mode cross, with strict positive score. Use calibrated generator units with no measured XRD PCA. Compare gate, pooled learned coupling, exact known informative coupling, independently verified known-zero, and composition. Use the corrected conditional-panel cross matrix for the oracle and the otherwise unchanged nominal learning bank for learned pooling. Report known-minus-learned and source pairing gains in each start schedule. Choose all final states via causal acquisition to measurement 20.",
+        "analysis": "Use paired whole-world intervals on direct and matched-source final improvements and the informative-versus-null adoption difference under each fixed start schedule. Separate coverage effects on composition from evidence discrimination with both schedules' matched baselines. Panel-only identical decisions are a construction invariant, not an efficacy endpoint. Use the same 0.05 target-SD practical margin after final20.",
+        "scaffold": "tmp/p5-adaptive-97-106/reusable_conditional_panel.py",
+        "scaffold_sha256": "09631de43ffb26fd4a4d011c34738310c47152561595424551b38d8041e79ea7",
+        "readiness": "Fabricated checks confirmed positive-definite joint covariance, exact same source marginal algebra, identical panel values and gate scores, zero cross terms on P, and conditional density agreement with a dense independent calculation. Use existing E96/E86 generator source and E82 gaussian_core general covariance for exact oracle/synthetic replay. Scientific seeds, population and wrapped audit must be sealed after native selection. No measured outcomes or native synthetic draws needed to prepare the option.",
+        "resources": "512 paired worlds, two schedules, five executed terminal paths per schedule (5120 paths) plus two exact gated branch records per schedule (2048 selectors). Bound literal outputs and require fabricated full-path and runtime proof before one Locust job.",
+        "limitations": "Artificial public panel with a precisely defined blind spot and known target/source marginals. It can show why a sparse pre-query statistic is insufficient under this law and whether prescribed coverage helps. It does not assert real wafers have this covariance change, guarantee oracle benefit, or identify a validated measured threshold."
+      }
+    },
+    {
+      "id": "crmno-label-free-peak-coverage-representation-choice",
+      "description": "Test a fixed label-free decision between raw and peak XRD using the same six paid scans on both qualified Cr-Mn-O joint pools. Select the fixed E73 peak representation when at least two resolved angular bins have relative prominence mass of at least 0.10 in at least one acquired scan in every wafer context and the resulting paid peak features have active variation. Otherwise select raw XRD. Use that representation for the remaining queries with identical pooled signed loading, acquired-only PCA1, matched prefix, wafer-blocked kernels and EI. Apply the choice independently to each matched donor history and compare both fixed representations and composition EI. Only confirmed final simple regret at 20 properties measures optimization.",
+      "measurement_cost": 1,
+      "parameters": {
+        "eligible_if": "Use if E97/E98 leave representation differences suggestive without a prospective property-independent choice rule. Neither of those fixed representation experiments used Cr-Mn-O. If this qualified archive has already served a prior gate experiment, disclose the same-surface reuse and freeze this distinct pre-query representation rule before any outcomes are loaded for it.",
+        "source_readiness": "tmp/p5-adaptive-97-106/source-qualification/crmno-2011/SOURCE_READINESS.json",
+        "source_readiness_sha256": "1a18fbd479c983adf5b534d7a7980b756321d04d582866042b5a5a5d8bd9cbf0",
+        "source_qa_sha256": "8e1d681164551fdc1204322126e496085534fb31dea26ed536ee1f31ff9ec57e",
+        "raw_source_path": "tmp/p5-adaptive-97-106/source-qualification/crmno-2011/private/source_responses.zip",
+        "raw_source_sha256": "92177a669aa871abf453f002bc34a213c805442ac071c8fb7efd201f0ca5d5a4",
+        "raw_source_bytes": 5393500,
+        "fixed_qualified_groups": [
+          [
+            9912,
+            9824,
+            8377,
+            8378
+          ],
+          [
+            8381,
+            8382,
+            8462,
+            8468
+          ]
+        ],
+        "library_offsets": [
+          0,
+          44,
+          87,
+          131,
+          175,
+          219,
+          263,
+          306,
+          350
+        ],
+        "pool_offsets_in_wafer_rows": [
+          0,
+          4,
+          8
+        ],
+        "fixed_inputs": "The two fixed 175-site tasks retain all 350 acquired-ready exact pairs. Original XRF channel names CrO and MnO, zero geometry padding, native 661 channel axis, same archived scalar opt_direct_bandgap in eV. Both previously excluded site IDs remain excluded. Receipt pins the exact source and prior physical-ID comparison. Reuse the exact canonical packed archive only with verified source hash and layout, or bind the existing schema adapter to the newly selected native candidate before reading admitted raw records.",
+        "fixed_E73_peak_transform": "tmp/p5-kit-xrd-representation/peak_features.py SHA 0fe7ae5005f4ccdf985d59b695f238bd0d90ab13fd9a89a41b1929299f43761e. Use only the 17-component per-acquisition descriptor. Detect each bin's support at >=0.10 relative prominence before feature row normalization. Require two shared bins across all four wafer contexts and active PCA variation at inherited >1e-12 scale after row normalization.",
+        "rule_isolation": "Use all six fixed initial paid spectra, paired with their known contexts. The rule accepts no target or forecast argument. Evaluate mapped representations from the assigned donors after common physical-site commitment, including computing independent map-specific rule choices. Bind raw/peak variants to exact existing fixed branch traces and use identical target-scaling/loading refits and event receipt semantics after the decision.",
+        "terminal20_analysis": "Report the chosen representation vs fixed raw, fixed peak, and composition, each representation's own within-map pairing contrast, and selected gate's own pairing. Practical selected-rule support requires >0.05 eV direct gain and positive matched pairing. An advantage over a fixed representation additionally requires a positive paired terminal contrast against that representation. Choice frequencies and common-bin support are descriptive, not optimization endpoints.",
+        "scaffold": "tmp/p5-adaptive-97-106/reusable_peak_coverage.py",
+        "scaffold_sha256": "9d0d24f1cd03a48db243cc481ffd4cf6ea4e29b652531f38f06b6523077a5dc2",
+        "readiness": "Fabricated E73 spectra verify recurrent peak support, no-peak-context fallback and constant-vector fallback. Public readiness binds all physical sites and shows common validated angle hash. The stage must independently verify paid-only transformations, branch identity, donor refs, labels absent from rule inputs, and bounds before any execution.",
+        "resource_scope": "Two fixed pools x sixteen matched six-site starts x (composition, raw and peak intact, raw and peak times four maps) =352 actual paths. Five rule branches per case give 160 selector records. Exactly 20 properties per path and one bounded Locust job subject to exact proof.",
+        "limits": "This cutoff measures availability of recurrent resolved peaks, rather than reliability for the property. Sparse context starts can force raw everywhere and then limit the adaptive comparison. Fresh physical depositions are disjoint relative to E97/E98, with an HTEM lineage shared with earlier data. If a previous Cr-Mn-O replay has run, interpret as within-archive representation sensitivity. No variance, headroom or outcome screening."
+      }
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "p5_e81_independent_audit_v1",
+  "experiment_number": 81,
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "confirmatory_complete": true,
+  "world_count": 4096,
+  "episode_count": 20480,
+  "config_sha256": "6bcdb05aba4dab34b8ebc63bf67eb6d80f234a1438bb238f66fbb5ab316324d0",
+  "manifest_sha256": "c51733381fba0a23afa9be848edb1faca3dacc2dfdfa8faceddd570cd3db2199",
+  "summary_sha256": "d19c2c5f3dcfed6b5d9ddc3b14d3e75cbdbfbc77f2ec42e047def91384c1ec29",
+  "source_sha256": {
+    "e81_science.py": "62ddecfe94bb3cbe2f18b9ccfd09c05bbc93d98e04d6485c04c1ab34dcf94924"
+  },
+  "geometry_sha256": "21d71b1e28acb3694f08cab0c92cf66f6125aacdf57d7165ed145a06bc74d2b9",
+  "generation_verification": {
+    "world_count": 4096,
+    "regenerated_Gaussian_values": 2174976,
+    "retained_normal_witness_values": 36864,
+    "witness_indices": [
+      0,
+      1,
+      176
+    ],
+    "adjacent_float_witness_differences": 0,
+    "max_absolute_witness_difference": 0.0,
+    "full_normal_host_hash_matches": 4092,
+    "full_normal_host_hash_mismatches": 4,
+    "all_initial_streams_checked": true,
+    "all_canonical_fields_checked": true,
+    "scope": "One-adjacent-float comparison applies only to retained witnesses. Full normal tapes are absent; their SHA values are host provenance, not a claim of full one-ULP verification. All canonical fields are numerically reconstructed from independently regenerated streams."
+  },
+  "all_history_verification": {
+    "worlds": 4096,
+    "paths": 20480,
+    "paid_property_values": 409600,
+    "known_zero_path_and_witness_identity": true,
+    "all_regrets_and_history_seals": true
+  },
+  "known_zero_full_replay": {
+    "worlds": 4096,
+    "decisions": 57344,
+    "EI_rank_disagreements": 0,
+    "maximum_top2_EI_difference": 1.0602629885170245e-14
+  },
+  "independent_replay": {
+    "worlds": 64,
+    "decisions": 4480,
+    "likelihood_rank_disagreements": 0,
+    "EI_rank_disagreements": 0,
+    "maximum_grid_likelihood_difference": 2.1458568255638966e-10,
+    "maximum_top2_EI_difference": 2.808031585033177e-13
+  },
+  "audit_subset_sha256": "a8b13bc172d5ff406ccd75c5011b92ff18eb8ad2c57173a5fcfff7cfb309e6ae",
+  "numeric_allowances": {
+    "rtol": 1e-06,
+    "atol": 1e-07,
+    "likelihood_near_max_relative": 1e-06,
+    "EI_near_max_relative": 1e-09,
+    "scale_floor": 1.0
+  },
+  "primary_recomputed": {
+    "absolute_mean_terminal_regret": {
+      "composition_ei": 0.18326483646708075,
+      "known_coupled_ei": 0.147267161486169,
+      "known_independent_ei": 0.18326483646708075,
+      "learned_coupled_ei": 0.16193032513337186,
+      "learned_independent_ei": 0.20853239907918905
+    },
+    "bootstrap_replicates": 20000,
+    "contrasts": {
+      "B_known": {
+        "mean": 0.03599767498091175,
+        "paired_pointwise_interval": [
+          0.026509314317719673,
+          0.0454681113034547
+        ],
+        "threshold": 0.05
+      },
+      "B_known_minus_B_learned": {
+        "mean": -0.010604398964905483,
+        "paired_pointwise_interval": [
+          -0.021728045494164013,
+          0.000534263380696529
+        ],
+        "threshold": 0.0
+      },
+      "B_learned": {
+        "mean": 0.046602073945817224,
+        "paired_pointwise_interval": [
+          0.03653093250978612,
+          0.05668071181155357
+        ],
+        "threshold": 0.05
+      },
+      "D_known_coupled": {
+        "mean": 0.03599767498091175,
+        "paired_pointwise_interval": [
+          0.026509314317719673,
+          0.0454681113034547
+        ],
+        "threshold": 0.05
+      },
+      "D_known_independent": {
+        "mean": 0.0,
+        "paired_pointwise_interval": [
+          0.0,
+          0.0
+        ],
+        "threshold": 0.0
+      },
+      "D_learned_coupled": {
+        "mean": 0.021334511333708905,
+        "paired_pointwise_interval": [
+          0.012225673049280489,
+          0.030431586941654605
+        ],
+        "threshold": 0.05
+      },
+      "D_learned_independent": {
+        "mean": -0.025267562612108323,
+        "paired_pointwise_interval": [
+          -0.03392590413539805,
+          -0.016791109002319626
+        ],
+        "threshold": 0.0
+      },
+      "direct_coupled_known_minus_learned": {
+        "mean": 0.014663163647202838,
+        "paired_pointwise_interval": [
+          0.007599976177324497,
+          0.021698758296962505
+        ],
+        "threshold": 0.0
+      }
+    },
+    "estimation_bottleneck_supported": false,
+    "independent_worlds": 4096,
+    "individual_worthwhile_requirements_excluded": {
+      "B_known": true,
+      "B_learned": false,
+      "D_known_coupled": true,
+      "D_learned_coupled": true
+    },
+    "known_capability_supported": false,
+    "learned_capability_supported": false,
+    "reduction_positive_is_favorable": true
+  },
+  "scope": "All4096 canonical worlds/normal witnesses/generation/seals/paths/regrets/bootstrap and every known-zero prefix checked; full normal tapes not retained;  independent nonzero/grid choices replayed on prespecified uniform64 worlds (4480 decisions), not every world. Synthetic fixed projection and correct marginal kernels only. Known parameter is not a terminal-regret upper bound. Pointwise95 intervals are not a measured-library population guarantee.",
+  "transport_audit": {
+    "status": "pass",
+    "job_id": "189940",
+    "freeze_sha256": "cb35117282a9c538325ac327ffbed47a910bdd053f1bc2a0dbe56abb43c5f320",
+    "returned_zip_sha256": "2847ce600056a6a581aba6fb80067d26eb80980e0ab6c0c6490ba03b69235508",
+    "returned_zip_bytes": 24557632,
+    "verified_members": 13,
+    "delivery_receipt_sha256": "1ecb51da5bcf9935c0ba140f3cf7783c67fefc17421dc05e8a2c0d3aac1513e5",
+    "scheduler_receipt_sha256": "1c88aaafb370f08d12b8eb1a614add8a9c13b992dbf46b910ed28ba29768310f",
+    "remote_queries": 0,
+    "scope": "Complete physical/source/job/CRC/SHA/inventory audit from saved terminal receipts."
+  },
+  "input_preflight_receipt_sha256": "776af911b8b4507b2465384f1af1926ace4762ec48fcff7dad2d41644617b929",
+  "auditor_release_sha256": "f1d811309853104cc8a81ef34f230e267d52404cbc728c50fe719e150d9ab36d",
+  "auditor_source_sha256": {
+    "audit_e81.py": "f2b8d4274e993e899288ec41c8cc8a10b39a0235992c5a142783a81dbab1ba6e",
+    "e81_independent_math.py": "8dc384e1beed3f4abc706286af0b4f844739b709657a7a13529071475dc2fa30",
+    "e81_transport_audit.py": "d8e18937081b88069a8b685f304c5dc5133fc5124a991181a3a96d56b8ff3f89",
+    "test_e81_independent.py": "5a8a49cb3dc7db7e9aff2714e62e075fefcca779e26a24195d80c76e594073d6",
+    "AUDIT_PLAN.md": "4cb7b534469d874e72160da5961d4f92ffe5c7edf64a7642280940df8125b44e",
+    "AUDIT_SUBSET.json": "a8b13bc172d5ff406ccd75c5011b92ff18eb8ad2c57173a5fcfff7cfb309e6ae",
+    "IMPLEMENTATION_CHECKS.json": "aec9509fe44ae98be34de4dceea8cf4b082f5c64b50f0d960df617e757e208e1"
+  }
+}

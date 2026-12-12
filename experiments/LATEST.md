@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 80: Can EI learn useful structural coupling within twenty measurements?](0080-p5-coupling-learnability.md)
+[Experiment 81: Can acquired structural coupling help when target variation spans independent batches?](0081-p5-batch-transfer-opportunity.md)
 
 Recorded status: `science_complete`.
 

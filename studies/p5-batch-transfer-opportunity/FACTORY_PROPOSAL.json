@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "6be8551886d806ebae73e5fa206f0c4fefb2966473f8d57a25d084a5576d9ed6",
+  "created_at": "2026-12-12T07:49:43.850848+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "23c65cc53abc92e6e5ba1f284863dedd80bcb14738a0afcb7a57bb08d6b90736",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Select the four-batch composition-transfer test for Experiment 81. In Experiment 80, composition-only expected improvement (EI) finished with mean simple regret of 0.01194. Even a policy that found the optimum in every world could therefore gain at most 0.01194 on those worlds, below the registered 0.05 margin. Limiting transfer across batches tests whether enough regret remains at measurement 20 for a correctly paired source to help, while keeping the coupling estimators fixed.\",\n      \"evidence_ids\": [\"p5:e80:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 80 compared five policies across 4,096 independent synthetic worlds. Within each world, the policies shared the target, six initial sites and 20-measurement budget. The informative and independent sources had the same marginal law. Known zero coupling reproduced the composition-only trajectory in every world. With the informative source, known coupling reduced mean regret by 0.00094 and learned coupling increased it by 0.00261. Learning also increased regret by 0.00293 with an independent source. The known-minus-learned difference in pairing benefit was 0.00062, with a paired 95% interval of [−0.00220, 0.00340]. This leaves the contribution of coupling estimation to the pairing benefit unresolved.\",\n      \"evidence_ids\": [\"p5:e80:published-result\"]\n    },\n    {\n      \"claim\": \"Earlier experiments leave both decision opportunity and the value of correct pairing in play. In synthetic Experiment 75, the true residual source improved mean regret by 0.0498 under a flat known mean, close to the 0.05 margin. In measured Experiment 78, omitting one start could reverse either terminal contrast. In measured Experiment 79, intact pairing beat the average of eight shuffled maps on five wafers, tied on eight and lost on nine. These results leave open which target conditions would make acquired XRD worthwhile.\",\n      \"evidence_ids\": [\"p5:e75-controlled\", \"p5:e78-terminal\", \"p5:e79-terminal\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"Experiment 81 has no supplied outcome. On the 177 public compositions, fix four balanced, interleaved, publicly labeled batches before generating outcomes. Set cross-batch covariance to zero for both long- and short-range GP components. Preserve within-batch kernels, flat means, unit marginal target SD and the 0.8 and zero source-coupling conditions.\",\n    \"Within each fresh world, verify that the five policies share the target draw and the same six outcome-blind initial sites covering all four batches. Record the world and start seeds so those matches can be checked. Give each policy 20 property measurements including the six starts, and reveal the structural readout only after site commitment. Treat true coupling as an evaluator-only benchmark.\",\n    \"Report all five absolute mean final best-observed simple regrets. For each coupling method, report paired intervals for the gain over composition EI and for the gain of the informative source over its independent control. Judge worthwhile benefit against 0.05 target SD. The composition-only mean regret gives the largest attainable mean direct gain on the sampled worlds.\",\n    \"The batch intervention changes the joint target law. Experiment 81 can establish a scenario-dependent mechanism for an acquired synthetic scalar readout. Transfer to measured XRD remains an open question.\"\n  ],\n  \"competing_explanations\": [\n    \"Composition alone may still locate near-optimal sites within 20 measurements. A baseline mean regret below 0.05 would again make a worthwhile direct gain unattainable on the sampled worlds, leaving source usefulness under greater opportunity unresolved.\",\n    \"Limited transfer may leave sufficient regret while the acquired readout carries little information that improves the remaining site choices. If the baseline ceiling exceeds 0.05 and the known-coupling intervals exclude worthwhile direct and pairing gains, that would support this explanation for the specified policy and law.\",\n    \"The readout may guide selection when coupling is known, while fitting coupling from acquired observations loses that benefit. Worthwhile known direct and pairing gains, together with a positive paired interval for known-minus-learned pairing benefit, would support an estimation bottleneck. Similar learned-policy losses under both source conditions would instead point to a general cost of fitting coupling and motivate a later test of integrated coupling uncertainty.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "9a7eadd9fe4f2e9ff80b107161ffcb9821fd6fab088d407812b1ffa24612b504",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"independent-pattern-complexity\",\n  \"question\": null,\n  \"rationale\": \"Use one of the six remaining slots for Experiment 81. In E80, composition-only expected improvement (EI) ended with mean simple regret of 0.01194. Even finding the optimum in every sampled world could not have delivered the registered gain of 0.05 target SD. E75 found a gain of 0.0498 under a different synthetic law, which makes terminal opportunity worth testing while holding the coupling estimators fixed. Before drawing fresh worlds, assign the 177 compositions to four balanced, interleaved, publicly labeled batches. Set cross-batch covariance to zero for both GP components and preserve the within-batch kernels, flat means, unit target SD and source marginals. Within each world, give all five policies the same target and six outcome-blind starts covering every batch. Record world and start seeds, count the starts toward the 20 property measurements, and reveal each scalar readout only after site commitment. Compare composition EI with known- and learned-coupling EI under informative (0.8) and independent (0) coupling. True coupling is an evaluator-only benchmark. The changed target law tests when a synthetic structural readout helps. Transfer to measured XRD remains unresolved.\",\n  \"evidence_ids\": [\n    \"p5:e80:published-result\",\n    \"p5:e75-controlled\"\n  ],\n  \"expected_outcomes\": [\n    \"Report all five absolute mean final best-observed simple regrets. The composition-only mean is the ceiling on direct gain in the sampled worlds. A ceiling below 0.05 would again leave too little terminal regret for a worthwhile direct gain. Known-zero EI should reproduce the composition-only trajectory in every world as a control check.\",\n    \"For each coupling method, report paired 95% intervals across worlds for direct gain (composition regret minus informative-source regret) and pairing gain (independent-source regret minus informative-source regret). Lower bounds above 0.05 for both would support worthwhile benefit for that method under the four-batch law. With a ceiling above 0.05, known-coupling upper bounds below 0.05 for both gains would exclude worthwhile benefit for the benchmark in this setting. Intervals crossing the margin leave the corresponding claim unresolved.\",\n    \"Report a paired 95% interval for known minus learned pairing gain. Worthwhile known-coupling gains and a lower bound above zero for this difference would support a coupling-estimation bottleneck. Similar losses from fitting coupling under both source conditions, with the pairing-gain difference unresolved, would instead support a general fitting cost.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Select the four-batch composition-transfer test for Experiment 81. In Experiment 80, composition-only expected improvement (EI) finished with mean simple regret of 0.01194. Even a policy that found the optimum in every world could therefore gain at most 0.01194 on those worlds, below the registered 0.05 margin. Limiting transfer across batches tests whether enough regret remains at measurement 20 for a correctly paired source to help, while keeping the coupling estimators fixed.",
+        "evidence_ids": [
+          "p5:e80:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 80 compared five policies across 4,096 independent synthetic worlds. Within each world, the policies shared the target, six initial sites and 20-measurement budget. The informative and independent sources had the same marginal law. Known zero coupling reproduced the composition-only trajectory in every world. With the informative source, known coupling reduced mean regret by 0.00094 and learned coupling increased it by 0.00261. Learning also increased regret by 0.00293 with an independent source. The known-minus-learned difference in pairing benefit was 0.00062, with a paired 95% interval of [−0.00220, 0.00340]. This leaves the contribution of coupling estimation to the pairing benefit unresolved.",
+        "evidence_ids": [
+          "p5:e80:published-result"
+        ]
+      },
+      {
+        "claim": "Earlier experiments leave both decision opportunity and the value of correct pairing in play. In synthetic Experiment 75, the true residual source improved mean regret by 0.0498 under a flat known mean, close to the 0.05 margin. In measured Experiment 78, omitting one start could reverse either terminal contrast. In measured Experiment 79, intact pairing beat the average of eight shuffled maps on five wafers, tied on eight and lost on nine. These results leave open which target conditions would make acquired XRD worthwhile.",
+        "evidence_ids": [
+          "p5:e75-controlled",
+          "p5:e78-terminal",
+          "p5:e79-terminal"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "Experiment 81 has no supplied outcome. On the 177 public compositions, fix four balanced, interleaved, publicly labeled batches before generating outcomes. Set cross-batch covariance to zero for both long- and short-range GP components. Preserve within-batch kernels, flat means, unit marginal target SD and the 0.8 and zero source-coupling conditions.",
+      "Within each fresh world, verify that the five policies share the target draw and the same six outcome-blind initial sites covering all four batches. Record the world and start seeds so those matches can be checked. Give each policy 20 property measurements including the six starts, and reveal the structural readout only after site commitment. Treat true coupling as an evaluator-only benchmark.",
+      "Report all five absolute mean final best-observed simple regrets. For each coupling method, report paired intervals for the gain over composition EI and for the gain of the informative source over its independent control. Judge worthwhile benefit against 0.05 target SD. The composition-only mean regret gives the largest attainable mean direct gain on the sampled worlds.",
+      "The batch intervention changes the joint target law. Experiment 81 can establish a scenario-dependent mechanism for an acquired synthetic scalar readout. Transfer to measured XRD remains an open question."
+    ],
+    "competing_explanations": [
+      "Composition alone may still locate near-optimal sites within 20 measurements. A baseline mean regret below 0.05 would again make a worthwhile direct gain unattainable on the sampled worlds, leaving source usefulness under greater opportunity unresolved.",
+      "Limited transfer may leave sufficient regret while the acquired readout carries little information that improves the remaining site choices. If the baseline ceiling exceeds 0.05 and the known-coupling intervals exclude worthwhile direct and pairing gains, that would support this explanation for the specified policy and law.",
+      "The readout may guide selection when coupling is known, while fitting coupling from acquired observations loses that benefit. Worthwhile known direct and pairing gains, together with a positive paired interval for known-minus-learned pairing benefit, would support an estimation bottleneck. Similar learned-policy losses under both source conditions would instead point to a general cost of fitting coupling and motivate a later test of integrated coupling uncertainty."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "independent-pattern-complexity",
+    "question": null,
+    "rationale": "Use one of the six remaining slots for Experiment 81. In E80, composition-only expected improvement (EI) ended with mean simple regret of 0.01194. Even finding the optimum in every sampled world could not have delivered the registered gain of 0.05 target SD. E75 found a gain of 0.0498 under a different synthetic law, which makes terminal opportunity worth testing while holding the coupling estimators fixed. Before drawing fresh worlds, assign the 177 compositions to four balanced, interleaved, publicly labeled batches. Set cross-batch covariance to zero for both GP components and preserve the within-batch kernels, flat means, unit target SD and source marginals. Within each world, give all five policies the same target and six outcome-blind starts covering every batch. Record world and start seeds, count the starts toward the 20 property measurements, and reveal each scalar readout only after site commitment. Compare composition EI with known- and learned-coupling EI under informative (0.8) and independent (0) coupling. True coupling is an evaluator-only benchmark. The changed target law tests when a synthetic structural readout helps. Transfer to measured XRD remains unresolved.",
+    "evidence_ids": [
+      "p5:e80:published-result",
+      "p5:e75-controlled"
+    ],
+    "expected_outcomes": [
+      "Report all five absolute mean final best-observed simple regrets. The composition-only mean is the ceiling on direct gain in the sampled worlds. A ceiling below 0.05 would again leave too little terminal regret for a worthwhile direct gain. Known-zero EI should reproduce the composition-only trajectory in every world as a control check.",
+      "For each coupling method, report paired 95% intervals across worlds for direct gain (composition regret minus informative-source regret) and pairing gain (independent-source regret minus informative-source regret). Lower bounds above 0.05 for both would support worthwhile benefit for that method under the four-batch law. With a ceiling above 0.05, known-coupling upper bounds below 0.05 for both gains would exclude worthwhile benefit for the benchmark in this setting. Intervals crossing the margin leave the corresponding claim unresolved.",
+      "Report a paired 95% interval for known minus learned pairing gain. Worthwhile known-coupling gains and a lower bound above zero for this difference would support a coupling-estimation bottleneck. Similar losses from fitting coupling under both source conditions, with the pairing-gain difference unresolved, would instead support a general fitting cost."
+    ],
+    "method_proposal": null
+  }
+}

@@ -1,0 +1,1209 @@
+{
+  "attempts": [
+    {
+      "number": 1,
+      "staging_sha256": "8f073d0316962751bbf81e3cba01c88cc9bf4fa85ded5394887a1fb10911e13a",
+      "invocations": [
+        {
+          "iteration": 1,
+          "role_id": "next_step_proposer",
+          "status": "valid",
+          "id": "next_step_proposer",
+          "version": 4,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "proposal-input.v4",
+          "output_schema": "experiment-proposal.v2",
+          "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+          "web_search": "disabled",
+          "input_sha256": "245ff4e68dc1e46c8482c751e9c6eaf65b057daae0109a7ddd41dc1dccf00a7e",
+          "timeout_seconds": 300,
+          "exit_code": 0,
+          "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"independent-pattern-complexity\",\n  \"question\": null,\n  \"rationale\": \"Use one of the six remaining replay slots for Experiment 81. In Experiment 80, composition-only expected improvement (EI) left mean final regret of 0.01194 target standard deviations. Even perfect site selection could not have delivered the registered 0.05 gain on those worlds. Experiment 81 tests whether limiting transfer across batches leaves enough regret for an acquired structural readout to improve site selection. Fix four balanced, interleaved batches on the 177 public compositions and set cross-batch covariance to zero for both Gaussian-process components while preserving their within-batch kernels. In each of 4,096 fresh worlds, all five policies share the target and six outcome-blind starts covering every batch, then make 14 adaptive measurements. Reveal the readout only after site commitment. Compare informative and independent sources with identical marginal laws under both evaluator-supplied and learned coupling. Report all five mean best-observed simple regrets at measurement 20 and paired pointwise 95% intervals from 20,000 whole-world resamples. The batch intervention changes the joint target and source law, so conclusions apply to this synthetic scalar readout. Transfer to measured XRD remains open.\",\n  \"evidence_ids\": [\n    \"p5:e80:published-result\",\n    \"p5:e81:staged-worker\"\n  ],\n  \"expected_outcomes\": [\n    \"If composition-only mean regret is at or below 0.05, that value caps the attainable mean direct gain on the sampled worlds. Whether the readout helps when more regret remains stays unresolved.\",\n    \"If baseline regret exceeds 0.05 but the known-coupling upper bounds for gains over composition EI and over the independent-source control both fall below 0.05, the benchmark excludes a worthwhile gain on both comparisons under this law.\",\n    \"For either coupling method, lower bounds above 0.05 on both comparisons support a worthwhile benefit from correct pairing. Meeting both criteria with learned coupling shows that the policy can realize the benefit using its acquired observations.\",\n    \"An estimation bottleneck is supported if known coupling meets both benefit criteria and its advantages over learned coupling have lower bounds above zero for both direct gain and pairing benefit. Similar learned-policy losses with informative and independent sources would instead support a general cost of fitting coupling. An interval touching or crossing its decision threshold leaves that contrast unresolved.\"\n  ],\n  \"method_proposal\": null\n}"
+        },
+        {
+          "iteration": 1,
+          "role_id": "experimental_designer",
+          "status": "valid",
+          "id": "experimental_designer",
+          "version": 6,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "design-input.v3",
+          "output_schema": "draft-design.v1",
+          "role_sha256": "37849554c9fa0fc0ee1dd3807d216095be817ffaeb43ed9403b66279c9ed97b7",
+          "web_search": "disabled",
+          "input_sha256": "f99474541ba4d178d123fe0b8e0b25b5702b339df84a8799f16380bec4aca7d3",
+          "timeout_seconds": 300,
+          "exit_code": 0,
+          "raw_response": "{\n  \"methods\": [\n    \"independent-pattern-complexity\"\n  ],\n  \"controls\": [\n    \"Reuse the 177 audited HTEM 10793 composition vectors and physical site IDs. E80’s composition-only mean terminal regret of 0.01194 capped the attainable mean direct gain on those worlds, below the 0.05 margin. E81 asks whether the four-batch law leaves enough regret at measurement 20 for an acquired scalar readout to guide site selection. Use fresh E81 worlds throughout. [p5:e80:published-result]\",\n    \"Before drawing outcomes, sort sites lexicographically by Zn, Sn, Ti and then physical site ID. Assign zero-based rank modulo four to public batch labels, giving sizes 45, 44, 44 and 44. Let d be the median strictly positive pairwise Euclidean composition distance. Draw independent zero-mean Gaussian fields L and U with squared-exponential length d, and H with length d/4. Normalize each kernel as (K + 1e-8 I)/(1 + 1e-8), then zero only its cross-batch entries. Use these same kernels for generation and inference. [p5:e81:staged-worker]\",\n    \"Within each world, share the target Y = (L + H)/√2 across all five policies. Use 0.8L + 0.6U as the informative source and U as the independent control. Both sources have the same marginal law. Fix all marginal means at zero and variances at one. The batch mask changes the joint law of target and source, so a gain supports a scenario-dependent mechanism for this synthetic scalar readout. Transfer to measured XRD remains open.\",\n    \"Use 4,096 independent worlds with registered E81 world and start streams under master seed 202612128101. All policies share six ordered, outcome-blind starts in each world. Draw one site uniformly from each batch in label order, then two uniformly from the remaining sites without replacement. Each policy selects 14 further unique sites by expected improvement (EI), breaking exact EI ties by smaller candidate index. Reveal the target and permitted source only after site commitment. Reserve the full-pool target maximum for scoring after all paths are sealed.\",\n    \"Compare composition-only EI with known- and learned-coupling EI under each source condition. Give the known policies the generating loading of 0.8 or zero. Before each adaptive choice, the learned policies fit only the loading from their own acquired pairs by exact Gaussian likelihood on i/50 for integers i from −49 through 49. Break likelihood ties by smallest absolute loading, then smaller signed loading. The staged worker reuses the composition path for known-zero EI because the source drops out of its posterior. Path identity and zero direct gain therefore hold by construction. [p5:e81:staged-worker]\",\n    \"Report all five absolute mean terminal regrets. Within each world define direct gain D(m,s) as composition regret minus regret for coupling method m and source condition s. Report all four direct gains, both pairing benefits B(m) = D(m,informative) − D(m,independent), the known-minus-learned difference in B, and the known-minus-learned difference in informative-source direct gain. Positive values favor the first-named method or condition. For all eight contrasts, report the mean and pointwise 95% percentile interval from 20,000 paired resamples of intact worlds using bootstrap master seed 202612128102.\",\n    \"Count one proposed bounded Locust replay call. It includes all 4,096 worlds, five policy episodes per world, 20 simulated site observations per episode, and all bootstrap resamples. This accounts for 20,480 episodes and 409,600 simulated site observations, with zero new physical measurements. Reused inputs are the public geometry, staged worker and E80 summary. E81 outcomes are unavailable. Factory setup, verification of the registered worker and input hashes, and separate researcher approval precede execution. Any executable change requires staging and review before use.\"\n  ],\n  \"primary_metric\": \"Mean best-observed simple regret at measurement 20, in generating target standard deviations. For each policy and world, subtract the largest target observed among its 20 selected sites from the maximum over all 177 sites. Lower regret is better. Report the composition-only mean as the ceiling on attainable mean direct gain on the sampled worlds. Earlier trajectory values serve only for audit.\",\n  \"measurement_budget\": 1,\n  \"stopping_rule\": \"Stop after the single registered replay at the fixed horizon. Retain all worlds and apply the decision rule only to complete, audited terminal results. For known and learned coupling separately, support worthwhile benefit only when the lower bounds for both the informative-source direct gain and the pairing benefit exceed 0.05. An upper bound below 0.05 excludes that requirement. An interval touching or spanning 0.05 leaves that contrast unresolved. A baseline ceiling at or below 0.05 precludes a mean direct gain above the margin on the sampled worlds. If the ceiling exceeds 0.05 and both known-coupling upper bounds fall below 0.05, report that both worthwhile gains are excluded for this policy and law. Attribute a bottleneck to coupling estimation only if known capability is supported and the lower bounds for both known-minus-learned contrasts exceed zero. An incomplete run or failed audit yields no scientific decision and consumes no additional replay slot.\"\n}"
+        },
+        {
+          "iteration": 1,
+          "role_id": "plan_reviewer",
+          "status": "valid",
+          "id": "plan_reviewer",
+          "version": 4,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "design-review-input.v3",
+          "output_schema": "design-review.v2",
+          "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+          "web_search": "disabled",
+          "input_sha256": "c934b1234acada78893fe23b9449c2dcf760f19b7c27d2a988c8cffaf6fefc72",
+          "timeout_seconds": 300,
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"E80’s mean composition-only regret of 0.01194 capped the attainable mean direct gain below 0.05 on those worlds. E81 preserves that conclusion and tests whether the four-batch scenario leaves enough regret at measurement 20 for the acquired scalar readout to help.\",\n    \"The draft matches the staged worker. All five policies share each target, six outcome-blind starts covering every batch, and a 20-site budget. The informative and independent sources have identical marginal laws. Known-zero EI reuses the baseline path, so its zero gain holds by construction.\",\n    \"The five absolute regrets quantify the opportunity left by the baseline and the gain each policy realizes. Requiring both direct gain and pairing benefit to clear 0.05 prevents a poor independent-source policy from making pairing alone look worthwhile. The paired whole-world intervals and both known-minus-learned contrasts support the stated decision rules.\",\n    \"The batch mask changes the joint target and source law. The draft appropriately limits inference to the registered synthetic scenario and coupling policies. Transfer to measured XRD remains untested.\",\n    \"Both cited evidence IDs appear in the packet and support the claims attached to them. The plan uses one separately approved replay call and zero new physical measurements. It identifies the public geometry, staged worker and E80 summary as reused inputs.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+        }
+      ],
+      "status": "ready_for_review",
+      "decision": {
+        "action": "propose",
+        "candidate_id": "independent-pattern-complexity",
+        "question": null,
+        "rationale": "Use one of the six remaining replay slots for Experiment 81. In Experiment 80, composition-only expected improvement (EI) left mean final regret of 0.01194 target standard deviations. Even perfect site selection could not have delivered the registered 0.05 gain on those worlds. Experiment 81 tests whether limiting transfer across batches leaves enough regret for an acquired structural readout to improve site selection. Fix four balanced, interleaved batches on the 177 public compositions and set cross-batch covariance to zero for both Gaussian-process components while preserving their within-batch kernels. In each of 4,096 fresh worlds, all five policies share the target and six outcome-blind starts covering every batch, then make 14 adaptive measurements. Reveal the readout only after site commitment. Compare informative and independent sources with identical marginal laws under both evaluator-supplied and learned coupling. Report all five mean best-observed simple regrets at measurement 20 and paired pointwise 95% intervals from 20,000 whole-world resamples. The batch intervention changes the joint target and source law, so conclusions apply to this synthetic scalar readout. Transfer to measured XRD remains open.",
+        "evidence_ids": [
+          "p5:e80:published-result",
+          "p5:e81:staged-worker"
+        ],
+        "expected_outcomes": [
+          "If composition-only mean regret is at or below 0.05, that value caps the attainable mean direct gain on the sampled worlds. Whether the readout helps when more regret remains stays unresolved.",
+          "If baseline regret exceeds 0.05 but the known-coupling upper bounds for gains over composition EI and over the independent-source control both fall below 0.05, the benchmark excludes a worthwhile gain on both comparisons under this law.",
+          "For either coupling method, lower bounds above 0.05 on both comparisons support a worthwhile benefit from correct pairing. Meeting both criteria with learned coupling shows that the policy can realize the benefit using its acquired observations.",
+          "An estimation bottleneck is supported if known coupling meets both benefit criteria and its advantages over learned coupling have lower bounds above zero for both direct gain and pairing benefit. Similar learned-policy losses with informative and independent sources would instead support a general cost of fitting coupling. An interval touching or crossing its decision threshold leaves that contrast unresolved."
+        ],
+        "method_proposal": null
+      },
+      "design": {
+        "methods": [
+          "independent-pattern-complexity"
+        ],
+        "controls": [
+          "Reuse the 177 audited HTEM 10793 composition vectors and physical site IDs. E80’s composition-only mean terminal regret of 0.01194 capped the attainable mean direct gain on those worlds, below the 0.05 margin. E81 asks whether the four-batch law leaves enough regret at measurement 20 for an acquired scalar readout to guide site selection. Use fresh E81 worlds throughout. [p5:e80:published-result]",
+          "Before drawing outcomes, sort sites lexicographically by Zn, Sn, Ti and then physical site ID. Assign zero-based rank modulo four to public batch labels, giving sizes 45, 44, 44 and 44. Let d be the median strictly positive pairwise Euclidean composition distance. Draw independent zero-mean Gaussian fields L and U with squared-exponential length d, and H with length d/4. Normalize each kernel as (K + 1e-8 I)/(1 + 1e-8), then zero only its cross-batch entries. Use these same kernels for generation and inference. [p5:e81:staged-worker]",
+          "Within each world, share the target Y = (L + H)/√2 across all five policies. Use 0.8L + 0.6U as the informative source and U as the independent control. Both sources have the same marginal law. Fix all marginal means at zero and variances at one. The batch mask changes the joint law of target and source, so a gain supports a scenario-dependent mechanism for this synthetic scalar readout. Transfer to measured XRD remains open.",
+          "Use 4,096 independent worlds with registered E81 world and start streams under master seed 202612128101. All policies share six ordered, outcome-blind starts in each world. Draw one site uniformly from each batch in label order, then two uniformly from the remaining sites without replacement. Each policy selects 14 further unique sites by expected improvement (EI), breaking exact EI ties by smaller candidate index. Reveal the target and permitted source only after site commitment. Reserve the full-pool target maximum for scoring after all paths are sealed.",
+          "Compare composition-only EI with known- and learned-coupling EI under each source condition. Give the known policies the generating loading of 0.8 or zero. Before each adaptive choice, the learned policies fit only the loading from their own acquired pairs by exact Gaussian likelihood on i/50 for integers i from −49 through 49. Break likelihood ties by smallest absolute loading, then smaller signed loading. The staged worker reuses the composition path for known-zero EI because the source drops out of its posterior. Path identity and zero direct gain therefore hold by construction. [p5:e81:staged-worker]",
+          "Report all five absolute mean terminal regrets. Within each world define direct gain D(m,s) as composition regret minus regret for coupling method m and source condition s. Report all four direct gains, both pairing benefits B(m) = D(m,informative) − D(m,independent), the known-minus-learned difference in B, and the known-minus-learned difference in informative-source direct gain. Positive values favor the first-named method or condition. For all eight contrasts, report the mean and pointwise 95% percentile interval from 20,000 paired resamples of intact worlds using bootstrap master seed 202612128102.",
+          "Count one proposed bounded Locust replay call. It includes all 4,096 worlds, five policy episodes per world, 20 simulated site observations per episode, and all bootstrap resamples. This accounts for 20,480 episodes and 409,600 simulated site observations, with zero new physical measurements. Reused inputs are the public geometry, staged worker and E80 summary. E81 outcomes are unavailable. Factory setup, verification of the registered worker and input hashes, and separate researcher approval precede execution. Any executable change requires staging and review before use."
+        ],
+        "primary_metric": "Mean best-observed simple regret at measurement 20, in generating target standard deviations. For each policy and world, subtract the largest target observed among its 20 selected sites from the maximum over all 177 sites. Lower regret is better. Report the composition-only mean as the ceiling on attainable mean direct gain on the sampled worlds. Earlier trajectory values serve only for audit.",
+        "measurement_budget": 1,
+        "stopping_rule": "Stop after the single registered replay at the fixed horizon. Retain all worlds and apply the decision rule only to complete, audited terminal results. For known and learned coupling separately, support worthwhile benefit only when the lower bounds for both the informative-source direct gain and the pairing benefit exceed 0.05. An upper bound below 0.05 excludes that requirement. An interval touching or spanning 0.05 leaves that contrast unresolved. A baseline ceiling at or below 0.05 precludes a mean direct gain above the margin on the sampled worlds. If the ceiling exceeds 0.05 and both known-coupling upper bounds fall below 0.05, report that both worthwhile gains are excluded for this policy and law. Attribute a bottleneck to coupling estimation only if known capability is supported and the lower bounds for both known-minus-learned contrasts exceed zero. An incomplete run or failed audit yields no scientific decision and consumes no additional replay slot."
+      },
+      "review": {
+        "verdict": "ready",
+        "findings": [
+          "E80’s mean composition-only regret of 0.01194 capped the attainable mean direct gain below 0.05 on those worlds. E81 preserves that conclusion and tests whether the four-batch scenario leaves enough regret at measurement 20 for the acquired scalar readout to help.",
+          "The draft matches the staged worker. All five policies share each target, six outcome-blind starts covering every batch, and a 20-site budget. The informative and independent sources have identical marginal laws. Known-zero EI reuses the baseline path, so its zero gain holds by construction.",
+          "The five absolute regrets quantify the opportunity left by the baseline and the gain each policy realizes. Requiring both direct gain and pairing benefit to clear 0.05 prevents a poor independent-source policy from making pairing alone look worthwhile. The paired whole-world intervals and both known-minus-learned contrasts support the stated decision rules.",
+          "The batch mask changes the joint target and source law. The draft appropriately limits inference to the registered synthetic scenario and coupling policies. Transfer to measured XRD remains untested.",
+          "Both cited evidence IDs appear in the packet and support the claims attached to them. The plan uses one separately approved replay call and zero new physical measurements. It identifies the public geometry, staged worker and E80 summary as reused inputs."
+        ],
+        "requested_changes": [],
+        "unresolved_questions": []
+      }
+    }
+  ],
+  "parent_proposal_sha256": "57c1cbddf64c79d9f58f9c2e3833a33bdff52ccc9ca7406348da3b9911ceb3e6",
+  "status": "ready_for_review",
+  "evidence": {
+    "schema_version": 1,
+    "source": "replay",
+    "question": "Which informative next P5 experiment should distinguish when acquired, correctly paired XRD helps Bayesian optimization at a matched fixed budget?",
+    "remaining_measurements": 6,
+    "context": {
+      "program_id": "p5-adaptive-80-86",
+      "experiment_number": 81,
+      "unit": "one budget slot is one reviewed retrospective Locust replay block; all BO episodes have 20 measured property values including six initial points",
+      "authorization": "Researcher explicitly requests sequential development using analysis and next experiment through remaining seven slots E80–86. An unfavorable result is evidence for the next proposal. Stop for three failed design/review passes or completion of the budget, or log a genuine external blocker. Propose one next study.",
+      "endpoint_and_controls": "Final best-observed simple regret at 20 is the sole BO performance metric. No immediate-next scoring or economic analysis. Prefer existing qualified inputs or controlled generators when measured provenance unavailable. Candidate XRD is acquired only after a site is committed for deployable policies; explicitly label any evaluator-only upper bound.",
+      "workflow": "Keep one exact design and executable test per slot. After result audit, push numbered report and verify GitHub, feed new saved evidence to these roles, then decide the next specific test.",
+      "latest_verified_study": 80,
+      "executable_review": "The one selected candidate now has an exact stable worker and locked protocol attached. The researcher already authorized this budget; do scientific and implementation review, preserving the distinction between final regret and learning diagnostics."
+    },
+    "evidence": [
+      {
+        "id": "p5:e79-terminal",
+        "kind": "comparison",
+        "details": {
+          "publication": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-cohort-replication/result/evidence/summary.json",
+          "published_sha256": "da5aa5d0c5d3a96e38132cf638b725869da2e093c78f0f99103728941b1ae0ac",
+          "study": 79,
+          "wafers": 22,
+          "episodes": 880,
+          "sites_per_wafer": 44,
+          "initial": 6,
+          "total_per_episode": 20,
+          "mean_contrasts": {
+            "A_intact_minus_composition": 0.002034090909090912,
+            "B_intact_minus_mean8maps": 0.004720170454545455
+          },
+          "wafer_sign_counts": {
+            "intact_minus_composition": {
+              "better": 5,
+              "tied": 14,
+              "worse": 3
+            },
+            "intact_minus_mean8maps": {
+              "better": 5,
+              "tied": 8,
+              "worse": 9
+            }
+          },
+          "baseline_optimum_starts": 61,
+          "starts": 88,
+          "within_wafer_shuffles": 8,
+          "interpretation": "Descriptive reused source lineage, raw PCA1 LMC with adaptive LOO loading; XRD at committed sites; public cation composition."
+        }
+      },
+      {
+        "id": "p5:e79-forecast",
+        "kind": "comparison",
+        "details": {
+          "publication": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-cohort-replication/result/evidence/frozen_predictor_evaluation.json",
+          "published_sha256": "30dd3dad468a3768bcb60630734ba2d12d52ce8a82b9ffaab1d79a1ce51927f2",
+          "study": 79,
+          "case0_wafers": 22,
+          "meaning": "Original E74 predictive equations learned on 2010 Co–Ni–Zn–O; test on Zn–Sn–N. Fixed six paired observations, forecast terminal intact minus composition effect. Forecast MAE is not BO efficacy.",
+          "MAE_eV": {
+            "H_only": 0.10518328305067683,
+            "IH": 0.10909298744581877,
+            "constant": 0.10336363636363634
+          },
+          "observed_mean_effect_eV": -0.0019545454545454814,
+          "mean_frozen_predicted_effects_eV": {
+            "IH": -0.08761806109688261,
+            "H_only": -0.08609098261600924,
+            "constant": -0.08594444444444439
+          }
+        }
+      },
+      {
+        "id": "p5:e78-terminal",
+        "kind": "comparison",
+        "details": {
+          "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0078-p5-htem-10793-pairing.md",
+          "published_sha256": "2732d73a8ba98f648d9018aa563c4a7ecc48f3f96ba025689fd88c323e8a8d66",
+          "study": 78,
+          "pool": 177,
+          "starts": 32,
+          "model": "same acquired raw PCA1 EI",
+          "intact_minus_composition_eV": -0.0010625,
+          "intact_minus_average_8_local_foils_eV": -0.0006640625,
+          "leave_one_start_sign_reversal": "both",
+          "composition_optimum_starts": 2
+        }
+      },
+      {
+        "id": "p5:e77-terminal",
+        "kind": "comparison",
+        "details": {
+          "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0077-p5-pairing-replication.md",
+          "published_sha256": "3e91cde0eb73ee908ed77e9caf60ce9df1f5ea0c5279dd903ee6b5819c791651",
+          "study": 77,
+          "pool": 221,
+          "starts": 32,
+          "intact_minus_comp_kA_per_m": -36.8937076,
+          "intact_minus_shuffles_kA_per_m": 0.6794953,
+          "largest_abs_contribution_comp_share": 0.918,
+          "observed": "Intact tied one and was worse than seven controls; local shuffles may preserve composition-associated spectra."
+        }
+      },
+      {
+        "id": "p5:e75-controlled",
+        "kind": "comparison",
+        "details": {
+          "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0075-p5-structure-opportunity.md",
+          "published_sha256": "74ad822248717231dd2358d04bccb86b51ab12e0a150b014d914ada21f47e237",
+          "study": 75,
+          "controlled_synthetic": true,
+          "terminals": "True residual source improved mean regret by 0.0498 under a flat known public mean; practically worthwhile threshold 0.05 unresolved. Under a concentrated known mean effect +0.0006; baseline optimum 480/512. Known covariance separates decision opportunity but not unknown loading or spectrum-to-property learning."
+        }
+      },
+      {
+        "id": "p5:e74-forecast",
+        "kind": "comparison",
+        "details": {
+          "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0074-p5-xrd-dataset-conditions.md",
+          "published_sha256": "333982ccb1ce7d66413ee4b435e75acc737fb1d8e732b986cf570356509649f7",
+          "study": 74,
+          "observed": "Six-pair information + headroom lost to frozen H-only and training-mean baseline in historical forward-era validation, subsequently also in E79. Measuring more headroom or recalibrating in-sample alone cannot establish a prospective rule."
+        }
+      },
+      {
+        "id": "p5:e80:published-result",
+        "kind": "comparison",
+        "details": {
+          "experiment_number": 80,
+          "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-coupling-learnability/FINDINGS.md",
+          "github_commit": "4616c9e9e2fd12e402ab22e538597cf1b04d1e81",
+          "report_sha256": "dd0b6890979a277fae80924d9950a700de478eaa19b8e6507628c8c995886eb5",
+          "independent_audit_sha256": "d28f35fd5ecdd367c584a03a9056b8e5aa514ae688ad795cfd54025fa0c713a0",
+          "terminal_outcome": "# Experiment 80 findings\n\nExperiment 80 completed 4,096 independent synthetic worlds and 20,480 full-budget replays. With known coupling, the coupled source changed mean final regret by -0.0009 versus composition EI. Fitting coupling from acquired observations raised mean regret by 0.0026. Known capability was excluded at the registered 0.05 threshold, and learned benefit was excluded at the registered 0.05 threshold.\n\n![Paired final-regret effects after 20 observations](e80_results.png)\n\n| Policy | Mean final regret in generating target SD units |\n|---|---:|\n| Composition EI | 0.01194 |\n| Known coupling, informative source | 0.01100 |\n| Learned coupling, informative source | 0.01454 |\n| Known zero coupling | 0.01194 |\n| Learned coupling, independent source | 0.01487 |\n\n| Contrast | Estimate | Paired pointwise 95% interval |\n|---|---:|---:|\n| Known coupled improvement | +0.00094 | [-0.00086, +0.00276] |\n| Learned coupled improvement | -0.00261 | [-0.00479, -0.00045] |\n| Known independent improvement | +0.00000 | [+0.00000, +0.00000] |\n| Learned independent improvement | -0.00293 | [-0.00523, -0.00072] |\n| Known pairing benefit | +0.00094 | [-0.00086, +0.00276] |\n| Learned pairing benefit | +0.00032 | [-0.00209, +0.00273] |\n| Known minus learned pairing benefit | +0.00062 | [-0.00220, +0.00340] |\n| Known minus learned, coupled only | +0.00355 | [+0.00161, +0.00550] |\n\nComposition EI had mean final regret 0.01194. Because regret is nonnegative, this is the largest mean gain any policy could achieve relative to the same baseline on these worlds. It is below the registered 0.05 margin.\n\nThe registered estimation-bottleneck criterion was not met. The direct coupled comparison favored known coupling, the interval for the pairing-benefit difference spanned zero, and known 0.05 capability was excluded. The direct coupled comparison separates a learning penalty from harm when a learned policy fits an independent source. Known-zero-coupling EI exactly reproduced the composition-only trajectory in every world.\n\nThe replay uses measured composition geometry from HTEM 10793 and entirely synthetic property fields and scalar structural readouts. Both source conditions have the same marginal process and share the target, and all five policies share six initial sites and the full 20-measurement horizon. The known-coupling policy uses the true parameter as a benchmark. The learned policy estimates one parameter from its own acquired history. This compares the registered learning procedure for one synthetic law, including coupling uncertainty that a plug-in fit may discard. [Design](DESIGN.md) · [Independent review](POST_RUN_REVIEW.md)\n\nThe native results-analysis and next-experiment components selected this study based on the E79 evidence. The audited final-regret output passes to the same components for the next design. [Factory role record](FACTORY_PROPOSAL.json) · [Terminal result evidence](result/evidence/primary_contrasts.json) · [Evidence archive](../../artifacts/p5-experiment-0080-coupling-learnability.zip)",
+          "primary_contrasts": {
+            "absolute_mean_terminal_regret": {
+              "composition_ei": 0.011935664250258778,
+              "known_coupled_ei": 0.010995887510365739,
+              "known_independent_ei": 0.011935664250258778,
+              "learned_coupled_ei": 0.014543625723699613,
+              "learned_independent_ei": 0.014865299367208549
+            },
+            "bootstrap_replicates": 20000,
+            "contrasts": {
+              "B_known": {
+                "mean": 0.0009397767398930405,
+                "paired_pointwise_interval": [
+                  -0.0008627200670670029,
+                  0.002764103571256325
+                ],
+                "threshold": 0.05
+              },
+              "B_known_minus_B_learned": {
+                "mean": 0.0006181030963841062,
+                "paired_pointwise_interval": [
+                  -0.0021955107286787392,
+                  0.003396930214067893
+                ],
+                "threshold": 0.0
+              },
+              "B_learned": {
+                "mean": 0.0003216736435089342,
+                "paired_pointwise_interval": [
+                  -0.0020928931096813076,
+                  0.0027336695269847265
+                ],
+                "threshold": 0.05
+              },
+              "D_known_coupled": {
+                "mean": 0.0009397767398930405,
+                "paired_pointwise_interval": [
+                  -0.0008627200670670029,
+                  0.002764103571256325
+                ],
+                "threshold": 0.05
+              },
+              "D_known_independent": {
+                "mean": 0.0,
+                "paired_pointwise_interval": [
+                  0.0,
+                  0.0
+                ],
+                "threshold": 0.0
+              },
+              "D_learned_coupled": {
+                "mean": -0.002607961473440836,
+                "paired_pointwise_interval": [
+                  -0.004787711907286288,
+                  -0.0004462932221749777
+                ],
+                "threshold": 0.05
+              },
+              "D_learned_independent": {
+                "mean": -0.0029296351169497696,
+                "paired_pointwise_interval": [
+                  -0.005233955234560507,
+                  -0.0007178776877450097
+                ],
+                "threshold": 0.0
+              },
+              "direct_coupled_known_minus_learned": {
+                "mean": 0.0035477382133338765,
+                "paired_pointwise_interval": [
+                  0.001608544170440729,
+                  0.005504725453835783
+                ],
+                "threshold": 0.0
+              }
+            },
+            "estimation_bottleneck_supported": false,
+            "independent_worlds": 4096,
+            "individual_worthwhile_requirements_excluded": {
+              "B_known": true,
+              "B_learned": true,
+              "D_known_coupled": true,
+              "D_learned_coupled": true
+            },
+            "known_capability_supported": false,
+            "learned_capability_supported": false,
+            "reduction_positive_is_favorable": true
+          }
+        }
+      },
+      {
+        "id": "p5:e81:staged-worker",
+        "kind": "diagnostic",
+        "details": {
+          "evidence_id": "p5:e81:staged-worker",
+          "experiment_number": 81,
+          "candidate_id": "independent-pattern-complexity",
+          "configuration": {
+            "expected_episodes": 20480,
+            "implementation_sha256": {
+              "e81_science.py": "62ddecfe94bb3cbe2f18b9ccfd09c05bbc93d98e04d6485c04c1ab34dcf94924"
+            },
+            "inputs_sha256": {
+              "AUTHORIZATION.md": "3e165b181da81d9b4508dedf92144fc162d1a02b20e8f63b8925c8d8cfa95844",
+              "DESIGN.md": "afe4586f51ab40f98d265dfc2d8c1fb6d81daef00fff6648f1eb92f9916845cf",
+              "FACTORY_EVIDENCE.json": "1a453ccbd02c338aad5356267a9acf128fae6c9a2f16705c5d4193987f5b8ba0",
+              "FACTORY_PROPOSAL.json": "57c1cbddf64c79d9f58f9c2e3833a33bdff52ccc9ca7406348da3b9911ceb3e6",
+              "SCIENTIFIC_SPEC.json": "c1c750c2629900bec44e9d23223166e7d631026f111a38e2a8e97993e14c7f59",
+              "input_binding.json": "95cd983deb402e109ecc6b89219bdae8418f61c50135961393c439e501ac6ed9",
+              "resource_fixture.py": "62aefd60d09f0594eebe344d06b9b58589cfbc92d3aebaa86ab749696c7f51f7",
+              "resource_profile.json": "859ea23dea5c86855c837704a0e8167b734782a3a4552727b7a58f9eb595b357",
+              "transport_spec.json": "84650d2fc4f25d69224a4be666026803d9a7ea95104b159eaf760ecf464aaebb"
+            },
+            "phase": "independent_pattern_complexity",
+            "pool_size": 177,
+            "schema_version": "p5_e81_independent_patterns_v1",
+            "settings": {
+              "BLAS_threads": 1,
+              "arms": [
+                "composition_ei",
+                "known_coupled_ei",
+                "learned_coupled_ei",
+                "known_independent_ei",
+                "learned_independent_ei"
+              ],
+              "bootstrap_interpretation": "paired whole-world pointwise 95% intervals; no population inference for measured material libraries",
+              "bootstrap_master": 202612128102,
+              "bootstrap_quantiles": [
+                0.025,
+                0.975
+              ],
+              "bootstrap_replicates": 20000,
+              "bootstrap_stream": "E81|202612128102|0|primary_bootstrap",
+              "component_diagonal": 1e-08,
+              "component_kernel": "squared_exponential",
+              "coupled_source": ".8 L+.6 U",
+              "coupling_grid": [
+                0.0,
+                -0.02,
+                0.02,
+                -0.04,
+                0.04,
+                -0.06,
+                0.06,
+                -0.08,
+                0.08,
+                -0.1,
+                0.1,
+                -0.12,
+                0.12,
+                -0.14,
+                0.14,
+                -0.16,
+                0.16,
+                -0.18,
+                0.18,
+                -0.2,
+                0.2,
+                -0.22,
+                0.22,
+                -0.24,
+                0.24,
+                -0.26,
+                0.26,
+                -0.28,
+                0.28,
+                -0.3,
+                0.3,
+                -0.32,
+                0.32,
+                -0.34,
+                0.34,
+                -0.36,
+                0.36,
+                -0.38,
+                0.38,
+                -0.4,
+                0.4,
+                -0.42,
+                0.42,
+                -0.44,
+                0.44,
+                -0.46,
+                0.46,
+                -0.48,
+                0.48,
+                -0.5,
+                0.5,
+                -0.52,
+                0.52,
+                -0.54,
+                0.54,
+                -0.56,
+                0.56,
+                -0.58,
+                0.58,
+                -0.6,
+                0.6,
+                -0.62,
+                0.62,
+                -0.64,
+                0.64,
+                -0.66,
+                0.66,
+                -0.68,
+                0.68,
+                -0.7,
+                0.7,
+                -0.72,
+                0.72,
+                -0.74,
+                0.74,
+                -0.76,
+                0.76,
+                -0.78,
+                0.78,
+                -0.8,
+                0.8,
+                -0.82,
+                0.82,
+                -0.84,
+                0.84,
+                -0.86,
+                0.86,
+                -0.88,
+                0.88,
+                -0.9,
+                0.9,
+                -0.92,
+                0.92,
+                -0.94,
+                0.94,
+                -0.96,
+                0.96,
+                -0.98,
+                0.98
+              ],
+              "coupling_ties": "smallest absolute value, then smaller signed value",
+              "covariance_mask": "zero only cross-group entries in BOTH normalized component kernels; within-group values/diagonals unchanged",
+              "distance": "median strictly nonzero upper-triangle Euclidean composition distances",
+              "endpoint": "terminal confirmed simple regret at20 only; trajectories audit only",
+              "experiment_budget": 20,
+              "group_count": 4,
+              "group_rule": "sort forward Zn/Sn/Ti composition tuple then physical siteID; group=rank modulo4",
+              "independent_source": "U",
+              "initial_count": 6,
+              "long_length_multiplier": 1.0,
+              "marginals": "fixed zero means/unit variances/kernels; no marginal estimation or scaling",
+              "normal_replay": "regenerate complete streams and replay canonicalworld numerically;1adjacentfloat64 claim only on retained witnesses; full normal SHA host provenance",
+              "normal_witness_indices": [
+                0,
+                1,
+                176
+              ],
+              "pool_size": 177,
+              "privacy": "public geometry and synthetic worlds only; no measured target or spectra",
+              "raw_cap_bytes": 134217728,
+              "short_length_multiplier": 0.25,
+              "source_scope": "known fixed scalar projection; not learned measured-XRD representation",
+              "start_master": 202612128101,
+              "starts_rule": "one uniform site in each group in group order0,1,2,3 from starts RNG, then first2 of its permutation of all remaining IDs",
+              "stream": "E81|master|world|name; first8 SHA256 bytes little-endian PCG64",
+              "target": "(L+S)/sqrt(2)",
+              "unit_variance_normalization": "(RBF+1e-8 I)/(1+1e-8)",
+              "worker_seconds": 2400,
+              "workers": 8,
+              "world_count": 4096,
+              "worthwhile_reduction": 0.05,
+              "zip_cap_bytes": 67108864
+            },
+            "stage_binding": {
+              "input_binding_path": "input_binding.json",
+              "input_binding_sha256": "95cd983deb402e109ecc6b89219bdae8418f61c50135961393c439e501ac6ed9",
+              "resource_profile_path": "resource_profile.json",
+              "resource_profile_sha256": "859ea23dea5c86855c837704a0e8167b734782a3a4552727b7a58f9eb595b357",
+              "scientific_spec_path": "SCIENTIFIC_SPEC.json",
+              "scientific_spec_sha256": "c1c750c2629900bec44e9d23223166e7d631026f111a38e2a8e97993e14c7f59"
+            }
+          },
+          "files_sha256": {
+            "AUTHORIZATION.md": "3e165b181da81d9b4508dedf92144fc162d1a02b20e8f63b8925c8d8cfa95844",
+            "DESIGN.md": "afe4586f51ab40f98d265dfc2d8c1fb6d81daef00fff6648f1eb92f9916845cf",
+            "FACTORY_EVIDENCE.json": "1a453ccbd02c338aad5356267a9acf128fae6c9a2f16705c5d4193987f5b8ba0",
+            "FACTORY_PROPOSAL.json": "57c1cbddf64c79d9f58f9c2e3833a33bdff52ccc9ca7406348da3b9911ceb3e6",
+            "SCIENTIFIC_SPEC.json": "c1c750c2629900bec44e9d23223166e7d631026f111a38e2a8e97993e14c7f59",
+            "config.json": "6bcdb05aba4dab34b8ebc63bf67eb6d80f234a1438bb238f66fbb5ab316324d0",
+            "e81_science.py": "62ddecfe94bb3cbe2f18b9ccfd09c05bbc93d98e04d6485c04c1ab34dcf94924",
+            "input_binding.json": "95cd983deb402e109ecc6b89219bdae8418f61c50135961393c439e501ac6ed9",
+            "resource_fixture.py": "62aefd60d09f0594eebe344d06b9b58589cfbc92d3aebaa86ab749696c7f51f7",
+            "resource_profile.json": "859ea23dea5c86855c837704a0e8167b734782a3a4552727b7a58f9eb595b357",
+            "transport_spec.json": "84650d2fc4f25d69224a4be666026803d9a7ea95104b159eaf760ecf464aaebb"
+          },
+          "terminal_only_protocol": "# Experiment 81. Acquired structure across four independent target batches\n\nExperiment 80’s composition optimizer left 0.01194 target standard deviations of mean final regret. The native analyst and next-experiment components chose four independently varying public batches as an opportunity test. The intervention changes the joint target and source laws and may also change how useful the acquired source is. Use the 177 audited composition vectors and site IDs without measured targets or spectra.\n\n## Fixed data-generating process\n\nOrder the 177 candidates lexicographically by the three composition columns, with immutable physical sample ID as the last tie-break. Assign ranks modulo four to public batch labels 0 through 3. This fixes four interleaved, balanced composition groups without property or source outcomes. Set d to the median strictly positive Euclidean distance between distinct public candidate compositions. Draw independent Gaussian fields L and U with unit-diagonal squared-exponential kernel of length d, and H with length d/4. Use the same fixed diagonal regularization in generation and inference, (K + 1e-8 I)/(1 + 1e-8). After regularization, mask long and short cross-batch covariance entries to zero and keep all within-batch entries. Component laws for L and U remain identical. Every optimizer sees the public labels and uses the same masked covariance. The two target–source conditions share the target Y = (L + H)/sqrt(2), a flat known mean, and a generative target standard deviation of one. Their source values are 0.8 L + 0.6 U (coupled) and U (independent). The source marginals agree by construction. An individual synthetic world is the unit for paired inference.\n\n## Five policies and legal access\n\nA common composition-only expected-improvement baseline sees the same fixed target marginal and six initial sites as four source policies. Run known-coupling EI and learned-coupling EI on each source condition. The known comparator uses the generating loading, 0.8 or 0, as an evaluator-supplied model parameter. Learned EI fits only the cross-coupling on its acquired pairs by exact joint Gaussian likelihood over the fixed grid i/50, i = -49 through 49. Resolve likelihood ties by smallest absolute loading then smaller signed value. The unit-diagonal source and target marginal kernels, means and scales remain identical. All policies use the same deterministic candidate tie-break and exclude acquired sites.\n\nRun 4,096 separately seeded worlds without outcome-based selection. Within each world all arms share six ordered starts. Draw one random site from each batch in label order and two further sites uniformly from the remainder without replacement. Complete fourteen unique adaptive queries. The fresh world and start streams use namespace E81 and master 202612128101. Reveal the target and permitted source readout only after committing the selected candidate. Candidate predictions may use only public composition and each policy's acquired history. Known-zero-coupling EI must reproduce the complete composition-only query path exactly. Its fitted cross-coupling stays zero regardless of the acquired source.\n\n## Final regret and decision rules\n\nThe sole performance measure is best-observed simple regret after measurement 20. Report all five absolute means and paired means for each improvement over composition EI (positive favors the source policy), each policy's coupled-minus-independent improvement, the difference in pairing improvement between the known and learned policies, and the known-minus-learned difference in the directly coupled improvements.\n\nReport paired pointwise 95% percentile intervals using 20,000 resamples of intact whole worlds with fixed seed 202612128102. A 0.05 target-standard-deviation reduction is the registered worthwhile size for this synthetic challenge. Known capability requires that the lower bounds for both the known coupled improvement and known pairing benefit exceed 0.05. Learned benefit requires that both analogous learned lower bounds exceed 0.05. When either upper bound is below 0.05, that corresponding requirement is excluded. Intervals spanning or touching the threshold are unresolved. Only describe an estimation bottleneck when known capability is established and both the direct coupled advantage of knowing the parameter and the paired learning gap favor known coupling with their lower bounds above zero. Reporting the direct comparison prevents harm from a null source from masquerading as an optimization gain. These decisions apply to the registered synthetic law and fixed 20-measurement policies.\n\n## Execution\n\nOne bounded Locust job covers the complete study. Lock the exact worker, its configuration and geometry hashes, the independent implementation checks, resource evidence, and the factory's completed review before launch. Preserve all worlds and outcomes. The returned evidence and numbered report must pass independent audit and GitHub verification before the next proposal can become an executable study.\n",
+          "registered_scientific_worker": "\"\"\"E81 independent-pattern complexity; four public interleaved groups.\n\nThe spectral scalar is a declared sufficient-statistic source, not learned XRD.\nNo worlds, kernels, or fits are evaluated on import.\n\"\"\"\nfrom dataclasses import dataclass\nfrom hashlib import sha256\nfrom pathlib import Path\nfrom time import perf_counter\nfrom concurrent.futures import ProcessPoolExecutor\nimport json\nimport sys,os,platform,threading\nimport numpy as np\nfrom scipy.linalg import cholesky, cho_solve, solve_triangular, eigh\nfrom scipy.spatial.distance import cdist\nfrom scipy.special import ndtr\nfrom threadpoolctl import threadpool_limits\n\nHERE=Path(__file__).resolve().parent\nRUNTIME=('e81_science.py',)\nARMS=('composition_ei','known_coupled_ei','learned_coupled_ei','known_independent_ei','learned_independent_ei')\nGRID=np.array(sorted((i/50 for i in range(-49,50)),key=lambda r:(abs(r),r)),np.float64)\nSETTINGS={'world_count':4096,'pool_size':177,'initial_count':6,'experiment_budget':20,\n          'arms':list(ARMS),'component_kernel':'squared_exponential',\n          'distance':'median strictly nonzero upper-triangle Euclidean composition distances',\n          'long_length_multiplier':1.,'short_length_multiplier':.25,\n          'component_diagonal':1e-8,'unit_variance_normalization':'(RBF+1e-8 I)/(1+1e-8)',\n          'group_count':4,'group_rule':'sort forward Zn/Sn/Ti composition tuple then physical siteID; group=rank modulo4',\n          'covariance_mask':'zero only cross-group entries in BOTH normalized component kernels; within-group values/diagonals unchanged',\n          'starts_rule':'one uniform site in each group in group order0,1,2,3 from starts RNG, then first2 of its permutation of all remaining IDs',\n          'normal_witness_indices':[0,1,176],\n          'normal_replay':'regenerate complete streams and replay canonicalworld numerically;1adjacentfloat64 claim only on retained witnesses; full normal SHA host provenance',\n          'target':'(L+S)/sqrt(2)','coupled_source':'.8 L+.6 U','independent_source':'U',\n          'source_scope':'known fixed scalar projection; not learned measured-XRD representation',\n          'coupling_grid':GRID.tolist(),'coupling_ties':'smallest absolute value, then smaller signed value',\n          'marginals':'fixed zero means/unit variances/kernels; no marginal estimation or scaling',\n          'start_master':202612128101,'bootstrap_master':202612128102,\n          'stream':'E81|master|world|name; first8 SHA256 bytes little-endian PCG64',\n          'bootstrap_stream':'E81|202612128102|0|primary_bootstrap',\n          'bootstrap_replicates':20000,'bootstrap_quantiles':[.025,.975],\n          'bootstrap_interpretation':'paired whole-world pointwise 95% intervals; no population inference for measured material libraries',\n          'endpoint':'terminal confirmed simple regret at20 only; trajectories audit only',\n          'worthwhile_reduction':.05,'workers':8,'BLAS_threads':1,'worker_seconds':2400,\n          'raw_cap_bytes':128*1024**2,'zip_cap_bytes':64*1024**2,\n          'privacy':'public geometry and synthetic worlds only; no measured target or spectra'}\nTRACE={'candidate_ids':('uint8',(5,20)),'top2_ids':('uint8',(5,14,2)),\n       'top2_ei':('float64',(5,14,2)),'rho':('float64',(5,14)),\n       'grid_index':('uint8',(5,14)),'best_conditional_loglikelihood':('float64',(5,14)),\n       'exact_ties':('uint8',(5,14)),'confirmed_regret':('float64',(5,20)),\n       'history_sha':('S64',(5,))}\n\n\ndef canonical(value):\n    return json.dumps(value,sort_keys=True,separators=(',',':'),allow_nan=False).encode()\n\n\ndef array_sha(value):\n    value=np.ascontiguousarray(value)\n    return sha256(canonical({'shape':list(value.shape),'dtype':str(value.dtype)})+value.tobytes()).hexdigest()\n\n\ndef numeric(value,name):\n    value=np.asarray(value)\n    if value.dtype.kind not in 'iuf' or not np.isfinite(value).all():\n        raise ValueError(name+' must be finite numeric.')\n    return np.asarray(value,dtype=np.float64)\n\n\n@dataclass(frozen=True)\nclass Prior:\n    x: np.ndarray\n    long: np.ndarray\n    short: np.ndarray\n    target: np.ndarray\n    distance: float\n    diagonal: float\n    groups: np.ndarray\n\n\ndef public_groups(x,sample_ids):\n    x=numeric(x,'Public composition');sample_ids=np.asarray(sample_ids)\n    if x.ndim!=2 or x.shape[1]!=3 or sample_ids.shape!=(len(x),) or sample_ids.dtype.kind not in 'iu' or len(np.unique(sample_ids))!=len(x):raise ValueError('Three public coordinates and unique physical siteIDs required.')\n    order=np.lexsort((sample_ids,x[:,2],x[:,1],x[:,0]))\n    groups=np.empty(len(x),np.int64);groups[order]=np.arange(len(x))%4\n    return groups\n\n\ndef matched_initial(groups,rng):\n    groups=np.asarray(groups)\n    if groups.ndim!=1 or not np.array_equal(np.unique(groups),np.arange(4)) or len(groups)<6:raise ValueError('Four nonempty groups required.')\n    chosen=[int(rng.choice(np.flatnonzero(groups==group))) for group in range(4)]\n    remaining=np.setdiff1d(np.arange(len(groups),dtype=np.int64),chosen)\n    chosen.extend(rng.permutation(remaining)[:2].tolist())\n    return np.asarray(chosen,np.uint8)\n\n\ndef build_prior(x,*,diagonal,sample_ids=None):\n    \"\"\"Public geometry only; exact fixed diagonal is part of the generating law.\"\"\"\n    x=numeric(x,'Composition')\n    if x.ndim!=2 or len(x)<21 or not np.isfinite(diagonal) or diagonal<=0:\n        raise ValueError('Invalid geometry or predeclared component diagonal.')\n    distance=cdist(x,x)\n    distinct=distance[np.triu_indices(len(x),1)]\n    distinct=distinct[distinct>0]\n    if not len(distinct): raise ValueError('No distinct compositions.')\n    d=float(np.median(distinct))\n    groups=public_groups(x,np.arange(len(x),dtype=np.int64) if sample_ids is None else sample_ids)\n    mask=groups[:,None]==groups[None,:]\n    long=((np.exp(-.5*(distance/d)**2)+diagonal*np.eye(len(x)))/(1+diagonal))*mask\n    short=((np.exp(-.5*(distance/(d/4))**2)+diagonal*np.eye(len(x)))/(1+diagonal))*mask\n    return Prior(x.copy(),long,short,.5*(long+short),d,float(diagonal),groups)\n\n\n@dataclass\nclass History:\n    prior: Prior\n    ids: np.ndarray\n    y: np.ndarray\n    source: np.ndarray | None\n    mean0: np.ndarray\n    variance0: np.ndarray\n    eigenvalues: np.ndarray | None=None\n    source_rotated: np.ndarray | None=None\n    mean_rotated: np.ndarray | None=None\n    gain_rotated: np.ndarray | None=None\n    logdet_source: float | None=None\n\n\ndef prepare_history(prior,ids,y,source=None):\n    \"\"\"Accept only paid rows; no canonical-world/truth handle is available.\"\"\"\n    ids=np.asarray(ids)\n    y=numeric(y,'Paid Y')\n    if ids.ndim!=1 or ids.dtype.kind not in 'iu' or len(ids)!=len(y) or y.ndim!=1 or not 1<=len(ids)<len(prior.x) or len(np.unique(ids))!=len(ids) or np.any(ids<0) or np.any(ids>=len(prior.x)):\n        raise ValueError('Invalid paid history.')\n    ids=ids.astype(np.int64,copy=True)\n    a=prior.target[np.ix_(ids,ids)]\n    la=cholesky(a,lower=True)\n    k=prior.target[:,ids]\n    alpha=cho_solve((la,True),y)\n    solved=cho_solve((la,True),k.T)\n    mean=k@alpha\n    variance=np.diag(prior.target).copy()-np.einsum('ij,ji->i',k,solved)\n    if variance.min()<-1e-8: raise ValueError('Invalid property variance.')\n    variance=np.maximum(variance,0.)\n    mean[ids]=y; variance[ids]=0.\n    h=History(prior,ids,y.copy(),None,mean,variance)\n    if source is None:return h\n    source=numeric(source,'Paid source')\n    if source.shape!=y.shape:raise ValueError('Only paired acquired source allowed.')\n    c=prior.long[np.ix_(ids,ids)]\n    lc=cholesky(c,lower=True)\n    cross=c/np.sqrt(2.)\n    b=cross.T@cho_solve((la,True),cross)\n    b=solve_triangular(lc,b,lower=True)\n    b=solve_triangular(lc,b.T,lower=True).T\n    lam,q=eigh(.5*(b+b.T))\n    if lam.min()<-1e-7 or lam.max()>1+1e-7:raise ValueError('Invalid whitened coupling covariance.')\n    # No eigenvalue clipping: the registered bounded coupling must give SPD W.\n    h.source=source.copy();h.eigenvalues=lam\n    h.source_rotated=q.T@solve_triangular(lc,source,lower=True)\n    h.mean_rotated=q.T@solve_triangular(lc,cross.T@alpha,lower=True)\n    t=prior.long[:,ids]/np.sqrt(2.)-k@cho_solve((la,True),cross)\n    h.gain_rotated=solve_triangular(lc,t.T,lower=True).T@q\n    h.logdet_source=float(2*np.log(np.diag(lc)).sum())\n    return h\n\n\ndef source_loglikelihood(history,rhos):\n    \"\"\"Exact log p(source|Y,rho); dropped log p(Y) is rho-independent.\"\"\"\n    if history.source is None:raise ValueError('No paid source.')\n    rhos=numeric(rhos,'Coupling candidates')\n    if rhos.ndim!=1 or not len(rhos) or np.any(np.abs(rhos)>=1):raise ValueError('Coupling must lie strictly between -1 and1.')\n    denom=1-rhos[:,None]**2*history.eigenvalues\n    if np.any(denom<=0):raise ValueError('Nonpositive source Schur covariance; no retry.')\n    residual=history.source_rotated-rhos[:,None]*history.mean_rotated\n    result=-.5*(len(history.ids)*np.log(2*np.pi)+history.logdet_source+np.log(denom).sum(axis=1)+(residual**2/denom).sum(axis=1))\n    if not np.isfinite(result).all():raise ValueError('Nonfinite likelihood.')\n    return result\n\n\ndef fit_grid(history,grid):\n    \"\"\"Exact finite-grid MLE; ties use declared grid order, no interpolation.\"\"\"\n    grid=numeric(grid,'Predeclared coupling grid')\n    if len(np.unique(grid))!=len(grid):raise ValueError('Duplicate coupling candidates.')\n    values=source_loglikelihood(history,grid)\n    index=int(np.argmax(values))\n    return float(grid[index]),index,values\n\n\ndef posterior(history,rho=0.):\n    if not np.isfinite(rho) or abs(rho)>=1:raise ValueError('Invalid coupling.')\n    if rho==0:return history.mean0.copy(),history.variance0.copy()\n    if history.source is None:raise ValueError('Nonzero coupling requires paid source.')\n    denom=1-rho*rho*history.eigenvalues\n    if np.any(denom<=0):raise ValueError('Invalid Schur covariance.')\n    residual=history.source_rotated-rho*history.mean_rotated\n    mean=history.mean0+rho*(history.gain_rotated@(residual/denom))\n    variance=history.variance0-rho*rho*np.sum(history.gain_rotated**2/denom,axis=1)\n    if not np.isfinite(mean).all() or not np.isfinite(variance).all() or variance.min()<-1e-8:raise ValueError('Invalid posterior; no jitter/retry.')\n    variance=np.maximum(variance,0.);mean[history.ids]=history.y;variance[history.ids]=0.\n    return mean,variance\n\n\ndef expected_improvement(mean,variance,incumbent):\n    mean=numeric(mean,'Mean');variance=numeric(variance,'Variance')\n    if mean.shape!=variance.shape or np.any(variance<0) or not np.isfinite(incumbent):raise ValueError('Invalid EI inputs.')\n    sd=np.sqrt(variance);delta=mean-float(incumbent)\n    z=np.divide(delta,sd,out=np.zeros_like(delta),where=sd>0)\n    return np.maximum(np.where(sd>0,delta*ndtr(z)+sd*np.exp(-.5*z*z)/np.sqrt(2*np.pi),np.maximum(delta,0.)),0.)\n\n\ndef digest(path):return sha256(Path(path).read_bytes()).hexdigest()\ndef source_pins():return {name:digest(HERE/name) for name in RUNTIME}\ndef write_json(path,value):Path(path).write_bytes(canonical(value)+b'\\n')\ndef stream(master,world,name):\n    seed=int.from_bytes(sha256(f'E81|{master}|{world}|{name}'.encode()).digest()[:8],'little')\n    return np.random.Generator(np.random.PCG64(seed))\n\n\nclass MemoryMonitor:\n    def sample(self):\n        if os.name=='nt':\n            import ctypes\n            from ctypes import wintypes\n            class Counters(ctypes.Structure):\n                _fields_=[('cb',wintypes.DWORD),('faults',wintypes.DWORD)]+[(name,ctypes.c_size_t) for name in ['peak','working','quota_peak_paged','quota_paged','quota_peak_nonpaged','quota_nonpaged','pagefile','peak_pagefile']]\n            value=Counters();value.cb=ctypes.sizeof(value)\n            ctypes.windll.kernel32.GetCurrentProcess.restype=wintypes.HANDLE\n            ctypes.windll.psapi.GetProcessMemoryInfo.argtypes=[wintypes.HANDLE,ctypes.POINTER(Counters),wintypes.DWORD]\n            if not ctypes.windll.psapi.GetProcessMemoryInfo(ctypes.windll.kernel32.GetCurrentProcess(),ctypes.byref(value),value.cb):raise OSError('Working set query failed.')\n            self.peak=max(self.peak,int(value.peak));return\n        rows={}\n        for p in Path('/proc').iterdir():\n            if not p.name.isdigit():continue\n            try:\n                v=dict(line.split(':',1) for line in (p/'status').read_text().splitlines() if ':' in line)\n                rows[int(p.name)]=(int(v['PPid']),int(v.get('VmRSS','0 kB').split()[0])*1024)\n            except (OSError,KeyError,ValueError):pass\n        pids={os.getpid()}\n        while True:\n            new=pids|{pid for pid,(parent,_) in rows.items() if parent in pids}\n            if new==pids:break\n            pids=new\n        self.peak=max(self.peak,sum(rows.get(pid,(0,0))[1] for pid in pids))\n    def __enter__(self):\n        self.stop=threading.Event();self.peak=0;self.sample()\n        def sample():\n            while not self.stop.is_set():\n                self.sample();self.stop.wait(.05)\n        self.thread=threading.Thread(target=sample,daemon=True);self.thread.start();return self\n    def __exit__(self,*_):self.stop.set();self.thread.join();self.sample()\n\n\ndef make_world(prior,factors,world,*,master):\n    \"\"\"Only a reviewed execution calls this generator; purpose streams are distinct.\"\"\"\n    xi=np.stack([stream(master,world,name).standard_normal(len(prior.x)) for name in ('long_innovation','short_innovation','independent_innovation')])\n    long=factors[0]@xi[0];short=factors[1]@xi[1];independent=factors[0]@xi[2]\n    values=np.stack(((long+short)/np.sqrt(2),.8*long+.6*independent,independent))\n    initial=matched_initial(prior.groups,stream(master,world,'starts'))\n    return xi,values,initial\n\n\ndef simulate(prior,values,initial):\n    \"\"\"Commit/query chronology; each selector receives only its paid histories.\"\"\"\n    if len(prior.x)>255 or values.shape!=(3,len(prior.x)):raise ValueError('Invalid compact world.')\n    initial=np.asarray(initial)\n    if initial.shape!=(6,) or len(np.unique(initial))!=6 or np.any(initial>=len(prior.x)):raise ValueError('Invalid matched six starts.')\n    trace={name:np.zeros(shape,dtype=dtype) for name,(dtype,shape) in TRACE.items()}\n    trace['grid_index'][:]=255\n    # Known-independent receives exactly rho0 and reuses the exact baseline path.\n    for arm in [0,1,2,4]:\n        ids=[];paid_y=[];paid_source=[]\n        for count in range(20):\n            if count<6:candidate=int(initial[count])\n            else:\n                step=count-6\n                h=prepare_history(prior,np.asarray(ids,np.int64),paid_y,paid_source if arm else None)\n                if arm in [2,4]:\n                    rho,index,ll=fit_grid(h,GRID);trace['grid_index'][arm,step]=index\n                    trace['best_conditional_loglikelihood'][arm,step]=ll[index]\n                else:rho=.8 if arm==1 else 0.\n                mean,variance=posterior(h,rho);ei=expected_improvement(mean,variance,max(paid_y))\n                eligible=np.setdiff1d(np.arange(len(prior.x)),ids);order=np.lexsort((eligible,-ei[eligible]));top=eligible[order[:2]];candidate=int(top[0])\n                trace['top2_ids'][arm,step]=top;trace['top2_ei'][arm,step]=ei[top]\n                trace['rho'][arm,step]=rho;trace['exact_ties'][arm,step]=np.sum(ei[eligible]==ei[candidate])\n            if candidate in ids:raise ValueError('Repeated candidate.')\n            # No truth or source for this candidate was accessed by the selector.\n            ids.append(candidate);paid_y.append(float(values[0,candidate]))\n            if arm:paid_source.append(float(values[1 if arm in [1,2] else 2,candidate]))\n            trace['candidate_ids'][arm,count]=candidate\n        receipt={'ids':array_sha(trace['candidate_ids'][arm]),'y':array_sha(np.asarray(paid_y,np.float64)),\n                 'source':array_sha(np.asarray(paid_source,np.float64)),\n                 'decisions':{name:array_sha(trace[name][arm]) for name in ['top2_ids','top2_ei','rho','grid_index','best_conditional_loglikelihood','exact_ties']}}\n        trace['history_sha'][arm]=sha256(canonical(receipt)).hexdigest().encode()\n    for name in TRACE:\n        if name not in ['history_sha','confirmed_regret']:trace[name][3]=trace[name][0]\n    ids=trace['candidate_ids'][3]\n    trace['history_sha'][3]=sha256(canonical({'ids':array_sha(ids),'y':array_sha(values[0,ids]),'source':array_sha(values[2,ids]),\n        'decisions':{name:array_sha(trace[name][3]) for name in ['top2_ids','top2_ei','rho','grid_index','best_conditional_loglikelihood','exact_ties']}})).hexdigest().encode()\n    # Evaluator-only full-pool maximum after all five paths are sealed.\n    maximum=float(values[0].max())\n    trace['confirmed_regret']=maximum-np.maximum.accumulate(values[0,trace['candidate_ids']],axis=1)\n    return trace\n\n\ndef literal_bound():\n    w=SETTINGS['world_count'];n=SETTINGS['pool_size']\n    trace=w*sum(np.dtype(d).itemsize*int(np.prod(s)) for d,s in TRACE.values())\n    worlds=w*(3*n*8+6+64+3*3*8) # canonical Y/two sources, IDs, normal SHA, fixed normal witnesses\n    priors=(5*n*n+n*3)*8+2*n*8 # long/short/target/factors, site IDs/group labels\n    bootstrap=(8*w+8*SETTINGS['bootstrap_replicates'])*8\n    headers=(len(TRACE)+6+8+2)*1024\n    reserve=5*1024**2\n    total=trace+worlds+priors+bootstrap+headers+reserve\n    return {'trace_array_bytes':trace,'world_array_bytes':worlds,'prior_array_bytes':priors,\n            'bootstrap_array_upper_bytes':bootstrap,'npz_header_upper_bytes':headers,\n            'metadata_logs_zip_directory_reserve_bytes':reserve,\n            'uncompressed_upper_bytes':total,'zip_upper_bytes_no_compression_credit':total+total//1000+65536}\n\n\ndef contrasts(regret):\n    r=np.asarray(regret);comp=r[:,0]\n    dkc=comp-r[:,1];dlc=comp-r[:,2];dki=comp-r[:,3];dli=comp-r[:,4]\n    return {'D_known_coupled':dkc,'D_learned_coupled':dlc,'D_known_independent':dki,'D_learned_independent':dli,\n            'B_known':dkc-dki,'B_learned':dlc-dli,'B_known_minus_B_learned':dkc-dki-dlc+dli,\n            'direct_coupled_known_minus_learned':dkc-dlc}\n\n\ndef summarize(regret,*,replicates=None):\n    metrics=contrasts(regret);names=list(metrics);v=np.column_stack(list(metrics.values()))\n    b=SETTINGS['bootstrap_replicates'] if replicates is None else replicates\n    rng=stream(SETTINGS['bootstrap_master'],0,'primary_bootstrap');draws=np.empty((b,len(names)))\n    for start in range(0,b,64):\n        count=min(64,b-start);indices=rng.integers(0,len(v),size=(count,len(v)),dtype=np.int64)\n        draws[start:start+count]=v[indices].mean(axis=1)\n    rows={name:{'mean':float(v[:,j].mean()),'paired_pointwise_interval':np.quantile(draws[:,j],[.025,.975],method='linear').tolist()} for j,name in enumerate(names)}\n    for name,row in rows.items():\n        row['threshold']=.05 if name in ['D_known_coupled','D_learned_coupled','B_known','B_learned'] else 0.\n    known=all(rows[name]['paired_pointwise_interval'][0]>.05 for name in ['D_known_coupled','B_known'])\n    learned=all(rows[name]['paired_pointwise_interval'][0]>.05 for name in ['D_learned_coupled','B_learned'])\n    bottleneck=known and all(rows[name]['paired_pointwise_interval'][0]>0 for name in ['B_known_minus_B_learned','direct_coupled_known_minus_learned'])\n    return {'contrasts':rows,'absolute_mean_terminal_regret':{name:float(np.mean(regret[:,j])) for j,name in enumerate(ARMS)},\n            'known_capability_supported':known,'learned_capability_supported':learned,'estimation_bottleneck_supported':bottleneck,\n            'individual_worthwhile_requirements_excluded':{name:bool(rows[name]['paired_pointwise_interval'][1]<.05) for name in ['D_known_coupled','D_learned_coupled','B_known','B_learned']},\n            'bootstrap_replicates':b,'independent_worlds':len(v),'reduction_positive_is_favorable':True},draws\n\n\ndef validate_config(config):\n    required={'schema_version','phase','implementation_sha256','inputs_sha256','settings','pool_size','expected_episodes','stage_binding'}\n    if set(config)!=required or config['schema_version']!='p5_e81_independent_patterns_v1' or config['phase']!='independent_pattern_complexity' or config['implementation_sha256']!=source_pins() or config['settings']!=SETTINGS or config['pool_size']!=177 or config['expected_episodes']!=4096*5:raise ValueError('Wrong exact E81 config/source/settings.')\n    for name,value in config['inputs_sha256'].items():\n        p=(HERE/name).resolve()\n        if not p.is_relative_to(HERE) or p.suffix.lower() not in ['.json','.md','.py'] or digest(p)!=value:raise ValueError('Changed/unbound metadata.')\n    for role in ['scientific_spec','resource_profile','input_binding']:\n        b=config['stage_binding']\n        if config['inputs_sha256'].get(b[role+'_path'])!=b[role+'_sha256']:raise ValueError('Missing binding.')\n    spec=json.loads((HERE/config['stage_binding']['scientific_spec_path']).read_text(encoding='utf-8-sig'))\n    if spec['settings']!=SETTINGS or spec['implementation_sha256']!=source_pins():raise ValueError('Scientific specification mismatch.')\n    binding=json.loads((HERE/config['stage_binding']['input_binding_path']).read_text(encoding='utf-8-sig'))\n    if binding['experiment_number']!=81 or binding['worker_path']!='data/geometry.npz' or binding['sha256']!='21d71b1e28acb3694f08cab0c92cf66f6125aacdf57d7165ed145a06bc74d2b9' or binding['bytes']!=4573:raise ValueError('Wrong fixed public geometry binding.')\n    profile=json.loads((HERE/config['stage_binding']['resource_profile_path']).read_text(encoding='utf-8-sig'))\n    if profile['implementation_sha256']!=source_pins() or profile['implementation_sha256_before']!=source_pins() or profile['implementation_sha256_after']!=source_pins() or profile['settings']!=SETTINGS or profile['literal_bound']!=literal_bound() or profile['all_resource_checks_pass'] is not True or not 0<profile['runtime_projection_seconds']<=2100 or not 0<profile['aggregate_peak_rss_upper_bytes']<=12*1024**3:raise ValueError('Resource proof nonpass.')\n    for name,value in profile['basis_sha256'].items():\n        if config['inputs_sha256'].get(name)!=value:raise ValueError('Unbound fabricated resource basis.')\n    return True\n\n\n_CACHE=None\n_LIMIT=None\ndef initialize(prior,factors):\n    global _CACHE,_LIMIT\n    _CACHE=(prior,factors);_LIMIT=threadpool_limits(limits=1)\n\ndef task(world):\n    prior,factors=_CACHE\n    xi,values,initial=make_world(prior,factors,world,master=SETTINGS['start_master'])\n    return world,array_sha(xi),xi[:,[0,1,len(prior.x)-1]],values,initial,simulate(prior,values,initial)\n\n\ndef main():\n    started=perf_counter()\n    if len(sys.argv)!=3:raise SystemExit('Usage: python -B e81_science.py config.json <empty-evidence-folder>')\n    config_path=Path(sys.argv[1]).resolve();config=json.loads(config_path.read_text(encoding='utf-8-sig'));validate_config(config);before=source_pins()\n    output=Path(sys.argv[2]).resolve();output.mkdir(parents=True,exist_ok=True)\n    if any(output.iterdir()):raise ValueError('Evidence directory must be empty.')\n    if os.name!='posix' or not os.environ.get('SLURM_JOB_ID','').isdigit() or int(os.environ.get('SLURM_JOB_ID','0'))<=0:raise ValueError('Scientific run requires reviewed Slurm allocation.')\n    binding=json.loads((HERE/config['stage_binding']['input_binding_path']).read_text(encoding='utf-8-sig'))\n    path=(HERE/binding['worker_path']).resolve()\n    if not path.is_relative_to(HERE) or path.stat().st_size!=binding['bytes'] or digest(path)!=binding['sha256']:raise ValueError('Geometry SHA/size before decode.')\n    with np.load(path,allow_pickle=False) as data:\n        if set(data.files)!={'composition','sample_ids'}:raise ValueError('Geometry-only payload required.')\n        x=np.array(data['composition'],dtype=np.float64);sample_ids=np.array(data['sample_ids'])\n    if x.shape!=(177,3) or not np.isfinite(x).all() or np.any(x<0) or not np.allclose(x.sum(axis=1),1,rtol=0,atol=1e-12) or sample_ids.shape!=(177,) or sample_ids.dtype.kind not in 'iu' or len(np.unique(sample_ids))!=177:raise ValueError('Wrong geometry schema.')\n    with threadpool_limits(limits=1):\n        prior=build_prior(x,diagonal=SETTINGS['component_diagonal'],sample_ids=sample_ids);factors=(cholesky(prior.long,lower=True),cholesky(prior.short,lower=True))\n    w=SETTINGS['world_count'];n=len(x)\n    normal_sha=np.empty(w,dtype='S64');normal_witness=np.empty((w,3,3));values=np.empty((w,3,n));initials=np.empty((w,6),np.uint8)\n    traces={name:np.empty((w,)+shape,dtype=dtype) for name,(dtype,shape) in TRACE.items()}\n    print(json.dumps({'stage':'worlds_started','world_count':w}),flush=True)\n    memory=MemoryMonitor();memory.__enter__()\n    with ProcessPoolExecutor(max_workers=8,initializer=initialize,initargs=(prior,factors)) as pool:\n        for k,(world,xi_sha,witness,canonical_world,initial,t) in enumerate(pool.map(task,range(w),chunksize=8),1):\n            normal_sha[world]=xi_sha.encode();normal_witness[world]=witness;values[world]=canonical_world;initials[world]=initial\n            for name in TRACE:traces[name][world]=t[name]\n            if k%256==0:print(json.dumps({'stage':'worlds_completed','completed':k}),flush=True)\n    np.savez_compressed(output/'geometry_priors.npz',composition=x,sample_ids=sample_ids,groups=prior.groups,long=prior.long,short=prior.short,target=prior.target,long_factor=factors[0],short_factor=factors[1])\n    np.savez_compressed(output/'worlds.npz',normal_host_sha=normal_sha,normal_witness=normal_witness,canonical_values=values,initial_ids=initials)\n    np.savez_compressed(output/'traces.npz',**traces)\n    primary,draws=summarize(traces['confirmed_regret'][:,:,-1]);write_json(output/'primary_contrasts.json',primary)\n    np.savez_compressed(output/'bootstrap.npz',replicate_contrasts=draws)\n    summary={'status':'science_complete','completed_worlds':w,'completed_episodes':5*w,'arms':list(ARMS),\n             'distance':prior.distance,'canonical_value_axis':['target','coupled_source','independent_source'],\n             'innovation_axis':['long_innovation','short_innovation','independent_innovation'],\n             'normal_witness_indices':[0,1,176],'group_counts':np.bincount(prior.groups,minlength=4).tolist(),\n             'normal_replay_scope':'full normals independently regenerated numerically; retained fixed witnesses checked within1adjacentfloat64; full normal SHA producing-host provenance',\n             'known_zero_exact_path_identity':bool(np.array_equal(traces['candidate_ids'][:,0],traces['candidate_ids'][:,3])),\n             'primary_file':'primary_contrasts.json','absolute_mean_terminal_regret':primary['absolute_mean_terminal_regret'],\n             'scope':'independent synthetic known-model worlds; no measured material performance claim'}\n    if not summary['known_zero_exact_path_identity']:raise ValueError('Knownzero identity failed.')\n    write_json(output/'summary.json',summary)\n    write_json(output/'source_snapshot.json',{'implementation_sha256':source_pins(),'config_sha256':digest(config_path),'settings':SETTINGS,'inputs_sha256':config['inputs_sha256'],'literal_bound':literal_bound()})\n    write_json(output/'diagnostics.json',{'all_structural_checks_pass':True,'new_physical_measurements':0})\n    memory.__exit__()\n    if memory.peak<=0 or memory.peak>12*1024**3:raise ValueError('Aggregate RSS bound exceeded.')\n    raw=sum(p.stat().st_size for p in output.rglob('*') if p.is_file())\n    if before!=source_pins() or raw+1024**2>literal_bound()['uncompressed_upper_bytes']:raise ValueError('Source/literal size guard exceeded.')\n    artifacts={p.relative_to(output).as_posix():{'bytes':p.stat().st_size,'sha256':digest(p)} for p in sorted(output.rglob('*')) if p.is_file()}\n    manifest={'config_sha256':digest(config_path),'implementation_sha256':source_pins(),'input_sha256':config['inputs_sha256'],\n              'artifacts':artifacts,'completed_episodes':5*w,'new_physical_measurements':0}\n    write_json(output/'artifact_manifest.json',manifest)\n    write_json(output/'execution_environment.json',{'artifact_manifest_sha256':digest(output/'artifact_manifest.json'),\n               'elapsed_seconds':perf_counter()-started,'aggregate_peak_rss_bytes':memory.peak,'python':platform.python_version()})\n    print(json.dumps({'stage':'complete','completed_worlds':w,'elapsed_seconds':perf_counter()-started}),flush=True)\n\n\nif __name__=='__main__':\n    for name in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS']:os.environ[name]='1'\n    main()\n",
+          "resource_profile": {
+            "aggregate_peak_rss_upper_bytes": 2147483648,
+            "all_resource_checks_pass": true,
+            "basis_sha256": {
+              "resource_fixture.py": "62aefd60d09f0594eebe344d06b9b58589cfbc92d3aebaa86ab749696c7f51f7"
+            },
+            "fixture": {
+              "complete_five_arm_worlds": 4,
+              "master": 902612128103,
+              "planner_threads": 1,
+              "python": "3.11.18",
+              "single_process_peak_rss_bytes": 66347008,
+              "single_world_wall_seconds": [
+                0.0557482999865897,
+                0.05044749999069609,
+                0.05124030000297353,
+                0.05506710000918247
+              ],
+              "source": "fabricated177 random-simplex geometry, no measured data decode"
+            },
+            "implementation_sha256": {
+              "e81_science.py": "62ddecfe94bb3cbe2f18b9ccfd09c05bbc93d98e04d6485c04c1ab34dcf94924"
+            },
+            "implementation_sha256_after": {
+              "e81_science.py": "62ddecfe94bb3cbe2f18b9ccfd09c05bbc93d98e04d6485c04c1ab34dcf94924"
+            },
+            "implementation_sha256_before": {
+              "e81_science.py": "62ddecfe94bb3cbe2f18b9ccfd09c05bbc93d98e04d6485c04c1ab34dcf94924"
+            },
+            "literal_bound": {
+              "bootstrap_array_upper_bytes": 1542144,
+              "metadata_logs_zip_directory_reserve_bytes": 5242880,
+              "npz_header_upper_bytes": 25600,
+              "prior_array_bytes": 1260240,
+              "trace_array_bytes": 15319040,
+              "uncompressed_upper_bytes": 41371344,
+              "world_array_bytes": 17981440,
+              "zip_upper_bytes_no_compression_credit": 41478251
+            },
+            "native_geometry_decodes": 0,
+            "projection_formula": "4*max(four complete fabricated world walls)*4096/8 +300 seconds",
+            "runtime_projection_seconds": 414.1725183725357,
+            "runtime_scope": "conservative projection, not a measured4096world rehearsal; assumes eight independent one-thread workers",
+            "schema_version": "p5_e81_fabricated_resource_v1",
+            "scientific_worlds_generated": 0,
+            "settings": {
+              "BLAS_threads": 1,
+              "arms": [
+                "composition_ei",
+                "known_coupled_ei",
+                "learned_coupled_ei",
+                "known_independent_ei",
+                "learned_independent_ei"
+              ],
+              "bootstrap_interpretation": "paired whole-world pointwise 95% intervals; no population inference for measured material libraries",
+              "bootstrap_master": 202612128102,
+              "bootstrap_quantiles": [
+                0.025,
+                0.975
+              ],
+              "bootstrap_replicates": 20000,
+              "bootstrap_stream": "E81|202612128102|0|primary_bootstrap",
+              "component_diagonal": 1e-08,
+              "component_kernel": "squared_exponential",
+              "coupled_source": ".8 L+.6 U",
+              "coupling_grid": [
+                0.0,
+                -0.02,
+                0.02,
+                -0.04,
+                0.04,
+                -0.06,
+                0.06,
+                -0.08,
+                0.08,
+                -0.1,
+                0.1,
+                -0.12,
+                0.12,
+                -0.14,
+                0.14,
+                -0.16,
+                0.16,
+                -0.18,
+                0.18,
+                -0.2,
+                0.2,
+                -0.22,
+                0.22,
+                -0.24,
+                0.24,
+                -0.26,
+                0.26,
+                -0.28,
+                0.28,
+                -0.3,
+                0.3,
+                -0.32,
+                0.32,
+                -0.34,
+                0.34,
+                -0.36,
+                0.36,
+                -0.38,
+                0.38,
+                -0.4,
+                0.4,
+                -0.42,
+                0.42,
+                -0.44,
+                0.44,
+                -0.46,
+                0.46,
+                -0.48,
+                0.48,
+                -0.5,
+                0.5,
+                -0.52,
+                0.52,
+                -0.54,
+                0.54,
+                -0.56,
+                0.56,
+                -0.58,
+                0.58,
+                -0.6,
+                0.6,
+                -0.62,
+                0.62,
+                -0.64,
+                0.64,
+                -0.66,
+                0.66,
+                -0.68,
+                0.68,
+                -0.7,
+                0.7,
+                -0.72,
+                0.72,
+                -0.74,
+                0.74,
+                -0.76,
+                0.76,
+                -0.78,
+                0.78,
+                -0.8,
+                0.8,
+                -0.82,
+                0.82,
+                -0.84,
+                0.84,
+                -0.86,
+                0.86,
+                -0.88,
+                0.88,
+                -0.9,
+                0.9,
+                -0.92,
+                0.92,
+                -0.94,
+                0.94,
+                -0.96,
+                0.96,
+                -0.98,
+                0.98
+              ],
+              "coupling_ties": "smallest absolute value, then smaller signed value",
+              "covariance_mask": "zero only cross-group entries in BOTH normalized component kernels; within-group values/diagonals unchanged",
+              "distance": "median strictly nonzero upper-triangle Euclidean composition distances",
+              "endpoint": "terminal confirmed simple regret at20 only; trajectories audit only",
+              "experiment_budget": 20,
+              "group_count": 4,
+              "group_rule": "sort forward Zn/Sn/Ti composition tuple then physical siteID; group=rank modulo4",
+              "independent_source": "U",
+              "initial_count": 6,
+              "long_length_multiplier": 1.0,
+              "marginals": "fixed zero means/unit variances/kernels; no marginal estimation or scaling",
+              "normal_replay": "regenerate complete streams and replay canonicalworld numerically;1adjacentfloat64 claim only on retained witnesses; full normal SHA host provenance",
+              "normal_witness_indices": [
+                0,
+                1,
+                176
+              ],
+              "pool_size": 177,
+              "privacy": "public geometry and synthetic worlds only; no measured target or spectra",
+              "raw_cap_bytes": 134217728,
+              "short_length_multiplier": 0.25,
+              "source_scope": "known fixed scalar projection; not learned measured-XRD representation",
+              "start_master": 202612128101,
+              "starts_rule": "one uniform site in each group in group order0,1,2,3 from starts RNG, then first2 of its permutation of all remaining IDs",
+              "stream": "E81|master|world|name; first8 SHA256 bytes little-endian PCG64",
+              "target": "(L+S)/sqrt(2)",
+              "unit_variance_normalization": "(RBF+1e-8 I)/(1+1e-8)",
+              "worker_seconds": 2400,
+              "workers": 8,
+              "world_count": 4096,
+              "worthwhile_reduction": 0.05,
+              "zip_cap_bytes": 67108864
+            }
+          },
+          "input_binding": {
+            "experiment_number": 81,
+            "worker_path": "data/geometry.npz",
+            "sha256": "21d71b1e28acb3694f08cab0c92cf66f6125aacdf57d7165ed145a06bc74d2b9",
+            "bytes": 4573,
+            "source": "Public geometry only; exact source declared in the reviewed design."
+          },
+          "execution": "One reserved bounded Locust allocation with staged code and data SHA, exact scope independently reviewed before submit.",
+          "verified_outcomes": "None inspected or generated before this review."
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "independent-pattern-complexity",
+        "description": "On the audited 177 public compositions, test whether limited composition transfer across four independently varying, publicly labeled process batches creates enough terminal opportunity for acquired paired structure. Use four fixed balanced interleaved groups, mask cross-batch long and short GP covariance only, preserve within-batch kernels, flat means, unit marginal target SD, .8 and zero source conditions, known vs learned coupling, five matched policies, 20 total measurements and .05 margin. Fresh independent synthetic worlds. Six outcome-blind starts include every batch. Report five absolute final regrets, known and learned direct gains and pairing controls, and the baseline regret ceiling. The intervention changes the joint target law, so label the result as a scenario-dependent mechanism test.",
+        "measurement_cost": 1,
+        "parameters": {
+          "ready": "Existing E80 scalar Gaussian worker and public geometry. Fixed covariance mask and source-only batch allocation. No external acquisition.",
+          "staged_worker": {
+            "evidence_id": "p5:e81:staged-worker",
+            "experiment_number": 81,
+            "candidate_id": "independent-pattern-complexity",
+            "configuration": {
+              "expected_episodes": 20480,
+              "implementation_sha256": {
+                "e81_science.py": "62ddecfe94bb3cbe2f18b9ccfd09c05bbc93d98e04d6485c04c1ab34dcf94924"
+              },
+              "inputs_sha256": {
+                "AUTHORIZATION.md": "3e165b181da81d9b4508dedf92144fc162d1a02b20e8f63b8925c8d8cfa95844",
+                "DESIGN.md": "afe4586f51ab40f98d265dfc2d8c1fb6d81daef00fff6648f1eb92f9916845cf",
+                "FACTORY_EVIDENCE.json": "1a453ccbd02c338aad5356267a9acf128fae6c9a2f16705c5d4193987f5b8ba0",
+                "FACTORY_PROPOSAL.json": "57c1cbddf64c79d9f58f9c2e3833a33bdff52ccc9ca7406348da3b9911ceb3e6",
+                "SCIENTIFIC_SPEC.json": "c1c750c2629900bec44e9d23223166e7d631026f111a38e2a8e97993e14c7f59",
+                "input_binding.json": "95cd983deb402e109ecc6b89219bdae8418f61c50135961393c439e501ac6ed9",
+                "resource_fixture.py": "62aefd60d09f0594eebe344d06b9b58589cfbc92d3aebaa86ab749696c7f51f7",
+                "resource_profile.json": "859ea23dea5c86855c837704a0e8167b734782a3a4552727b7a58f9eb595b357",
+                "transport_spec.json": "84650d2fc4f25d69224a4be666026803d9a7ea95104b159eaf760ecf464aaebb"
+              },
+              "phase": "independent_pattern_complexity",
+              "pool_size": 177,
+              "schema_version": "p5_e81_independent_patterns_v1",
+              "settings": {
+                "BLAS_threads": 1,
+                "arms": [
+                  "composition_ei",
+                  "known_coupled_ei",
+                  "learned_coupled_ei",
+                  "known_independent_ei",
+                  "learned_independent_ei"
+                ],
+                "bootstrap_interpretation": "paired whole-world pointwise 95% intervals; no population inference for measured material libraries",
+                "bootstrap_master": 202612128102,
+                "bootstrap_quantiles": [
+                  0.025,
+                  0.975
+                ],
+                "bootstrap_replicates": 20000,
+                "bootstrap_stream": "E81|202612128102|0|primary_bootstrap",
+                "component_diagonal": 1e-08,
+                "component_kernel": "squared_exponential",
+                "coupled_source": ".8 L+.6 U",
+                "coupling_grid": [
+                  0.0,
+                  -0.02,
+                  0.02,
+                  -0.04,
+                  0.04,
+                  -0.06,
+                  0.06,
+                  -0.08,
+                  0.08,
+                  -0.1,
+                  0.1,
+                  -0.12,
+                  0.12,
+                  -0.14,
+                  0.14,
+                  -0.16,
+                  0.16,
+                  -0.18,
+                  0.18,
+                  -0.2,
+                  0.2,
+                  -0.22,
+                  0.22,
+                  -0.24,
+                  0.24,
+                  -0.26,
+                  0.26,
+                  -0.28,
+                  0.28,
+                  -0.3,
+                  0.3,
+                  -0.32,
+                  0.32,
+                  -0.34,
+                  0.34,
+                  -0.36,
+                  0.36,
+                  -0.38,
+                  0.38,
+                  -0.4,
+                  0.4,
+                  -0.42,
+                  0.42,
+                  -0.44,
+                  0.44,
+                  -0.46,
+                  0.46,
+                  -0.48,
+                  0.48,
+                  -0.5,
+                  0.5,
+                  -0.52,
+                  0.52,
+                  -0.54,
+                  0.54,
+                  -0.56,
+                  0.56,
+                  -0.58,
+                  0.58,
+                  -0.6,
+                  0.6,
+                  -0.62,
+                  0.62,
+                  -0.64,
+                  0.64,
+                  -0.66,
+                  0.66,
+                  -0.68,
+                  0.68,
+                  -0.7,
+                  0.7,
+                  -0.72,
+                  0.72,
+                  -0.74,
+                  0.74,
+                  -0.76,
+                  0.76,
+                  -0.78,
+                  0.78,
+                  -0.8,
+                  0.8,
+                  -0.82,
+                  0.82,
+                  -0.84,
+                  0.84,
+                  -0.86,
+                  0.86,
+                  -0.88,
+                  0.88,
+                  -0.9,
+                  0.9,
+                  -0.92,
+                  0.92,
+                  -0.94,
+                  0.94,
+                  -0.96,
+                  0.96,
+                  -0.98,
+                  0.98
+                ],
+                "coupling_ties": "smallest absolute value, then smaller signed value",
+                "covariance_mask": "zero only cross-group entries in BOTH normalized component kernels; within-group values/diagonals unchanged",
+                "distance": "median strictly nonzero upper-triangle Euclidean composition distances",
+                "endpoint": "terminal confirmed simple regret at20 only; trajectories audit only",
+                "experiment_budget": 20,
+                "group_count": 4,
+                "group_rule": "sort forward Zn/Sn/Ti composition tuple then physical siteID; group=rank modulo4",
+                "independent_source": "U",
+                "initial_count": 6,
+                "long_length_multiplier": 1.0,
+                "marginals": "fixed zero means/unit variances/kernels; no marginal estimation or scaling",
+                "normal_replay": "regenerate complete streams and replay canonicalworld numerically;1adjacentfloat64 claim only on retained witnesses; full normal SHA host provenance",
+                "normal_witness_indices": [
+                  0,
+                  1,
+                  176
+                ],
+                "pool_size": 177,
+                "privacy": "public geometry and synthetic worlds only; no measured target or spectra",
+                "raw_cap_bytes": 134217728,
+                "short_length_multiplier": 0.25,
+                "source_scope": "known fixed scalar projection; not learned measured-XRD representation",
+                "start_master": 202612128101,
+                "starts_rule": "one uniform site in each group in group order0,1,2,3 from starts RNG, then first2 of its permutation of all remaining IDs",
+                "stream": "E81|master|world|name; first8 SHA256 bytes little-endian PCG64",
+                "target": "(L+S)/sqrt(2)",
+                "unit_variance_normalization": "(RBF+1e-8 I)/(1+1e-8)",
+                "worker_seconds": 2400,
+                "workers": 8,
+                "world_count": 4096,
+                "worthwhile_reduction": 0.05,
+                "zip_cap_bytes": 67108864
+              },
+              "stage_binding": {
+                "input_binding_path": "input_binding.json",
+                "input_binding_sha256": "95cd983deb402e109ecc6b89219bdae8418f61c50135961393c439e501ac6ed9",
+                "resource_profile_path": "resource_profile.json",
+                "resource_profile_sha256": "859ea23dea5c86855c837704a0e8167b734782a3a4552727b7a58f9eb595b357",
+                "scientific_spec_path": "SCIENTIFIC_SPEC.json",
+                "scientific_spec_sha256": "c1c750c2629900bec44e9d23223166e7d631026f111a38e2a8e97993e14c7f59"
+              }
+            },
+            "files_sha256": {
+              "AUTHORIZATION.md": "3e165b181da81d9b4508dedf92144fc162d1a02b20e8f63b8925c8d8cfa95844",
+              "DESIGN.md": "afe4586f51ab40f98d265dfc2d8c1fb6d81daef00fff6648f1eb92f9916845cf",
+              "FACTORY_EVIDENCE.json": "1a453ccbd02c338aad5356267a9acf128fae6c9a2f16705c5d4193987f5b8ba0",
+              "FACTORY_PROPOSAL.json": "57c1cbddf64c79d9f58f9c2e3833a33bdff52ccc9ca7406348da3b9911ceb3e6",
+              "SCIENTIFIC_SPEC.json": "c1c750c2629900bec44e9d23223166e7d631026f111a38e2a8e97993e14c7f59",
+              "config.json": "6bcdb05aba4dab34b8ebc63bf67eb6d80f234a1438bb238f66fbb5ab316324d0",
+              "e81_science.py": "62ddecfe94bb3cbe2f18b9ccfd09c05bbc93d98e04d6485c04c1ab34dcf94924",
+              "input_binding.json": "95cd983deb402e109ecc6b89219bdae8418f61c50135961393c439e501ac6ed9",
+              "resource_fixture.py": "62aefd60d09f0594eebe344d06b9b58589cfbc92d3aebaa86ab749696c7f51f7",
+              "resource_profile.json": "859ea23dea5c86855c837704a0e8167b734782a3a4552727b7a58f9eb595b357",
+              "transport_spec.json": "84650d2fc4f25d69224a4be666026803d9a7ea95104b159eaf760ecf464aaebb"
+            },
+            "terminal_only_protocol": "# Experiment 81. Acquired structure across four independent target batches\n\nExperiment 80’s composition optimizer left 0.01194 target standard deviations of mean final regret. The native analyst and next-experiment components chose four independently varying public batches as an opportunity test. The intervention changes the joint target and source laws and may also change how useful the acquired source is. Use the 177 audited composition vectors and site IDs without measured targets or spectra.\n\n## Fixed data-generating process\n\nOrder the 177 candidates lexicographically by the three composition columns, with immutable physical sample ID as the last tie-break. Assign ranks modulo four to public batch labels 0 through 3. This fixes four interleaved, balanced composition groups without property or source outcomes. Set d to the median strictly positive Euclidean distance between distinct public candidate compositions. Draw independent Gaussian fields L and U with unit-diagonal squared-exponential kernel of length d, and H with length d/4. Use the same fixed diagonal regularization in generation and inference, (K + 1e-8 I)/(1 + 1e-8). After regularization, mask long and short cross-batch covariance entries to zero and keep all within-batch entries. Component laws for L and U remain identical. Every optimizer sees the public labels and uses the same masked covariance. The two target–source conditions share the target Y = (L + H)/sqrt(2), a flat known mean, and a generative target standard deviation of one. Their source values are 0.8 L + 0.6 U (coupled) and U (independent). The source marginals agree by construction. An individual synthetic world is the unit for paired inference.\n\n## Five policies and legal access\n\nA common composition-only expected-improvement baseline sees the same fixed target marginal and six initial sites as four source policies. Run known-coupling EI and learned-coupling EI on each source condition. The known comparator uses the generating loading, 0.8 or 0, as an evaluator-supplied model parameter. Learned EI fits only the cross-coupling on its acquired pairs by exact joint Gaussian likelihood over the fixed grid i/50, i = -49 through 49. Resolve likelihood ties by smallest absolute loading then smaller signed value. The unit-diagonal source and target marginal kernels, means and scales remain identical. All policies use the same deterministic candidate tie-break and exclude acquired sites.\n\nRun 4,096 separately seeded worlds without outcome-based selection. Within each world all arms share six ordered starts. Draw one random site from each batch in label order and two further sites uniformly from the remainder without replacement. Complete fourteen unique adaptive queries. The fresh world and start streams use namespace E81 and master 202612128101. Reveal the target and permitted source readout only after committing the selected candidate. Candidate predictions may use only public composition and each policy's acquired history. Known-zero-coupling EI must reproduce the complete composition-only query path exactly. Its fitted cross-coupling stays zero regardless of the acquired source.\n\n## Final regret and decision rules\n\nThe sole performance measure is best-observed simple regret after measurement 20. Report all five absolute means and paired means for each improvement over composition EI (positive favors the source policy), each policy's coupled-minus-independent improvement, the difference in pairing improvement between the known and learned policies, and the known-minus-learned difference in the directly coupled improvements.\n\nReport paired pointwise 95% percentile intervals using 20,000 resamples of intact whole worlds with fixed seed 202612128102. A 0.05 target-standard-deviation reduction is the registered worthwhile size for this synthetic challenge. Known capability requires that the lower bounds for both the known coupled improvement and known pairing benefit exceed 0.05. Learned benefit requires that both analogous learned lower bounds exceed 0.05. When either upper bound is below 0.05, that corresponding requirement is excluded. Intervals spanning or touching the threshold are unresolved. Only describe an estimation bottleneck when known capability is established and both the direct coupled advantage of knowing the parameter and the paired learning gap favor known coupling with their lower bounds above zero. Reporting the direct comparison prevents harm from a null source from masquerading as an optimization gain. These decisions apply to the registered synthetic law and fixed 20-measurement policies.\n\n## Execution\n\nOne bounded Locust job covers the complete study. Lock the exact worker, its configuration and geometry hashes, the independent implementation checks, resource evidence, and the factory's completed review before launch. Preserve all worlds and outcomes. The returned evidence and numbered report must pass independent audit and GitHub verification before the next proposal can become an executable study.\n",
+            "registered_scientific_worker": "\"\"\"E81 independent-pattern complexity; four public interleaved groups.\n\nThe spectral scalar is a declared sufficient-statistic source, not learned XRD.\nNo worlds, kernels, or fits are evaluated on import.\n\"\"\"\nfrom dataclasses import dataclass\nfrom hashlib import sha256\nfrom pathlib import Path\nfrom time import perf_counter\nfrom concurrent.futures import ProcessPoolExecutor\nimport json\nimport sys,os,platform,threading\nimport numpy as np\nfrom scipy.linalg import cholesky, cho_solve, solve_triangular, eigh\nfrom scipy.spatial.distance import cdist\nfrom scipy.special import ndtr\nfrom threadpoolctl import threadpool_limits\n\nHERE=Path(__file__).resolve().parent\nRUNTIME=('e81_science.py',)\nARMS=('composition_ei','known_coupled_ei','learned_coupled_ei','known_independent_ei','learned_independent_ei')\nGRID=np.array(sorted((i/50 for i in range(-49,50)),key=lambda r:(abs(r),r)),np.float64)\nSETTINGS={'world_count':4096,'pool_size':177,'initial_count':6,'experiment_budget':20,\n          'arms':list(ARMS),'component_kernel':'squared_exponential',\n          'distance':'median strictly nonzero upper-triangle Euclidean composition distances',\n          'long_length_multiplier':1.,'short_length_multiplier':.25,\n          'component_diagonal':1e-8,'unit_variance_normalization':'(RBF+1e-8 I)/(1+1e-8)',\n          'group_count':4,'group_rule':'sort forward Zn/Sn/Ti composition tuple then physical siteID; group=rank modulo4',\n          'covariance_mask':'zero only cross-group entries in BOTH normalized component kernels; within-group values/diagonals unchanged',\n          'starts_rule':'one uniform site in each group in group order0,1,2,3 from starts RNG, then first2 of its permutation of all remaining IDs',\n          'normal_witness_indices':[0,1,176],\n          'normal_replay':'regenerate complete streams and replay canonicalworld numerically;1adjacentfloat64 claim only on retained witnesses; full normal SHA host provenance',\n          'target':'(L+S)/sqrt(2)','coupled_source':'.8 L+.6 U','independent_source':'U',\n          'source_scope':'known fixed scalar projection; not learned measured-XRD representation',\n          'coupling_grid':GRID.tolist(),'coupling_ties':'smallest absolute value, then smaller signed value',\n          'marginals':'fixed zero means/unit variances/kernels; no marginal estimation or scaling',\n          'start_master':202612128101,'bootstrap_master':202612128102,\n          'stream':'E81|master|world|name; first8 SHA256 bytes little-endian PCG64',\n          'bootstrap_stream':'E81|202612128102|0|primary_bootstrap',\n          'bootstrap_replicates':20000,'bootstrap_quantiles':[.025,.975],\n          'bootstrap_interpretation':'paired whole-world pointwise 95% intervals; no population inference for measured material libraries',\n          'endpoint':'terminal confirmed simple regret at20 only; trajectories audit only',\n          'worthwhile_reduction':.05,'workers':8,'BLAS_threads':1,'worker_seconds':2400,\n          'raw_cap_bytes':128*1024**2,'zip_cap_bytes':64*1024**2,\n          'privacy':'public geometry and synthetic worlds only; no measured target or spectra'}\nTRACE={'candidate_ids':('uint8',(5,20)),'top2_ids':('uint8',(5,14,2)),\n       'top2_ei':('float64',(5,14,2)),'rho':('float64',(5,14)),\n       'grid_index':('uint8',(5,14)),'best_conditional_loglikelihood':('float64',(5,14)),\n       'exact_ties':('uint8',(5,14)),'confirmed_regret':('float64',(5,20)),\n       'history_sha':('S64',(5,))}\n\n\ndef canonical(value):\n    return json.dumps(value,sort_keys=True,separators=(',',':'),allow_nan=False).encode()\n\n\ndef array_sha(value):\n    value=np.ascontiguousarray(value)\n    return sha256(canonical({'shape':list(value.shape),'dtype':str(value.dtype)})+value.tobytes()).hexdigest()\n\n\ndef numeric(value,name):\n    value=np.asarray(value)\n    if value.dtype.kind not in 'iuf' or not np.isfinite(value).all():\n        raise ValueError(name+' must be finite numeric.')\n    return np.asarray(value,dtype=np.float64)\n\n\n@dataclass(frozen=True)\nclass Prior:\n    x: np.ndarray\n    long: np.ndarray\n    short: np.ndarray\n    target: np.ndarray\n    distance: float\n    diagonal: float\n    groups: np.ndarray\n\n\ndef public_groups(x,sample_ids):\n    x=numeric(x,'Public composition');sample_ids=np.asarray(sample_ids)\n    if x.ndim!=2 or x.shape[1]!=3 or sample_ids.shape!=(len(x),) or sample_ids.dtype.kind not in 'iu' or len(np.unique(sample_ids))!=len(x):raise ValueError('Three public coordinates and unique physical siteIDs required.')\n    order=np.lexsort((sample_ids,x[:,2],x[:,1],x[:,0]))\n    groups=np.empty(len(x),np.int64);groups[order]=np.arange(len(x))%4\n    return groups\n\n\ndef matched_initial(groups,rng):\n    groups=np.asarray(groups)\n    if groups.ndim!=1 or not np.array_equal(np.unique(groups),np.arange(4)) or len(groups)<6:raise ValueError('Four nonempty groups required.')\n    chosen=[int(rng.choice(np.flatnonzero(groups==group))) for group in range(4)]\n    remaining=np.setdiff1d(np.arange(len(groups),dtype=np.int64),chosen)\n    chosen.extend(rng.permutation(remaining)[:2].tolist())\n    return np.asarray(chosen,np.uint8)\n\n\ndef build_prior(x,*,diagonal,sample_ids=None):\n    \"\"\"Public geometry only; exact fixed diagonal is part of the generating law.\"\"\"\n    x=numeric(x,'Composition')\n    if x.ndim!=2 or len(x)<21 or not np.isfinite(diagonal) or diagonal<=0:\n        raise ValueError('Invalid geometry or predeclared component diagonal.')\n    distance=cdist(x,x)\n    distinct=distance[np.triu_indices(len(x),1)]\n    distinct=distinct[distinct>0]\n    if not len(distinct): raise ValueError('No distinct compositions.')\n    d=float(np.median(distinct))\n    groups=public_groups(x,np.arange(len(x),dtype=np.int64) if sample_ids is None else sample_ids)\n    mask=groups[:,None]==groups[None,:]\n    long=((np.exp(-.5*(distance/d)**2)+diagonal*np.eye(len(x)))/(1+diagonal))*mask\n    short=((np.exp(-.5*(distance/(d/4))**2)+diagonal*np.eye(len(x)))/(1+diagonal))*mask\n    return Prior(x.copy(),long,short,.5*(long+short),d,float(diagonal),groups)\n\n\n@dataclass\nclass History:\n    prior: Prior\n    ids: np.ndarray\n    y: np.ndarray\n    source: np.ndarray | None\n    mean0: np.ndarray\n    variance0: np.ndarray\n    eigenvalues: np.ndarray | None=None\n    source_rotated: np.ndarray | None=None\n    mean_rotated: np.ndarray | None=None\n    gain_rotated: np.ndarray | None=None\n    logdet_source: float | None=None\n\n\ndef prepare_history(prior,ids,y,source=None):\n    \"\"\"Accept only paid rows; no canonical-world/truth handle is available.\"\"\"\n    ids=np.asarray(ids)\n    y=numeric(y,'Paid Y')\n    if ids.ndim!=1 or ids.dtype.kind not in 'iu' or len(ids)!=len(y) or y.ndim!=1 or not 1<=len(ids)<len(prior.x) or len(np.unique(ids))!=len(ids) or np.any(ids<0) or np.any(ids>=len(prior.x)):\n        raise ValueError('Invalid paid history.')\n    ids=ids.astype(np.int64,copy=True)\n    a=prior.target[np.ix_(ids,ids)]\n    la=cholesky(a,lower=True)\n    k=prior.target[:,ids]\n    alpha=cho_solve((la,True),y)\n    solved=cho_solve((la,True),k.T)\n    mean=k@alpha\n    variance=np.diag(prior.target).copy()-np.einsum('ij,ji->i',k,solved)\n    if variance.min()<-1e-8: raise ValueError('Invalid property variance.')\n    variance=np.maximum(variance,0.)\n    mean[ids]=y; variance[ids]=0.\n    h=History(prior,ids,y.copy(),None,mean,variance)\n    if source is None:return h\n    source=numeric(source,'Paid source')\n    if source.shape!=y.shape:raise ValueError('Only paired acquired source allowed.')\n    c=prior.long[np.ix_(ids,ids)]\n    lc=cholesky(c,lower=True)\n    cross=c/np.sqrt(2.)\n    b=cross.T@cho_solve((la,True),cross)\n    b=solve_triangular(lc,b,lower=True)\n    b=solve_triangular(lc,b.T,lower=True).T\n    lam,q=eigh(.5*(b+b.T))\n    if lam.min()<-1e-7 or lam.max()>1+1e-7:raise ValueError('Invalid whitened coupling covariance.')\n    # No eigenvalue clipping: the registered bounded coupling must give SPD W.\n    h.source=source.copy();h.eigenvalues=lam\n    h.source_rotated=q.T@solve_triangular(lc,source,lower=True)\n    h.mean_rotated=q.T@solve_triangular(lc,cross.T@alpha,lower=True)\n    t=prior.long[:,ids]/np.sqrt(2.)-k@cho_solve((la,True),cross)\n    h.gain_rotated=solve_triangular(lc,t.T,lower=True).T@q\n    h.logdet_source=float(2*np.log(np.diag(lc)).sum())\n    return h\n\n\ndef source_loglikelihood(history,rhos):\n    \"\"\"Exact log p(source|Y,rho); dropped log p(Y) is rho-independent.\"\"\"\n    if history.source is None:raise ValueError('No paid source.')\n    rhos=numeric(rhos,'Coupling candidates')\n    if rhos.ndim!=1 or not len(rhos) or np.any(np.abs(rhos)>=1):raise ValueError('Coupling must lie strictly between -1 and1.')\n    denom=1-rhos[:,None]**2*history.eigenvalues\n    if np.any(denom<=0):raise ValueError('Nonpositive source Schur covariance; no retry.')\n    residual=history.source_rotated-rhos[:,None]*history.mean_rotated\n    result=-.5*(len(history.ids)*np.log(2*np.pi)+history.logdet_source+np.log(denom).sum(axis=1)+(residual**2/denom).sum(axis=1))\n    if not np.isfinite(result).all():raise ValueError('Nonfinite likelihood.')\n    return result\n\n\ndef fit_grid(history,grid):\n    \"\"\"Exact finite-grid MLE; ties use declared grid order, no interpolation.\"\"\"\n    grid=numeric(grid,'Predeclared coupling grid')\n    if len(np.unique(grid))!=len(grid):raise ValueError('Duplicate coupling candidates.')\n    values=source_loglikelihood(history,grid)\n    index=int(np.argmax(values))\n    return float(grid[index]),index,values\n\n\ndef posterior(history,rho=0.):\n    if not np.isfinite(rho) or abs(rho)>=1:raise ValueError('Invalid coupling.')\n    if rho==0:return history.mean0.copy(),history.variance0.copy()\n    if history.source is None:raise ValueError('Nonzero coupling requires paid source.')\n    denom=1-rho*rho*history.eigenvalues\n    if np.any(denom<=0):raise ValueError('Invalid Schur covariance.')\n    residual=history.source_rotated-rho*history.mean_rotated\n    mean=history.mean0+rho*(history.gain_rotated@(residual/denom))\n    variance=history.variance0-rho*rho*np.sum(history.gain_rotated**2/denom,axis=1)\n    if not np.isfinite(mean).all() or not np.isfinite(variance).all() or variance.min()<-1e-8:raise ValueError('Invalid posterior; no jitter/retry.')\n    variance=np.maximum(variance,0.);mean[history.ids]=history.y;variance[history.ids]=0.\n    return mean,variance\n\n\ndef expected_improvement(mean,variance,incumbent):\n    mean=numeric(mean,'Mean');variance=numeric(variance,'Variance')\n    if mean.shape!=variance.shape or np.any(variance<0) or not np.isfinite(incumbent):raise ValueError('Invalid EI inputs.')\n    sd=np.sqrt(variance);delta=mean-float(incumbent)\n    z=np.divide(delta,sd,out=np.zeros_like(delta),where=sd>0)\n    return np.maximum(np.where(sd>0,delta*ndtr(z)+sd*np.exp(-.5*z*z)/np.sqrt(2*np.pi),np.maximum(delta,0.)),0.)\n\n\ndef digest(path):return sha256(Path(path).read_bytes()).hexdigest()\ndef source_pins():return {name:digest(HERE/name) for name in RUNTIME}\ndef write_json(path,value):Path(path).write_bytes(canonical(value)+b'\\n')\ndef stream(master,world,name):\n    seed=int.from_bytes(sha256(f'E81|{master}|{world}|{name}'.encode()).digest()[:8],'little')\n    return np.random.Generator(np.random.PCG64(seed))\n\n\nclass MemoryMonitor:\n    def sample(self):\n        if os.name=='nt':\n            import ctypes\n            from ctypes import wintypes\n            class Counters(ctypes.Structure):\n                _fields_=[('cb',wintypes.DWORD),('faults',wintypes.DWORD)]+[(name,ctypes.c_size_t) for name in ['peak','working','quota_peak_paged','quota_paged','quota_peak_nonpaged','quota_nonpaged','pagefile','peak_pagefile']]\n            value=Counters();value.cb=ctypes.sizeof(value)\n            ctypes.windll.kernel32.GetCurrentProcess.restype=wintypes.HANDLE\n            ctypes.windll.psapi.GetProcessMemoryInfo.argtypes=[wintypes.HANDLE,ctypes.POINTER(Counters),wintypes.DWORD]\n            if not ctypes.windll.psapi.GetProcessMemoryInfo(ctypes.windll.kernel32.GetCurrentProcess(),ctypes.byref(value),value.cb):raise OSError('Working set query failed.')\n            self.peak=max(self.peak,int(value.peak));return\n        rows={}\n        for p in Path('/proc').iterdir():\n            if not p.name.isdigit():continue\n            try:\n                v=dict(line.split(':',1) for line in (p/'status').read_text().splitlines() if ':' in line)\n                rows[int(p.name)]=(int(v['PPid']),int(v.get('VmRSS','0 kB').split()[0])*1024)\n            except (OSError,KeyError,ValueError):pass\n        pids={os.getpid()}\n        while True:\n            new=pids|{pid for pid,(parent,_) in rows.items() if parent in pids}\n            if new==pids:break\n            pids=new\n        self.peak=max(self.peak,sum(rows.get(pid,(0,0))[1] for pid in pids))\n    def __enter__(self):\n        self.stop=threading.Event();self.peak=0;self.sample()\n        def sample():\n            while not self.stop.is_set():\n                self.sample();self.stop.wait(.05)\n        self.thread=threading.Thread(target=sample,daemon=True);self.thread.start();return self\n    def __exit__(self,*_):self.stop.set();self.thread.join();self.sample()\n\n\ndef make_world(prior,factors,world,*,master):\n    \"\"\"Only a reviewed execution calls this generator; purpose streams are distinct.\"\"\"\n    xi=np.stack([stream(master,world,name).standard_normal(len(prior.x)) for name in ('long_innovation','short_innovation','independent_innovation')])\n    long=factors[0]@xi[0];short=factors[1]@xi[1];independent=factors[0]@xi[2]\n    values=np.stack(((long+short)/np.sqrt(2),.8*long+.6*independent,independent))\n    initial=matched_initial(prior.groups,stream(master,world,'starts'))\n    return xi,values,initial\n\n\ndef simulate(prior,values,initial):\n    \"\"\"Commit/query chronology; each selector receives only its paid histories.\"\"\"\n    if len(prior.x)>255 or values.shape!=(3,len(prior.x)):raise ValueError('Invalid compact world.')\n    initial=np.asarray(initial)\n    if initial.shape!=(6,) or len(np.unique(initial))!=6 or np.any(initial>=len(prior.x)):raise ValueError('Invalid matched six starts.')\n    trace={name:np.zeros(shape,dtype=dtype) for name,(dtype,shape) in TRACE.items()}\n    trace['grid_index'][:]=255\n    # Known-independent receives exactly rho0 and reuses the exact baseline path.\n    for arm in [0,1,2,4]:\n        ids=[];paid_y=[];paid_source=[]\n        for count in range(20):\n            if count<6:candidate=int(initial[count])\n            else:\n                step=count-6\n                h=prepare_history(prior,np.asarray(ids,np.int64),paid_y,paid_source if arm else None)\n                if arm in [2,4]:\n                    rho,index,ll=fit_grid(h,GRID);trace['grid_index'][arm,step]=index\n                    trace['best_conditional_loglikelihood'][arm,step]=ll[index]\n                else:rho=.8 if arm==1 else 0.\n                mean,variance=posterior(h,rho);ei=expected_improvement(mean,variance,max(paid_y))\n                eligible=np.setdiff1d(np.arange(len(prior.x)),ids);order=np.lexsort((eligible,-ei[eligible]));top=eligible[order[:2]];candidate=int(top[0])\n                trace['top2_ids'][arm,step]=top;trace['top2_ei'][arm,step]=ei[top]\n                trace['rho'][arm,step]=rho;trace['exact_ties'][arm,step]=np.sum(ei[eligible]==ei[candidate])\n            if candidate in ids:raise ValueError('Repeated candidate.')\n            # No truth or source for this candidate was accessed by the selector.\n            ids.append(candidate);paid_y.append(float(values[0,candidate]))\n            if arm:paid_source.append(float(values[1 if arm in [1,2] else 2,candidate]))\n            trace['candidate_ids'][arm,count]=candidate\n        receipt={'ids':array_sha(trace['candidate_ids'][arm]),'y':array_sha(np.asarray(paid_y,np.float64)),\n                 'source':array_sha(np.asarray(paid_source,np.float64)),\n                 'decisions':{name:array_sha(trace[name][arm]) for name in ['top2_ids','top2_ei','rho','grid_index','best_conditional_loglikelihood','exact_ties']}}\n        trace['history_sha'][arm]=sha256(canonical(receipt)).hexdigest().encode()\n    for name in TRACE:\n        if name not in ['history_sha','confirmed_regret']:trace[name][3]=trace[name][0]\n    ids=trace['candidate_ids'][3]\n    trace['history_sha'][3]=sha256(canonical({'ids':array_sha(ids),'y':array_sha(values[0,ids]),'source':array_sha(values[2,ids]),\n        'decisions':{name:array_sha(trace[name][3]) for name in ['top2_ids','top2_ei','rho','grid_index','best_conditional_loglikelihood','exact_ties']}})).hexdigest().encode()\n    # Evaluator-only full-pool maximum after all five paths are sealed.\n    maximum=float(values[0].max())\n    trace['confirmed_regret']=maximum-np.maximum.accumulate(values[0,trace['candidate_ids']],axis=1)\n    return trace\n\n\ndef literal_bound():\n    w=SETTINGS['world_count'];n=SETTINGS['pool_size']\n    trace=w*sum(np.dtype(d).itemsize*int(np.prod(s)) for d,s in TRACE.values())\n    worlds=w*(3*n*8+6+64+3*3*8) # canonical Y/two sources, IDs, normal SHA, fixed normal witnesses\n    priors=(5*n*n+n*3)*8+2*n*8 # long/short/target/factors, site IDs/group labels\n    bootstrap=(8*w+8*SETTINGS['bootstrap_replicates'])*8\n    headers=(len(TRACE)+6+8+2)*1024\n    reserve=5*1024**2\n    total=trace+worlds+priors+bootstrap+headers+reserve\n    return {'trace_array_bytes':trace,'world_array_bytes':worlds,'prior_array_bytes':priors,\n            'bootstrap_array_upper_bytes':bootstrap,'npz_header_upper_bytes':headers,\n            'metadata_logs_zip_directory_reserve_bytes':reserve,\n            'uncompressed_upper_bytes':total,'zip_upper_bytes_no_compression_credit':total+total//1000+65536}\n\n\ndef contrasts(regret):\n    r=np.asarray(regret);comp=r[:,0]\n    dkc=comp-r[:,1];dlc=comp-r[:,2];dki=comp-r[:,3];dli=comp-r[:,4]\n    return {'D_known_coupled':dkc,'D_learned_coupled':dlc,'D_known_independent':dki,'D_learned_independent':dli,\n            'B_known':dkc-dki,'B_learned':dlc-dli,'B_known_minus_B_learned':dkc-dki-dlc+dli,\n            'direct_coupled_known_minus_learned':dkc-dlc}\n\n\ndef summarize(regret,*,replicates=None):\n    metrics=contrasts(regret);names=list(metrics);v=np.column_stack(list(metrics.values()))\n    b=SETTINGS['bootstrap_replicates'] if replicates is None else replicates\n    rng=stream(SETTINGS['bootstrap_master'],0,'primary_bootstrap');draws=np.empty((b,len(names)))\n    for start in range(0,b,64):\n        count=min(64,b-start);indices=rng.integers(0,len(v),size=(count,len(v)),dtype=np.int64)\n        draws[start:start+count]=v[indices].mean(axis=1)\n    rows={name:{'mean':float(v[:,j].mean()),'paired_pointwise_interval':np.quantile(draws[:,j],[.025,.975],method='linear').tolist()} for j,name in enumerate(names)}\n    for name,row in rows.items():\n        row['threshold']=.05 if name in ['D_known_coupled','D_learned_coupled','B_known','B_learned'] else 0.\n    known=all(rows[name]['paired_pointwise_interval'][0]>.05 for name in ['D_known_coupled','B_known'])\n    learned=all(rows[name]['paired_pointwise_interval'][0]>.05 for name in ['D_learned_coupled','B_learned'])\n    bottleneck=known and all(rows[name]['paired_pointwise_interval'][0]>0 for name in ['B_known_minus_B_learned','direct_coupled_known_minus_learned'])\n    return {'contrasts':rows,'absolute_mean_terminal_regret':{name:float(np.mean(regret[:,j])) for j,name in enumerate(ARMS)},\n            'known_capability_supported':known,'learned_capability_supported':learned,'estimation_bottleneck_supported':bottleneck,\n            'individual_worthwhile_requirements_excluded':{name:bool(rows[name]['paired_pointwise_interval'][1]<.05) for name in ['D_known_coupled','D_learned_coupled','B_known','B_learned']},\n            'bootstrap_replicates':b,'independent_worlds':len(v),'reduction_positive_is_favorable':True},draws\n\n\ndef validate_config(config):\n    required={'schema_version','phase','implementation_sha256','inputs_sha256','settings','pool_size','expected_episodes','stage_binding'}\n    if set(config)!=required or config['schema_version']!='p5_e81_independent_patterns_v1' or config['phase']!='independent_pattern_complexity' or config['implementation_sha256']!=source_pins() or config['settings']!=SETTINGS or config['pool_size']!=177 or config['expected_episodes']!=4096*5:raise ValueError('Wrong exact E81 config/source/settings.')\n    for name,value in config['inputs_sha256'].items():\n        p=(HERE/name).resolve()\n        if not p.is_relative_to(HERE) or p.suffix.lower() not in ['.json','.md','.py'] or digest(p)!=value:raise ValueError('Changed/unbound metadata.')\n    for role in ['scientific_spec','resource_profile','input_binding']:\n        b=config['stage_binding']\n        if config['inputs_sha256'].get(b[role+'_path'])!=b[role+'_sha256']:raise ValueError('Missing binding.')\n    spec=json.loads((HERE/config['stage_binding']['scientific_spec_path']).read_text(encoding='utf-8-sig'))\n    if spec['settings']!=SETTINGS or spec['implementation_sha256']!=source_pins():raise ValueError('Scientific specification mismatch.')\n    binding=json.loads((HERE/config['stage_binding']['input_binding_path']).read_text(encoding='utf-8-sig'))\n    if binding['experiment_number']!=81 or binding['worker_path']!='data/geometry.npz' or binding['sha256']!='21d71b1e28acb3694f08cab0c92cf66f6125aacdf57d7165ed145a06bc74d2b9' or binding['bytes']!=4573:raise ValueError('Wrong fixed public geometry binding.')\n    profile=json.loads((HERE/config['stage_binding']['resource_profile_path']).read_text(encoding='utf-8-sig'))\n    if profile['implementation_sha256']!=source_pins() or profile['implementation_sha256_before']!=source_pins() or profile['implementation_sha256_after']!=source_pins() or profile['settings']!=SETTINGS or profile['literal_bound']!=literal_bound() or profile['all_resource_checks_pass'] is not True or not 0<profile['runtime_projection_seconds']<=2100 or not 0<profile['aggregate_peak_rss_upper_bytes']<=12*1024**3:raise ValueError('Resource proof nonpass.')\n    for name,value in profile['basis_sha256'].items():\n        if config['inputs_sha256'].get(name)!=value:raise ValueError('Unbound fabricated resource basis.')\n    return True\n\n\n_CACHE=None\n_LIMIT=None\ndef initialize(prior,factors):\n    global _CACHE,_LIMIT\n    _CACHE=(prior,factors);_LIMIT=threadpool_limits(limits=1)\n\ndef task(world):\n    prior,factors=_CACHE\n    xi,values,initial=make_world(prior,factors,world,master=SETTINGS['start_master'])\n    return world,array_sha(xi),xi[:,[0,1,len(prior.x)-1]],values,initial,simulate(prior,values,initial)\n\n\ndef main():\n    started=perf_counter()\n    if len(sys.argv)!=3:raise SystemExit('Usage: python -B e81_science.py config.json <empty-evidence-folder>')\n    config_path=Path(sys.argv[1]).resolve();config=json.loads(config_path.read_text(encoding='utf-8-sig'));validate_config(config);before=source_pins()\n    output=Path(sys.argv[2]).resolve();output.mkdir(parents=True,exist_ok=True)\n    if any(output.iterdir()):raise ValueError('Evidence directory must be empty.')\n    if os.name!='posix' or not os.environ.get('SLURM_JOB_ID','').isdigit() or int(os.environ.get('SLURM_JOB_ID','0'))<=0:raise ValueError('Scientific run requires reviewed Slurm allocation.')\n    binding=json.loads((HERE/config['stage_binding']['input_binding_path']).read_text(encoding='utf-8-sig'))\n    path=(HERE/binding['worker_path']).resolve()\n    if not path.is_relative_to(HERE) or path.stat().st_size!=binding['bytes'] or digest(path)!=binding['sha256']:raise ValueError('Geometry SHA/size before decode.')\n    with np.load(path,allow_pickle=False) as data:\n        if set(data.files)!={'composition','sample_ids'}:raise ValueError('Geometry-only payload required.')\n        x=np.array(data['composition'],dtype=np.float64);sample_ids=np.array(data['sample_ids'])\n    if x.shape!=(177,3) or not np.isfinite(x).all() or np.any(x<0) or not np.allclose(x.sum(axis=1),1,rtol=0,atol=1e-12) or sample_ids.shape!=(177,) or sample_ids.dtype.kind not in 'iu' or len(np.unique(sample_ids))!=177:raise ValueError('Wrong geometry schema.')\n    with threadpool_limits(limits=1):\n        prior=build_prior(x,diagonal=SETTINGS['component_diagonal'],sample_ids=sample_ids);factors=(cholesky(prior.long,lower=True),cholesky(prior.short,lower=True))\n    w=SETTINGS['world_count'];n=len(x)\n    normal_sha=np.empty(w,dtype='S64');normal_witness=np.empty((w,3,3));values=np.empty((w,3,n));initials=np.empty((w,6),np.uint8)\n    traces={name:np.empty((w,)+shape,dtype=dtype) for name,(dtype,shape) in TRACE.items()}\n    print(json.dumps({'stage':'worlds_started','world_count':w}),flush=True)\n    memory=MemoryMonitor();memory.__enter__()\n    with ProcessPoolExecutor(max_workers=8,initializer=initialize,initargs=(prior,factors)) as pool:\n        for k,(world,xi_sha,witness,canonical_world,initial,t) in enumerate(pool.map(task,range(w),chunksize=8),1):\n            normal_sha[world]=xi_sha.encode();normal_witness[world]=witness;values[world]=canonical_world;initials[world]=initial\n            for name in TRACE:traces[name][world]=t[name]\n            if k%256==0:print(json.dumps({'stage':'worlds_completed','completed':k}),flush=True)\n    np.savez_compressed(output/'geometry_priors.npz',composition=x,sample_ids=sample_ids,groups=prior.groups,long=prior.long,short=prior.short,target=prior.target,long_factor=factors[0],short_factor=factors[1])\n    np.savez_compressed(output/'worlds.npz',normal_host_sha=normal_sha,normal_witness=normal_witness,canonical_values=values,initial_ids=initials)\n    np.savez_compressed(output/'traces.npz',**traces)\n    primary,draws=summarize(traces['confirmed_regret'][:,:,-1]);write_json(output/'primary_contrasts.json',primary)\n    np.savez_compressed(output/'bootstrap.npz',replicate_contrasts=draws)\n    summary={'status':'science_complete','completed_worlds':w,'completed_episodes':5*w,'arms':list(ARMS),\n             'distance':prior.distance,'canonical_value_axis':['target','coupled_source','independent_source'],\n             'innovation_axis':['long_innovation','short_innovation','independent_innovation'],\n             'normal_witness_indices':[0,1,176],'group_counts':np.bincount(prior.groups,minlength=4).tolist(),\n             'normal_replay_scope':'full normals independently regenerated numerically; retained fixed witnesses checked within1adjacentfloat64; full normal SHA producing-host provenance',\n             'known_zero_exact_path_identity':bool(np.array_equal(traces['candidate_ids'][:,0],traces['candidate_ids'][:,3])),\n             'primary_file':'primary_contrasts.json','absolute_mean_terminal_regret':primary['absolute_mean_terminal_regret'],\n             'scope':'independent synthetic known-model worlds; no measured material performance claim'}\n    if not summary['known_zero_exact_path_identity']:raise ValueError('Knownzero identity failed.')\n    write_json(output/'summary.json',summary)\n    write_json(output/'source_snapshot.json',{'implementation_sha256':source_pins(),'config_sha256':digest(config_path),'settings':SETTINGS,'inputs_sha256':config['inputs_sha256'],'literal_bound':literal_bound()})\n    write_json(output/'diagnostics.json',{'all_structural_checks_pass':True,'new_physical_measurements':0})\n    memory.__exit__()\n    if memory.peak<=0 or memory.peak>12*1024**3:raise ValueError('Aggregate RSS bound exceeded.')\n    raw=sum(p.stat().st_size for p in output.rglob('*') if p.is_file())\n    if before!=source_pins() or raw+1024**2>literal_bound()['uncompressed_upper_bytes']:raise ValueError('Source/literal size guard exceeded.')\n    artifacts={p.relative_to(output).as_posix():{'bytes':p.stat().st_size,'sha256':digest(p)} for p in sorted(output.rglob('*')) if p.is_file()}\n    manifest={'config_sha256':digest(config_path),'implementation_sha256':source_pins(),'input_sha256':config['inputs_sha256'],\n              'artifacts':artifacts,'completed_episodes':5*w,'new_physical_measurements':0}\n    write_json(output/'artifact_manifest.json',manifest)\n    write_json(output/'execution_environment.json',{'artifact_manifest_sha256':digest(output/'artifact_manifest.json'),\n               'elapsed_seconds':perf_counter()-started,'aggregate_peak_rss_bytes':memory.peak,'python':platform.python_version()})\n    print(json.dumps({'stage':'complete','completed_worlds':w,'elapsed_seconds':perf_counter()-started}),flush=True)\n\n\nif __name__=='__main__':\n    for name in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS']:os.environ[name]='1'\n    main()\n",
+            "resource_profile": {
+              "aggregate_peak_rss_upper_bytes": 2147483648,
+              "all_resource_checks_pass": true,
+              "basis_sha256": {
+                "resource_fixture.py": "62aefd60d09f0594eebe344d06b9b58589cfbc92d3aebaa86ab749696c7f51f7"
+              },
+              "fixture": {
+                "complete_five_arm_worlds": 4,
+                "master": 902612128103,
+                "planner_threads": 1,
+                "python": "3.11.18",
+                "single_process_peak_rss_bytes": 66347008,
+                "single_world_wall_seconds": [
+                  0.0557482999865897,
+                  0.05044749999069609,
+                  0.05124030000297353,
+                  0.05506710000918247
+                ],
+                "source": "fabricated177 random-simplex geometry, no measured data decode"
+              },
+              "implementation_sha256": {
+                "e81_science.py": "62ddecfe94bb3cbe2f18b9ccfd09c05bbc93d98e04d6485c04c1ab34dcf94924"
+              },
+              "implementation_sha256_after": {
+                "e81_science.py": "62ddecfe94bb3cbe2f18b9ccfd09c05bbc93d98e04d6485c04c1ab34dcf94924"
+              },
+              "implementation_sha256_before": {
+                "e81_science.py": "62ddecfe94bb3cbe2f18b9ccfd09c05bbc93d98e04d6485c04c1ab34dcf94924"
+              },
+              "literal_bound": {
+                "bootstrap_array_upper_bytes": 1542144,
+                "metadata_logs_zip_directory_reserve_bytes": 5242880,
+                "npz_header_upper_bytes": 25600,
+                "prior_array_bytes": 1260240,
+                "trace_array_bytes": 15319040,
+                "uncompressed_upper_bytes": 41371344,
+                "world_array_bytes": 17981440,
+                "zip_upper_bytes_no_compression_credit": 41478251
+              },
+              "native_geometry_decodes": 0,
+              "projection_formula": "4*max(four complete fabricated world walls)*4096/8 +300 seconds",
+              "runtime_projection_seconds": 414.1725183725357,
+              "runtime_scope": "conservative projection, not a measured4096world rehearsal; assumes eight independent one-thread workers",
+              "schema_version": "p5_e81_fabricated_resource_v1",
+              "scientific_worlds_generated": 0,
+              "settings": {
+                "BLAS_threads": 1,
+                "arms": [
+                  "composition_ei",
+                  "known_coupled_ei",
+                  "learned_coupled_ei",
+                  "known_independent_ei",
+                  "learned_independent_ei"
+                ],
+                "bootstrap_interpretation": "paired whole-world pointwise 95% intervals; no population inference for measured material libraries",
+                "bootstrap_master": 202612128102,
+                "bootstrap_quantiles": [
+                  0.025,
+                  0.975
+                ],
+                "bootstrap_replicates": 20000,
+                "bootstrap_stream": "E81|202612128102|0|primary_bootstrap",
+                "component_diagonal": 1e-08,
+                "component_kernel": "squared_exponential",
+                "coupled_source": ".8 L+.6 U",
+                "coupling_grid": [
+                  0.0,
+                  -0.02,
+                  0.02,
+                  -0.04,
+                  0.04,
+                  -0.06,
+                  0.06,
+                  -0.08,
+                  0.08,
+                  -0.1,
+                  0.1,
+                  -0.12,
+                  0.12,
+                  -0.14,
+                  0.14,
+                  -0.16,
+                  0.16,
+                  -0.18,
+                  0.18,
+                  -0.2,
+                  0.2,
+                  -0.22,
+                  0.22,
+                  -0.24,
+                  0.24,
+                  -0.26,
+                  0.26,
+                  -0.28,
+                  0.28,
+                  -0.3,
+                  0.3,
+                  -0.32,
+                  0.32,
+                  -0.34,
+                  0.34,
+                  -0.36,
+                  0.36,
+                  -0.38,
+                  0.38,
+                  -0.4,
+                  0.4,
+                  -0.42,
+                  0.42,
+                  -0.44,
+                  0.44,
+                  -0.46,
+                  0.46,
+                  -0.48,
+                  0.48,
+                  -0.5,
+                  0.5,
+                  -0.52,
+                  0.52,
+                  -0.54,
+                  0.54,
+                  -0.56,
+                  0.56,
+                  -0.58,
+                  0.58,
+                  -0.6,
+                  0.6,
+                  -0.62,
+                  0.62,
+                  -0.64,
+                  0.64,
+                  -0.66,
+                  0.66,
+                  -0.68,
+                  0.68,
+                  -0.7,
+                  0.7,
+                  -0.72,
+                  0.72,
+                  -0.74,
+                  0.74,
+                  -0.76,
+                  0.76,
+                  -0.78,
+                  0.78,
+                  -0.8,
+                  0.8,
+                  -0.82,
+                  0.82,
+                  -0.84,
+                  0.84,
+                  -0.86,
+                  0.86,
+                  -0.88,
+                  0.88,
+                  -0.9,
+                  0.9,
+                  -0.92,
+                  0.92,
+                  -0.94,
+                  0.94,
+                  -0.96,
+                  0.96,
+                  -0.98,
+                  0.98
+                ],
+                "coupling_ties": "smallest absolute value, then smaller signed value",
+                "covariance_mask": "zero only cross-group entries in BOTH normalized component kernels; within-group values/diagonals unchanged",
+                "distance": "median strictly nonzero upper-triangle Euclidean composition distances",
+                "endpoint": "terminal confirmed simple regret at20 only; trajectories audit only",
+                "experiment_budget": 20,
+                "group_count": 4,
+                "group_rule": "sort forward Zn/Sn/Ti composition tuple then physical siteID; group=rank modulo4",
+                "independent_source": "U",
+                "initial_count": 6,
+                "long_length_multiplier": 1.0,
+                "marginals": "fixed zero means/unit variances/kernels; no marginal estimation or scaling",
+                "normal_replay": "regenerate complete streams and replay canonicalworld numerically;1adjacentfloat64 claim only on retained witnesses; full normal SHA host provenance",
+                "normal_witness_indices": [
+                  0,
+                  1,
+                  176
+                ],
+                "pool_size": 177,
+                "privacy": "public geometry and synthetic worlds only; no measured target or spectra",
+                "raw_cap_bytes": 134217728,
+                "short_length_multiplier": 0.25,
+                "source_scope": "known fixed scalar projection; not learned measured-XRD representation",
+                "start_master": 202612128101,
+                "starts_rule": "one uniform site in each group in group order0,1,2,3 from starts RNG, then first2 of its permutation of all remaining IDs",
+                "stream": "E81|master|world|name; first8 SHA256 bytes little-endian PCG64",
+                "target": "(L+S)/sqrt(2)",
+                "unit_variance_normalization": "(RBF+1e-8 I)/(1+1e-8)",
+                "worker_seconds": 2400,
+                "workers": 8,
+                "world_count": 4096,
+                "worthwhile_reduction": 0.05,
+                "zip_cap_bytes": 67108864
+              }
+            },
+            "input_binding": {
+              "experiment_number": 81,
+              "worker_path": "data/geometry.npz",
+              "sha256": "21d71b1e28acb3694f08cab0c92cf66f6125aacdf57d7165ed145a06bc74d2b9",
+              "bytes": 4573,
+              "source": "Public geometry only; exact source declared in the reviewed design."
+            },
+            "execution": "One reserved bounded Locust allocation with staged code and data SHA, exact scope independently reviewed before submit.",
+            "verified_outcomes": "None inspected or generated before this review."
+          }
+        }
+      }
+    ]
+  },
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Select the four-batch composition-transfer test for Experiment 81. In Experiment 80, composition-only expected improvement (EI) finished with mean simple regret of 0.01194. Even a policy that found the optimum in every world could therefore gain at most 0.01194 on those worlds, below the registered 0.05 margin. Limiting transfer across batches tests whether enough regret remains at measurement 20 for a correctly paired source to help, while keeping the coupling estimators fixed.",
+        "evidence_ids": [
+          "p5:e80:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 80 compared five policies across 4,096 independent synthetic worlds. Within each world, the policies shared the target, six initial sites and 20-measurement budget. The informative and independent sources had the same marginal law. Known zero coupling reproduced the composition-only trajectory in every world. With the informative source, known coupling reduced mean regret by 0.00094 and learned coupling increased it by 0.00261. Learning also increased regret by 0.00293 with an independent source. The known-minus-learned difference in pairing benefit was 0.00062, with a paired 95% interval of [−0.00220, 0.00340]. This leaves the contribution of coupling estimation to the pairing benefit unresolved.",
+        "evidence_ids": [
+          "p5:e80:published-result"
+        ]
+      },
+      {
+        "claim": "Earlier experiments leave both decision opportunity and the value of correct pairing in play. In synthetic Experiment 75, the true residual source improved mean regret by 0.0498 under a flat known mean, close to the 0.05 margin. In measured Experiment 78, omitting one start could reverse either terminal contrast. In measured Experiment 79, intact pairing beat the average of eight shuffled maps on five wafers, tied on eight and lost on nine. These results leave open which target conditions would make acquired XRD worthwhile.",
+        "evidence_ids": [
+          "p5:e75-controlled",
+          "p5:e78-terminal",
+          "p5:e79-terminal"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "Experiment 81 has no supplied outcome. On the 177 public compositions, fix four balanced, interleaved, publicly labeled batches before generating outcomes. Set cross-batch covariance to zero for both long- and short-range GP components. Preserve within-batch kernels, flat means, unit marginal target SD and the 0.8 and zero source-coupling conditions.",
+      "Within each fresh world, verify that the five policies share the target draw and the same six outcome-blind initial sites covering all four batches. Record the world and start seeds so those matches can be checked. Give each policy 20 property measurements including the six starts, and reveal the structural readout only after site commitment. Treat true coupling as an evaluator-only benchmark.",
+      "Report all five absolute mean final best-observed simple regrets. For each coupling method, report paired intervals for the gain over composition EI and for the gain of the informative source over its independent control. Judge worthwhile benefit against 0.05 target SD. The composition-only mean regret gives the largest attainable mean direct gain on the sampled worlds.",
+      "The batch intervention changes the joint target law. Experiment 81 can establish a scenario-dependent mechanism for an acquired synthetic scalar readout. Transfer to measured XRD remains an open question."
+    ],
+    "competing_explanations": [
+      "Composition alone may still locate near-optimal sites within 20 measurements. A baseline mean regret below 0.05 would again make a worthwhile direct gain unattainable on the sampled worlds, leaving source usefulness under greater opportunity unresolved.",
+      "Limited transfer may leave sufficient regret while the acquired readout carries little information that improves the remaining site choices. If the baseline ceiling exceeds 0.05 and the known-coupling intervals exclude worthwhile direct and pairing gains, that would support this explanation for the specified policy and law.",
+      "The readout may guide selection when coupling is known, while fitting coupling from acquired observations loses that benefit. Worthwhile known direct and pairing gains, together with a positive paired interval for known-minus-learned pairing benefit, would support an estimation bottleneck. Similar learned-policy losses under both source conditions would instead point to a general cost of fitting coupling and motivate a later test of integrated coupling uncertainty."
+    ]
+  }
+}

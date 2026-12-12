@@ -1,0 +1,18 @@
+{
+  "status": "released",
+  "experiment_number": 81,
+  "reviewer_outcomes_blinded_at_release": true,
+  "execution_began_before_wrapper_release": true,
+  "scientific_source_sha256": "62ddecfe94bb3cbe2f18b9ccfd09c05bbc93d98e04d6485c04c1ab34dcf94924",
+  "config_sha256": "6bcdb05aba4dab34b8ebc63bf67eb6d80f234a1438bb238f66fbb5ab316324d0",
+  "files_sha256": {
+    "audit_e81.py": "f2b8d4274e993e899288ec41c8cc8a10b39a0235992c5a142783a81dbab1ba6e",
+    "e81_independent_math.py": "8dc384e1beed3f4abc706286af0b4f844739b709657a7a13529071475dc2fa30",
+    "e81_transport_audit.py": "d8e18937081b88069a8b685f304c5dc5133fc5124a991181a3a96d56b8ff3f89",
+    "test_e81_independent.py": "5a8a49cb3dc7db7e9aff2714e62e075fefcca779e26a24195d80c76e594073d6",
+    "AUDIT_PLAN.md": "4cb7b534469d874e72160da5961d4f92ffe5c7edf64a7642280940df8125b44e",
+    "AUDIT_SUBSET.json": "a8b13bc172d5ff406ccd75c5011b92ff18eb8ad2c57173a5fcfff7cfb309e6ae",
+    "IMPLEMENTATION_CHECKS.json": "aec9509fe44ae98be34de4dceea8cf4b082f5c64b50f0d960df617e757e208e1"
+  },
+  "scope": "Outcome-blind independent audit; all canonical-world generation/regrets/paths/seals/bootstrap and known-zero prefixes; fixed64-world nonzero/grid replay. Normal one-ULP verification covers retained witnesses only."
+}

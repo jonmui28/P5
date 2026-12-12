@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "14afe3e3ab36651e04cf36c1f6836273b38922f0812a2940449bb002b54d100a",
+  "created_at": "2026-12-12T08:03:01.552079+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "0e8cd465c0f23c8296d86b8dafcc763fb2c65253e636f17de15ff15f44292bb4",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Choose Experiment 82 to test whether increasing source–target coupling from 0.80 to 0.96 makes correctly paired structural measurements worthwhile under the Experiment 81 four-batch law. Experiment 81 left 0.18326 target standard deviations of mean terminal regret under composition-only expected improvement (EI). Even with known coupling, the paired source reduced regret by only 0.03600 (paired 95% interval 0.02651 to 0.04547), below the registered 0.05 margin. This gives Experiment 82 a reference condition with both a measured benefit and room for a larger one.\",\n      \"evidence_ids\": [\"p5:e81:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 81 shows why Experiment 82 needs both controls. Learning the coupling reduced regret by 0.02133 versus composition EI (0.01223 to 0.03043). Its larger gain of 0.04660 versus an independent source (0.03653 to 0.05668) included the 0.02527 increase in regret caused by fitting that independent source. Only the pairing interval crossed 0.05. Known coupling outperformed learned coupling on the informative source, but the registered estimation-bottleneck criterion was unmet.\",\n      \"evidence_ids\": [\"p5:e81:published-result\"]\n    },\n    {\n      \"claim\": \"Within each of Experiments 80 and 81, source conditions shared the target and source marginal law, and all five policies shared six initial sites and a 20-property-measurement budget. Experiment 80's baseline regret of 0.01194 made a mean gain of 0.05 impossible on its sampled worlds. Experiment 81 changed both the target law and the starting design, so the difference between experiments cannot isolate the effect of batch structure.\",\n      \"evidence_ids\": [\"p5:e80:published-result\", \"p5:e81:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The decision-changing question is whether stronger coupling raises the direct gain over composition EI to 0.05. Use about 2,048 fresh matched worlds. Within each world, reuse the exact target, six initial sites and property values, and random innovations across coupling strengths. Hold the source covariance fixed. Reveal a site's structural readout only after committing to the site, and score best-observed simple regret after 20 property measurements, including the six starts.\",\n    \"At each strength, estimate direct gain versus composition EI and pairing gain versus the matched independent source for both known and learned coupling. Report paired intervals for each gain against 0.05 and for the 0.96-minus-0.80 difference against zero. A positive strength effect can still leave the absolute gain below the worthwhile margin.\",\n    \"Experiment 82 would test a generated structural readout. Whether measured XRD provides comparably informative variation remains open. In Experiment 78, omitting one start could reverse both measured contrasts. Experiment 79 recorded mixed wafer-level results against shuffled readouts.\"\n  ],\n  \"competing_explanations\": [\n    \"If both direct and pairing gains clear 0.05 at 0.96 and increase relative to 0.80 with known coupling, the reference coupling strength limited performance under this law. If only the known-coupling policy clears the margin, the acquired-data fit becomes a candidate limitation. Its independent-source performance helps distinguish fitting harm from lost informative-source benefit.\",\n    \"If even known coupling at 0.96 stays below the margin with a sufficiently narrow interval, the broad target component observed by the source may contribute too little to choosing the best site by measurement 20. A later matched comparison of short- and long-component readouts would distinguish that explanation. An interval spanning 0.05 would leave the strength test unresolved.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "fac3c2a7dd2d88ed12c46cbd2a0ef67bb12322395f1edd8b7038e64ea703b304",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"conditional-coupling-strength\",\n  \"question\": null,\n  \"rationale\": \"Use one of the five remaining slots for Experiment 82. Experiment 81 left 0.18326 target standard deviations of mean terminal regret under composition-only expected improvement (EI). At coupling 0.80, even EI given the true coupling gained only 0.03600 over composition EI (paired 95% interval 0.02651 to 0.04547), below the registered 0.05 margin. Learned coupling gained 0.02133 over composition EI. Its larger pairing gain of 0.04660 included the 0.02527 regret increase from fitting an independent source, so both controls matter. Compare coupling 0.80 and 0.96 in 2,048 fresh matched worlds under the E81 four-batch law. Within each world, reuse the exact target, six starting sites and property values, and latent innovations. Vary the mixing weights of the same two long-range fields to hold source covariance fixed. Reveal each structural readout only after site commitment. Score best-observed simple regret after 20 property measurements, including the six starts. For both the known-coupling benchmark and the policy that learns coupling on the fixed grid from acquired data, report paired 95% intervals for gains over composition EI and the matched independent source at each strength, and for each gain’s change from 0.80 to 0.96. The inference applies to the generated structural readout. Transfer to measured XRD remains open.\",\n  \"evidence_ids\": [\n    \"p5:e81:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"If both known-coupling gains at 0.96 have lower interval bounds above 0.05 and their increases from 0.80 have lower bounds above zero, stronger coupling makes pairing worthwhile under this law. The same pattern for learned coupling would show that the acquired-data policy realizes that benefit.\",\n    \"If known coupling clears both margins but learned coupling falls below one, compare the policies directly on the informative source and inspect learned independent-source regret against composition EI. A gap on the informative source supports a cost of estimating coupling. Elevated independent-source regret explains how the learned pairing gain can exceed its direct gain.\",\n    \"If the known-coupling direct gain at 0.96 has an upper bound below 0.05, stronger coupling to the broad target component is insufficient at this budget, even if the gain increases. An interval spanning 0.05 leaves practical benefit unresolved. An interval for the strength difference spanning zero leaves the effect of increasing coupling unresolved.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Choose Experiment 82 to test whether increasing source–target coupling from 0.80 to 0.96 makes correctly paired structural measurements worthwhile under the Experiment 81 four-batch law. Experiment 81 left 0.18326 target standard deviations of mean terminal regret under composition-only expected improvement (EI). Even with known coupling, the paired source reduced regret by only 0.03600 (paired 95% interval 0.02651 to 0.04547), below the registered 0.05 margin. This gives Experiment 82 a reference condition with both a measured benefit and room for a larger one.",
+        "evidence_ids": [
+          "p5:e81:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 81 shows why Experiment 82 needs both controls. Learning the coupling reduced regret by 0.02133 versus composition EI (0.01223 to 0.03043). Its larger gain of 0.04660 versus an independent source (0.03653 to 0.05668) included the 0.02527 increase in regret caused by fitting that independent source. Only the pairing interval crossed 0.05. Known coupling outperformed learned coupling on the informative source, but the registered estimation-bottleneck criterion was unmet.",
+        "evidence_ids": [
+          "p5:e81:published-result"
+        ]
+      },
+      {
+        "claim": "Within each of Experiments 80 and 81, source conditions shared the target and source marginal law, and all five policies shared six initial sites and a 20-property-measurement budget. Experiment 80's baseline regret of 0.01194 made a mean gain of 0.05 impossible on its sampled worlds. Experiment 81 changed both the target law and the starting design, so the difference between experiments cannot isolate the effect of batch structure.",
+        "evidence_ids": [
+          "p5:e80:published-result",
+          "p5:e81:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The decision-changing question is whether stronger coupling raises the direct gain over composition EI to 0.05. Use about 2,048 fresh matched worlds. Within each world, reuse the exact target, six initial sites and property values, and random innovations across coupling strengths. Hold the source covariance fixed. Reveal a site's structural readout only after committing to the site, and score best-observed simple regret after 20 property measurements, including the six starts.",
+      "At each strength, estimate direct gain versus composition EI and pairing gain versus the matched independent source for both known and learned coupling. Report paired intervals for each gain against 0.05 and for the 0.96-minus-0.80 difference against zero. A positive strength effect can still leave the absolute gain below the worthwhile margin.",
+      "Experiment 82 would test a generated structural readout. Whether measured XRD provides comparably informative variation remains open. In Experiment 78, omitting one start could reverse both measured contrasts. Experiment 79 recorded mixed wafer-level results against shuffled readouts."
+    ],
+    "competing_explanations": [
+      "If both direct and pairing gains clear 0.05 at 0.96 and increase relative to 0.80 with known coupling, the reference coupling strength limited performance under this law. If only the known-coupling policy clears the margin, the acquired-data fit becomes a candidate limitation. Its independent-source performance helps distinguish fitting harm from lost informative-source benefit.",
+      "If even known coupling at 0.96 stays below the margin with a sufficiently narrow interval, the broad target component observed by the source may contribute too little to choosing the best site by measurement 20. A later matched comparison of short- and long-component readouts would distinguish that explanation. An interval spanning 0.05 would leave the strength test unresolved."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "conditional-coupling-strength",
+    "question": null,
+    "rationale": "Use one of the five remaining slots for Experiment 82. Experiment 81 left 0.18326 target standard deviations of mean terminal regret under composition-only expected improvement (EI). At coupling 0.80, even EI given the true coupling gained only 0.03600 over composition EI (paired 95% interval 0.02651 to 0.04547), below the registered 0.05 margin. Learned coupling gained 0.02133 over composition EI. Its larger pairing gain of 0.04660 included the 0.02527 regret increase from fitting an independent source, so both controls matter. Compare coupling 0.80 and 0.96 in 2,048 fresh matched worlds under the E81 four-batch law. Within each world, reuse the exact target, six starting sites and property values, and latent innovations. Vary the mixing weights of the same two long-range fields to hold source covariance fixed. Reveal each structural readout only after site commitment. Score best-observed simple regret after 20 property measurements, including the six starts. For both the known-coupling benchmark and the policy that learns coupling on the fixed grid from acquired data, report paired 95% intervals for gains over composition EI and the matched independent source at each strength, and for each gain’s change from 0.80 to 0.96. The inference applies to the generated structural readout. Transfer to measured XRD remains open.",
+    "evidence_ids": [
+      "p5:e81:published-result"
+    ],
+    "expected_outcomes": [
+      "If both known-coupling gains at 0.96 have lower interval bounds above 0.05 and their increases from 0.80 have lower bounds above zero, stronger coupling makes pairing worthwhile under this law. The same pattern for learned coupling would show that the acquired-data policy realizes that benefit.",
+      "If known coupling clears both margins but learned coupling falls below one, compare the policies directly on the informative source and inspect learned independent-source regret against composition EI. A gap on the informative source supports a cost of estimating coupling. Elevated independent-source regret explains how the learned pairing gain can exceed its direct gain.",
+      "If the known-coupling direct gain at 0.96 has an upper bound below 0.05, stronger coupling to the broad target component is insufficient at this budget, even if the gain increases. An interval spanning 0.05 leaves practical benefit unresolved. An interval for the strength difference spanning zero leaves the effect of increasing coupling unresolved."
+    ],
+    "method_proposal": null
+  }
+}

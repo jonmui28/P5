@@ -85,3 +85,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 79 | [Do frozen six-pair indicators predict when acquired XRD helps on Zn–Sn–N?](0079-p5-znsnn-cohort-replication.md) | science_complete |
 | 80 | [Can EI learn useful structural coupling within twenty measurements?](0080-p5-coupling-learnability.md) | science_complete |
 | 81 | [Can acquired structural coupling help when target variation spans independent batches?](0081-p5-batch-transfer-opportunity.md) | science_complete |
+| 82 | [Does stronger conditional coupling improve final regret on four-batch data?](0082-p5-conditional-coupling-strength.md) | science_complete |

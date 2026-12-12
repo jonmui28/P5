@@ -1,0 +1,286 @@
+{
+  "schema_version": "p5_e82_independent_audit_v1",
+  "experiment_number": 82,
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "confirmatory_complete": true,
+  "world_count": 2048,
+  "episode_count": 14336,
+  "config_sha256": "80692d67eae70433cb7a9acf761439f8131a941a08845302510c0dac1256cf5f",
+  "manifest_sha256": "aa7c6fc86b982ed7599c40ccf89d3d47f8b4b5c0cbf62998ef0258d5e6890d48",
+  "summary_sha256": "7543969ab2993fd666ad65dfed35b7e5a7d70e7726a792770c278f95f9caca29",
+  "source_sha256": {
+    "e82_science.py": "7927b88855ac181a85df005f3e8fb038c263a475338b28a63aade429b4876271",
+    "gaussian_core.py": "e6c4f024eac9223cbad41399ce53717d9dfdfcdfb710fdccafd6d9502967ceca",
+    "gaussian_worker.py": "7cbf6bec35ca89c1ec7c3652a77a1f7464e545755250711f6348e76fb827dde9"
+  },
+  "geometry_sha256": "21d71b1e28acb3694f08cab0c92cf66f6125aacdf57d7165ed145a06bc74d2b9",
+  "generation_verification": {
+    "world_count": 2048,
+    "regenerated_Gaussian_values": 1087488,
+    "retained_normal_witness_values": 18432,
+    "witness_indices": [
+      0,
+      1,
+      176
+    ],
+    "adjacent_float_witness_differences": 0,
+    "max_absolute_witness_difference": 0.0,
+    "full_normal_host_hash_matches": 2047,
+    "full_normal_host_hash_mismatches": 1,
+    "all_initial_streams_checked": true,
+    "all_canonical_fields_checked": true,
+    "scope": "One-adjacent-float comparison applies only to retained witnesses. Full normal tapes are absent; their SHA values are host provenance, not a claim of full one-ULP verification. All canonical fields are numerically reconstructed from independently regenerated streams."
+  },
+  "all_history_verification": {
+    "worlds": 2048,
+    "paths": 14336,
+    "paid_property_values": 286720,
+    "known_zero_path_and_witness_identity": true,
+    "all_regrets_and_history_seals": true
+  },
+  "known_zero_full_replay": {
+    "worlds": 2048,
+    "decisions": 28672,
+    "EI_rank_disagreements": 0,
+    "maximum_top2_EI_difference": 1.4183099139586375e-14
+  },
+  "independent_replay": {
+    "worlds": 64,
+    "decisions": 6272,
+    "likelihood_rank_disagreements": 0,
+    "EI_rank_disagreements": 0,
+    "maximum_grid_likelihood_difference": 3.964668593425813e-10,
+    "maximum_top2_EI_difference": 9.482345464384423e-13
+  },
+  "audit_subset_sha256": "c1ca713d0ca446572ae5616884617c398987494d27ec839782a2ed8572720e96",
+  "numeric_allowances": {
+    "rtol": 1e-06,
+    "atol": 1e-07,
+    "likelihood_near_max_relative": 1e-06,
+    "EI_near_max_relative": 1e-09,
+    "scale_floor": 1.0
+  },
+  "primary_recomputed": {
+    "absolute_mean_terminal_regret": {
+      "composition_ei": 0.18267136773956458,
+      "known_coupled_0_ei": 0.1471088262748435,
+      "known_coupled_1_ei": 0.12402725769000253,
+      "known_independent_ei": 0.18267136773956458,
+      "learned_coupled_0_ei": 0.1595265831978984,
+      "learned_coupled_1_ei": 0.12955022016882298,
+      "learned_independent_ei": 0.19255231862587763
+    },
+    "bootstrap_replicates": 20000,
+    "claims_by_strength": {
+      "0": {
+        "estimation_bottleneck_supported": false,
+        "known_capability_supported": false,
+        "learned_capability_supported": false,
+        "rho": 0.8
+      },
+      "1": {
+        "estimation_bottleneck_supported": false,
+        "known_capability_supported": false,
+        "learned_capability_supported": false,
+        "rho": 0.96
+      }
+    },
+    "contrasts": {
+      "B_known_minus_B_learned_strength_0": {
+        "mean": 0.0025368060367418413,
+        "paired_pointwise_interval": [
+          -0.012865343917276617,
+          0.018335547669500074
+        ],
+        "registered_threshold": 0.0
+      },
+      "B_known_minus_B_learned_strength_1": {
+        "mean": -0.004357988407492599,
+        "paired_pointwise_interval": [
+          -0.018256444790954684,
+          0.009424238683882457
+        ],
+        "registered_threshold": 0.0
+      },
+      "B_known_strength_0": {
+        "mean": 0.035562541464721056,
+        "paired_pointwise_interval": [
+          0.022304758257447065,
+          0.04907684258517683
+        ],
+        "registered_threshold": 0.05
+      },
+      "B_known_strength_1": {
+        "mean": 0.05864411004956205,
+        "paired_pointwise_interval": [
+          0.044812735996838236,
+          0.07252327549152973
+        ],
+        "registered_threshold": 0.05
+      },
+      "B_known_strength_1_minus_strength_0": {
+        "mean": 0.02308156858484099,
+        "paired_pointwise_interval": [
+          0.013700465369877,
+          0.03250578362424119
+        ],
+        "registered_threshold": 0.0
+      },
+      "B_learned_strength_0": {
+        "mean": 0.03302573542797922,
+        "paired_pointwise_interval": [
+          0.018782695207038697,
+          0.04717468671982692
+        ],
+        "registered_threshold": 0.05
+      },
+      "B_learned_strength_1": {
+        "mean": 0.06300209845705465,
+        "paired_pointwise_interval": [
+          0.04841902751229093,
+          0.07771375380945857
+        ],
+        "registered_threshold": 0.05
+      },
+      "B_learned_strength_1_minus_strength_0": {
+        "mean": 0.02997636302907543,
+        "paired_pointwise_interval": [
+          0.01998577601311754,
+          0.04050461925741704
+        ],
+        "registered_threshold": 0.0
+      },
+      "D_known_coupled_strength_0": {
+        "mean": 0.035562541464721056,
+        "paired_pointwise_interval": [
+          0.022304758257447065,
+          0.04907684258517683
+        ],
+        "registered_threshold": 0.05
+      },
+      "D_known_coupled_strength_1": {
+        "mean": 0.05864411004956205,
+        "paired_pointwise_interval": [
+          0.044812735996838236,
+          0.07252327549152973
+        ],
+        "registered_threshold": 0.05
+      },
+      "D_known_independent": {
+        "mean": 0.0,
+        "paired_pointwise_interval": [
+          0.0,
+          0.0
+        ],
+        "registered_threshold": 0.0
+      },
+      "D_known_strength_1_minus_strength_0": {
+        "mean": 0.02308156858484099,
+        "paired_pointwise_interval": [
+          0.013700465369877,
+          0.03250578362424119
+        ],
+        "registered_threshold": 0.0
+      },
+      "D_learned_coupled_strength_0": {
+        "mean": 0.023144784541666172,
+        "paired_pointwise_interval": [
+          0.009090194586237497,
+          0.03703115087738563
+        ],
+        "registered_threshold": 0.05
+      },
+      "D_learned_coupled_strength_1": {
+        "mean": 0.0531211475707416,
+        "paired_pointwise_interval": [
+          0.03928832210344359,
+          0.06694056436376493
+        ],
+        "registered_threshold": 0.05
+      },
+      "D_learned_independent": {
+        "mean": -0.009880950886313047,
+        "paired_pointwise_interval": [
+          -0.02220063110861058,
+          0.0023278516002177944
+        ],
+        "registered_threshold": 0.0
+      },
+      "D_learned_strength_1_minus_strength_0": {
+        "mean": 0.02997636302907543,
+        "paired_pointwise_interval": [
+          0.01998577601311754,
+          0.04050461925741704
+        ],
+        "registered_threshold": 0.0
+      },
+      "direct_coupled_known_minus_learned_strength_0": {
+        "mean": 0.012417756923054888,
+        "paired_pointwise_interval": [
+          0.0028536767719992313,
+          0.022417334031908254
+        ],
+        "registered_threshold": 0.0
+      },
+      "direct_coupled_known_minus_learned_strength_1": {
+        "mean": 0.005522962478820449,
+        "paired_pointwise_interval": [
+          -0.0019370930766270831,
+          0.012962085853950834
+        ],
+        "registered_threshold": 0.0
+      }
+    },
+    "estimator": "mle",
+    "independent_worlds": 2048,
+    "individual_exclusion_checks": {
+      "B_known_minus_B_learned_strength_0": false,
+      "B_known_minus_B_learned_strength_1": false,
+      "B_known_strength_0": true,
+      "B_known_strength_1": false,
+      "B_known_strength_1_minus_strength_0": false,
+      "B_learned_strength_0": true,
+      "B_learned_strength_1": false,
+      "B_learned_strength_1_minus_strength_0": false,
+      "D_known_coupled_strength_0": true,
+      "D_known_coupled_strength_1": false,
+      "D_known_independent": false,
+      "D_known_strength_1_minus_strength_0": false,
+      "D_learned_coupled_strength_0": true,
+      "D_learned_coupled_strength_1": false,
+      "D_learned_independent": false,
+      "D_learned_strength_1_minus_strength_0": false,
+      "direct_coupled_known_minus_learned_strength_0": false,
+      "direct_coupled_known_minus_learned_strength_1": false
+    },
+    "registered_strength_success": {
+      "known": false,
+      "learned": false
+    }
+  },
+  "scope": "All2048 canonical worlds/normal witnesses/generation/seals/paths/regrets/bootstrap and every known-zero prefix checked; full normal tapes not retained;  independent nonzero/grid choices replayed on prespecified uniform64 worlds (6272 decisions), not every world. Synthetic fixed projection and correct marginal kernels only. Known parameter is not a terminal-regret upper bound. Pointwise95 intervals are not a measured-library population guarantee.",
+  "transport_audit": {
+    "status": "pass",
+    "job_id": "189950",
+    "freeze_sha256": "f14c72db65ddcdb417cd92dc4aa1e159066b230ad53034aac3625559dc530935",
+    "returned_zip_sha256": "6afb7954ffc5f1bc06e61b0e9f99f14cae7713578019e340344fd8773c321e5f",
+    "returned_zip_bytes": 18312479,
+    "verified_members": 13,
+    "delivery_receipt_sha256": "5c176017aa4ca46c1e033e7361f8aaa02cae29e60b2a6c2b09689c6461cb87dd",
+    "scheduler_receipt_sha256": "7dd9e398962fc26d26c243f9c6c2ec0dff839b4234e89e3a2789251ed740f170",
+    "remote_queries": 0,
+    "scope": "Complete physical/source/job/CRC/SHA/inventory audit from saved terminal receipts."
+  },
+  "input_preflight_receipt_sha256": "a898398e809dab5c33e95ef9d4ef51ba4d1dceb25b1441ed6298c863972a11d3",
+  "auditor_release_sha256": "67b41209c9b88aaa4158ed0c601ebab0291706a43bce54556fb733a1fbd160a7",
+  "auditor_source_sha256": {
+    "audit_e82.py": "aca6b35f7953b4d096bae7b295be50458f0bdf9eeb1f2b3837c0ed5cdae0ca4c",
+    "e82_independent_math.py": "39b2e7b81ee302781746476d414de36bf0543cf767c018fd754e774a89a15ff9",
+    "e82_transport_audit.py": "9b6fe037d340212977527b0dc2181f584de13ca1a82028bef3df0bbbee261d59",
+    "test_e82_independent.py": "f0700dd6b391b5bf77bb594b8ad0cdc7a0e4a13337a48f6164a0d0bdbee1f733",
+    "AUDIT_PLAN.md": "5f070ebc90d18c62b8e6a9d072e5a7af9cc44838f5e2d1d0d623f43aa79b60c3",
+    "AUDIT_SUBSET.json": "c1ca713d0ca446572ae5616884617c398987494d27ec839782a2ed8572720e96",
+    "IMPLEMENTATION_CHECKS.json": "8f33107d92e725e045bbb92ccbace57cacab185ebca804d183b0aca7f14b6dff"
+  }
+}

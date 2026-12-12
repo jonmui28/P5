@@ -1,0 +1,22 @@
+{
+  "status": "released",
+  "experiment_number": 82,
+  "reviewer_outcomes_blinded_at_release": true,
+  "execution_began_before_wrapper_release": true,
+  "scientific_sources_sha256": {
+    "e82_science.py": "7927b88855ac181a85df005f3e8fb038c263a475338b28a63aade429b4876271",
+    "gaussian_core.py": "e6c4f024eac9223cbad41399ce53717d9dfdfcdfb710fdccafd6d9502967ceca",
+    "gaussian_worker.py": "7cbf6bec35ca89c1ec7c3652a77a1f7464e545755250711f6348e76fb827dde9"
+  },
+  "config_sha256": "80692d67eae70433cb7a9acf761439f8131a941a08845302510c0dac1256cf5f",
+  "files_sha256": {
+    "audit_e82.py": "aca6b35f7953b4d096bae7b295be50458f0bdf9eeb1f2b3837c0ed5cdae0ca4c",
+    "e82_independent_math.py": "39b2e7b81ee302781746476d414de36bf0543cf767c018fd754e774a89a15ff9",
+    "e82_transport_audit.py": "9b6fe037d340212977527b0dc2181f584de13ca1a82028bef3df0bbbee261d59",
+    "test_e82_independent.py": "f0700dd6b391b5bf77bb594b8ad0cdc7a0e4a13337a48f6164a0d0bdbee1f733",
+    "AUDIT_PLAN.md": "5f070ebc90d18c62b8e6a9d072e5a7af9cc44838f5e2d1d0d623f43aa79b60c3",
+    "AUDIT_SUBSET.json": "c1ca713d0ca446572ae5616884617c398987494d27ec839782a2ed8572720e96",
+    "IMPLEMENTATION_CHECKS.json": "8f33107d92e725e045bbb92ccbace57cacab185ebca804d183b0aca7f14b6dff"
+  },
+  "scope": "All2048 canonical-world generation/paths/regrets/seals/bootstrap and known-zero prefixes; fixed64-world seven-policy nonzero/grid replay. Normal one-ULP checks cover retained witnesses only."
+}

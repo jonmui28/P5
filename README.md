@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 81 completed 4,096 independent synthetic worlds and 20,480 full-budget replays. With known coupling, the coupled source changed mean final regret by -0.0360 versus composition EI. Fitting coupling from acquired observations lowered mean regret by 0.0213. Known capability was excluded at the registered 0.05 threshold, and learned benefit was excluded at the registered 0.05 threshold.
+Experiment 82 compared 0.80 and 0.96 coupling on 2,048 matched synthetic worlds. The increase in coupling added +0.0231 in mean final-regret gain with known coupling and +0.0300 with learned coupling. Both paired 95% intervals excluded zero. At 0.96, gains over composition EI were +0.0586 for known coupling and +0.0531 for learned coupling. The registered joint strength and practical-gain criterion was unresolved for known coupling and unresolved for learned coupling at the 0.05 margin.
 
+- [Experiment 82 report and evidence](experiments/0082-p5-conditional-coupling-strength.md)
+- [Current conclusions and scope](reports/current-state-e82.md)
 - [Experiment 81 report and evidence](experiments/0081-p5-batch-transfer-opportunity.md)
-- [Current conclusions and scope](reports/current-state-e81.md)
 - [Experiment 80 report and evidence](experiments/0080-p5-coupling-learnability.md)
 - [Experiment 79 report and figure](experiments/0079-p5-znsnn-cohort-replication.md)
 - [Experiment 78 report and figure](experiments/0078-p5-htem-10793-pairing.md)
@@ -28,7 +29,7 @@ Experiment 81 completed 4,096 independent synthetic worlds and 20,480 full-budge
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–81](experiments/INDEX.md)
+- [Numbered experiment reports 1–82](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

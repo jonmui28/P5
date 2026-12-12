@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "ac77acd3815db733c24ee4211062e4f2eab1a0e10627aeb212371e987fd1d6dd",
+  "created_at": "2026-12-12T16:04:34.313518+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "9611be82e647eca36ed77cf89431b659cafc77b93131a8f6cbb00777b34ce280",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Acquired XRD lowered final regret on some measured tasks, but experiments 99–101 did not validate a rule that identifies those tasks from paid observations. In experiment 83, intact XRD lowered mean simple regret at measurement 20 by 0.07728 eV versus composition-only expected improvement (EI) and by 0.00849 eV versus shuffled XRD in Ba–Cu–S pool A. Both margins held after omitting any one start. Pool B had too little composition-only regret for a 0.05 eV gain.\",\n      \"evidence_ids\": [\"p5:e83:published-result\", \"p5:e99:published-result\", \"p5:e100:published-result\", \"p5:e101:published-result\"]\n    },\n    {\n      \"claim\": \"Two conditions matter for interpreting a measured gain. Composition EI must leave more than 0.05 eV of mean final regret for an improvement above that margin to be possible. To attribute the improvement to correct specimen-level pairing, intact XRD must also beat matched donor spectra. Either comparison can succeed alone. In experiment 97, raw XRD beat its donor controls by 0.15636 eV on Co–Sn–Ta A while losing 0.02525 eV to composition. In experiment 101, fixed raw XRD beat composition by 0.06275 eV on Zn–Sn–N B while losing 0.05766 eV to its controls.\",\n      \"evidence_ids\": [\"p5:e97:published-result\", \"p5:e101:published-result\"]\n    },\n    {\n      \"claim\": \"The fixed six-pair rule met its joint practical criterion on 0 of 12 previously studied tasks in experiment 99 and 0 of 2 unused Cr–Mn–O tasks in experiment 100. Composition EI left room above 0.05 eV on 9 and 1 tasks, respectively. Always using raw XRD cleared its own direct and pairing margins on 2 tasks in experiment 99. In experiment 100, the gate chose XRD on 23 of 32 starts, yet its equal-pool mean regret was 0.00722 eV higher than composition and 0.00584 eV higher than its matched donor controls.\",\n      \"evidence_ids\": [\"p5:e99:published-result\", \"p5:e100:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 101 isolated the value of four additional pairs for making the decision. Within each of eight matched starts per task, both rules shared the first ten paid observations, chose between the same two ten-query continuations, and finished at 20 properties. Either XRD continuation fitted all ten pairs, and each donor control scored its own history. The ten-pair rule lowered mean regret versus the six-pair rule on 2 of 12 tasks. Only Co–Sn–Ta A retained that advantage after every single-start omission. There, most of the 0.28500 eV advantage came from avoiding a 2.232 eV loss on one start. The ten-pair rule gained just 0.00600 eV over composition. Both rules missed the joint practical criterion on all 12 tasks.\",\n      \"evidence_ids\": [\"p5:e101:published-result\"]\n    },\n    {\n      \"claim\": \"The available continuation often limited what a better selector could achieve. In experiment 101, composition EI left more than 0.05 eV of mean regret on 10 of 12 tasks. Even an evaluator choosing the better terminal outcome separately for each start could exceed 0.05 eV on only one task, Zn–Sn–N B. Its 0.08037 eV ceiling fell to 0.01571 eV after omitting one start. This hindsight bound applies to the two tested continuations on those starts.\",\n      \"evidence_ids\": [\"p5:e101:published-result\"]\n    },\n    {\n      \"claim\": \"Controlled experiments identify plausible conditions for XRD to help. Stronger source–target coupling increased final-regret gains on matched synthetic worlds in experiment 82. Opposite coupling signs across blocks reduced the gain from pooling by 0.0515 target standard deviations in experiment 86. In experiment 94, six pairs helped choose between pooled and separate fits across two synthetic regimes. These results concern specified covariance models and a choice of fitting method. Their transfer to measured XRD remains unverified.\",\n      \"evidence_ids\": [\"p5:e82:published-result\", \"p5:e86:published-result\", \"p5:e94:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The main open question is whether a different use of the acquired spectra can produce a reproducible terminal gain large enough to select. A raw-versus-composition-residual XRD comparison would distinguish this on measured surfaces if it used the same paid starts, seeds, donor maps and 20-property budget. Evidence for residualization would require both a larger direct gain and a larger intact-over-donor gain than raw XRD.\",\n    \"Where the two fixed policies offer enough opportunity, a cutoff learned on other materials could test whether calibration improves the six-pair decision. The decisive observations would be held-out final regret versus the frozen zero-cutoff rule, composition EI, always-use XRD and independently gated donor controls. Experiment 101’s ceiling applies only to its ten-query continuations.\",\n    \"Sparse starting sites may miss informative regions. A paired synthetic comparison of panel-only and dispersed six-site starts could distinguish missed coverage from weak information by comparing exact-covariance and learned policies against each schedule’s own composition and independent-source controls. Identical scores on a panel constructed to have identical observations would establish indistinguishability at that panel alone.\",\n    \"The snapshot documents matched starts within experiment 101 but gives no numeric seed list for independent verification. Differences across experiments also involve different starts, materials or continuation schedules. Fresh starts on reused surfaces test sensitivity to initialization. Independent depositions are needed to assess transfer. The supplied results end at experiment 101, so experiment 102 has no observed outcome here.\"\n  ],\n  \"competing_explanations\": [\n    \"Some composition searches already finish near the archive optimum. On other tasks substantial regret remains, but the available XRD continuation rarely finds a better site. Only the second explanation fits experiment 101’s Co–Ni–Zn–O A, where composition left 0.55025 eV of regret and the two fixed continuations tied on every start.\",\n    \"Useful structural variation could lie outside the initial sites, be obscured in the raw spectral representation, or relate to the target differently across wafers. Each could weaken an acquired-only score. The measured replays do not distinguish these mechanisms.\",\n    \"A cutoff may select the wrong branch on consequential starts. Avoiding an occasional large loss can then improve on the earlier rule while adding little over composition. Conversely, donor spectra can preserve composition-related information, so a direct gain over composition alone leaves the contribution of exact XRD pairing unresolved.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "5f808c2ad3aab75c8829a09505ce6d0c16e362a2c027a59d126ec4ca5a41bca7",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"measured-acquired-composition-residual-xrd\",\n  \"question\": null,\n  \"rationale\": \"Use one of the five remaining slots for E102 to test whether subtracting the spectral variation predictable from composition makes acquired XRD more useful. In E101, composition-only search left more than 0.05 eV of mean final regret on 10 of 12 tasks, yet even choosing the better of its two ten-query continuations in hindsight cleared that margin on only one task. The donor comparison matters: raw XRD beat composition by 0.06275 eV on Zn–Sn–N B in E101 while losing to its donors by 0.05766 eV. On Co–Sn–Ta A in E97, raw XRD beat its donors by 0.15636 eV while losing to composition by 0.02525 eV. Compare raw and residual XRD on all four Zn–Sn–N pools and both Co–Sn–Ta pools, using eight fresh matched six-site starts per pool, common seeds, and the same four composition-local within-wafer donor maps. Refit the composition projection and first principal component using only paid observations in each training fold, with receiver composition for donor controls. Score all 528 trajectories by final best-observed simple regret at 20 paid properties.\",\n  \"evidence_ids\": [\n    \"p5:e97:published-result\",\n    \"p5:e101:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"A pool supports a practical benefit if intact residual XRD lowers mean final regret by more than 0.05 eV versus composition and beats its donor mean. An incremental benefit from residualization also requires both gains to exceed the corresponding raw-XRD gains. Report how each conclusion changes when one start or donor map is omitted.\",\n    \"If residual XRD beats composition but its donors do as well or better, the direct gain leaves the value of exact specimen pairing unresolved. If residual XRD beats its donors but its gain over composition is at most 0.05 eV, pairing matters under these controls while the practical criterion remains unmet.\",\n    \"If residual XRD ties or loses to raw XRD on pools with enough room to improve, the tested projection offers little evidence of a benefit there. Consistently worse intact regret would be compatible with removing useful composition-associated spectral variation.\",\n    \"If positive leave-one-out spectral reconstruction scores from the six initial scans coincide with larger residual gains, the score would be a candidate for prospective validation on independent depositions. Keep it descriptive across all starts and pools in E102.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Acquired XRD lowered final regret on some measured tasks, but experiments 99–101 did not validate a rule that identifies those tasks from paid observations. In experiment 83, intact XRD lowered mean simple regret at measurement 20 by 0.07728 eV versus composition-only expected improvement (EI) and by 0.00849 eV versus shuffled XRD in Ba–Cu–S pool A. Both margins held after omitting any one start. Pool B had too little composition-only regret for a 0.05 eV gain.",
+        "evidence_ids": [
+          "p5:e83:published-result",
+          "p5:e99:published-result",
+          "p5:e100:published-result",
+          "p5:e101:published-result"
+        ]
+      },
+      {
+        "claim": "Two conditions matter for interpreting a measured gain. Composition EI must leave more than 0.05 eV of mean final regret for an improvement above that margin to be possible. To attribute the improvement to correct specimen-level pairing, intact XRD must also beat matched donor spectra. Either comparison can succeed alone. In experiment 97, raw XRD beat its donor controls by 0.15636 eV on Co–Sn–Ta A while losing 0.02525 eV to composition. In experiment 101, fixed raw XRD beat composition by 0.06275 eV on Zn–Sn–N B while losing 0.05766 eV to its controls.",
+        "evidence_ids": [
+          "p5:e97:published-result",
+          "p5:e101:published-result"
+        ]
+      },
+      {
+        "claim": "The fixed six-pair rule met its joint practical criterion on 0 of 12 previously studied tasks in experiment 99 and 0 of 2 unused Cr–Mn–O tasks in experiment 100. Composition EI left room above 0.05 eV on 9 and 1 tasks, respectively. Always using raw XRD cleared its own direct and pairing margins on 2 tasks in experiment 99. In experiment 100, the gate chose XRD on 23 of 32 starts, yet its equal-pool mean regret was 0.00722 eV higher than composition and 0.00584 eV higher than its matched donor controls.",
+        "evidence_ids": [
+          "p5:e99:published-result",
+          "p5:e100:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 101 isolated the value of four additional pairs for making the decision. Within each of eight matched starts per task, both rules shared the first ten paid observations, chose between the same two ten-query continuations, and finished at 20 properties. Either XRD continuation fitted all ten pairs, and each donor control scored its own history. The ten-pair rule lowered mean regret versus the six-pair rule on 2 of 12 tasks. Only Co–Sn–Ta A retained that advantage after every single-start omission. There, most of the 0.28500 eV advantage came from avoiding a 2.232 eV loss on one start. The ten-pair rule gained just 0.00600 eV over composition. Both rules missed the joint practical criterion on all 12 tasks.",
+        "evidence_ids": [
+          "p5:e101:published-result"
+        ]
+      },
+      {
+        "claim": "The available continuation often limited what a better selector could achieve. In experiment 101, composition EI left more than 0.05 eV of mean regret on 10 of 12 tasks. Even an evaluator choosing the better terminal outcome separately for each start could exceed 0.05 eV on only one task, Zn–Sn–N B. Its 0.08037 eV ceiling fell to 0.01571 eV after omitting one start. This hindsight bound applies to the two tested continuations on those starts.",
+        "evidence_ids": [
+          "p5:e101:published-result"
+        ]
+      },
+      {
+        "claim": "Controlled experiments identify plausible conditions for XRD to help. Stronger source–target coupling increased final-regret gains on matched synthetic worlds in experiment 82. Opposite coupling signs across blocks reduced the gain from pooling by 0.0515 target standard deviations in experiment 86. In experiment 94, six pairs helped choose between pooled and separate fits across two synthetic regimes. These results concern specified covariance models and a choice of fitting method. Their transfer to measured XRD remains unverified.",
+        "evidence_ids": [
+          "p5:e82:published-result",
+          "p5:e86:published-result",
+          "p5:e94:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The main open question is whether a different use of the acquired spectra can produce a reproducible terminal gain large enough to select. A raw-versus-composition-residual XRD comparison would distinguish this on measured surfaces if it used the same paid starts, seeds, donor maps and 20-property budget. Evidence for residualization would require both a larger direct gain and a larger intact-over-donor gain than raw XRD.",
+      "Where the two fixed policies offer enough opportunity, a cutoff learned on other materials could test whether calibration improves the six-pair decision. The decisive observations would be held-out final regret versus the frozen zero-cutoff rule, composition EI, always-use XRD and independently gated donor controls. Experiment 101’s ceiling applies only to its ten-query continuations.",
+      "Sparse starting sites may miss informative regions. A paired synthetic comparison of panel-only and dispersed six-site starts could distinguish missed coverage from weak information by comparing exact-covariance and learned policies against each schedule’s own composition and independent-source controls. Identical scores on a panel constructed to have identical observations would establish indistinguishability at that panel alone.",
+      "The snapshot documents matched starts within experiment 101 but gives no numeric seed list for independent verification. Differences across experiments also involve different starts, materials or continuation schedules. Fresh starts on reused surfaces test sensitivity to initialization. Independent depositions are needed to assess transfer. The supplied results end at experiment 101, so experiment 102 has no observed outcome here."
+    ],
+    "competing_explanations": [
+      "Some composition searches already finish near the archive optimum. On other tasks substantial regret remains, but the available XRD continuation rarely finds a better site. Only the second explanation fits experiment 101’s Co–Ni–Zn–O A, where composition left 0.55025 eV of regret and the two fixed continuations tied on every start.",
+      "Useful structural variation could lie outside the initial sites, be obscured in the raw spectral representation, or relate to the target differently across wafers. Each could weaken an acquired-only score. The measured replays do not distinguish these mechanisms.",
+      "A cutoff may select the wrong branch on consequential starts. Avoiding an occasional large loss can then improve on the earlier rule while adding little over composition. Conversely, donor spectra can preserve composition-related information, so a direct gain over composition alone leaves the contribution of exact XRD pairing unresolved."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "measured-acquired-composition-residual-xrd",
+    "question": null,
+    "rationale": "Use one of the five remaining slots for E102 to test whether subtracting the spectral variation predictable from composition makes acquired XRD more useful. In E101, composition-only search left more than 0.05 eV of mean final regret on 10 of 12 tasks, yet even choosing the better of its two ten-query continuations in hindsight cleared that margin on only one task. The donor comparison matters: raw XRD beat composition by 0.06275 eV on Zn–Sn–N B in E101 while losing to its donors by 0.05766 eV. On Co–Sn–Ta A in E97, raw XRD beat its donors by 0.15636 eV while losing to composition by 0.02525 eV. Compare raw and residual XRD on all four Zn–Sn–N pools and both Co–Sn–Ta pools, using eight fresh matched six-site starts per pool, common seeds, and the same four composition-local within-wafer donor maps. Refit the composition projection and first principal component using only paid observations in each training fold, with receiver composition for donor controls. Score all 528 trajectories by final best-observed simple regret at 20 paid properties.",
+    "evidence_ids": [
+      "p5:e97:published-result",
+      "p5:e101:published-result"
+    ],
+    "expected_outcomes": [
+      "A pool supports a practical benefit if intact residual XRD lowers mean final regret by more than 0.05 eV versus composition and beats its donor mean. An incremental benefit from residualization also requires both gains to exceed the corresponding raw-XRD gains. Report how each conclusion changes when one start or donor map is omitted.",
+      "If residual XRD beats composition but its donors do as well or better, the direct gain leaves the value of exact specimen pairing unresolved. If residual XRD beats its donors but its gain over composition is at most 0.05 eV, pairing matters under these controls while the practical criterion remains unmet.",
+      "If residual XRD ties or loses to raw XRD on pools with enough room to improve, the tested projection offers little evidence of a benefit there. Consistently worse intact regret would be compatible with removing useful composition-associated spectral variation.",
+      "If positive leave-one-out spectral reconstruction scores from the six initial scans coincide with larger residual gains, the score would be a candidate for prospective validation on independent depositions. Keep it descriptive across all starts and pools in E102."
+    ],
+    "method_proposal": null
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "experiment_number": 102,
+  "locust_job": "190222",
+  "reviewed_overview": "Experiment 102 completed 528 measured replays comparing composition-residual XRD with raw XRD on six archived Zn\u2013Sn\u2013N and Co\u2013Sn\u2013Ta pools. In pool Zn\u2013Sn\u2013N A, composition EI regret was 0.17425 eV. Raw XRD gained -0.08712 eV over composition and -0.01625 eV over its maps. Residuals gained -0.06825 eV over composition and +0.02250 eV over their maps. Intact residuals gained +0.01887 eV over intact raw XRD, with a +0.03875 eV pairing shift and a +0.01987 eV change in mapped regret. In pool Zn\u2013Sn\u2013N B, composition EI regret was 0.44337 eV. Raw XRD gained +0.08788 eV over composition and -0.04937 eV over its maps. Residuals gained +0.03300 eV over composition and -0.03309 eV over their maps. Intact residuals gained -0.05488 eV over intact raw XRD, with a +0.01628 eV pairing shift and a +0.07116 eV change in mapped regret. In pool Zn\u2013Sn\u2013N C, composition EI regret was 0.34987 eV. Raw XRD gained -0.06663 eV over composition and -0.06094 eV over its maps. Residuals gained -0.05200 eV over composition and -0.02397 eV over their maps. Intact residuals gained +0.01463 eV over intact raw XRD, with a +0.03697 eV pairing shift and a +0.02234 eV change in mapped regret. In pool Zn\u2013Sn\u2013N D, composition EI regret was 0.33650 eV. Raw XRD gained +0.00325 eV over composition and -0.00206 eV over its maps. Residuals gained +0.06225 eV over composition and +0.05137 eV over their maps. Intact residuals gained +0.05900 eV over intact raw XRD, with a +0.05344 eV pairing shift and a -0.00556 eV change in mapped regret. In pool Co\u2013Sn\u2013Ta A, composition EI regret was 0.47700 eV. Raw XRD gained -0.32412 eV over composition and +0.10516 eV over its maps. Residuals gained -0.32412 eV over composition and -0.12381 eV over their maps. Intact residuals gained +0.00000 eV over intact raw XRD, with a -0.22897 eV pairing shift and a -0.22897 eV change in mapped regret. In pool Co\u2013Sn\u2013Ta B, composition EI regret was 0.01625 eV. Raw XRD gained +0.01450 eV over composition and -0.00038 eV over its maps. Residuals gained +0.01475 eV over composition and -0.00019 eV over their maps. Intact residuals gained +0.00025 eV over intact raw XRD, with a +0.00019 eV pairing shift and a -0.00006 eV change in mapped regret. The joint practical criterion was met in 1 of 12 task and representation combinations. Residual XRD met the practical and incremental criteria together in 1 of six tasks. In Zn\u2013Sn\u2013N D, the residual advantage over raw survived single-start omissions. Its direct gain over composition fell as low as +0.01086 eV. The preregistered source-only reconstruction score was positive in 26 of 48 starts.",
+  "pool_contrasts_eV": {
+    "Zn\u2013Sn\u2013N A": {
+      "raw_over_composition": -0.08712499999999995,
+      "residual_over_composition": -0.06824999999999998,
+      "raw_pairing": -0.016249999999999973,
+      "residual_pairing": 0.02249999999999998,
+      "residual_over_raw": 0.018874999999999975,
+      "pairing_interaction": 0.03874999999999995,
+      "shuffle_change": 0.019874999999999976
+    },
+    "Zn\u2013Sn\u2013N B": {
+      "raw_over_composition": 0.08787500000000004,
+      "residual_over_composition": 0.03300000000000003,
+      "raw_pairing": -0.04937499999999999,
+      "residual_pairing": -0.03309375000000002,
+      "residual_over_raw": -0.05487500000000001,
+      "pairing_interaction": 0.01628124999999997,
+      "shuffle_change": 0.07115624999999998
+    },
+    "Zn\u2013Sn\u2013N C": {
+      "raw_over_composition": -0.06662500000000005,
+      "residual_over_composition": -0.05199999999999999,
+      "raw_pairing": -0.06093749999999998,
+      "residual_pairing": -0.023968749999999928,
+      "residual_over_raw": 0.014625000000000055,
+      "pairing_interaction": 0.03696875000000005,
+      "shuffle_change": 0.022343749999999996
+    },
+    "Zn\u2013Sn\u2013N D": {
+      "raw_over_composition": 0.003249999999999975,
+      "residual_over_composition": 0.06224999999999997,
+      "raw_pairing": -0.0020625000000000088,
+      "residual_pairing": 0.05137499999999999,
+      "residual_over_raw": 0.059,
+      "pairing_interaction": 0.0534375,
+      "shuffle_change": -0.005562499999999998
+    },
+    "Co\u2013Sn\u2013Ta A": {
+      "raw_over_composition": -0.324125,
+      "residual_over_composition": -0.324125,
+      "raw_pairing": 0.10515624999999999,
+      "residual_pairing": -0.1238125000000001,
+      "residual_over_raw": 0.0,
+      "pairing_interaction": -0.22896875000000003,
+      "shuffle_change": -0.22896875000000003
+    },
+    "Co\u2013Sn\u2013Ta B": {
+      "raw_over_composition": 0.014500000000000013,
+      "residual_over_composition": 0.01475000000000004,
+      "raw_pairing": -0.0003750000000000281,
+      "residual_pairing": -0.0001875000000000071,
+      "residual_over_raw": 0.000250000000000028,
+      "pairing_interaction": 0.00018750000000002098,
+      "shuffle_change": -6.2500000000007e-05
+    }
+  },
+  "registered_decisions": {
+    "Zn\u2013Sn\u2013N A": {
+      "Raw practical": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical": [
+        false,
+        false,
+        false
+      ],
+      "Residuals over raw": [
+        true,
+        false,
+        true
+      ],
+      "Residual practical and better than raw": [
+        false,
+        false,
+        false
+      ]
+    },
+    "Zn\u2013Sn\u2013N B": {
+      "Raw practical": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical": [
+        false,
+        false,
+        false
+      ],
+      "Residuals over raw": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical and better than raw": [
+        false,
+        false,
+        false
+      ]
+    },
+    "Zn\u2013Sn\u2013N C": {
+      "Raw practical": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical": [
+        false,
+        false,
+        false
+      ],
+      "Residuals over raw": [
+        true,
+        false,
+        true
+      ],
+      "Residual practical and better than raw": [
+        false,
+        false,
+        false
+      ]
+    },
+    "Zn\u2013Sn\u2013N D": {
+      "Raw practical": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical": [
+        true,
+        false,
+        true
+      ],
+      "Residuals over raw": [
+        true,
+        true,
+        true
+      ],
+      "Residual practical and better than raw": [
+        true,
+        false,
+        true
+      ]
+    },
+    "Co\u2013Sn\u2013Ta A": {
+      "Raw practical": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical": [
+        false,
+        false,
+        false
+      ],
+      "Residuals over raw": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical and better than raw": [
+        false,
+        false,
+        false
+      ]
+    },
+    "Co\u2013Sn\u2013Ta B": {
+      "Raw practical": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical": [
+        false,
+        false,
+        false
+      ],
+      "Residuals over raw": [
+        true,
+        false,
+        true
+      ],
+      "Residual practical and better than raw": [
+        false,
+        false,
+        false
+      ]
+    }
+  }
+}

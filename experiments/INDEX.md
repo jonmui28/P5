@@ -105,3 +105,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 99 | [Can six acquired pairs guide XRD use on measured search tasks?](0099-p5-measured-six-pair-xrd-use.md) | science_complete |
 | 100 | [Does the six-pair XRD decision rule transfer to unused Cr–Mn–O depositions?](0100-p5-crmno-six-pair-xrd-use.md) | science_complete |
 | 101 | [Do four more acquired pairs improve the XRD decision at a fixed search horizon?](0101-p5-six-vs-ten-pair-xrd-use.md) | science_complete |
+| 102 | [Does composition-residual XRD improve final regret on measured search tasks?](0102-p5-composition-residual-xrd.md) | science_complete |

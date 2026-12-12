@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "073b725d3e16b929e4e1cc776bef437e6b4d51d9945c7dbf1944e30adfe9c955",
+  "created_at": "2026-12-12T11:05:53.873822+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "c3ebf0a5fe4d7814de45d89cd4f81794d53cb3b5ffc2bba3568c4ca144b221b4",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Experiment 89 provides the clearest measured case for pooling acquired XRD. In the 170-site Co–Sn–Ta pool A, pooled XRD reduced mean final simple regret from 0.88025 to 0.28575 eV. Its 0.59450 eV gain over composition exceeded 0.05 eV after every single-start omission. Intact XRD also beat each of the four within-wafer shuffle controls, by 0.16356 eV on average. The policies shared 16 matched starts per pool, six initial observations and 14 adaptive observations. Both XRD fits used the same raw-PCA1 procedure and donor maps.\",\n      \"evidence_ids\": [\"p5:e89:published-result\"]\n    },\n    {\n      \"claim\": \"Fitting a separate XRD loading on each wafer lost the pool A advantage in Experiment 89. Mean final regret rose to 0.95613 eV, 0.67038 eV worse than pooling. Pooling retained its advantage after omitting any one start. The separate fit's mean gain over its own shuffles was −0.00081 eV and changed sign with start or map omission. In the 147-site pool B, composition regret was only 0.00375 eV, the maximum possible mean direct gain on those starts. The separate fit's 0.00334 eV advantage over shuffles there also changed sign under omission. Neither pool met all three contextual criteria.\",\n      \"evidence_ids\": [\"p5:e89:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 86 isolated the effect of cross-context consistency on 2,048 paired synthetic worlds. Reversing the coupling sign in two blocks preserved the target, starts, source covariance and information available to a model that knew the signs. That benchmark gained 0.06851 target SD over composition under either encoding. The pooled learner's direct gain fell from 0.05554 to 0.00405 target SD. Separate fits gained 0.03601 under both encodings, beating pooling by 0.03196 under reversal and trailing it by 0.01953 under uniform signs. The separate fit's direct 95% interval was 0.02324 to 0.04885, below the 0.05 practical margin. Its larger 0.05396 pairing gain included a 0.01795 regret penalty from fitting an independent source.\",\n      \"evidence_ids\": [\"p5:e86:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 82 showed that a stronger relationship can improve search with the same measurement budget. Increasing coupling from 0.80 to 0.96 on the same 2,048 synthetic worlds, with shared target, innovations, six starting sites and source marginal covariance, increased the learned direct gain by 0.02998 target SD. Its paired 95% interval was 0.01999 to 0.04050. At 0.96, the learned direct gain was 0.05312, but its interval of 0.03929 to 0.06694 left the practical threshold unresolved.\",\n      \"evidence_ids\": [\"p5:e82:published-result\"]\n    },\n    {\n      \"claim\": \"Room to improve mattered across measured tasks. In Experiment 87, composition left only 0.01391 eV of regret on Cu–Zn–O, making a 0.05 eV mean gain unreachable. In Experiment 88, all four Zn–Sn–N pools had more than 0.32 eV of composition regret. Separate fitting cleared the direct, shuffle and pooled-fit criteria in one pool, and that result depended on the starts included. Across equally weighted pools, it gained 0.01133 eV over composition and 0.02872 eV over shuffles while trailing pooled XRD by 0.02083 eV.\",\n      \"evidence_ids\": [\"p5:e87:published-result\", \"p5:e88:published-result\"]\n    },\n    {\n      \"claim\": \"The starting sites also mattered on the same measured surface. In Experiment 83, intact raw XRD lowered mean regret in Ba–Cu–S pool A by 0.07728 eV versus composition and by 0.00849 eV versus local shuffles across 32 matched starts. Both margins survived each single-start omission. Experiment 85 reused that surface with 16 new matched starts. Raw XRD gained only 0.00725 eV over composition there, with one start accounting for the entire direct gain. The two experiments therefore support different effect sizes on the same pool.\",\n      \"evidence_ids\": [\"p5:e83:published-result\", \"p5:e85:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The question most likely to change the fitting decision is whether fixed partial pooling can retain the benefit of separate fits when signs differ and reduce their cost when signs agree. Experiment 90 has no terminal result in the snapshot. The distinguishing observation would be lower absolute final regret on fresh paired worlds, with gains measured against composition, a model-matched independent source, full pooling and separate fits. Direct and pairing gains each have a strict 0.05 target-SD margin.\",\n    \"For Co–Sn–Ta, the pool with enough room for a practical direct gain favored pooling and had weak pairing evidence for the separate fit. The positive separate-fit pairing estimate came from the ceiling-limited pool. A measured shrinkage result would change the decision if it beat both intact fits and its matched shuffles on new shared starts while clearing 0.05 eV over composition in a pool with sufficient room. Start and map omissions would show how much that conclusion depends on individual replays.\",\n    \"The measured comparisons establish matching within each experiment. The snapshot does not establish common random seeds across experiments. Repeated starts and donor maps sample sensitivity on fixed property surfaces. Transfer to new specimens or campaigns remains open, and missing exact XRD–property pairs limit the material domain represented.\"\n  ],\n  \"competing_explanations\": [\n    \"A common loading may describe the measured wafers adequately, or genuine wafer differences may be too difficult to estimate from the acquired pairs. Both explanations predict that pooling can beat separate fitting in Experiment 89. Terminal regret alone cannot identify physical coupling signs.\",\n    \"Local shuffles can preserve composition-associated spectral information. Fitting a shuffled or independent source can also worsen search. The first effect can narrow an intact-versus-control gap and the second can widen it. Absolute regret and the direct comparison with composition distinguish those possibilities from improved optimization.\",\n    \"The source may carry information about broad composition trends while revealing little about the local variation that determines the best site. A paired synthetic comparison that holds the target, starts and source marginal fixed while changing which target component the source informs would test this explanation. Its result would concern that generator, with transfer to measured XRD still unresolved.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "4950cf8faa1aed8054636990150fa5291f4efe68ae61ae69a0ffb063043101a6",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"synthetic-context-loading-shrinkage-under-sign-variation\",\n  \"question\": null,\n  \"rationale\": \"Use one of seven remaining replay slots to test whether partial pooling can preserve the benefit of block-specific fits when coupling signs differ and reduce their cost when signs agree. In E86, separate fits beat pooling by 0.03196 target SD under sign reversal and trailed it by 0.01953 under uniform signs. The known-sign benchmark gained 0.06851 under either encoding, so both offered the same optimization opportunity. In measured Co–Sn–Ta, pooling beat separate fits by 0.67037 eV in pool A, while pool B left only 0.00375 eV of mean regret to improve. Those results leave the physical coupling signs unresolved. The missing matched comparison is the same partial-pooling rule under both known sign patterns. Use 1,024 fresh paired worlds, sharing the target, marginal covariances and six starting sites across encodings. Fix the shrinkage penalty at 4, fit only from acquired pairs, and compare absolute final simple regret after 20 property observations.\",\n  \"evidence_ids\": [\n    \"p5:e86:published-result\",\n    \"p5:e89:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"Lower regret than full pooling under reversal and lower regret than separate fits under uniform signs would support partial pooling as a compromise. The other two within-encoding comparisons quantify how much performance it gives up to the better fit in each setting.\",\n    \"Within each encoding, paired 95% intervals wholly above 0.05 target SD for gains over both composition and the identically fitted independent source would support a practically useful benefit. An interval spanning the margin would leave that criterion unresolved.\",\n    \"If only the independent-source comparison clears 0.05, its absolute regret relative to composition will show how much of the apparent benefit comes from fitting an uninformative source. If shrinkage helps only under uniform signs and loses the separate fit’s advantage under reversal, the fixed penalty favors sharing too strongly for the mixed-sign generator.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 89 provides the clearest measured case for pooling acquired XRD. In the 170-site Co–Sn–Ta pool A, pooled XRD reduced mean final simple regret from 0.88025 to 0.28575 eV. Its 0.59450 eV gain over composition exceeded 0.05 eV after every single-start omission. Intact XRD also beat each of the four within-wafer shuffle controls, by 0.16356 eV on average. The policies shared 16 matched starts per pool, six initial observations and 14 adaptive observations. Both XRD fits used the same raw-PCA1 procedure and donor maps.",
+        "evidence_ids": [
+          "p5:e89:published-result"
+        ]
+      },
+      {
+        "claim": "Fitting a separate XRD loading on each wafer lost the pool A advantage in Experiment 89. Mean final regret rose to 0.95613 eV, 0.67038 eV worse than pooling. Pooling retained its advantage after omitting any one start. The separate fit's mean gain over its own shuffles was −0.00081 eV and changed sign with start or map omission. In the 147-site pool B, composition regret was only 0.00375 eV, the maximum possible mean direct gain on those starts. The separate fit's 0.00334 eV advantage over shuffles there also changed sign under omission. Neither pool met all three contextual criteria.",
+        "evidence_ids": [
+          "p5:e89:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 86 isolated the effect of cross-context consistency on 2,048 paired synthetic worlds. Reversing the coupling sign in two blocks preserved the target, starts, source covariance and information available to a model that knew the signs. That benchmark gained 0.06851 target SD over composition under either encoding. The pooled learner's direct gain fell from 0.05554 to 0.00405 target SD. Separate fits gained 0.03601 under both encodings, beating pooling by 0.03196 under reversal and trailing it by 0.01953 under uniform signs. The separate fit's direct 95% interval was 0.02324 to 0.04885, below the 0.05 practical margin. Its larger 0.05396 pairing gain included a 0.01795 regret penalty from fitting an independent source.",
+        "evidence_ids": [
+          "p5:e86:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 82 showed that a stronger relationship can improve search with the same measurement budget. Increasing coupling from 0.80 to 0.96 on the same 2,048 synthetic worlds, with shared target, innovations, six starting sites and source marginal covariance, increased the learned direct gain by 0.02998 target SD. Its paired 95% interval was 0.01999 to 0.04050. At 0.96, the learned direct gain was 0.05312, but its interval of 0.03929 to 0.06694 left the practical threshold unresolved.",
+        "evidence_ids": [
+          "p5:e82:published-result"
+        ]
+      },
+      {
+        "claim": "Room to improve mattered across measured tasks. In Experiment 87, composition left only 0.01391 eV of regret on Cu–Zn–O, making a 0.05 eV mean gain unreachable. In Experiment 88, all four Zn–Sn–N pools had more than 0.32 eV of composition regret. Separate fitting cleared the direct, shuffle and pooled-fit criteria in one pool, and that result depended on the starts included. Across equally weighted pools, it gained 0.01133 eV over composition and 0.02872 eV over shuffles while trailing pooled XRD by 0.02083 eV.",
+        "evidence_ids": [
+          "p5:e87:published-result",
+          "p5:e88:published-result"
+        ]
+      },
+      {
+        "claim": "The starting sites also mattered on the same measured surface. In Experiment 83, intact raw XRD lowered mean regret in Ba–Cu–S pool A by 0.07728 eV versus composition and by 0.00849 eV versus local shuffles across 32 matched starts. Both margins survived each single-start omission. Experiment 85 reused that surface with 16 new matched starts. Raw XRD gained only 0.00725 eV over composition there, with one start accounting for the entire direct gain. The two experiments therefore support different effect sizes on the same pool.",
+        "evidence_ids": [
+          "p5:e83:published-result",
+          "p5:e85:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The question most likely to change the fitting decision is whether fixed partial pooling can retain the benefit of separate fits when signs differ and reduce their cost when signs agree. Experiment 90 has no terminal result in the snapshot. The distinguishing observation would be lower absolute final regret on fresh paired worlds, with gains measured against composition, a model-matched independent source, full pooling and separate fits. Direct and pairing gains each have a strict 0.05 target-SD margin.",
+      "For Co–Sn–Ta, the pool with enough room for a practical direct gain favored pooling and had weak pairing evidence for the separate fit. The positive separate-fit pairing estimate came from the ceiling-limited pool. A measured shrinkage result would change the decision if it beat both intact fits and its matched shuffles on new shared starts while clearing 0.05 eV over composition in a pool with sufficient room. Start and map omissions would show how much that conclusion depends on individual replays.",
+      "The measured comparisons establish matching within each experiment. The snapshot does not establish common random seeds across experiments. Repeated starts and donor maps sample sensitivity on fixed property surfaces. Transfer to new specimens or campaigns remains open, and missing exact XRD–property pairs limit the material domain represented."
+    ],
+    "competing_explanations": [
+      "A common loading may describe the measured wafers adequately, or genuine wafer differences may be too difficult to estimate from the acquired pairs. Both explanations predict that pooling can beat separate fitting in Experiment 89. Terminal regret alone cannot identify physical coupling signs.",
+      "Local shuffles can preserve composition-associated spectral information. Fitting a shuffled or independent source can also worsen search. The first effect can narrow an intact-versus-control gap and the second can widen it. Absolute regret and the direct comparison with composition distinguish those possibilities from improved optimization.",
+      "The source may carry information about broad composition trends while revealing little about the local variation that determines the best site. A paired synthetic comparison that holds the target, starts and source marginal fixed while changing which target component the source informs would test this explanation. Its result would concern that generator, with transfer to measured XRD still unresolved."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "synthetic-context-loading-shrinkage-under-sign-variation",
+    "question": null,
+    "rationale": "Use one of seven remaining replay slots to test whether partial pooling can preserve the benefit of block-specific fits when coupling signs differ and reduce their cost when signs agree. In E86, separate fits beat pooling by 0.03196 target SD under sign reversal and trailed it by 0.01953 under uniform signs. The known-sign benchmark gained 0.06851 under either encoding, so both offered the same optimization opportunity. In measured Co–Sn–Ta, pooling beat separate fits by 0.67037 eV in pool A, while pool B left only 0.00375 eV of mean regret to improve. Those results leave the physical coupling signs unresolved. The missing matched comparison is the same partial-pooling rule under both known sign patterns. Use 1,024 fresh paired worlds, sharing the target, marginal covariances and six starting sites across encodings. Fix the shrinkage penalty at 4, fit only from acquired pairs, and compare absolute final simple regret after 20 property observations.",
+    "evidence_ids": [
+      "p5:e86:published-result",
+      "p5:e89:published-result"
+    ],
+    "expected_outcomes": [
+      "Lower regret than full pooling under reversal and lower regret than separate fits under uniform signs would support partial pooling as a compromise. The other two within-encoding comparisons quantify how much performance it gives up to the better fit in each setting.",
+      "Within each encoding, paired 95% intervals wholly above 0.05 target SD for gains over both composition and the identically fitted independent source would support a practically useful benefit. An interval spanning the margin would leave that criterion unresolved.",
+      "If only the independent-source comparison clears 0.05, its absolute regret relative to composition will show how much of the apparent benefit comes from fitting an uninformative source. If shrinkage helps only under uniform signs and loses the separate fit’s advantage under reversal, the fixed penalty favors sharing too strongly for the mixed-sign generator."
+    ],
+    "method_proposal": null
+  }
+}

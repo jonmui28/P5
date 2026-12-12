@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 89: Does wafer-specific XRD coupling transfer to prospectively formed Co–Sn–Ta pools?](0089-p5-cosnta-context-transfer.md)
+[Experiment 90: Can fixed partial pooling retain acquired-source gains under sign changes?](0090-p5-partial-pooling-sign-variation.md)
 
 Recorded status: `science_complete`.
 

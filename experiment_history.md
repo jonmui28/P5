@@ -256,3 +256,10 @@ Experiment 89 completed 352 measured replays on 2 disjoint Co–Sn–Ta tasks. C
 
 [Numbered report](experiments/0089-p5-cosnta-context-transfer.md) · [Independent review](studies/p5-cosnta-context-transfer/POST_RUN_REVIEW.md)
 
+
+## Experiment 90 closed
+
+Experiment 90 compared fixed partial pooling on 1,024 paired synthetic worlds. Partial pooling gained +0.03418 target SD over separate fits with uniform signs and +0.02235 over full pooling with mixed signs. The registered compromise was supported. Its practical direct-and-pairing gain was unresolved under uniform signs and excluded under mixed signs.
+
+[Numbered report](experiments/0090-p5-partial-pooling-sign-variation.md) · [Independent review](studies/p5-partial-pooling-sign-variation/POST_RUN_REVIEW.md)
+

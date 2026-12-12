@@ -1,5 +1,11 @@
 # P5 current research direction
 
+## Experiment 90 closed
+
+Experiment 90 compared fixed partial pooling on 1,024 paired synthetic worlds. Partial pooling gained +0.03418 target SD over separate fits with uniform signs and +0.02235 over full pooling with mixed signs. The registered compromise was supported. Its practical direct-and-pairing gain was unresolved under uniform signs and excluded under mixed signs.
+
+[Numbered report](experiments/0090-p5-partial-pooling-sign-variation.md) · [Independent review](studies/p5-partial-pooling-sign-variation/POST_RUN_REVIEW.md)
+
 ## Experiment 89 closed
 
 Experiment 89 completed 352 measured replays on 2 disjoint Co–Sn–Ta tasks. Composition regret left room above 0.05 eV in 1 of 2 pools. Contextual fitting cleared all three registered margins in 0 of 2 pools, with 0 retaining all three under every single-start omission. The equal-pool mean contextual gains were -0.03803 eV over composition, +0.00127 eV over matched shuffles and -0.33547 eV over intact pooling. Pooling gained +0.29744 eV over composition on the same equal-pool scale.

@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "f7202726d33895d483741444577d86e96e793d52aea5275d6bff1fe228883628",
+  "created_at": "2026-12-12T17:23:48.753787+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "4591ed36bb26ce43e20d846dbd253ae054b7b47cae15216a15847325bb452643",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Acquired XRD lowered final regret on some measured searches. In Experiment 83, intact XRD reduced mean regret at measurement 20 by 0.07728 eV versus composition-only expected improvement and by 0.00849 eV versus matched shuffled spectra in Ba–Cu–S pool A. Both margins survived omission of any one start. In pool B, composition-only regret was already too low for a 0.05 eV improvement. Baseline regret therefore bounds the possible gain, but it is known only retrospectively. Experiment 92 also found four pools with enough room to improve, yet neither XRD fit met its practical criterion in any of them.\",\n      \"evidence_ids\": [\"p5:e83:published-result\", \"p5:e92:published-result\", \"p5:e96:campaign-closeout\"]\n    },\n    {\n      \"claim\": \"Correct site-to-spectrum pairing and the choice of spectral representation can matter on the same starts and budget. In Experiment 102, composition-residual XRD on Zn–Sn–N pool D reduced final regret by 0.06225 eV versus composition, 0.05137 eV versus its matched maps, and 0.05900 eV versus intact raw XRD. It was the only one of six tasks to meet both practical and incremental criteria. In Experiment 103, none of four disjoint holdout tasks did so, and only one had more than 0.05 eV of composition regret available to remove.\",\n      \"evidence_ids\": [\"p5:e102:published-result\", \"p5:e103:published-result\"]\n    },\n    {\n      \"claim\": \"Controlled experiments identify two conditions that affect gain: source–target coupling strength and whether the fit pools contexts with compatible relationships. On matched synthetic worlds in Experiment 82, increasing coupling from 0.80 to 0.96 added 0.0300 target SD to the learned policy’s mean gain. In Experiment 93, grouping contexts by their true coupling sign gained 0.06744 and 0.07406 target SD over two mixed groupings with the same number of fitted loadings. The paired comparisons favored stronger coupling and aligned grouping, while the respective joint practical criteria remained unresolved.\",\n      \"evidence_ids\": [\"p5:e82:published-result\", \"p5:e93:published-result\"]\n    },\n    {\n      \"claim\": \"The measured studies have yet to validate an acquired-only rule for identifying useful XRD prospectively. The six-pair rule met its practical criterion on 0 of 12 previously studied tasks in Experiment 99 and 0 of 2 unused-deposition Cr–Mn–O tasks in Experiment 100. In Experiment 101, with the same two ten-property continuations available to both rules, waiting for ten pairs lowered final regret versus deciding from six pairs on only 2 of 12 tasks. In Experiment 104, a six-scan choice between raw and residual XRD met its practical criterion on 2 of 10 tasks and beat both fixed representations on none.\",\n      \"evidence_ids\": [\"p5:e99:published-result\", \"p5:e100:published-result\", \"p5:e101:published-result\", \"p5:e104:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 105 shows how calibration improved on the original cutoff. Training on two materials selected composition only in every held-out material. Across the same eight starts per task at measurement 20, the calibrated policy therefore had exactly zero gain over composition and zero gain over its matched controls on all 12 tasks. Its 0.00571 eV gain over the zero-cutoff rule, weighting materials equally, came from avoiding XRD use. None of the three held-out materials met the transfer criterion.\",\n      \"evidence_ids\": [\"p5:e105:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The most decision-relevant question for Experiment 106 is whether six paid sites can miss a source–target relationship elsewhere that would actually improve the final search. The snapshot ends at Experiment 105. The proposed panel experiment has no observed terminal effect.\",\n    \"The proposed test would pair informative and independent-source worlds on the same target realization, source marginal, and initial panel values. Within each start schedule, every policy should share the recorded world seeds, six paid starts, and 20-property budget. Identical panel-only choices are guaranteed by construction. The informative observations would be whether dispersed starts improve discrimination between the two sources and whether that translates into lower final regret versus both the schedule’s own composition baseline and its matched independent-source control.\",\n    \"The supplied summaries support within-experiment paired comparisons, but they do not establish common seeds or identical starts across experiments. Reuse of an archive supplies another set of search trajectories on that surface. Transfer to new materials still requires a frozen acquired-only rule tested on independent depositions.\"\n  ],\n  \"competing_explanations\": [\n    \"Some searches leave too little regret for any policy to remove. Others leave room but offer little usable information in the acquired spectra. Schedule-specific composition regret measures the first limit. In a controlled world with room to improve, an exact-covariance policy’s gain over both composition and an independent source would distinguish available information from a failure to learn it.\",\n    \"A six-pair rule can fail because its starting sites miss informative regions, or because its pooled score fits the relationship poorly even after sampling those regions. Improved source discrimination and terminal gain under dispersed starts would support the coverage explanation. A persistent gap between the exact-covariance policy and the learned policy under dispersed starts would implicate the fit.\",\n    \"A representation can appear to improve pairing because the mapped controls change substantially while intact search barely changes. Comparing intact raw and transformed XRD on identical starts, alongside each representation’s own mapped controls, distinguishes an improvement in the deployed search from a change in the control.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "78665b44d90762603ebbf9b79fb888b301e2d973272c4a2884f830e1fd1677e6",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"synthetic-paid-panel-coupling-blind-spot\",\n  \"question\": null,\n  \"rationale\": \"Use the final E106 slot to test whether the location of six paid starts determines whether the rule can detect a source that improves the search. In E99, nine of 12 measured tasks had enough composition-only regret for a 0.05 eV gain, yet the six-pair rule met its practical criterion on none. In E105, calibration selected composition alone for every held-out material. The proposed 512 paired synthetic worlds hold the target, source marginal and fixed-panel source values constant while introducing source–target coupling only outside the panel in the informative world. Within each start schedule, give every policy the same six starts and 20 total property measurements. Use whole-world paired intervals to compare final best-observed simple regret against that schedule’s composition baseline and matched independent-source control. The exact-covariance policy is an evaluator-only benchmark. Conclusions about coverage apply to this synthetic source law.\",\n  \"evidence_ids\": [\n    \"p5:e99:published-result\",\n    \"p5:e105:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"Panel-only starts must produce identical six-pair decisions in each pair of worlds. If dispersed starts increase adoption for the informative source relative to the independent source and increase the rule’s terminal gains against both controls, that supports initial coverage as a limit. Assess practical gains against the 0.05 target-SD margin.\",\n    \"If the exact-covariance policy beats both controls under dispersed starts but the pooled learned policy falls short, the fit limits how much available information the search can use. If the pooled policy succeeds but the six-pair rule falls short, the early adoption decision is the narrower limitation.\",\n    \"Composition-only regret at or below 0.05 target SD caps the possible direct gain for that schedule. With sufficient room, an interval excluding a practical gain even for the exact-covariance policy would indicate limited search value under this law and budget. An interval spanning the margin leaves that question open.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Acquired XRD lowered final regret on some measured searches. In Experiment 83, intact XRD reduced mean regret at measurement 20 by 0.07728 eV versus composition-only expected improvement and by 0.00849 eV versus matched shuffled spectra in Ba–Cu–S pool A. Both margins survived omission of any one start. In pool B, composition-only regret was already too low for a 0.05 eV improvement. Baseline regret therefore bounds the possible gain, but it is known only retrospectively. Experiment 92 also found four pools with enough room to improve, yet neither XRD fit met its practical criterion in any of them.",
+        "evidence_ids": [
+          "p5:e83:published-result",
+          "p5:e92:published-result",
+          "p5:e96:campaign-closeout"
+        ]
+      },
+      {
+        "claim": "Correct site-to-spectrum pairing and the choice of spectral representation can matter on the same starts and budget. In Experiment 102, composition-residual XRD on Zn–Sn–N pool D reduced final regret by 0.06225 eV versus composition, 0.05137 eV versus its matched maps, and 0.05900 eV versus intact raw XRD. It was the only one of six tasks to meet both practical and incremental criteria. In Experiment 103, none of four disjoint holdout tasks did so, and only one had more than 0.05 eV of composition regret available to remove.",
+        "evidence_ids": [
+          "p5:e102:published-result",
+          "p5:e103:published-result"
+        ]
+      },
+      {
+        "claim": "Controlled experiments identify two conditions that affect gain: source–target coupling strength and whether the fit pools contexts with compatible relationships. On matched synthetic worlds in Experiment 82, increasing coupling from 0.80 to 0.96 added 0.0300 target SD to the learned policy’s mean gain. In Experiment 93, grouping contexts by their true coupling sign gained 0.06744 and 0.07406 target SD over two mixed groupings with the same number of fitted loadings. The paired comparisons favored stronger coupling and aligned grouping, while the respective joint practical criteria remained unresolved.",
+        "evidence_ids": [
+          "p5:e82:published-result",
+          "p5:e93:published-result"
+        ]
+      },
+      {
+        "claim": "The measured studies have yet to validate an acquired-only rule for identifying useful XRD prospectively. The six-pair rule met its practical criterion on 0 of 12 previously studied tasks in Experiment 99 and 0 of 2 unused-deposition Cr–Mn–O tasks in Experiment 100. In Experiment 101, with the same two ten-property continuations available to both rules, waiting for ten pairs lowered final regret versus deciding from six pairs on only 2 of 12 tasks. In Experiment 104, a six-scan choice between raw and residual XRD met its practical criterion on 2 of 10 tasks and beat both fixed representations on none.",
+        "evidence_ids": [
+          "p5:e99:published-result",
+          "p5:e100:published-result",
+          "p5:e101:published-result",
+          "p5:e104:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 105 shows how calibration improved on the original cutoff. Training on two materials selected composition only in every held-out material. Across the same eight starts per task at measurement 20, the calibrated policy therefore had exactly zero gain over composition and zero gain over its matched controls on all 12 tasks. Its 0.00571 eV gain over the zero-cutoff rule, weighting materials equally, came from avoiding XRD use. None of the three held-out materials met the transfer criterion.",
+        "evidence_ids": [
+          "p5:e105:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The most decision-relevant question for Experiment 106 is whether six paid sites can miss a source–target relationship elsewhere that would actually improve the final search. The snapshot ends at Experiment 105. The proposed panel experiment has no observed terminal effect.",
+      "The proposed test would pair informative and independent-source worlds on the same target realization, source marginal, and initial panel values. Within each start schedule, every policy should share the recorded world seeds, six paid starts, and 20-property budget. Identical panel-only choices are guaranteed by construction. The informative observations would be whether dispersed starts improve discrimination between the two sources and whether that translates into lower final regret versus both the schedule’s own composition baseline and its matched independent-source control.",
+      "The supplied summaries support within-experiment paired comparisons, but they do not establish common seeds or identical starts across experiments. Reuse of an archive supplies another set of search trajectories on that surface. Transfer to new materials still requires a frozen acquired-only rule tested on independent depositions."
+    ],
+    "competing_explanations": [
+      "Some searches leave too little regret for any policy to remove. Others leave room but offer little usable information in the acquired spectra. Schedule-specific composition regret measures the first limit. In a controlled world with room to improve, an exact-covariance policy’s gain over both composition and an independent source would distinguish available information from a failure to learn it.",
+      "A six-pair rule can fail because its starting sites miss informative regions, or because its pooled score fits the relationship poorly even after sampling those regions. Improved source discrimination and terminal gain under dispersed starts would support the coverage explanation. A persistent gap between the exact-covariance policy and the learned policy under dispersed starts would implicate the fit.",
+      "A representation can appear to improve pairing because the mapped controls change substantially while intact search barely changes. Comparing intact raw and transformed XRD on identical starts, alongside each representation’s own mapped controls, distinguishes an improvement in the deployed search from a change in the control."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "synthetic-paid-panel-coupling-blind-spot",
+    "question": null,
+    "rationale": "Use the final E106 slot to test whether the location of six paid starts determines whether the rule can detect a source that improves the search. In E99, nine of 12 measured tasks had enough composition-only regret for a 0.05 eV gain, yet the six-pair rule met its practical criterion on none. In E105, calibration selected composition alone for every held-out material. The proposed 512 paired synthetic worlds hold the target, source marginal and fixed-panel source values constant while introducing source–target coupling only outside the panel in the informative world. Within each start schedule, give every policy the same six starts and 20 total property measurements. Use whole-world paired intervals to compare final best-observed simple regret against that schedule’s composition baseline and matched independent-source control. The exact-covariance policy is an evaluator-only benchmark. Conclusions about coverage apply to this synthetic source law.",
+    "evidence_ids": [
+      "p5:e99:published-result",
+      "p5:e105:published-result"
+    ],
+    "expected_outcomes": [
+      "Panel-only starts must produce identical six-pair decisions in each pair of worlds. If dispersed starts increase adoption for the informative source relative to the independent source and increase the rule’s terminal gains against both controls, that supports initial coverage as a limit. Assess practical gains against the 0.05 target-SD margin.",
+      "If the exact-covariance policy beats both controls under dispersed starts but the pooled learned policy falls short, the fit limits how much available information the search can use. If the pooled policy succeeds but the six-pair rule falls short, the early adoption decision is the narrower limitation.",
+      "Composition-only regret at or below 0.05 target SD caps the possible direct gain for that schedule. With sufficient room, an interval excluding a practical gain even for the exact-covariance policy would indicate limited search value under this law and budget. An interval spanning the margin leaves that question open."
+    ],
+    "method_proposal": null
+  }
+}

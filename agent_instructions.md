@@ -1,5 +1,11 @@
 # P5 agent guidance
 
+## Experiment 106 closed
+
+Experiment 106 found identical gate decisions for the informative and independent sources in all 512 pairs of panel-only worlds. With dispersed starts, the informative gate used structure in 280/512 worlds and its independent-source control did so in 156/512. The dispersed-minus-panel changes in the gate's mean terminal gains were +0.00150 target SD over composition and -0.00812 over the matched independent source. These results did not meet the joint coverage criterion. For dispersed starts, practical gain at 20 measurements was supported for the exact-covariance benchmark, excluded for the pooled learner and excluded for the gate.
+
+[Numbered report](experiments/0106-p5-six-pair-xrd-coverage-blind-spot.md) · [Independent review](studies/p5-six-pair-xrd-coverage-blind-spot/POST_RUN_REVIEW.md)
+
 ## Experiment 105 closed
 
 Experiment 105 calibrated the E99 six-pair cutoff on two materials and tested it on the third in each of three folds. The frozen choices were composition only for Zn–Sn–N, composition only for Co–Sn–Ta, composition only for Co–Ni–Zn–O. Calibration improved mean final regret over zero cutoff on 6 of 12 tasks. It met its practical criterion in 0 tasks and met that criterion together with a gain over zero in 0 tasks. Across whole-material means, 0 of 3 met the joint transfer criterion. In 0 tasks the latter conclusion survived every single-start and single-map omission. Across material means weighted equally, calibration gained +0.00571 eV over zero and +0.00000 eV over composition.

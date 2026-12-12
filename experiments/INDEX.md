@@ -109,3 +109,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 103 | [Does composition-residual XRD transfer to disjoint measured tasks?](0103-p5-residual-xrd-heldout-transfer.md) | science_complete |
 | 104 | [Can six acquired scans choose between raw and composition-residual XRD?](0104-p5-six-scan-residual-xrd-choice.md) | science_complete |
 | 105 | [Does six-pair XRD threshold calibration generalize across held-out materials?](0105-p5-cross-material-xrd-gate-calibration.md) | science_complete |
+| 106 | [Can sparse starting coverage hide structural information that improves the final search?](0106-p5-six-pair-xrd-coverage-blind-spot.md) | science_complete |

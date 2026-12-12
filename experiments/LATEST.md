@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 105: Does six-pair XRD threshold calibration generalize across held-out materials?](0105-p5-cross-material-xrd-gate-calibration.md)
+[Experiment 106: Can sparse starting coverage hide structural information that improves the final search?](0106-p5-six-pair-xrd-coverage-blind-spot.md)
 
 Recorded status: `science_complete`.
 

@@ -1,0 +1,58 @@
+{
+  "experiment_number": 106,
+  "locust_job": "190267",
+  "reviewed_overview": "Experiment 106 found identical gate decisions for the informative and independent sources in all 512 pairs of panel-only worlds. With dispersed starts, the informative gate used structure in 280/512 worlds and its independent-source control did so in 156/512. The dispersed-minus-panel changes in the gate's mean terminal gains were +0.00150 target SD over composition and -0.00812 over the matched independent source. These results did not meet the joint coverage criterion. For dispersed starts, practical gain at 20 measurements was supported for the exact-covariance benchmark, excluded for the pooled learner and excluded for the gate.",
+  "coverage_mechanism_supported": false,
+  "practical_outcomes": {
+    "panel_only": {
+      "known": "Unresolved",
+      "pooled": "Excluded",
+      "gate": "Excluded"
+    },
+    "dispersed": {
+      "known": "Supported",
+      "pooled": "Excluded",
+      "gate": "Excluded"
+    }
+  },
+  "gate_adoption_counts": {
+    "panel_only": [
+      184,
+      184
+    ],
+    "dispersed": [
+      280,
+      156
+    ]
+  },
+  "composition_headroom": {
+    "panel_only": 0.22416102437820082,
+    "dispersed": 0.19796048493238233
+  },
+  "coverage_contrasts": {
+    "dispersed_adoption_difference": {
+      "mean": 0.2421875,
+      "paired_pointwise_interval": [
+        0.185546875,
+        0.298828125
+      ],
+      "practical_threshold": 0.0
+    },
+    "dispersed_minus_panel_D_gate": {
+      "mean": 0.0014961527951128243,
+      "paired_pointwise_interval": [
+        -0.02777559933003803,
+        0.030218169925869894
+      ],
+      "practical_threshold": 0.0
+    },
+    "dispersed_minus_panel_B_gate": {
+      "mean": -0.008119391743223466,
+      "paired_pointwise_interval": [
+        -0.03827557380772016,
+        0.022011055511890882
+      ],
+      "practical_threshold": 0.0
+    }
+  }
+}

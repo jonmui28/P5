@@ -1,0 +1,102 @@
+{
+  "status": "budget_exhausted",
+  "remaining_experiments": 0,
+  "evidence_sha256": "93f51d82e24bab972c77c87d11ba2d6bba8749ff5d8cbc18639b4b6a3afb3355",
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiments 87–96 show that acquired XRD can reduce final best-observed simple regret at 20 property measurements on a particular measured task. They leave open how to identify such tasks in advance. Across the 14 distinct measured tasks in experiments 87, 88, 89, 92 and 95, nine had enough composition-only regret for a gain greater than 0.05 eV. Wafer-specific fitting cleared that margin and beat both its shuffled-XRD control and pooled intact XRD on one task. That result failed the test of omitting each start in turn.",
+        "evidence_ids": [
+          "p5:e87:published-result",
+          "p5:e88:published-result",
+          "p5:e89:published-result",
+          "p5:e92:published-result",
+          "p5:e95:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 89 gave the clearest measured benefit. On Co–Sn–Ta pool A, pooled XRD reduced mean final regret from 0.88025 to 0.28575 eV. Its gain was 0.59450 eV over composition and 0.16356 eV over matched within-wafer shuffles. Both margins held after omitting any one of the 16 starts. In experiment 91, 12 fresh starts on the same pool and maps still gave a 0.18825 eV direct gain, but pooled XRD had 0.07658 eV higher regret than its shuffles. Partial pooling matched full pooling's terminal regret on all 24 starts across the two reused pools. The direct benefit recurred on pool A, while the advantage attributable to correct site–spectrum pairing changed sign.",
+        "evidence_ids": [
+          "p5:e89:published-result",
+          "p5:e91:published-result"
+        ]
+      },
+      {
+        "claim": "Low baseline regret explains some missed practical margins. In experiment 87, composition reached the optimum in 27 of 32 Cu–Zn–O starts and left only 0.01391 eV of mean regret. Wafer-specific XRD tied composition on average. In experiment 95, composition reached the optimum in 14 of 16 starts on three unused Co–Sn–Ta depositions from the same campaign. Its remaining 0.000375 eV capped the possible mean gain, even though wafer-specific XRD beat its shuffles by 0.00056 eV and full pooling by 0.00050 eV.",
+        "evidence_ids": [
+          "p5:e87:cuzno-source-qualification",
+          "p5:e87:published-result",
+          "p5:e95:published-result"
+        ]
+      },
+      {
+        "claim": "Sufficient baseline regret alone did not predict benefit. All four Zn–Sn–N pools in experiment 88 had more than 0.32 eV available. Wafer-specific fitting gained 0.01133 eV over composition and 0.02872 eV over shuffles on the equal-pool mean, while full pooling beat it by 0.02083 eV. Only pool B cleared all three margins. In experiment 92, wafer-specific fitting beat full pooling in four of six Co–Ni–Zn–O pools, yet its equal-pool gain over composition was −0.00050 eV. Four pools had room for the practical gain, and neither fit cleared its registered criteria in any pool.",
+        "evidence_ids": [
+          "p5:e88:published-result",
+          "p5:e92:published-result"
+        ]
+      },
+      {
+        "claim": "Experiments 90 and 93 isolated why consistency across contexts matters in the generated worlds. In experiment 90, partial pooling reduced regret by 0.03418 target SD versus separate fits under uniform coupling signs and by 0.02235 versus full pooling under mixed signs. Its joint 0.05-SD practical criterion remained unresolved under uniform signs and was excluded under mixed signs. In experiment 93, all three groupings fitted exactly two loadings. Grouping blocks with compatible signs beat the two mixed-sign groupings by 0.06744 and 0.07406 target SD and beat four separate fits by 0.01505. The generator supplied the grouping. Its direct gain over composition was 0.05936, with a pointwise 95% interval of 0.04174 to 0.07782, leaving the practical margin unresolved.",
+        "evidence_ids": [
+          "p5:e90:published-result",
+          "p5:e93:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 94 showed that six initial property–source pairs could guide the choice between pooled and separate fits under one synthetic law. Across 1,024 paired worlds with uniform and mixed signs weighted equally, the rule reduced final regret by 0.01389 target SD versus always pooling and by 0.00885 versus always fitting separately. Both paired intervals excluded zero. Under uniform signs it cleared 0.05 target SD against both composition and its independent-source control. Under mixed signs the practical criterion remained unresolved. The rule's average advantage depended on facing both regimes.",
+        "evidence_ids": [
+          "p5:e94:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 96 distinguished the location of reliable signal from its average strength. Two complementary concentration masks preserved average squared loading and source covariance on matched targets, starts and latent fields. Averaged over masks, concentration increased the direct gain of separate fits by 0.01997 target SD (pointwise 95% interval 0.00318 to 0.03701) and narrowed their gap to the evaluator-only known-loading benchmark by 0.02919. The corresponding changes for full pooling were unresolved. All six learned fit-by-profile combinations excluded the joint 0.05-SD practical criterion. The relative improvement under concentration therefore coexisted with small absolute gains.",
+        "evidence_ids": [
+          "p5:e96:published-result"
+        ]
+      },
+      {
+        "claim": "The comparisons support within-replay interpretation. Policies shared the starting sites and the budget of six initial plus 14 adaptive property observations. Deployable XRD fits used spectra only after committing to a site. Measured studies averaged matched donor maps within each start before comparing policies. Synthetic studies paired policies within generated worlds and resampled whole worlds. Fresh starts on reused measured surfaces test sensitivity to initialization. Synthetic target-SD gains and measured eV gains have different scales.",
+        "evidence_ids": [
+          "p5:e87:published-result",
+          "p5:e88:published-result",
+          "p5:e89:published-result",
+          "p5:e90:published-result",
+          "p5:e91:published-result",
+          "p5:e92:published-result",
+          "p5:e93:published-result",
+          "p5:e94:published-result",
+          "p5:e95:published-result",
+          "p5:e96:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The decision-changing question is whether information available before adaptive search can identify a useful fitting scope on an independent measured campaign. Evidence for that decision would be a frozen rule, using public metadata or the six acquired pairs, that repeatedly clears the direct 0.05 eV margin and beats its matched shuffles on held-out tasks with enough baseline regret. Comparing it with both fixed scopes on the same starts would isolate the value of choosing the scope.",
+      "The reversal of the Co–Sn–Ta pairing result between experiments 89 and 91 leaves its reproducibility open. Experiment 95 supplied unused depositions, but their baseline regret made a practical gain mathematically unreachable. Cross-campaign replication on a surface with sufficient room for improvement is still missing.",
+      "The snapshot documents matched starts or paired generated worlds within experiments. It does not enumerate every random seed or establish common seeds across experiments. Differences across materials, start sets, deposition conditions and synthetic laws cannot isolate a single cause.",
+      "All ten authorized slots ended with experiment 96. The stopping reason is budget exhaustion. Measured transfer of the six-pair rule and prospective discovery of compatible context groups remain open."
+    ],
+    "competing_explanations": [
+      "A common XRD–property relationship can make pooling useful because each acquired pair informs more contexts. Opposite signs can cancel under pooling, while separate fits have fewer pairs per loading. Experiment 93 distinguished alignment from parameter count by holding the number of loadings fixed. Whether measured metadata identify similarly compatible groups remains unknown.",
+      "Poor measured performance can arise because composition already finds near-optimal sites, because the acquired spectral representation carries little useful residual information, or because the fit cannot learn that information within 20 observations. Baseline regret distinguishes the first explanation. On tasks with adequate baseline regret, matched informative and independent sources plus an evaluator-only known-loading benchmark distinguish signal availability from fitting loss under a controlled law.",
+      "A gain over shuffled or independent sources can arise partly because fitting the control worsens its search. Local shuffles can also preserve composition-associated spectral information. Direct gains over composition and gains over each fit's own controls therefore answer different questions. Their agreement across independent measured surfaces would strengthen the case that correct site–spectrum pairing improves optimization."
+    ]
+  },
+  "invocation": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 2,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+    "web_search": "disabled",
+    "input_sha256": "244aabc7457eaa017db2feee31ae656cdcbf902b53d803d28b5d5bdacb51d53e",
+    "timeout_seconds": 300,
+    "exit_code": 0
+  }
+}

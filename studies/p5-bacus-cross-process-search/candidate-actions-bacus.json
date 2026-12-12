@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fresh-bacus-cross-process-search",
+    "description": "Use seven freshly qualified Ba-Cu-S measured HTEM wafers in two disjoint cross-process search pools of176 and132 candidates. Freeze chronological grouping: A=[10037,10038,10044,10048], B=[10049,10055,10056]. Candidate identity is wafer+site and wafer identity is a public context. Every policy receives the same six geometry-only starts, covering all wafer contexts, and20 total property measurements. Compare composition EI, intact acquired-XRD PCA1/direct-residual EI and8 within-wafer composition-local shuffle controls. Prespecify a context-blocked working covariance for all policies, keeping within-wafer E71 Matérn kernels and source/target marginal capacity identical. Refit PCA1/scales/loading using own acquired history only. Report final recorded direct-gap regret in eV separately for both pools, all32 matched starts, paired effect distributions, ceilings and leave-one-start-out sensitivity. A proposed worthwhile descriptive criterion is intact-minus-composition<-.05eV and intact-minus-mapmean<0 within each pool; freeze the final criterion before fitting. The scientific question is whether acquired residual structure helps a real search spread across multiple process contexts. The result cannot isolate batch count from differing pool size/process mix and cannot validate a general condition from two pools.",
+    "measurement_cost": 1,
+    "parameters": {
+      "readiness": "Source-qualified and compact private NPZ staged; no measured model fits or optimizer runs. New context-aware wrapper/kernel derivative, independent audit and source-bound resource proof required before execution.",
+      "source_qa_path": "tmp/p5-measured-followon-qualification/BACUS_SOURCE_QA.json",
+      "source_qa_sha256": "598b460a75d2f5a0ef3154c900ed6751e06004b94782caec120067ab12f848a1",
+      "canonical_input_receipt": "tmp/p5-measured-followon-qualification/CANONICAL_INPUT_QA.json",
+      "private_npz_path": "tmp/p5-measured-followon-qualification/private/bacus_7wafer_canonical.npz",
+      "private_npz_sha256": "5a302cc035c55801f79518e8bd5ec1dbac49e0a107e0f16f5ee6125a60977b86",
+      "private_npz_bytes": 409717,
+      "raw_array_bytes": 1648832,
+      "group_rule": "Sort all7 eligible wafers by recorded sample_date ascending, then library_id. Earliest4 are A, remaining3 B. All used exactly once; no grouping from target/source magnitude, initial diagnostics or optimizer output.",
+      "groups": {"A": [10037,10038,10044,10048], "B": [10049,10055,10056]},
+      "candidate_counts": {"A":176,"B":132},
+      "initial_design_proposal": "One geometry-only seeded representative per public wafer context, then maximin composition coverage for the remaining2 or3 initial sites, with exact deterministic ties and fresh namespaces frozen before fitting. Same ordered6 across all10 arms within a start.",
+      "feature_admission": "Common native661-channel19-52degree grid; finite nonnegative intensity and positive totals already checked. Reuse E71 raw-row L1 normalization and acquired-only PCA1 with deterministic sign, refit in every loading-selection fold; no pool PCA/template/background fitting. No measured source is revealed before its own candidate commitment.",
+      "working_model_change": "A minimal reviewed derivative must multiply both short/long Matérn train/test covariance by exact same-wafer indicator. Source/target independent latent residuals unchanged; common history-only scale/PCA/loading are explicit empirical working assumptions, not a claim of physical batch independence.",
+      "shuffle_admission": "Eight fixed maps per physical wafer, composition-only local leaves, no fixed donor points. Keep all donors within the same wafer. Maps shared across starts; no map choice by spectrum, target, fitting or performance.",
+      "leakage_boundary": "Groups have disjoint wafer/site labels and raw measurements. Instantiate policy fit/transform state independently for each group and arm, with no cross-group pooling, threshold/representation training, outcomes, PCA or target scaling. Recorded targets are used only after commitment. Public group/wafer labels are identical across arms. Donor identity stays evaluator-private.",
+      "initial_condition_proposal": "If retained, seal a designated start0 initial-six nested heldout predictive-density source-minus-composition score and composition-only headroom proxy before any adaptive path. These use only six acquired pairs, never future pool labels or other starts. Keep them descriptive; do not fit a condition threshold/predictor or exclude a group using the later optimization effects.",
+      "starts_per_group":32,
+      "arms":10,
+      "episodes":640,
+      "replication": "Two disjoint joint-search groups;32 overlapping starts and8 maps are within-group sensitivities. Report separately, with no independent-start CI/p-values or population claim. Pool sizes/process mix differ; no causal batch-count interaction claim.",
+      "resource_context_only": "E78 certified177x721/32cases/10arms took11.718144s with8 workers. Extrapolation300+4*64*(8*11.718144/32)=1050s is context only, conditional on unchanged core and scaling; a source-identical fabricated blocked-worker proof is mandatory. Rough double-E78 literal accounting is<52MiB, but the final schema must prove64MiB ZIP/128MiB raw caps.",
+      "budget_proposal": "One45min8CPU16GiB allocation, worker2400s; no actual run authorized by this card."
+    }
+  },
+  {
+    "id": "fresh-bacus-seven-wafer-standalone-replication",
+    "description": "Run unchanged E71 acquired-only raw-PCA1/direct-residual EI against composition and8 fixed within-wafer local-shuffle maps on all7 newly qualified Ba-Cu-S wafers,44 candidates each,8 matched starts per wafer,6+14 property measurements. Target is recorded direct optical gap in eV. Primary final20 effects are averaged over maps within start, starts within wafer, and then equally over the7 wafers, with all wafer results and ceilings retained. Propose the same-.05eV engineering worthwhile mean contrast versus composition and favorable direction versus shuffle; freeze before fits. This is fresh-chemistry measured replication of conditional residual transfer, with much less implementation change than joint pools. It retains20-of44 ceiling risk and only7 related deposition units; a general prospective condition predictor would remain unvalidated.",
+    "measurement_cost":1,
+    "parameters": {
+      "source_qa_path":"tmp/p5-measured-followon-qualification/BACUS_SOURCE_QA.json",
+      "private_npz_path":"tmp/p5-measured-followon-qualification/private/bacus_7wafer_canonical.npz",
+      "private_npz_sha256":"5a302cc035c55801f79518e8bd5ec1dbac49e0a107e0f16f5ee6125a60977b86",
+      "wafer_ids":[10037,10038,10044,10048,10049,10055,10056],
+      "pool_size":44,
+      "starts_per_wafer":8,
+      "arms":10,
+      "episodes":560,
+      "worker_reuse":"E79 wafer/case layout without its frozen-condition-transfer module; byte-identical E71 LMC/PCA1/LOO/EI core. A source-specific loader/start/map/summary wrapper and independent replay are still required.",
+      "leakage_boundary":"Each wafer/arm uses only its own paid history. No cross-wafer target scaling, source PCA, loading fitting or condition training. Sample/library IDs exact; repeated starts are dependent. Known measured XRF candidate composition is an explicit archive-replay assumption.",
+      "replication":"Seven separately keyed depositions from the same short apparatus4/Quartz campaign. Descriptive equal-wafer effects; no population claims or independent-start bootstrap.",
+      "resource_context_only":"56 ten-arm cases on44x661 pools. E78 wall context gives300+4*56*(8*11.718144/32)=956s, before new source-bound fabricated verification. Existing E79 layout suggests<45MiB literal archive, subject to exact new schema/proof.",
+      "budget_proposal":"One45min8CPU16GiB allocation, worker2400s, raw128MiB/ZIP64MiB; no run authorized by this card."
+    }
+  }
+]

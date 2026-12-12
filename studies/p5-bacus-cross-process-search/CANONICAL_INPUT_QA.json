@@ -1,0 +1,94 @@
+{
+  "schema_version": "p5_bacus_canonical_source_input_v1",
+  "source_qa_sha256": "598b460a75d2f5a0ef3154c900ed6751e06004b94782caec120067ab12f848a1",
+  "source_archive_sha256": "dd9649b81af10fade8cc7c1d9e1b3c5a0ebc438f634729b86d4e5a1852b2e62d",
+  "private_filename": "bacus_7wafer_canonical.npz",
+  "sha256": "5a302cc035c55801f79518e8bd5ec1dbac49e0a107e0f16f5ee6125a60977b86",
+  "bytes": 409717,
+  "array_bytes": 1648832,
+  "schema": {
+    "library_ids": {
+      "shape": [
+        7
+      ],
+      "dtype": "int64"
+    },
+    "sample_ids": {
+      "shape": [
+        7,
+        44
+      ],
+      "dtype": "int64"
+    },
+    "source_positions": {
+      "shape": [
+        7,
+        44
+      ],
+      "dtype": "<U2"
+    },
+    "composition": {
+      "shape": [
+        7,
+        44,
+        3
+      ],
+      "dtype": "float64"
+    },
+    "intensity": {
+      "shape": [
+        7,
+        44,
+        661
+      ],
+      "dtype": "float64"
+    },
+    "angle": {
+      "shape": [
+        661
+      ],
+      "dtype": "float64"
+    },
+    "property_eV": {
+      "shape": [
+        7,
+        44
+      ],
+      "dtype": "float64"
+    }
+  },
+  "library_ids": [
+    10037,
+    10038,
+    10044,
+    10048,
+    10049,
+    10055,
+    10056
+  ],
+  "site_count": 308,
+  "composition_order": [
+    "Ba",
+    "Cu",
+    "S"
+  ],
+  "target_field": "opt_direct_bandgap",
+  "target_unit": "eV",
+  "changes": [
+    "Align measured composition columns by exact source names Ba/Cu/S; preserve every numeric value.",
+    "Preserve source wafer and site order, raw intensity, native angle and recorded scalar target values."
+  ],
+  "not_performed": [
+    "target range or rank screening",
+    "target scaling",
+    "intensity clipping",
+    "interpolation",
+    "model fitting",
+    "optimization"
+  ],
+  "eligible_wafer_source_shapes": [
+    7,
+    44,
+    661
+  ]
+}

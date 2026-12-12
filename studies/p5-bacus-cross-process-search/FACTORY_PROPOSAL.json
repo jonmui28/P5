@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "039000e66ef3b8240239de7d4bcc752251fc79aa9db00d384b717e79f486597e",
+  "created_at": "2026-12-12T08:20:27.513291+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "622e43d0801312e43e6df7d984b41ad701b652844a28a53153c6bc0476994402",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"I recommend the two-pool Ba–Cu–S cross-process replay for Experiment 83. It tests whether correctly paired, acquired XRD improves a measured search over both composition alone and locally shuffled XRD at the same 20-measurement budget. That distinction matters in Experiment 77, where intact XRD improved mean regret over composition by 36.89 kA/m yet tied one shuffle and lost to seven. In Experiment 78, intact XRD improved on composition and the shuffle mean by only 0.00106 and 0.00066 eV, respectively, and omitting one start could reverse either contrast.\",\n      \"evidence_ids\": [\"p5:e77-terminal\", \"p5:e78-terminal\"]\n    },\n    {\n      \"claim\": \"Experiment 82 showed that stronger coupling helped in its synthetic four-batch search. Across 2,048 matched worlds, the two strengths shared the target, six starting measurements, long-range innovations, marginal source covariance and 20-measurement budget. Raising coupling from 0.80 to 0.96 increased mean final-regret gain by 0.0231 target SD with known coupling and 0.0300 with fitted coupling. Both paired 95% intervals excluded zero. At 0.96, the direct gains were 0.0586 and 0.0531, but both intervals crossed the 0.05 practical margin. Whether measured XRD supplies comparably useful information remains open.\",\n      \"evidence_ids\": [\"p5:e82:published-result\"]\n    },\n    {\n      \"claim\": \"The opportunity to improve varied substantially across prior searches. Composition EI left mean final regret of 0.01194 in Experiment 80 and 0.18326 in Experiment 81. Each experiment matched starts and budgets across its own policies, but the covariance law and initial design both changed between experiments. In measured Experiment 79, composition already found the optimum in 61 of 88 starts. Across all starts, intact XRD had 0.00203 eV higher mean regret than composition and 0.00472 eV higher than the shuffle mean.\",\n      \"evidence_ids\": [\"p5:e80:published-result\", \"p5:e81:published-result\", \"p5:e79-terminal\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"For Experiment 83, freeze the two chronological pools before fitting: four wafers with 176 candidates and three wafers with 132. Within each of 32 starts per pool, give all ten policies the identical ordered six geometry-selected sites covering every wafer, then 14 adaptive measurements. Freeze the start seeds and eight within-wafer composition-local shuffle maps. Use the same wafer-blocked covariance across policies, reveal XRD only after site commitment, and refit PCA and loading only from each policy’s acquired history. Execution still requires the reviewed worker and a source-specific resource test.\",\n    \"Prespecify final best-observed direct-gap regret at measurement 20 as the sole performance endpoint. In each pool, assess whether mean intact-minus-composition regret is below −0.05 eV and mean intact-minus-eight-shuffle regret is below zero. Report both paired contrasts separately by pool, their distributions across starts, composition’s remaining regret and optimum-hit count, and leave-one-start-out sensitivity. The overlapping starts and shared maps measure sensitivity within a pool. The two pools differ in size and process mix, so they cannot establish a causal effect of wafer count or validate a rule for future pools.\"\n  ],\n  \"competing_explanations\": [\n    \"Correct site pairing may supply residual structural information that changes which site EI measures next. A worthwhile gain over composition together with lower regret than the shuffle mean in both pools would support that explanation for these pools. A gain over composition alone is also compatible with composition-associated spectral information that survives local shuffling.\",\n    \"A small intact-XRD gain could reflect limited room to improve or weak use of the acquired signal. Composition regret near zero would document a ceiling. Substantial remaining regret alongside similar intact and shuffled performance would leave open whether PCA1 discards relevant structure or the fitted model fails to use it.\",\n    \"A favorable pooled average could come from one process mix or a few influential starts. Agreement across the two separately reported pools and stability to omitting each start would distinguish a repeatable descriptive result from that pattern.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "58b5bfbde9d739b4701c49f77d1877a01b1291b1cbe81ea7f998059b216b4d00",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"fresh-bacus-cross-process-search\",\n  \"question\": null,\n  \"rationale\": \"Use one of the four remaining slots for the two-pool Ba–Cu–S replay. E82 showed that stronger synthetic coupling improved search, but the measured evidence leaves the value of correct site pairing unresolved. In E77, intact XRD beat composition yet tied one local shuffle and lost to seven. In E78, omitting one start could reverse either contrast. E79 also showed why baseline regret matters: composition reached the optimum in 61 of 88 starts.\\n\\nFreeze the chronological pools before fitting (four wafers and 176 sites, three wafers and 132 sites). For each of 32 starts per pool, give all ten policies the same six ordered, geometry-selected sites covering every wafer, followed by 14 adaptive measurements. Use the same wafer-blocked covariance across policies and freeze eight within-wafer, composition-local shuffle maps. Reveal XRD only after site commitment and refit PCA1, scales and loading from each policy’s acquired history alone. Execution requires a reviewed worker and a source-specific resource test.\\n\\nUse best-observed direct-gap regret at measurement 20 as the sole performance endpoint. Prespecify two thresholds in each pool: mean paired intact-minus-composition regret below −0.05 eV and mean paired intact-minus-shuffle regret below zero, averaging the eight shuffles within each start. Report both contrasts separately by pool, their distributions across starts, leave-one-start-out sensitivity, and composition’s mean regret and optimum-hit count. Overlapping starts measure within-pool sensitivity. Differences in pool size and process mix preclude attributing a difference between pools to wafer count.\",\n  \"evidence_ids\": [\n    \"p5:e77-terminal\",\n    \"p5:e78-terminal\",\n    \"p5:e79-terminal\",\n    \"p5:e82:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"Clearing both thresholds in both pools, with conclusions stable to omitting each start, would support a practically worthwhile search gain and an additional contribution from correct site pairing in these pools.\",\n    \"A worthwhile gain over composition with intact XRD matching or trailing the shuffle mean would be compatible with composition-associated spectral information surviving local shuffling. Beating the shuffles alone would indicate a pairing advantage below the required practical gain over composition.\",\n    \"If composition’s mean final regret is at most 0.05 eV, even perfect site selection cannot clear the strict practical threshold in that pool. With ample remaining regret, similar intact and shuffled performance would leave open whether PCA1 discards useful structure or the fitted policy fails to exploit it.\",\n    \"A result confined to one pool or reversed by omitting one start would limit the finding to that pool or set of starts.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "I recommend the two-pool Ba–Cu–S cross-process replay for Experiment 83. It tests whether correctly paired, acquired XRD improves a measured search over both composition alone and locally shuffled XRD at the same 20-measurement budget. That distinction matters in Experiment 77, where intact XRD improved mean regret over composition by 36.89 kA/m yet tied one shuffle and lost to seven. In Experiment 78, intact XRD improved on composition and the shuffle mean by only 0.00106 and 0.00066 eV, respectively, and omitting one start could reverse either contrast.",
+        "evidence_ids": [
+          "p5:e77-terminal",
+          "p5:e78-terminal"
+        ]
+      },
+      {
+        "claim": "Experiment 82 showed that stronger coupling helped in its synthetic four-batch search. Across 2,048 matched worlds, the two strengths shared the target, six starting measurements, long-range innovations, marginal source covariance and 20-measurement budget. Raising coupling from 0.80 to 0.96 increased mean final-regret gain by 0.0231 target SD with known coupling and 0.0300 with fitted coupling. Both paired 95% intervals excluded zero. At 0.96, the direct gains were 0.0586 and 0.0531, but both intervals crossed the 0.05 practical margin. Whether measured XRD supplies comparably useful information remains open.",
+        "evidence_ids": [
+          "p5:e82:published-result"
+        ]
+      },
+      {
+        "claim": "The opportunity to improve varied substantially across prior searches. Composition EI left mean final regret of 0.01194 in Experiment 80 and 0.18326 in Experiment 81. Each experiment matched starts and budgets across its own policies, but the covariance law and initial design both changed between experiments. In measured Experiment 79, composition already found the optimum in 61 of 88 starts. Across all starts, intact XRD had 0.00203 eV higher mean regret than composition and 0.00472 eV higher than the shuffle mean.",
+        "evidence_ids": [
+          "p5:e80:published-result",
+          "p5:e81:published-result",
+          "p5:e79-terminal"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "For Experiment 83, freeze the two chronological pools before fitting: four wafers with 176 candidates and three wafers with 132. Within each of 32 starts per pool, give all ten policies the identical ordered six geometry-selected sites covering every wafer, then 14 adaptive measurements. Freeze the start seeds and eight within-wafer composition-local shuffle maps. Use the same wafer-blocked covariance across policies, reveal XRD only after site commitment, and refit PCA and loading only from each policy’s acquired history. Execution still requires the reviewed worker and a source-specific resource test.",
+      "Prespecify final best-observed direct-gap regret at measurement 20 as the sole performance endpoint. In each pool, assess whether mean intact-minus-composition regret is below −0.05 eV and mean intact-minus-eight-shuffle regret is below zero. Report both paired contrasts separately by pool, their distributions across starts, composition’s remaining regret and optimum-hit count, and leave-one-start-out sensitivity. The overlapping starts and shared maps measure sensitivity within a pool. The two pools differ in size and process mix, so they cannot establish a causal effect of wafer count or validate a rule for future pools."
+    ],
+    "competing_explanations": [
+      "Correct site pairing may supply residual structural information that changes which site EI measures next. A worthwhile gain over composition together with lower regret than the shuffle mean in both pools would support that explanation for these pools. A gain over composition alone is also compatible with composition-associated spectral information that survives local shuffling.",
+      "A small intact-XRD gain could reflect limited room to improve or weak use of the acquired signal. Composition regret near zero would document a ceiling. Substantial remaining regret alongside similar intact and shuffled performance would leave open whether PCA1 discards relevant structure or the fitted model fails to use it.",
+      "A favorable pooled average could come from one process mix or a few influential starts. Agreement across the two separately reported pools and stability to omitting each start would distinguish a repeatable descriptive result from that pattern."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "fresh-bacus-cross-process-search",
+    "question": null,
+    "rationale": "Use one of the four remaining slots for the two-pool Ba–Cu–S replay. E82 showed that stronger synthetic coupling improved search, but the measured evidence leaves the value of correct site pairing unresolved. In E77, intact XRD beat composition yet tied one local shuffle and lost to seven. In E78, omitting one start could reverse either contrast. E79 also showed why baseline regret matters: composition reached the optimum in 61 of 88 starts.\n\nFreeze the chronological pools before fitting (four wafers and 176 sites, three wafers and 132 sites). For each of 32 starts per pool, give all ten policies the same six ordered, geometry-selected sites covering every wafer, followed by 14 adaptive measurements. Use the same wafer-blocked covariance across policies and freeze eight within-wafer, composition-local shuffle maps. Reveal XRD only after site commitment and refit PCA1, scales and loading from each policy’s acquired history alone. Execution requires a reviewed worker and a source-specific resource test.\n\nUse best-observed direct-gap regret at measurement 20 as the sole performance endpoint. Prespecify two thresholds in each pool: mean paired intact-minus-composition regret below −0.05 eV and mean paired intact-minus-shuffle regret below zero, averaging the eight shuffles within each start. Report both contrasts separately by pool, their distributions across starts, leave-one-start-out sensitivity, and composition’s mean regret and optimum-hit count. Overlapping starts measure within-pool sensitivity. Differences in pool size and process mix preclude attributing a difference between pools to wafer count.",
+    "evidence_ids": [
+      "p5:e77-terminal",
+      "p5:e78-terminal",
+      "p5:e79-terminal",
+      "p5:e82:published-result"
+    ],
+    "expected_outcomes": [
+      "Clearing both thresholds in both pools, with conclusions stable to omitting each start, would support a practically worthwhile search gain and an additional contribution from correct site pairing in these pools.",
+      "A worthwhile gain over composition with intact XRD matching or trailing the shuffle mean would be compatible with composition-associated spectral information surviving local shuffling. Beating the shuffles alone would indicate a pairing advantage below the required practical gain over composition.",
+      "If composition’s mean final regret is at most 0.05 eV, even perfect site selection cannot clear the strict practical threshold in that pool. With ample remaining regret, similar intact and shuffled performance would leave open whether PCA1 discards useful structure or the fitted policy fails to exploit it.",
+      "A result confined to one pool or reversed by omitting one start would limit the finding to that pool or set of starts."
+    ],
+    "method_proposal": null
+  }
+}

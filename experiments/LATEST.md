@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 82: Does stronger conditional coupling improve final regret on four-batch data?](0082-p5-conditional-coupling-strength.md)
+[Experiment 83: Can acquired XRD improve measured Ba–Cu–S search across deposition wafers?](0083-p5-bacus-cross-process-search.md)
 
 Recorded status: `science_complete`.
 

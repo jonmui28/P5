@@ -86,3 +86,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 80 | [Can EI learn useful structural coupling within twenty measurements?](0080-p5-coupling-learnability.md) | science_complete |
 | 81 | [Can acquired structural coupling help when target variation spans independent batches?](0081-p5-batch-transfer-opportunity.md) | science_complete |
 | 82 | [Does stronger conditional coupling improve final regret on four-batch data?](0082-p5-conditional-coupling-strength.md) | science_complete |
+| 83 | [Can acquired XRD improve measured Ba–Cu–S search across deposition wafers?](0083-p5-bacus-cross-process-search.md) | science_complete |

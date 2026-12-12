@@ -1,0 +1,632 @@
+{
+  "schema_version": 1,
+  "source": "replay",
+  "question": "Which informative next P5 experiment should distinguish when acquired, correctly paired XRD helps Bayesian optimization at a matched fixed budget?",
+  "remaining_measurements": 4,
+  "context": {
+    "program_id": "p5-adaptive-80-86",
+    "experiment_number": 83,
+    "unit": "one budget slot is one reviewed retrospective Locust replay block; all BO episodes have 20 measured property values including six initial points",
+    "authorization": "Researcher explicitly requests sequential development using analysis and next experiment through remaining seven slots E80–86. An unfavorable result is evidence for the next proposal. Stop for three failed design/review passes or completion of the budget, or log a genuine external blocker. Propose one next study.",
+    "endpoint_and_controls": "Final best-observed simple regret at 20 is the sole BO performance metric. No immediate-next scoring or economic analysis. Prefer existing qualified inputs or controlled generators when measured provenance unavailable. Candidate XRD is acquired only after a site is committed for deployable policies; explicitly label any evaluator-only upper bound.",
+    "workflow": "Keep one exact design and executable test per slot. After result audit, push numbered report and verify GitHub, feed new saved evidence to these roles, then decide the next specific test.",
+    "latest_verified_study": 82
+  },
+  "evidence": [
+    {
+      "id": "p5:e79-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-cohort-replication/result/evidence/summary.json",
+        "published_sha256": "da5aa5d0c5d3a96e38132cf638b725869da2e093c78f0f99103728941b1ae0ac",
+        "study": 79,
+        "wafers": 22,
+        "episodes": 880,
+        "sites_per_wafer": 44,
+        "initial": 6,
+        "total_per_episode": 20,
+        "mean_contrasts": {
+          "A_intact_minus_composition": 0.002034090909090912,
+          "B_intact_minus_mean8maps": 0.004720170454545455
+        },
+        "wafer_sign_counts": {
+          "intact_minus_composition": {
+            "better": 5,
+            "tied": 14,
+            "worse": 3
+          },
+          "intact_minus_mean8maps": {
+            "better": 5,
+            "tied": 8,
+            "worse": 9
+          }
+        },
+        "baseline_optimum_starts": 61,
+        "starts": 88,
+        "within_wafer_shuffles": 8,
+        "interpretation": "Descriptive reused source lineage, raw PCA1 LMC with adaptive LOO loading; XRD at committed sites; public cation composition."
+      }
+    },
+    {
+      "id": "p5:e79-forecast",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-cohort-replication/result/evidence/frozen_predictor_evaluation.json",
+        "published_sha256": "30dd3dad468a3768bcb60630734ba2d12d52ce8a82b9ffaab1d79a1ce51927f2",
+        "study": 79,
+        "case0_wafers": 22,
+        "meaning": "Original E74 predictive equations learned on 2010 Co–Ni–Zn–O; test on Zn–Sn–N. Fixed six paired observations, forecast terminal intact minus composition effect. Forecast MAE is not BO efficacy.",
+        "MAE_eV": {
+          "H_only": 0.10518328305067683,
+          "IH": 0.10909298744581877,
+          "constant": 0.10336363636363634
+        },
+        "observed_mean_effect_eV": -0.0019545454545454814,
+        "mean_frozen_predicted_effects_eV": {
+          "IH": -0.08761806109688261,
+          "H_only": -0.08609098261600924,
+          "constant": -0.08594444444444439
+        }
+      }
+    },
+    {
+      "id": "p5:e78-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0078-p5-htem-10793-pairing.md",
+        "published_sha256": "2732d73a8ba98f648d9018aa563c4a7ecc48f3f96ba025689fd88c323e8a8d66",
+        "study": 78,
+        "pool": 177,
+        "starts": 32,
+        "model": "same acquired raw PCA1 EI",
+        "intact_minus_composition_eV": -0.0010625,
+        "intact_minus_average_8_local_foils_eV": -0.0006640625,
+        "leave_one_start_sign_reversal": "both",
+        "composition_optimum_starts": 2
+      }
+    },
+    {
+      "id": "p5:e77-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0077-p5-pairing-replication.md",
+        "published_sha256": "3e91cde0eb73ee908ed77e9caf60ce9df1f5ea0c5279dd903ee6b5819c791651",
+        "study": 77,
+        "pool": 221,
+        "starts": 32,
+        "intact_minus_comp_kA_per_m": -36.8937076,
+        "intact_minus_shuffles_kA_per_m": 0.6794953,
+        "largest_abs_contribution_comp_share": 0.918,
+        "observed": "Intact tied one and was worse than seven controls; local shuffles may preserve composition-associated spectra."
+      }
+    },
+    {
+      "id": "p5:e75-controlled",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0075-p5-structure-opportunity.md",
+        "published_sha256": "74ad822248717231dd2358d04bccb86b51ab12e0a150b014d914ada21f47e237",
+        "study": 75,
+        "controlled_synthetic": true,
+        "terminals": "True residual source improved mean regret by 0.0498 under a flat known public mean; practically worthwhile threshold 0.05 unresolved. Under a concentrated known mean effect +0.0006; baseline optimum 480/512. Known covariance separates decision opportunity but not unknown loading or spectrum-to-property learning."
+      }
+    },
+    {
+      "id": "p5:e74-forecast",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0074-p5-xrd-dataset-conditions.md",
+        "published_sha256": "333982ccb1ce7d66413ee4b435e75acc737fb1d8e732b986cf570356509649f7",
+        "study": 74,
+        "observed": "Six-pair information + headroom lost to frozen H-only and training-mean baseline in historical forward-era validation, subsequently also in E79. Measuring more headroom or recalibrating in-sample alone cannot establish a prospective rule."
+      }
+    },
+    {
+      "id": "p5:e80:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 80,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-coupling-learnability/FINDINGS.md",
+        "github_commit": "4616c9e9e2fd12e402ab22e538597cf1b04d1e81",
+        "report_sha256": "dd0b6890979a277fae80924d9950a700de478eaa19b8e6507628c8c995886eb5",
+        "independent_audit_sha256": "d28f35fd5ecdd367c584a03a9056b8e5aa514ae688ad795cfd54025fa0c713a0",
+        "terminal_outcome": "# Experiment 80 findings\n\nExperiment 80 completed 4,096 independent synthetic worlds and 20,480 full-budget replays. With known coupling, the coupled source changed mean final regret by -0.0009 versus composition EI. Fitting coupling from acquired observations raised mean regret by 0.0026. Known capability was excluded at the registered 0.05 threshold, and learned benefit was excluded at the registered 0.05 threshold.\n\n![Paired final-regret effects after 20 observations](e80_results.png)\n\n| Policy | Mean final regret in generating target SD units |\n|---|---:|\n| Composition EI | 0.01194 |\n| Known coupling, informative source | 0.01100 |\n| Learned coupling, informative source | 0.01454 |\n| Known zero coupling | 0.01194 |\n| Learned coupling, independent source | 0.01487 |\n\n| Contrast | Estimate | Paired pointwise 95% interval |\n|---|---:|---:|\n| Known coupled improvement | +0.00094 | [-0.00086, +0.00276] |\n| Learned coupled improvement | -0.00261 | [-0.00479, -0.00045] |\n| Known independent improvement | +0.00000 | [+0.00000, +0.00000] |\n| Learned independent improvement | -0.00293 | [-0.00523, -0.00072] |\n| Known pairing benefit | +0.00094 | [-0.00086, +0.00276] |\n| Learned pairing benefit | +0.00032 | [-0.00209, +0.00273] |\n| Known minus learned pairing benefit | +0.00062 | [-0.00220, +0.00340] |\n| Known minus learned, coupled only | +0.00355 | [+0.00161, +0.00550] |\n\nComposition EI had mean final regret 0.01194. Because regret is nonnegative, this is the largest mean gain any policy could achieve relative to the same baseline on these worlds. It is below the registered 0.05 margin.\n\nThe registered estimation-bottleneck criterion was not met. The direct coupled comparison favored known coupling, the interval for the pairing-benefit difference spanned zero, and known 0.05 capability was excluded. The direct coupled comparison separates a learning penalty from harm when a learned policy fits an independent source. Known-zero-coupling EI exactly reproduced the composition-only trajectory in every world.\n\nThe replay uses measured composition geometry from HTEM 10793 and entirely synthetic property fields and scalar structural readouts. Both source conditions have the same marginal process and share the target, and all five policies share six initial sites and the full 20-measurement horizon. The known-coupling policy uses the true parameter as a benchmark. The learned policy estimates one parameter from its own acquired history. This compares the registered learning procedure for one synthetic law, including coupling uncertainty that a plug-in fit may discard. [Design](DESIGN.md) · [Independent review](POST_RUN_REVIEW.md)\n\nThe native results-analysis and next-experiment components selected this study based on the E79 evidence. The audited final-regret output passes to the same components for the next design. [Factory role record](FACTORY_PROPOSAL.json) · [Terminal result evidence](result/evidence/primary_contrasts.json) · [Evidence archive](../../artifacts/p5-experiment-0080-coupling-learnability.zip)",
+        "primary_contrasts": {
+          "absolute_mean_terminal_regret": {
+            "composition_ei": 0.011935664250258778,
+            "known_coupled_ei": 0.010995887510365739,
+            "known_independent_ei": 0.011935664250258778,
+            "learned_coupled_ei": 0.014543625723699613,
+            "learned_independent_ei": 0.014865299367208549
+          },
+          "bootstrap_replicates": 20000,
+          "contrasts": {
+            "B_known": {
+              "mean": 0.0009397767398930405,
+              "paired_pointwise_interval": [
+                -0.0008627200670670029,
+                0.002764103571256325
+              ],
+              "threshold": 0.05
+            },
+            "B_known_minus_B_learned": {
+              "mean": 0.0006181030963841062,
+              "paired_pointwise_interval": [
+                -0.0021955107286787392,
+                0.003396930214067893
+              ],
+              "threshold": 0.0
+            },
+            "B_learned": {
+              "mean": 0.0003216736435089342,
+              "paired_pointwise_interval": [
+                -0.0020928931096813076,
+                0.0027336695269847265
+              ],
+              "threshold": 0.05
+            },
+            "D_known_coupled": {
+              "mean": 0.0009397767398930405,
+              "paired_pointwise_interval": [
+                -0.0008627200670670029,
+                0.002764103571256325
+              ],
+              "threshold": 0.05
+            },
+            "D_known_independent": {
+              "mean": 0.0,
+              "paired_pointwise_interval": [
+                0.0,
+                0.0
+              ],
+              "threshold": 0.0
+            },
+            "D_learned_coupled": {
+              "mean": -0.002607961473440836,
+              "paired_pointwise_interval": [
+                -0.004787711907286288,
+                -0.0004462932221749777
+              ],
+              "threshold": 0.05
+            },
+            "D_learned_independent": {
+              "mean": -0.0029296351169497696,
+              "paired_pointwise_interval": [
+                -0.005233955234560507,
+                -0.0007178776877450097
+              ],
+              "threshold": 0.0
+            },
+            "direct_coupled_known_minus_learned": {
+              "mean": 0.0035477382133338765,
+              "paired_pointwise_interval": [
+                0.001608544170440729,
+                0.005504725453835783
+              ],
+              "threshold": 0.0
+            }
+          },
+          "estimation_bottleneck_supported": false,
+          "independent_worlds": 4096,
+          "individual_worthwhile_requirements_excluded": {
+            "B_known": true,
+            "B_learned": true,
+            "D_known_coupled": true,
+            "D_learned_coupled": true
+          },
+          "known_capability_supported": false,
+          "learned_capability_supported": false,
+          "reduction_positive_is_favorable": true
+        }
+      }
+    },
+    {
+      "id": "p5:e81:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 81,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-batch-transfer-opportunity/FINDINGS.md",
+        "github_commit": "e16c5b6436b54398f7bc8571321dafd216317958",
+        "report_sha256": "9a43af00c5abdae3e7e9969970fae053eb7f18cbaed8953db8b59693cb743a92",
+        "independent_audit_sha256": "a814f1c86b3e0e8222ea6c268e00df222ef9b6f55d70775d8baeab64b08a8ab2",
+        "terminal_outcome": "# Experiment 81 findings\n\nExperiment 81 completed 4,096 independent synthetic worlds and 20,480 full-budget replays. With known coupling, the coupled source changed mean final regret by -0.0360 versus composition EI. Fitting coupling from acquired observations lowered mean regret by 0.0213. Known capability was excluded at the registered 0.05 threshold, and learned benefit was excluded at the registered 0.05 threshold.\n\n![Paired final-regret effects after 20 observations](e81_results.png)\n\n| Policy | Mean final regret in generating target SD units |\n|---|---:|\n| Composition EI | 0.18326 |\n| Known coupling, informative source | 0.14727 |\n| Learned coupling, informative source | 0.16193 |\n| Known zero coupling | 0.18326 |\n| Learned coupling, independent source | 0.20853 |\n\n| Contrast | Estimate | Paired pointwise 95% interval |\n|---|---:|---:|\n| Known coupled improvement | +0.03600 | [+0.02651, +0.04547] |\n| Learned coupled improvement | +0.02133 | [+0.01223, +0.03043] |\n| Known independent improvement | +0.00000 | [+0.00000, +0.00000] |\n| Learned independent improvement | -0.02527 | [-0.03393, -0.01679] |\n| Known pairing benefit | +0.03600 | [+0.02651, +0.04547] |\n| Learned pairing benefit | +0.04660 | [+0.03653, +0.05668] |\n| Known minus learned pairing benefit | -0.01060 | [-0.02173, +0.00053] |\n| Known minus learned, coupled only | +0.01466 | [+0.00760, +0.02170] |\n\nComposition EI had mean final regret 0.18326. Because regret is nonnegative, this is the largest mean gain any policy could achieve relative to the same baseline on these worlds. The baseline therefore left enough measured opportunity to test the registered 0.05 margin.\n\nThe registered estimation-bottleneck criterion was not met. See the direct coupled and pairing-gap intervals for the individual components of the decision. The learned pairing estimate includes the deterioration caused by fitting the independent source. Its direct gain over composition is the separate test of improved optimization. Known-zero-coupling EI exactly reproduced the composition-only trajectory in every world.\n\nThis replay uses public composition geometry from HTEM 10793 and entirely synthetic properties and structural readouts. Four fixed interleaved groups have independent latent variation across group boundaries, with unchanged covariance within each group. All policies know the public batch labels. E81 also covers every batch in its initial design. Compared with E80, both the joint law and the initial design changed. Both source conditions have the same marginal process and share the target, and all five policies share six initial sites and the full 20-measurement horizon. The known-coupling policy uses the true parameter as a benchmark. The learned policy estimates one parameter from its own acquired history. This compares the registered learning procedure for one synthetic law, including coupling uncertainty that a plug-in fit may discard. [Design](DESIGN.md) · [Independent review](POST_RUN_REVIEW.md)\n\nThe native results-analysis and next-experiment components selected this study based on the E80 evidence. The audited final-regret output passes to the same components for the next design. [Factory role record](FACTORY_PROPOSAL.json) · [Terminal result evidence](result/evidence/primary_contrasts.json) · [Evidence archive](../../artifacts/p5-experiment-0081-batch-transfer-opportunity.zip)",
+        "primary_contrasts": {
+          "absolute_mean_terminal_regret": {
+            "composition_ei": 0.18326483646708075,
+            "known_coupled_ei": 0.147267161486169,
+            "known_independent_ei": 0.18326483646708075,
+            "learned_coupled_ei": 0.16193032513337186,
+            "learned_independent_ei": 0.20853239907918905
+          },
+          "bootstrap_replicates": 20000,
+          "contrasts": {
+            "B_known": {
+              "mean": 0.03599767498091175,
+              "paired_pointwise_interval": [
+                0.026509314317719673,
+                0.0454681113034547
+              ],
+              "threshold": 0.05
+            },
+            "B_known_minus_B_learned": {
+              "mean": -0.010604398964905483,
+              "paired_pointwise_interval": [
+                -0.021728045494164013,
+                0.000534263380696529
+              ],
+              "threshold": 0.0
+            },
+            "B_learned": {
+              "mean": 0.046602073945817224,
+              "paired_pointwise_interval": [
+                0.03653093250978612,
+                0.05668071181155357
+              ],
+              "threshold": 0.05
+            },
+            "D_known_coupled": {
+              "mean": 0.03599767498091175,
+              "paired_pointwise_interval": [
+                0.026509314317719673,
+                0.0454681113034547
+              ],
+              "threshold": 0.05
+            },
+            "D_known_independent": {
+              "mean": 0.0,
+              "paired_pointwise_interval": [
+                0.0,
+                0.0
+              ],
+              "threshold": 0.0
+            },
+            "D_learned_coupled": {
+              "mean": 0.021334511333708905,
+              "paired_pointwise_interval": [
+                0.012225673049280489,
+                0.030431586941654605
+              ],
+              "threshold": 0.05
+            },
+            "D_learned_independent": {
+              "mean": -0.025267562612108323,
+              "paired_pointwise_interval": [
+                -0.03392590413539805,
+                -0.016791109002319626
+              ],
+              "threshold": 0.0
+            },
+            "direct_coupled_known_minus_learned": {
+              "mean": 0.014663163647202838,
+              "paired_pointwise_interval": [
+                0.007599976177324497,
+                0.021698758296962505
+              ],
+              "threshold": 0.0
+            }
+          },
+          "estimation_bottleneck_supported": false,
+          "independent_worlds": 4096,
+          "individual_worthwhile_requirements_excluded": {
+            "B_known": true,
+            "B_learned": false,
+            "D_known_coupled": true,
+            "D_learned_coupled": true
+          },
+          "known_capability_supported": false,
+          "learned_capability_supported": false,
+          "reduction_positive_is_favorable": true
+        }
+      }
+    },
+    {
+      "id": "p5:e82:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 82,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-conditional-coupling-strength/FINDINGS.md",
+        "github_commit": "26a4fc9cffb4ea07d9ac407f433c072197052513",
+        "report_sha256": "e3a90cab2a67cfe77ddfd3445a0d30d3abea92dd44b1f49288da935f5520650b",
+        "independent_audit_sha256": "21c09bddd66b293318700d380462a8afa7db3ab2e41c9d47a74bd48be8472a0f",
+        "terminal_outcome": "# Experiment 82 findings\n\nExperiment 82 compared 0.80 and 0.96 coupling on 2,048 matched synthetic worlds. The increase in coupling added +0.0231 in mean final-regret gain with known coupling and +0.0300 with learned coupling. Both paired 95% intervals excluded zero. At 0.96, gains over composition EI were +0.0586 for known coupling and +0.0531 for learned coupling. The registered joint strength and practical-gain criterion was unresolved for known coupling and unresolved for learned coupling at the 0.05 margin.\n\n![Paired effects measured after 20 property observations](e82_results.png)\n\n| Policy | Mean final regret in generating target SD units |\n|---|---:|\n| Composition EI | 0.18267 |\n| Known coupling 0.80 | 0.14711 |\n| Learned coupling 0.80 | 0.15953 |\n| Known coupling 0.96 | 0.12403 |\n| Learned coupling 0.96 | 0.12955 |\n| Known zero | 0.18267 |\n| Learned independent | 0.19255 |\n\n| Contrast | Estimate | Paired pointwise 95% interval |\n|---|---:|---:|\n| 0.80 · Known, gain over composition | +0.03556 | [+0.02230, +0.04908] |\n| 0.80 · Learned, gain over composition | +0.02314 | [+0.00909, +0.03703] |\n| 0.80 · Known, gain over independent source | +0.03556 | [+0.02230, +0.04908] |\n| 0.80 · Learned, gain over independent source | +0.03303 | [+0.01878, +0.04717] |\n| 0.80 · Known minus learned direct gain | +0.01242 | [+0.00285, +0.02242] |\n| 0.80 · Known minus learned pairing gain | +0.00254 | [-0.01287, +0.01834] |\n| 0.96 · Known, gain over composition | +0.05864 | [+0.04481, +0.07252] |\n| 0.96 · Learned, gain over composition | +0.05312 | [+0.03929, +0.06694] |\n| 0.96 · Known, gain over independent source | +0.05864 | [+0.04481, +0.07252] |\n| 0.96 · Learned, gain over independent source | +0.06300 | [+0.04842, +0.07771] |\n| 0.96 · Known minus learned direct gain | +0.00552 | [-0.00194, +0.01296] |\n| 0.96 · Known minus learned pairing gain | -0.00436 | [-0.01826, +0.00942] |\n| Known zero, gain over composition | +0.00000 | [+0.00000, +0.00000] |\n| Learned independent, gain over composition | -0.00988 | [-0.02220, +0.00233] |\n| 0.96 minus 0.80, known direct gain | +0.02308 | [+0.01370, +0.03251] |\n| 0.96 minus 0.80, learned direct gain | +0.02998 | [+0.01999, +0.04050] |\n| 0.96 minus 0.80, known pairing gain | +0.02308 | [+0.01370, +0.03251] |\n| 0.96 minus 0.80, learned pairing gain | +0.02998 | [+0.01999, +0.04050] |\n\nThe joint criterion requires both gains at 0.96 to clear 0.05 and both strength increments to clear zero. The intervals share worlds and comparisons. The two increments have the same estimand for each policy because the baseline and independent controls are shared across strengths. The known-zero policy reproduced composition EI's complete trajectory in every world. The learned-independent comparison quantifies the contribution of null-source fitting to the learned pairing gain.\n\nThe registered estimation-bottleneck conjunction at 0.96 was unresolved. The direct known-minus-learned contrast measures the effect of fitting coupling within the informative condition. The pairing gap incorporates both informative and independent conditions.\n\nWithin each synthetic world, both strengths shared the target, six starting measurements, and long-range innovations. Changing the mixing coefficient left the marginal source covariance fixed. All arms used 20 property measurements and saw a structural value only after committing to that site. Public HTEM composition geometry anchored the four-batch design. The result concerns this generated readout, with EI and a specified coupling fit. Transfer to measured XRD remains untested here. [Design](DESIGN.md) · [Independent review](POST_RUN_REVIEW.md)\n\nThe native results-analysis and next-experiment components selected this test after E81. [Factory role record](FACTORY_PROPOSAL.json) · [Terminal result evidence](result/evidence/primary_contrasts.json) · [Evidence archive](../../artifacts/p5-experiment-0082-conditional-coupling-strength.zip)",
+        "primary_contrasts": {
+          "absolute_mean_terminal_regret": {
+            "composition_ei": 0.18267136773956458,
+            "known_coupled_0_ei": 0.1471088262748435,
+            "known_coupled_1_ei": 0.12402725769000253,
+            "known_independent_ei": 0.18267136773956458,
+            "learned_coupled_0_ei": 0.1595265831978984,
+            "learned_coupled_1_ei": 0.12955022016882298,
+            "learned_independent_ei": 0.19255231862587763
+          },
+          "bootstrap_replicates": 20000,
+          "claims_by_strength": {
+            "0": {
+              "estimation_bottleneck_supported": false,
+              "known_capability_supported": false,
+              "learned_capability_supported": false,
+              "rho": 0.8
+            },
+            "1": {
+              "estimation_bottleneck_supported": false,
+              "known_capability_supported": false,
+              "learned_capability_supported": false,
+              "rho": 0.96
+            }
+          },
+          "contrasts": {
+            "B_known_minus_B_learned_strength_0": {
+              "mean": 0.0025368060367418413,
+              "paired_pointwise_interval": [
+                -0.012865343917276617,
+                0.018335547669500074
+              ],
+              "registered_threshold": 0.0
+            },
+            "B_known_minus_B_learned_strength_1": {
+              "mean": -0.004357988407492599,
+              "paired_pointwise_interval": [
+                -0.018256444790954684,
+                0.009424238683882457
+              ],
+              "registered_threshold": 0.0
+            },
+            "B_known_strength_0": {
+              "mean": 0.035562541464721056,
+              "paired_pointwise_interval": [
+                0.022304758257447065,
+                0.04907684258517683
+              ],
+              "registered_threshold": 0.05
+            },
+            "B_known_strength_1": {
+              "mean": 0.05864411004956205,
+              "paired_pointwise_interval": [
+                0.044812735996838236,
+                0.07252327549152973
+              ],
+              "registered_threshold": 0.05
+            },
+            "B_known_strength_1_minus_strength_0": {
+              "mean": 0.02308156858484099,
+              "paired_pointwise_interval": [
+                0.013700465369877,
+                0.03250578362424119
+              ],
+              "registered_threshold": 0.0
+            },
+            "B_learned_strength_0": {
+              "mean": 0.03302573542797922,
+              "paired_pointwise_interval": [
+                0.018782695207038697,
+                0.04717468671982692
+              ],
+              "registered_threshold": 0.05
+            },
+            "B_learned_strength_1": {
+              "mean": 0.06300209845705465,
+              "paired_pointwise_interval": [
+                0.04841902751229093,
+                0.07771375380945857
+              ],
+              "registered_threshold": 0.05
+            },
+            "B_learned_strength_1_minus_strength_0": {
+              "mean": 0.02997636302907543,
+              "paired_pointwise_interval": [
+                0.01998577601311754,
+                0.04050461925741704
+              ],
+              "registered_threshold": 0.0
+            },
+            "D_known_coupled_strength_0": {
+              "mean": 0.035562541464721056,
+              "paired_pointwise_interval": [
+                0.022304758257447065,
+                0.04907684258517683
+              ],
+              "registered_threshold": 0.05
+            },
+            "D_known_coupled_strength_1": {
+              "mean": 0.05864411004956205,
+              "paired_pointwise_interval": [
+                0.044812735996838236,
+                0.07252327549152973
+              ],
+              "registered_threshold": 0.05
+            },
+            "D_known_independent": {
+              "mean": 0.0,
+              "paired_pointwise_interval": [
+                0.0,
+                0.0
+              ],
+              "registered_threshold": 0.0
+            },
+            "D_known_strength_1_minus_strength_0": {
+              "mean": 0.02308156858484099,
+              "paired_pointwise_interval": [
+                0.013700465369877,
+                0.03250578362424119
+              ],
+              "registered_threshold": 0.0
+            },
+            "D_learned_coupled_strength_0": {
+              "mean": 0.023144784541666172,
+              "paired_pointwise_interval": [
+                0.009090194586237497,
+                0.03703115087738563
+              ],
+              "registered_threshold": 0.05
+            },
+            "D_learned_coupled_strength_1": {
+              "mean": 0.0531211475707416,
+              "paired_pointwise_interval": [
+                0.03928832210344359,
+                0.06694056436376493
+              ],
+              "registered_threshold": 0.05
+            },
+            "D_learned_independent": {
+              "mean": -0.009880950886313047,
+              "paired_pointwise_interval": [
+                -0.02220063110861058,
+                0.0023278516002177944
+              ],
+              "registered_threshold": 0.0
+            },
+            "D_learned_strength_1_minus_strength_0": {
+              "mean": 0.02997636302907543,
+              "paired_pointwise_interval": [
+                0.01998577601311754,
+                0.04050461925741704
+              ],
+              "registered_threshold": 0.0
+            },
+            "direct_coupled_known_minus_learned_strength_0": {
+              "mean": 0.012417756923054888,
+              "paired_pointwise_interval": [
+                0.0028536767719992313,
+                0.022417334031908254
+              ],
+              "registered_threshold": 0.0
+            },
+            "direct_coupled_known_minus_learned_strength_1": {
+              "mean": 0.005522962478820449,
+              "paired_pointwise_interval": [
+                -0.0019370930766270831,
+                0.012962085853950834
+              ],
+              "registered_threshold": 0.0
+            }
+          },
+          "estimator": "mle",
+          "independent_worlds": 2048,
+          "individual_exclusion_checks": {
+            "B_known_minus_B_learned_strength_0": false,
+            "B_known_minus_B_learned_strength_1": false,
+            "B_known_strength_0": true,
+            "B_known_strength_1": false,
+            "B_known_strength_1_minus_strength_0": false,
+            "B_learned_strength_0": true,
+            "B_learned_strength_1": false,
+            "B_learned_strength_1_minus_strength_0": false,
+            "D_known_coupled_strength_0": true,
+            "D_known_coupled_strength_1": false,
+            "D_known_independent": false,
+            "D_known_strength_1_minus_strength_0": false,
+            "D_learned_coupled_strength_0": true,
+            "D_learned_coupled_strength_1": false,
+            "D_learned_independent": false,
+            "D_learned_strength_1_minus_strength_0": false,
+            "direct_coupled_known_minus_learned_strength_0": false,
+            "direct_coupled_known_minus_learned_strength_1": false
+          },
+          "registered_strength_success": {
+            "known": false,
+            "learned": false
+          }
+        }
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "fixed-marginal-broad-versus-local-alignment",
+      "description": "On fresh matched four-batch worlds, compare acquired source alignment to broad versus short target variation. Let A and B be the symmetric positive roots of the broad and short covariance matrices. With independent standard vectors zL, zH and zU, hold Y=(A zL+B zH)/sqrt(2), starts, marginal source covariance A A^T and loading 0.96 fixed within each world. Compare A(0.96 zL+sqrt(1-0.96^2)zU) with A(0.96 zH+sqrt(1-0.96^2)zU), with a shared composition baseline and shared independent source realization A zU. Each learned arm has a separately fitted, model-matched independent-source control. The local unit cross-covariance uses B A^T/sqrt(2). This aligns the source with each target component's whitened innovations. Evaluate final simple regret at measurement 20, direct gains, paired source gains and paired differences with the 0.05 scale.",
+      "measurement_cost": 1,
+      "parameters": {
+        "readiness": "Public four-batch geometry and seven-policy paired alignment code available. Synthetic fixtures passed dense conditioning and PSD checks. Requires exact study staging and a passing resource proof."
+      }
+    },
+    {
+      "id": "acquired-coupling-uncertainty-integration",
+      "description": "On fresh matched worlds under the E81 four-batch design, compare acquired-history plug-in maximum likelihood EI to exact predictive-mixture EI over a single preregistered symmetric coupling prior on a fixed grid. Run both estimates with common composition and known comparators, on matching coupled and independent sources. Choose a single fixed coupling level based on E82's audited findings. Score gains and harms after 20 measurements only. Test whether integrating uncertain coupling reduces independent-source fitting harm and preserves informative-source performance.",
+      "measurement_cost": 1,
+      "parameters": {
+        "readiness": "The full same-source seven-policy comparison passes fabricated tests. Inclusive 99-grid service measured on a toy 177-site pool. Requires exact prior and study-level resource proof."
+      }
+    },
+    {
+      "id": "cross-batch-transfer-boundary",
+      "description": "Test whether conditional structure helps when the registered within-batch covariance remains fixed but some transfer is enabled across batches. Register one intermediate cross-batch covariance multiplier and the original zero-cross-batch reference, holding known broad-source loading, E81 starts, within-batch covariance, measurement budget and marginal variance unchanged. Couple the underlying Gaussian draws and report baseline headroom and gains separately in each law. Use final simple regret after 20 property observations exclusively. This comparison establishes the effect of a controlled covariance intervention in these laws.",
+      "measurement_cost": 1,
+      "parameters": {
+        "readiness": "Masked covariance and paired latent streams are supported by a reusable source worker. The paired comparison and fixed condition require review."
+      }
+    },
+    {
+      "id": "fresh-bacus-cross-process-search",
+      "description": "Use seven freshly qualified Ba-Cu-S measured HTEM wafers in two disjoint cross-process search pools of176 and132 candidates. Freeze chronological grouping: A=[10037,10038,10044,10048], B=[10049,10055,10056]. Candidate identity is wafer+site and wafer identity is a public context. Every policy receives the same six geometry-only starts, covering all wafer contexts, and20 total property measurements. Compare composition EI, intact acquired-XRD PCA1/direct-residual EI and8 within-wafer composition-local shuffle controls. Prespecify a context-blocked working covariance for all policies, keeping within-wafer E71 Matérn kernels and source/target marginal capacity identical. Refit PCA1/scales/loading using own acquired history only. Report final recorded direct-gap regret in eV separately for both pools, all32 matched starts, paired effect distributions, ceilings and leave-one-start-out sensitivity. A proposed worthwhile descriptive criterion is intact-minus-composition<-.05eV and intact-minus-mapmean<0 within each pool; freeze the final criterion before fitting. The scientific question is whether acquired residual structure helps a real search spread across multiple process contexts. The result cannot isolate batch count from differing pool size/process mix and cannot validate a general condition from two pools.",
+      "measurement_cost": 1,
+      "parameters": {
+        "readiness": "Source-qualified and compact private NPZ staged; no measured model fits or optimizer runs. New context-aware wrapper/kernel derivative, independent audit and source-bound resource proof required before execution.",
+        "source_qa_path": "tmp/p5-measured-followon-qualification/BACUS_SOURCE_QA.json",
+        "source_qa_sha256": "598b460a75d2f5a0ef3154c900ed6751e06004b94782caec120067ab12f848a1",
+        "canonical_input_receipt": "tmp/p5-measured-followon-qualification/CANONICAL_INPUT_QA.json",
+        "private_npz_path": "tmp/p5-measured-followon-qualification/private/bacus_7wafer_canonical.npz",
+        "private_npz_sha256": "5a302cc035c55801f79518e8bd5ec1dbac49e0a107e0f16f5ee6125a60977b86",
+        "private_npz_bytes": 409717,
+        "raw_array_bytes": 1648832,
+        "group_rule": "Sort all7 eligible wafers by recorded sample_date ascending, then library_id. Earliest4 are A, remaining3 B. All used exactly once; no grouping from target/source magnitude, initial diagnostics or optimizer output.",
+        "groups": {
+          "A": [
+            10037,
+            10038,
+            10044,
+            10048
+          ],
+          "B": [
+            10049,
+            10055,
+            10056
+          ]
+        },
+        "candidate_counts": {
+          "A": 176,
+          "B": 132
+        },
+        "initial_design_proposal": "One geometry-only seeded representative per public wafer context, then maximin composition coverage for the remaining2 or3 initial sites, with exact deterministic ties and fresh namespaces frozen before fitting. Same ordered6 across all10 arms within a start.",
+        "feature_admission": "Common native661-channel19-52degree grid; finite nonnegative intensity and positive totals already checked. Reuse E71 raw-row L1 normalization and acquired-only PCA1 with deterministic sign, refit in every loading-selection fold; no pool PCA/template/background fitting. No measured source is revealed before its own candidate commitment.",
+        "working_model_change": "A minimal reviewed derivative must multiply both short/long Matérn train/test covariance by exact same-wafer indicator. Source/target independent latent residuals unchanged; common history-only scale/PCA/loading are explicit empirical working assumptions, not a claim of physical batch independence.",
+        "shuffle_admission": "Eight fixed maps per physical wafer, composition-only local leaves, no fixed donor points. Keep all donors within the same wafer. Maps shared across starts; no map choice by spectrum, target, fitting or performance.",
+        "leakage_boundary": "Groups have disjoint wafer/site labels and raw measurements. Instantiate policy fit/transform state independently for each group and arm, with no cross-group pooling, threshold/representation training, outcomes, PCA or target scaling. Recorded targets are used only after commitment. Public group/wafer labels are identical across arms. Donor identity stays evaluator-private.",
+        "initial_condition_proposal": "If retained, seal a designated start0 initial-six nested heldout predictive-density source-minus-composition score and composition-only headroom proxy before any adaptive path. These use only six acquired pairs, never future pool labels or other starts. Keep them descriptive; do not fit a condition threshold/predictor or exclude a group using the later optimization effects.",
+        "starts_per_group": 32,
+        "arms": 10,
+        "episodes": 640,
+        "replication": "Two disjoint joint-search groups;32 overlapping starts and8 maps are within-group sensitivities. Report separately, with no independent-start CI/p-values or population claim. Pool sizes/process mix differ; no causal batch-count interaction claim.",
+        "resource_context_only": "E78 certified177x721/32cases/10arms took11.718144s with8 workers. Extrapolation300+4*64*(8*11.718144/32)=1050s is context only, conditional on unchanged core and scaling; a source-identical fabricated blocked-worker proof is mandatory. Rough double-E78 literal accounting is<52MiB, but the final schema must prove64MiB ZIP/128MiB raw caps.",
+        "budget_proposal": "One45min8CPU16GiB allocation, worker2400s; no actual run authorized by this card."
+      }
+    },
+    {
+      "id": "fresh-bacus-seven-wafer-standalone-replication",
+      "description": "Run unchanged E71 acquired-only raw-PCA1/direct-residual EI against composition and8 fixed within-wafer local-shuffle maps on all7 newly qualified Ba-Cu-S wafers,44 candidates each,8 matched starts per wafer,6+14 property measurements. Target is recorded direct optical gap in eV. Primary final20 effects are averaged over maps within start, starts within wafer, and then equally over the7 wafers, with all wafer results and ceilings retained. Propose the same-.05eV engineering worthwhile mean contrast versus composition and favorable direction versus shuffle; freeze before fits. This is fresh-chemistry measured replication of conditional residual transfer, with much less implementation change than joint pools. It retains20-of44 ceiling risk and only7 related deposition units; a general prospective condition predictor would remain unvalidated.",
+      "measurement_cost": 1,
+      "parameters": {
+        "source_qa_path": "tmp/p5-measured-followon-qualification/BACUS_SOURCE_QA.json",
+        "private_npz_path": "tmp/p5-measured-followon-qualification/private/bacus_7wafer_canonical.npz",
+        "private_npz_sha256": "5a302cc035c55801f79518e8bd5ec1dbac49e0a107e0f16f5ee6125a60977b86",
+        "wafer_ids": [
+          10037,
+          10038,
+          10044,
+          10048,
+          10049,
+          10055,
+          10056
+        ],
+        "pool_size": 44,
+        "starts_per_wafer": 8,
+        "arms": 10,
+        "episodes": 560,
+        "worker_reuse": "E79 wafer/case layout without its frozen-condition-transfer module; byte-identical E71 LMC/PCA1/LOO/EI core. A source-specific loader/start/map/summary wrapper and independent replay are still required.",
+        "leakage_boundary": "Each wafer/arm uses only its own paid history. No cross-wafer target scaling, source PCA, loading fitting or condition training. Sample/library IDs exact; repeated starts are dependent. Known measured XRF candidate composition is an explicit archive-replay assumption.",
+        "replication": "Seven separately keyed depositions from the same short apparatus4/Quartz campaign. Descriptive equal-wafer effects; no population claims or independent-start bootstrap.",
+        "resource_context_only": "56 ten-arm cases on44x661 pools. E78 wall context gives300+4*56*(8*11.718144/32)=956s, before new source-bound fabricated verification. Existing E79 layout suggests<45MiB literal archive, subject to exact new schema/proof.",
+        "budget_proposal": "One45min8CPU16GiB allocation, worker2400s, raw128MiB/ZIP64MiB; no run authorized by this card."
+      }
+    }
+  ]
+}

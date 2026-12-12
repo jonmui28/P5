@@ -1,8 +1,8 @@
 {
   "verified": true,
   "repository": "https://github.com/jonmui28/P5",
-  "verified_commit": "79f5375525afa99d6d3c2c9312763090285728fa",
-  "remote_tree_sha": "ed14e0219764a462201553b11722f73bc04768a3",
+  "verified_commit": "53dd50b380159a89ed24208435045befe9034534",
+  "remote_tree_sha": "a56b8a8a618aa2e7fce512036315facf94f2d61d",
   "archives": [
     {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
@@ -334,6 +334,13 @@
       "verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0093-fixed-capacity-context-grouping.zip",
+      "bytes": 18073389,
+      "sha256": "96514bdb92a71d35c0131102d1f41837a0e78e65dc8838af88db88f15963ce0e",
+      "git_blob_sha": "22b3970b54555c35254e9cd711f7526ec81c6614",
+      "verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -390,7 +397,7 @@
       "verified": true
     }
   ],
-  "archive_count": 55,
-  "total_archive_bytes": 1629317832,
+  "archive_count": 56,
+  "total_archive_bytes": 1647391221,
   "verification_method": "GitHub commit-bound tree blob hashes and bytes match local Git blobs and SHA-256 manifests."
 }

@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 95: Does acquired XRD improve final regret on unused Co–Sn–Ta depositions?](0095-p5-cosnta-unused-deposition-holdout.md)
+[Experiment 96: Does distributing structural reliability across contexts improve final BO regret?](0096-p5-structural-signal-coverage.md)
 
 Recorded status: `science_complete`.
 

@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "607120ae0836bfa672e5429c8c859bf80a1d928b32c29e017c13d97d4c27edc8",
+  "created_at": "2026-12-12T12:20:43.345008+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "59ba1a7f2aa3b18465962c898b8e2493e69c322a5278c113227cab4e93ab7fc2",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Acquired XRD improved final best-observed simple regret on some measured surfaces. In E83 Ba–Cu–S pool A, intact XRD reduced mean regret by 0.07728 eV over composition-only expected improvement (EI) and by 0.00849 eV over the mean of eight local shuffles. Both registered margins survived omission of any one of the 32 matched starts. The policies shared six initial observations and a budget of 20. Pool B had only 0.00156 eV of composition regret available to recover.\",\n      \"evidence_ids\": [\"p5:e83:published-result\"]\n    },\n    {\n      \"claim\": \"E95’s held-out Co–Sn–Ta task had too little room for a practical gain. Composition EI reached the recorded optimum on 14 of 16 matched starts and left mean regret of 0.000375 eV, the maximum possible mean improvement on those starts. Wafer-specific fitting gained 0.000125 eV over composition and 0.000563 eV over its shuffles. The direct gain changed sign under a single-start omission, while the shuffle advantage stayed positive under every single-start and single-map omission. Both fits used the same raw-PCA1 procedure, four donor maps and six initial plus 14 adaptive observations.\",\n      \"evidence_ids\": [\"p5:e95:published-result\"]\n    },\n    {\n      \"claim\": \"Room to improve was necessary for a 0.05 eV direct gain and insufficient to predict one. E87’s Cu–Zn–O task had only 0.01391 eV available. All four Zn–Sn–N pools in E88 had more than 0.32 eV available, yet wafer-specific fitting cleared its direct, shuffle and pooled-fit margins in only one pool, and that result depended on the starts included. In E92, four of six Co–Ni–Zn–O pools had room above 0.05 eV. Neither fitting method met its registered joint criterion in any pool.\",\n      \"evidence_ids\": [\"p5:e87:published-result\", \"p5:e88:published-result\", \"p5:e92:published-result\"]\n    },\n    {\n      \"claim\": \"The measured Co–Sn–Ta evidence for pooling depended on starting data. In E89 pool A, pooling gained 0.59450 eV over composition and 0.16356 eV over matched shuffles. Both margins survived each single-start omission. E91 reused the surface and maps with 12 new starts. Pooling still gained 0.18825 eV over composition, but its shuffle gain was −0.07658 eV. Partial pooling tied full pooling on final regret at every E91 start. The direct improvement therefore recurred on this surface, while the advantage attributable to intact pairing did not recur.\",\n      \"evidence_ids\": [\"p5:e89:published-result\", \"p5:e91:published-result\"]\n    },\n    {\n      \"claim\": \"Matched synthetic worlds show that both coupling strength and consistency across contexts affect what a learner can use. In E82, raising coupling from 0.80 to 0.96 while sharing the target, innovations, six starting sites, source marginal covariance and 20-observation budget increased learned direct gain by 0.02998 target SD (paired 95% interval 0.01999 to 0.04050). In E86, reversing the source sign in two blocks preserved the known-coefficient benchmark’s entire trajectory but reduced the pooled learner’s direct gain by 0.05149 target SD (0.03778 to 0.06523). Separate fits recovered 0.03196 over pooling under reversal, yet their gain over composition was only 0.03601 (0.02324 to 0.04885), below the practical margin.\",\n      \"evidence_ids\": [\"p5:e82:published-result\", \"p5:e86:published-result\"]\n    },\n    {\n      \"claim\": \"How observations are shared matters even at fixed fitting capacity. In E93, grouping blocks with compatible signs reduced regret by 0.06744 and 0.07406 target SD relative to the two opposite-sign groupings on the same 1,024 worlds. Each grouping fitted two loadings. The compatible grouping gained 0.05936 over composition (0.04174 to 0.07782) and 0.08865 over its matched independent source. The direct interval crossed 0.05, and fitting the independent source itself increased regret. In E90, partial pooling improved on separate fits under uniform signs and full pooling under mixed signs, although its mixed-sign direct gain also fell below the practical margin.\",\n      \"evidence_ids\": [\"p5:e93:published-result\", \"p5:e90:published-result\"]\n    },\n    {\n      \"claim\": \"E94 showed that six acquired pairs can guide a choice between full pooling and separate fits under the tested synthetic law. With uniform and mixed signs weighted equally, the rule gained 0.01389 target SD over always pooling and 0.00885 over always fitting separately. Under uniform signs, both its direct gain and its matched-independent-source gain cleared 0.05. Under mixed signs, the direct gain was 0.04670 (0.02676 to 0.06674), leaving practical benefit unresolved. The experiment tested the rule on generated readouts.\",\n      \"evidence_ids\": [\"p5:e94:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The most decision-relevant gap for E96 is whether a structural signal spread across all contexts gives a different final gain from equally strong average squared coupling concentrated in two contexts. E86 and E94 varied signs. They leave the effect of concentrating reliability unmeasured. The snapshot contains proposals for E96 and terminal evidence only through E95.\",\n    \"The proposed coverage comparison would distinguish usable information from difficulty learning where it is reliable. Compare uniform loading with each of the two complementary masks and their within-world mean. Match the target, latent draws, six starts, source covariance, composition trajectory and 20-property budget. Compare evaluator-only known coefficients, acquired pooled and per-block fits, and each learner’s matched independent trace. Report paired intervals for gains over both composition and the independent source against the strict 0.05 target-SD margin.\",\n    \"Transfer to measured XRD remains open. A held-out campaign with enough composition regret to permit a 0.05 eV gain could test a rule fixed before the replay. Measured starts and donor maps repeatedly sample each fixed surface. The snapshot documents within-study matching but does not provide literal seed lists for independent verification. E89 and E91 explicitly used different starts, and E95 used different depositions in the same campaign.\"\n  ],\n  \"competing_explanations\": [\n    \"Concentrating signal may change which promising sites even a correctly specified policy can find. A difference between coverage profiles with known coefficients would support this explanation. Similar known-coefficient gains alongside different learned gains would instead implicate the cost of estimating reliability from sparse acquired pairs. Equal average squared loading does not guarantee equal information about the target.\",\n    \"A source may be reliable across contexts yet describe variation that composition already predicts. The alternative broad-versus-short component comparison would distinguish that possibility by holding the target, source marginal and baseline fixed while changing which target component the source reveals.\",\n    \"On measured surfaces, composition can already reach the optimum, local shuffles can preserve composition-associated spectral information, and individual starts can determine whether a policy finds a rare high-value site. These explanations have different signatures in the composition regret, the intact-versus-shuffle gain and the leave-one-start-out results. Terminal regret alone cannot identify physical coupling signs.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "c539526e74fa111912fc4addadafea670065d0a404d26751756aa1f443c8da98",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"synthetic-context-source-reliability-coverage\",\n  \"question\": null,\n  \"rationale\": \"Use the final E96 slot to test whether it matters which contexts carry reliable structural signal. E82 found that stronger coupling increased the learned gain by 0.02998 target SD. In E86, reversing signs in two blocks reduced the pooled gain by 0.05149 target SD while preserving every choice made with known coefficients. Neither study tested concentration at fixed average squared coupling. E95’s composition-only regret capped the possible mean gain at 0.000375 eV, so that holdout could not resolve this question at the 0.05 eV margin. In 1,024 fresh paired worlds, compare a loading of 0.96/√2 in all four blocks with a loading of 0.96 in blocks 1 and 3 only, then in blocks 2 and 4 only. Match the target, latent draws, source marginal covariance, geometry and six starting sites within each world. Reveal each readout after site commitment and score only best-observed simple regret at property observation 20. Verify that known-zero coupling reproduces the composition-only trajectory. Report each mask and their within-world mean against uniform coverage, using paired 95% intervals over whole worlds.\",\n  \"evidence_ids\": [\n    \"p5:e82:published-result\",\n    \"p5:e86:published-result\",\n    \"p5:e95:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"If the evaluator-only policy given the true coefficients gains more under uniform coverage, spreading signal helps it find better sites. A larger gain under concentration supports the value of strong local signal. Opposite effects for the two masks would show that the identity of the informative blocks matters.\",\n    \"If the known-coefficient difference is tightly bounded near zero but a learner loses gain under concentration, a paired increase in the known-minus-learned gap would implicate fitting from sparse acquired pairs. Recovery with per-block fits would point specifically to the cost of imposing one shared loading.\",\n    \"For each learned fit and profile, practical benefit requires both lower 95% bounds to exceed 0.05 target SD, one for gain over composition and one for gain over the same fit using the independent source. A large independent-source contrast alone can reflect harm from fitting noise. Intervals spanning the margin leave practical benefit unresolved for that synthetic condition.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Acquired XRD improved final best-observed simple regret on some measured surfaces. In E83 Ba–Cu–S pool A, intact XRD reduced mean regret by 0.07728 eV over composition-only expected improvement (EI) and by 0.00849 eV over the mean of eight local shuffles. Both registered margins survived omission of any one of the 32 matched starts. The policies shared six initial observations and a budget of 20. Pool B had only 0.00156 eV of composition regret available to recover.",
+        "evidence_ids": [
+          "p5:e83:published-result"
+        ]
+      },
+      {
+        "claim": "E95’s held-out Co–Sn–Ta task had too little room for a practical gain. Composition EI reached the recorded optimum on 14 of 16 matched starts and left mean regret of 0.000375 eV, the maximum possible mean improvement on those starts. Wafer-specific fitting gained 0.000125 eV over composition and 0.000563 eV over its shuffles. The direct gain changed sign under a single-start omission, while the shuffle advantage stayed positive under every single-start and single-map omission. Both fits used the same raw-PCA1 procedure, four donor maps and six initial plus 14 adaptive observations.",
+        "evidence_ids": [
+          "p5:e95:published-result"
+        ]
+      },
+      {
+        "claim": "Room to improve was necessary for a 0.05 eV direct gain and insufficient to predict one. E87’s Cu–Zn–O task had only 0.01391 eV available. All four Zn–Sn–N pools in E88 had more than 0.32 eV available, yet wafer-specific fitting cleared its direct, shuffle and pooled-fit margins in only one pool, and that result depended on the starts included. In E92, four of six Co–Ni–Zn–O pools had room above 0.05 eV. Neither fitting method met its registered joint criterion in any pool.",
+        "evidence_ids": [
+          "p5:e87:published-result",
+          "p5:e88:published-result",
+          "p5:e92:published-result"
+        ]
+      },
+      {
+        "claim": "The measured Co–Sn–Ta evidence for pooling depended on starting data. In E89 pool A, pooling gained 0.59450 eV over composition and 0.16356 eV over matched shuffles. Both margins survived each single-start omission. E91 reused the surface and maps with 12 new starts. Pooling still gained 0.18825 eV over composition, but its shuffle gain was −0.07658 eV. Partial pooling tied full pooling on final regret at every E91 start. The direct improvement therefore recurred on this surface, while the advantage attributable to intact pairing did not recur.",
+        "evidence_ids": [
+          "p5:e89:published-result",
+          "p5:e91:published-result"
+        ]
+      },
+      {
+        "claim": "Matched synthetic worlds show that both coupling strength and consistency across contexts affect what a learner can use. In E82, raising coupling from 0.80 to 0.96 while sharing the target, innovations, six starting sites, source marginal covariance and 20-observation budget increased learned direct gain by 0.02998 target SD (paired 95% interval 0.01999 to 0.04050). In E86, reversing the source sign in two blocks preserved the known-coefficient benchmark’s entire trajectory but reduced the pooled learner’s direct gain by 0.05149 target SD (0.03778 to 0.06523). Separate fits recovered 0.03196 over pooling under reversal, yet their gain over composition was only 0.03601 (0.02324 to 0.04885), below the practical margin.",
+        "evidence_ids": [
+          "p5:e82:published-result",
+          "p5:e86:published-result"
+        ]
+      },
+      {
+        "claim": "How observations are shared matters even at fixed fitting capacity. In E93, grouping blocks with compatible signs reduced regret by 0.06744 and 0.07406 target SD relative to the two opposite-sign groupings on the same 1,024 worlds. Each grouping fitted two loadings. The compatible grouping gained 0.05936 over composition (0.04174 to 0.07782) and 0.08865 over its matched independent source. The direct interval crossed 0.05, and fitting the independent source itself increased regret. In E90, partial pooling improved on separate fits under uniform signs and full pooling under mixed signs, although its mixed-sign direct gain also fell below the practical margin.",
+        "evidence_ids": [
+          "p5:e93:published-result",
+          "p5:e90:published-result"
+        ]
+      },
+      {
+        "claim": "E94 showed that six acquired pairs can guide a choice between full pooling and separate fits under the tested synthetic law. With uniform and mixed signs weighted equally, the rule gained 0.01389 target SD over always pooling and 0.00885 over always fitting separately. Under uniform signs, both its direct gain and its matched-independent-source gain cleared 0.05. Under mixed signs, the direct gain was 0.04670 (0.02676 to 0.06674), leaving practical benefit unresolved. The experiment tested the rule on generated readouts.",
+        "evidence_ids": [
+          "p5:e94:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The most decision-relevant gap for E96 is whether a structural signal spread across all contexts gives a different final gain from equally strong average squared coupling concentrated in two contexts. E86 and E94 varied signs. They leave the effect of concentrating reliability unmeasured. The snapshot contains proposals for E96 and terminal evidence only through E95.",
+      "The proposed coverage comparison would distinguish usable information from difficulty learning where it is reliable. Compare uniform loading with each of the two complementary masks and their within-world mean. Match the target, latent draws, six starts, source covariance, composition trajectory and 20-property budget. Compare evaluator-only known coefficients, acquired pooled and per-block fits, and each learner’s matched independent trace. Report paired intervals for gains over both composition and the independent source against the strict 0.05 target-SD margin.",
+      "Transfer to measured XRD remains open. A held-out campaign with enough composition regret to permit a 0.05 eV gain could test a rule fixed before the replay. Measured starts and donor maps repeatedly sample each fixed surface. The snapshot documents within-study matching but does not provide literal seed lists for independent verification. E89 and E91 explicitly used different starts, and E95 used different depositions in the same campaign."
+    ],
+    "competing_explanations": [
+      "Concentrating signal may change which promising sites even a correctly specified policy can find. A difference between coverage profiles with known coefficients would support this explanation. Similar known-coefficient gains alongside different learned gains would instead implicate the cost of estimating reliability from sparse acquired pairs. Equal average squared loading does not guarantee equal information about the target.",
+      "A source may be reliable across contexts yet describe variation that composition already predicts. The alternative broad-versus-short component comparison would distinguish that possibility by holding the target, source marginal and baseline fixed while changing which target component the source reveals.",
+      "On measured surfaces, composition can already reach the optimum, local shuffles can preserve composition-associated spectral information, and individual starts can determine whether a policy finds a rare high-value site. These explanations have different signatures in the composition regret, the intact-versus-shuffle gain and the leave-one-start-out results. Terminal regret alone cannot identify physical coupling signs."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "synthetic-context-source-reliability-coverage",
+    "question": null,
+    "rationale": "Use the final E96 slot to test whether it matters which contexts carry reliable structural signal. E82 found that stronger coupling increased the learned gain by 0.02998 target SD. In E86, reversing signs in two blocks reduced the pooled gain by 0.05149 target SD while preserving every choice made with known coefficients. Neither study tested concentration at fixed average squared coupling. E95’s composition-only regret capped the possible mean gain at 0.000375 eV, so that holdout could not resolve this question at the 0.05 eV margin. In 1,024 fresh paired worlds, compare a loading of 0.96/√2 in all four blocks with a loading of 0.96 in blocks 1 and 3 only, then in blocks 2 and 4 only. Match the target, latent draws, source marginal covariance, geometry and six starting sites within each world. Reveal each readout after site commitment and score only best-observed simple regret at property observation 20. Verify that known-zero coupling reproduces the composition-only trajectory. Report each mask and their within-world mean against uniform coverage, using paired 95% intervals over whole worlds.",
+    "evidence_ids": [
+      "p5:e82:published-result",
+      "p5:e86:published-result",
+      "p5:e95:published-result"
+    ],
+    "expected_outcomes": [
+      "If the evaluator-only policy given the true coefficients gains more under uniform coverage, spreading signal helps it find better sites. A larger gain under concentration supports the value of strong local signal. Opposite effects for the two masks would show that the identity of the informative blocks matters.",
+      "If the known-coefficient difference is tightly bounded near zero but a learner loses gain under concentration, a paired increase in the known-minus-learned gap would implicate fitting from sparse acquired pairs. Recovery with per-block fits would point specifically to the cost of imposing one shared loading.",
+      "For each learned fit and profile, practical benefit requires both lower 95% bounds to exceed 0.05 target SD, one for gain over composition and one for gain over the same fit using the independent source. A large independent-source contrast alone can reflect harm from fitting noise. Intervals spanning the margin leave practical benefit unresolved for that synthetic condition."
+    ],
+    "method_proposal": null
+  }
+}

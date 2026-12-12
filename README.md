@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 95 completed 176 measured replays on one Co–Sn–Ta holdout with 124 eligible sites. Composition EI had 0.000375 eV of mean final regret. Pooling gained -0.00037 eV over composition and +0.00009 eV over its matched shuffles. Wafer-specific fitting gained +0.00013 eV over composition, +0.00056 eV over its shuffles and +0.00050 eV over pooling. Pooling fell short of its joint practical criterion. Wafer-specific fitting fell short of its joint practical criterion. Composition-only regret capped the possible direct gain below the strict practical margin.
+Experiment 96 compared uniform reliability with two fixed concentration masks in 1,024 paired synthetic worlds. Averaged across masks, concentration changed direct gain by -0.00922 target SD with known loadings, -0.00300 under full pooling, and +0.01997 under separate fits. The corresponding known-to-learned gap changes were -0.00622 and -0.02919 target SD. The joint practical criterion was supported in 0 of six profile and fitting-scope combinations, and excluded in 6.
 
+- [Experiment 96 report and evidence](experiments/0096-p5-structural-signal-coverage.md)
+- [Current conclusions and scope](reports/current-state-e96.md)
 - [Experiment 95 report and evidence](experiments/0095-p5-cosnta-unused-deposition-holdout.md)
-- [Current conclusions and scope](reports/current-state-e95.md)
 - [Experiment 94 report and evidence](experiments/0094-p5-six-pair-prospective-scope.md)
 - [Experiment 93 report and evidence](experiments/0093-p5-fixed-capacity-context-grouping.md)
 - [Experiment 92 report and evidence](experiments/0092-p5-conizno-grouped-transfer.md)
@@ -42,7 +43,7 @@ Experiment 95 completed 176 measured replays on one Co–Sn–Ta holdout with 12
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–95](experiments/INDEX.md)
+- [Numbered experiment reports 1–96](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

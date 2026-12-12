@@ -1,0 +1,37 @@
+{
+  "experiment_number": 99,
+  "locust_job": "190189",
+  "reviewed_overview": "Experiment 99 compared the six-pair XRD decision rule with fixed policies on 12 previously studied measured tasks in three material cohorts. Composition EI left more than 0.05 eV of regret in 9 tasks. The gate met all three practical margins in 0 tasks, retaining the result through every single-start omission in 0 and every single-map omission in 0. Always-use raw XRD met its own direct and pairing margins in 2 tasks. The intact gate used raw XRD in 38 of 96 starts. In Zn\u2013Sn\u2013N, equal-pool gains were -0.00956 eV over composition, -0.04147 eV over always-use raw and -0.01494 eV over matched gates. In Co\u2013Sn\u2013Ta, equal-pool gains were -0.02369 eV over composition, -0.01106 eV over always-use raw and -0.02641 eV over matched gates. In Co\u2013Ni\u2013Zn\u2013O, equal-pool gains were +0.00356 eV over composition, +0.00142 eV over always-use raw and -0.00208 eV over matched gates.",
+  "tasks_with_headroom": 9,
+  "tasks_practical": 0,
+  "tasks_raw_practical": 2,
+  "cohort_contrasts_eV": {
+    "Zn\u2013Sn\u2013N": {
+      "gate_over_composition": -0.00956250000000003,
+      "gate_over_raw": -0.04146875,
+      "raw_over_composition": 0.03190624999999997,
+      "gate_pairing": -0.01493750000000002,
+      "raw_pairing": 0.003742187499999973,
+      "gate_minus_raw_pairing": -0.018679687499999993,
+      "gated_shuffle_change": 0.022789062500000005
+    },
+    "Co\u2013Sn\u2013Ta": {
+      "gate_over_composition": -0.023687500000000028,
+      "gate_over_raw": -0.011062499999999975,
+      "raw_over_composition": -0.012625000000000053,
+      "gate_pairing": -0.026406250000000027,
+      "raw_pairing": -0.07548437499999999,
+      "gate_minus_raw_pairing": 0.04907812499999998,
+      "gated_shuffle_change": 0.060140624999999955
+    },
+    "Co\u2013Ni\u2013Zn\u2013O": {
+      "gate_over_composition": 0.0035625000000000053,
+      "gate_over_raw": 0.0014166666666666494,
+      "raw_over_composition": 0.002145833333333356,
+      "gate_pairing": -0.002083333333333319,
+      "raw_pairing": -0.0008124999999999868,
+      "gate_minus_raw_pairing": -0.0012708333333333321,
+      "gated_shuffle_change": -0.0026874999999999816
+    }
+  }
+}

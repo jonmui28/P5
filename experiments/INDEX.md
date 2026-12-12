@@ -102,3 +102,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 96 | [Does distributing structural reliability across contexts improve final BO regret?](0096-p5-structural-signal-coverage.md) | science_complete |
 | 97 | [Do fixed peaks improve acquired-XRD optimization on Co–Sn–Ta?](0097-p5-cosnta-acquired-peak-representation.md) | science_complete |
 | 98 | [Does acquired raw or peak XRD help on unused Zn–Sn–N depositions?](0098-p5-znsnn-unused-peak-representation.md) | science_complete |
+| 99 | [Can six acquired pairs guide XRD use on measured search tasks?](0099-p5-measured-six-pair-xrd-use.md) | science_complete |

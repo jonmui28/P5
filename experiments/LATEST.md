@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 98: Does acquired raw or peak XRD help on unused Zn–Sn–N depositions?](0098-p5-znsnn-unused-peak-representation.md)
+[Experiment 99: Can six acquired pairs guide XRD use on measured search tasks?](0099-p5-measured-six-pair-xrd-use.md)
 
 Recorded status: `science_complete`.
 

@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 87 completed 608 measured replays on one 88-site Cu–Zn–O search. Contextual XRD gained +0.00000 eV versus composition, +0.00174 eV versus its shuffle mean and -0.00278 eV versus pooled intact XRD. Composition EI left 0.01391 eV of mean final regret. Composition EI left insufficient final regret to clear the practical direct-gain margin.
+Experiment 88 completed 264 measured replays on 4 disjoint Zn–Sn–N tasks. Composition regret left room above 0.05 eV in 4 of 4 pools. Contextual fitting cleared all three registered margins in 1 of 4 pools, with 0 retaining all three under every single-start omission. The equal-pool mean contextual gains were +0.01133 eV over composition, +0.02872 eV over matched shuffles and -0.02083 eV over intact pooling.
 
+- [Experiment 88 report and evidence](experiments/0088-p5-znsnn-grouped-context-transfer.md)
+- [Current conclusions and scope](reports/current-state-e88.md)
 - [Experiment 87 report and evidence](experiments/0087-p5-cuzno-context-coupling.md)
-- [Current conclusions and scope](reports/current-state-e87.md)
 - [Experiment 86 report and evidence](experiments/0086-p5-cross-context-stationarity.md)
 - [Experiment 85 report and evidence](experiments/0085-p5-bacus-peak-visibility.md)
 - [Experiment 84 report and evidence](experiments/0084-p5-bacus-seven-context-search.md)
@@ -34,7 +35,7 @@ Experiment 87 completed 608 measured replays on one 88-site Cu–Zn–O search. 
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–87](experiments/INDEX.md)
+- [Numbered experiment reports 1–88](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

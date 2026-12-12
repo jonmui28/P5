@@ -1,0 +1,5 @@
+# Zn–Sn–N archive used in Experiment 88
+
+E88 uses the unchanged E79 canonical array archive for all 22 qualifying HTEM Zn–Sn–N wafers. Source qualification established 44 exact joined sites per wafer and common 661-channel native diffraction axes, with recorded direct optical gaps in eV. The 22 depositions share HTEM lineage. E79 used their individual-wafer searches. E88 registers four disjoint joint searches on the same specimens. [E79 source and findings](https://github.com/jonmui28/P5/blob/main/experiments/0079-p5-znsnn-cohort-replication.md) · [Eligible source records](ELIGIBLE_COHORT_DETAILS.json) · [Canonical cohort qualification](CANONICAL_COHORT_QA.json)
+
+The loader checks the exact common angular row before collapsing the stored broadcast axis. It preserves sample identifiers and integer position codes, and appends a zero coordinate to the pair of normalized measured cation fractions. Within-task fitters receive paid diffraction and target observations only after commitment. The input archive is bound separately from the report package. [Archive binding](input_binding.json) · [Overlap receipt](OVERLAP_CHECK.json)

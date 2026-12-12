@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 87: Does wafer-specific XRD coupling improve optimization on a measured Cu–Zn–O search?](0087-p5-cuzno-context-coupling.md)
+[Experiment 88: Does wafer-specific XRD coupling help larger measured Zn–Sn–N searches?](0088-p5-znsnn-grouped-context-transfer.md)
 
 Recorded status: `science_complete`.
 

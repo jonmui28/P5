@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "d58d343596a7c45656633d662506d7b4f619e5b94ed0aa0f415ecde7b6f8550f",
+  "created_at": "2026-12-12T10:43:30.014545+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "5cd932d89a1088b1cf90519c91c8e0c43e5a400cf0cfabb04d09957b91edb212",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Acquired XRD cleared the practical margin on one measured task. In Experiment 83, policies shared six initial sites and a budget of 20 property observations within each Ba–Cu–S replay. On pool A, intact XRD reduced mean final simple regret by 0.07728 eV versus composition EI and by 0.00849 eV versus the eight within-wafer shuffles. Both comparisons cleared their thresholds after omitting any one of the 32 starts. On pool B, composition EI left just 0.00156 eV of mean regret, making a 0.05 eV gain impossible on those starts.\",\n      \"evidence_ids\": [\"p5:e83:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 87 found zero mean gain from wafer-specific XRD fitting over composition on the 88-site Cu–Zn–O task. Across 32 matched six-site starts, composition EI reached the optimum by observation 20 in 27 starts and left 0.01391 eV of mean regret. Even a policy that found the optimum every time could gain only 0.01391 eV. The zero mean also conceals variation: the contextual fit improved two starts by 0.089 eV each, worsened two by the same amount and tied the other 28.\",\n      \"evidence_ids\": [\"p5:e87:published-result\"]\n    },\n    {\n      \"claim\": \"Pooling gave slightly lower regret in Experiment 87. The two XRD fits shared acquired-only raw PCA1, wafer-blocked marginal covariances and eight matched donor maps. Fitting a separate signed loading per wafer increased mean intact regret by 0.00278 eV relative to pooling. Its gain over its own shuffles was 0.00174 eV and changed sign under a single-start omission. The pooled pairing gain was 0.00452 eV and stayed positive under every single-start or single-map omission. The two shuffle ensembles had equal mean regret, so the difference in mean pairing gain came entirely from the intact fits.\",\n      \"evidence_ids\": [\"p5:e87:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 86 isolated the effect of sign consistency in 2,048 paired synthetic worlds. Reversing the source sign in two blocks preserved the target, starts, source covariance, measurement budget and information available to the known-sign benchmark. Reversal reduced the pooled learner’s gain over composition by 0.05149 target SD (paired 95% interval 0.03778 to 0.06523). Separate block fits outperformed pooling by 0.03196 SD under reversal but underperformed it by 0.01953 SD under uniform signs. The separate fits gained 0.03601 SD over composition in either encoding (0.02324 to 0.04885), below the 0.05 SD practical margin. The known-sign benchmark gained 0.06851 SD (0.05484 to 0.08235).\",\n      \"evidence_ids\": [\"p5:e86:published-result\"]\n    },\n    {\n      \"claim\": \"Stronger coupling can improve what is learnable within 20 observations. In Experiment 82, the two coupling strengths shared targets, six starting sites and random innovations within each synthetic world. Raising coupling from 0.80 to 0.96 increased the learned direct gain by 0.02998 target SD (paired 95% interval 0.01999 to 0.04050). At 0.96 the learned gain was 0.05312 SD, but its interval of 0.03929 to 0.06694 left the practical threshold unresolved.\",\n      \"evidence_ids\": [\"p5:e82:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The decision-changing measured question for Experiment 88 is whether wafer-specific fitting helps on a task where composition leaves more than 0.05 eV of mean final regret. The proposed four Zn–Sn–N pools could address it by retaining every predeclared pool and reporting each pool’s headroom, contextual gain over composition, gain over its matched shuffles and gain over intact pooling before the equal-task mean. Experiment 79 studied those wafers individually. Grouped-task outcomes are absent from the snapshot.\",\n    \"Experiment 87’s two depositions share a campaign, date and temperature. Its repeated starts and maps measure sensitivity on one surface. They cannot establish how often physical XRD–property relationships reverse across wafers. The recorded headroom also falls below the eligibility threshold for the proposed same-task shrinkage study. [p5:e87:cuzno-source-qualification, p5:e87:published-result]\",\n    \"Whether partial pooling can reduce the cost of separate fits under uniform signs while retaining their advantage under reversal remains open. A discriminating synthetic result would compare all three fits on the same fresh worlds and starts in both encodings, with gains over composition and each fit’s independent-source control reported separately. Experiment 86 provides the paired benchmarks. [p5:e86:published-result]\"\n  ],\n  \"competing_explanations\": [\n    \"Composition may already locate the best site, leaving little value for any additional measurement. Alternatively, there may be room to improve while the available XRD fit uses little of it. Experiment 85 illustrates the distinction: on fresh starts from Experiment 83’s pool A, composition left 0.06500 eV of mean regret, yet raw PCA1 gained only 0.00725 eV. The two experiments reused the surface but used different starts, so their gains are not a matched estimate of a method change. [p5:e83:published-result, p5:e85:published-result]\",\n    \"A shared loading can cancel useful relationships when signs differ across contexts. Separate fits can also lose accuracy when signs agree and each context supplies few observations. Experiment 86 distinguished these explanations by changing only the sign encoding within worlds and checking that the known-sign policy reproduced its choices. Experiment 87’s small measured difference is compatible with several loading patterns. [p5:e86:published-result, p5:e87:published-result]\",\n    \"A positive pairing gain can reflect better decisions with intact spectra, poorer decisions with shuffled or independent inputs, or both. In Experiment 87 the contextual policy tied composition on average while beating its shuffles. In Experiment 86 fitting an independent source increased contextual regret by 0.01795 target SD, contributing to a pairing gain larger than the direct gain. Absolute regret and both matched comparisons distinguish these explanations. [p5:e87:published-result, p5:e86:published-result]\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "dce1f8fd3721cd4a1ffa37951ca3315b989ec089a04b0ab27d41e04a1694302b",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"znsnn-grouped-context-transfer\",\n  \"question\": null,\n  \"rationale\": \"Use one of nine remaining replay slots for E88. In E87, composition EI found the optimum in 27 of 32 starts, leaving only 0.01391 eV of mean final regret. Even perfect site selection could not clear the strict 0.05 eV gain margin on those starts. Wafer-specific fitting tied composition and trailed pooling by 0.00278 eV. E79 studied the 22 Zn–Sn–N wafers individually, leaving the matched multi-wafer comparison open. Assign all 22 wafers in published library-ID order to four disjoint pools of 6, 6, 5 and 5. Within each pool, compare composition EI, pooled XRD and wafer-specific XRD on six matched geometry-only starts, each initialized with six sites covering every wafer. Both XRD fits use acquired-only raw PCA1, common wafer-blocked marginals and the same four within-wafer shuffle maps. Score only final simple regret after 20 property observations, including the initial six. Report absolute regret, composition headroom and paired gains for every pool before the equally weighted descriptive mean. The reused specimens and shared HTEM lineage limit inference to these measured tasks.\",\n  \"evidence_ids\": [\n    \"p5:e87:published-result\",\n    \"p5:e79-terminal\"\n  ],\n  \"expected_outcomes\": [\n    \"On a pool where intact wafer-specific XRD reduces mean regret by more than 0.05 eV versus composition and also beats both its own shuffle mean and intact pooled XRD, all three comparisons support a practical benefit from fitting each wafer separately.\",\n    \"Where composition leaves more than 0.05 eV of headroom, a wafer-specific gain at or below 0.05 eV shows that the fit missed an attainable margin on those starts. If intact pooling also matches or beats it, the shared loading performs at least as well there.\",\n    \"If wafer-specific XRD beats its shuffles but ties or trails composition, the pairing advantage can be explained by poorer decisions with shuffled spectra. Absolute regret for each arm reveals that contribution.\",\n    \"Where composition leaves at most 0.05 eV of mean regret, the strict margin is mathematically unreachable. Retain that pool in the summary and report its loading comparison separately. Differences across pools alone cannot identify physical sign reversal.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Acquired XRD cleared the practical margin on one measured task. In Experiment 83, policies shared six initial sites and a budget of 20 property observations within each Ba–Cu–S replay. On pool A, intact XRD reduced mean final simple regret by 0.07728 eV versus composition EI and by 0.00849 eV versus the eight within-wafer shuffles. Both comparisons cleared their thresholds after omitting any one of the 32 starts. On pool B, composition EI left just 0.00156 eV of mean regret, making a 0.05 eV gain impossible on those starts.",
+        "evidence_ids": [
+          "p5:e83:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 87 found zero mean gain from wafer-specific XRD fitting over composition on the 88-site Cu–Zn–O task. Across 32 matched six-site starts, composition EI reached the optimum by observation 20 in 27 starts and left 0.01391 eV of mean regret. Even a policy that found the optimum every time could gain only 0.01391 eV. The zero mean also conceals variation: the contextual fit improved two starts by 0.089 eV each, worsened two by the same amount and tied the other 28.",
+        "evidence_ids": [
+          "p5:e87:published-result"
+        ]
+      },
+      {
+        "claim": "Pooling gave slightly lower regret in Experiment 87. The two XRD fits shared acquired-only raw PCA1, wafer-blocked marginal covariances and eight matched donor maps. Fitting a separate signed loading per wafer increased mean intact regret by 0.00278 eV relative to pooling. Its gain over its own shuffles was 0.00174 eV and changed sign under a single-start omission. The pooled pairing gain was 0.00452 eV and stayed positive under every single-start or single-map omission. The two shuffle ensembles had equal mean regret, so the difference in mean pairing gain came entirely from the intact fits.",
+        "evidence_ids": [
+          "p5:e87:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 86 isolated the effect of sign consistency in 2,048 paired synthetic worlds. Reversing the source sign in two blocks preserved the target, starts, source covariance, measurement budget and information available to the known-sign benchmark. Reversal reduced the pooled learner’s gain over composition by 0.05149 target SD (paired 95% interval 0.03778 to 0.06523). Separate block fits outperformed pooling by 0.03196 SD under reversal but underperformed it by 0.01953 SD under uniform signs. The separate fits gained 0.03601 SD over composition in either encoding (0.02324 to 0.04885), below the 0.05 SD practical margin. The known-sign benchmark gained 0.06851 SD (0.05484 to 0.08235).",
+        "evidence_ids": [
+          "p5:e86:published-result"
+        ]
+      },
+      {
+        "claim": "Stronger coupling can improve what is learnable within 20 observations. In Experiment 82, the two coupling strengths shared targets, six starting sites and random innovations within each synthetic world. Raising coupling from 0.80 to 0.96 increased the learned direct gain by 0.02998 target SD (paired 95% interval 0.01999 to 0.04050). At 0.96 the learned gain was 0.05312 SD, but its interval of 0.03929 to 0.06694 left the practical threshold unresolved.",
+        "evidence_ids": [
+          "p5:e82:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The decision-changing measured question for Experiment 88 is whether wafer-specific fitting helps on a task where composition leaves more than 0.05 eV of mean final regret. The proposed four Zn–Sn–N pools could address it by retaining every predeclared pool and reporting each pool’s headroom, contextual gain over composition, gain over its matched shuffles and gain over intact pooling before the equal-task mean. Experiment 79 studied those wafers individually. Grouped-task outcomes are absent from the snapshot.",
+      "Experiment 87’s two depositions share a campaign, date and temperature. Its repeated starts and maps measure sensitivity on one surface. They cannot establish how often physical XRD–property relationships reverse across wafers. The recorded headroom also falls below the eligibility threshold for the proposed same-task shrinkage study. [p5:e87:cuzno-source-qualification, p5:e87:published-result]",
+      "Whether partial pooling can reduce the cost of separate fits under uniform signs while retaining their advantage under reversal remains open. A discriminating synthetic result would compare all three fits on the same fresh worlds and starts in both encodings, with gains over composition and each fit’s independent-source control reported separately. Experiment 86 provides the paired benchmarks. [p5:e86:published-result]"
+    ],
+    "competing_explanations": [
+      "Composition may already locate the best site, leaving little value for any additional measurement. Alternatively, there may be room to improve while the available XRD fit uses little of it. Experiment 85 illustrates the distinction: on fresh starts from Experiment 83’s pool A, composition left 0.06500 eV of mean regret, yet raw PCA1 gained only 0.00725 eV. The two experiments reused the surface but used different starts, so their gains are not a matched estimate of a method change. [p5:e83:published-result, p5:e85:published-result]",
+      "A shared loading can cancel useful relationships when signs differ across contexts. Separate fits can also lose accuracy when signs agree and each context supplies few observations. Experiment 86 distinguished these explanations by changing only the sign encoding within worlds and checking that the known-sign policy reproduced its choices. Experiment 87’s small measured difference is compatible with several loading patterns. [p5:e86:published-result, p5:e87:published-result]",
+      "A positive pairing gain can reflect better decisions with intact spectra, poorer decisions with shuffled or independent inputs, or both. In Experiment 87 the contextual policy tied composition on average while beating its shuffles. In Experiment 86 fitting an independent source increased contextual regret by 0.01795 target SD, contributing to a pairing gain larger than the direct gain. Absolute regret and both matched comparisons distinguish these explanations. [p5:e87:published-result, p5:e86:published-result]"
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "znsnn-grouped-context-transfer",
+    "question": null,
+    "rationale": "Use one of nine remaining replay slots for E88. In E87, composition EI found the optimum in 27 of 32 starts, leaving only 0.01391 eV of mean final regret. Even perfect site selection could not clear the strict 0.05 eV gain margin on those starts. Wafer-specific fitting tied composition and trailed pooling by 0.00278 eV. E79 studied the 22 Zn–Sn–N wafers individually, leaving the matched multi-wafer comparison open. Assign all 22 wafers in published library-ID order to four disjoint pools of 6, 6, 5 and 5. Within each pool, compare composition EI, pooled XRD and wafer-specific XRD on six matched geometry-only starts, each initialized with six sites covering every wafer. Both XRD fits use acquired-only raw PCA1, common wafer-blocked marginals and the same four within-wafer shuffle maps. Score only final simple regret after 20 property observations, including the initial six. Report absolute regret, composition headroom and paired gains for every pool before the equally weighted descriptive mean. The reused specimens and shared HTEM lineage limit inference to these measured tasks.",
+    "evidence_ids": [
+      "p5:e87:published-result",
+      "p5:e79-terminal"
+    ],
+    "expected_outcomes": [
+      "On a pool where intact wafer-specific XRD reduces mean regret by more than 0.05 eV versus composition and also beats both its own shuffle mean and intact pooled XRD, all three comparisons support a practical benefit from fitting each wafer separately.",
+      "Where composition leaves more than 0.05 eV of headroom, a wafer-specific gain at or below 0.05 eV shows that the fit missed an attainable margin on those starts. If intact pooling also matches or beats it, the shared loading performs at least as well there.",
+      "If wafer-specific XRD beats its shuffles but ties or trails composition, the pairing advantage can be explained by poorer decisions with shuffled spectra. Absolute regret for each arm reveals that contribution.",
+      "Where composition leaves at most 0.05 eV of mean regret, the strict margin is mathematically unreachable. Retain that pool in the summary and report its loading comparison separately. Differences across pools alone cannot identify physical sign reversal."
+    ],
+    "method_proposal": null
+  }
+}

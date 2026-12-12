@@ -1,0 +1,219 @@
+{
+  "schema_version": 2,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "aecc09421b2f28da42e6f26b164544adce5fc64bca3accde88ae2023e020e7e9",
+  "created_at": "2026-12-12T07:20:54.065854+00:00",
+  "status": "pending",
+  "invocations": [
+    {
+      "iteration": null,
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "f4ac57529f30123edec255d0d982df04f1f9fd86cdca5200079cef012087ee5d",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Use E80 for one controlled replay on the 177-site HTEM geometry that compares known versus learned XRD–property coupling. E75 showed that a source with known covariance could reduce mean terminal regret by 0.0498 under a flat public mean. Under a concentrated mean, composition alone reached the optimum in 480 of 512 runs. E78 left a different question open: its small intact-XRD advantage reversed sign when one start was omitted. E80 can distinguish how much a correctly paired source could help from how much of that benefit a policy can learn within budget.\",\n      \"evidence_ids\": [\"p5:e75-controlled\", \"p5:e78-terminal\"]\n    },\n    {\n      \"claim\": \"The measured replays give little basis for predicting a consistent pairing benefit. In E77, one start accounted for 91.8% of the absolute contribution to the composition contrast, and intact pairing tied one local shuffle and lost to seven. In E79, intact XRD beat composition on 5 wafers, tied on 14 and lost on 3. It beat the shuffled-source average on 5 wafers and lost on 9. The frozen six-pair forecast also had higher error than the constant forecast in E79, following its earlier validation loss in E74.\",\n      \"evidence_ids\": [\"p5:e77-terminal\", \"p5:e79-terminal\", \"p5:e79-forecast\", \"p5:e74-forecast\"]\n    },\n    {\n      \"claim\": \"For E80, generate independent synthetic worlds on the fixed geometry. Within each world, hold the target surface fixed and generate two spectral sources with the same distribution conditional on composition. Give one a predeclared residual coupling to the target through a fixed spectral projection and draw the other independently of the target residual. Run composition EI and two acquired-XRD EI policies. Give the XRD policies the same projection, model and fitting procedure, varying only whether they estimate the coupling from acquired pairs or receive its generating value. Label the latter an evaluator-only comparator. This isolates the learning step that E75 left open and avoids relying on local shuffles that may retain composition-associated structure.\",\n      \"evidence_ids\": [\"p5:e75-controlled\", \"p5:e77-terminal\", \"p5:e78-terminal\"]\n    },\n    {\n      \"claim\": \"Within each E80 world, give every policy the same six initial sites and property values, match random seeds across comparisons, and verify those matches in the replay logs. Reveal each site's spectrum only after commitment and stop at 20 measured property values, including the six starts. Use final best-observed simple regret as the sole endpoint. For each XRD policy, report its paired regret reduction against composition EI under both source conditions, with uncertainty across independently generated worlds. E79 documents the six-start, 20-measurement budget and illustrates why repeated starts on one wafer should not count as independent libraries.\",\n      \"evidence_ids\": [\"p5:e79-terminal\", \"p5:e75-controlled\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The decision-changing unknown is whether known coupling yields a meaningful terminal-regret reduction on the coupled source and, if so, how much the learned policy recovers. Before running E80, fix the coupling strength, the smallest reduction worth acting on, and the number of independent worlds needed to resolve that reduction.\",\n    \"The snapshot gives start counts for E77–E79 and explicitly gives the six-initial, 20-total budget for E79. It does not document identical starting-site IDs or matched seeds across methods, or the episode budgets for E77 and E78. The historical contrasts therefore remain descriptive.\",\n    \"A fixed projection and synthetic coupling make E80 interpretable but leave open whether a useful projection can be learned from measured spectra or whether a comparable coupling occurs in a new material library.\"\n  ],\n  \"competing_explanations\": [\n    \"If known coupling improves terminal regret only with the coupled source, and the learned policy captures little of that gain, estimating coupling from the acquired pairs is the likely bottleneck in these worlds.\",\n    \"If both policies improve by a meaningful amount only with the coupled source, the learned policy can exploit correct pairing at this signal strength and budget. The measured-library results would still be compatible with weaker signals or less room to improve on composition EI.\",\n    \"If even known coupling yields little gain and its uncertainty interval excludes a worthwhile reduction, the specified source offers little decision opportunity under this design. A wide interval leaves that question unresolved.\",\n    \"If the learned policy gains as much from the independent source as from the coupled source, a change in EI's sampling path could explain the apparent advantage over composition. The within-world difference between source conditions is the observation that distinguishes a pairing benefit.\"\n  ]\n}"
+    },
+    {
+      "iteration": 1,
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "c7610d871940cda23b3c71ded806c727b10bfc2a41dd9bdd8d0a291b8c1d93f6",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"known-versus-learned-coupling\",\n  \"question\": null,\n  \"rationale\": \"Use one slot for E80 on the 177-site HTEM composition geometry. E78’s intact-XRD advantage reversed when one start was omitted. E75 found a mean regret reduction of 0.0498 with known covariance and a flat public mean, but left open how much of that gain a policy could learn. E80 addresses that gap by crossing coupled versus independent XRD with known versus estimated coupling on the same target in each world.\\n\\nPredeclare 4,096 independent synthetic worlds and a worthwhile mean regret reduction of 0.05 target standard deviations. Use a flat public mean. In each world draw independent unit-variance Gaussian process fields L, S and U on the fixed sites. Use squared-exponential kernels with length scales d for L and U and d/4 for S, where d is the median distance between distinct site compositions. Set the target to (L + S)/√2. Use one fixed spectral projection with score 0.8L + 0.6U in the coupled condition and U in the independent condition. Both scores have the same distribution over sites. Their different relationships to the shared target isolate pairing, and the two target length scales give the source a specific opportunity to distinguish broad target variation from local variation. These are design choices for synthetic worlds. Measured target ranks play no role.\\n\\nRun composition-only expected improvement (EI) and two acquired-XRD EI policies. Give both XRD policies the same projection, kernels and marginal parameters. The evaluator-only comparator receives the generating coupling, 0.8 or 0. The learned policy estimates that single parameter by joint Gaussian likelihood from acquired pairs, refitting before each decision. Within each world, verify identical six starting sites, initial target values and tie-breaking seeds across arms. Reveal a spectrum only after site commitment. Stop at 20 property values including the six starts. Use final best-observed simple regret as the sole endpoint. Report each policy’s regret reduction relative to composition EI, its coupled-minus-independent reduction, and the difference in that pairing benefit between known and learned coupling. Compute paired 95% intervals by resampling whole worlds.\",\n  \"evidence_ids\": [\n    \"p5:e78-terminal\",\n    \"p5:e75-controlled\",\n    \"p5:e79-terminal\"\n  ],\n  \"expected_outcomes\": [\n    \"If known coupling yields a worthwhile pairing benefit and the learned policy recovers little of it, the paired gap supports coupling estimation as a bottleneck at this budget and signal strength.\",\n    \"If both policies show a worthwhile reduction on the coupled source and little gain on the independent source, the acquired pairs suffice to exploit the specified coupling in these worlds.\",\n    \"If the upper interval limit for the known-coupling benefit falls below 0.05 target standard deviations, this design offers little terminal-regret opportunity even with the generating parameter supplied. An interval spanning the threshold leaves that question open.\",\n    \"If learned EI gains similarly under both sources, its gain over composition EI alone provides little evidence for a pairing benefit. With known zero coupling, EI should reproduce the composition-only trajectory under matched tie-breaking. A discrepancy flags a replay or model mismatch to resolve before interpretation.\"\n  ],\n  \"method_proposal\": null\n}"
+    },
+    {
+      "iteration": 1,
+      "role_id": "experimental_designer",
+      "status": "valid",
+      "id": "experimental_designer",
+      "version": 6,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "design-input.v3",
+      "output_schema": "draft-design.v1",
+      "role_sha256": "37849554c9fa0fc0ee1dd3807d216095be817ffaeb43ed9403b66279c9ed97b7",
+      "web_search": "disabled",
+      "input_sha256": "4881a314068c72867b9ef7cfdbd475c83e96bb133be7b37a9d88169875829080",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"methods\": [\n    \"known-versus-learned-coupling\"\n  ],\n  \"controls\": [\n    \"Use the proposed E80 staged replay. The budget assumes one registered worker call covers all 4,096 independent synthetic worlds, including every policy trajectory and replicate. This amounts to five trajectories per world when the shared composition baseline is counted once, or 20,480 simulated trajectories in total. Reused inputs are the E71 modeling scaffold, E75 GP code and E78 target-blind 177-site composition geometry. Historical outcomes are context only.\",\n    \"Use a flat public mean. Let d be the median distance between distinct site compositions. In each world draw independent zero-mean, unit-variance Gaussian process fields L, S and U with squared-exponential kernels and respective length scales d, d/4 and d. Hold the target T = (L + S)/√2 fixed across all arms. Use one fixed spectral projection whose score is 0.8L + 0.6U under coupling and U under independence. The scores have the same marginal distribution over sites. Only the coupled score shares the broad target field L.\",\n    \"Run composition-only expected improvement (EI) and cross the two source conditions with two acquired-XRD EI policies. Both XRD policies receive the same projection, kernels and marginal parameters. Give the evaluator-only policy the generating loading, 0.8 or 0. The learned policy estimates only that loading by joint Gaussian likelihood on its own acquired pairs, refitting before each decision. Keep the condition label and generating loading private from the learned policy.\",\n    \"Verify in the replay logs that all arms in a world have identical six starting site IDs, starting target values and tie-breaking seeds. After the starts, each policy commits to a site before receiving its target and, for XRD policies, its spectrum. Keep every unacquired target and spectrum evaluator-private. Under independence, known-zero-coupling EI must reproduce the full composition-only site sequence. A mismatch invalidates interpretation even if the final regrets agree.\",\n    \"E75 reported a mean regret reduction of 0.0498 with known covariance and a flat mean. That finding motivates the known-coupling comparator and leaves the learned effect open [p5:e75-controlled]. E78's contrasts reversed sign when one start was omitted, and E79 reused starts within wafers. Use independently generated worlds as the uncertainty unit and keep all arms paired within each world [p5:e78-terminal] [p5:e79-terminal]. Inference is limited to the specified synthetic coupling and fixed projection. Transfer to measured spectra remains open.\",\n    \"Staging gap: the brief describes the intended replay, but the registered worker and its exact decision rule could not be independently verified. Before approval, the factory must reconcile the staged implementation with the design, including acquisition privacy, loading-fit settings, paired intervals, threshold decisions and one-call accounting. Any executable change requires staging and review. Execution setup belongs to the factory and approval to the researcher.\"\n  ],\n  \"primary_metric\": \"Final best-observed simple regret after 20 property observations, measured as the gap from the true 177-site optimum to the best acquired target in the registered optimization direction. Use the generating target standard deviation of 1. For each world, policy p and source s, compute the reduction D(p,s) = R(composition) − R(p,s), so positive values favor XRD. Report mean reductions for all four XRD arms, each policy's pairing benefit B(p) = D(p,coupled) − D(p,independent), and the learning gap B(known) − B(learned). Compute paired 95% intervals by resampling whole worlds with all trajectories together.\",\n  \"measurement_budget\": 1,\n  \"stopping_rule\": \"Pending separate approval and staging verification, allow one worker call. End each trajectory after six starts and 14 further commitments. End the replay at 4,096 worlds with no interim efficacy stop, added worlds or retry call. Apply the registered decision rule. For the stated worthwhile pairing benefit of 0.05 target standard deviations, a known-coupling interval wholly below 0.05 rules out that opportunity in these worlds. An interval touching or spanning 0.05 leaves it unresolved. If the known benefit clears 0.05, use the learned benefit and the paired learning-gap interval to assess how much benefit estimation loses. If integrity checks fail or the registered worker cannot deliver the comparison within one call, hold interpretation and return the discrepancy for review.\"\n}"
+    },
+    {
+      "iteration": 1,
+      "role_id": "plan_reviewer",
+      "status": "valid",
+      "id": "plan_reviewer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "design-review-input.v3",
+      "output_schema": "design-review.v2",
+      "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+      "web_search": "disabled",
+      "input_sha256": "f9e9df513ea308f4778305350e29d03be07cc9de92576bfce1a8e4590e364386",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"verdict\": \"revise\",\n  \"findings\": [\n    \"The coupled and independent scores have the same Gaussian-process marginal, and every arm sees the same target within a world. Matched starts, private unacquired spectra and the known-zero trajectory check make the pairing comparison interpretable. Resampling whole worlds preserves the pairing.\",\n    \"The E75, E78 and E79 claims match the supplied evidence. The draft limits inference to the fixed projection, geometry and synthetic signal strength. It lists reused inputs separately and budgets one new call, pending separate approval.\",\n    \"The 0.05 decision rule is clear for known coupling. The registered worker protocol and full decision rule were unavailable for review, so readiness to run remains unverified.\"\n  ],\n  \"requested_changes\": [\n    \"Check the draft against the fixed registration for the loading fit and the learned-policy conclusions. In particular, identify how the rule uses the learned policy’s coupled-source reduction alongside its pairing benefit. A loss under independence can produce a positive pairing benefit even when coupled-source EI fails to improve on composition EI. If the registration only supports estimation, report the paired estimates and intervals and describe how much benefit was recovered without assigning a categorical conclusion.\",\n    \"If the registration remains unavailable, retain the readiness hold. Flag any executable change needed to obtain the stated comparison for staging and review before the single approved call.\"\n  ],\n  \"unresolved_questions\": []\n}"
+    },
+    {
+      "iteration": 2,
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "0ab07ea5a3470b701ba7e81477f8cf7488e35837bb21997dba4bd0177cb2e062",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"known-versus-learned-coupling\",\n  \"question\": null,\n  \"rationale\": \"Retain E80 for one replay slot. E75 found a mean terminal-regret reduction of 0.0498 with known covariance and a flat public mean, leaving open how much of that opportunity could be learned from acquired pairs. Both E78 contrasts reversed sign when one start was omitted. In E79, intact XRD tied composition on 14 of 22 wafers. E80 addresses the missing comparison by varying only whether the policy receives or estimates the coupling under each source condition.\\n\\nRetain the proposed 4,096 independent worlds on the 177-site geometry. In each world, use a flat public mean and independent unit-variance Gaussian process fields L, S and U with squared-exponential length scales d, d/4 and d, where d is the median distance between distinct site compositions. Hold the target (L + S)/√2 fixed across arms. The fixed spectral projection has score 0.8L + 0.6U under coupling and U under independence, giving both scores the same marginal distribution. The evaluator-only comparator receives the generating loading of 0.8 or 0. The learned policy sees only its acquired pairs and uses the same projection, kernels and marginal parameters. The draft specifies refitting one loading by joint Gaussian likelihood before each decision. That fit remains subject to registration verification.\\n\\nMatch the six starting sites, initial property values and tie-breaking seeds across arms. Reveal each spectrum only after site commitment. End each trajectory at 20 property observations, including the starts. Verify that known-zero-coupling EI reproduces the entire composition-only site sequence. Use final best-observed simple regret as the sole endpoint. For each policy, report the mean regret reduction versus composition EI under coupling and independence, their difference (the pairing benefit), and the known-minus-learned difference in pairing benefit. Give each contrast a paired 95% interval by resampling whole worlds. Report the learned coupled-source reduction alongside its pairing benefit so that a loss under independence is visible.\\n\\nA search of the linked P5 repository did not locate the fixed E80 registration. Retain the readiness hold. Before the single worker call, verify the registered loading fit, the rule for interpreting the two learned-policy contrasts, and coverage of all five trajectories per world in one call. Stage and review any required executable change before approval. If the registration supports estimation only, report the estimates and intervals descriptively. Inference is limited to this geometry, projection, signal strength and budget.\",\n  \"evidence_ids\": [\n    \"p5:e75-controlled\",\n    \"p5:e78-terminal\",\n    \"p5:e79-terminal\"\n  ],\n  \"expected_outcomes\": [\n    \"With the known-zero trajectory check satisfied, the known policy’s pairing benefit equals its coupled-source reduction versus composition. Under the proposed 0.05 target-standard-deviation threshold, an interval wholly above 0.05 supports a worthwhile opportunity, one wholly below rules it out for this design, and one touching or spanning 0.05 leaves it unresolved.\",\n    \"If the known policy clears the threshold, report how much regret the learned policy saves on the coupled source and how much of the known pairing benefit it recovers. A positive coupled-source reduction and a positive pairing benefit together support a gain over composition that depends on correct pairing. A positive known-minus-learned gap estimates how much benefit supplying the loading adds.\",\n    \"If learned EI has a positive pairing benefit but its coupled-source reduction is zero or negative, the pairing contrast reflects poorer performance under independence. If learned EI improves similarly under both sources, the observed gain over composition gives little evidence that correct pairing accounts for it. Interpret both patterns with their paired intervals and reserve categorical learned-policy conclusions for a verified registered rule.\",\n    \"If known-zero EI diverges from the composition-only site sequence, hold efficacy interpretation and return the first divergent decision for replay review.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "iterations": [
+    {
+      "number": 1,
+      "decision": {
+        "action": "propose",
+        "candidate_id": "known-versus-learned-coupling",
+        "question": null,
+        "rationale": "Use one slot for E80 on the 177-site HTEM composition geometry. E78’s intact-XRD advantage reversed when one start was omitted. E75 found a mean regret reduction of 0.0498 with known covariance and a flat public mean, but left open how much of that gain a policy could learn. E80 addresses that gap by crossing coupled versus independent XRD with known versus estimated coupling on the same target in each world.\n\nPredeclare 4,096 independent synthetic worlds and a worthwhile mean regret reduction of 0.05 target standard deviations. Use a flat public mean. In each world draw independent unit-variance Gaussian process fields L, S and U on the fixed sites. Use squared-exponential kernels with length scales d for L and U and d/4 for S, where d is the median distance between distinct site compositions. Set the target to (L + S)/√2. Use one fixed spectral projection with score 0.8L + 0.6U in the coupled condition and U in the independent condition. Both scores have the same distribution over sites. Their different relationships to the shared target isolate pairing, and the two target length scales give the source a specific opportunity to distinguish broad target variation from local variation. These are design choices for synthetic worlds. Measured target ranks play no role.\n\nRun composition-only expected improvement (EI) and two acquired-XRD EI policies. Give both XRD policies the same projection, kernels and marginal parameters. The evaluator-only comparator receives the generating coupling, 0.8 or 0. The learned policy estimates that single parameter by joint Gaussian likelihood from acquired pairs, refitting before each decision. Within each world, verify identical six starting sites, initial target values and tie-breaking seeds across arms. Reveal a spectrum only after site commitment. Stop at 20 property values including the six starts. Use final best-observed simple regret as the sole endpoint. Report each policy’s regret reduction relative to composition EI, its coupled-minus-independent reduction, and the difference in that pairing benefit between known and learned coupling. Compute paired 95% intervals by resampling whole worlds.",
+        "evidence_ids": [
+          "p5:e78-terminal",
+          "p5:e75-controlled",
+          "p5:e79-terminal"
+        ],
+        "expected_outcomes": [
+          "If known coupling yields a worthwhile pairing benefit and the learned policy recovers little of it, the paired gap supports coupling estimation as a bottleneck at this budget and signal strength.",
+          "If both policies show a worthwhile reduction on the coupled source and little gain on the independent source, the acquired pairs suffice to exploit the specified coupling in these worlds.",
+          "If the upper interval limit for the known-coupling benefit falls below 0.05 target standard deviations, this design offers little terminal-regret opportunity even with the generating parameter supplied. An interval spanning the threshold leaves that question open.",
+          "If learned EI gains similarly under both sources, its gain over composition EI alone provides little evidence for a pairing benefit. With known zero coupling, EI should reproduce the composition-only trajectory under matched tie-breaking. A discrepancy flags a replay or model mismatch to resolve before interpretation."
+        ],
+        "method_proposal": null
+      },
+      "status": "needs_revision",
+      "design": {
+        "methods": [
+          "known-versus-learned-coupling"
+        ],
+        "controls": [
+          "Use the proposed E80 staged replay. The budget assumes one registered worker call covers all 4,096 independent synthetic worlds, including every policy trajectory and replicate. This amounts to five trajectories per world when the shared composition baseline is counted once, or 20,480 simulated trajectories in total. Reused inputs are the E71 modeling scaffold, E75 GP code and E78 target-blind 177-site composition geometry. Historical outcomes are context only.",
+          "Use a flat public mean. Let d be the median distance between distinct site compositions. In each world draw independent zero-mean, unit-variance Gaussian process fields L, S and U with squared-exponential kernels and respective length scales d, d/4 and d. Hold the target T = (L + S)/√2 fixed across all arms. Use one fixed spectral projection whose score is 0.8L + 0.6U under coupling and U under independence. The scores have the same marginal distribution over sites. Only the coupled score shares the broad target field L.",
+          "Run composition-only expected improvement (EI) and cross the two source conditions with two acquired-XRD EI policies. Both XRD policies receive the same projection, kernels and marginal parameters. Give the evaluator-only policy the generating loading, 0.8 or 0. The learned policy estimates only that loading by joint Gaussian likelihood on its own acquired pairs, refitting before each decision. Keep the condition label and generating loading private from the learned policy.",
+          "Verify in the replay logs that all arms in a world have identical six starting site IDs, starting target values and tie-breaking seeds. After the starts, each policy commits to a site before receiving its target and, for XRD policies, its spectrum. Keep every unacquired target and spectrum evaluator-private. Under independence, known-zero-coupling EI must reproduce the full composition-only site sequence. A mismatch invalidates interpretation even if the final regrets agree.",
+          "E75 reported a mean regret reduction of 0.0498 with known covariance and a flat mean. That finding motivates the known-coupling comparator and leaves the learned effect open [p5:e75-controlled]. E78's contrasts reversed sign when one start was omitted, and E79 reused starts within wafers. Use independently generated worlds as the uncertainty unit and keep all arms paired within each world [p5:e78-terminal] [p5:e79-terminal]. Inference is limited to the specified synthetic coupling and fixed projection. Transfer to measured spectra remains open.",
+          "Staging gap: the brief describes the intended replay, but the registered worker and its exact decision rule could not be independently verified. Before approval, the factory must reconcile the staged implementation with the design, including acquisition privacy, loading-fit settings, paired intervals, threshold decisions and one-call accounting. Any executable change requires staging and review. Execution setup belongs to the factory and approval to the researcher."
+        ],
+        "primary_metric": "Final best-observed simple regret after 20 property observations, measured as the gap from the true 177-site optimum to the best acquired target in the registered optimization direction. Use the generating target standard deviation of 1. For each world, policy p and source s, compute the reduction D(p,s) = R(composition) − R(p,s), so positive values favor XRD. Report mean reductions for all four XRD arms, each policy's pairing benefit B(p) = D(p,coupled) − D(p,independent), and the learning gap B(known) − B(learned). Compute paired 95% intervals by resampling whole worlds with all trajectories together.",
+        "measurement_budget": 1,
+        "stopping_rule": "Pending separate approval and staging verification, allow one worker call. End each trajectory after six starts and 14 further commitments. End the replay at 4,096 worlds with no interim efficacy stop, added worlds or retry call. Apply the registered decision rule. For the stated worthwhile pairing benefit of 0.05 target standard deviations, a known-coupling interval wholly below 0.05 rules out that opportunity in these worlds. An interval touching or spanning 0.05 leaves it unresolved. If the known benefit clears 0.05, use the learned benefit and the paired learning-gap interval to assess how much benefit estimation loses. If integrity checks fail or the registered worker cannot deliver the comparison within one call, hold interpretation and return the discrepancy for review."
+      },
+      "review": {
+        "verdict": "revise",
+        "findings": [
+          "The coupled and independent scores have the same Gaussian-process marginal, and every arm sees the same target within a world. Matched starts, private unacquired spectra and the known-zero trajectory check make the pairing comparison interpretable. Resampling whole worlds preserves the pairing.",
+          "The E75, E78 and E79 claims match the supplied evidence. The draft limits inference to the fixed projection, geometry and synthetic signal strength. It lists reused inputs separately and budgets one new call, pending separate approval.",
+          "The 0.05 decision rule is clear for known coupling. The registered worker protocol and full decision rule were unavailable for review, so readiness to run remains unverified."
+        ],
+        "requested_changes": [
+          "Check the draft against the fixed registration for the loading fit and the learned-policy conclusions. In particular, identify how the rule uses the learned policy’s coupled-source reduction alongside its pairing benefit. A loss under independence can produce a positive pairing benefit even when coupled-source EI fails to improve on composition EI. If the registration only supports estimation, report the paired estimates and intervals and describe how much benefit was recovered without assigning a categorical conclusion.",
+          "If the registration remains unavailable, retain the readiness hold. Flag any executable change needed to obtain the stated comparison for staging and review before the single approved call."
+        ],
+        "unresolved_questions": []
+      }
+    }
+  ],
+  "max_iterations": 3,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Use E80 for one controlled replay on the 177-site HTEM geometry that compares known versus learned XRD–property coupling. E75 showed that a source with known covariance could reduce mean terminal regret by 0.0498 under a flat public mean. Under a concentrated mean, composition alone reached the optimum in 480 of 512 runs. E78 left a different question open: its small intact-XRD advantage reversed sign when one start was omitted. E80 can distinguish how much a correctly paired source could help from how much of that benefit a policy can learn within budget.",
+        "evidence_ids": [
+          "p5:e75-controlled",
+          "p5:e78-terminal"
+        ]
+      },
+      {
+        "claim": "The measured replays give little basis for predicting a consistent pairing benefit. In E77, one start accounted for 91.8% of the absolute contribution to the composition contrast, and intact pairing tied one local shuffle and lost to seven. In E79, intact XRD beat composition on 5 wafers, tied on 14 and lost on 3. It beat the shuffled-source average on 5 wafers and lost on 9. The frozen six-pair forecast also had higher error than the constant forecast in E79, following its earlier validation loss in E74.",
+        "evidence_ids": [
+          "p5:e77-terminal",
+          "p5:e79-terminal",
+          "p5:e79-forecast",
+          "p5:e74-forecast"
+        ]
+      },
+      {
+        "claim": "For E80, generate independent synthetic worlds on the fixed geometry. Within each world, hold the target surface fixed and generate two spectral sources with the same distribution conditional on composition. Give one a predeclared residual coupling to the target through a fixed spectral projection and draw the other independently of the target residual. Run composition EI and two acquired-XRD EI policies. Give the XRD policies the same projection, model and fitting procedure, varying only whether they estimate the coupling from acquired pairs or receive its generating value. Label the latter an evaluator-only comparator. This isolates the learning step that E75 left open and avoids relying on local shuffles that may retain composition-associated structure.",
+        "evidence_ids": [
+          "p5:e75-controlled",
+          "p5:e77-terminal",
+          "p5:e78-terminal"
+        ]
+      },
+      {
+        "claim": "Within each E80 world, give every policy the same six initial sites and property values, match random seeds across comparisons, and verify those matches in the replay logs. Reveal each site's spectrum only after commitment and stop at 20 measured property values, including the six starts. Use final best-observed simple regret as the sole endpoint. For each XRD policy, report its paired regret reduction against composition EI under both source conditions, with uncertainty across independently generated worlds. E79 documents the six-start, 20-measurement budget and illustrates why repeated starts on one wafer should not count as independent libraries.",
+        "evidence_ids": [
+          "p5:e79-terminal",
+          "p5:e75-controlled"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The decision-changing unknown is whether known coupling yields a meaningful terminal-regret reduction on the coupled source and, if so, how much the learned policy recovers. Before running E80, fix the coupling strength, the smallest reduction worth acting on, and the number of independent worlds needed to resolve that reduction.",
+      "The snapshot gives start counts for E77–E79 and explicitly gives the six-initial, 20-total budget for E79. It does not document identical starting-site IDs or matched seeds across methods, or the episode budgets for E77 and E78. The historical contrasts therefore remain descriptive.",
+      "A fixed projection and synthetic coupling make E80 interpretable but leave open whether a useful projection can be learned from measured spectra or whether a comparable coupling occurs in a new material library."
+    ],
+    "competing_explanations": [
+      "If known coupling improves terminal regret only with the coupled source, and the learned policy captures little of that gain, estimating coupling from the acquired pairs is the likely bottleneck in these worlds.",
+      "If both policies improve by a meaningful amount only with the coupled source, the learned policy can exploit correct pairing at this signal strength and budget. The measured-library results would still be compatible with weaker signals or less room to improve on composition EI.",
+      "If even known coupling yields little gain and its uncertainty interval excludes a worthwhile reduction, the specified source offers little decision opportunity under this design. A wide interval leaves that question unresolved.",
+      "If the learned policy gains as much from the independent source as from the coupled source, a change in EI's sampling path could explain the apparent advantage over composition. The within-world difference between source conditions is the observation that distinguishes a pairing benefit."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "known-versus-learned-coupling",
+    "question": null,
+    "rationale": "Use one slot for E80 on the 177-site HTEM composition geometry. E78’s intact-XRD advantage reversed when one start was omitted. E75 found a mean regret reduction of 0.0498 with known covariance and a flat public mean, but left open how much of that gain a policy could learn. E80 addresses that gap by crossing coupled versus independent XRD with known versus estimated coupling on the same target in each world.\n\nPredeclare 4,096 independent synthetic worlds and a worthwhile mean regret reduction of 0.05 target standard deviations. Use a flat public mean. In each world draw independent unit-variance Gaussian process fields L, S and U on the fixed sites. Use squared-exponential kernels with length scales d for L and U and d/4 for S, where d is the median distance between distinct site compositions. Set the target to (L + S)/√2. Use one fixed spectral projection with score 0.8L + 0.6U in the coupled condition and U in the independent condition. Both scores have the same distribution over sites. Their different relationships to the shared target isolate pairing, and the two target length scales give the source a specific opportunity to distinguish broad target variation from local variation. These are design choices for synthetic worlds. Measured target ranks play no role.\n\nRun composition-only expected improvement (EI) and two acquired-XRD EI policies. Give both XRD policies the same projection, kernels and marginal parameters. The evaluator-only comparator receives the generating coupling, 0.8 or 0. The learned policy estimates that single parameter by joint Gaussian likelihood from acquired pairs, refitting before each decision. Within each world, verify identical six starting sites, initial target values and tie-breaking seeds across arms. Reveal a spectrum only after site commitment. Stop at 20 property values including the six starts. Use final best-observed simple regret as the sole endpoint. Report each policy’s regret reduction relative to composition EI, its coupled-minus-independent reduction, and the difference in that pairing benefit between known and learned coupling. Compute paired 95% intervals by resampling whole worlds.",
+    "evidence_ids": [
+      "p5:e78-terminal",
+      "p5:e75-controlled",
+      "p5:e79-terminal"
+    ],
+    "expected_outcomes": [
+      "If known coupling yields a worthwhile pairing benefit and the learned policy recovers little of it, the paired gap supports coupling estimation as a bottleneck at this budget and signal strength.",
+      "If both policies show a worthwhile reduction on the coupled source and little gain on the independent source, the acquired pairs suffice to exploit the specified coupling in these worlds.",
+      "If the upper interval limit for the known-coupling benefit falls below 0.05 target standard deviations, this design offers little terminal-regret opportunity even with the generating parameter supplied. An interval spanning the threshold leaves that question open.",
+      "If learned EI gains similarly under both sources, its gain over composition EI alone provides little evidence for a pairing benefit. With known zero coupling, EI should reproduce the composition-only trajectory under matched tie-breaking. A discrepancy flags a replay or model mismatch to resolve before interpretation."
+    ],
+    "method_proposal": null
+  }
+}

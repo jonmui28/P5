@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 79 completed 880 replays on 22 Zn–Sn–N HTEM libraries. At 20 measurements, mean intact-minus-composition regret was +0.00203 eV and intact-minus-mean-local-shuffle regret was +0.00472 eV. The frozen information-plus-headroom model did not beat both comparators.
+Experiment 80 completed 4,096 independent synthetic worlds and 20,480 full-budget replays. With known coupling, the coupled source changed mean final regret by -0.0009 versus composition EI. Fitting coupling from acquired observations raised mean regret by 0.0026. Known capability was excluded at the registered 0.05 threshold, and learned benefit was excluded at the registered 0.05 threshold.
 
+- [Experiment 80 report and evidence](experiments/0080-p5-coupling-learnability.md)
+- [Current conclusions and scope](reports/current-state-e80.md)
 - [Experiment 79 report and figure](experiments/0079-p5-znsnn-cohort-replication.md)
-- [Current conclusions and scope](reports/current-state-e79.md)
 - [Experiment 78 report and figure](experiments/0078-p5-htem-10793-pairing.md)
 - [Experiment 77 report and figure](experiments/0077-p5-pairing-replication.md)
 - [Experiment 76 report and figure](experiments/0076-p5-smfev-xrd.md)
@@ -26,7 +27,7 @@ Experiment 79 completed 880 replays on 22 Zn–Sn–N HTEM libraries. At 20 meas
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–79](experiments/INDEX.md)
+- [Numbered experiment reports 1–80](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

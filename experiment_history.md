@@ -186,3 +186,10 @@ Experiment 79 completed 880 replays on 22 Zn–Sn–N HTEM libraries. At 20 meas
 
 [Numbered report](experiments/0079-p5-znsnn-cohort-replication.md) · [Independent review](studies/p5-znsnn-cohort-replication/POST_RUN_REVIEW.md)
 
+
+## Experiment 80 closed
+
+Experiment 80 completed 4,096 independent synthetic worlds and 20,480 full-budget replays. With known coupling, the coupled source changed mean final regret by -0.0009 versus composition EI. Fitting coupling from acquired observations raised mean regret by 0.0026. Known capability was excluded at the registered 0.05 threshold, and learned benefit was excluded at the registered 0.05 threshold.
+
+[Numbered report](experiments/0080-p5-coupling-learnability.md) · [Independent review](studies/p5-coupling-learnability/POST_RUN_REVIEW.md)
+

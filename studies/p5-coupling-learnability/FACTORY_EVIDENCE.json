@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "source": "replay",
+  "question": "Which informative next P5 experiment should distinguish when acquired, correctly paired XRD helps Bayesian optimization at a matched fixed budget?",
+  "remaining_measurements": 7,
+  "context": {
+    "program_id": "p5-adaptive-80-86",
+    "experiment_number": 80,
+    "unit": "one budget slot is one reviewed retrospective Locust replay block; all BO episodes have 20 measured property values including six initial points",
+    "authorization": "Researcher explicitly requests sequential development using analysis and next experiment through remaining seven slots E80–86. An unfavorable result is evidence for the next proposal. Stop for three failed design/review passes or completion of the budget, or log a genuine external blocker. Propose one next study.",
+    "endpoint_and_controls": "Final best-observed simple regret at 20 is the sole BO performance metric. No immediate-next scoring or economic analysis. Prefer existing qualified inputs or controlled generators when measured provenance unavailable. Candidate XRD is acquired only after a site is committed for deployable policies; explicitly label any evaluator-only upper bound.",
+    "workflow": "Keep one exact design and executable test per slot. After result audit, push numbered report and verify GitHub, feed new saved evidence to these roles, then decide the next specific test."
+  },
+  "evidence": [
+    {
+      "id": "p5:e79-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-cohort-replication/result/evidence/summary.json",
+        "published_sha256": "da5aa5d0c5d3a96e38132cf638b725869da2e093c78f0f99103728941b1ae0ac",
+        "study": 79,
+        "wafers": 22,
+        "episodes": 880,
+        "sites_per_wafer": 44,
+        "initial": 6,
+        "total_per_episode": 20,
+        "mean_contrasts": {
+          "A_intact_minus_composition": 0.002034090909090912,
+          "B_intact_minus_mean8maps": 0.004720170454545455
+        },
+        "wafer_sign_counts": {
+          "intact_minus_composition": {
+            "better": 5,
+            "tied": 14,
+            "worse": 3
+          },
+          "intact_minus_mean8maps": {
+            "better": 5,
+            "tied": 8,
+            "worse": 9
+          }
+        },
+        "baseline_optimum_starts": 61,
+        "starts": 88,
+        "within_wafer_shuffles": 8,
+        "interpretation": "Descriptive reused source lineage, raw PCA1 LMC with adaptive LOO loading; XRD at committed sites; public cation composition."
+      }
+    },
+    {
+      "id": "p5:e79-forecast",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-cohort-replication/result/evidence/frozen_predictor_evaluation.json",
+        "published_sha256": "30dd3dad468a3768bcb60630734ba2d12d52ce8a82b9ffaab1d79a1ce51927f2",
+        "study": 79,
+        "case0_wafers": 22,
+        "meaning": "Original E74 predictive equations learned on 2010 Co–Ni–Zn–O; test on Zn–Sn–N. Fixed six paired observations, forecast terminal intact minus composition effect. Forecast MAE is not BO efficacy.",
+        "MAE_eV": {
+          "H_only": 0.10518328305067683,
+          "IH": 0.10909298744581877,
+          "constant": 0.10336363636363634
+        },
+        "observed_mean_effect_eV": -0.0019545454545454814,
+        "mean_frozen_predicted_effects_eV": {
+          "IH": -0.08761806109688261,
+          "H_only": -0.08609098261600924,
+          "constant": -0.08594444444444439
+        }
+      }
+    },
+    {
+      "id": "p5:e78-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0078-p5-htem-10793-pairing.md",
+        "published_sha256": "2732d73a8ba98f648d9018aa563c4a7ecc48f3f96ba025689fd88c323e8a8d66",
+        "study": 78,
+        "pool": 177,
+        "starts": 32,
+        "model": "same acquired raw PCA1 EI",
+        "intact_minus_composition_eV": -0.0010625,
+        "intact_minus_average_8_local_foils_eV": -0.0006640625,
+        "leave_one_start_sign_reversal": "both",
+        "composition_optimum_starts": 2
+      }
+    },
+    {
+      "id": "p5:e77-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0077-p5-pairing-replication.md",
+        "published_sha256": "3e91cde0eb73ee908ed77e9caf60ce9df1f5ea0c5279dd903ee6b5819c791651",
+        "study": 77,
+        "pool": 221,
+        "starts": 32,
+        "intact_minus_comp_kA_per_m": -36.8937076,
+        "intact_minus_shuffles_kA_per_m": 0.6794953,
+        "largest_abs_contribution_comp_share": 0.918,
+        "observed": "Intact tied one and was worse than seven controls; local shuffles may preserve composition-associated spectra."
+      }
+    },
+    {
+      "id": "p5:e75-controlled",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0075-p5-structure-opportunity.md",
+        "published_sha256": "74ad822248717231dd2358d04bccb86b51ab12e0a150b014d914ada21f47e237",
+        "study": 75,
+        "controlled_synthetic": true,
+        "terminals": "True residual source improved mean regret by 0.0498 under a flat known public mean; practically worthwhile threshold 0.05 unresolved. Under a concentrated known mean effect +0.0006; baseline optimum 480/512. Known covariance separates decision opportunity but not unknown loading or spectrum-to-property learning."
+      }
+    },
+    {
+      "id": "p5:e74-forecast",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0074-p5-xrd-dataset-conditions.md",
+        "published_sha256": "333982ccb1ce7d66413ee4b435e75acc737fb1d8e732b986cf570356509649f7",
+        "study": 74,
+        "observed": "Six-pair information + headroom lost to frozen H-only and training-mean baseline in historical forward-era validation, subsequently also in E79. Measuring more headroom or recalibrating in-sample alone cannot establish a prospective rule."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "paired-spectrum-controlled-injection",
+      "description": "A semi-synthetic terminal-regret replay anchored to already measured 177-site XRD geometry, pairing and spectral variability. Use predeclared co-generated paired synthetic target worlds with weak versus stronger signal in a fixed acquired-only feature and one same-marginal independent source control. Compare unchanged learned raw PCA1 optimizer, composition EI and where supported a truth-parameter comparator under matched 20. Separate opportunity from learning bottleneck with equal property marginals or a shared target within arms.",
+      "measurement_cost": 1,
+      "parameters": {
+        "ready_source": "HTEM 10793 official 177x721 private canonical snapshot and E78 audit. No measured target ranks may inform synthetic effects. Synthetic world IDs are the uncertainty units."
+      }
+    },
+    {
+      "id": "structured-pairing-stress",
+      "description": "Reuse registered measured libraries for a clearly secondary mechanistic pairing stress test, comparing composition EI, current acquired PCA1 and a prospectively fixed more stable structural representation or loading, each with its own composition-local controls. Distinguish a specific failure mode rather than repeating E77–E79 unchanged.",
+      "measurement_cost": 1,
+      "parameters": {
+        "ready_sources": "HTEM 10793 177 sites, SmFeV 221 sites and ZnSnN 22x44; explicitly reused measured data; bracket source-exchangeability limits."
+      }
+    },
+    {
+      "id": "known-versus-learned-coupling",
+      "description": "Controlled synthetic replay of the same target marginal and 177-site composition geometry with matched known coupling versus estimated coupling. Cross pair information or null with the single predeclared learnability intervention while maintaining matched starts, 20 observations and EI. Use enough independent generated libraries and maintain fully private unacquired sources.",
+      "measurement_cost": 1,
+      "parameters": {
+        "ready_sources": "E71 LMC scaffolding, E75 controlled GP code and E78 target-blind geometry; isolate known versus estimated cross-output covariance not already varied in E75."
+      }
+    }
+  ]
+}

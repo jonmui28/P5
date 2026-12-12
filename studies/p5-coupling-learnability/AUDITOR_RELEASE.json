@@ -1,0 +1,18 @@
+{
+  "status": "released",
+  "experiment_number": 80,
+  "reviewer_outcomes_blinded_at_release": true,
+  "execution_began_before_wrapper_release": true,
+  "scientific_source_sha256": "fdbdfde2a889211fe83846406a45e160d7395fa95978bfa0aa165e4554297bc8",
+  "config_sha256": "d1d19b9b10d89cdc72941df49980d580c076b63cc5562a1cf55fba6d998fa8ef",
+  "files_sha256": {
+    "audit_e80.py": "d0669b99db9aa611a6568c31c4e1ae859ca9ce3889fa5adbc55b6a2849e6ee63",
+    "e80_independent_math.py": "80271fd9626fbc26e094ae83db05cd463be94535a5d382712ba283201ca75b24",
+    "e80_transport_audit.py": "81f0a957435f429390f1649702eb589edcb9cbcb6dfb137c86539defac429253",
+    "test_e80_independent.py": "53dcad5c1bd7a5f95f97fd57c677fefe8c0ad6d559379a659e6200596c3e22b2",
+    "AUDIT_PLAN.md": "2d287b377afa95a761da4c4d8a74e9e8e70bbe001081899e4d3e31fa2793e59e",
+    "AUDIT_SUBSET.json": "cc8a88951001b5f27c1f5b432ee8611a22aa5dbabb516310da44f682a3d54069",
+    "IMPLEMENTATION_CHECKS.json": "99986646282c4172edad530d55e2a5884afdb9530a2fd74fc462f30bc2548db9"
+  },
+  "scope": "Outcome-blind independent auditor release; native science/protocol already approved and unchanged. Full nonzero/grid replay is uniform64-world sampled; all-world zero inference/generation/paths/regrets/bootstrap verified."
+}

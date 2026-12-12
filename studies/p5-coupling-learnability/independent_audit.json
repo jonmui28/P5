@@ -1,0 +1,164 @@
+{
+  "schema_version": "p5_e80_independent_audit_v1",
+  "experiment_number": 80,
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "confirmatory_complete": true,
+  "world_count": 4096,
+  "episode_count": 20480,
+  "config_sha256": "d1d19b9b10d89cdc72941df49980d580c076b63cc5562a1cf55fba6d998fa8ef",
+  "manifest_sha256": "00bc9eca709582563d3fac98c382383514b6b47b4badf440ed70c66a7bc064b2",
+  "summary_sha256": "7c1d5f3e4c517388c065b0daaafe6bc882b748ace28680f6cc2d4a5037148f0f",
+  "source_sha256": {
+    "e80_science.py": "fdbdfde2a889211fe83846406a45e160d7395fa95978bfa0aa165e4554297bc8"
+  },
+  "geometry_sha256": "21d71b1e28acb3694f08cab0c92cf66f6125aacdf57d7165ed145a06bc74d2b9",
+  "generation_verification": {
+    "world_count": 4096,
+    "Gaussian_draws": 2174976,
+    "adjacent_float_differences": 4,
+    "max_absolute_normal_difference": 8.881784197001252e-16,
+    "all_initial_streams_checked": true,
+    "all_canonical_fields_checked": true
+  },
+  "all_history_verification": {
+    "worlds": 4096,
+    "paths": 20480,
+    "paid_property_values": 409600,
+    "known_zero_path_and_witness_identity": true,
+    "all_regrets_and_history_seals": true
+  },
+  "known_zero_full_replay": {
+    "worlds": 4096,
+    "decisions": 57344,
+    "EI_rank_disagreements": 0,
+    "maximum_top2_EI_difference": 1.27256538640097e-12
+  },
+  "independent_replay": {
+    "worlds": 64,
+    "decisions": 4480,
+    "likelihood_rank_disagreements": 0,
+    "EI_rank_disagreements": 0,
+    "maximum_grid_likelihood_difference": 4.409623954870767e-08,
+    "maximum_top2_EI_difference": 4.136947728827778e-11
+  },
+  "audit_subset_sha256": "cc8a88951001b5f27c1f5b432ee8611a22aa5dbabb516310da44f682a3d54069",
+  "numeric_allowances": {
+    "rtol": 1e-06,
+    "atol": 1e-07,
+    "likelihood_near_max_relative": 1e-06,
+    "EI_near_max_relative": 1e-09,
+    "scale_floor": 1.0
+  },
+  "primary_recomputed": {
+    "absolute_mean_terminal_regret": {
+      "composition_ei": 0.011935664250258778,
+      "known_coupled_ei": 0.010995887510365739,
+      "known_independent_ei": 0.011935664250258778,
+      "learned_coupled_ei": 0.014543625723699613,
+      "learned_independent_ei": 0.014865299367208549
+    },
+    "bootstrap_replicates": 20000,
+    "contrasts": {
+      "B_known": {
+        "mean": 0.0009397767398930405,
+        "paired_pointwise_interval": [
+          -0.0008627200670670029,
+          0.002764103571256325
+        ],
+        "threshold": 0.05
+      },
+      "B_known_minus_B_learned": {
+        "mean": 0.0006181030963841062,
+        "paired_pointwise_interval": [
+          -0.0021955107286787392,
+          0.003396930214067893
+        ],
+        "threshold": 0.0
+      },
+      "B_learned": {
+        "mean": 0.0003216736435089342,
+        "paired_pointwise_interval": [
+          -0.0020928931096813076,
+          0.0027336695269847265
+        ],
+        "threshold": 0.05
+      },
+      "D_known_coupled": {
+        "mean": 0.0009397767398930405,
+        "paired_pointwise_interval": [
+          -0.0008627200670670029,
+          0.002764103571256325
+        ],
+        "threshold": 0.05
+      },
+      "D_known_independent": {
+        "mean": 0.0,
+        "paired_pointwise_interval": [
+          0.0,
+          0.0
+        ],
+        "threshold": 0.0
+      },
+      "D_learned_coupled": {
+        "mean": -0.002607961473440836,
+        "paired_pointwise_interval": [
+          -0.004787711907286288,
+          -0.0004462932221749777
+        ],
+        "threshold": 0.05
+      },
+      "D_learned_independent": {
+        "mean": -0.0029296351169497696,
+        "paired_pointwise_interval": [
+          -0.005233955234560507,
+          -0.0007178776877450097
+        ],
+        "threshold": 0.0
+      },
+      "direct_coupled_known_minus_learned": {
+        "mean": 0.0035477382133338765,
+        "paired_pointwise_interval": [
+          0.001608544170440729,
+          0.005504725453835783
+        ],
+        "threshold": 0.0
+      }
+    },
+    "estimation_bottleneck_supported": false,
+    "independent_worlds": 4096,
+    "individual_worthwhile_requirements_excluded": {
+      "B_known": true,
+      "B_learned": true,
+      "D_known_coupled": true,
+      "D_learned_coupled": true
+    },
+    "known_capability_supported": false,
+    "learned_capability_supported": false,
+    "reduction_positive_is_favorable": true
+  },
+  "scope": "All4096 worlds/generation/seals/paths/regrets/bootstrap and every known-zero prefix checked; independent nonzero/grid choices replayed on prespecified uniform64 worlds (4480 decisions), not every world. Synthetic fixed projection and correct marginal kernels only. Known parameter is not a terminal-regret upper bound. Pointwise95 intervals are not a measured-library population guarantee.",
+  "transport_audit": {
+    "status": "pass",
+    "job_id": "189931",
+    "freeze_sha256": "dff2bf7485320d6640eeb59445b2d8a93bb30da2b7610eeb68da773f355e94ce",
+    "returned_zip_sha256": "448dbc60bf308b5f8a623a27021bf0f9a5ebb2e38b65f01bbac9ddf55374d8c4",
+    "returned_zip_bytes": 41489487,
+    "verified_members": 13,
+    "delivery_receipt_sha256": "7a8a4751e39fad8326eb81582750fedda22bb31f4edda10850d77dbd8a563827",
+    "scheduler_receipt_sha256": "c04b557c74eaf68b4401b80fe95940a4ffa6f27d3c3e7f1a17c40ed9fa5e9e0c",
+    "remote_queries": 0,
+    "scope": "Complete physical/source/job/CRC/SHA/inventory audit from saved terminal receipts."
+  },
+  "input_preflight_receipt_sha256": "3ffbf5aeb4394a1c8af01161f681668fa0d7dee0f72b9fbe9212f9e395ea4275",
+  "auditor_release_sha256": "2691c11708e8e9f1416f82a7cfeee5ddee0db760cb55b03a61501bb3d51fc240",
+  "auditor_source_sha256": {
+    "audit_e80.py": "d0669b99db9aa611a6568c31c4e1ae859ca9ce3889fa5adbc55b6a2849e6ee63",
+    "e80_independent_math.py": "80271fd9626fbc26e094ae83db05cd463be94535a5d382712ba283201ca75b24",
+    "e80_transport_audit.py": "81f0a957435f429390f1649702eb589edcb9cbcb6dfb137c86539defac429253",
+    "test_e80_independent.py": "53dcad5c1bd7a5f95f97fd57c677fefe8c0ad6d559379a659e6200596c3e22b2",
+    "AUDIT_PLAN.md": "2d287b377afa95a761da4c4d8a74e9e8e70bbe001081899e4d3e31fa2793e59e",
+    "AUDIT_SUBSET.json": "cc8a88951001b5f27c1f5b432ee8611a22aa5dbabb516310da44f682a3d54069",
+    "IMPLEMENTATION_CHECKS.json": "99986646282c4172edad530d55e2a5884afdb9530a2fd74fc462f30bc2548db9"
+  }
+}

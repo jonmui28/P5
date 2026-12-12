@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 88: Does wafer-specific XRD coupling help larger measured Zn–Sn–N searches?](0088-p5-znsnn-grouped-context-transfer.md)
+[Experiment 89: Does wafer-specific XRD coupling transfer to prospectively formed Co–Sn–Ta pools?](0089-p5-cosnta-context-transfer.md)
 
 Recorded status: `science_complete`.
 

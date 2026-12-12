@@ -1,0 +1,32 @@
+{
+  "state": "running",
+  "plan_sha256": "3fa3af6d9462b66241c9e81f3689d981cd24795f21685446e0971f7245d2771d",
+  "program_sha256": "94d5e7918c373dd1f77ec77e88490574c82934a6cef63c6cd7988ecceeadb4b4",
+  "frozen_before_requests_utc": "2026-12-12T10:46:59.601221+00:00",
+  "catalog_sha256": "93093ed9f4c87d436fde55483b2105fbd02ef002ccd21d9937ef17e1089a61d2",
+  "candidate_ids": [
+    6963,
+    6684,
+    7345,
+    7494,
+    7361,
+    6693,
+    7412,
+    7181,
+    6679,
+    7446,
+    7118,
+    7095,
+    6706
+  ],
+  "preserved_incompatibilities": [
+    {
+      "library_id": 8551,
+      "exact_pair_count": 0,
+      "finite_label_count": 34,
+      "reason": "All 44 optical attachment-reference pairs are absent. The reported Ta/Co/Sn channel labels also differ from the registered oxide-channel schema.",
+      "receipt": "tmp/p5-measured-followon-qualification/FRESH_PILOT_QA.json"
+    }
+  ],
+  "wafer_checks": []
+}

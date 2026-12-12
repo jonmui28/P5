@@ -92,3 +92,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 86 | [Does context-specific fitting recover final-regret gains under opposite structural couplings?](0086-p5-cross-context-stationarity.md) | science_complete |
 | 87 | [Does wafer-specific XRD coupling improve optimization on a measured Cu–Zn–O search?](0087-p5-cuzno-context-coupling.md) | science_complete |
 | 88 | [Does wafer-specific XRD coupling help larger measured Zn–Sn–N searches?](0088-p5-znsnn-grouped-context-transfer.md) | science_complete |
+| 89 | [Does wafer-specific XRD coupling transfer to prospectively formed Co–Sn–Ta pools?](0089-p5-cosnta-context-transfer.md) | science_complete |

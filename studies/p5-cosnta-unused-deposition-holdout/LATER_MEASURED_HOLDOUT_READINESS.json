@@ -1,0 +1,109 @@
+{
+  "state": "source_verified_unselected",
+  "cosnta": {
+    "known_qualification_plan_sha256": "3fa3af6d9462b66241c9e81f3689d981cd24795f21685446e0971f7245d2771d",
+    "qualification_frozen_before_requests_utc": "2026-12-12T10:46:59.601221+00:00",
+    "source_QA_sha256": "f17d9c2228ff51e0ce0b2330bc7c2b9e79a250f239ea07c9a8a03fa8d385ab0e",
+    "source_archive_sha256": "6bc09804c23f4719b3a9b4ed2281bbea428c452ef716b4b33a295a64f9e5a68c",
+    "libraries": [
+      7118,
+      7095,
+      6706
+    ],
+    "exact_sites_by_wafer": [
+      41,
+      43,
+      40
+    ],
+    "retained_physical_sites": 124,
+    "retained_attachment_refs": 496,
+    "source_headers_and_assays_decoded_in_this_check": false,
+    "heldout_library_payload_hashes_verified": 3,
+    "heldout_sample_payload_hashes_verified": 132,
+    "excluded_by_prior_exact_source_binding": {
+      "89": "f2487b46edc10f68bd4b6dd49d3eed6c485789eb78071aa03fff0c13d256de23",
+      "91": "de0ba94439c3ca5ec4aa88cb5a896bc04fa3c3583d3ac82ffaf2d7bcae15680f"
+    },
+    "overlap_with_e89_e91": {
+      "library_ids": 0,
+      "sample_ids": 0,
+      "attachment_refs": 0,
+      "deposition_keys": 0
+    },
+    "deposition_metadata": [
+      {
+        "id": 7118,
+        "pdac": "1",
+        "num": 1412,
+        "sample_date": "2012-10-09T00:00:00.000Z",
+        "elements": [
+          "Ta",
+          "Sn",
+          "Co"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 575,
+        "deposition_substrate_material": "Eagle 2k"
+      },
+      {
+        "id": 7095,
+        "pdac": "1",
+        "num": 1414,
+        "sample_date": "2012-10-10T00:00:00.000Z",
+        "elements": [
+          "Ta",
+          "Sn",
+          "Co"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 575,
+        "deposition_substrate_material": "Eagle 2k"
+      },
+      {
+        "id": 6706,
+        "pdac": "1",
+        "num": 1415,
+        "sample_date": "2012-10-10T00:00:00.000Z",
+        "elements": [
+          "Ta",
+          "Sn",
+          "Co"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 575,
+        "deposition_substrate_material": "Eagle 2k"
+      }
+    ],
+    "preserve_canonical_source_order": true,
+    "proposed_library_offsets": [
+      0,
+      41,
+      84,
+      124
+    ],
+    "proposed_pool_offsets_in_library_rows": [
+      0,
+      3
+    ],
+    "scientific_scope": "One previously unordered holdout task within the same qualified 2012 HTEM cohort. The three specimens are separate depositions with identical recorded equipment, substrate and temperature. No new task data was decoded or ranked in this verification."
+  },
+  "smfev": {
+    "input_path": "tmp/p5-smfev-xrd/private/smfev_e76.npz",
+    "sha256": "6399f4ccd7660edf2411e7d37936ba30dbf04942bc66c3a6add881df03bd9ffc",
+    "bytes": 2630019,
+    "nominal_coordinate_quadrant_counts": {
+      "x_lt0,y_lt0": 47,
+      "x_lt0,y_ge0": 55,
+      "x_ge0,y_lt0": 55,
+      "x_ge0,y_ge0": 64
+    },
+    "already_used_in": "E76",
+    "scientific_scope": "Four fixed geometrical quadrants are possible on one reused deposition. They are not distinct process conditions or experimental replicates."
+  }
+}

@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 94 tested the six-pair scope rule in 1,024 paired synthetic worlds. With both sign regimes weighted equally, its mean gains over full pooling and separate fits were +0.01389 and +0.00885 target SD. The registered advantage over both fixed fits was supported. The joint practical criterion was supported under uniform signs and unresolved under mixed signs.
+Experiment 95 completed 176 measured replays on one Co–Sn–Ta holdout with 124 eligible sites. Composition EI had 0.000375 eV of mean final regret. Pooling gained -0.00037 eV over composition and +0.00009 eV over its matched shuffles. Wafer-specific fitting gained +0.00013 eV over composition, +0.00056 eV over its shuffles and +0.00050 eV over pooling. Pooling fell short of its joint practical criterion. Wafer-specific fitting fell short of its joint practical criterion. Composition-only regret capped the possible direct gain below the strict practical margin.
 
+- [Experiment 95 report and evidence](experiments/0095-p5-cosnta-unused-deposition-holdout.md)
+- [Current conclusions and scope](reports/current-state-e95.md)
 - [Experiment 94 report and evidence](experiments/0094-p5-six-pair-prospective-scope.md)
-- [Current conclusions and scope](reports/current-state-e94.md)
 - [Experiment 93 report and evidence](experiments/0093-p5-fixed-capacity-context-grouping.md)
 - [Experiment 92 report and evidence](experiments/0092-p5-conizno-grouped-transfer.md)
 - [Experiment 91 report and evidence](experiments/0091-p5-cosnta-measured-partial-pooling.md)
@@ -41,7 +42,7 @@ Experiment 94 tested the six-pair scope rule in 1,024 paired synthetic worlds. W
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–94](experiments/INDEX.md)
+- [Numbered experiment reports 1–95](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 94: Can six acquired pairs choose a useful structural fitting scope?](0094-p5-six-pair-prospective-scope.md)
+[Experiment 95: Does acquired XRD improve final regret on unused Co–Sn–Ta depositions?](0095-p5-cosnta-unused-deposition-holdout.md)
 
 Recorded status: `science_complete`.
 

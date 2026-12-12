@@ -1,0 +1,23 @@
+{
+  "experiment_number": 95,
+  "locust_job": "190091",
+  "reviewed_overview": "Experiment 95 completed 176 measured replays on one Co\u2013Sn\u2013Ta holdout with 124 eligible sites. Composition EI had 0.000375 eV of mean final regret. Pooling gained -0.00037 eV over composition and +0.00009 eV over its matched shuffles. Wafer-specific fitting gained +0.00013 eV over composition, +0.00056 eV over its shuffles and +0.00050 eV over pooling. Pooling fell short of its joint practical criterion. Wafer-specific fitting fell short of its joint practical criterion. Composition-only regret capped the possible direct gain below the strict practical margin.",
+  "pools_with_opportunity": 0,
+  "pools_meeting_all_margins": 0,
+  "pools_stable_to_start_omission": 0,
+  "holdout_contrasts_eV": {
+    "context_over_composition": 0.000125000000000014,
+    "pooled_over_composition": -0.00037499999999998646,
+    "context_over_pooled": 0.0005000000000000004,
+    "context_pairing": 0.0005624999999999866,
+    "pooled_pairing": 9.374999999999661e-05,
+    "pairing_interaction": 0.00046874999999999,
+    "shuffle_change": -3.1250000000010436e-05
+  },
+  "pooled_pools_meeting_both_margins": 0,
+  "intact_order_pool_counts": {
+    "pooled_lower_regret": 0,
+    "context_lower_regret": 1,
+    "equal": 0
+  }
+}

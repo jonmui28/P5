@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "c5381e2da5ee726d96d05400cc01d0fd775428c73bc0c39832b8e9e02e087634",
+  "created_at": "2026-12-12T12:09:50.196400+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "bcea18b413951370ea69c79be93bd96a9bfc00b1fdec5a68c8ddbf92ab656173",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Acquired XRD improved final simple regret on some measured tasks. In Experiment 83, Ba–Cu–S pool A, intact XRD reduced mean regret by 0.07728 eV versus composition-only expected improvement (EI) and by 0.00849 eV versus the mean of eight local shuffles. Both margins held after omitting any one of the 32 matched starts. All arms shared six initial sites and a 20-property budget. In pool B, composition EI left only 0.00156 eV of mean regret, making a gain above 0.05 eV impossible on those starts.\",\n      \"evidence_ids\": [\"p5:e83:published-result\"]\n    },\n    {\n      \"claim\": \"The strongest measured pooling result was sensitive to the starting sites. In Experiment 89, Co–Sn–Ta pool A, pooled XRD gained 0.59450 eV over composition and 0.16356 eV over its shuffles. Both gains survived every single-start omission. Wafer-specific fitting increased regret by 0.07587 eV versus composition. Experiment 91 reused the same surface, donor maps and 20-property budget with 12 new matched starts. Pooling still gained 0.18825 eV over composition, but its shuffle mean beat intact pooling by 0.07658 eV. Partial pooling tied full pooling on final regret at every start in both pools. The two experiments assess sensitivity on the same specimens.\",\n      \"evidence_ids\": [\"p5:e89:published-result\", \"p5:e91:published-result\"]\n    },\n    {\n      \"claim\": \"Room to improve was necessary for a practical gain and insufficient to predict one. In Experiment 87, composition EI left only 0.01391 eV on Cu–Zn–O. In Experiment 88, all four Zn–Sn–N pools had more than 0.05 eV available. Wafer-specific XRD cleared all three margins in one pool, and that result depended on the start set. In Experiment 92, four of six Co–Ni–Zn–O pools had sufficient room. Neither fitting method met its registered criteria in any pool, even though wafer-specific fitting beat intact pooling in four.\",\n      \"evidence_ids\": [\"p5:e87:published-result\", \"p5:e88:published-result\", \"p5:e92:published-result\"]\n    },\n    {\n      \"claim\": \"Controlled experiments show how consistency changes the value of pooling. In Experiment 82, raising coupling from 0.80 to 0.96 on paired worlds added 0.02998 target SD to the learned policy’s direct gain, although its practical gain at 0.96 remained uncertain. In Experiment 86, reversing the source sign in two blocks preserved the target, composition baseline and known-loading decisions. It reduced the pooled learner’s direct gain by 0.05149 target SD (paired 95% interval 0.03778 to 0.06523). Separate fits recovered 0.03196 relative to pooling under reversal, but their direct gain over composition was only 0.03601 (0.02324 to 0.04885).\",\n      \"evidence_ids\": [\"p5:e82:published-result\", \"p5:e86:published-result\"]\n    },\n    {\n      \"claim\": \"Sharing observations helped when the grouped contexts had compatible relationships. In Experiment 93, three groupings each estimated exactly two loadings on the same 1,024 synthetic worlds. The prescribed sign-compatible grouping gained 0.06744 and 0.07406 target SD over the two mixed groupings. Its gain was 0.05936 over composition and 0.08865 over its matched independent source. Fitting the independent source itself cost 0.02929 versus composition, which accounts for the larger pairing gain. The direct-gain interval crossed 0.05. Experiment 90 likewise found a relative advantage for partial pooling over separate fits under uniform signs and over full pooling under mixed signs.\",\n      \"evidence_ids\": [\"p5:e93:published-result\", \"p5:e90:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 94 showed that six acquired pairs could guide the pooling decision on the tested synthetic law. On 1,024 paired worlds, all policies shared the six starting sites and finished at 20 property observations. The rule chose separate fits on 217 worlds under uniform informative signs and 748 under mixed informative signs. With the regimes weighted equally, it reduced mean final regret by 0.01389 target SD versus always pooling (paired pointwise 95% interval 0.00252 to 0.02538) and by 0.00885 versus always fitting separately (0.00124 to 0.01661). Under uniform signs, its gains over composition and its own independent-source control were 0.07484 and 0.07377, with both lower bounds above 0.05. Under mixed signs, the gains were 0.04670 and 0.05502, and both intervals crossed 0.05.\",\n      \"evidence_ids\": [\"p5:e94:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The most consequential measured question is whether the pooled Co–Sn–Ta advantage transfers to unused depositions. The proposed 124-site, three-wafer holdout has no terminal outcome in this snapshot. The discriminating observations are each fixed policy’s gain over composition and over its own local shuffles on the same 16 six-site starts at observation 20, alongside absolute composition regret and sensitivity to starts and maps. The holdout covers one joint task and excludes eight sites lacking a finite target.\",\n    \"Experiment 94 tested a choice between two fitting scopes on generated data. Whether six measured XRD–property pairs can select a useful scope on unseen specimens remains open. Testing the two fixed fits on the proposed holdout would establish their relative performance there. Testing the selection rule itself would require recording its choice before the seventh observation and scoring the selected policy at observation 20.\",\n    \"Two synthetic comparisons remain unobserved here: spreading signal across every block versus concentrating it in two, and aligning the source with broad versus short-range target variation. Matched targets, starts and 20-observation budgets would hold baseline opportunity fixed. Comparing known-loading gains with acquired-fit gains and model-matched nulls would help distinguish useful information from difficulty learning its relationship to the target.\",\n    \"The supplied reports document within-experiment pairing. They do not provide literal seed lists for an independent seed-level check. Cross-experiment effect sizes should be read in light of changed starts, surfaces or generating laws. Repeated starts and maps on a measured surface quantify sensitivity within that task, while the synthetic intervals quantify variation across generated worlds.\"\n  ],\n  \"competing_explanations\": [\n    \"A shared XRD–property relationship could make pooling efficient with few observations per wafer. A pooled policy can also change the search path in a favorable way when local shuffling preserves composition-associated spectra. Experiment 89 pool A favored intact pairing, while Experiment 91’s new starts favored the shuffled mean. Both explanations remain relevant to measured transfer.\",\n    \"Opposite relationships across contexts can cancel in a pooled fit. Estimating one loading per context can also cost more than it recovers under a 20-observation budget. Experiments 86 and 93 distinguish these effects under known synthetic signs. Measured terminal regret alone cannot identify physical coupling signs.\",\n    \"A small gain can reflect a nearly exhausted composition baseline, weak structural information about the sites that matter for the optimum, or difficulty learning a useful relationship from acquired pairs. Absolute composition regret identifies the first case. A substantial known-loading gain accompanied by a small learned gain would favor the learning explanation. Small gains for both despite ample baseline regret would favor limited decision value under the tested model.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "010680ce84409bb6ec81c8e254a2d77cbf2288652cd4e3013239307961640111",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"cosnta-unused-deposition-holdout\",\n  \"question\": null,\n  \"rationale\": \"Use one of the two remaining replay slots to test whether the pooled Co–Sn–Ta gain transfers to unused depositions. In E89 pool A, pooled XRD reduced mean final regret by 0.59450 eV versus composition-only EI and by 0.16356 eV versus its local shuffles. On 12 new starts with the same specimens and donor maps, E91 retained a 0.18825 eV gain over composition, but the shuffles beat intact pooling by 0.07658 eV. The holdout addresses that uncertainty on one joint task covering 124 eligible sites across wafers 7118, 7095 and 6706. Use the same 16 six-site starts for all 11 arms, reveal XRD only after site commitment, and refit each policy from its own acquisitions. Score only final simple regret at observation 20. Report absolute arm means, average the four matched shuffles within each start, and check how each contrast changes when one start or donor map is omitted.\",\n  \"evidence_ids\": [\n    \"p5:e89:published-result\",\n    \"p5:e91:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"If intact pooling gains more than 0.05 eV over composition and beats its own shuffle mean, that supports a practically useful contribution from site-matched XRD on the held-out task. Persistence under start and map omissions would strengthen that interpretation.\",\n    \"If pooling clears 0.05 eV over composition but its shuffles match or beat it, the search gain transfers while the added value of exact site pairing remains unresolved. Local shuffles can preserve composition-associated spectral information.\",\n    \"If wafer-specific fitting gains more than 0.05 eV over composition and beats both its own shuffle mean and intact pooling, it meets the prespecified criterion for fitting each wafer separately. The comparison establishes a policy advantage on this task while leaving physical coupling signs unresolved.\",\n    \"If composition-only mean regret is at most 0.05 eV, the strict practical margin is unreachable on these starts. If composition leaves more room and both fits fall short of that margin, neither procedure delivers the specified gain on this holdout.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Acquired XRD improved final simple regret on some measured tasks. In Experiment 83, Ba–Cu–S pool A, intact XRD reduced mean regret by 0.07728 eV versus composition-only expected improvement (EI) and by 0.00849 eV versus the mean of eight local shuffles. Both margins held after omitting any one of the 32 matched starts. All arms shared six initial sites and a 20-property budget. In pool B, composition EI left only 0.00156 eV of mean regret, making a gain above 0.05 eV impossible on those starts.",
+        "evidence_ids": [
+          "p5:e83:published-result"
+        ]
+      },
+      {
+        "claim": "The strongest measured pooling result was sensitive to the starting sites. In Experiment 89, Co–Sn–Ta pool A, pooled XRD gained 0.59450 eV over composition and 0.16356 eV over its shuffles. Both gains survived every single-start omission. Wafer-specific fitting increased regret by 0.07587 eV versus composition. Experiment 91 reused the same surface, donor maps and 20-property budget with 12 new matched starts. Pooling still gained 0.18825 eV over composition, but its shuffle mean beat intact pooling by 0.07658 eV. Partial pooling tied full pooling on final regret at every start in both pools. The two experiments assess sensitivity on the same specimens.",
+        "evidence_ids": [
+          "p5:e89:published-result",
+          "p5:e91:published-result"
+        ]
+      },
+      {
+        "claim": "Room to improve was necessary for a practical gain and insufficient to predict one. In Experiment 87, composition EI left only 0.01391 eV on Cu–Zn–O. In Experiment 88, all four Zn–Sn–N pools had more than 0.05 eV available. Wafer-specific XRD cleared all three margins in one pool, and that result depended on the start set. In Experiment 92, four of six Co–Ni–Zn–O pools had sufficient room. Neither fitting method met its registered criteria in any pool, even though wafer-specific fitting beat intact pooling in four.",
+        "evidence_ids": [
+          "p5:e87:published-result",
+          "p5:e88:published-result",
+          "p5:e92:published-result"
+        ]
+      },
+      {
+        "claim": "Controlled experiments show how consistency changes the value of pooling. In Experiment 82, raising coupling from 0.80 to 0.96 on paired worlds added 0.02998 target SD to the learned policy’s direct gain, although its practical gain at 0.96 remained uncertain. In Experiment 86, reversing the source sign in two blocks preserved the target, composition baseline and known-loading decisions. It reduced the pooled learner’s direct gain by 0.05149 target SD (paired 95% interval 0.03778 to 0.06523). Separate fits recovered 0.03196 relative to pooling under reversal, but their direct gain over composition was only 0.03601 (0.02324 to 0.04885).",
+        "evidence_ids": [
+          "p5:e82:published-result",
+          "p5:e86:published-result"
+        ]
+      },
+      {
+        "claim": "Sharing observations helped when the grouped contexts had compatible relationships. In Experiment 93, three groupings each estimated exactly two loadings on the same 1,024 synthetic worlds. The prescribed sign-compatible grouping gained 0.06744 and 0.07406 target SD over the two mixed groupings. Its gain was 0.05936 over composition and 0.08865 over its matched independent source. Fitting the independent source itself cost 0.02929 versus composition, which accounts for the larger pairing gain. The direct-gain interval crossed 0.05. Experiment 90 likewise found a relative advantage for partial pooling over separate fits under uniform signs and over full pooling under mixed signs.",
+        "evidence_ids": [
+          "p5:e93:published-result",
+          "p5:e90:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 94 showed that six acquired pairs could guide the pooling decision on the tested synthetic law. On 1,024 paired worlds, all policies shared the six starting sites and finished at 20 property observations. The rule chose separate fits on 217 worlds under uniform informative signs and 748 under mixed informative signs. With the regimes weighted equally, it reduced mean final regret by 0.01389 target SD versus always pooling (paired pointwise 95% interval 0.00252 to 0.02538) and by 0.00885 versus always fitting separately (0.00124 to 0.01661). Under uniform signs, its gains over composition and its own independent-source control were 0.07484 and 0.07377, with both lower bounds above 0.05. Under mixed signs, the gains were 0.04670 and 0.05502, and both intervals crossed 0.05.",
+        "evidence_ids": [
+          "p5:e94:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The most consequential measured question is whether the pooled Co–Sn–Ta advantage transfers to unused depositions. The proposed 124-site, three-wafer holdout has no terminal outcome in this snapshot. The discriminating observations are each fixed policy’s gain over composition and over its own local shuffles on the same 16 six-site starts at observation 20, alongside absolute composition regret and sensitivity to starts and maps. The holdout covers one joint task and excludes eight sites lacking a finite target.",
+      "Experiment 94 tested a choice between two fitting scopes on generated data. Whether six measured XRD–property pairs can select a useful scope on unseen specimens remains open. Testing the two fixed fits on the proposed holdout would establish their relative performance there. Testing the selection rule itself would require recording its choice before the seventh observation and scoring the selected policy at observation 20.",
+      "Two synthetic comparisons remain unobserved here: spreading signal across every block versus concentrating it in two, and aligning the source with broad versus short-range target variation. Matched targets, starts and 20-observation budgets would hold baseline opportunity fixed. Comparing known-loading gains with acquired-fit gains and model-matched nulls would help distinguish useful information from difficulty learning its relationship to the target.",
+      "The supplied reports document within-experiment pairing. They do not provide literal seed lists for an independent seed-level check. Cross-experiment effect sizes should be read in light of changed starts, surfaces or generating laws. Repeated starts and maps on a measured surface quantify sensitivity within that task, while the synthetic intervals quantify variation across generated worlds."
+    ],
+    "competing_explanations": [
+      "A shared XRD–property relationship could make pooling efficient with few observations per wafer. A pooled policy can also change the search path in a favorable way when local shuffling preserves composition-associated spectra. Experiment 89 pool A favored intact pairing, while Experiment 91’s new starts favored the shuffled mean. Both explanations remain relevant to measured transfer.",
+      "Opposite relationships across contexts can cancel in a pooled fit. Estimating one loading per context can also cost more than it recovers under a 20-observation budget. Experiments 86 and 93 distinguish these effects under known synthetic signs. Measured terminal regret alone cannot identify physical coupling signs.",
+      "A small gain can reflect a nearly exhausted composition baseline, weak structural information about the sites that matter for the optimum, or difficulty learning a useful relationship from acquired pairs. Absolute composition regret identifies the first case. A substantial known-loading gain accompanied by a small learned gain would favor the learning explanation. Small gains for both despite ample baseline regret would favor limited decision value under the tested model."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "cosnta-unused-deposition-holdout",
+    "question": null,
+    "rationale": "Use one of the two remaining replay slots to test whether the pooled Co–Sn–Ta gain transfers to unused depositions. In E89 pool A, pooled XRD reduced mean final regret by 0.59450 eV versus composition-only EI and by 0.16356 eV versus its local shuffles. On 12 new starts with the same specimens and donor maps, E91 retained a 0.18825 eV gain over composition, but the shuffles beat intact pooling by 0.07658 eV. The holdout addresses that uncertainty on one joint task covering 124 eligible sites across wafers 7118, 7095 and 6706. Use the same 16 six-site starts for all 11 arms, reveal XRD only after site commitment, and refit each policy from its own acquisitions. Score only final simple regret at observation 20. Report absolute arm means, average the four matched shuffles within each start, and check how each contrast changes when one start or donor map is omitted.",
+    "evidence_ids": [
+      "p5:e89:published-result",
+      "p5:e91:published-result"
+    ],
+    "expected_outcomes": [
+      "If intact pooling gains more than 0.05 eV over composition and beats its own shuffle mean, that supports a practically useful contribution from site-matched XRD on the held-out task. Persistence under start and map omissions would strengthen that interpretation.",
+      "If pooling clears 0.05 eV over composition but its shuffles match or beat it, the search gain transfers while the added value of exact site pairing remains unresolved. Local shuffles can preserve composition-associated spectral information.",
+      "If wafer-specific fitting gains more than 0.05 eV over composition and beats both its own shuffle mean and intact pooling, it meets the prespecified criterion for fitting each wafer separately. The comparison establishes a policy advantage on this task while leaving physical coupling signs unresolved.",
+      "If composition-only mean regret is at most 0.05 eV, the strict practical margin is unreachable on these starts. If composition leaves more room and both fits fall short of that margin, neither procedure delivers the specified gain on this holdout."
+    ],
+    "method_proposal": null
+  }
+}

@@ -98,3 +98,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 92 | [Does pooled XRD loading recur across six Co–Ni–Zn–O joint searches?](0092-p5-conizno-grouped-transfer.md) | science_complete |
 | 93 | [Does compatible context grouping improve acquired-source BO at fixed fitting capacity?](0093-p5-fixed-capacity-context-grouping.md) | science_complete |
 | 94 | [Can six acquired pairs choose a useful structural fitting scope?](0094-p5-six-pair-prospective-scope.md) | science_complete |
+| 95 | [Does acquired XRD improve final regret on unused Co–Sn–Ta depositions?](0095-p5-cosnta-unused-deposition-holdout.md) | science_complete |

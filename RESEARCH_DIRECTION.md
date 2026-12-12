@@ -1,5 +1,11 @@
 # P5 current research direction
 
+## Experiment 107 closed
+
+Experiment 107 compared 6, 10 and 15 paired starts within the same 20-property horizon across 96 synthetic worlds. Relative to six starts, larger starts supported lower absolute XRD-assisted final regret in 0 of 16 comparisons. The XRD advantage increased against both controls in 0 comparisons, and both conditions held in 0. XRD met the 0.05 target-SD practical margin against both controls in 0 of 24 geometry, start-size and descriptor combinations.
+
+[Numbered report](experiments/0107-p5-six-ten-fifteen-paired-starts.md) · [Independent review](studies/p5-six-ten-fifteen-paired-starts/POST_RUN_REVIEW.md)
+
 ## Experiment 106 closed
 
 Experiment 106 found identical gate decisions for the informative and independent sources in all 512 pairs of panel-only worlds. With dispersed starts, the informative gate used structure in 280/512 worlds and its independent-source control did so in 156/512. The dispersed-minus-panel changes in the gate's mean terminal gains were +0.00150 target SD over composition and -0.00812 over the matched independent source. These results did not meet the joint coverage criterion. For dispersed starts, practical gain at 20 measurements was supported for the exact-covariance benchmark, excluded for the pooled learner and excluded for the gate.

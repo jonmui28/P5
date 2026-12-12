@@ -375,3 +375,10 @@ Experiment 106 found identical gate decisions for the informative and independen
 
 [Numbered report](experiments/0106-p5-six-pair-xrd-coverage-blind-spot.md) · [Independent review](studies/p5-six-pair-xrd-coverage-blind-spot/POST_RUN_REVIEW.md)
 
+
+## Experiment 107 closed
+
+Experiment 107 compared 6, 10 and 15 paired starts within the same 20-property horizon across 96 synthetic worlds. Relative to six starts, larger starts supported lower absolute XRD-assisted final regret in 0 of 16 comparisons. The XRD advantage increased against both controls in 0 comparisons, and both conditions held in 0. XRD met the 0.05 target-SD practical margin against both controls in 0 of 24 geometry, start-size and descriptor combinations.
+
+[Numbered report](experiments/0107-p5-six-ten-fifteen-paired-starts.md) · [Independent review](studies/p5-six-ten-fifteen-paired-starts/POST_RUN_REVIEW.md)
+

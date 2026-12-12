@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "815697214d9a39a9f26bade9ba128e98947d13ba5abf2ca9e966567c43ac3c2e",
+  "created_at": "2026-12-12T18:26:51.467133+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "7dcd3b14380bbe9f42c9c5376c8d59ca279071209227a1c4095dfdfef657968d",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Experiment 107 has a reviewed design and a frozen 192-recipe registry. The snapshot contains no E107 terminal outcomes. Whether 10 or 15 paired starts lower regret at observation 20, increase the contribution of XRD, or change either result across synthesis geometries remains unresolved.\",\n      \"evidence_ids\": [\"p5:e107:reviewed-design\"]\n    },\n    {\n      \"claim\": \"The E107 design holds spectrum length at 661 channels and total cost at 20 distinct property measurements. Its nested 6-, 10-, and 15-site starts leave 14, 10, and 5 adaptive choices, respectively. Each XRD policy has synthesis-only and independent-spectrum comparators with the same paid starting sites. A start-count difference therefore measures the combined effect of more initial data and fewer adaptive choices.\",\n      \"evidence_ids\": [\"p5:e107:reviewed-design\"]\n    },\n    {\n      \"claim\": \"E107 separates two geometry questions. Covered and confined starts use the same six-active physical world and fitted geometry, so their contrast measures the effect of the start schedule. Showing the model four inert coordinates preserves targets, spectra, and common start IDs, isolating the effect of those coordinates on fitted distances. Activating all six coordinates also changes the generating covariance and spatial neighborhoods, even with shared random innovations.\",\n      \"evidence_ids\": [\"p5:e107:reviewed-design\"]\n    },\n    {\n      \"claim\": \"Experiment 106 provides evidence about coverage at six starts. Across 512 paired synthetic worlds, dispersing the starts raised the informative-minus-independent difference in XRD use from zero to 24.22 percentage points. The corresponding changes in terminal gain were +0.00150 target SD against composition and −0.00812 against the independent source. Both paired 95% intervals included zero. The gate distinguished the sources more often, but the registered criterion for improved terminal performance remained unmet.\",\n      \"evidence_ids\": [\"p5:e106:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"Before interpreting E107, the missing execution evidence is a sealed worker and seed record, a passing independent fabricated preflight, and audited receipts for the 96 complete worlds. These would verify realized world pairing, nested start IDs, source release after site commitment, and exactly 20 distinct paid properties on each of the 8,640 planned paths.\",\n    \"For each geometry and descriptor, the decisive comparison is six-start informative-policy regret minus 10- or 15-start informative-policy regret, computed within each world. A positive lower 95% bound supports lower absolute regret. A growing XRD contribution additionally requires positive lower bounds for the change in gain against both synthesis-only and independent-spectrum controls. The 15-versus-6 interval must use the direct paired difference.\",\n    \"The representation question is whether the fixed peak descriptor’s advantage over start-fitted PCA narrows from 6 to 15 starts in covered six-active worlds. Interpreting that interaction requires each descriptor’s absolute regret and the matched control regrets. Transfer to measured materials remains open. GPSS has source qualification only.\"\n  ],\n  \"competing_explanations\": [\n    \"A larger prefix could find a better recipe before adaptation begins, benefiting synthesis-only and XRD policies alike. A gain specific to XRD would also appear as a larger advantage over both matched controls. Fewer remaining adaptive choices could offset either benefit.\",\n    \"A narrower fixed-descriptor lead could arise because PCA improves with more paid scans, because the fixed descriptor performs worse with fewer adaptive choices, or because independent-source control regret changes. The absolute arm regrets distinguish these patterns.\",\n    \"Broader starts could improve coverage for synthesis-only search or make a useful spectrum–property relation easier to learn. Each schedule’s synthesis-only regret and informative-versus-independent contrast distinguish those explanations. Local shuffling is a secondary check because nearby donor spectra can retain spatial signal.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "1804c0146630f2a411ca52dd3e212f56b6321276b0d865ca83793938865f0b71",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"paired-initial-design-under-fixed-diffraction-dimension\",\n  \"question\": null,\n  \"rationale\": \"Use the one remaining Locust allocation for the reviewed E107 synthetic replay. In E106, dispersing six starts increased the informative-minus-independent difference in XRD use by 24.22 percentage points, yet both intervals for the change in terminal gain included zero. E107 supplies the missing matched comparison. Within each world, nested starts of 6, 10 and 15 leave 14, 10 and 5 adaptive choices. Every policy uses the same 192-recipe registry, and every spectrum has 661 channels. Seal the worker and seeds, obtain native review and pass the independent fabricated preflight before the single scientific run. Audit all 8,640 paths across 96 complete worlds for matched starts, spectrum release after site commitment and exactly 20 distinct paid properties. The snapshot contains no E107 terminal outcomes.\",\n  \"evidence_ids\": [\n    \"p5:e106:published-result\",\n    \"p5:e107:reviewed-design\"\n  ],\n  \"expected_outcomes\": [\n    \"For each geometry and descriptor, compute six-start informative-policy regret minus 10- or 15-start regret directly within each world, including the 15-versus-6 comparison. A paired 95% interval wholly above zero supports lower terminal regret with the larger start. An interval wholly below zero favors six starts. The effect includes the shorter adaptive phase.\",\n    \"A growing XRD contribution requires positive lower 95% bounds for the increase in gain over both matched controls, synthesis-only and independent-spectrum. Similar absolute improvements across all three policies support a shared start-schedule benefit. At a given start count, practical XRD benefit requires both gain bounds to exceed 0.05 target SD.\",\n    \"In covered six-active worlds, test whether the fixed peak descriptor’s lead over start-fitted PCA in gain against independent spectra narrows from 6 to 15 starts. A positive lower bound supports narrowing. The absolute regrets of both informative policies and their independent controls show whether PCA improved, the fixed descriptor worsened, or the controls shifted.\",\n    \"For the registered six-start fixed-descriptor check, positive lower bounds for both covered-minus-confined gain differences support broader starting coverage in the same six-active world. Showing four inert coordinates while holding targets, spectra and starts fixed isolates their effect on fitted distances. Activating all six coordinates also changes the generating covariance and spatial neighborhoods, so that comparison applies to the combined geometry change.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 107 has a reviewed design and a frozen 192-recipe registry. The snapshot contains no E107 terminal outcomes. Whether 10 or 15 paired starts lower regret at observation 20, increase the contribution of XRD, or change either result across synthesis geometries remains unresolved.",
+        "evidence_ids": [
+          "p5:e107:reviewed-design"
+        ]
+      },
+      {
+        "claim": "The E107 design holds spectrum length at 661 channels and total cost at 20 distinct property measurements. Its nested 6-, 10-, and 15-site starts leave 14, 10, and 5 adaptive choices, respectively. Each XRD policy has synthesis-only and independent-spectrum comparators with the same paid starting sites. A start-count difference therefore measures the combined effect of more initial data and fewer adaptive choices.",
+        "evidence_ids": [
+          "p5:e107:reviewed-design"
+        ]
+      },
+      {
+        "claim": "E107 separates two geometry questions. Covered and confined starts use the same six-active physical world and fitted geometry, so their contrast measures the effect of the start schedule. Showing the model four inert coordinates preserves targets, spectra, and common start IDs, isolating the effect of those coordinates on fitted distances. Activating all six coordinates also changes the generating covariance and spatial neighborhoods, even with shared random innovations.",
+        "evidence_ids": [
+          "p5:e107:reviewed-design"
+        ]
+      },
+      {
+        "claim": "Experiment 106 provides evidence about coverage at six starts. Across 512 paired synthetic worlds, dispersing the starts raised the informative-minus-independent difference in XRD use from zero to 24.22 percentage points. The corresponding changes in terminal gain were +0.00150 target SD against composition and −0.00812 against the independent source. Both paired 95% intervals included zero. The gate distinguished the sources more often, but the registered criterion for improved terminal performance remained unmet.",
+        "evidence_ids": [
+          "p5:e106:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "Before interpreting E107, the missing execution evidence is a sealed worker and seed record, a passing independent fabricated preflight, and audited receipts for the 96 complete worlds. These would verify realized world pairing, nested start IDs, source release after site commitment, and exactly 20 distinct paid properties on each of the 8,640 planned paths.",
+      "For each geometry and descriptor, the decisive comparison is six-start informative-policy regret minus 10- or 15-start informative-policy regret, computed within each world. A positive lower 95% bound supports lower absolute regret. A growing XRD contribution additionally requires positive lower bounds for the change in gain against both synthesis-only and independent-spectrum controls. The 15-versus-6 interval must use the direct paired difference.",
+      "The representation question is whether the fixed peak descriptor’s advantage over start-fitted PCA narrows from 6 to 15 starts in covered six-active worlds. Interpreting that interaction requires each descriptor’s absolute regret and the matched control regrets. Transfer to measured materials remains open. GPSS has source qualification only."
+    ],
+    "competing_explanations": [
+      "A larger prefix could find a better recipe before adaptation begins, benefiting synthesis-only and XRD policies alike. A gain specific to XRD would also appear as a larger advantage over both matched controls. Fewer remaining adaptive choices could offset either benefit.",
+      "A narrower fixed-descriptor lead could arise because PCA improves with more paid scans, because the fixed descriptor performs worse with fewer adaptive choices, or because independent-source control regret changes. The absolute arm regrets distinguish these patterns.",
+      "Broader starts could improve coverage for synthesis-only search or make a useful spectrum–property relation easier to learn. Each schedule’s synthesis-only regret and informative-versus-independent contrast distinguish those explanations. Local shuffling is a secondary check because nearby donor spectra can retain spatial signal."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "paired-initial-design-under-fixed-diffraction-dimension",
+    "question": null,
+    "rationale": "Use the one remaining Locust allocation for the reviewed E107 synthetic replay. In E106, dispersing six starts increased the informative-minus-independent difference in XRD use by 24.22 percentage points, yet both intervals for the change in terminal gain included zero. E107 supplies the missing matched comparison. Within each world, nested starts of 6, 10 and 15 leave 14, 10 and 5 adaptive choices. Every policy uses the same 192-recipe registry, and every spectrum has 661 channels. Seal the worker and seeds, obtain native review and pass the independent fabricated preflight before the single scientific run. Audit all 8,640 paths across 96 complete worlds for matched starts, spectrum release after site commitment and exactly 20 distinct paid properties. The snapshot contains no E107 terminal outcomes.",
+    "evidence_ids": [
+      "p5:e106:published-result",
+      "p5:e107:reviewed-design"
+    ],
+    "expected_outcomes": [
+      "For each geometry and descriptor, compute six-start informative-policy regret minus 10- or 15-start regret directly within each world, including the 15-versus-6 comparison. A paired 95% interval wholly above zero supports lower terminal regret with the larger start. An interval wholly below zero favors six starts. The effect includes the shorter adaptive phase.",
+      "A growing XRD contribution requires positive lower 95% bounds for the increase in gain over both matched controls, synthesis-only and independent-spectrum. Similar absolute improvements across all three policies support a shared start-schedule benefit. At a given start count, practical XRD benefit requires both gain bounds to exceed 0.05 target SD.",
+      "In covered six-active worlds, test whether the fixed peak descriptor’s lead over start-fitted PCA in gain against independent spectra narrows from 6 to 15 starts. A positive lower bound supports narrowing. The absolute regrets of both informative policies and their independent controls show whether PCA improved, the fixed descriptor worsened, or the controls shifted.",
+      "For the registered six-start fixed-descriptor check, positive lower bounds for both covered-minus-confined gain differences support broader starting coverage in the same six-active world. Showing four inert coordinates while holding targets, spectra and starts fixed isolates their effect on fitted distances. Activating all six coordinates also changes the generating covariance and spatial neighborhoods, so that comparison applies to the combined geometry change."
+    ],
+    "method_proposal": null
+  }
+}

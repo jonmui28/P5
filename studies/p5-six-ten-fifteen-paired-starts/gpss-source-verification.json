@@ -1,0 +1,4630 @@
+{
+  "aggregation": "Recipe keys use exact published labels and temperatures. A second count normalizes nominal elemental fractions, which does not resolve hidden precursor identity or processing variables.",
+  "commit_sha1": "1be61e7751553d6725d9bd1825dabf7ced186101",
+  "common_2theta_deg": [
+    10.00943322,
+    99.99442286
+  ],
+  "complete_native_xrd_verified": 352,
+  "compositions_at_multiple_temperatures": 60,
+  "distinct_composition_labels": 285,
+  "distinct_nominal_stoichiometry_temperature_keys": 352,
+  "distinct_numbered_batches": 20,
+  "distinct_recipe_keys": 352,
+  "eis_files_in_pinned_inventory": 352,
+  "finite_nonpositive_targets": 0,
+  "finite_positive_targets": 352,
+  "git_tree_sha1": "3ec2147965bb7341886068184d61d3477efa809a",
+  "indexed_samples": 352,
+  "metadata_sha256": "07590a714a214e87bc00371d98d6f68e0115111b28c1f31175cfb9fbe1448d97",
+  "native_grid_classes": [
+    [
+      10.00943322,
+      99.99442286,
+      8282,
+      "counts",
+      352
+    ]
+  ],
+  "nominal_key_groups_with_multiple_samples": 0,
+  "official_dataset": "https://zenodo.org/records/19396297",
+  "records": [
+    {
+      "eis_blob_sha1": "54419768885f155b01a914bcce34ab51ec3e0539",
+      "folder": "data/000_Li2MgCl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 0,
+      "spectrum_blob_sha1": "b1d1b9edab49a8a586cac6acd5f58edd066a7a70",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "906af6004b515ceaebafe0dcf1406caad4e86480",
+      "folder": "data/001_Li2Co0.5Fe0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 1,
+      "spectrum_blob_sha1": "5b4f06723602bbeae0ff7134a9bfe88968945562",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "4f294878629031a7f90adcf7e9cf4cd3198710b2",
+      "folder": "data/002_Li2Mg0.5Fe0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 2,
+      "spectrum_blob_sha1": "6f0289ec8276c556868dd37b02a722a555097844",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "d5a594afffb67a97b1e43162734329a1b7a85cfa",
+      "folder": "data/003_Li2Mn0.5Fe0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 3,
+      "spectrum_blob_sha1": "16fb19cfef1ed072dc89765fbf2b28c9f68617f5",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "c57412deb2dfe35a430f180f42331894fe9db97b",
+      "folder": "data/004_Li2Co0.5Zn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 4,
+      "spectrum_blob_sha1": "dac238845818e5f5eb04395b3eaa65a3fad72068",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "52b395db9faab6634f966d87f19484b3279c86bd",
+      "folder": "data/005_Li2Co0.5Mg0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 5,
+      "spectrum_blob_sha1": "065e14968503e76f3c89ae06e99a4cf33af31820",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "887bf93745ca64fd732626f16dfbdeff63337cbe",
+      "folder": "data/006_Li2Co0.5Mn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 6,
+      "spectrum_blob_sha1": "f489881ff6cea4133114fe75be3b5f7f1453137a",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "61fa49d9308d9533ccf86bab649a08b1cca5572d",
+      "folder": "data/007_Li2Mg0.5Mn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 7,
+      "spectrum_blob_sha1": "d67f9289635798515fba3754e6ece784cb739381",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "6bb23d6feb2a7c32af944eb78613486e155752d9",
+      "folder": "data/008_Li2ZnCl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 8,
+      "spectrum_blob_sha1": "f36a0aaee315e7c98767a665657406b170341fb4",
+      "temperature": 250
+    },
+    {
+      "eis_blob_sha1": "cad01cd638f34f1736d6920f0433d19ff04b0eb9",
+      "folder": "data/009_Li2Zn0.5Mg0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 9,
+      "spectrum_blob_sha1": "8ca3dfd3860c13c0d1497b083129ad0d1e7a0cbd",
+      "temperature": 250
+    },
+    {
+      "eis_blob_sha1": "b41822746712999a5e10073e18ee10da0b181696",
+      "folder": "data/010_Li2Zn0.5Mn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 10,
+      "spectrum_blob_sha1": "30471cce7475b4fc907f772759c2f8bc3aed907b",
+      "temperature": 250
+    },
+    {
+      "eis_blob_sha1": "24c73aa8d4a5e9dc876f7f613d7329d7ae39968c",
+      "folder": "data/011_Li2Fe0.5Zn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 11,
+      "spectrum_blob_sha1": "f152492c154802124e3b23bc1e7782b16925d30c",
+      "temperature": 250
+    },
+    {
+      "eis_blob_sha1": "6641f60f2b876cc9534f898d6be90ad38aecd928",
+      "folder": "data/012_Li1.6Mn0.8Zr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 12,
+      "spectrum_blob_sha1": "d772d01b8e71edd7357b43e1e7589838f2a6b202",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "d2cc04a94bbd9b867c245d9bddf43eebcd681576",
+      "folder": "data/013_Li1.6Co0.8Zr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 13,
+      "spectrum_blob_sha1": "fb77f44bc7cd47a0674af2a26450d96ddea8a859",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "396a6ebe8a0722aacf090d63bf233c443859d618",
+      "folder": "data/014_Li1.6Zn0.8Zr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 14,
+      "spectrum_blob_sha1": "4b50ab9d96e8b2f76832151dfc65cbce85f9c888",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "9a4a030e171f1e9f2f08fc28f48189330fde40c1",
+      "folder": "data/015_Li1.6Mg0.8Zr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 15,
+      "spectrum_blob_sha1": "a1d1028b6803e86de0bf3eba4a7fd8673e857461",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "ba061ad88873e363491859232fb8bfd527b2ba5d",
+      "folder": "data/016_Li1.4Mn0.8Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 16,
+      "spectrum_blob_sha1": "aefdf61e95dc1eccc6be00116821be8c7d3e9bf1",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "f238cbb1919103f849cad24c98b0e81528ca5f3e",
+      "folder": "data/017_Li1.4Co0.8Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 17,
+      "spectrum_blob_sha1": "f71c03cb8d278319cd21f1a67b7196f5b8116ebb",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "e7a5aa5116bcf16e9ae7f70401913538bae83df8",
+      "folder": "data/018_Li1.4Zn0.8Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 18,
+      "spectrum_blob_sha1": "7c0efc5dbf0a302ef6af5e361139a7819c7cf287",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "fe1e2b9836bbe636926013cdd7b2ea38fb0f6727",
+      "folder": "data/019_Li1.4Mg0.8Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 19,
+      "spectrum_blob_sha1": "f0eaeed6f036421a6dae95f64582057a476e618b",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "1b4041c0b70656347eebd6c812b4d6309910e4a6",
+      "folder": "data/020_Li1.8Fe0.8In0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 20,
+      "spectrum_blob_sha1": "f6c875f90dbb23e0d2085807ec204481950e7759",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "44015bd8b13b07878e7ec8c691cc43a14afa8b24",
+      "folder": "data/021_Li1.8Co0.8In0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 21,
+      "spectrum_blob_sha1": "d49312f137ff5f6846e6c4d3c7ae7f6739e3d645",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "780ff23aa649edaba73d3a935488acefb9ac701a",
+      "folder": "data/022_Li1.8Mg0.8In0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 22,
+      "spectrum_blob_sha1": "578a226dfad07c22d562becb19ab82ec3cb4ed12",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "f265c77652d0668a70ae8a3f1baee18e810e96af",
+      "folder": "data/023_Li1.8Mn0.8In0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 23,
+      "spectrum_blob_sha1": "71e43d16591d46017228a425d4f6dc401d652ecc",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "74989ccbada8d5dd8f7edc76872bb591e4f5ba59",
+      "folder": "data/024_Li1.4Mn0.8Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 24,
+      "spectrum_blob_sha1": "cea67b3198da844ede28978a75a169ac8d939f96",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "df5327b35b274771f4ff1b733e620ca4c2632752",
+      "folder": "data/025_Li1.4Co0.8Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 25,
+      "spectrum_blob_sha1": "fe05a50317714859080315abdb438e175c5616d4",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "fca3da0c4e8503a0601f9476ecfcbdcd7ec0ed50",
+      "folder": "data/026_Li1.4Zn0.8Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 26,
+      "spectrum_blob_sha1": "18eed3f159d4cc964a6b07475fbf3f349211baf5",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "24fc30a45d29654090b7852ceb6fac67a1294ddd",
+      "folder": "data/027_Li1.4Mg0.8Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 27,
+      "spectrum_blob_sha1": "27711655d641b4726c200a881269e8266fc53469",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "1bc82f3c540a449561b3509a47f9a8d4750fd8d9",
+      "folder": "data/028_Li2FeCl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 28,
+      "spectrum_blob_sha1": "de663325d0c6bfe16f4e19815171c6e74358fcbe",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "43fae55044ea0b1f0a88bc5efa3ea77015c62cbd",
+      "folder": "data/029_Li2MnCl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 29,
+      "spectrum_blob_sha1": "488680eb90e87ebc8b20ffb34cc56046f7a34ef6",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "5a99ae3f3c1fe1e550d91e81ba16703592580ba7",
+      "folder": "data/030_Li1.65Mn0.95V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 30,
+      "spectrum_blob_sha1": "56d74c8f8c444820fd1884bd3d897bb7e427a441",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "37916c8dce56271550b7cb4e0408131c7a360a2f",
+      "folder": "data/031_Li2Fe0.8Ni0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 31,
+      "spectrum_blob_sha1": "53d4d3e3559ff067099a7bedb044d2a65bc531fd",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "97838eecbd9954e050c3b8f0854506daef485ca2",
+      "folder": "data/032_Li2Fe0.8Mn0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 32,
+      "spectrum_blob_sha1": "4d65dab5318e403bf28657573cac5eaf007b73ba",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "63398fece97d65f36973ef2a23bc24e25dbb2e10",
+      "folder": "data/033_Li1.4Fe0.8Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 33,
+      "spectrum_blob_sha1": "5cb2629a6da87fbdb94e033772fb987831fa77d0",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "121e523577388efad1420d2f9b356102a84c5329",
+      "folder": "data/034_Li1.4Fe0.8Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 34,
+      "spectrum_blob_sha1": "3b8c85243c512881f79187dd325a67f673db93e2",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "dfe4b26ebb7d1f4016dfc263e093763fa47c9aaa",
+      "folder": "data/035_Li1.4Fe0.8Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 35,
+      "spectrum_blob_sha1": "59cecbe5f0a8a509f55397022e2cae414acb6f69",
+      "temperature": 200
+    },
+    {
+      "eis_blob_sha1": "9940b10efb4ea8802b12661c3cb5bdd76733c570",
+      "folder": "data/036_Li1.5Fe0.5V0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 36,
+      "spectrum_blob_sha1": "5e916a7d084b802a48e5674c09bec90fadfcf737",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "82a784d759ed081a36e45ccdef856bff8bc944e2",
+      "folder": "data/037_Li1.5Mn0.5V0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 37,
+      "spectrum_blob_sha1": "86783f36ce171436c8d7ec7ad66dba838940bf22",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "40e32b9e13167d71a4ed1a51aaeee93acbae47f9",
+      "folder": "data/038_Li1.5Co0.5V0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 38,
+      "spectrum_blob_sha1": "87be5b849ef1aa77a734df6215cb80d6105e89fb",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "c4f3a73eabbf30e11c02096dcff9a36614a316d0",
+      "folder": "data/039_Li1.5Mg0.5V0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 39,
+      "spectrum_blob_sha1": "8a08d6b90f8c667bd8eb025b6df1e485c81792cf",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "c041202f78f5aebc193e23b13c6a04b03aca9db7",
+      "folder": "data/040_Li1.5Fe0.5Cr0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 40,
+      "spectrum_blob_sha1": "c8b7eac4d7399580ea89e49f4c4c7fee462978f5",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "eee52141092f57f9757050475b6a4e08c88a5c80",
+      "folder": "data/041_Li1.5Mn0.5Cr0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 41,
+      "spectrum_blob_sha1": "078b0b5642667493f3b04aa813a1622df27f3444",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "bd1596f6abfb6a512df14d38ca5d030019d2ff07",
+      "folder": "data/042_Li1.5Co0.5Cr0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 42,
+      "spectrum_blob_sha1": "57a87475ec94526d23bca796e48ee6c7f9fea578",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "83aa8cb983a3c8397b70098a56c95b3227a28151",
+      "folder": "data/043_Li1.5Mg0.5Cr0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 43,
+      "spectrum_blob_sha1": "7ffc9046b3cc364c7eaca22db28a4f1ea6d3e983",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "4e60912ac318498b3569005b649a78f53a2d996f",
+      "folder": "data/044_Li1.5Fe0.5Y0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 44,
+      "spectrum_blob_sha1": "8267040c086aabe08c486fc25acc407bf4a2e7f9",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "d0b849817fc3fecf25055bde5751a49bcd1b1f58",
+      "folder": "data/045_Li1.5Mn0.5Y0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 45,
+      "spectrum_blob_sha1": "30d5d270618e303110675c14b5f12b30d2fe9fbc",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "491c3d47f4b27c58313fc3c5793c2b62e7c8a390",
+      "folder": "data/046_Li1.5Co0.5Y0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 46,
+      "spectrum_blob_sha1": "2bac002246a5bd314c5c90574a781a95fd028cfe",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "66c8de309204f76eb1ab895cb2286b5ef894b843",
+      "folder": "data/047_Li1.5Mg0.5Y0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 47,
+      "spectrum_blob_sha1": "a1e9cad7feceb395918bb2ac2cbb2cce1b8b68b2",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "8e9b75880c5daee042304bcbae1b4044291b2c4f",
+      "folder": "data/048_Li1.4Cr0.6Fe0.2Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 48,
+      "spectrum_blob_sha1": "1a29c372ec2b6bb9e1fa806b30b03045f8eca5e0",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "e26c7d759eb598873f4871a9b914f4d9eb18f86b",
+      "folder": "data/049_Li1.6Cr0.4Mn0.2Y0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 49,
+      "spectrum_blob_sha1": "e740f674477fc8fc8138e4f900f1f7d249a98a00",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "8254b2cef87dbba91588ec348d9e23844925fa07",
+      "folder": "data/050_Li1.8Cr0.6Fe0.2Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 50,
+      "spectrum_blob_sha1": "ab594b20796e194eef1c0db4b8d939831a3e9110",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "cd3fffac0ddc93d5b10f1ce9a88c5ea5ec1031b8",
+      "folder": "data/051_Li1.6Ca0.2Mg0.4Y0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 51,
+      "spectrum_blob_sha1": "b28bea1e97a9aa3c871864116d0eb35d3f00cbb3",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "52c43ceb4f6b49c01953cb934c57432742486bbd",
+      "folder": "data/052_Li1.6Co0.4Cr0.4Zn0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 52,
+      "spectrum_blob_sha1": "c0a5de4f146f6c73f8f6a3c86f10aa6a84e5e19c",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "dd1b225c112ec56d9115b853ca7f0e1747104ca3",
+      "folder": "data/053_Li2Co0.4Fe0.2Ni0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 53,
+      "spectrum_blob_sha1": "01514932e746d288e0f7d7a1ff387db8f5ec86be",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "0447c8dbf3c4959d40df2f3380e18b7cf54ce1ba",
+      "folder": "data/054_Li1.6In0.2Mg0.6Sc0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 54,
+      "spectrum_blob_sha1": "c19d9bf40b8895371ab4747752207aeaf76cdb8b",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "26c1ccd29de808dd0a018dd5f7e8340eeb5caaa8",
+      "folder": "data/055_Li1.4Mg0.2Ni0.2Y0.6Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 55,
+      "spectrum_blob_sha1": "5b1bb5bc385425ee27bbe445d39f26de06d53fc7",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "67fb7dbca83fb9ea8faf1c13a941ed760e066a8f",
+      "folder": "data/056_Li1.4Ca0.6Co0.2Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 56,
+      "spectrum_blob_sha1": "6ee0ff3e7ddb593b1904f77cf32de8e953ac756c",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "c444ac53feecbd89a9e7e29bf173bdfbbf889b18",
+      "folder": "data/057_Li1.4Fe0.2Mg0.6Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 57,
+      "spectrum_blob_sha1": "294b9d38b5ce27f2021ee08bfb33a5f5829a5ee7",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "683369bed514b744e9138cf35482df420472c519",
+      "folder": "data/058_Li1.4Ca0.6Mg0.2Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 58,
+      "spectrum_blob_sha1": "dd1a88c10db8abcb7157be1009e5563a0acdc5f7",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "e7fa54ace99fe93272a1c2cec8b789b69b1adca7",
+      "folder": "data/059_Li2Ca0.2Mg0.6Sn0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 59,
+      "spectrum_blob_sha1": "0a109ddb0261022997f8386d11bbd7335e42368e",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "1bfb3a7e598bcab726d03d6a772cca17a54f4814",
+      "folder": "data/060_Li1.8Bi0.2Ca0.2Mg0.6Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 60,
+      "spectrum_blob_sha1": "78dfd45f8385e3bd2c754eae732a35a941c9d269",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "9ea4de4d547058c4e0c9664cca3eac12e8e53494",
+      "folder": "data/061_Li1.6Ni0.4V0.4Zn0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 61,
+      "spectrum_blob_sha1": "85041edd9d6485d8380413d13d89ac2b92561267",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "f0e6ac04c551b033166e0ae962c9c93f732155f6",
+      "folder": "data/062_Li1.6Fe0.9V0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 62,
+      "spectrum_blob_sha1": "21a0fe0599ca0bb5cac15e8c596574dd2bec5735",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "db203ca2083c97c995d9a8db0b882b51afc17929",
+      "folder": "data/063_Li1.6Fe0.9Cr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 63,
+      "spectrum_blob_sha1": "ee974a2ba76efed8ad0944986bc661aa004dbdd3",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "b3fb460b7ad3cbf85447aa385fd04990fc3867a2",
+      "folder": "data/064_Li1.6Fe0.8Mn0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 64,
+      "spectrum_blob_sha1": "eb55506b011c698f75a102395c5a83211c8a52e6",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "7ba8f243f960a5d3f3f90bb03fae4bf383cc2be7",
+      "folder": "data/065_Li1.6Fe0.8Co0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 65,
+      "spectrum_blob_sha1": "a90b439855e9e014932a39bfa277e814fef8ea7b",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "d12dfa4ec4c3657946ed53881ac7cf9a1363bca5",
+      "folder": "data/066_Li1.6Fe0.8Mg0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 66,
+      "spectrum_blob_sha1": "7781ba8481ddb116d4f797f6cd63f6ec8090c3c9",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "57595bcca6d3c6c1b1a23dfe019d925e667c42ef",
+      "folder": "data/067_Li1.6Fe0.9Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 67,
+      "spectrum_blob_sha1": "faf8daedf65341ce181415ebeafe5ae21917f8aa",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "167b758c60313b53092289a3340749fca91b8ec6",
+      "folder": "data/068_Li1.6Fe0.9Sc0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 68,
+      "spectrum_blob_sha1": "a4af0a625f37dfd5b9292dc3f243fb37ebf9e85f",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "18ec3ae95b5323b92f7c08b86e34d14658235a6b",
+      "folder": "data/069_Li1.4Cr1.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 69,
+      "spectrum_blob_sha1": "c6dba16ca3ee0ef18429456894dff1c0a321a9dc",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "fcfc94b653002a1ba6747be1f338c920bfc0342f",
+      "folder": "data/070_Li2CoCl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 70,
+      "spectrum_blob_sha1": "7a1abb09b6fc46c9b947a0802fa370adf0674e3d",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "90a8792fab9a74d84d2e6e3ce89e039f75d779ce",
+      "folder": "data/071_Li2NiCl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 71,
+      "spectrum_blob_sha1": "95ee1084892f62f24eb1957005699b6fab7e5114",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "afef6981ba0ad0de2be8bd962bfd353c0783de46",
+      "folder": "data/072_Li2CrCl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 72,
+      "spectrum_blob_sha1": "38fa5e128269ec1437f69455bcdb79a4c6d5e508",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "cff3882dabbbeeca7d3d306d90e09b06a7566c63",
+      "folder": "data/073_Li2Cr0.5Mn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 73,
+      "spectrum_blob_sha1": "6fe20bb11a4ad94bcb1724158a0bb0ad7ecca221",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "498d12508145d1d05ed92284567f0a7853d5ce5b",
+      "folder": "data/074_Li1.4Mn0.8Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 74,
+      "spectrum_blob_sha1": "b24b1a6680c4535cc94e460e92261295e02d7ad6",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "76a6c7ca99b0c25c91eeb2f1e3b347a108e7e291",
+      "folder": "data/075_Li1.4Mg0.8Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 75,
+      "spectrum_blob_sha1": "bc073356c9105f366a999be16c43609225f0a34c",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "77d7d684a01a6a15cc90ceda55c2b6ce5a9be2c5",
+      "folder": "data/076_Li1.4Co0.8Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 76,
+      "spectrum_blob_sha1": "199dd51ccaad442b7204406e4237cab19b03a8a6",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "8625038d53634a2ce1539439789943d4c528df13",
+      "folder": "data/077_Li1.6Fe0.8Zr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 77,
+      "spectrum_blob_sha1": "240a6ae770cf04dc2330c6e0992b3e9131a3fe26",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "7a99bc07edf8ade86e82975e7c2c733d53e930db",
+      "folder": "data/078_Li1.6Co0.8Zr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 78,
+      "spectrum_blob_sha1": "bbf33df45ca9e44e41c73a04b55aff51ed7e25be",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "a4559b43c69d554f48693431e55dbb7bf6fd5dc4",
+      "folder": "data/079_Li1.6Mg0.8Zr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 79,
+      "spectrum_blob_sha1": "6ee869a2afc9befd8b3f9711ff96249a800bb1a0",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "97d3ef68a0d2f14fb9c61f09d1b09536177a86b7",
+      "folder": "data/080_Li1.6Mn0.8Zr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 80,
+      "spectrum_blob_sha1": "38878892eb33cd1506ab56625b174de82ddf2b0f",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "c4bfcd6c8bd9f667f66882d2050b815416a47743",
+      "folder": "data/081_Li1.5Fe0.5Sc0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 81,
+      "spectrum_blob_sha1": "636155150ccfff7c53afe438efc1e01bf6d56eeb",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "836d7eb9aa5e9433406b14e90da5876e2ab1da28",
+      "folder": "data/082_Li1.5Mn0.5Sc0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 82,
+      "spectrum_blob_sha1": "fb27ba969d3b95f06bed9ce282f68fa3dff5fe8f",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "8e2897b5ac2222f43d059284863335babc031a03",
+      "folder": "data/083_Li1.5Co0.5Sc0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 83,
+      "spectrum_blob_sha1": "0f2f0b42c740606d03212e717f83a3853fec18db",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "b97de6efdbe2bc406d75f27c265143715fcf87d6",
+      "folder": "data/084_Li1.5Mg0.5Sc0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 84,
+      "spectrum_blob_sha1": "e6fd56c2254d5be9174cd7cf1c3caca2a328e025",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "937f3fd0024b4b87504d124e13c32d85aaa4c1b3",
+      "folder": "data/085_Li1.4Fe0.7Mn0.1Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 85,
+      "spectrum_blob_sha1": "25511fb6cd954ae05072d0f74faa7930fedc0e85",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "bc3aae247028f0ac716b7fd801c462b85c6cfe85",
+      "folder": "data/086_Li1.8Cr0.2Mg0.8Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 86,
+      "spectrum_blob_sha1": "f0d0ec4e4d8811b0ffe6a932f760fa9463a0297b",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "b7b12af08e80051145b5740d9ea21e304235ae64",
+      "folder": "data/087_Li1.9Cr0.1Mg0.9Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 87,
+      "spectrum_blob_sha1": "7145444bd20898dd4c93e28158a6d4d48134dd3a",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "93874f220965774bde1469ebbf913c52a8582f65",
+      "folder": "data/088_Li2Co0.9Zn0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 88,
+      "spectrum_blob_sha1": "30009c4e009a142bf645f712098ea57e8e1481db",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "f65b96630c7a6704d599e02814ef121d824898e1",
+      "folder": "data/089_Li1.8Co0.7Y0.2Zn0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 89,
+      "spectrum_blob_sha1": "ed775d1f354df2f49a36d424cf831ece2d4c2e11",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "4cff2550d09903e2c2df94a6758af502cb534655",
+      "folder": "data/090_Li1.7MnV0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 90,
+      "spectrum_blob_sha1": "2a05da95c60fafd7c665ad87f2ac529d3230a98c",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "355cdd7c9306319764e198529a8b755010c1bde0",
+      "folder": "data/091_Li1.6Mn0.9V0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 91,
+      "spectrum_blob_sha1": "eed07dcd2885f268328dc463913c04e1d8e1485b",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "fa533bfa9a3f90a9b6847b37f96aa0d6a4cc1304",
+      "folder": "data/092_Li1.55Fe0.85Ta0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 92,
+      "spectrum_blob_sha1": "124449d5c24d8350c6b5f1722c363498e2e51c55",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "349a7d931308923d1d2b71d4dc1feedaf3599d41",
+      "folder": "data/093_Li1.4Fe0.7Mg0.1Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 93,
+      "spectrum_blob_sha1": "b7c46618502b9c7c0a9717d52d754321498514d4",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "4a4c1a881acac0b606c4c381ffbf4b4f27950e25",
+      "folder": "data/094_Li1.5Fe0.5Cr0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 94,
+      "spectrum_blob_sha1": "8ff0df8d503219a94a636849e5e750bddc39d4ec",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "6a33a49cea56d17f446af434167defd3447b5e1f",
+      "folder": "data/095_Li1.65Mn0.95V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 95,
+      "spectrum_blob_sha1": "4c46451faba64bfea0c09c7864383149cf931948",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "4f84a285566c311fc5ea0fe934a89bba1d23819e",
+      "folder": "data/096_Li1.6Mn0.6Sc0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 96,
+      "spectrum_blob_sha1": "a1c7ce5609ad89f0d81896e1ad00467ce3c44423",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "284f4aeacf8cd69be864faae3b546bba039db912",
+      "folder": "data/097_Li1.4Mn0.7Sc0.15Ta0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 97,
+      "spectrum_blob_sha1": "940f0bb6044ba356aeceb9c2429b800ad00a1485",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "9de767b34d6b9d1cbe2c12f30e3c5a2a1de60283",
+      "folder": "data/098_Li1.6Cr0.5Fe0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 98,
+      "spectrum_blob_sha1": "4e19260b37978381566762493cc2ba68f5568aa3",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "5ac91f6f13bbcd8693362dfa3813b5e44702af61",
+      "folder": "data/099_Li1.34Fe0.78Ta0.22Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 99,
+      "spectrum_blob_sha1": "5f25fab0fc77162127d8725920dd15be75f0e4f5",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "364a486a5c584bab5a9af28786819dc0c3a79725",
+      "folder": "data/100_Li1.5Mn0.5Sc0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 100,
+      "spectrum_blob_sha1": "9748c74b87a019d2281ae79d7caee154a846a506",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "dac1bf17e46862392290f828b1e6d8707f6b0f17",
+      "folder": "data/101_Li1.5Cr0.5Mg0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 101,
+      "spectrum_blob_sha1": "19269ad21babb2f6150df3a402387b9084e4c6f6",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "c2bb6fb965ef7da91d934cd780e68e5cc10ac0fe",
+      "folder": "data/102_Li2Co0.5Fe0.25Mn0.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 102,
+      "spectrum_blob_sha1": "2936a0db2850dcd4ef71eb6cfb25a57f417c2ae6",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "2ac73b09ed607a861687301520032a539309aed8",
+      "folder": "data/103_Li2Fe0.7Mn0.1Ni0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 103,
+      "spectrum_blob_sha1": "5f3920ed2d891d9b063e9ce1d6ef781646056ba0",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "4f69cdebea8c686860f219218e9926672cf0c6b9",
+      "folder": "data/104_Li1.85Fe0.85V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 104,
+      "spectrum_blob_sha1": "170c243f26d1d7ec0ce54f40e0f2659371a76796",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "f4c8af8ba8f3372918d3e7b94cd1044587695f4b",
+      "folder": "data/105_Li1.9Fe0.9In0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 105,
+      "spectrum_blob_sha1": "8444f2624489c3a2056afeae5e6752a33814d44a",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "8cb468450a6fb6e244ac1acda82af435c0e923fd",
+      "folder": "data/106_Li1.4Mn0.8Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 106,
+      "spectrum_blob_sha1": "9a1c4159fff0cdd634cf6e5bbe3e1dd62e79e46e",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "a02ba5952b60e932606e7f016b3917913c40b378",
+      "folder": "data/107_Li1.5Fe0.5Sc0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 107,
+      "spectrum_blob_sha1": "dfae29ad33dfff5eeddc9a691585721b30b6f6d7",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "fba5e8a8e2687a2f28e01c97d0ca6cb75633f400",
+      "folder": "data/108_Li2MnCl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 108,
+      "spectrum_blob_sha1": "502058914e3e8c3ef18b466cfb12f6a31edad87a",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "7a00f728b79048ca9db24744797a0db83b7bc6c8",
+      "folder": "data/109_Li2Co0.5Fe0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 109,
+      "spectrum_blob_sha1": "6fd2912fd701a9023006e7a65f840282c32b6d39",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "58765d2e00faa901d515c7fa5f8f240d49034a9c",
+      "folder": "data/110_Li2Fe0.8Ni0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 110,
+      "spectrum_blob_sha1": "a98ea7aaa3a11904fc48bab29cc8dc5f66bd2a04",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "caa4297b226beed7c6b6294df90e66ae7ec3c0a1",
+      "folder": "data/111_Li1.6Fe0.8Mn0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 111,
+      "spectrum_blob_sha1": "7c4ce4fadc468611611d3b7735e294b4d6612b6c",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "aadbbd3541d111b5fdc9d35a0f73459980f7a3f9",
+      "folder": "data/112_Li1.8Fe0.9Mn0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 112,
+      "spectrum_blob_sha1": "0512273186671fed09107baae5b119acd0681a10",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "1c5b3ca61d0268316651e00713bc301f03924710",
+      "folder": "data/113_Li1.8Fe0.8In0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 113,
+      "spectrum_blob_sha1": "862f5e32025daefec5b9bad42a8edba249f67841",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "ab6afe6ab8bc9928194612fc372bdb644bd8df4a",
+      "folder": "data/114_Li1.65Hf0.1Mn0.75V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 114,
+      "spectrum_blob_sha1": "7d89172559140cb2e233fef1a0c23c9240bc7171",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "75be22002fd87b6a1052fa23db95deabc6d5c34f",
+      "folder": "data/115_Li1.7Mn0.8Nb0.05V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 115,
+      "spectrum_blob_sha1": "3f4c3b23a024063aa5c6b9ee60ecc8bba435b4be",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "0cf8554ff9217371fe2d685c7e4f0d6e9f5c72fa",
+      "folder": "data/116_Li1.6In0.1Mn0.8Ta0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 116,
+      "spectrum_blob_sha1": "fd02d6ab13416552be5a812e04daf3a1e511fc3f",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "0f4dd9ea54b64a34c9f5b7f1510b5c4d3b2d746c",
+      "folder": "data/117_Li1.7Co0.9Ta0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 117,
+      "spectrum_blob_sha1": "1afc49d1e8cd22f3b1b169d4fd57b60c5dfd8756",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "f32349bb55e76b2254a573a875565691b13d7aed",
+      "folder": "data/118_Li1.75Ni0.75Sc0.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 118,
+      "spectrum_blob_sha1": "5448d003c9e7f7fcb75b1b9ce7e8a9fd147e28e3",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "a18a5f77db389da6600a92293ea958de3188c911",
+      "folder": "data/119_Li1.7Zn0.85Zr0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 119,
+      "spectrum_blob_sha1": "668737304aaedfd2ea96aa315466ccb39205d55b",
+      "temperature": 300
+    },
+    {
+      "eis_blob_sha1": "e5a4b7fe065fabe8be1b75bd0823537dfbe7c0a5",
+      "folder": "data/120_Li1.6Hf0.2Zn0.8Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 120,
+      "spectrum_blob_sha1": "4241b941cffadab66b111d25c6b552ce4c729561",
+      "temperature": 300
+    },
+    {
+      "eis_blob_sha1": "685079e9bb5cf05f3d765f997486a9aefb4ad631",
+      "folder": "data/121_Li1.4Hf0.2Sc0.2Zn0.6Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 121,
+      "spectrum_blob_sha1": "86a9bf764741f438f6da0a59ba41ff724318086f",
+      "temperature": 300
+    },
+    {
+      "eis_blob_sha1": "10ad7663a8022b6169711cddd9c9bf6b6fb03981",
+      "folder": "data/122_Li1.8Mg0.8Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 122,
+      "spectrum_blob_sha1": "b18179b7f66c292a56916b4e0de277157d3ca6cf",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "7f28b04489565cfbdd969103faa035988b67b679",
+      "folder": "data/123_Li1.7Mg0.7Y0.3Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 123,
+      "spectrum_blob_sha1": "f169a2c8c7f46d9de98cd0e7daaaf24b385f6996",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "4d66d733c70db78a866bb963c117b5d118e41335",
+      "folder": "data/124_Li1.8Fe0.8Cr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 124,
+      "spectrum_blob_sha1": "c853b64ab3476577252a5b09e73c536389ac0d8c",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "3b351fb008891562cdd75da9b9121a8c5efa6dee",
+      "folder": "data/125_Li1.4Mn0.4V0.6Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 125,
+      "spectrum_blob_sha1": "3d0dfdb6cb10ba1eb33fa379c68fea8d45565fc9",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "2c730724569fc198d57e7ece177f4ce3d24dd687",
+      "folder": "data/126_Li1.6Fe1.0Co0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 126,
+      "spectrum_blob_sha1": "b5ce94e40e5764839bb98ea9854c1683d163a344",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "bccf4329afdc690e82dd0e1192da17c57efd869d",
+      "folder": "data/127_Li1.7Mn0.85Nb0.03V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 127,
+      "spectrum_blob_sha1": "008fa20ac5f38b12735e0d1ce11c47c282728c2b",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "07d36fded0803e9b3947dde65c990f537d309d33",
+      "folder": "data/128_Li1.8Mn0.8Cr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 128,
+      "spectrum_blob_sha1": "d40711be1e4b9a3639018643b5cf2db382ed5838",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "e3688a2f640a6d1208c2277d4e112724da3f755b",
+      "folder": "data/129_Li1.6Fe0.9Cr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 129,
+      "spectrum_blob_sha1": "f1281b7fa7ca796ce036b14feb1d37b9449effa9",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "1e2c43699c91903fc0a706a4bd3e3826597b5836",
+      "folder": "data/130_Li2Fe0.7Mn0.1Ni0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 130,
+      "spectrum_blob_sha1": "de2a0e5b7e65c2502614b96443f6a98e94c4a79b",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "0f894409c587f9a7f13d50e70191340abc61b66e",
+      "folder": "data/131_Li1.9Fe0.45Mn0.45Sc0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 131,
+      "spectrum_blob_sha1": "072b279f0479e71b181dea7a397353906ad64465",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "4173fa13f10f4ef54949dccffdbcf1f9a34346d9",
+      "folder": "data/132_Li1.6Fe0.8Co0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 132,
+      "spectrum_blob_sha1": "6a6f09fd26f6753f481d8f54db8ebba64b1cfe59",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "6ee357bc64bcdb19da7fe0e91a899362b0144f98",
+      "folder": "data/133_Li1.9Co0.45Fe0.45Sc0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 133,
+      "spectrum_blob_sha1": "e1d6b0eeaf15f3015f72c91faad389a84b60c0b3",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "a4b4f03b68c98ae0a180a2b761c2fbbdd36aca66",
+      "folder": "data/134_Li1.95Co0.475Fe0.475Sc0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 134,
+      "spectrum_blob_sha1": "66250bb3da765ce39dcbef415c616395be6d085b",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "1740eab8e55a82e8a9832e858ede44ebfab547f3",
+      "folder": "data/135_Li1.7Mn0.8Nb0.05V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 135,
+      "spectrum_blob_sha1": "14fbc08ab82625c8f387459b5645f35d0edf8fa6",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "878eb391969ba877f00b1974d8ef41d99709f083",
+      "folder": "data/136_Li1.65Mn0.85In0.05Ta0.10Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 136,
+      "spectrum_blob_sha1": "6fecfad14af00cf73e3c05eee0db8da0c60c5c14",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "89eb97a9c84e16747f2793fb954ac820bb7015a6",
+      "folder": "data/137_Li1.80Mn0.90In0.05Ta0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 137,
+      "spectrum_blob_sha1": "42e517b6765611f36f5718fcb678e0f4353e7e79",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "7b0e4631863696cf430508c32f7b2d35bdeb7441",
+      "folder": "data/138_Li2Mn0.8Cr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 138,
+      "spectrum_blob_sha1": "fb5ca44d3ecd26dde3e9c2be11ab9d8520b31cec",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "9bb653d580017a5a8a5aab89f35340310af4c7d8",
+      "folder": "data/139_Li1.5Mn0.7V0.2Nb0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 139,
+      "spectrum_blob_sha1": "4cdfa493cc4eba6ce03d655e5a13b0703d40858b",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "e7e9265d82581e6115dc94b322cc4b562b74b830",
+      "folder": "data/140_Li1.5Mn0.7Y0.2Ta0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 140,
+      "spectrum_blob_sha1": "0760c5a9f31e42588fd29e636d92afb06c4113dc",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "bf2bc0bd337836c925c3163612cc3813764a341e",
+      "folder": "data/141_Li1.2Mn0.9Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 141,
+      "spectrum_blob_sha1": "0bb3e3442c857619ad3ef57c29461cb3a83316e7",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "ec477943dcfa6cbea1d71341c6c3dde6c9628ae9",
+      "folder": "data/142_Li1.9Mn0.9V0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 142,
+      "spectrum_blob_sha1": "af985c708cbd208f8de7d9e49cadef4c7835a5fc",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "470688fb3d1382cbf3be271171819ef364050cd6",
+      "folder": "data/143_Li1.9Fe0.9Bi0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 143,
+      "spectrum_blob_sha1": "f265c5fc5c1ceb8658364cd177640f0c201c7803",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "2191a6bfe0aef445dedfe26741231b507167ed4b",
+      "folder": "data/144_Li1.8Mg0.6Fe0.2Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 144,
+      "spectrum_blob_sha1": "2993b847ef798ca98a07580da91899bd481bae59",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "14f865a97f83cf0293e85485b1fc482bf7a747bb",
+      "folder": "data/145_Li1.8Fe0.8Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 145,
+      "spectrum_blob_sha1": "9c74af57a91151319b918a46421ac6579133d12a",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "bcca8166300cfb4792ae39b998ec99e65ca112c6",
+      "folder": "data/146_Li1.8Mg0.8Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 146,
+      "spectrum_blob_sha1": "30b3b2e1962dddc8afb49cf6d8d2fcaa4c860313",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "3bdc4d34acab70be49a3d31f1e46e0c19dfa5b5e",
+      "folder": "data/147_Li1.5Fe0.8Cr0.3Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 147,
+      "spectrum_blob_sha1": "0aaf30bbfa72e89d2cbd1b8445cbf39fe496f1ce",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "70be549067b6cc03b8998714ecfc31a51774b061",
+      "folder": "data/148_Li2Fe0.5Zn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 148,
+      "spectrum_blob_sha1": "91c1ed53efa6473b24c16c2f2632455db51c675f",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "bf9f33d5f102e2d8d1729581f23a11588d1a4cbf",
+      "folder": "data/149_Li2Fe0.85Ni0.10Mn0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 149,
+      "spectrum_blob_sha1": "9a778d66fc2766a10b54175a6414dd6652c82f87",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "5effc52e647226fcc1eb7dd4f6b870f19af3741a",
+      "folder": "data/150_Li1.50Mn0.80Ta0.15In0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 150,
+      "spectrum_blob_sha1": "f32c25cb42064285aa2b51e268558aa4f1978673",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "cab42064b26b6d97cfa8ab8b71d75277e46db70d",
+      "folder": "data/151_Li1.6Fe0.2Mg0.6Zr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 151,
+      "spectrum_blob_sha1": "b743e67bee4fcb06c930605bc15efa99791c1e2c",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "489547ff3950ba91892fc7a44933e5ab38480d34",
+      "folder": "data/152_Li2Zn0.5Mg0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 152,
+      "spectrum_blob_sha1": "8ba5484b526f7b2f78438a2dc3aad8cdb9e338f5",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "5fbb5ef1bb30a324e65abde834974cf1ede5f548",
+      "folder": "data/153_Li1.85Zn0.425Mg0.425Sc0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 153,
+      "spectrum_blob_sha1": "ab3b8b5b0e6efc5e18ba61d03fd16aea6b070197",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "6d63cb4a8ec852a9c437bb92668f7e86f15edbee",
+      "folder": "data/154_Li1.8Mn0.8Cr0.05V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 154,
+      "spectrum_blob_sha1": "c638a9ee173e553c39d4ba39105be8d6220fde7d",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "12ec1beab295c2b08633c147987cdce4ab24a2a1",
+      "folder": "data/155_Li1.9Mn0.9Cr0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 155,
+      "spectrum_blob_sha1": "6796ced8cfe1ac3c425927dd90e094d44ae453dd",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "a1a42423df7853cd86e5209047c334e6251dec48",
+      "folder": "data/156_Li1.6Mn0.875Zr0.05V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 156,
+      "spectrum_blob_sha1": "5e65bce34385aaddd9708b70b2f8538f7a3c8fc3",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "4572b768c8c3ae9eee95fb1d0bb1a4dfd4f1bd8b",
+      "folder": "data/157_Li1.6Mg0.6Y0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 157,
+      "spectrum_blob_sha1": "2990eef501e875ef601d270ef71405ed2f560150",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "a75fe3c8b7fda49444019510e8175c72a2268797",
+      "folder": "data/158_Li1.6Mg1.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 158,
+      "spectrum_blob_sha1": "39a42bc1ec4c31614bd8b4cbbbe98de436746ffe",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "95856281507869e5a482ebf541980aa26061c50f",
+      "folder": "data/159_Li1.67Mg0.67Y0.33Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 159,
+      "spectrum_blob_sha1": "be4a5a0fb77691768902183bb1ffbc543fcf57a4",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "56e654efa3621388d8c52200c5320d36f314dca9",
+      "folder": "data/160_Li1.5Mg0.55Mn0.15Y0.2Nb0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 160,
+      "spectrum_blob_sha1": "4ef85f0f0b4a8469e53c7b7d7806f09d6cde177c",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "95f662a048d68273f53a2c0cf9ee3c61de0d230a",
+      "folder": "data/161_Li1.75Mg0.7Y0.2Nb0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 161,
+      "spectrum_blob_sha1": "795ef5a315f41bab43f0204a0915a698f27244a7",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "405f1edb0035fdb69898feba710f3e1535d1e57c",
+      "folder": "data/162_Li1.7Mg0.9Y0.1Cu0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 162,
+      "spectrum_blob_sha1": "bcddfb1ad7104fdd84f975025dec7d31f65fe790",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "3f9d5cbf0717c49b72de98e68bb5be2069ef313d",
+      "folder": "data/163_Li1.8Mg0.5Mn0.2Ni0.1Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 163,
+      "spectrum_blob_sha1": "a4b441eb6ba63bdcdfc1a174304d842fe78acc6e",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "f83984e6dc1f94de0549ea22545eeeff181c4058",
+      "folder": "data/164_Li1.75Mn0.80V0.15Hf0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 164,
+      "spectrum_blob_sha1": "882dff5e64a48b7830908337d7e5bf9368d7a569",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "4ec69ecdb0b538517932b8cba5fdef5332c5ae27",
+      "folder": "data/165_Li1.8Mn0.8Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 165,
+      "spectrum_blob_sha1": "cafbf391309c04f730447f3fd9a319360530228e",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "e8ef2597a4a6217bba2130897c7734b2dd83f0d7",
+      "folder": "data/166_Li1.6Mn0.4Mg0.2Y0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 166,
+      "spectrum_blob_sha1": "8c6a32cb7dcd55fdbebd85cc969ea2989413ca0a",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "66c4b288d228953d3903018f2a0a265a0bd6beec",
+      "folder": "data/167_Li1.9Fe0.7Zn0.35Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 167,
+      "spectrum_blob_sha1": "9ab458a97b9cdda369ea628335d21bc772462970",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "d322c11dd567fb444fa8638749f1557846656e01",
+      "folder": "data/168_Li1.45Mn0.45Sc0.55Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 168,
+      "spectrum_blob_sha1": "c21d9a3557b686a3d65dd45d20216940f03a2c18",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "fd34089d183080f0bfc9c75bfd7ddbab962d027a",
+      "folder": "data/169_Li1.5Mn0.5Sc0.4V0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 169,
+      "spectrum_blob_sha1": "96a8621ae1f3f9705f4cec0ec149ce1df2917414",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "f41edd82d339d278a55cd99757389332b1a8b0d4",
+      "folder": "data/170_Li1.5Mg0.7Zr0.2Sc0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 170,
+      "spectrum_blob_sha1": "854ce6b9248d273b90852271069ade5834a6033a",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "0e52021f1efa9d8a53ab5f56a4bfee4308c7074b",
+      "folder": "data/171_Li1.3Mg0.8Ta0.22Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 171,
+      "spectrum_blob_sha1": "3c2df54748ee6dce30fc65c16b244aefa47b1be8",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "c24a10360356043be68974a4ec085b3e21227095",
+      "folder": "data/172_Li1.8Mn0.7Sn0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 172,
+      "spectrum_blob_sha1": "6d91bf1bfe5f5cd1eca9c04c5f9a9d3ffd07c636",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "44be40e66d58cdd2f76ca6e8ca1dde7b578d55d2",
+      "folder": "data/173_Li1.66Mn0.78V0.16Ta0.06Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 173,
+      "spectrum_blob_sha1": "7bd1aada6f6a4492df734a14cf6b341ded0772d4",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "78994c51e6fb08bf9ace8135734d7b27e3715f08",
+      "folder": "data/174_Li1.5Fe0.7V0.2Ta0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 174,
+      "spectrum_blob_sha1": "37742df601c56c54931ba7e1f8d91a4d1a2fdc21",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "5b313364c858f9bf9cd001f719a1af9128006409",
+      "folder": "data/175_Li1.45Mn0.75Y0.10Ta0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 175,
+      "spectrum_blob_sha1": "8959e0c430762405c75eb1f46bef0dc4e6f7c8fe",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "7453694381644f09a3985ad21c8df21c0ea11ec1",
+      "folder": "data/176_Li1.5Mn0.4Ni0.3V0.2Ta0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 176,
+      "spectrum_blob_sha1": "28fcca2d00119a169114b3382b72c1b87909c79b",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "5936a151823bf99a0c7ba282795f8ed679816ee3",
+      "folder": "data/177_Li1.5Co0.7V0.2Nb0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 177,
+      "spectrum_blob_sha1": "d4d099be4fe6c236b9f6b076952fd43180f3ea37",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "297501ce15ee3fd8e12a5534a41e07344299434e",
+      "folder": "data/178_Li1.4Ni1.0V0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 178,
+      "spectrum_blob_sha1": "1635558147a6ec07a1c3b59cb1af3ea7f0f090f9",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "f7d3e53a4d4b3e6d59d5158c9af3e82019c973eb",
+      "folder": "data/179_Li1.7Mg0.7Y0.3Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 179,
+      "spectrum_blob_sha1": "c99566716e83a9e48e4704d26f8f4e20cfbf3601",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "9e798c898be925bfc0f88d6ff5de96b6b84be483",
+      "folder": "data/180_Li1.5Mn0.5Sc0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 180,
+      "spectrum_blob_sha1": "1c17ca6b5122f3b5398af395abbf50eb7b48e6ae",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "29ab5a4b8451e07515d009c0320e5b4ee3c02494",
+      "folder": "data/181_Li3VCl6",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 181,
+      "spectrum_blob_sha1": "cfda2bfdc6cd52c3e93833be4e0f04b5c93a0644",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "63710ad2a1bc71423dae66a5ff19eaf75879327f",
+      "folder": "data/182_Li1.65Mn0.89Hf0.03V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 182,
+      "spectrum_blob_sha1": "d8b040ff995ed62877b8a5bd16a71a9399355623",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "655b732d281ab7d1095b454001f9226a5b36b939",
+      "folder": "data/183_Li1.64Mn0.78Nb0.07V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 183,
+      "spectrum_blob_sha1": "456ca1d739adb9b3fe89a5383ab83598d898fd16",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "5edcdbf0f30b742e1056baafccdd2f3a2c9a6b77",
+      "folder": "data/184_Li1.4Fe0.8Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 184,
+      "spectrum_blob_sha1": "3034b84ed9211f52325cbcc6cf34e9468adf793a",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "e4b6e3a6d6f0b52ce3067eccbd91165940409252",
+      "folder": "data/185_Li1.4Mg0.8Ta0.17Sc0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 185,
+      "spectrum_blob_sha1": "a37e91b57dcf69f69af3fe4277e2c6d6f65d5a79",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "114093a009fd5ae01dd83e867c747c029f649d0c",
+      "folder": "data/186_Li1.9Co0.9Y0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 186,
+      "spectrum_blob_sha1": "08b25112fed327cc433fb9c6e9bdd03a2ab1d50e",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "dfa95b9e42a2868d9bf8f2d171ceb627b478d839",
+      "folder": "data/187_Li1.7Co0.9Ta0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 187,
+      "spectrum_blob_sha1": "a4b59a6f5be996b33bfbb0d6309c4caa5d9e0b5e",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "8236566fa5afdfb9ba7adae743cdfcd6dbfee473",
+      "folder": "data/188_Li1.95Fe0.95Bi0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 188,
+      "spectrum_blob_sha1": "de6aa04b36b1c7839d4e7160b093aae13f00ba9d",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "1e27019f723cf917932be8f9c4a9758b9fc7fe53",
+      "folder": "data/189_Li1.6Mn0.8Y0.1Ta0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 189,
+      "spectrum_blob_sha1": "fc2763291d4eb77e1992e53e77317fee31d9ef2c",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "6128bb971892bd8ffa087b1c78507721c19b87b2",
+      "folder": "data/190_Li1.4Mn0.8Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 190,
+      "spectrum_blob_sha1": "cd331a1444d1d6e191cb50bde1ac346ea266dcef",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "80e90bc568c97fa88aa871dcef94b8b377ee427b",
+      "folder": "data/191_Li1.8Mg0.8Sc0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 191,
+      "spectrum_blob_sha1": "906be3b6ac0f1ae8bd0528128e722ed3f625f421",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "3cab385a5c4bce482dddb81d906f7743262b5126",
+      "folder": "data/192_Li1.4Mg0.4Y0.6Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 192,
+      "spectrum_blob_sha1": "b0124e49ef4148378d06b8ebb1b4698767cecba6",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "f34f83e527c4b1e09886cc18d510dc3ab16a3567",
+      "folder": "data/193_Li1.75Fe0.75Y0.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 193,
+      "spectrum_blob_sha1": "acd027003aeb3960e001e8360039c3edc366743d",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "4e8286b7413dd8b6d0c04875babb3f36505b1b82",
+      "folder": "data/194_Li1.8Fe1.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 194,
+      "spectrum_blob_sha1": "8b121deaa4a95f41883635c4c2066a6c7cde7c7e",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "29ed4fe7409f91b7e0fadbbb0eb32a3df7c2e34e",
+      "folder": "data/195_Li1.8Bi0.2Mg0.8Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 195,
+      "spectrum_blob_sha1": "f2e5b056db4fabd895de772e77497dc7cb33c5a1",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "aa0fd2b90a3f762151f608e5f5201b158f87adbb",
+      "folder": "data/196_Li1.5Mn0.5Y0.25In0.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 196,
+      "spectrum_blob_sha1": "bd2ba1239bb1d6753beae1dd92ed3bdbdcea9948",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "3ef3d8f59c4961b2001c2c1fc0975366b0b39cf0",
+      "folder": "data/197_Li1.5Mn0.4V0.25Y0.25Mg0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 197,
+      "spectrum_blob_sha1": "be967bf033a5bb8fb44504bf0e91d74fe76af0a1",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "19d61a13a65df898c829526a4b2208fbfd4f5bc9",
+      "folder": "data/198_Li1.5Mn0.5Y0.2Bi0.3Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 198,
+      "spectrum_blob_sha1": "2425dfa4e8aef2d300bf90072af1245a07e37037",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "daecb2a7449deaed2887201e5b6468cc35806c7c",
+      "folder": "data/199_Li1.5Mn0.3Fe0.2Y0.25In0.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 199,
+      "spectrum_blob_sha1": "75d8ff478f7eda2c9e14c164d92d50a722dd1f4e",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "7cb7609c1d8b8701a5b3bb0ead8a7d98fc633f38",
+      "folder": "data/200_Li1.8Fe0.6Mn0.2Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 200,
+      "spectrum_blob_sha1": "dc81339d04c65ced01e196c036fb136407c134ed",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "a9e094b7ef66409b83410be8c339ad1ab104562c",
+      "folder": "data/201_Li1.6Fe0.5Mn0.3Hf0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 201,
+      "spectrum_blob_sha1": "5e8da919e185b6b1d8fa47d3f2430449f261bb9d",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "bdb8085bbfd5daf59f4133a2dd94b19d4c6e52a9",
+      "folder": "data/202_Li1.5Fe0.7V0.1Zr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 202,
+      "spectrum_blob_sha1": "93f01a8daea6a9a6d743de71a72ec2ad72e183be",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "a9f9e5b33c46243bb88456d7fe969ea360441a22",
+      "folder": "data/203_Li1.7Fe0.7Mn0.2Ta0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 203,
+      "spectrum_blob_sha1": "bbe5f8296bc52a13834a9b3560787958b71c74b0",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "fe5d85ac4cd46d4561ebb4c1e4829ff5348a6b4d",
+      "folder": "data/204_Li1.4Fe0.8Mn0.3Zr0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 204,
+      "spectrum_blob_sha1": "adeca8303cb124f63eaf9def479f1ec3ab2b7e8a",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "71d9db68970000343dc242c662e808e81f2ef325",
+      "folder": "data/205_Li1.65Mn0.70Zn0.25V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 205,
+      "spectrum_blob_sha1": "7c64c82738b865574a37c408fdd5becdcf947a75",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "b1f6350ed191f071a6d140d287c555503f35b40f",
+      "folder": "data/206_Li1.65Mn0.70Fe0.25V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 206,
+      "spectrum_blob_sha1": "59c986bacf1f0d870e25026bc481bcdad88697ba",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "cc687ea05601eaad80718f00adc6cb30dc1ddd98",
+      "folder": "data/207_Li1.65Mn0.65Mg0.30V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 207,
+      "spectrum_blob_sha1": "6899f945201cb859b6514fbb2b0b4842ef38c11c",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "b6ed30d9441cac668086dd8bffe0db16c0c9f65c",
+      "folder": "data/208_Li1.65Fe0.95V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 208,
+      "spectrum_blob_sha1": "30cb6558af5d15248734706d72dd3826ae446e97",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "cf7f22079d114828261a374b5d751114021e76f2",
+      "folder": "data/209_Li1.60Mn0.90V0.15Bi0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 209,
+      "spectrum_blob_sha1": "3f0a6db6304d3e0afe33f71bd00f3baeaaa565f2",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "fe766205bdf496081fcaadb494b0401584024655",
+      "folder": "data/210_Li1.5Mg0.8Mn0.45Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 210,
+      "spectrum_blob_sha1": "3187fcf24b4b73faf0d72518245006b1f973966f",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "6c7d68e10bd8318a26cd6358e5ded914895cef34",
+      "folder": "data/211_Li1.35Mg0.7Mn0.3Zr0.1Nb0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 211,
+      "spectrum_blob_sha1": "0e2e44d157726ed29acfe2468c74142fd94228a4",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "52862b71c9eb6988fc08e2455ecc70e46e0f5b11",
+      "folder": "data/212_Li1.4Mg0.6Mn0.15Hf0.15Nb0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 212,
+      "spectrum_blob_sha1": "156b8167a11587b1e4f41dfa0fee3a5b6ab667fd",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "e76fe7949a28352e5ca039a08134e93acfe8c22e",
+      "folder": "data/213_Li1.45Mg0.6Mn0.15Bi0.1Ta0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 213,
+      "spectrum_blob_sha1": "25eb7b38471d6bc7a0e1d56386abb7b92616ff25",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "7db54c11c2d576f17509dacdd9d01762fa3d3c11",
+      "folder": "data/214_Li1.78Fe0.78Y0.22Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 214,
+      "spectrum_blob_sha1": "4aae312b7c370723719ea608f6320632f4735cd8",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "b3a711924db206fc71bd0766b22522d96086cd7a",
+      "folder": "data/215_Li1.7Fe1.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 215,
+      "spectrum_blob_sha1": "ba3f665bffa8a4e9b6ac8b8899742121a6feddc4",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "e569af402b01f665fcae306576c1e44de7f7fc2d",
+      "folder": "data/216_Li1.6Fe0.9Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 216,
+      "spectrum_blob_sha1": "55a6ee562fe7b81150fa1c1ab6b1c00f7aae29ac",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "76e930e05470294be51da20d2045a57b26fa2784",
+      "folder": "data/217_Li1.9Fe0.525Zn0.525Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 217,
+      "spectrum_blob_sha1": "999a4c7a67f979d0990304443a077d61d07c4fc3",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "2fbc75b41a48e9e83bd88053da217988c4fbf99f",
+      "folder": "data/218_Li1.6Mn0.6Sc0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 218,
+      "spectrum_blob_sha1": "7b2352a351a857488ceaded90dfbf459767d9fdc",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "84fdacc12ef9c4ae2bedb837895880cf480f545c",
+      "folder": "data/219_Li1.75Mg0.7Y0.2Nb0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 219,
+      "spectrum_blob_sha1": "6ac0cba0a258d3cf76fa97fce4b392a801b6eabf",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "09e6787801c1c935a6eefd96b150b5e4cf01e8ac",
+      "folder": "data/220_Li1.5Co0.5Cr0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 220,
+      "spectrum_blob_sha1": "a1e6ad632265e927e9a39c73f167587fa7b78070",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "1bedd15a380fbb0a566c6557b28a96b69d65de81",
+      "folder": "data/221_Li1.5Mn0.5V0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 221,
+      "spectrum_blob_sha1": "f75aded93f7dc8667134dc758f48186e29012ca4",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "874efce6704061fef40f79fefb40ff4544d38d07",
+      "folder": "data/222_Li1.5Mg1.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 222,
+      "spectrum_blob_sha1": "d39c493e13cf90bd5b4be68e1073257403bbe728",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "4381a3137cd31a2713e2186f377d49506c5cb247",
+      "folder": "data/223_Li1.2Mn0.9Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 223,
+      "spectrum_blob_sha1": "4cac46b348f682b83b5ecf3cb42999f1d2310e08",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "6d346fd8a4e5f856f249fccc48f80d2006fa8459",
+      "folder": "data/224_Li2Zn0.5Mn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 224,
+      "spectrum_blob_sha1": "3bccd71ffdcf22e4455ebb9dad5177dc94383797",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "588639d8e0abf268223cc3238e363da1c20d68c2",
+      "folder": "data/225_Li1.2Mn0.5V0.6Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 225,
+      "spectrum_blob_sha1": "d535d0aef31ba52fdef6bd985ecc2558b31b4440",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "a9941d04df96caf61b749185b493169137b19f03",
+      "folder": "data/226_Li1.5Mn0.3Fe0.2Y0.25In0.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 226,
+      "spectrum_blob_sha1": "1716fb994e6dad82b17ba35ed91973cc255bf759",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "82dc252becd0feb30135fde40e7213ab98461319",
+      "folder": "data/227_Li1.4Fe0.8Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 227,
+      "spectrum_blob_sha1": "eafcf8f217b072c8e142f4f7e424be39a874ea53",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "687b6ea86ba0afc105d98504b7d3a9f9f10b63f6",
+      "folder": "data/228_Li1.8Fe0.55Zn0.55Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 228,
+      "spectrum_blob_sha1": "f3d381e47cdef2a007288754e8f2463aec04888f",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "d321762594bd416d54ef643fe747e4931a60a8ee",
+      "folder": "data/229_Li1.5Mn0.7Y0.2Ta0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 229,
+      "spectrum_blob_sha1": "502de3d2986d14f6276aea9d9dd18049d172eda3",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "9db8611cb30db6a6b425a32d73708547d82d18f2",
+      "folder": "data/230_Li1.65Mn0.65Mg0.30V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 230,
+      "spectrum_blob_sha1": "44e35b254c511a0bbc45eb28c5f37bbad25ad4b1",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "ce9aace4e3cb5085282b8e3123d91d8c3840093f",
+      "folder": "data/231_Li3YCl6",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 231,
+      "spectrum_blob_sha1": "2dc74c7a700cebdc4d3da7615e3a3744864f0fea",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "15cf8816e36eaf5f42c533d5bc6ae7835f40012d",
+      "folder": "data/232_Li1.5Mg0.3Ni0.2Y0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 232,
+      "spectrum_blob_sha1": "8e13ae22a6892e80c1de957265b3e8549fb43dea",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "8dcf06007ff2abfce71b2979a8cd55bf3d104db9",
+      "folder": "data/233_Li1.6Fe1.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 233,
+      "spectrum_blob_sha1": "52355508ff0e44baf0dd1cc11697d9e35d05d5e6",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "fa331c7ec362bbd9897fd50abfc98e6c13054954",
+      "folder": "data/234_Li1.6Fe0.9V0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 234,
+      "spectrum_blob_sha1": "ff292f4ecb90e19cdc323b2e360f14af0d3f377e",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "5f7afbfeb9abb86fd26d7e5b2090a917f31b075e",
+      "folder": "data/235_Li1.8Bi0.2Ca0.2Mg0.6Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 235,
+      "spectrum_blob_sha1": "c43e71b82e14042c3c556cae77d97ef37a135057",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "c5b626c2b3d39dbceca2ab0c5a8c442929fcc0fa",
+      "folder": "data/236_Li2Co0.5Zn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 236,
+      "spectrum_blob_sha1": "cc7783e676e385c3291e56f3a7c45b699db7665e",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "f92c87ac41646a50986f102217b80cabd173c04c",
+      "folder": "data/237_Li1.85Co0.425Fe0.425Sc0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 237,
+      "spectrum_blob_sha1": "c197f41ad42a9002cfe18f8b58839f3d0586249c",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "1f86e10e814f7d34e9736935a83fe5e871ed3054",
+      "folder": "data/238_Li1.8Mg0.8Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 238,
+      "spectrum_blob_sha1": "f5c60acba22c80009c50f56ac2fb24968b17487a",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "23f9c8e7961d176d8cc0f3d9457dc6a749482bf3",
+      "folder": "data/239_Li1.5Mg0.7Zr0.2Sc0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 239,
+      "spectrum_blob_sha1": "bf2ff11524356a54b4fcd937d375d9f3ea24f222",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "0ff0592aa67208043c867be0ee638b8575578820",
+      "folder": "data/240_Li1.875Mg0.7Y0.2Nb0.025Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 240,
+      "spectrum_blob_sha1": "65e30a2816fda418ef841d7e855ecbffd6a60ea1",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "9b6e62eced5b209d008251f13fdfdbef2d9592d9",
+      "folder": "data/241_Li1.4Mg0.8Ta0.17Sc0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 241,
+      "spectrum_blob_sha1": "9f8925798ba190358c71c3ae4aa604a8b3cbe706",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "8efbd9e7680af9c8ca4c986780dd5d9656febba3",
+      "folder": "data/242_Li1.5Co0.4Zn0.1Cr0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 242,
+      "spectrum_blob_sha1": "9684487c91d8d2a96ac92b15582756f4da6ae0e3",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "99385df43dda687227d483413eae57bc0af4ec4b",
+      "folder": "data/243_Li1.5Mn0.6Bi0.35Ta0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 243,
+      "spectrum_blob_sha1": "d6ccd89be8b2a39a8b01ed688a0f7b86b3257336",
+      "temperature": 300
+    },
+    {
+      "eis_blob_sha1": "df43e0427d98eb92567752e30a238717fd7880a0",
+      "folder": "data/244_Li1.5Mn0.5Bi0.3V0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 244,
+      "spectrum_blob_sha1": "1af83b85b1dfbb07f9afe912ad435b5678a4e4d0",
+      "temperature": 300
+    },
+    {
+      "eis_blob_sha1": "806fb2506e2b6b2f20a942d2e7e035731a65830d",
+      "folder": "data/245_Li1.7Mg0.35Sn0.55Nb0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 245,
+      "spectrum_blob_sha1": "f1c9f4517986ef0692cd2ec56437749852072d34",
+      "temperature": 300
+    },
+    {
+      "eis_blob_sha1": "4d8e98e5ddcc9477520ec93762d05ac0bcffabb8",
+      "folder": "data/246_Li1.5Mg0.6In0.3Zr0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 246,
+      "spectrum_blob_sha1": "b5aa62c2ad9b41bee60f1e873cd488008ed5babf",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "7afa1ff2829c4619aa29f682960c0317c9d3330b",
+      "folder": "data/247_Li1.5Mn0.65In0.25Zr0.05Ta0.05Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 247,
+      "spectrum_blob_sha1": "ed495ad083f2fee37d39d54c07fbf2509ecffe94",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "8b889f2b2d6b4752a281b6c82b2df8b86f585f18",
+      "folder": "data/248_Li1.7Fe0.7Zr0.2Cu0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 248,
+      "spectrum_blob_sha1": "974d6e523cde62f26714eb980df508be29ed3ef3",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "eaaa660f72faf436f2256a4be1bde84941826874",
+      "folder": "data/249_Li1.7Fe0.7Nb0.15Cu0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 249,
+      "spectrum_blob_sha1": "305eac8d5d6c63d7b834ea0549d5e5899ede2cdf",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "77329b9b8b08d903efa53fcb81bc95c341c3c31d",
+      "folder": "data/250_Li1.8Mn1.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 250,
+      "spectrum_blob_sha1": "3a7e81ea2bfca37000f601b23880c0f209d7a49a",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "983f9f2d09d6207d4c37cdba8888782c10995725",
+      "folder": "data/251_Li1.65Ni0.75Cu0.10Ta0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 251,
+      "spectrum_blob_sha1": "8337c8b921785c957f96ebe27485f981119a7de1",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "8f130061d29823e49f5d730511b36f73f1c5637d",
+      "folder": "data/252_Li1.65Co0.75Cu0.10Nb0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 252,
+      "spectrum_blob_sha1": "55b5220f6e01b303ec3d5efb747514d4b96b08ac",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "9672cea04f77b2d98c2a553d0760f3663e60b2be",
+      "folder": "data/253_Li1.4Mg0.65Cu0.15Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 253,
+      "spectrum_blob_sha1": "02b8a5a9bf97de2d3df277762979d31f2cbe5dde",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "71beaa52905ec39b293859226e84d8e209a9b0fc",
+      "folder": "data/254_Li1.5Mg0.7V0.2Nb0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 254,
+      "spectrum_blob_sha1": "225238132d42f2fc1903d0ca7230100d923f3a90",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "b3d94bb29a644593dc22c4aa442bfe2373037203",
+      "folder": "data/255_Li1.6Mg0.6Ni0.2Hf0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 255,
+      "spectrum_blob_sha1": "108b2b6805e49f7d1bfb2268d1461ea6d3e2b821",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "ec2138afd907ac221433bf9732cf93dbc9ace312",
+      "folder": "data/256_Li1.6Fe0.6In0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 256,
+      "spectrum_blob_sha1": "fd5380c202ce2334b9d88d7af63e464fc8b588cf",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "678f56a1e6ae6ae542a2973fa1d42244d73a01a3",
+      "folder": "data/257_Li1.8Ni0.8Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 257,
+      "spectrum_blob_sha1": "85d5f1f49bdc4400f8eeb074c61661de815716e7",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "558f06fdef600ace50c4853fc8bb6ec03a7606ba",
+      "folder": "data/258_Li1.70Ni0.80Zr0.10V0.10Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 258,
+      "spectrum_blob_sha1": "a55fb8f8a8e7e3fea6f2af635115f87fb96ea013",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "f48d613d1f1d838da36bf8a91d274184126495ff",
+      "folder": "data/259_Li1.60Ni0.80V0.10Ta0.10Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 259,
+      "spectrum_blob_sha1": "8935631124694cd3cb6523b7000845d02ead0581",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "5dd806bc57766e42076bc54c575850d2fac81311",
+      "folder": "data/260_Li1.6Ni0.6V0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 260,
+      "spectrum_blob_sha1": "7ac3887133b73a4ed106d6bc055c8abf15e1c6ca",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "3789515cc0dd9ec92c69131034e4f56382d41709",
+      "folder": "data/261_Li2Co0.25Mn0.75Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 261,
+      "spectrum_blob_sha1": "2f6f5086508d7d1621a4033035e6ce8f115fb17a",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "71510605a832fc205b88ac9c799f504e22db810e",
+      "folder": "data/262_Li1.5Mn0.5Y0.25In0.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 262,
+      "spectrum_blob_sha1": "0d1ef1ffaff0404cf9c00d3f8d90227ad7a7331d",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "0528d56a4611fd532f735ab9ae3542c34407bd13",
+      "folder": "data/263_Li1.65Mn0.70Fe0.25V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 263,
+      "spectrum_blob_sha1": "1c0f72da3dc093d30102544fe28869dcc846ff07",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "b27e542a3e3b3d8a6b06ec77343ae31c878be8ca",
+      "folder": "data/264_Li1.8Co0.4Fe0.4Sc0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 264,
+      "spectrum_blob_sha1": "f6edf754b26eb2c2306adc7918c43e1a451d3954",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "30567eca03796213fc7845cc753fee168e793c1b",
+      "folder": "data/265_Li1.9Co0.525Zn0.525Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 265,
+      "spectrum_blob_sha1": "04f1d968ff4f636d3a6f7d5114c4aa603554a51d",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "15e4b49baaab8720b57dd5ed4d99339465c81daf",
+      "folder": "data/266_Li1.4Mn0.4Sc0.6Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 266,
+      "spectrum_blob_sha1": "832f12123504f4ba3702f6402bcd14945b68c15f",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "2e727a773c92a176fe9e67260b22fc6b19318fd3",
+      "folder": "data/267_Li1.7Fe0.7Y0.3Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 267,
+      "spectrum_blob_sha1": "4676858ace3619fe27173612d8351c56f3627636",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "f10145b0607b4d36cfe567661046a371a6d0775e",
+      "folder": "data/268_Li1.4Fe0.8Mn0.3Zr0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 268,
+      "spectrum_blob_sha1": "4cf7332f49d89400cb098e7a3c91ef8ca3302275",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "e02c772677f73cfe8a304a605f483cd38432078c",
+      "folder": "data/269_Li1.4Mg0.8Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 269,
+      "spectrum_blob_sha1": "e3e5a01dccf3fad47b270f470e3b1d743dfabd1a",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "a8087c309093d2a9f39dd54ee6ab6c4e9ff5e548",
+      "folder": "data/270_Li1.8Bi0.2Ca0.1Mg0.7Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 270,
+      "spectrum_blob_sha1": "2a501625a20207656bc77fefdd3a495e76d3e8c2",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "70978e369ecedd8af1032faeaa56735c62ae9b6d",
+      "folder": "data/271_Li1.5Ni0.5Y0.25In0.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 271,
+      "spectrum_blob_sha1": "25d88d763b1a8d0e80d675cf0f5ecac939c0c062",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "b29c38f2796948622cb21bf286a1df4978bdc64b",
+      "folder": "data/272_Li1.6Ni0.6Y0.2In0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 272,
+      "spectrum_blob_sha1": "111882fd679e08c51e6f892fcc4861b1b9dbd05f",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "3f713826b57ed91ee4d44622aea03f34f5874737",
+      "folder": "data/273_Li1.4Fe0.7Mn0.1Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 273,
+      "spectrum_blob_sha1": "f2f8d7952da8df694bb5c34083262c1849d6d8a7",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "f3f239321e7437c8d7642a9fa56eb3cfeb5e0728",
+      "folder": "data/274_Li1.8Mn0.8Bi0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 274,
+      "spectrum_blob_sha1": "9f0e21a65f225969bdce398fda19c17bec7ca159",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "dcd41698a307a8512a3c29b99d8dc446f0c08f9f",
+      "folder": "data/275_Li1.6Mn0.8Hf0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 275,
+      "spectrum_blob_sha1": "7a9a5f17347bf43123771228bf66f590bbcdb9f3",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "a0855eae0b95084eb788e8b5ca82890970a7a252",
+      "folder": "data/276_Li1.6Mn0.8V0.1Nb0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 276,
+      "spectrum_blob_sha1": "bd3c5884bfb11e84596519627be1144d3ef79803",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "acfd24ddfe1a3efda4c0c706be63108991ddd9f3",
+      "folder": "data/277_Li1.6Mg0.6Cu0.2Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 277,
+      "spectrum_blob_sha1": "1fa867bb303f92763703c5a062e16ef016788066",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "105aeb73714510bde55186d852558c8a83cefdf6",
+      "folder": "data/278_Li1.8Mg0.8V0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 278,
+      "spectrum_blob_sha1": "4c196eaa9676678727b90d675c0e032861a0d0b6",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "cfb551be8352ea26e030781837d169ec619b6121",
+      "folder": "data/279_Li1.8Mg0.6Sn0.2Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 279,
+      "spectrum_blob_sha1": "9cb3470d9a3cc6383307cb3758095a52ecb53a2a",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "e9606315f8e23e5eb9376d0ecc8d74af89cc713c",
+      "folder": "data/280_Li1.4Mg0.6Bi0.2Zr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 280,
+      "spectrum_blob_sha1": "0cd33fac28666bec6b18b21ef1bc5a74780853f4",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "9e4b001345d7532e3d9bb0dc9eaa46e8ab5c1dfc",
+      "folder": "data/281_Li1.6Co0.8In0.1Ta0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 281,
+      "spectrum_blob_sha1": "660ac19642b003abe936e92676ff9bb6705f60e9",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "6a9909885d3320432878d2b1c1cb204d7817d4b9",
+      "folder": "data/282_Li1.5Fe0.5Y0.25In0.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 282,
+      "spectrum_blob_sha1": "161d90883fd54a7ae7b90dfb1838ad0261febf97",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "c9f00cd1ee142cbb2e2be541d99efeb7442c4718",
+      "folder": "data/283_Li1.7Mg0.35Mn0.35V0.3Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 283,
+      "spectrum_blob_sha1": "15af7c30a2a72606c0a003ad7cddd6a75c7c78bc",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "c2a47ce74027fee69346ad9967cd850cfaff425c",
+      "folder": "data/284_Li1.7Fe0.62Sn0.2Ta0.06Y0.12Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 284,
+      "spectrum_blob_sha1": "0f2d64f8583c64583f84dd6f5112f8b6f022b02b",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "cccd80ef4deb9780ef0be4091a7c0ec8f7c394f1",
+      "folder": "data/285_Li1.9Fe0.9Bi0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 285,
+      "spectrum_blob_sha1": "e7e25004a8a6fca22424400a70b8a1eeb9df1a56",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "f74a7c21275858b2d73396b0ad6f769126bcdd8f",
+      "folder": "data/286_Li2Zn0.5Mg0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 286,
+      "spectrum_blob_sha1": "30cd5251b1e92df72a18c491f6c2aadb5f27e722",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "e69853d4e534a87b8cf654308e416646a0617cb9",
+      "folder": "data/287_Li1.8Zn0.55Mg0.55Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 287,
+      "spectrum_blob_sha1": "c570700fa3eb95f0c8bca12139efbba764227a03",
+      "temperature": 350
+    },
+    {
+      "eis_blob_sha1": "296b4c06a7053ecb2dc197504dd535f20a1ba2be",
+      "folder": "data/288_Li1.5V0.2Mn0.2In0.1Fe0.6Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 288,
+      "spectrum_blob_sha1": "f4e3590f87e93be4c40db001eef531889c3b524b",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "05fd3ccbbd4e66adbec5bca0d7d2056290b5c574",
+      "folder": "data/289_Li1.7Fe0.1Mg0.3Mn0.6V0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 289,
+      "spectrum_blob_sha1": "35559a7d951a2aa9f3ff2e5cf9be70c1137e71a9",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "0a5339cc950a33c2abfbff29acc3bbce2918425c",
+      "folder": "data/290_Li1.4Zr0.1In0.2Y0.2Mn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 290,
+      "spectrum_blob_sha1": "179768d074a4119063e74b817486891a38877fe4",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "266a608dcafa45ce15c22804091f2353c17035b4",
+      "folder": "data/291_Li1.3Mn0.1Zr0.2Y0.3Fe0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 291,
+      "spectrum_blob_sha1": "8f8d1435dd4934b4b26f9257df08fedad9d5dabf",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "92e18bf7001d795a01275aa0659413a7f6e80356",
+      "folder": "data/292_Li1.4Hf0.1Mg0.3Fe0.5Mn0.3Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 292,
+      "spectrum_blob_sha1": "29da9ae695844392d99c7a6f51914028082b4055",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "fc2b4039b9fa32d53459ced09c755a2bd6c08ae6",
+      "folder": "data/293_Li1.8Mn0.2Fe0.6Mg0.1Zr0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 293,
+      "spectrum_blob_sha1": "7698c3d3ce355d9b10e8add91cb53c042bfd215c",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "4c7a470b9869563b558a031dd85844645d878d2d",
+      "folder": "data/294_Li1.5Mg0.1Mn0.4Ta0.1Fe0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 294,
+      "spectrum_blob_sha1": "9cff86d06e932b4ddfee8d4181c51af8d44c4f20",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "46cd77f15b24f6f9b467167a86f0b8b6f7d2e466",
+      "folder": "data/295_Li1.8Fe0.7Cu0.1Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 295,
+      "spectrum_blob_sha1": "6f93932e4dd02e05d114084ab90fb8c423e57137",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "c923e76859c32dd1b763a9f271120a912b46c79a",
+      "folder": "data/296_Li1.7Fe0.8V0.1Hf0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 296,
+      "spectrum_blob_sha1": "069ed7c2b8a36b6620135be88212400fddf9aa15",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "b294e06b53f291445ca07f3a9e65d557df17877d",
+      "folder": "data/297_Li1.3Zr0.2V0.5Fe0.1Mn0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 297,
+      "spectrum_blob_sha1": "2b653fbce7f779a4d1ddecb64cae36075fef1858",
+      "temperature": 300
+    },
+    {
+      "eis_blob_sha1": "5a48e8cfdf3647612ae24ad107f8d9e11f4fe0fa",
+      "folder": "data/298_Li1.4Mn0.1Ta0.1V0.5Fe0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 298,
+      "spectrum_blob_sha1": "3fdcfec8a4d275e993bf57a2732e0995b0ad43fd",
+      "temperature": 300
+    },
+    {
+      "eis_blob_sha1": "457b0186123f9f7f3a958eedb954c3e4bd81bbc7",
+      "folder": "data/299_Li1.4Fe0.4V0.6Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 299,
+      "spectrum_blob_sha1": "e8e23d8d7312b0a99e2ede4fb4d0e179bae3d390",
+      "temperature": 300
+    },
+    {
+      "eis_blob_sha1": "c524070d4151319f7d43e838ceab047fb67ad433",
+      "folder": "data/300_Li1.8Mg0.1Fe0.1Ta0.1Y0.1Mn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 300,
+      "spectrum_blob_sha1": "c98ba82df5d0561045e8f3d1a21ca7229d29126c",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "78d009312da2e0aaa5d8b807937fe0fa5658d492",
+      "folder": "data/301_Li1.2Mn0.6Zr0.2Fe0.1Co0.2Mg0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 301,
+      "spectrum_blob_sha1": "c858672b85a2511e7b0e3c4d1d83cd8c086a7ad1",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "433459436d1f295334813450cf875fc9f9229630",
+      "folder": "data/302_Li1.5Fe0.3Nb0.1Mn0.1In0.2Mg0.3Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 302,
+      "spectrum_blob_sha1": "b69bf56cc7c1f47da12cf215327c5b0d9b50b895",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "4d46b950693a46ab3778b4fd37f8b0296a43dcb4",
+      "folder": "data/303_Li1.5Fe0.4Cu0.2Y0.3Mn0.1Mg0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 303,
+      "spectrum_blob_sha1": "ac95df7189554903df286c8db83582eb6cf701a4",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "fb35071a7c2843aaf928f773012b0ed640d01cac",
+      "folder": "data/304_Li1.5Co0.2Nb0.1Mn0.4Cu0.1Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 304,
+      "spectrum_blob_sha1": "73e99c57ad0364eec9cd7ebb481bc0122e637126",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "895bb2d8e97e2fad092a2c7e62679367cff6b9dd",
+      "folder": "data/305_Li1.4Mn0.3Zr0.1Ni0.1Nb0.2Fe0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 305,
+      "spectrum_blob_sha1": "b6a4997563c0b95880d7b1a1647fab8ac5826ebd",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "db26eabb9eb36c871ada9be52edf4ecb83f1103e",
+      "folder": "data/306_Li2Cr0.5Mn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 306,
+      "spectrum_blob_sha1": "0bd7659a7987ce30af1654b0a5faff92c5eb3180",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "c7bf8d61f9cdce2d9a057d3d542caf29c30da883",
+      "folder": "data/307_Li1.6Mg0.6Cu0.2Nb0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 307,
+      "spectrum_blob_sha1": "6245941171c1ea228aee3f37cf831b0a19ef3d0f",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "0eee577d95b590f08a69c675adbd560ec2830121",
+      "folder": "data/308_Li1.8Bi0.2Mg0.8Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 308,
+      "spectrum_blob_sha1": "9f04ea3a137685aa7b7c0571167ff6c9172aa597",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "1eacedc81d72c98ce7bb29676f3bf3f77ec0b73e",
+      "folder": "data/309_Li1.5Mn0.5Y0.1In0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 309,
+      "spectrum_blob_sha1": "cb0393e30b2546615a6f3d1442eebee9fbf0cec7",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "c4d915e0e0a75909820cf10351c459c7487fc606",
+      "folder": "data/310_Li2Zn0.5Mn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 310,
+      "spectrum_blob_sha1": "a060d0ba0984620b37545cbb9015d5fd46387f9a",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "b38ff741420588884da6319f9b9814b53fc62a60",
+      "folder": "data/311_Li1.5Mg0.5In0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 311,
+      "spectrum_blob_sha1": "e9445ade17ad86e2a254bc28a7d0d30f37389ba0",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "67df7b1479f0798292734079360f7950c83bc759",
+      "folder": "data/312_Li1.6Mg0.6Y0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 312,
+      "spectrum_blob_sha1": "0a485226d5d65b963d79ddc2254b2837f212cb2e",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "63e0ef3cf6ac6b2f26cc2a4723267a777b375799",
+      "folder": "data/313_Li1.4Mg0.8Ta0.1Nb0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 313,
+      "spectrum_blob_sha1": "7d9701fa0e286d5f235b7a3aefbf0e6c3f788a47",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "f7806debbd85878ee9cb478cd6be395cb3447e6a",
+      "folder": "data/314_Li1.73Mn0.81Nb0.04V0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 314,
+      "spectrum_blob_sha1": "0ce9625b5e060732f775af73181b3c0312f466c5",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "6e1a8c4c259ddb56d0a6395fc6b00d99de1a47b9",
+      "folder": "data/315_Li1.4V0.1Ta0.1Hf0.1Fe0.4Mn0.3Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 315,
+      "spectrum_blob_sha1": "9cbd4caaff70c2d4690952b77b18c294568725f8",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "55e2d0d66db3de3e064c761103080718eccc65de",
+      "folder": "data/316_Li1.6Ta0.1V0.1Fe0.1Mn0.4Mg0.3Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 316,
+      "spectrum_blob_sha1": "a064cf798e4a27410902133b3fbd2fec939e46a7",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "4fb014a2cff258ffeb742c69940cdead59454bc0",
+      "folder": "data/317_Li1.6Ni0.4V0.4Zn0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 317,
+      "spectrum_blob_sha1": "4c89af6617e2baa1ad804518f50a28eeb4e72cb1",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "4c172e50d732500d6466fba9249afead8699091b",
+      "folder": "data/318_Li1.45Mn0.45Sc0.55Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 318,
+      "spectrum_blob_sha1": "77de23a96c7b37a8cadf17eb11cd9dda68e3c195",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "48f445facd9efbaeb5623c00a5ce5ead5d3feac4",
+      "folder": "data/319_Li1.7Fe0.85Y0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 319,
+      "spectrum_blob_sha1": "df665c3a036644e80209d86900d471f9ebc57d9f",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "2d662f08945505c85565083d3daf94de3a22bece",
+      "folder": "data/320_Li1.4Fe1.1Zr0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 320,
+      "spectrum_blob_sha1": "51864c0b6ecd5f4af2c54441d0bb91cbcec55880",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "7f58b856ef2e253d0f1c61bd33b045deedc3e517",
+      "folder": "data/321_Li1.5Fe0.5Y0.2In0.3Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 321,
+      "spectrum_blob_sha1": "56f97c683f6bc2105f67e9110d801256bae15e6d",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "089a06d2e94e0faa62b80a570c8310155a9ad283",
+      "folder": "data/322_Li1.75Co0.375Fe0.375Sc0.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 322,
+      "spectrum_blob_sha1": "c4d10d0a836dc9b7fc5bb1e3acb82cf3400cf0f0",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "dfe88125d1116991c7ec67a33b05fb37478669bd",
+      "folder": "data/323_Li1.8Nb0.1Fe0.4V0.1Co0.1Mn0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 323,
+      "spectrum_blob_sha1": "4e9db4425c3fdf3e89f090bcd5721709b19b2485",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "59fc8bc437c549f1ace5a188e7a5da5074c3b6b4",
+      "folder": "data/324_Li1.5Mn0.25Fe0.25Y0.25In0.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 324,
+      "spectrum_blob_sha1": "db61a81480cbbed8b341ad5a1413f69d9568a5ba",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "7d9f5edd20c9cc507079db9de8c79fedf1ae3d7f",
+      "folder": "data/325_Li1.3In0.1Fe0.7Mn0.1V0.1Nb0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 325,
+      "spectrum_blob_sha1": "f39f25fa4d47aa01f5d9658f5d1d4cd3af073387",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "380c91a6e39b53e2733cd76181065658f5b965f5",
+      "folder": "data/326_Li1.7Co0.2Mg0.2Fe0.3Nb0.1Mn0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 326,
+      "spectrum_blob_sha1": "f4c86e82331b0e5b398b9b0291be5f29c7a5ca3d",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "079fc26dd8f7968383f12c0190fa62f64e8c00b4",
+      "folder": "data/327_Li1.6Co0.2Zr0.1Cu0.2Mn0.3Fe0.4Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 327,
+      "spectrum_blob_sha1": "8cda408c667843808866b125f45f959823ee00fc",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "2089b42f8aebb2a39ceb6bd2b1d1f7603dcae4dc",
+      "folder": "data/328_Li1.4Co0.1Mg0.4Hf0.1Fe0.2Zr0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 328,
+      "spectrum_blob_sha1": "b38cc14539802d302579994440bac7e57a6d90e9",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "59af21250ea2561f59dd45417b78b24f0af71d18",
+      "folder": "data/329_Li1.3In0.4Co0.1Nb0.1Mn0.3Fe0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 329,
+      "spectrum_blob_sha1": "23114f793f166eb27a05faff4e36ed16d0c813eb",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "813bd52b723eca36e1adccf8ec6443b08c4ced4e",
+      "folder": "data/330_Li1.2Mn0.1V0.1Mg0.3Fe0.1In0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 330,
+      "spectrum_blob_sha1": "6073d18813cd6a2ef3639739640874db8a874971",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "06811c9598c9d4c92b71bb77ebeb9958f927042c",
+      "folder": "data/331_Li1.9V0.1Mn0.1Zr0.1Mg0.5Fe0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 331,
+      "spectrum_blob_sha1": "8d74a6ee7c073214c1cac3b5f8c8fa4cfca51cce",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "f24b35e69a7722a30c7bee4a6243446b2e0f4a8f",
+      "folder": "data/332_Li1.4Mg0.2Cu0.1In0.2Fe0.2Mn0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 332,
+      "spectrum_blob_sha1": "7956b7e16898c132d4103c4d560e6161ae636614",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "8c9a7bbc86f172fe1239a36a79d87290fd408f31",
+      "folder": "data/333_Li1.6Mg0.1Cu0.1Co0.2Ni0.2Fe0.6Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 333,
+      "spectrum_blob_sha1": "e60464de2807baf75aef3bf5f7504b5728f34e7b",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "a0ab86ab74889c1eacf272f545bde6647d4e220f",
+      "folder": "data/334_Li1.2Mn0.4Sn0.1Ta0.2Mg0.3Fe0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 334,
+      "spectrum_blob_sha1": "ccd9b742bd4dfa748d52eda2a8bb74a94155bec0",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "5ad68178ae0d9ce13c723286da32248209c1c402",
+      "folder": "data/335_Li1.3Mn0.2Fe0.3Zr0.2Ta0.1Co0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 335,
+      "spectrum_blob_sha1": "5f2876e6080528b0891e1fe69409fcfb3226235f",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "7cb6174b808ded14477dc72b0def944f8adc3b59",
+      "folder": "data/336_Li1.6Ni0.3V0.4Zn0.3Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 336,
+      "spectrum_blob_sha1": "1f57f75b0a9e725e0ac57c4f9a85c076764f2d93",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "e6cf8fb55214923366e53b7d12e663ac97cd75e5",
+      "folder": "data/337_Li1.5Mg0.5In0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 337,
+      "spectrum_blob_sha1": "adde504d0ea6c71a44fa53ae85d7bfb994a4ab15",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "2e081fd0a38625b2499921852c7249f363a20595",
+      "folder": "data/338_Li1.9Fe0.525Zn0.525Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 338,
+      "spectrum_blob_sha1": "5d9ee5c2a67f193ef84ab78d6e0463380fcf1d8d",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "7092dfe8b6dde26ccfda4b0094152abffa8aca21",
+      "folder": "data/339_Li1.5Zn0.75Zr0.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 339,
+      "spectrum_blob_sha1": "33fab6a995eb94c15dd482522184ba5bf00243ac",
+      "temperature": 450
+    },
+    {
+      "eis_blob_sha1": "a1512da1ea343a079fbacca62cb41145e6694082",
+      "folder": "data/340_Li1.5Mg0.6In0.3Zr0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 340,
+      "spectrum_blob_sha1": "afb23c1f7ac5a9abc0ae31bd6125c45d2b58925c",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "337362765529878f8a57dda200f4051a10c06abe",
+      "folder": "data/341_Li1.4Mg0.8Ta0.1Nb0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 341,
+      "spectrum_blob_sha1": "f4e79809e08c9d7121b7b454e571f2511bdfa66f",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "056aa4236ba5e6285861db14f54293c44eb4ecc9",
+      "folder": "data/342_Li1.45Mn0.51Sc0.51Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 342,
+      "spectrum_blob_sha1": "f5f076fc468888d8a085a7c47475073a79e6cea1",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "69decb91386b3340e3df7d664cbdf029732fb626",
+      "folder": "data/343_Li1.7Fe0.7In0.3Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 343,
+      "spectrum_blob_sha1": "8ef8cb77d9372bccfb62ab55707cbf4a36b017c4",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "c04039f3f00ab67127cc3ccf7892f661406896b7",
+      "folder": "data/344_Li1.4Fe0.65Mn0.45Zr0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 344,
+      "spectrum_blob_sha1": "496f2ba292e74f03677c0c653126e68d3593ea2d",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "f67e0bfba598725b155272189d0f1cff2cdcd548",
+      "folder": "data/345_Li1.5Fe0.5Y0.25In0.25Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 345,
+      "spectrum_blob_sha1": "5b296664633577a0abbfe218dd7730f085e31053",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "6b2ee4c00b04e61c2c5c6cf67480db962e836585",
+      "folder": "data/346_Li1.8Co0.475Fe0.475Sc0.1Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 346,
+      "spectrum_blob_sha1": "aac6623b0422d931949ea3baeac3f79cb1862e1b",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "62417d362ba40554c1383f471865764d8e445560",
+      "folder": "data/347_Li1.8Co0.55Zn0.55Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 347,
+      "spectrum_blob_sha1": "6bdeb12ca89711799ab9e474804ae130e8c45ce4",
+      "temperature": 500
+    },
+    {
+      "eis_blob_sha1": "813c3783b12a4c27b6c049d6f617cee2c17d78b1",
+      "folder": "data/348_Li1.4Fe0.2Mg0.6Ta0.2Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 348,
+      "spectrum_blob_sha1": "fc04013e1bce48f5392c4bc5b34339251ca37aeb",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "dd3b10a6edb18ad96b7fae942b096ee0f9147fe3",
+      "folder": "data/349_Li1.5Mn0.5Y0.5Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 349,
+      "spectrum_blob_sha1": "d486442568648c931136e1d06777e5558bded1fc",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "afe5c068d72b0cd57b1108a6c0d52bf9fcc277e9",
+      "folder": "data/350_Li1.5Mn0.3Fe0.2Y0.35In0.15Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 350,
+      "spectrum_blob_sha1": "37b6f607867e2c0cd7871b753c1cd1a376523d09",
+      "temperature": 400
+    },
+    {
+      "eis_blob_sha1": "f54ef7b8d323ddd6c557c12494d248dc5826d3e7",
+      "folder": "data/351_Li1.88Fe0.88Bi0.12Cl4",
+      "native_grid": [
+        10.00943322,
+        99.99442286,
+        8282,
+        "counts"
+      ],
+      "sample_id": 351,
+      "spectrum_blob_sha1": "e97c2f0b8e2a2e4fd6825975bf7a06be0f8f6891",
+      "temperature": 400
+    }
+  ],
+  "repeated_recipe_keys": 0,
+  "repository": "https://github.com/CederGroupHub/alab_gpss_public",
+  "schema": [
+    "sample_index",
+    "composition",
+    "synthesis_temperature",
+    "ionic_conductivity_room_temperature (S/cm)",
+    "batch_number",
+    "provenance"
+  ],
+  "scope": "Full raw XRD grid/literal-value audit and EIS blob inventory. The independent objective is the publisher's corrected index value. No optimum, fitted models or regret were computed.",
+  "targets_with_batch_number": 263,
+  "temperature_setting_counts": {
+    "200": 1,
+    "250": 4,
+    "300": 9,
+    "350": 14,
+    "400": 167,
+    "450": 85,
+    "500": 72
+  }
+}

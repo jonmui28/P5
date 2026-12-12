@@ -1,0 +1,45 @@
+{
+  "experiment_number": 107,
+  "locust_job": "190299",
+  "reviewed_overview": "Experiment 107 compared 6, 10 and 15 paired starts within the same 20-property horizon across 96 synthetic worlds. Relative to six starts, larger starts supported lower absolute XRD-assisted final regret in 0 of 16 comparisons. The XRD advantage increased against both controls in 0 comparisons, and both conditions held in 0. XRD met the 0.05 target-SD practical margin against both controls in 0 of 24 geometry, start-size and descriptor combinations.",
+  "practical_combinations": 0,
+  "larger_start_absolute_wins": 0,
+  "larger_start_xrd_advantage_growth": 0,
+  "larger_start_both": 0,
+  "practical_excluded": 10,
+  "practical_unresolved": 14,
+  "coverage_check_supported": false,
+  "representation_narrowing_supported": false,
+  "covered_six_active_means": {
+    "10": {
+      "fixed_independent": 0.44610554457187596,
+      "fixed_informative": 0.34085181296555306,
+      "fixed_shuffle": 0.4593787973474308,
+      "latent_benchmark": 0.35988585552191443,
+      "pca_independent": 0.43785499875215567,
+      "pca_informative": 0.4165216743641977,
+      "pca_shuffle": 0.4382175105133849,
+      "synthesis_only": 0.45710485571476617
+    },
+    "15": {
+      "fixed_independent": 0.46191741311698115,
+      "fixed_informative": 0.43630368702418504,
+      "fixed_shuffle": 0.44302322038683833,
+      "latent_benchmark": 0.40154575486812516,
+      "pca_independent": 0.4755953461847935,
+      "pca_informative": 0.44896659609432393,
+      "pca_shuffle": 0.4533195323554334,
+      "synthesis_only": 0.4624615986535208
+    },
+    "6": {
+      "fixed_independent": 0.4104659353894817,
+      "fixed_informative": 0.3742790982579623,
+      "fixed_shuffle": 0.34877176637542656,
+      "latent_benchmark": 0.30028705048529564,
+      "pca_independent": 0.41183697651717627,
+      "pca_informative": 0.3783375391909125,
+      "pca_shuffle": 0.35464873858480694,
+      "synthesis_only": 0.38123207938099535
+    }
+  }
+}

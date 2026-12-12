@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 106 found identical gate decisions for the informative and independent sources in all 512 pairs of panel-only worlds. With dispersed starts, the informative gate used structure in 280/512 worlds and its independent-source control did so in 156/512. The dispersed-minus-panel changes in the gate's mean terminal gains were +0.00150 target SD over composition and -0.00812 over the matched independent source. These results did not meet the joint coverage criterion. For dispersed starts, practical gain at 20 measurements was supported for the exact-covariance benchmark, excluded for the pooled learner and excluded for the gate.
+Experiment 107 compared 6, 10 and 15 paired starts within the same 20-property horizon across 96 synthetic worlds. Relative to six starts, larger starts supported lower absolute XRD-assisted final regret in 0 of 16 comparisons. The XRD advantage increased against both controls in 0 comparisons, and both conditions held in 0. XRD met the 0.05 target-SD practical margin against both controls in 0 of 24 geometry, start-size and descriptor combinations.
 
+- [Experiment 107 report and evidence](experiments/0107-p5-six-ten-fifteen-paired-starts.md)
+- [Current conclusions and scope](reports/current-state-e107.md)
 - [Experiment 106 report and evidence](experiments/0106-p5-six-pair-xrd-coverage-blind-spot.md)
-- [Current conclusions and scope](reports/current-state-e106.md)
 - [Experiment 105 report and evidence](experiments/0105-p5-cross-material-xrd-gate-calibration.md)
 - [Experiment 104 report and evidence](experiments/0104-p5-six-scan-residual-xrd-choice.md)
 - [Experiment 103 report and evidence](experiments/0103-p5-residual-xrd-heldout-transfer.md)
@@ -53,7 +54,7 @@ Experiment 106 found identical gate decisions for the informative and independen
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–106](experiments/INDEX.md)
+- [Numbered experiment reports 1–107](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

@@ -1,0 +1,317 @@
+{
+  "schema_version": "p5_e79_independent_audit_v1",
+  "experiment_number": 79,
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "confirmatory_complete": true,
+  "wafer_count": 22,
+  "case_count": 88,
+  "episode_count": 880,
+  "pool_size": 44,
+  "map_count": 8,
+  "config_sha256": "cc2ee783864e1bcd63c889c9060c69ad63b6d020e3e50b02e04babcda1ab9ba8",
+  "manifest_sha256": "88ad871352537777ca6a7bae09e6cb4fae45a5311a0427f480accdabc6d00b96",
+  "summary_sha256": "da5aa5d0c5d3a96e38132cf638b725869da2e093c78f0f99103728941b1ae0ac",
+  "archive_sha256": "fa1495496b410573b9052fdff0ba9914a8d9ed0d5450148015a26690f2b9ffc0",
+  "frozen_predictor_sha256": "227cea35a437dfc4775773cc75928aba4ed16387bd627c0dee2953442e88cf54",
+  "source_sha256": {
+    "condition_transfer.py": "a9c76fdca8bd167c969840dc4d21b0c20720d2261a451a105e8efa13b9143059",
+    "e71_runner.py": "9c663bc4b8e69da6ced09760e2fab8f6bd0141d09b9d6fab5db25efca8c61845",
+    "e79_runner.py": "e1a50d26962de3b8b6666610069b18f02a199a96f64e99a579a7087cb5d8a186",
+    "initial_diagnostics.py": "aa6ec0eacc55bcfb1ab974972db2145f65db6bd911ee60f161cc38e8071f0c5b",
+    "lmc_model.py": "1a149b931cdff779fb6f739d2dac8103efacca86477c9f9e3d4329179f64ed4c",
+    "synthetic_bridge.py": "1cff218ed8ae16e300ee663ccca2f71a7517c04dcbfd62bc76b5ea4b0945218d"
+  },
+  "primary_recomputed": {
+    "A_intact_minus_composition": {
+      "mean_eV": 0.002034090909090912
+    },
+    "B_intact_minus_mean8maps": {
+      "mean_eV": 0.004720170454545455
+    }
+  },
+  "all_pairing_descriptive_conditions_met": false,
+  "prediction_recomputed": {
+    "MAE_eV": {
+      "IH": 0.10909298744581877,
+      "H_only": 0.10518328305067683,
+      "constant": 0.10336363636363634
+    },
+    "IH_minus_H_only_MAE_eV": 0.003909704395141947,
+    "IH_minus_constant_MAE_eV": 0.005729351082182435,
+    "IH_has_strictly_lower_MAE_than_both": false
+  },
+  "initial_replay": [
+    {
+      "information_nats": 0.13710591096965188,
+      "headroom_eV": 0.06997439981606882,
+      "headroom_MCSE_eV": 0.0012217320880551588,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": 0.3603858804515887,
+      "headroom_eV": 0.016845987783263162,
+      "headroom_MCSE_eV": 0.0004912396877879974,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": -0.3708253001320396,
+      "headroom_eV": 0.02897336353193701,
+      "headroom_MCSE_eV": 0.0006396671160306924,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": 0.31507205767041896,
+      "headroom_eV": 0.0018862812946724623,
+      "headroom_MCSE_eV": 0.00022198544012571607,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": -2.3380492739754968,
+      "headroom_eV": 0.03982595584108207,
+      "headroom_MCSE_eV": 0.0007559099139417478,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": -0.12096400378004292,
+      "headroom_eV": 0.04188839275067002,
+      "headroom_MCSE_eV": 0.0007446605140861565,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": -0.22342601633308842,
+      "headroom_eV": 0.1083738517793543,
+      "headroom_MCSE_eV": 0.0018971671089449867,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": 0.02621610270761972,
+      "headroom_eV": 0.019841558925859027,
+      "headroom_MCSE_eV": 0.0005066143236339306,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": -0.9561189329488009,
+      "headroom_eV": 0.08768687129369492,
+      "headroom_MCSE_eV": 0.001326442985908884,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": 0.0012957646751140899,
+      "headroom_eV": 0.04160266391232542,
+      "headroom_MCSE_eV": 0.0004417075046517906,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": -1.0256882207707687,
+      "headroom_eV": 0.31737521498289434,
+      "headroom_MCSE_eV": 0.004963839799107171,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": -0.6157306900301975,
+      "headroom_eV": 0.0010333656470311891,
+      "headroom_MCSE_eV": 5.5445211089671915e-05,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": 0.060221702063681826,
+      "headroom_eV": 0.0010662946200989307,
+      "headroom_MCSE_eV": 8.111827595283944e-05,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": -0.30624551976924025,
+      "headroom_eV": 0.08925189890505639,
+      "headroom_MCSE_eV": 0.0015105821655477573,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": -0.14469754402955512,
+      "headroom_eV": 0.34405604959896074,
+      "headroom_MCSE_eV": 0.0030687288346462026,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": -2.5893660292498626,
+      "headroom_eV": 0.0,
+      "headroom_MCSE_eV": 0.0,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": 0.4494168691040481,
+      "headroom_eV": 0.06728221204455634,
+      "headroom_MCSE_eV": 0.0014317783038888456,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": 0.4955777627713025,
+      "headroom_eV": 0.0007399177231028971,
+      "headroom_MCSE_eV": 5.709325630116759e-05,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": 0.7758234526334284,
+      "headroom_eV": 0.02770201614193305,
+      "headroom_MCSE_eV": 0.00021648889177361665,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": -0.5094361666493298,
+      "headroom_eV": 0.037755351942961535,
+      "headroom_MCSE_eV": 0.00104146380995747,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": -0.07559854923122665,
+      "headroom_eV": 7.892949501951685e-06,
+      "headroom_MCSE_eV": 7.892949501951687e-06,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    },
+    {
+      "information_nats": -0.1091924876462906,
+      "headroom_eV": 0.07246979313418431,
+      "headroom_MCSE_eV": 0.0011164485935003716,
+      "nested_loading_near_min_disagreements": 0,
+      "normal_witness": {
+        "different_values": 0,
+        "values": 114,
+        "max_absolute_difference": 0.0
+      }
+    }
+  ],
+  "numerical_replay": {
+    "CV_near_min_disagreements": 0,
+    "EI_near_max_disagreements": 9,
+    "replayed_decisions": 12320,
+    "property_receipts": 17600,
+    "source_receipts": 15840
+  },
+  "scope": "Twenty-measurement terminal regret only; 22 qualified wafers, dependent starts/maps and shared HTEM lineage. Initial-six I/H inputs validate fixed historical predictions, not next-query BO efficacy or a sufficient/causal/population condition. No CI, p-value, fitting or subgroup selection for external prediction.",
+  "transport_audit": {
+    "status": "pass",
+    "job_id": "189730",
+    "freeze_sha256": "cf072d46890d657e8706ffda2f18f0adc4aaff2e4ee290cfa9ba3e3397b9fd5b",
+    "returned_zip_sha256": "e79e1aa7ac532eedea38bc69c453374e0045b9cbe163f89338f414d1abbfe893",
+    "returned_zip_bytes": 11687091,
+    "verified_members": 16,
+    "delivery_receipt_sha256": "22e9b97cea632b8c02b20f3340c15125bb3db258058e9efd7a9befa03c5b671e",
+    "scheduler_receipt_sha256": "6a0e0af170cf079670d1dbace31ca60dc1fa5e3214296ecafc109da06961d406",
+    "remote_queries": 0,
+    "scope": "Complete physical/source/job/CRC/SHA/inventory audit from saved terminal receipts."
+  },
+  "input_preflight_receipt_sha256": "45c67babadb2054590f245b140fc5dfd63a81d94979d1cf275d62edbb1160e92",
+  "auditor_source_sha256": {
+    "audit_e79.py": "feb47e56cd5f75b613889d3895e59284bb402f533291a06f0861c1b691d9df4d",
+    "e76_audit_math.py": "a83ddc63e6c9b8e48f42e2cde7067c570922f9c961545593310430d18fc0a8c5",
+    "e79_audit_math.py": "65ca87aa22b3a83b7f2282d2b44b399f717a670700f814e155f1fdc4897d0129",
+    "e79_initial_math.py": "697d175fd35f0871807498cab24d148c5b88363ef69d73b20911cdd179804cc3",
+    "e79_policy_math.py": "a655e484e7e64fba083e1f5dce4a5e176322897f48e532c981875f739de6193c",
+    "e79_transport_audit.py": "4d91743f2f9847f7942b684720d05f6460bf3e6b2cfa52a236732a71b6e43f6f"
+  }
+}

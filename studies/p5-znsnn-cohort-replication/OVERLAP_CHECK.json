@@ -1,0 +1,53 @@
+{
+  "known_P4_wafer_ids": [
+    6658,
+    6701,
+    7707,
+    7997
+  ],
+  "P4_candidate_overlap": [],
+  "P5_explicit_bindings": [
+    {
+      "path": "tmp\\p5-fresh-wafer\\input_binding.json",
+      "explicit_wafer_ids": [
+        6651,
+        6658,
+        6662,
+        6701,
+        6710,
+        6719,
+        6861,
+        6876,
+        6908,
+        6923,
+        6931,
+        6940,
+        6943,
+        7097,
+        7113,
+        7123,
+        7150,
+        7167,
+        7182,
+        7188,
+        7269,
+        7291,
+        7360,
+        7392,
+        7421,
+        7523,
+        7536,
+        7540,
+        7541,
+        7542,
+        7561,
+        7564,
+        7579,
+        7580
+      ],
+      "candidate_overlap": []
+    }
+  ],
+  "P5_candidate_overlap": {},
+  "scope": "Checks explicit historical wafer-ID fields and cited P4 context. Not an exhaustive proof about undocumented source reuse."
+}

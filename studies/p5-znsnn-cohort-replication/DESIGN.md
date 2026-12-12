@@ -1,0 +1,45 @@
+# Experiment 79: frozen condition prediction on a qualified Zn–Sn–N cohort
+
+This study carries the unchanged acquired-XRD optimizer to all 22 source-qualified 44-site Zn–Sn–N libraries. It separately tests the exact frozen E74 condition predictor on one designated initial history per wafer. No E79 outcome is used to refit the predictor, select a model, choose a threshold, remove a wafer or change the optimizer. Source qualification and the E78 result preceded this design; qualification did not inspect endpoint magnitudes, ranks, diagnostic values or BO performance.
+
+## Source and observation model
+
+Use the complete canonical snapshot, 1,463,654 bytes, SHA-256 `fa1495496b410573b9052fdff0ba9914a8d9ed0d5450148015a26690f2b9ffc0`. All 22 admitted library IDs and their 44 physical sites are fixed in `input_binding.json`. Ten incomplete catalog candidates remain documented in source QA rather than silently discarded. Complete-case selection may limit generalization.
+
+The two public candidate coordinates are measured source XRF **Zn and Sn cation fractions**, normalized by their sum. They do not measure nitrogen stoichiometry; no third composition coordinate is invented. This archive replay assumes measured candidate XRF is already known. A prospective synthesis task knowing only recipes would require a separately reviewed observation model. Nineteen wafers have 44 distinct rounded compositions and three have 43; all 44 physical site IDs remain in each wafer. Coincident compositions are not merged, and independent material residuals remain tied to distinct IDs.
+
+Each site has an official raw XRD attachment and recorded HTEM `opt_direct_bandgap` in eV. The specific backend optical-gap extraction version is unverified. Maximize this recorded scalar; do not substitute an article's absorption-threshold gap, clip values or screen by magnitude. Every admitted scan has the same increasing 661-channel native grid, with nonnegative finite intensity and positive total. Source-only paired sorting changed no admitted row. Runtime performs no interpolation, background substitution, channel editing or full-pool PCA. Preserve original sample IDs, source site codes and deposition keys; do not invent XY geometry.
+
+There are 22 distinct source/deposition keys, with shared HTEM research lineage. The apparatus/year strata have 10, 8, 3 and 1 wafers. They are not proof of four independent research campaigns. Substrate, temperature and year may confound transfer. Four starts and eight assignments within a wafer do not create additional wafer units.
+
+## Matched optimizer and local controls
+
+The E71 model and raw-PCA1 policy remain byte-identical: acquired-only L1/PCA1, fold-specific preprocessing, fixed marginal property prior, fixed LMC loading grid, zero-first internal LOO selection and analytic EI with lowest-ID exact ties. The same composition-only marginal is the exact zero-source-loading branch. It is a fixed empirical working model, not certified physical assay uncertainty.
+
+For each wafer, use four fresh ordered six-site schedules. Stream `E79|202612117901|wafer_id|case|starts` supplies a PCG64 permutation; use the first eight little-endian SHA-256 bytes as its seed and take the first six sites. Cases are 0 through 3. All ten arms share a case's initialization, then make fourteen adaptive queries, for twenty distinct synthesis/property measurements. Source appears only after the material is committed. Unknown candidate spectra never enter preprocessing or prediction. No source or property fitting pools wafers.
+
+Arms are composition EI, intact raw-PCA1 EI and eight fixed local-map controls. A wafer's composition-only partition recursively halves the largest-span coordinate, breaking axis ties by lower index and sorting coordinate ties by row ID, until each leaf has at most eight sites. Map streams are `E79|202612117902|wafer_id|map|leaf|derangement` under the same SHA/PCG64 convention. Accept the first within-leaf permutation without fixed points within 1,000 attempts. Keep all eight maps, including duplicate draws, across all four starts. Neither spectra nor target values choose maps. Donor identity is evaluator provenance, not a model input. Local shuffling can preserve composition-associated information and is not a universal no-information null.
+
+## Prospective frozen condition transfer
+
+Only **case 0** of each wafer supplies condition inputs. After committing its six initial paired observations, compute the byte-identical E72 diagnostic: nested six-fold property predictive-density gain I and a composition-only joint-posterior pool-opportunity proxy H. Every outer fold omits both its property and XRD from all fitted preprocessing and inner selection. H uses 4,096 fixed Gaussian integration draws under `E79|202612117903|wafer_id|0|initial_headroom`, with witness rows [0, 1, 4095]. It is a working-model proxy, not a bound on attainable twenty-query gain. I is a fixed-model predictive score, not conditional mutual information. Any carried legacy E72 binary-condition fields are unused; no binary gate or subgroup rule is applied.
+
+Apply `E74_FROZEN_PREDICTOR.json` exactly: the audited forward-2010-to-2012 IH and H-only standardized ridge coefficients, original training means/scales/intercepts, and training-mean constant. There is no E79 refitting, recalibration, clipping, feature selection or new intercept. E74 previously failed its historical era-transfer comparison. This is an external test across chemistry and composition geometry, not a promise of success.
+
+All 22 complete prediction objects are stored and hash-sealed **before any adaptive policy**. The optimizer receives no diagnostic, prediction or predictor coefficient. Cases 1–3 do not supply condition inputs or extra predictor-validation rows. After all policy histories are sealed, evaluate each prediction only against its own case-0 terminal intact-minus-composition regret. Do not apply the different E74 intact-minus-shuffle response model to the E79 map ensemble.
+
+The registered predictive criterion is strictly lower mean absolute error for IH than **both** H-only and the constant across the same 22 case-0 responses. Keep every signed, absolute and squared error; MAE remains the sole predictor comparison. No model is selected after observing errors. Prediction validation remains separate from the pairing comparison below.
+
+## Terminal pairing and wafer weighting
+
+The sole BO efficacy endpoint is confirmed regret after twenty property measurements. Full-pool maxima are consulted only after legal histories are sealed. Retain all absolute arm outcomes, saturated starts, adverse cases and all controls. Count-indexed trajectories are audit evidence, not a shorter-budget efficacy endpoint.
+
+Within each start first take the arithmetic mean of the eight map regrets. Then form intact-minus-composition and intact-minus-map-ensemble differences. Average four starts **inside each wafer**, then average all 22 wafer values equally. The two registered descriptive contrasts are A, intact minus composition, strictly below zero eV; and B, intact minus the map ensemble, strictly below zero eV. Both are needed for the pairing conjunction. This conjunction is independent of the frozen-prediction MAE criterion.
+
+Report every wafer and start and all ten absolute arm means. Influence and leave-one-wafer-out means are sensitivity descriptions only; no omission replaces the registered all-wafer result. There is no confidence interval, p-value, selected best map, practical-effect threshold, outlier deletion or population assurance. Preserve fixed apparatus/year tables descriptively without subgroup fitting or favorable-stratum selection. Measured composition terminal regret is an evaluator-only ceiling, never a predictor or cohort filter.
+
+## Evidence and resource safeguards
+
+The exact input archive is verified before decoding. Return no literal raw property or XRD arrays and no reversible target/PCA transforms. Save identifiers, exact receipts/states/decisions, permitted derived likelihood/fit witnesses, all initial diagnostics and prediction seals, terminal outcomes and full audit traces. Unretained floating-vector hashes are producing-host commitments; independent numerical replay verifies their mathematical consequences without claiming cross-platform hash reconstruction.
+
+One independently reviewed allocation has 8 CPUs, 16 GiB and 45 scheduler minutes, with a 2,400-second worker guard, 128 MiB raw output and 64 MiB returned ZIP. Source-bound literal accounting covers all 880 episodes, 12,320 adaptive packets and 22 initial prediction records including their serialized wrapper. A certified measured E78 timing receipt supplies the prospective policy bound with conservative scaling; small wholly fabricated fixtures cover new condition and hierarchy code. Neither is an E79 efficacy screen or a guaranteed runtime. Additional diagnostics or evidence layouts require new explicit counts before approval. No actual E79 fit, start or launch follows from this design file alone.

@@ -1,5 +1,11 @@
 # P5 current research direction
 
+## Experiment 79 closed
+
+Experiment 79 completed 880 replays on 22 Zn–Sn–N HTEM libraries. At 20 measurements, mean intact-minus-composition regret was +0.00203 eV and intact-minus-mean-local-shuffle regret was +0.00472 eV. The frozen information-plus-headroom model did not beat both comparators.
+
+[Numbered report](experiments/0079-p5-znsnn-cohort-replication.md) · [Independent review](studies/p5-znsnn-cohort-replication/POST_RUN_REVIEW.md)
+
 ## Experiment 78 closed
 
 Experiment 78 completed 320 replays on the 177-site HTEM 10793 library. After 20 measurements, mean intact-minus-composition regret was -0.00106 eV and intact-minus-mean-local-shuffle regret was -0.00066 eV. The joint descriptive criterion was met. Both differences were small, and each mean changed sign in at least one leave-one-start-out check.

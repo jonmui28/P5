@@ -1,5 +1,11 @@
 # P5 current research direction
 
+## Experiment 101 closed
+
+Experiment 101 compared six- and ten-pair XRD choices with the same two 10-property continuation options on 12 fixed tasks. The ten-pair rule had lower mean final regret than the six-pair rule in 2 of 12 tasks, with 1 retaining the advantage after every single-start omission. The best-of-two continuation bound exceeded 0.05 eV in 1 of 12 tasks. The six-pair and ten-pair rules met the practical criterion in 0 and 0 tasks respectively. The equal-pool ten-minus-six final gain was -0.00812 eV in Zn–Sn–N. The equal-pool ten-minus-six final gain was +0.14250 eV in Co–Sn–Ta. The equal-pool ten-minus-six final gain was -0.00060 eV in Co–Ni–Zn–O. The largest ten-over-six gain was +0.28500 eV in Co–Sn–Ta A, where the ten-pair gain over composition was +0.00600 eV.
+
+[Numbered report](experiments/0101-p5-six-vs-ten-pair-xrd-use.md) · [Independent review](studies/p5-six-vs-ten-pair-xrd-use/POST_RUN_REVIEW.md)
+
 ## Experiment 100 closed
 
 Experiment 100 tested the frozen six-pair XRD decision rule on two 175-site Cr–Mn–O tasks with unused depositions. Composition EI left more than 0.05 eV of regret in 1 of two tasks. The gate met all three practical margins in 0 of two tasks, retaining the result through every single-start omission in 0 and every single-map omission in 0. Always-use raw XRD met its own direct and pairing margins in 0 of two tasks. The intact gate used raw XRD in 23 of 32 starts. In Cr–Mn–O, equal-pool gains were -0.00722 eV over composition, +0.00094 eV over always-use raw and -0.00584 eV over matched gates.

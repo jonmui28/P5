@@ -1,0 +1,54 @@
+{
+  "experiment_number": 101,
+  "locust_job": "190210",
+  "reviewed_overview": "Experiment 101 compared six- and ten-pair XRD choices with the same two 10-property continuation options on 12 fixed tasks. The ten-pair rule had lower mean final regret than the six-pair rule in 2 of 12 tasks, with 1 retaining the advantage after every single-start omission. The best-of-two continuation bound exceeded 0.05 eV in 1 of 12 tasks. The six-pair and ten-pair rules met the practical criterion in 0 and 0 tasks respectively. The equal-pool ten-minus-six final gain was -0.00812 eV in Zn\u2013Sn\u2013N. The equal-pool ten-minus-six final gain was +0.14250 eV in Co\u2013Sn\u2013Ta. The equal-pool ten-minus-six final gain was -0.00060 eV in Co\u2013Ni\u2013Zn\u2013O. The largest ten-over-six gain was +0.28500 eV in Co\u2013Sn\u2013Ta A, where the ten-pair gain over composition was +0.00600 eV.",
+  "ten_better_task_count": 2,
+  "ten_stable_task_count": 1,
+  "best_of_two_above_margin_task_count": 1,
+  "six_practical_task_count": 0,
+  "ten_practical_task_count": 0,
+  "cohort_contrasts_eV": {
+    "Zn\u2013Sn\u2013N": {
+      "six_over_composition": 0.00012499999999998623,
+      "six_over_raw": -0.014843749999999989,
+      "six_pairing": -0.001718749999999998,
+      "ten_over_composition": -0.008000000000000007,
+      "ten_over_raw": -0.022968749999999982,
+      "ten_pairing": -0.006328124999999997,
+      "ten_over_six": -0.008124999999999993,
+      "ten_minus_six_pairing": -0.004609374999999999,
+      "ten_minus_six_mapped_regret": 0.0035156249999999944,
+      "raw_over_composition": 0.014968749999999975,
+      "raw_pairing": -0.009726562500000004,
+      "best_of_two_over_composition": 0.028843749999999974
+    },
+    "Co\u2013Sn\u2013Ta": {
+      "six_over_composition": -0.13949999999999999,
+      "six_over_raw": -0.002999999999999975,
+      "six_pairing": -0.20298437499999997,
+      "ten_over_composition": 0.002999999999999975,
+      "ten_over_raw": 0.13949999999999999,
+      "ten_pairing": 0.0030312499999999784,
+      "ten_over_six": 0.14249999999999996,
+      "ten_minus_six_pairing": 0.20601562499999995,
+      "ten_minus_six_mapped_regret": 0.06351562499999999,
+      "raw_over_composition": -0.1365,
+      "raw_pairing": -0.13020312499999998,
+      "best_of_two_over_composition": 0.002999999999999975
+    },
+    "Co\u2013Ni\u2013Zn\u2013O": {
+      "six_over_composition": 0.006499999999999996,
+      "six_over_raw": 0.0200625,
+      "six_pairing": 0.002526041666666671,
+      "ten_over_composition": 0.005895833333333341,
+      "ten_over_raw": 0.019458333333333345,
+      "ten_pairing": 0.003156250000000004,
+      "ten_over_six": -0.0006041666666666556,
+      "ten_minus_six_pairing": 0.0006302083333333333,
+      "ten_minus_six_mapped_regret": 0.001234374999999989,
+      "raw_over_composition": -0.013562500000000005,
+      "raw_pairing": -0.0004895833333333257,
+      "best_of_two_over_composition": 0.01104166666666668
+    }
+  }
+}

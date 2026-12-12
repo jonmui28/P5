@@ -104,3 +104,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 98 | [Does acquired raw or peak XRD help on unused Zn–Sn–N depositions?](0098-p5-znsnn-unused-peak-representation.md) | science_complete |
 | 99 | [Can six acquired pairs guide XRD use on measured search tasks?](0099-p5-measured-six-pair-xrd-use.md) | science_complete |
 | 100 | [Does the six-pair XRD decision rule transfer to unused Cr–Mn–O depositions?](0100-p5-crmno-six-pair-xrd-use.md) | science_complete |
+| 101 | [Do four more acquired pairs improve the XRD decision at a fixed search horizon?](0101-p5-six-vs-ten-pair-xrd-use.md) | science_complete |

@@ -100,3 +100,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 94 | [Can six acquired pairs choose a useful structural fitting scope?](0094-p5-six-pair-prospective-scope.md) | science_complete |
 | 95 | [Does acquired XRD improve final regret on unused Co–Sn–Ta depositions?](0095-p5-cosnta-unused-deposition-holdout.md) | science_complete |
 | 96 | [Does distributing structural reliability across contexts improve final BO regret?](0096-p5-structural-signal-coverage.md) | science_complete |
+| 97 | [Do fixed peaks improve acquired-XRD optimization on Co–Sn–Ta?](0097-p5-cosnta-acquired-peak-representation.md) | science_complete |

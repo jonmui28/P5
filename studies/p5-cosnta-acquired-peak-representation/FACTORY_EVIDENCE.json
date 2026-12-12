@@ -1,0 +1,1733 @@
+{
+  "schema_version": 1,
+  "source": "replay",
+  "question": "Which measurable conditions make acquired XRD useful for lowering final Bayesian optimization regret, and can an acquired-only rule identify this benefit prospectively?",
+  "remaining_measurements": 10,
+  "context": {
+    "program_id": "p5-adaptive-97-106",
+    "experiment_number": 97,
+    "unit": "one budget slot is one reviewed retrospective Locust replay block; all BO episodes have 20 measured property values including six initial points",
+    "authorization": "Ten slots E97–106 are authorized. A null result informs the next design. Stop at the budget, three reviewed passes without approval, or a genuine blocker.",
+    "endpoint_and_controls": "Final best-observed simple regret at 20 is the sole BO performance metric. No immediate-next scoring or economic analysis. Prefer existing qualified inputs or controlled generators when measured provenance unavailable. Candidate XRD is acquired only after a site is committed for deployable policies; explicitly label any evaluator-only upper bound.",
+    "workflow": "Choose from verified evidence, bind and review the worker, run one Locust job, independently audit, publish to GitHub, then analyze and select the next experiment. Pursue measured validation and use controlled synthetic studies where they distinguish competing mechanisms.",
+    "latest_verified_study": 96
+  },
+  "evidence": [
+    {
+      "id": "p5:e79-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-cohort-replication/result/evidence/summary.json",
+        "published_sha256": "da5aa5d0c5d3a96e38132cf638b725869da2e093c78f0f99103728941b1ae0ac",
+        "study": 79,
+        "wafers": 22,
+        "episodes": 880,
+        "sites_per_wafer": 44,
+        "initial": 6,
+        "total_per_episode": 20,
+        "mean_contrasts": {
+          "A_intact_minus_composition": 0.002034090909090912,
+          "B_intact_minus_mean8maps": 0.004720170454545455
+        },
+        "wafer_sign_counts": {
+          "intact_minus_composition": {
+            "better": 5,
+            "tied": 14,
+            "worse": 3
+          },
+          "intact_minus_mean8maps": {
+            "better": 5,
+            "tied": 8,
+            "worse": 9
+          }
+        },
+        "baseline_optimum_starts": 61,
+        "starts": 88,
+        "within_wafer_shuffles": 8,
+        "interpretation": "Descriptive reused source lineage, raw PCA1 LMC with adaptive LOO loading; XRD at committed sites; public cation composition."
+      }
+    },
+    {
+      "id": "p5:e79-forecast",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-cohort-replication/result/evidence/frozen_predictor_evaluation.json",
+        "published_sha256": "30dd3dad468a3768bcb60630734ba2d12d52ce8a82b9ffaab1d79a1ce51927f2",
+        "study": 79,
+        "case0_wafers": 22,
+        "meaning": "Original E74 predictive equations learned on 2010 Co–Ni–Zn–O; test on Zn–Sn–N. Fixed six paired observations, forecast terminal intact minus composition effect. Forecast MAE is not BO efficacy.",
+        "MAE_eV": {
+          "H_only": 0.10518328305067683,
+          "IH": 0.10909298744581877,
+          "constant": 0.10336363636363634
+        },
+        "observed_mean_effect_eV": -0.0019545454545454814,
+        "mean_frozen_predicted_effects_eV": {
+          "IH": -0.08761806109688261,
+          "H_only": -0.08609098261600924,
+          "constant": -0.08594444444444439
+        }
+      }
+    },
+    {
+      "id": "p5:e78-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0078-p5-htem-10793-pairing.md",
+        "published_sha256": "2732d73a8ba98f648d9018aa563c4a7ecc48f3f96ba025689fd88c323e8a8d66",
+        "study": 78,
+        "pool": 177,
+        "starts": 32,
+        "model": "same acquired raw PCA1 EI",
+        "intact_minus_composition_eV": -0.0010625,
+        "intact_minus_average_8_local_foils_eV": -0.0006640625,
+        "leave_one_start_sign_reversal": "both",
+        "composition_optimum_starts": 2
+      }
+    },
+    {
+      "id": "p5:e77-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0077-p5-pairing-replication.md",
+        "published_sha256": "3e91cde0eb73ee908ed77e9caf60ce9df1f5ea0c5279dd903ee6b5819c791651",
+        "study": 77,
+        "pool": 221,
+        "starts": 32,
+        "intact_minus_comp_kA_per_m": -36.8937076,
+        "intact_minus_shuffles_kA_per_m": 0.6794953,
+        "largest_abs_contribution_comp_share": 0.918,
+        "observed": "Intact tied one and was worse than seven controls; local shuffles may preserve composition-associated spectra."
+      }
+    },
+    {
+      "id": "p5:e75-controlled",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0075-p5-structure-opportunity.md",
+        "published_sha256": "74ad822248717231dd2358d04bccb86b51ab12e0a150b014d914ada21f47e237",
+        "study": 75,
+        "controlled_synthetic": true,
+        "terminals": "True residual source improved mean regret by 0.0498 under a flat known public mean; practically worthwhile threshold 0.05 unresolved. Under a concentrated known mean effect +0.0006; baseline optimum 480/512. Known covariance separates decision opportunity but not unknown loading or spectrum-to-property learning."
+      }
+    },
+    {
+      "id": "p5:e74-forecast",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0074-p5-xrd-dataset-conditions.md",
+        "published_sha256": "333982ccb1ce7d66413ee4b435e75acc737fb1d8e732b986cf570356509649f7",
+        "study": 74,
+        "observed": "Six-pair information + headroom lost to frozen H-only and training-mean baseline in historical forward-era validation, subsequently also in E79. Measuring more headroom or recalibrating in-sample alone cannot establish a prospective rule."
+      }
+    },
+    {
+      "id": "p5:e80:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 80,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-coupling-learnability/FINDINGS.md",
+        "github_commit": "4616c9e9e2fd12e402ab22e538597cf1b04d1e81",
+        "report_sha256": "dd0b6890979a277fae80924d9950a700de478eaa19b8e6507628c8c995886eb5",
+        "independent_audit_sha256": "d28f35fd5ecdd367c584a03a9056b8e5aa514ae688ad795cfd54025fa0c713a0",
+        "reviewed_overview": "Experiment 80 completed 4,096 independent synthetic worlds and 20,480 full-budget replays. With known coupling, the coupled source changed mean final regret by -0.0009 versus composition EI. Fitting coupling from acquired observations raised mean regret by 0.0026. Known capability was excluded at the registered 0.05 threshold, and learned benefit was excluded at the registered 0.05 threshold."
+      }
+    },
+    {
+      "id": "p5:e81:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 81,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-batch-transfer-opportunity/FINDINGS.md",
+        "github_commit": "e16c5b6436b54398f7bc8571321dafd216317958",
+        "report_sha256": "9a43af00c5abdae3e7e9969970fae053eb7f18cbaed8953db8b59693cb743a92",
+        "independent_audit_sha256": "a814f1c86b3e0e8222ea6c268e00df222ef9b6f55d70775d8baeab64b08a8ab2",
+        "reviewed_overview": "Experiment 81 completed 4,096 independent synthetic worlds and 20,480 full-budget replays. With known coupling, the coupled source changed mean final regret by -0.0360 versus composition EI. Fitting coupling from acquired observations lowered mean regret by 0.0213. Known capability was excluded at the registered 0.05 threshold, and learned benefit was excluded at the registered 0.05 threshold."
+      }
+    },
+    {
+      "id": "p5:e82:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 82,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-conditional-coupling-strength/FINDINGS.md",
+        "github_commit": "26a4fc9cffb4ea07d9ac407f433c072197052513",
+        "report_sha256": "e3a90cab2a67cfe77ddfd3445a0d30d3abea92dd44b1f49288da935f5520650b",
+        "independent_audit_sha256": "21c09bddd66b293318700d380462a8afa7db3ab2e41c9d47a74bd48be8472a0f",
+        "reviewed_overview": "Experiment 82 compared 0.80 and 0.96 coupling on 2,048 matched synthetic worlds. The increase in coupling added +0.0231 in mean final-regret gain with known coupling and +0.0300 with learned coupling. Both paired 95% intervals excluded zero. At 0.96, gains over composition EI were +0.0586 for known coupling and +0.0531 for learned coupling. The registered joint strength and practical-gain criterion was unresolved for known coupling and unresolved for learned coupling at the 0.05 margin."
+      }
+    },
+    {
+      "id": "p5:e83:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 83,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-bacus-cross-process-search/FINDINGS.md",
+        "github_commit": "75173c0c766585895ffd42a9e9e2d9357ef10eef",
+        "report_sha256": "d55ac532e6479c63c0e5c8faa2db3e4ef56f74a4f4d092bac9b7b098bd7fee75",
+        "independent_audit_sha256": "dd0ef33ce7a2f245f0652398d5ae091fc540718fc58df4f76cf825d4f1868300",
+        "reviewed_overview": "Experiment 83 completed 640 replays on two disjoint measured Ba–Cu–S pools. At measurement 20, intact-minus-composition mean regret was -0.07728 eV in pool A and +0.00031 eV in pool B. Intact-minus-shuffled mean regret was -0.00849 and +0.00025 eV. Pool A cleared both registered margins after every single-start omission. Composition EI left insufficient room to clear the direct margin in pool B."
+      }
+    },
+    {
+      "id": "p5:e84:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 84,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-bacus-seven-context-search/FINDINGS.md",
+        "github_commit": "a638351543aaa1444b04ba114fb478b1f9cd9cc0",
+        "report_sha256": "5dad16c11b473b7fbc63f9a2e80920cfa8cdcfbf908f2135620854b94544ad5a",
+        "independent_audit_sha256": "89deaf60d0c21b5b37c13fa357cd055105784f5709d690550d1d9c9a5076118a",
+        "reviewed_overview": "Experiment 84 completed 320 replays on one 308-site Ba–Cu–S search task. Intact-minus-composition mean final regret was -0.00094 eV, and intact-minus-shuffled mean final regret was -0.00051 eV. Composition EI mean final regret was 0.00437 eV. Composition EI left too little mean final regret to reach the registered direct margin."
+      }
+    },
+    {
+      "id": "p5:e85:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 85,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-bacus-peak-visibility/FINDINGS.md",
+        "github_commit": "6789a25b96769025185f399a96bff72a613b4a1e",
+        "report_sha256": "b77d54ea9c2fa12488c0e6e0abe298d5b37e358bfbaf42f7bc0d43318374fabc",
+        "independent_audit_sha256": "1750ff8125f915cadbf858968146140a9d046d9e7b24c6123a004e7fbe868448",
+        "reviewed_overview": "Experiment 85 completed 608 matched replays comparing fixed peak descriptors and raw PCA1. In primary pool A, peak minus raw pairing gain was -0.01828 eV. The intact-search contribution was -0.00725 eV and the shuffle-control contribution was -0.01103 eV. Raw PCA1 had the larger pairing gain and lower intact final regret in pool A. In descriptive pool B, peak minus raw pairing gain was +0.00141 eV."
+      }
+    },
+    {
+      "id": "p5:e86:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 86,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cross-context-stationarity/FINDINGS.md",
+        "github_commit": "0620e22c3f7b4630fbf5559a5585d288387a5e07",
+        "report_sha256": "1f008bc6968747c6ca82fc46d0a8c1f4815f0a9446c7ef9aec39bc59ea0d6ccd",
+        "independent_audit_sha256": "1f1bff3b267ddb4eaca11553d4b0a58a4d9aea63e9831ad86a8bf9badeb6d44a",
+        "reviewed_overview": "Experiment 86 compared uniform and opposite-sign couplings on 2,048 matched synthetic worlds. The estimated pooled direct loss from reversal was +0.0515 target SD. Block-specific fitting changed direct gain by +0.0320 over pooling under reversal. The registered cancellation mechanism was supported. The block-specific direct gain at the 0.05 practical margin was excluded."
+      }
+    },
+    {
+      "id": "p5:e87:cuzno-source-qualification",
+      "kind": "diagnostic",
+      "details": {
+        "libraries": [
+          6741,
+          7162
+        ],
+        "matched_sites": 88,
+        "sites_per_wafer": 44,
+        "qualifying_archive_sha256": "26a9559189fbf2dd3772aa52652b56540ea8e30afe91242306652277f7988c9d",
+        "public_common_native_angle_channels": 661,
+        "recorded_target": "direct optical gap, eV",
+        "independence_scope": "distinct deposition records and site identifiers; both wafers share the same campaign, date and temperature",
+        "target_magnitude_or_optimizer_results_inspected": false
+      }
+    },
+    {
+      "id": "p5:e87:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 87,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cuzno-context-coupling/FINDINGS.md",
+        "github_commit": "70214e8f9938c3eae98758853563d5a5fb70d197",
+        "report_sha256": "1665951673a77b008cda4da16c80d57b4cabc3c7e9c377b0602981a53b8be5a4",
+        "independent_audit_sha256": "6026b2cebc1389fb621098392b87192c8a92d5222b61be31b0925609a4896d6f",
+        "reviewed_overview": "Experiment 87 completed 608 measured replays on one 88-site Cu–Zn–O search. Contextual XRD gained +0.00000 eV versus composition, +0.00174 eV versus its shuffle mean and -0.00278 eV versus pooled intact XRD. Composition EI left 0.01391 eV of mean final regret. Composition EI left insufficient final regret to clear the practical direct-gain margin."
+      }
+    },
+    {
+      "id": "p5:e88:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 88,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-grouped-context-transfer/FINDINGS.md",
+        "github_commit": "53e8b74e30c4682b82212007e2bc0adb4b10ff8b",
+        "report_sha256": "419676833ded7c82687b9fe82d2807a501ea49b56316d94dd6bef435407dc1c2",
+        "independent_audit_sha256": "ba50468da6b664f0d5acf14a78724db173088fcf0dcbb2bffa84cea98f83c1f1",
+        "reviewed_overview": "Experiment 88 completed 264 measured replays on 4 disjoint Zn–Sn–N tasks. Composition regret left room above 0.05 eV in 4 of 4 pools. Contextual fitting cleared all three registered margins in 1 of 4 pools, with 0 retaining all three under every single-start omission. The equal-pool mean contextual gains were +0.01133 eV over composition, +0.02872 eV over matched shuffles and -0.02083 eV over intact pooling."
+      }
+    },
+    {
+      "id": "p5:e89:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 89,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cosnta-context-transfer/FINDINGS.md",
+        "github_commit": "21b0653f42d11df681f131960fe658e1e0d085f8",
+        "report_sha256": "3398453318e5ad2a011e74e19270274c2ca3fa37274d6eed07e62b890cc848c3",
+        "independent_audit_sha256": "b5c62f441701d80b55f152ac7d40cb3f78e1dbcde37f5471bd52c2cd63f264d9",
+        "reviewed_overview": "Experiment 89 completed 352 measured replays on 2 disjoint Co–Sn–Ta tasks. Composition regret left room above 0.05 eV in 1 of 2 pools. Contextual fitting cleared all three registered margins in 0 of 2 pools, with 0 retaining all three under every single-start omission. The equal-pool mean contextual gains were -0.03803 eV over composition, +0.00127 eV over matched shuffles and -0.33547 eV over intact pooling. Pooling gained +0.29744 eV over composition on the same equal-pool scale."
+      }
+    },
+    {
+      "id": "p5:e90:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 90,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-partial-pooling-sign-variation/FINDINGS.md",
+        "github_commit": "1a2948eac1307e8034a0abfb97821686b529ab32",
+        "report_sha256": "c32c98e3c1705886ad09e7808c5c90fd21c6b16907e0fd7d5791fbca28805bc8",
+        "independent_audit_sha256": "81503184c0ecf279eabd6269eb9bbb3b0ea124e57281486ee293ddecc81b2c49",
+        "reviewed_overview": "Experiment 90 compared fixed partial pooling on 1,024 paired synthetic worlds. Partial pooling gained +0.03418 target SD over separate fits with uniform signs and +0.02235 over full pooling with mixed signs. The registered compromise was supported. Its practical direct-and-pairing gain was unresolved under uniform signs and excluded under mixed signs."
+      }
+    },
+    {
+      "id": "p5:e91:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 91,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cosnta-measured-partial-pooling/FINDINGS.md",
+        "github_commit": "9503ce92cc3ad4da0c9b688b1883914062a5e1df",
+        "report_sha256": "b04221c998400e0a9082b99ce1b16997c612ed0ea35439bce0377bf5824f26c7",
+        "independent_audit_sha256": "80d1a1562d9e36e368f38268342e5434f6e8109989ec22b12c4b3c0a2b79ec8b",
+        "reviewed_overview": "Experiment 91 completed 384 measured replays on the two reused Co–Sn–Ta pools. In primary pool A, partial pooling gained +0.18825 eV over composition, -0.07654 eV over its shuffles, +0.00000 eV over pooled XRD, and +0.22025 eV over separate fits. At least one registered primary margin fell short on the full means. The full pooled fit gained +0.18825 eV over composition on those starts."
+      }
+    },
+    {
+      "id": "p5:e92:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 92,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-conizno-grouped-transfer/FINDINGS.md",
+        "github_commit": "79f5375525afa99d6d3c2c9312763090285728fa",
+        "report_sha256": "54351c6ded343a2663ea6fcdd21c3be9529eae6992f012103914a70ec560ca37",
+        "independent_audit_sha256": "5c3221dba70a0f2d4c3fe8cb4867cc01387c0f956c2397995900a8fe34459185",
+        "reviewed_overview": "Experiment 92 completed 264 measured replays on 6 disjoint Co–Ni–Zn–O tasks. Composition regret left room above 0.05 eV in 4 of 6 pools. Contextual fitting cleared all three registered margins in 0 of 6 pools, with 0 retaining all three under every single-start omission. The equal-pool mean contextual gains were -0.00050 eV over composition, +0.00559 eV over matched shuffles and +0.01212 eV over intact pooling. Pooling gained -0.01262 eV over composition on the same equal-pool scale. Pooling cleared the practical direct and pairing margins in 0 of 6 pools, with 0 retaining both after every single-start and single-map omission. Contextual fitting had lower intact regret in 4, pooling in 1, and 1 tied."
+      }
+    },
+    {
+      "id": "p5:e93:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 93,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-fixed-capacity-context-grouping/FINDINGS.md",
+        "github_commit": "53dd50b380159a89ed24208435045befe9034534",
+        "report_sha256": "b709b9f6088ec8f773bb2f89128544c5c834e45632e0db282bc541ddd97125bf",
+        "independent_audit_sha256": "0b16c5e95f632576ad809295f7f243f6f55f1bc8326bdb77886c8b418ef7e5e1",
+        "reviewed_overview": "Experiment 93 compared three groupings with exactly two fitted loadings in 1,024 paired synthetic worlds. Aligned grouping gained +0.06744 and +0.07406 target SD over the two mixed groupings. Both gains had positive lower confidence bounds. Its mean gains over composition and its independent source were +0.05936 and +0.08865 target SD. The two aligned gains over composition and its independent source left the 0.05 target-SD joint criterion unresolved."
+      }
+    },
+    {
+      "id": "p5:e94:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 94,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-six-pair-prospective-scope/FINDINGS.md",
+        "github_commit": "5769d2e4de5de85680d26380f5e0fd7bde6f4040",
+        "report_sha256": "f9a5c614c52bb4871fdb941ab8a4aa786b1b9b8ca0f51834396c73c3a16709d4",
+        "independent_audit_sha256": "93df586b94ba87b79bdc6635f8098fe9d835db2b8e7e427777182ec28f53f6b8",
+        "reviewed_overview": "Experiment 94 tested the six-pair scope rule in 1,024 paired synthetic worlds. With both sign regimes weighted equally, its mean gains over full pooling and separate fits were +0.01389 and +0.00885 target SD. The registered advantage over both fixed fits was supported. The joint practical criterion was supported under uniform signs and unresolved under mixed signs."
+      }
+    },
+    {
+      "id": "p5:e95:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 95,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cosnta-unused-deposition-holdout/FINDINGS.md",
+        "github_commit": "5f8b79909bc70bc2d27ba051403949fc835d584b",
+        "report_sha256": "6f1b58d182ff93cbd044578575b5d0d5eda7e09a8f6c209ce5d13d435e8fe1de",
+        "independent_audit_sha256": "aa520765429ff35b2472ec381c0bb6da164b4d7b7eb3a5021478f50f3a6e212c",
+        "terminal_outcome": "# Experiment 95 findings\n\nExperiment 95 completed 176 measured replays on one Co–Sn–Ta holdout with 124 eligible sites. Composition EI had 0.000375 eV of mean final regret. Pooling gained -0.00037 eV over composition and +0.00009 eV over its matched shuffles. Wafer-specific fitting gained +0.00013 eV over composition, +0.00056 eV over its shuffles and +0.00050 eV over pooling. Pooling fell short of its joint practical criterion. Wafer-specific fitting fell short of its joint practical criterion. Composition-only regret capped the possible direct gain below the strict practical margin.\n\n![Composition opportunity and paired final-regret gains](e95_results.png)\n\nThe dashed line marks 0.05 eV of composition-only regret. Positive differences in the right panel favor the first policy named. The contextual criterion requires more than 0.05 eV over composition and positive gains over both the contextual shuffles and pooled intact XRD. The pooled criterion requires more than 0.05 eV over composition and a positive gain over the pooled shuffles.\n\n| Pool | Sites | Composition regret (eV) | Composition optimum hits | Pooled gain over composition (eV) | Pooled gain over shuffles (eV) | Context gain over composition (eV) | Context gain over shuffles (eV) | Context gain over pooling (eV) | All contextual margins | Stable to single-start omission |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|\n| A | 124 | 0.00037 | 14/16 | -0.00037 | +0.00009 | +0.00013 | +0.00056 | +0.00050 | No | No |\n\n| Pool | Fit | All fit-specific margins | Stable to each start omission | Stable to each map omission | Pairing range omitting one map (eV) |\n|---|---|---|---|---|---:|\n| A | Pooled | No | No | No | [+0.00002, +0.00023] |\n| A | Contextual | No | No | No | [+0.00052, +0.00067] |\n\n| Policy | A |\n|---|---:|\n| Composition EI | 0.00037 |\n| Pooled intact XRD | 0.00075 |\n| Contextual intact XRD | 0.00025 |\n| Pooled shuffle 1 | 0.00106 |\n| Pooled shuffle 2 | 0.00044 |\n| Pooled shuffle 3 | 0.00087 |\n| Pooled shuffle 4 | 0.00100 |\n| Contextual shuffle 1 | 0.00050 |\n| Contextual shuffle 2 | 0.00094 |\n| Contextual shuffle 3 | 0.00094 |\n| Contextual shuffle 4 | 0.00087 |\n\nThe policy table shows mean final regret in eV. Each start counts six initial and 14 adaptive property observations. Both XRD fits use the same raw-PCA1 procedure and the same 4 within-wafer maps. Averaging shuffles inside each start keeps pairing distinct from actual optimization gain. The change in pairing gain combines the intact gain over pooled XRD and the change in the shuffle mean.\n\n| Pool | Paired final contrast | Mean (eV) | Leave-one-start-out range (eV) |\n|---|---|---:|---:|\n| A | Contextual gain over composition | +0.00013 | [-0.00020, +0.00020] |\n| A | Pooled gain over composition | -0.00037 | [-0.00067, -0.00007] |\n| A | Contextual gain over pooled XRD | +0.00050 | [+0.00027, +0.00060] |\n| A | Contextual gain over its shuffles | +0.00056 | [+0.00047, +0.00067] |\n| A | Pooled gain over its shuffles | +0.00009 | [-0.00008, +0.00042] |\n| A | Contextual minus pooled pairing gain | +0.00047 | [+0.00022, +0.00058] |\n| A | Contextual minus pooled shuffle regret | -0.00003 | [-0.00013, +0.00013] |\n\nThe single holdout task includes unused libraries 7118, 7095 and 6706. The 124 eligible sites come from three depositions within the same archive campaign as E89 and E91. Matched starts and donor maps quantify sensitivity on this fixed search surface. The policy comparison leaves the physical relationship and transfer across campaigns open. [Design](DESIGN.md) · [Data provenance](DATA_PROVENANCE.md) · [Independent review](POST_RUN_REVIEW.md)\n\n[Canonical terminal contrasts and map sensitivities](result/evidence/primary_contrasts.json) · [Evidence archive](../../artifacts/p5-experiment-0095-cosnta-unused-deposition-holdout.zip)",
+        "primary_contrasts": {
+          "aggregation": "matched maps within start, then equal starts within one fixed held-out task",
+          "tasks": [
+            {
+              "composition_headroom_eV": 0.00037499999999998646,
+              "context_stable_to_map_omission": false,
+              "contrasts": {
+                "context_over_composition": {
+                  "descriptive_support": false,
+                  "leave_one_start_out_means_eV": [
+                    0.00020000000000000757,
+                    0.00013333333333334825,
+                    0.00013333333333334825,
+                    0.00013333333333334825,
+                    0.00020000000000000757,
+                    0.00013333333333334825,
+                    0.00013333333333334825,
+                    0.00020000000000000757,
+                    0.00013333333333334825,
+                    6.666666666668894e-05,
+                    0.00013333333333334825,
+                    0.00013333333333334825,
+                    0.00013333333333334825,
+                    0.00013333333333334825,
+                    -0.00019999999999997797,
+                    0.00020000000000000757
+                  ],
+                  "leave_one_start_out_range_eV": [
+                    -0.00019999999999997797,
+                    0.00020000000000000757
+                  ],
+                  "mean_eV": 0.000125000000000014,
+                  "per_start_delta_eV": [
+                    -0.0009999999999998899,
+                    0.0,
+                    0.0,
+                    0.0,
+                    -0.0009999999999998899,
+                    0.0,
+                    0.0,
+                    -0.0009999999999998899,
+                    0.0,
+                    0.0009999999999998899,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.004999999999999893,
+                    -0.0009999999999998899
+                  ],
+                  "stable_descriptive_support": false,
+                  "threshold_eV": 0.05
+                },
+                "context_over_pooled": {
+                  "descriptive_support": true,
+                  "leave_one_start_out_means_eV": [
+                    0.0002666666666666669,
+                    0.0005333333333333338,
+                    0.0005333333333333338,
+                    0.0005333333333333338,
+                    0.0002666666666666669,
+                    0.0005333333333333338,
+                    0.0005333333333333338,
+                    0.0005333333333333338,
+                    0.0005333333333333338,
+                    0.0005333333333333338,
+                    0.0005333333333333338,
+                    0.0005333333333333338,
+                    0.0005333333333333338,
+                    0.0005333333333333338,
+                    0.00046666666666667447,
+                    0.0005999999999999931
+                  ],
+                  "leave_one_start_out_range_eV": [
+                    0.0002666666666666669,
+                    0.0005999999999999931
+                  ],
+                  "mean_eV": 0.0005000000000000004,
+                  "per_start_delta_eV": [
+                    0.0040000000000000036,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0040000000000000036,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0009999999999998899,
+                    -0.0009999999999998899
+                  ],
+                  "stable_descriptive_support": true,
+                  "threshold_eV": 0.0
+                },
+                "context_pairing": {
+                  "descriptive_support": true,
+                  "leave_one_start_out_means_eV": [
+                    0.0006333333333333154,
+                    0.0004999999999999894,
+                    0.0005833333333333209,
+                    0.0005999999999999857,
+                    0.0005833333333333135,
+                    0.0004999999999999894,
+                    0.0005666666666666561,
+                    0.0006333333333333154,
+                    0.0005833333333333209,
+                    0.0004833333333333245,
+                    0.0005999999999999857,
+                    0.0005833333333333209,
+                    0.00046666666666665967,
+                    0.0004999999999999894,
+                    0.0005166666666666542,
+                    0.0006666666666666451
+                  ],
+                  "leave_one_start_out_range_eV": [
+                    0.00046666666666665967,
+                    0.0006666666666666451
+                  ],
+                  "mean_eV": 0.0005624999999999866,
+                  "per_start_delta_eV": [
+                    -0.0004999999999999449,
+                    0.0014999999999999458,
+                    0.00024999999999997247,
+                    0.0,
+                    0.0002500000000000835,
+                    0.0014999999999999458,
+                    0.0004999999999999449,
+                    -0.0004999999999999449,
+                    0.00024999999999997247,
+                    0.0017499999999999183,
+                    0.0,
+                    0.00024999999999997247,
+                    0.0019999999999998908,
+                    0.0014999999999999458,
+                    0.0012499999999999734,
+                    -0.0009999999999998899
+                  ],
+                  "stable_descriptive_support": true,
+                  "threshold_eV": 0.0
+                },
+                "pairing_interaction": {
+                  "descriptive_support": true,
+                  "leave_one_start_out_means_eV": [
+                    0.0002166666666666576,
+                    0.00039999999999999297,
+                    0.0004999999999999894,
+                    0.0004999999999999894,
+                    0.00039999999999998555,
+                    0.0005833333333333209,
+                    0.00046666666666665967,
+                    0.00046666666666665967,
+                    0.0005833333333333209,
+                    0.0005166666666666542,
+                    0.0004999999999999894,
+                    0.0004833333333333245,
+                    0.00044999999999999484,
+                    0.00039999999999999297,
+                    0.00046666666666665967,
+                    0.0005666666666666487
+                  ],
+                  "leave_one_start_out_range_eV": [
+                    0.0002166666666666576,
+                    0.0005833333333333209
+                  ],
+                  "mean_eV": 0.00046874999999999,
+                  "per_start_delta_eV": [
+                    0.004249999999999976,
+                    0.0014999999999999458,
+                    0.0,
+                    0.0,
+                    0.0015000000000000568,
+                    -0.0012499999999999734,
+                    0.0004999999999999449,
+                    0.0004999999999999449,
+                    -0.0012499999999999734,
+                    -0.00024999999999997247,
+                    0.0,
+                    0.00024999999999997247,
+                    0.0007499999999999174,
+                    0.0014999999999999458,
+                    0.0004999999999999449,
+                    -0.0009999999999998899
+                  ],
+                  "stable_descriptive_support": true,
+                  "threshold_eV": 0.0
+                },
+                "pooled_over_composition": {
+                  "descriptive_support": false,
+                  "leave_one_start_out_means_eV": [
+                    -6.666666666665932e-05,
+                    -0.00039999999999998555,
+                    -0.00039999999999998555,
+                    -0.00039999999999998555,
+                    -6.666666666665932e-05,
+                    -0.00039999999999998555,
+                    -0.00039999999999998555,
+                    -0.0003333333333333262,
+                    -0.00039999999999998555,
+                    -0.00046666666666664487,
+                    -0.00039999999999998555,
+                    -0.00039999999999998555,
+                    -0.00039999999999998555,
+                    -0.00039999999999998555,
+                    -0.0006666666666666524,
+                    -0.00039999999999998555
+                  ],
+                  "leave_one_start_out_range_eV": [
+                    -0.0006666666666666524,
+                    -6.666666666665932e-05
+                  ],
+                  "mean_eV": -0.00037499999999998646,
+                  "per_start_delta_eV": [
+                    -0.004999999999999893,
+                    0.0,
+                    0.0,
+                    0.0,
+                    -0.004999999999999893,
+                    0.0,
+                    0.0,
+                    -0.0009999999999998899,
+                    0.0,
+                    0.0009999999999998899,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0040000000000000036,
+                    0.0
+                  ],
+                  "stable_descriptive_support": false,
+                  "threshold_eV": 0.05
+                },
+                "pooled_pairing": {
+                  "descriptive_support": true,
+                  "leave_one_start_out_means_eV": [
+                    0.0004166666666666578,
+                    9.999999999999639e-05,
+                    8.333333333333156e-05,
+                    9.999999999999639e-05,
+                    0.00018333333333332794,
+                    -8.333333333333156e-05,
+                    9.999999999999639e-05,
+                    0.0001666666666666557,
+                    0.0,
+                    -3.333333333332966e-05,
+                    9.999999999999639e-05,
+                    9.999999999999639e-05,
+                    1.666666666666483e-05,
+                    9.999999999999639e-05,
+                    4.999999999999449e-05,
+                    9.999999999999639e-05
+                  ],
+                  "leave_one_start_out_range_eV": [
+                    -8.333333333333156e-05,
+                    0.0004166666666666578
+                  ],
+                  "mean_eV": 9.374999999999661e-05,
+                  "per_start_delta_eV": [
+                    -0.004749999999999921,
+                    0.0,
+                    0.00024999999999997247,
+                    0.0,
+                    -0.0012499999999999734,
+                    0.002749999999999919,
+                    0.0,
+                    -0.0009999999999998899,
+                    0.0014999999999999458,
+                    0.0019999999999998908,
+                    0.0,
+                    0.0,
+                    0.0012499999999999734,
+                    0.0,
+                    0.0007500000000000284,
+                    0.0
+                  ],
+                  "stable_descriptive_support": false,
+                  "threshold_eV": 0.0
+                },
+                "shuffle_change": {
+                  "descriptive_support": false,
+                  "leave_one_start_out_means_eV": [
+                    -5.00000000000093e-05,
+                    -0.00013333333333334085,
+                    -3.333333333334447e-05,
+                    -3.333333333334447e-05,
+                    0.00013333333333331865,
+                    4.9999999999987094e-05,
+                    -6.666666666667412e-05,
+                    -6.666666666667412e-05,
+                    4.9999999999987094e-05,
+                    -1.6666666666679634e-05,
+                    -3.333333333334447e-05,
+                    -5.00000000000093e-05,
+                    -8.333333333333895e-05,
+                    -0.00013333333333334085,
+                    -1.4802973661668754e-17,
+                    -3.333333333334447e-05
+                  ],
+                  "leave_one_start_out_range_eV": [
+                    -0.00013333333333334085,
+                    0.00013333333333331865
+                  ],
+                  "mean_eV": -3.1250000000010436e-05,
+                  "per_start_delta_eV": [
+                    0.00024999999999997247,
+                    0.0014999999999999458,
+                    0.0,
+                    0.0,
+                    -0.0024999999999999467,
+                    -0.0012499999999999734,
+                    0.0004999999999999449,
+                    0.0004999999999999449,
+                    -0.0012499999999999734,
+                    -0.00024999999999997247,
+                    0.0,
+                    0.00024999999999997247,
+                    0.0007499999999999174,
+                    0.0014999999999999458,
+                    -0.0004999999999999449,
+                    0.0
+                  ],
+                  "stable_descriptive_support": false,
+                  "threshold_eV": 0.0
+                }
+              },
+              "joint_descriptive_support": false,
+              "joint_stable_to_start_omission": false,
+              "library_ids": [
+                7118,
+                7095,
+                6706
+              ],
+              "matched_maps": {
+                "context_pairing": {
+                  "leave_one_map_out_means_eV": [
+                    0.0006666666666666488,
+                    0.0005208333333333223,
+                    0.0005208333333333223,
+                    0.0005416666666666533
+                  ],
+                  "leave_one_map_out_range_eV": [
+                    0.0005208333333333223,
+                    0.0006666666666666488
+                  ],
+                  "per_map_mean_eV": [
+                    0.0002500000000000002,
+                    0.0006874999999999798,
+                    0.0006874999999999798,
+                    0.0006249999999999867
+                  ],
+                  "per_start_per_map_eV": [
+                    [
+                      0.0,
+                      0.0,
+                      -0.0009999999999998899,
+                      -0.0009999999999998899
+                    ],
+                    [
+                      0.0,
+                      0.005999999999999783,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0009999999999998899
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      -0.0009999999999998899,
+                      -0.0009999999999998899,
+                      -0.0009999999999998899,
+                      0.0040000000000000036
+                    ],
+                    [
+                      0.004999999999999893,
+                      0.0,
+                      0.0009999999999998899,
+                      0.0
+                    ],
+                    [
+                      0.0009999999999998899,
+                      0.0,
+                      0.0,
+                      0.0009999999999998899
+                    ],
+                    [
+                      -0.0009999999999998899,
+                      0.0,
+                      0.0,
+                      -0.0009999999999998899
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0009999999999998899
+                    ],
+                    [
+                      0.0,
+                      0.0009999999999998899,
+                      0.0009999999999998899,
+                      0.004999999999999893
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0009999999999998899,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0009999999999998899,
+                      0.004999999999999893,
+                      0.0009999999999998899,
+                      0.0009999999999998899
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.005999999999999783,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.004999999999999893,
+                      0.0
+                    ],
+                    [
+                      -0.0009999999999998899,
+                      -0.0009999999999998899,
+                      -0.0009999999999998899,
+                      -0.0009999999999998899
+                    ]
+                  ]
+                },
+                "pairing_interaction": {
+                  "leave_one_map_out_means_eV": [
+                    0.0006458333333333177,
+                    0.0002916666666666623,
+                    0.00043749999999998884,
+                    0.0004999999999999912
+                  ],
+                  "leave_one_map_out_range_eV": [
+                    0.0002916666666666623,
+                    0.0006458333333333177
+                  ],
+                  "per_map_mean_eV": [
+                    -6.249999999999312e-05,
+                    0.0009999999999999731,
+                    0.0005624999999999936,
+                    0.00037499999999998646
+                  ],
+                  "per_start_per_map_eV": [
+                    [
+                      0.004999999999999893,
+                      0.0040000000000000036,
+                      0.0040000000000000036,
+                      0.0040000000000000036
+                    ],
+                    [
+                      0.0,
+                      0.005999999999999783,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      -0.0009999999999998899,
+                      0.0009999999999998899
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      -0.0009999999999998899,
+                      0.0040000000000000036,
+                      -0.0009999999999998899,
+                      0.0040000000000000036
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      -0.004999999999999893
+                    ],
+                    [
+                      0.0009999999999998899,
+                      0.0,
+                      0.0,
+                      0.0009999999999998899
+                    ],
+                    [
+                      0.0,
+                      0.0009999999999998899,
+                      0.0009999999999998899,
+                      0.0
+                    ],
+                    [
+                      -0.0009999999999998899,
+                      -0.004999999999999893,
+                      0.0,
+                      0.0009999999999998899
+                    ],
+                    [
+                      -0.004999999999999893,
+                      0.0,
+                      0.0,
+                      0.0040000000000000036
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0009999999999998899,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0009999999999998899,
+                      0.004999999999999893,
+                      -0.0040000000000000036,
+                      0.0009999999999998899
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.005999999999999783,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0009999999999998899,
+                      0.004999999999999893,
+                      -0.0040000000000000036
+                    ],
+                    [
+                      -0.0009999999999998899,
+                      -0.0009999999999998899,
+                      -0.0009999999999998899,
+                      -0.0009999999999998899
+                    ]
+                  ]
+                },
+                "pooled_pairing": {
+                  "leave_one_map_out_means_eV": [
+                    2.083333333333104e-05,
+                    0.00022916666666665994,
+                    8.333333333333341e-05,
+                    4.166666666666208e-05
+                  ],
+                  "leave_one_map_out_range_eV": [
+                    2.083333333333104e-05,
+                    0.00022916666666665994
+                  ],
+                  "per_map_mean_eV": [
+                    0.00031249999999999334,
+                    -0.00031249999999999334,
+                    0.00012499999999998623,
+                    0.0002500000000000002
+                  ],
+                  "per_start_per_map_eV": [
+                    [
+                      -0.004999999999999893,
+                      -0.0040000000000000036,
+                      -0.004999999999999893,
+                      -0.004999999999999893
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0009999999999998899,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      -0.004999999999999893,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.004999999999999893,
+                      0.0,
+                      0.0009999999999998899,
+                      0.004999999999999893
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      -0.0009999999999998899,
+                      -0.0009999999999998899,
+                      -0.0009999999999998899,
+                      -0.0009999999999998899
+                    ],
+                    [
+                      0.0009999999999998899,
+                      0.004999999999999893,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.004999999999999893,
+                      0.0009999999999998899,
+                      0.0009999999999998899,
+                      0.0009999999999998899
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.004999999999999893,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      -0.0009999999999998899,
+                      0.0,
+                      0.0040000000000000036
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ]
+                },
+                "shuffle_change": {
+                  "leave_one_map_out_means_eV": [
+                    0.00014583333333331727,
+                    -0.00020833333333333814,
+                    -6.250000000001162e-05,
+                    -9.25185853854297e-18
+                  ],
+                  "leave_one_map_out_range_eV": [
+                    -0.00020833333333333814,
+                    0.00014583333333331727
+                  ],
+                  "per_map_mean_eV": [
+                    -0.0005624999999999936,
+                    0.0004999999999999727,
+                    6.249999999999312e-05,
+                    -0.000125000000000014
+                  ],
+                  "per_start_per_map_eV": [
+                    [
+                      0.0009999999999998899,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.005999999999999783,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      -0.0009999999999998899,
+                      0.0009999999999998899
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      -0.004999999999999893,
+                      0.0,
+                      -0.004999999999999893,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      -0.004999999999999893
+                    ],
+                    [
+                      0.0009999999999998899,
+                      0.0,
+                      0.0,
+                      0.0009999999999998899
+                    ],
+                    [
+                      0.0,
+                      0.0009999999999998899,
+                      0.0009999999999998899,
+                      0.0
+                    ],
+                    [
+                      -0.0009999999999998899,
+                      -0.004999999999999893,
+                      0.0,
+                      0.0009999999999998899
+                    ],
+                    [
+                      -0.004999999999999893,
+                      0.0,
+                      0.0,
+                      0.0040000000000000036
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0009999999999998899,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0009999999999998899,
+                      0.004999999999999893,
+                      -0.0040000000000000036,
+                      0.0009999999999998899
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.005999999999999783,
+                      0.0
+                    ],
+                    [
+                      -0.0009999999999998899,
+                      0.0,
+                      0.0040000000000000036,
+                      -0.004999999999999893
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ]
+                }
+              },
+              "pool_index": 0,
+              "pool_size": 124,
+              "pooled_practical_pairing_stable_to_map_omission": false,
+              "pooled_practical_pairing_stable_to_start_omission": false,
+              "pooled_practical_pairing_support": false,
+              "strict_practical_gain_possible": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "p5:e96:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 96,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-structural-signal-coverage/FINDINGS.md",
+        "github_commit": "783909f928553867170c7cc25578abad21de5d61",
+        "report_sha256": "be554ea2438f6bcc6deaaf59f6a678453d5b9ea07b1c401e64f5676912315c0f",
+        "independent_audit_sha256": "ddd8c4bc87286228f0300dbf832fe8e86cd6e6b9258aa5ec556128f17917c1ca",
+        "terminal_outcome": "# Experiment 96 findings\n\nExperiment 96 compared uniform reliability with two fixed concentration masks in 1,024 paired synthetic worlds. Averaged across masks, concentration changed direct gain by -0.00922 target SD with known loadings, -0.00300 under full pooling, and +0.01997 under separate fits. The corresponding known-to-learned gap changes were -0.00622 and -0.02919 target SD. The joint practical criterion was supported in 0 of six profile and fitting-scope combinations, and excluded in 6.\n\n![Final-regret gains and known-to-learned gaps by structural reliability profile](e96_results.png)\n\nPoints show mean paired contrasts, with pointwise 95% whole-world percentile intervals. A positive direct gain means lower final regret. A positive gap change means that the difference between the learned fit's regret and the known-loading regret was larger under concentration. The dashed line marks 0.05 target SD.\n\n| Policy | Mean final regret (target SD) |\n|---|---:|\n| Composition EI | 0.16905 |\n| Separate fits with independent source | 0.19065 |\n| Concentrated in blocks 0 and 2 · Separate fits | 0.15541 |\n| Concentrated in blocks 1 and 3 · Separate fits | 0.17262 |\n| Uniform reliability · Separate fits | 0.18399 |\n| Concentrated in blocks 0 and 2 · Known loadings | 0.14809 |\n| Concentrated in blocks 1 and 3 · Known loadings | 0.14843 |\n| Uniform reliability · Known loadings | 0.13904 |\n| Known zero | 0.16905 |\n| Full pooling with independent source | 0.18232 |\n| Concentrated in blocks 0 and 2 · Full pooling | 0.15961 |\n| Concentrated in blocks 1 and 3 · Full pooling | 0.17175 |\n| Uniform reliability · Full pooling | 0.16268 |\n\n| Reliability profile | Practical full pooling | Practical separate fits |\n|---|---|---|\n| Uniform reliability | Excluded | Excluded |\n| Concentrated in blocks 0 and 2 | Excluded | Excluded |\n| Concentrated in blocks 1 and 3 | Excluded | Excluded |\n\n| Final-regret contrast | Mean (target SD) | Pointwise 95% interval |\n|---|---:|---:|\n| Concentrated in blocks 0 and 2 · Separate fits relative to own independent control | +0.03524 | [+0.01797, +0.05282] |\n| Concentrated in blocks 0 and 2 · Known loadings relative to own independent control | +0.02096 | [+0.00550, +0.03674] |\n| Concentrated in blocks 0 and 2 · Full pooling relative to own independent control | +0.02271 | [+0.00441, +0.04087] |\n| Concentrated in blocks 0 and 2 · Separate fits relative to composition | +0.01363 | [-0.00411, +0.03128] |\n| Concentrated in blocks 0 and 2 · Known loadings relative to composition | +0.02096 | [+0.00550, +0.03674] |\n| Concentrated in blocks 0 and 2 · Full pooling relative to composition | +0.00944 | [-0.00866, +0.02786] |\n| Concentrated in blocks 0 and 2 · Regret gap from known to separate | +0.00733 | [-0.00913, +0.02415] |\n| Concentrated in blocks 0 and 2 · Regret gap from known to pooled | +0.01152 | [-0.00646, +0.02959] |\n| Blocks 0 and 2 versus uniform · Separate fits relative to own independent control | +0.02857 | [+0.00951, +0.04789] |\n| Blocks 0 and 2 versus uniform · Known loadings relative to own independent control | -0.00905 | [-0.02568, +0.00750] |\n| Blocks 0 and 2 versus uniform · Full pooling relative to own independent control | +0.00307 | [-0.01634, +0.02258] |\n| Blocks 0 and 2 versus uniform · Separate fits relative to composition | +0.02857 | [+0.00951, +0.04789] |\n| Blocks 0 and 2 versus uniform · Known loadings relative to composition | -0.00905 | [-0.02568, +0.00750] |\n| Blocks 0 and 2 versus uniform · Full pooling relative to composition | +0.00307 | [-0.01634, +0.02258] |\n| Blocks 0 and 2 versus uniform · Regret gap from known to separate | -0.03762 | [-0.06021, -0.01522] |\n| Blocks 0 and 2 versus uniform · Regret gap from known to pooled | -0.01212 | [-0.03596, +0.01118] |\n| Concentrated in blocks 1 and 3 · Separate fits relative to own independent control | +0.01803 | [+0.00209, +0.03430] |\n| Concentrated in blocks 1 and 3 · Known loadings relative to own independent control | +0.02062 | [+0.00597, +0.03541] |\n| Concentrated in blocks 1 and 3 · Full pooling relative to own independent control | +0.01057 | [-0.00811, +0.02951] |\n| Concentrated in blocks 1 and 3 · Separate fits relative to composition | -0.00358 | [-0.02265, +0.01562] |\n| Concentrated in blocks 1 and 3 · Known loadings relative to composition | +0.02062 | [+0.00597, +0.03541] |\n| Concentrated in blocks 1 and 3 · Full pooling relative to composition | -0.00270 | [-0.02037, +0.01490] |\n| Concentrated in blocks 1 and 3 · Regret gap from known to separate | +0.02420 | [+0.00724, +0.04083] |\n| Concentrated in blocks 1 and 3 · Regret gap from known to pooled | +0.02332 | [+0.00461, +0.04224] |\n| Blocks 1 and 3 versus uniform · Separate fits relative to own independent control | +0.01136 | [-0.00920, +0.03228] |\n| Blocks 1 and 3 versus uniform · Known loadings relative to own independent control | -0.00939 | [-0.02672, +0.00738] |\n| Blocks 1 and 3 versus uniform · Full pooling relative to own independent control | -0.00907 | [-0.02682, +0.00891] |\n| Blocks 1 and 3 versus uniform · Separate fits relative to composition | +0.01136 | [-0.00920, +0.03228] |\n| Blocks 1 and 3 versus uniform · Known loadings relative to composition | -0.00939 | [-0.02672, +0.00738] |\n| Blocks 1 and 3 versus uniform · Full pooling relative to composition | -0.00907 | [-0.02682, +0.00891] |\n| Blocks 1 and 3 versus uniform · Regret gap from known to separate | -0.02075 | [-0.04632, +0.00416] |\n| Blocks 1 and 3 versus uniform · Regret gap from known to pooled | -0.00032 | [-0.02516, +0.02452] |\n| Mean concentrated versus uniform · Separate fits relative to own independent control | +0.01997 | [+0.00318, +0.03701] |\n| Mean concentrated versus uniform · Known loadings relative to own independent control | -0.00922 | [-0.02332, +0.00487] |\n| Mean concentrated versus uniform · Full pooling relative to own independent control | -0.00300 | [-0.01849, +0.01273] |\n| Mean concentrated versus uniform · Separate fits relative to composition | +0.01997 | [+0.00318, +0.03701] |\n| Mean concentrated versus uniform · Known loadings relative to composition | -0.00922 | [-0.02332, +0.00487] |\n| Mean concentrated versus uniform · Full pooling relative to composition | -0.00300 | [-0.01849, +0.01273] |\n| Mean concentrated versus uniform · Regret gap from known to separate | -0.02919 | [-0.04978, -0.00874] |\n| Mean concentrated versus uniform · Regret gap from known to pooled | -0.00622 | [-0.02623, +0.01358] |\n| Separate independent control over composition | -0.02160 | [-0.03997, -0.00304] |\n| Pooled independent control over composition | -0.01327 | [-0.02882, +0.00206] |\n| Uniform reliability · Separate fits relative to own independent control | +0.00667 | [-0.01385, +0.02676] |\n| Uniform reliability · Known loadings relative to own independent control | +0.03001 | [+0.01212, +0.04858] |\n| Uniform reliability · Full pooling relative to own independent control | +0.01964 | [+0.00104, +0.03809] |\n| Uniform reliability · Separate fits relative to composition | -0.01494 | [-0.03502, +0.00525] |\n| Uniform reliability · Known loadings relative to composition | +0.03001 | [+0.01212, +0.04858] |\n| Uniform reliability · Full pooling relative to composition | +0.00637 | [-0.01244, +0.02509] |\n| Uniform reliability · Regret gap from known to separate | +0.04495 | [+0.02585, +0.06443] |\n| Uniform reliability · Regret gap from known to pooled | +0.02364 | [+0.00895, +0.03857] |\n\nBoth concentration masks preserve the source marginal covariance and the equally weighted block-average squared loading. The two masks cover complementary locations. The target, start and latent fields remain matched. Each learned scope uses the same independent-source control across all profile comparisons. The known-zero witness follows the composition policy's measurement sequence and has the same final regret.\n\nEach practical result requires the lower bounds of gains over composition and the matching independent-source fit to both exceed 0.05 target SD. Comparing the known policies isolates performance with the generating loadings supplied. Changes in the known-to-learned gap quantify the additional effect of fitting with the available acquired history under this synthetic law. [Design](DESIGN.md) · [Independent review](POST_RUN_REVIEW.md)\n\n[Exact terminal contrasts](result/evidence/primary_contrasts.json) · [Profile and grid receipt](result/evidence/profile_grid_receipt.json) · [Evidence archive](../../artifacts/p5-experiment-0096-structural-signal-coverage.zip)",
+        "primary_contrasts": {
+          "absolute_mean_terminal_regret": {
+            "composition": 0.16904836983324512,
+            "context_null": 0.19065252629415372,
+            "context_patchy_a": 0.15541491869733035,
+            "context_patchy_b": 0.17262441715998114,
+            "context_uniform": 0.1839869857732524,
+            "known_patchy_a": 0.1480880259928685,
+            "known_patchy_b": 0.14842535962674233,
+            "known_uniform": 0.1390360589551052,
+            "known_zero": 0.16904836983324512,
+            "pooled_null": 0.1823152536866443,
+            "pooled_patchy_a": 0.15960777748232388,
+            "pooled_patchy_b": 0.1717471526041431,
+            "pooled_uniform": 0.16267863318767456
+          },
+          "bootstrap_contrast_order": [
+            "shared_D_pooled_null",
+            "shared_D_context_null",
+            "uniform_D_known",
+            "uniform_B_known",
+            "uniform_D_pooled",
+            "uniform_B_pooled",
+            "uniform_G_pooled",
+            "uniform_D_context",
+            "uniform_B_context",
+            "uniform_G_context",
+            "patchy_a_D_known",
+            "patchy_a_B_known",
+            "patchy_a_D_pooled",
+            "patchy_a_B_pooled",
+            "patchy_a_G_pooled",
+            "patchy_a_D_context",
+            "patchy_a_B_context",
+            "patchy_a_G_context",
+            "patchy_b_D_known",
+            "patchy_b_B_known",
+            "patchy_b_D_pooled",
+            "patchy_b_B_pooled",
+            "patchy_b_G_pooled",
+            "patchy_b_D_context",
+            "patchy_b_B_context",
+            "patchy_b_G_context",
+            "patchy_a_minus_uniform_D_known",
+            "patchy_a_minus_uniform_B_known",
+            "patchy_a_minus_uniform_D_pooled",
+            "patchy_a_minus_uniform_B_pooled",
+            "patchy_a_minus_uniform_G_pooled",
+            "patchy_a_minus_uniform_D_context",
+            "patchy_a_minus_uniform_B_context",
+            "patchy_a_minus_uniform_G_context",
+            "patchy_b_minus_uniform_D_known",
+            "patchy_b_minus_uniform_B_known",
+            "patchy_b_minus_uniform_D_pooled",
+            "patchy_b_minus_uniform_B_pooled",
+            "patchy_b_minus_uniform_G_pooled",
+            "patchy_b_minus_uniform_D_context",
+            "patchy_b_minus_uniform_B_context",
+            "patchy_b_minus_uniform_G_context",
+            "patchy_mean_minus_uniform_D_known",
+            "patchy_mean_minus_uniform_B_known",
+            "patchy_mean_minus_uniform_D_pooled",
+            "patchy_mean_minus_uniform_B_pooled",
+            "patchy_mean_minus_uniform_G_pooled",
+            "patchy_mean_minus_uniform_D_context",
+            "patchy_mean_minus_uniform_B_context",
+            "patchy_mean_minus_uniform_G_context"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_unit": "whole paired world",
+          "contrasts": {
+            "patchy_a_B_context": {
+              "mean": 0.03523760759682337,
+              "paired_pointwise_interval": [
+                0.017967688922831817,
+                0.05282304814478169
+              ],
+              "practical_threshold": 0.05
+            },
+            "patchy_a_B_known": {
+              "mean": 0.02096034384037663,
+              "paired_pointwise_interval": [
+                0.0055041437234978376,
+                0.036737016906958936
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_a_B_pooled": {
+              "mean": 0.02270747620432049,
+              "paired_pointwise_interval": [
+                0.00440520265369702,
+                0.04086969161422749
+              ],
+              "practical_threshold": 0.05
+            },
+            "patchy_a_D_context": {
+              "mean": 0.013633451135914736,
+              "paired_pointwise_interval": [
+                -0.004110645668413535,
+                0.03127510900544112
+              ],
+              "practical_threshold": 0.05
+            },
+            "patchy_a_D_known": {
+              "mean": 0.02096034384037663,
+              "paired_pointwise_interval": [
+                0.0055041437234978376,
+                0.036737016906958936
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_a_D_pooled": {
+              "mean": 0.009440592350921321,
+              "paired_pointwise_interval": [
+                -0.008655341789532952,
+                0.02785772629973436
+              ],
+              "practical_threshold": 0.05
+            },
+            "patchy_a_G_context": {
+              "mean": 0.0073268927044619,
+              "paired_pointwise_interval": [
+                -0.009130594418990296,
+                0.024150317158771716
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_a_G_pooled": {
+              "mean": 0.011519751489455311,
+              "paired_pointwise_interval": [
+                -0.006462903982762291,
+                0.029585174185892744
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_a_minus_uniform_B_context": {
+              "mean": 0.02857206707592222,
+              "paired_pointwise_interval": [
+                0.009508536878960628,
+                0.047889800918524586
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_a_minus_uniform_B_known": {
+              "mean": -0.009051967037763257,
+              "paired_pointwise_interval": [
+                -0.025679583522520814,
+                0.007495782943296666
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_a_minus_uniform_B_pooled": {
+              "mean": 0.0030708557053507396,
+              "paired_pointwise_interval": [
+                -0.016343069590277766,
+                0.022580477065868212
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_a_minus_uniform_D_context": {
+              "mean": 0.02857206707592222,
+              "paired_pointwise_interval": [
+                0.009508536878960628,
+                0.047889800918524586
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_a_minus_uniform_D_known": {
+              "mean": -0.009051967037763257,
+              "paired_pointwise_interval": [
+                -0.025679583522520814,
+                0.007495782943296666
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_a_minus_uniform_D_pooled": {
+              "mean": 0.0030708557053507396,
+              "paired_pointwise_interval": [
+                -0.016343069590277766,
+                0.022580477065868212
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_a_minus_uniform_G_context": {
+              "mean": -0.03762403411368548,
+              "paired_pointwise_interval": [
+                -0.06021137695178635,
+                -0.015223470374208563
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_a_minus_uniform_G_pooled": {
+              "mean": -0.012122822743114,
+              "paired_pointwise_interval": [
+                -0.035957934777602854,
+                0.011183880004265675
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_b_B_context": {
+              "mean": 0.018028109134172524,
+              "paired_pointwise_interval": [
+                0.002087643617243455,
+                0.03429995465822657
+              ],
+              "practical_threshold": 0.05
+            },
+            "patchy_b_B_known": {
+              "mean": 0.020623010206502708,
+              "paired_pointwise_interval": [
+                0.005965694302201088,
+                0.03541439825906365
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_b_B_pooled": {
+              "mean": 0.010568101082501273,
+              "paired_pointwise_interval": [
+                -0.008109500908172442,
+                0.02951314388516246
+              ],
+              "practical_threshold": 0.05
+            },
+            "patchy_b_D_context": {
+              "mean": -0.003576047326736115,
+              "paired_pointwise_interval": [
+                -0.022653420194848436,
+                0.015623420050126258
+              ],
+              "practical_threshold": 0.05
+            },
+            "patchy_b_D_known": {
+              "mean": 0.020623010206502708,
+              "paired_pointwise_interval": [
+                0.005965694302201088,
+                0.03541439825906365
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_b_D_pooled": {
+              "mean": -0.002698782770897891,
+              "paired_pointwise_interval": [
+                -0.02037201690191753,
+                0.014898510394835194
+              ],
+              "practical_threshold": 0.05
+            },
+            "patchy_b_G_context": {
+              "mean": 0.024199057533238824,
+              "paired_pointwise_interval": [
+                0.0072380957774132145,
+                0.0408309888180542
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_b_G_pooled": {
+              "mean": 0.0233217929774006,
+              "paired_pointwise_interval": [
+                0.0046122779984073695,
+                0.04223965492107621
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_b_minus_uniform_B_context": {
+              "mean": 0.011362568613271368,
+              "paired_pointwise_interval": [
+                -0.009199388395173296,
+                0.03228107695608513
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_b_minus_uniform_B_known": {
+              "mean": -0.00938930067163718,
+              "paired_pointwise_interval": [
+                -0.026720803202733515,
+                0.007381472662630745
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_b_minus_uniform_B_pooled": {
+              "mean": -0.009068519416468475,
+              "paired_pointwise_interval": [
+                -0.02681877055597757,
+                0.008908443840882104
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_b_minus_uniform_D_context": {
+              "mean": 0.011362568613271368,
+              "paired_pointwise_interval": [
+                -0.009199388395173296,
+                0.03228107695608513
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_b_minus_uniform_D_known": {
+              "mean": -0.00938930067163718,
+              "paired_pointwise_interval": [
+                -0.026720803202733515,
+                0.007381472662630745
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_b_minus_uniform_D_pooled": {
+              "mean": -0.009068519416468475,
+              "paired_pointwise_interval": [
+                -0.02681877055597757,
+                0.008908443840882104
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_b_minus_uniform_G_context": {
+              "mean": -0.020751869284908547,
+              "paired_pointwise_interval": [
+                -0.046324377795337636,
+                0.004163359927830524
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_b_minus_uniform_G_pooled": {
+              "mean": -0.00032078125516870563,
+              "paired_pointwise_interval": [
+                -0.0251618474223536,
+                0.024521779856388003
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_mean_minus_uniform_B_context": {
+              "mean": 0.01996731784459679,
+              "paired_pointwise_interval": [
+                0.003182707023237572,
+                0.037014190856685364
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_mean_minus_uniform_B_known": {
+              "mean": -0.00922063385470022,
+              "paired_pointwise_interval": [
+                -0.023322980333048415,
+                0.004872408295195003
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_mean_minus_uniform_B_pooled": {
+              "mean": -0.0029988318555588685,
+              "paired_pointwise_interval": [
+                -0.018487475592484804,
+                0.012731777377171193
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_mean_minus_uniform_D_context": {
+              "mean": 0.01996731784459679,
+              "paired_pointwise_interval": [
+                0.003182707023237572,
+                0.037014190856685364
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_mean_minus_uniform_D_known": {
+              "mean": -0.00922063385470022,
+              "paired_pointwise_interval": [
+                -0.023322980333048415,
+                0.004872408295195003
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_mean_minus_uniform_D_pooled": {
+              "mean": -0.0029988318555588685,
+              "paired_pointwise_interval": [
+                -0.018487475592484804,
+                0.012731777377171193
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_mean_minus_uniform_G_context": {
+              "mean": -0.02918795169929701,
+              "paired_pointwise_interval": [
+                -0.04977900485068709,
+                -0.008744163759327954
+              ],
+              "practical_threshold": 0.0
+            },
+            "patchy_mean_minus_uniform_G_pooled": {
+              "mean": -0.006221801999141353,
+              "paired_pointwise_interval": [
+                -0.026233137402309387,
+                0.01357529180400514
+              ],
+              "practical_threshold": 0.0
+            },
+            "shared_D_context_null": {
+              "mean": -0.021604156460908637,
+              "paired_pointwise_interval": [
+                -0.039969293844787555,
+                -0.0030398865884409074
+              ],
+              "practical_threshold": 0.0
+            },
+            "shared_D_pooled_null": {
+              "mean": -0.013266883853399167,
+              "paired_pointwise_interval": [
+                -0.02882316520823334,
+                0.0020622976361781378
+              ],
+              "practical_threshold": 0.0
+            },
+            "uniform_B_context": {
+              "mean": 0.006665540520901158,
+              "paired_pointwise_interval": [
+                -0.013854505353136008,
+                0.02675843447004379
+              ],
+              "practical_threshold": 0.05
+            },
+            "uniform_B_known": {
+              "mean": 0.03001231087813989,
+              "paired_pointwise_interval": [
+                0.012122962516756307,
+                0.04857957361922486
+              ],
+              "practical_threshold": 0.0
+            },
+            "uniform_B_pooled": {
+              "mean": 0.019636620498969748,
+              "paired_pointwise_interval": [
+                0.0010415737249348266,
+                0.03809019528105723
+              ],
+              "practical_threshold": 0.05
+            },
+            "uniform_D_context": {
+              "mean": -0.014938615940007482,
+              "paired_pointwise_interval": [
+                -0.035017013268913474,
+                0.005254202609219892
+              ],
+              "practical_threshold": 0.05
+            },
+            "uniform_D_known": {
+              "mean": 0.03001231087813989,
+              "paired_pointwise_interval": [
+                0.012122962516756307,
+                0.04857957361922486
+              ],
+              "practical_threshold": 0.0
+            },
+            "uniform_D_pooled": {
+              "mean": 0.006369736645570584,
+              "paired_pointwise_interval": [
+                -0.012435683873589037,
+                0.0250941645815666
+              ],
+              "practical_threshold": 0.05
+            },
+            "uniform_G_context": {
+              "mean": 0.04495092681814737,
+              "paired_pointwise_interval": [
+                0.02585170160119361,
+                0.06442815164311208
+              ],
+              "practical_threshold": 0.0
+            },
+            "uniform_G_pooled": {
+              "mean": 0.02364257423256931,
+              "paired_pointwise_interval": [
+                0.008953376286496903,
+                0.038567931304335126
+              ],
+              "practical_threshold": 0.0
+            }
+          },
+          "independent_worlds": 1024,
+          "practical_learned_excluded": {
+            "patchy_a": {
+              "context": true,
+              "pooled": true
+            },
+            "patchy_b": {
+              "context": true,
+              "pooled": true
+            },
+            "uniform": {
+              "context": true,
+              "pooled": true
+            }
+          },
+          "practical_learned_supported": {
+            "patchy_a": {
+              "context": false,
+              "pooled": false
+            },
+            "patchy_b": {
+              "context": false,
+              "pooled": false
+            },
+            "uniform": {
+              "context": false,
+              "pooled": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "p5:e96:campaign-closeout",
+      "kind": "comparison",
+      "details": {
+        "report_url": "https://github.com/jonmui28/P5/blob/main/reports/current-state-e96.md",
+        "sha256": "a717d519d1a3a5cb2b76d3e4394a961445c0d4b383f5994aa0aa3a473ff8cbf9",
+        "github_commit": "410696b218457fb1dd69672ecec4b21beb547968",
+        "reviewed_findings": "- **Opportunity for improvement matters.** Composition-only final regret exceeded 0.05 eV on nine of the 14 distinct measured search tasks. E95's held-out Co–Sn–Ta task finished within 0.000375 eV of the archive optimum on average, so a 0.05 eV gain was unattainable there. E92 had sufficient opportunity in four pools, and neither XRD fit met its practical criterion in any of them. This is a retrospective bound from these fully measured archives. [E92](../experiments/0092-p5-conizno-grouped-transfer.md) · [E95](../experiments/0095-p5-cosnta-unused-deposition-holdout.md)\n- **Measured improvement from exact XRD pairing varied across starts.** On Co–Sn–Ta pool A, pooled XRD reduced mean final regret by 0.59450 eV over composition and by 0.16356 eV over composition-local shuffles in E89. On new starts on that surface in E91, full and partial pooling tied. They retained a positive mean gain over composition while local shuffles had lower regret than intact XRD. The local controls probe the contribution of correct site pairing under the registered maps. [E89](../experiments/0089-p5-cosnta-context-transfer.md) · [E91](../experiments/0091-p5-cosnta-measured-partial-pooling.md)\n- **Compatible groups helped under the controlled synthetic relation.** With two loadings in every grouping, E93's sign-aligned grouping reduced regret by about 0.07 target SD versus each mixed grouping. The two grouping effects had positive lower confidence bounds. The joint practical result over composition and the independent source remained unresolved. Useful metadata for grouping measured wafers still requires prospective validation. [E93](../experiments/0093-p5-fixed-capacity-context-grouping.md)\n- **The six-pair rule improved on either single fixed choice across the two synthetic regimes.** Its equal-regime gains were 0.01389 target SD over always pooling and 0.00885 over always fitting separately. Its mean regret was higher than the stronger fixed fit within each regime. Gains over composition and the independent source passed the joint margin under uniform signs. [E94](../experiments/0094-p5-six-pair-prospective-scope.md)\n- **Reliability coverage changed the performance of separate fits in E96.** At the same block-average squared coupling, concentrating reliable signal in two blocks increased the mean direct gain of separate fits by 0.01997 target SD versus uniform reliability. Its paired interval was [0.00318, 0.03701]. The corresponding changes with known loadings and full pooling had intervals crossing zero. All six tested learned fit and profile combinations fell below the registered joint practical criterion. [E96](../experiments/0096-p5-structural-signal-coverage.md)\n\nThe results provide conditions to check in prospective work, including room to improve over composition EI, useful specimen-level pairing and a source–property relationship that can be learned at the acquisition budget. P5 has yet to validate a rule for identifying such measured datasets in advance."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "cosnta-fixed-acquired-peak-representation",
+      "description": "Run one matched Co-Sn-Ta representation comparison on both unchanged E89 joint pools. Compare composition EI, pooled raw-vector XRD, pooled fixed E73 peak16+flag XRD, and both representations with the same four within-wafer local donor maps. Keep all specimens, target units, pooled signed loading fitting, wafer-blocked marginals, acquisition, and the six initial pairs fixed across arms. Transform one peak descriptor only after its donor is causally revealed, and use the identical acquired-only PCA1 and foldwise loading fit in both XRD arms. Evaluate only confirmed simple regret at exactly 20 physical observations. Report per-pool direct, within-representation pairing, and difference in the pairing gains. Keep both pools and all starts even when regret headroom is insufficient. Lock thresholds, starts, maps, output scope and review before replay.",
+      "measurement_cost": 1,
+      "parameters": {
+        "lineage": "E89/E91 provide the measured anchor; E96 distinguishes generated reliability profiles from fit error without establishing a measured representation. E73 defines the exact fixed descriptor. E85 uses the same raw-vs-peak acquisition contrast on a different measured source, so this extends the representation diagnostic to the prespecified Co-Sn-Ta archive.",
+        "exact_measured_input": "tmp/p5-adaptive-87-96/source-qualification/cosnta-2012/private/cosnta_exact_pair_canonical.npz",
+        "source_sha256": "3bdc69582c2fc73552c1a77af37abbe7aed14bb91e43ad473b7332a9228f4209",
+        "source_bytes": 475461,
+        "canonical_libraries": [
+          [
+            6684,
+            7345,
+            7361,
+            6693
+          ],
+          [
+            7412,
+            7181,
+            6679,
+            7446
+          ]
+        ],
+        "library_offsets": [
+          0,
+          41,
+          85,
+          129,
+          170,
+          206,
+          240,
+          275,
+          317
+        ],
+        "pool_offsets_in_libraries": [
+          0,
+          4,
+          8
+        ],
+        "fixed_transform": "tmp/p5-kit-xrd-representation/peak_features.py",
+        "fixed_transform_sha256": "0fe7ae5005f4ccdf985d59b695f238bd0d90ab13fd9a89a41b1929299f43761e",
+        "implementation": "Reuse tmp/p5-adaptive-87-96/e89/{ragged_protocol,multi_pool_replay,e87_loading,e87_science}.py and tmp/p5-adaptive-80-86/e85/e85_science.py for paid-only representation plumbing and distinct transformed-input versus physical-donor byte receipts. The bound native 661-channel public axis passed the original E73 validation. Keep archive SHA, unchanged common model hashes, raw donor provenance, descriptor metadata, and truth-free policy interfaces in the seal. A fabricated end-to-end wrapper and independent replay audit are required after selection.",
+        "fairness": "Both original pools (170 and 147 exact sites), 16 fresh matched six-site starts per pool, one uniform site per wafer then deterministic composition maximin to six. The same four fixed within-wafer geometry-local derangements are matched across raw/peak and all starts. Refit source PCA1, target scaling, and a single signed loading across all context blocks using the inherited acquired-only leave-one-out fitting and deterministic tie rules. Each policy counts the common six starts toward the same total of 20.",
+        "contrasts": "Pooled peak vs pooled raw direct, peak-minus-raw pairing interaction, each intact-vs-composition direct and intact-vs-own-maps pairing. A practical peak claim needs direct >0.05 eV and positive matched pairing. To attribute a gain to changing representation additionally require positive peak-vs-raw and interaction. Report fixed-pool means plus single-start and single-map sensitivity. No predictive or interim optimization endpoint.",
+        "resource_scope": "Two pools x 16 starts x (one composition + two intact + eight mapped arms) = 352 terminal trajectories, reusing measured inputs already on disk. No new source request.",
+        "limits": "Reused specimens and original pool membership fixed by source qualification before measurements were used in E89. Prior run results motivate the chemistry, and both pools remain mandatory. This probes a fixed representation within this archive. No fresh cohort, inferred physical spectral phase or new dataset-selection rule."
+      }
+    },
+    {
+      "id": "marginal-matched-target-component-alignment",
+      "description": "Test whether acquired structural information about broad versus short target variation yields different final gains. Use paired fresh four-block E82-style worlds with Y=(AzL+BzH)/sqrt(2), where A and B are the symmetric roots of the broad and short covariances. Hold Y, the source marginal Klong, public block geometry, matched starts, and the full 20-observation horizon fixed. Use A(.96zL+.28zU) versus A(.96zH+.28zU) for the two informative sources. Use AzU for each model-matched independent control. Compare composition EI, both known and learned informative fits, and the two separately learned null fits. Use the exact cross-covariances, including B times the transpose of A divided by sqrt(2) for the short-innovation family before loading. Retain paired direct and matched-null effects, including the strict 0.05 target-SD practical margin.",
+      "measurement_cost": 1,
+      "parameters": {
+        "eligible_if": "E96 separated source coverage from learnability, yet supported none of six practical profile/fit comparisons. Here the independent variable is where source information lies in target variation, holding the source marginal and target realization fixed.",
+        "implementation": "Reuse the fabricated-tested covariance construction and seven full-budget policies in tmp/p5-adaptive-80-86/reusable_alignment/alignment_support.py. Separate the two learned null fit families and prove both model-specific known-zero controls. Register a bounded fresh world count and new seeds after selection and verify covariance, numerical replay, runtime and literal evidence before any simulated draws.",
+        "scope": "A controlled information-location diagnostic. Holding source and target marginals fixes matched baseline headroom, while the cross-covariance can change total useful information.",
+        "source_proof": "No measured targets or spectra are required. Reuse the public four-block E82 geometry and common broad/short marginal bank. The existing alignment_support.py SHA-256 is 60b678cec4c6abe9b83557fda612aa25d9f580af6cc7485b25b83a7d4917dac8. Thirteen fabricated tests cover the nonsymmetric cross-block, shared marginals, paid-only acquisition, independently learned matched nulls, and known-zero paths.",
+        "resource_scope": "Propose 1,024 newly seeded matched worlds and seven terminal20 policies (7,168 paths). Lock deterministic starts, seeds, learning grids, null replay, interval method and caps before any scientific draws. Use six common initial observations, then one acquired property/source pair per committed query to 20.",
+        "limits": "The equal Y and source marginals hold baseline headroom and marginal covariance fixed. The two cross-covariances may differ in total conditional signal as well as its location. Conclusions apply to the specified Gaussian families. No data acceptance rule for measured XRD follows directly."
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 96: Does distributing structural reliability across contexts improve final BO regret?](0096-p5-structural-signal-coverage.md)
+[Experiment 97: Do fixed peaks improve acquired-XRD optimization on Co–Sn–Ta?](0097-p5-cosnta-acquired-peak-representation.md)
 
 Recorded status: `science_complete`.
 

@@ -1,0 +1,130 @@
+{
+  "status": "pass",
+  "qualification_plan_sha256": "3fa3af6d9462b66241c9e81f3689d981cd24795f21685446e0971f7245d2771d",
+  "source_QA_sha256": "f17d9c2228ff51e0ce0b2330bc7c2b9e79a250f239ea07c9a8a03fa8d385ab0e",
+  "frozen_before_requests_utc": "2026-12-12T10:46:59.601221+00:00",
+  "raw_library_response_hashes_verified": 13,
+  "raw_sample_response_hashes_verified": 572,
+  "source_archive_sha256": "6bc09804c23f4719b3a9b4ed2281bbea428c452ef716b4b33a295a64f9e5a68c",
+  "recorded_qualified_wafers": [
+    6684,
+    7345,
+    7361,
+    6693,
+    7412,
+    7181,
+    6679,
+    7446,
+    7118,
+    7095,
+    6706
+  ],
+  "joint_pools": [
+    [
+      6684,
+      7345,
+      7361,
+      6693
+    ],
+    [
+      7412,
+      7181,
+      6679,
+      7446
+    ]
+  ],
+  "joint_pool_site_counts": [
+    170,
+    147
+  ],
+  "canonical_schema": {
+    "library_ids": {
+      "shape": [
+        8
+      ],
+      "dtype": "<i8"
+    },
+    "library_offsets": {
+      "shape": [
+        9
+      ],
+      "dtype": "<i8"
+    },
+    "pool_offsets": {
+      "shape": [
+        3
+      ],
+      "dtype": "<i8"
+    },
+    "sample_ids": {
+      "shape": [
+        317
+      ],
+      "dtype": "<i8"
+    },
+    "source_positions": {
+      "shape": [
+        317
+      ],
+      "dtype": "<U2"
+    },
+    "composition": {
+      "shape": [
+        317,
+        3
+      ],
+      "dtype": "<f8"
+    },
+    "intensity": {
+      "shape": [
+        317,
+        661
+      ],
+      "dtype": "<f8"
+    },
+    "angle": {
+      "shape": [
+        661
+      ],
+      "dtype": "<f8"
+    },
+    "property_eV": {
+      "shape": [
+        317
+      ],
+      "dtype": "<f8"
+    }
+  },
+  "canonical_sha256": "3bdc69582c2fc73552c1a77af37abbe7aed14bb91e43ad473b7332a9228f4209",
+  "canonical_bytes": 475461,
+  "archived_overlap_scope": {
+    "tmp\\p5-measured-followon-qualification\\CUZNO_QUALIFIED_PAIR_QA.json": {
+      "library_ids": 0,
+      "sample_ids": 0,
+      "attachment_references": 0,
+      "deposition_keys": 0,
+      "reference_receipt_sha256": "ff310229ace9ca71a64f94aace3317fe36496f43e12f248c064ba36d0ac90ece"
+    },
+    "tmp\\p5-measured-followon-qualification\\BACUS_SOURCE_QA.json": {
+      "library_ids": 0,
+      "sample_ids": 0,
+      "attachment_references": 0,
+      "deposition_keys": 0,
+      "reference_receipt_sha256": "598b460a75d2f5a0ef3154c900ed6751e06004b94782caec120067ab12f848a1"
+    },
+    "tmp\\p5-znsnn-cohort-replication\\SOURCE_COHORT_QA.json": {
+      "library_ids": 0,
+      "sample_ids": 0,
+      "attachment_references": 0,
+      "deposition_keys": 0,
+      "reference_receipt_sha256": "72426c0a4d74d3b584b959b7a9d83a87cbb3b6cd13baf0adbfaca4301c3eaec2"
+    },
+    "tmp\\p5-fresh-wafer\\private\\htem_e72.npz": {
+      "library_ids": 0,
+      "sample_ids": 0,
+      "attachment_references": "not in safe comparison input"
+    }
+  },
+  "property_or_intensity_values_read_for_verification": false,
+  "scope": "Scoped known-archive overlap check and fixed source eligibility; not proof of independent research campaigns or random missingness."
+}

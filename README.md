@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 96 compared uniform reliability with two fixed concentration masks in 1,024 paired synthetic worlds. Averaged across masks, concentration changed direct gain by -0.00922 target SD with known loadings, -0.00300 under full pooling, and +0.01997 under separate fits. The corresponding known-to-learned gap changes were -0.00622 and -0.02919 target SD. The joint practical criterion was supported in 0 of six profile and fitting-scope combinations, and excluded in 6.
+Experiment 97 completed 352 measured replays comparing fixed peaks with raw XRD on both earlier Co–Sn–Ta pools. In pool A, composition EI regret was 0.25631 eV. Raw XRD gained -0.02525 eV over composition and +0.15636 eV over its maps. Peaks gained -0.04131 eV over composition and -0.03542 eV over their maps. Intact peaks gained -0.01606 eV over intact raw XRD, with a -0.19178 eV pairing shift and a -0.17572 eV change in mapped regret. In pool B, composition EI regret was 0.00238 eV. Raw XRD gained -0.00025 eV over composition and +0.00153 eV over its maps. Peaks gained +0.00025 eV over composition and +0.01459 eV over their maps. Intact peaks gained +0.00050 eV over intact raw XRD, with a +0.01306 eV pairing shift and a +0.01256 eV change in mapped regret. The joint practical criterion was met in 0 of four pool and representation combinations.
 
+- [Experiment 97 report and evidence](experiments/0097-p5-cosnta-acquired-peak-representation.md)
+- [Current conclusions and scope](reports/current-state-e97.md)
 - [Experiment 96 report and evidence](experiments/0096-p5-structural-signal-coverage.md)
-- [Current conclusions and scope](reports/current-state-e96.md)
 - [Experiment 95 report and evidence](experiments/0095-p5-cosnta-unused-deposition-holdout.md)
 - [Experiment 94 report and evidence](experiments/0094-p5-six-pair-prospective-scope.md)
 - [Experiment 93 report and evidence](experiments/0093-p5-fixed-capacity-context-grouping.md)
@@ -43,7 +44,7 @@ Experiment 96 compared uniform reliability with two fixed concentration masks in
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–96](experiments/INDEX.md)
+- [Numbered experiment reports 1–97](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

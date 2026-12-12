@@ -1,0 +1,72 @@
+{
+  "schema_version": "p5_e76_independent_audit_v1",
+  "experiment_number": 76,
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "confirmatory_complete": true,
+  "case_count": 32,
+  "episode_count": 160,
+  "pool_size": 221,
+  "independent_library_count": 1,
+  "target_unit": "A/m",
+  "config_sha256": "4b7492073804581486817d3dd0f4990a30a0e6abbb79233b2073f5cf2dbbb5c6",
+  "manifest_sha256": "4701f2bb59e314e366e871d37d827acfefe8d206bed6e7afc78486c16b0c8264",
+  "summary_sha256": "7704b44b5c751fe98105fda6a6ecd3a5b91de74253a19c17913eac4fe421e7ce",
+  "archive_sha256": "6399f4ccd7660edf2411e7d37936ba30dbf04942bc66c3a6add881df03bd9ffc",
+  "source_sha256": {
+    "lmc_model.py": "1a149b931cdff779fb6f739d2dac8103efacca86477c9f9e3d4329179f64ed4c",
+    "synthetic_bridge.py": "1cff218ed8ae16e300ee663ccca2f71a7517c04dcbfd62bc76b5ea4b0945218d",
+    "e71_runner.py": "9c663bc4b8e69da6ced09760e2fab8f6bd0141d09b9d6fab5db25efca8c61845",
+    "peak_features.py": "0fe7ae5005f4ccdf985d59b695f238bd0d90ab13fd9a89a41b1929299f43761e",
+    "native_peak_features.py": "f3299000b1b6ba30ff39fbb3493bbee5503bd2e8241ce9b06b8b61f7102609c6",
+    "predictive_diagnostics.py": "40e70c03e07d71fa0e7f4674c80def56a6a954ecd6a09b9f270da9079c8ebb74",
+    "e76_runner.py": "2c530a7ea31bcf90e36db2a4667dbaa27b46a01d4f6630912634575a6d64ac9c"
+  },
+  "primary_recomputed": {
+    "A_peak_minus_composition": {
+      "mean_Am": -36131.61404141704,
+      "threshold_Am": 0.0,
+      "descriptive_support": true
+    },
+    "B_peak_minus_raw_pca1": {
+      "mean_Am": 762.0935996293483,
+      "threshold_Am": 0.0,
+      "descriptive_support": false
+    },
+    "C_peak_minus_peak_shuffle": {
+      "mean_Am": 483.5758442828519,
+      "threshold_Am": 0.0,
+      "descriptive_support": false
+    }
+  },
+  "all_descriptive_conditions_met": false,
+  "pairing_difference_in_differences_mean_Am": -149.6640556446946,
+  "numerical_replay": {
+    "CV_near_min_disagreements": 0,
+    "EI_near_max_disagreements": 0,
+    "replayed_decisions": 2240,
+    "property_receipts": 3200,
+    "source_receipts": 2560
+  },
+  "predictive_numerical_replay": {
+    "fit_CV_near_min_disagreements": 0,
+    "initial_nested_rows": 384,
+    "prequential_rows": 896,
+    "effective_zero_rows": 287
+  },
+  "unique_canonical_peak_rows": 190,
+  "scope": "Complete five-policy full20 measured replay plus initial6 nested and all14 matched composition-path prequential predictive-density reconstruction. One annealed wafer/dependent starts; reference-composition/registration/probe-depth limitations; no population inference, arbitrary physical margin, pure samplecount mechanism or optimizer-feedback gate. Original spectra/targets external; canonical selected descriptors and all receipts exact; absent forecast/fit transforms host-only with independent numerical consequences.",
+  "transport_audit": {
+    "status": "pass",
+    "job_id": "189636",
+    "freeze_sha256": "47ab86c38aaf4f81b081e04b0e5840f3c9b3ef293595ee142f8f692b288d084f",
+    "returned_zip_sha256": "41f631feea661bc1b7255b24dac3d963f3f8d9ddd07dbc04f877aa56de87f046",
+    "returned_zip_bytes": 2972471,
+    "verified_members": 16,
+    "delivery_receipt_sha256": "773476037b80763cea055053307d1e56311c88bd407a4467e03a183aebf138d7",
+    "scheduler_receipt_sha256": "73e2062b811a3d31793d4aa71aa4fa6268bfed145fb3e95b1d0ece80320dff7a",
+    "remote_queries": 0,
+    "scope": "Complete physical/source/job/CRC/SHA/inventory audit from saved terminal receipts."
+  },
+  "input_preflight_receipt_sha256": "4640b2556f19e618a4f214faeb58244afce8276f775fbf6d1a29092c4bb6f65d"
+}

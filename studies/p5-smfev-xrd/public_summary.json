@@ -1,0 +1,140 @@
+{
+  "experiment_number": 76,
+  "status": "science_complete",
+  "candidate_sites": 221,
+  "physical_wafers": 1,
+  "matched_starts": 32,
+  "completed_episodes": 160,
+  "measurement_budget": 20,
+  "reviewed_overview": "Experiment 76 ran 160 full-budget replays on 221 matched sites of one Sm\u2013Fe\u2013V wafer. At 20 measurements, raw and peak XRD changed mean regret relative to composition EI by -36.894 and -36.132 kA/m. Their differences from their own locally shuffled controls were +0.633 and +0.484 kA/m.",
+  "arms": [
+    {
+      "label": "Composition EI",
+      "mean_terminal_regret_Am": 42792.43538368183,
+      "optima": 20,
+      "adaptive_fits_with_nonzero_loading": 0
+    },
+    {
+      "label": "Raw XRD",
+      "mean_terminal_regret_Am": 5898.7277426354485,
+      "optima": 25,
+      "adaptive_fits_with_nonzero_loading": 365
+    },
+    {
+      "label": "Peak XRD",
+      "mean_terminal_regret_Am": 6660.821342264797,
+      "optima": 24,
+      "adaptive_fits_with_nonzero_loading": 318
+    },
+    {
+      "label": "Raw XRD shuffled",
+      "mean_terminal_regret_Am": 5265.487842707902,
+      "optima": 25,
+      "adaptive_fits_with_nonzero_loading": 371
+    },
+    {
+      "label": "Peak XRD shuffled",
+      "mean_terminal_regret_Am": 6177.245497981945,
+      "optima": 24,
+      "adaptive_fits_with_nonzero_loading": 341
+    }
+  ],
+  "initial_optimum_count": 0,
+  "paired_terminal_comparisons": [
+    {
+      "comparison": "Raw minus composition",
+      "mean_Am": -36893.707641046385,
+      "better": 5,
+      "tied": 27,
+      "worse": 0,
+      "changed_ordered_paths": 29
+    },
+    {
+      "comparison": "Peak minus composition",
+      "mean_Am": -36131.61404141704,
+      "better": 4,
+      "tied": 28,
+      "worse": 0,
+      "changed_ordered_paths": 23
+    },
+    {
+      "comparison": "Raw minus shuffled raw",
+      "mean_Am": 633.2398999275465,
+      "better": 1,
+      "tied": 30,
+      "worse": 1,
+      "changed_ordered_paths": 28
+    },
+    {
+      "comparison": "Peak minus shuffled peak",
+      "mean_Am": 483.5758442828519,
+      "better": 1,
+      "tied": 30,
+      "worse": 1,
+      "changed_ordered_paths": 25
+    },
+    {
+      "comparison": "Peak minus raw",
+      "mean_Am": 762.0935996293483,
+      "better": 1,
+      "tied": 29,
+      "worse": 2,
+      "changed_ordered_paths": 25
+    }
+  ],
+  "predictive_diagnostics": [
+    {
+      "window": "Initial nested CV",
+      "raw_mean_gain_nats": -17.03444475458413,
+      "peak_mean_gain_nats": -16.324843800718963,
+      "raw_positive_starts": 13,
+      "peak_positive_starts": 11
+    },
+    {
+      "window": "Queries 7\u201312",
+      "raw_mean_gain_nats": -1.8982979150512496,
+      "peak_mean_gain_nats": -2.402776733294237,
+      "raw_positive_starts": 26,
+      "peak_positive_starts": 25
+    },
+    {
+      "window": "Queries 13\u201320",
+      "raw_mean_gain_nats": 0.011282051782877708,
+      "peak_mean_gain_nats": 0.008134163910943244,
+      "raw_positive_starts": 25,
+      "peak_positive_starts": 21
+    },
+    {
+      "window": "Queries 7\u201320",
+      "raw_mean_gain_nats": -0.8071093625746052,
+      "peak_mean_gain_nats": -1.0251133634627057,
+      "raw_positive_starts": 26,
+      "peak_positive_starts": 25
+    }
+  ],
+  "pairing_difference_in_differences_mean_Am": -149.6640556446946,
+  "registered_descriptive_results": {
+    "all_descriptive_conditions_met": false,
+    "contrasts": {
+      "A_peak_minus_composition": {
+        "descriptive_support": true,
+        "mean_Am": -36131.61404141704,
+        "threshold_Am": 0.0
+      },
+      "B_peak_minus_raw_pca1": {
+        "descriptive_support": false,
+        "mean_Am": 762.0935996293483,
+        "threshold_Am": 0.0
+      },
+      "C_peak_minus_peak_shuffle": {
+        "descriptive_support": false,
+        "mean_Am": 483.5758442828519,
+        "threshold_Am": 0.0
+      }
+    },
+    "pairing_difference_in_differences_mean_Am": -149.6640556446946,
+    "scope": "32 dependent matchedstarts in one annealed wafer; strict0mean descriptions, noCI/pvalue/practicalmargin claim"
+  },
+  "figure_file": "e76_results.png",
+  "independent_audit_sha256": "7378c966fa9b63386c75419620b9c7e97bcf3b1f0da394714d70dd7cde1a2813"
+}

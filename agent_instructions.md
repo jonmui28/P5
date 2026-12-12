@@ -1,5 +1,11 @@
 # P5 agent guidance
 
+## Experiment 76 closed — 2026-12-11
+
+Experiment 76 ran 160 full-budget replays on 221 matched sites of one Sm–Fe–V wafer. At 20 measurements, raw and peak XRD changed mean regret relative to composition EI by -36.894 and -36.132 kA/m. Their differences from their own locally shuffled controls were +0.633 and +0.484 kA/m.
+
+[Numbered report](experiments/0076-p5-smfev-xrd.md) · [Independent review](studies/p5-smfev-xrd/POST_RUN_REVIEW.md)
+
 ## Experiment 75 closed — 2026-12-11
 
 Experiment 75 completed 3,072 synthetic optimization episodes across 512 paired libraries. At twenty measurements, the informative source changed mean regret by -0.0498 with a flat public mean and +0.0006 with a concentrated public mean. The difference between effects was -0.0504 in synthetic property units. The registered joint claim was not established.

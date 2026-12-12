@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 75: When does acquired structural information help at a fixed measurement budget?](0075-p5-structure-opportunity.md)
+[Experiment 76: Does acquired XRD help optimize coercivity on the Sm–Fe–V wafer?](0076-p5-smfev-xrd.md)
 
 Recorded status: `science_complete`.
 

@@ -1,0 +1,148 @@
+{
+  "experiment_number": 103,
+  "locust_job": "190233",
+  "reviewed_overview": "Experiment 103 completed 528 measured replays comparing composition-residual XRD with raw XRD on four measured holdouts disjoint from the E102 inputs. In pool Zn\u2013Sn\u2013N A, composition EI regret was 0.01100 eV. Raw XRD gained +0.00933 eV over composition and +0.00946 eV over its maps. Residuals gained +0.00933 eV over composition and +0.01210 eV over their maps. Intact residuals gained +0.00000 eV over intact raw XRD, with a +0.00265 eV pairing shift and a +0.00265 eV change in mapped regret. In pool Cr\u2013Mn\u2013O A, composition EI regret was 0.07533 eV. Raw XRD gained -0.00267 eV over composition and -0.00033 eV over its maps. Residuals gained +0.00892 eV over composition and +0.00394 eV over their maps. Intact residuals gained +0.01158 eV over intact raw XRD, with a +0.00427 eV pairing shift and a -0.00731 eV change in mapped regret. In pool Cr\u2013Mn\u2013O B, composition EI regret was 0.01358 eV. Raw XRD gained +0.00367 eV over composition and +0.01202 eV over its maps. Residuals gained -0.00017 eV over composition and +0.00517 eV over their maps. Intact residuals gained -0.00383 eV over intact raw XRD, with a -0.00685 eV pairing shift and a -0.00302 eV change in mapped regret. In pool Co\u2013Sn\u2013Ta A, composition EI regret was 0.00017 eV. Raw XRD gained -0.00033 eV over composition and +0.00033 eV over its maps. Residuals gained -0.00042 eV over composition and +0.00021 eV over their maps. Intact residuals gained -0.00008 eV over intact raw XRD, with a -0.00012 eV pairing shift and a -0.00004 eV change in mapped regret. The joint practical criterion was met in 0 of 8 task and representation combinations. Residual XRD met the practical and incremental criteria together in 0 of four tasks. Composition regret exceeded 0.05 eV in 1 of four tasks. The preregistered source-only reconstruction score was positive in 15 of 48 starts. Within-task residual-over-raw gains were higher in the positive stratum in 3 of the 3 tasks with both strata represented. Equal-task gains for residual XRD were +0.00442 eV over composition, +0.00192 eV over raw, and +0.00535 eV over matched maps.",
+  "pool_contrasts_eV": {
+    "Zn\u2013Sn\u2013N A": {
+      "raw_over_composition": 0.009333333333333341,
+      "residual_over_composition": 0.009333333333333341,
+      "residual_over_raw": 0.0,
+      "raw_pairing": 0.009458333333333338,
+      "residual_pairing": 0.012104166666666675,
+      "pairing_interaction": 0.002645833333333338,
+      "shuffle_change": 0.002645833333333338
+    },
+    "Cr\u2013Mn\u2013O A": {
+      "raw_over_composition": -0.002666666666666706,
+      "residual_over_composition": 0.008916666666666647,
+      "residual_over_raw": 0.011583333333333353,
+      "raw_pairing": -0.00033333333333335213,
+      "residual_pairing": 0.0039375000000000104,
+      "pairing_interaction": 0.004270833333333363,
+      "shuffle_change": -0.00731249999999999
+    },
+    "Cr\u2013Mn\u2013O B": {
+      "raw_over_composition": 0.003666666666666707,
+      "residual_over_composition": -0.0001666666666666483,
+      "residual_over_raw": -0.0038333333333333552,
+      "raw_pairing": 0.012020833333333406,
+      "residual_pairing": 0.005166666666666708,
+      "pairing_interaction": -0.0068541666666666985,
+      "shuffle_change": -0.003020833333333343
+    },
+    "Co\u2013Sn\u2013Ta A": {
+      "raw_over_composition": -0.00033333333333333365,
+      "residual_over_composition": -0.0004166666666666578,
+      "residual_over_raw": -8.333333333332416e-05,
+      "raw_pairing": 0.0003333333333333244,
+      "residual_pairing": 0.00020833333333333814,
+      "pairing_interaction": -0.00012499999999998623,
+      "shuffle_change": -4.166666666666208e-05
+    }
+  },
+  "registered_decisions": {
+    "Zn\u2013Sn\u2013N A": {
+      "Raw practical": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical": [
+        false,
+        false,
+        false
+      ],
+      "Residuals over raw": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical and better than raw": [
+        false,
+        false,
+        false
+      ]
+    },
+    "Cr\u2013Mn\u2013O A": {
+      "Raw practical": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical": [
+        false,
+        false,
+        false
+      ],
+      "Residuals over raw": [
+        true,
+        false,
+        false
+      ],
+      "Residual practical and better than raw": [
+        false,
+        false,
+        false
+      ]
+    },
+    "Cr\u2013Mn\u2013O B": {
+      "Raw practical": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical": [
+        false,
+        false,
+        false
+      ],
+      "Residuals over raw": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical and better than raw": [
+        false,
+        false,
+        false
+      ]
+    },
+    "Co\u2013Sn\u2013Ta A": {
+      "Raw practical": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical": [
+        false,
+        false,
+        false
+      ],
+      "Residuals over raw": [
+        false,
+        false,
+        false
+      ],
+      "Residual practical and better than raw": [
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "equal_task_contrasts_eV": {
+    "pairing_interaction": -1.5624999999996002e-05,
+    "raw_over_composition": 0.0025000000000000022,
+    "raw_pairing": 0.005369791666666679,
+    "residual_over_composition": 0.00441666666666667,
+    "residual_over_raw": 0.0019166666666666685,
+    "residual_pairing": 0.005354166666666682,
+    "shuffle_change": -0.0019322916666666642
+  },
+  "reconstruction_strata_difference_eV": {
+    "Zn\u2013Sn\u2013N A": null,
+    "Cr\u2013Mn\u2013O A": 0.0303333333333334,
+    "Cr\u2013Mn\u2013O B": 0.016057142857142916,
+    "Co\u2013Sn\u2013Ta A": 0.00014285714285712712
+  }
+}

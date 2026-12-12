@@ -1,0 +1,97 @@
+{
+  "number": 103,
+  "archive_sha256": "605c7037386f2751c6e79399ddab73077a57760f5be758134069bda8b50d1e7c",
+  "archive_bytes": 986953,
+  "members": [
+    {
+      "basename": "znsnn_unused_exact_pair_canonical.npz",
+      "prior_experiment": 98,
+      "chemistry": "Zn-Sn-N",
+      "sha256": "5966e40d5575c8691a968581edc1fa77a62561d3f3ae0d6e9e3419ece42f943b",
+      "bytes": 228163,
+      "libraries": [
+        6856,
+        8626,
+        9814,
+        9858
+      ],
+      "library_offsets": [
+        0,
+        42,
+        80,
+        113,
+        156
+      ],
+      "pool_offsets": [
+        0,
+        4
+      ],
+      "sites_per_fixed_pool": [
+        156
+      ]
+    },
+    {
+      "basename": "crmno_2011_canonical.npz",
+      "prior_experiment": 100,
+      "chemistry": "Cr-Mn-O",
+      "sha256": "5c6bbfd5253bda4d84ca6b0df0370a9a3c2814ebdc114790706d52389ec53914",
+      "bytes": 560623,
+      "libraries": [
+        9912,
+        9824,
+        8377,
+        8378,
+        8381,
+        8382,
+        8462,
+        8468
+      ],
+      "library_offsets": [
+        0,
+        44,
+        87,
+        131,
+        175,
+        219,
+        263,
+        306,
+        350
+      ],
+      "pool_offsets": [
+        0,
+        4,
+        8
+      ],
+      "sites_per_fixed_pool": [
+        175,
+        175
+      ]
+    },
+    {
+      "basename": "cosnta_heldout_canonical.npz",
+      "prior_experiment": 95,
+      "chemistry": "Co-Sn-Ta",
+      "sha256": "3fc3cd6c5736cbfac5b918f2cdc37f1f6c979c7666a587cd81a81313a4b6a57f",
+      "bytes": 197739,
+      "libraries": [
+        7118,
+        7095,
+        6706
+      ],
+      "library_offsets": [
+        0,
+        41,
+        84,
+        124
+      ],
+      "pool_offsets": [
+        0,
+        3
+      ],
+      "sites_per_fixed_pool": [
+        124
+      ]
+    }
+  ],
+  "proposal_sha256": "20f06137d89f84eda337196b74acd0fcb0ca45bf602cc16e3dea76e127f541f7"
+}

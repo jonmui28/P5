@@ -1,0 +1,2090 @@
+{
+  "state": "verified_unselected_source_only",
+  "source_qa_sha256": "72426c0a4d74d3b584b959b7a9d83a87cbb3b6cd13baf0adbfaca4301c3eaec2",
+  "raw_source_path": "tmp/p5-htem-cohort-qualification/private/source_responses.zip",
+  "raw_source_sha256": "9d393b17f3b6a15ede128fd04bac01db52ba97c12b5d97a12429b191eb12df47",
+  "raw_source_bytes": 28922113,
+  "per_specimen_payload_decoding": false,
+  "verified_opaque_payloads": 180,
+  "verified_opaque_payload_bytes": 10178560,
+  "prior_canonical_sha256": "fa1495496b410573b9052fdff0ba9914a8d9ed0d5450148015a26690f2b9ffc0",
+  "overlap_against_22_complete_wafer_optimization_archive": {
+    "libraries": 0,
+    "deposition_keys": 0,
+    "physical_ids": 0,
+    "attachment_references": 0
+  },
+  "historical_complete_wafer_count": 22,
+  "historical_unused_wafer_count": 10,
+  "criterion": "Among all rejected complete-44 source wafers, retain each original exact row with named Zn/Sn channels and the existing common native axis; admit a wafer with 33 or more retained rows. No replacements, interpolation, or target imputation.",
+  "axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+  "target_field": "opt_direct_bandgap",
+  "target_unit": "eV",
+  "admitted_library_order": [
+    6856,
+    8626,
+    9814,
+    9858
+  ],
+  "library_offsets": [
+    0,
+    42,
+    80,
+    113,
+    156
+  ],
+  "one_joint_pool_offsets_in_library_rows": [
+    0,
+    4
+  ],
+  "full_wafer_records": [
+    {
+      "library_id": 6768,
+      "catalog_metadata": {
+        "id": 6768,
+        "pdac": "1",
+        "num": 1826,
+        "sample_date": "2015-07-08T00:00:00.000Z",
+        "elements": [
+          "Zn",
+          "Sn",
+          "N"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 200,
+        "deposition_substrate_material": "Eagle 2k"
+      },
+      "original_complete_44_exclusions": [],
+      "admitted_exact_sites": 0,
+      "admitted": false,
+      "exact_site_channel_orders": {},
+      "excluded_sites": [
+        {
+          "source_position": 1,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 2,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 3,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 4,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 5,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 6,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 7,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 8,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 9,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 10,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 11,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 12,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 13,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 14,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 15,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 16,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 17,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 18,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 19,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 20,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 21,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 22,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 23,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 24,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 25,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 26,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 27,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 28,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 29,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 30,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 31,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 32,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 33,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 34,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 35,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 36,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 37,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 38,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 39,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 40,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 41,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 42,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 43,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 44,
+          "flags": [
+            "invalid_composition"
+          ]
+        }
+      ]
+    },
+    {
+      "library_id": 6856,
+      "catalog_metadata": {
+        "id": 6856,
+        "pdac": "1",
+        "num": 1702,
+        "sample_date": "2014-05-21T00:00:00.000Z",
+        "elements": [
+          "Zn",
+          "Sn",
+          "N"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 23,
+        "deposition_substrate_material": "Eagle 2k"
+      },
+      "original_complete_44_exclusions": [
+        "incomplete_or_noncommon_axis",
+        "noncommon_composition_channels"
+      ],
+      "admitted_exact_sites": 42,
+      "admitted": true,
+      "exact_site_channel_orders": {
+        "Zn,Sn": 42
+      },
+      "excluded_sites": [
+        {
+          "source_position": 22,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition",
+            "invalid_spectrum"
+          ]
+        },
+        {
+          "source_position": 44,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition",
+            "invalid_spectrum"
+          ]
+        }
+      ]
+    },
+    {
+      "library_id": 6944,
+      "catalog_metadata": {
+        "id": 6944,
+        "pdac": "1",
+        "num": 1827,
+        "sample_date": "2015-07-09T00:00:00.000Z",
+        "elements": [
+          "Zn",
+          "Sn",
+          "N"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 200,
+        "deposition_substrate_material": "Eagle 2k"
+      },
+      "original_complete_44_exclusions": [],
+      "admitted_exact_sites": 0,
+      "admitted": false,
+      "exact_site_channel_orders": {},
+      "excluded_sites": [
+        {
+          "source_position": 1,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 2,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 3,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 4,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 5,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 6,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 7,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 8,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 9,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 10,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 11,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 12,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 13,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 14,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 15,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 16,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 17,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 18,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 19,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 20,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 21,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 22,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 23,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 24,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 25,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 26,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 27,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 28,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 29,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 30,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 31,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 32,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 33,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 34,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 35,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 36,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 37,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 38,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 39,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 40,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 41,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 42,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 43,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 44,
+          "flags": [
+            "invalid_composition"
+          ]
+        }
+      ]
+    },
+    {
+      "library_id": 7342,
+      "catalog_metadata": {
+        "id": 7342,
+        "pdac": "1",
+        "num": 1828,
+        "sample_date": "2015-07-14T00:00:00.000Z",
+        "elements": [
+          "Zn",
+          "Sn",
+          "N"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 200,
+        "deposition_substrate_material": "Eagle 2k"
+      },
+      "original_complete_44_exclusions": [],
+      "admitted_exact_sites": 0,
+      "admitted": false,
+      "exact_site_channel_orders": {},
+      "excluded_sites": [
+        {
+          "source_position": 1,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 2,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 3,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 4,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 5,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 6,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 7,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 8,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 9,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 10,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 11,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 12,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 13,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 14,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 15,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 16,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 17,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 18,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 19,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 20,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 21,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 22,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 23,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 24,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 25,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 26,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 27,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 28,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 29,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 30,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 31,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 32,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 33,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 34,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 35,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 36,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 37,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 38,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 39,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 40,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 41,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 42,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 43,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 44,
+          "flags": [
+            "invalid_composition"
+          ]
+        }
+      ]
+    },
+    {
+      "library_id": 8626,
+      "catalog_metadata": {
+        "id": 8626,
+        "pdac": "1",
+        "num": 1718,
+        "sample_date": "2014-07-17T00:00:00.000Z",
+        "elements": [
+          "Zn",
+          "Sn",
+          "N"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 300,
+        "deposition_substrate_material": "Eagle 2k"
+      },
+      "original_complete_44_exclusions": [],
+      "admitted_exact_sites": 38,
+      "admitted": true,
+      "exact_site_channel_orders": {
+        "Zn,Sn": 38
+      },
+      "excluded_sites": [
+        {
+          "source_position": 5,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint"
+          ]
+        },
+        {
+          "source_position": 12,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint"
+          ]
+        },
+        {
+          "source_position": 23,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint"
+          ]
+        },
+        {
+          "source_position": 24,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint"
+          ]
+        },
+        {
+          "source_position": 32,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint"
+          ]
+        },
+        {
+          "source_position": 34,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint"
+          ]
+        }
+      ]
+    },
+    {
+      "library_id": 9740,
+      "catalog_metadata": {
+        "id": 9740,
+        "pdac": "5",
+        "num": 106,
+        "sample_date": "2016-06-07T00:00:00.000Z",
+        "elements": [
+          "Sn",
+          "Zn",
+          "N"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 200,
+        "deposition_substrate_material": "EXG"
+      },
+      "original_complete_44_exclusions": [],
+      "admitted_exact_sites": 0,
+      "admitted": false,
+      "exact_site_channel_orders": {},
+      "excluded_sites": [
+        {
+          "source_position": 1,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 2,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 3,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 4,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 5,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 6,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 7,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 8,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 9,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 10,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 11,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 12,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 13,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 14,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 15,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 16,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 17,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 18,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 19,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 20,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 21,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 22,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 23,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 24,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 25,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 26,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 27,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 28,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 29,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 30,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 31,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 32,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 33,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 34,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 35,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 36,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 37,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 38,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 39,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 40,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 41,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 42,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 43,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 44,
+          "flags": [
+            "invalid_composition"
+          ]
+        }
+      ]
+    },
+    {
+      "library_id": 9814,
+      "catalog_metadata": {
+        "id": 9814,
+        "pdac": "1",
+        "num": 1846,
+        "sample_date": "2015-09-02T00:00:00.000Z",
+        "elements": [
+          "Zn",
+          "Sn",
+          "N"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 200,
+        "deposition_substrate_material": "Eagle 2k"
+      },
+      "original_complete_44_exclusions": [
+        "noncommon_composition_channels"
+      ],
+      "admitted_exact_sites": 33,
+      "admitted": true,
+      "exact_site_channel_orders": {
+        "Zn,Sn": 33
+      },
+      "excluded_sites": [
+        {
+          "source_position": 12,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 13,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 14,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 15,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 16,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 17,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 18,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 19,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 20,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 21,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 22,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition"
+          ]
+        }
+      ]
+    },
+    {
+      "library_id": 9858,
+      "catalog_metadata": {
+        "id": 9858,
+        "pdac": "1",
+        "num": 1870,
+        "sample_date": "2016-03-07T00:00:00.000Z",
+        "elements": [
+          "Zn",
+          "Sn",
+          "N"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 200,
+        "deposition_substrate_material": "Eagle 2k"
+      },
+      "original_complete_44_exclusions": [],
+      "admitted_exact_sites": 43,
+      "admitted": true,
+      "exact_site_channel_orders": {
+        "Sn,Zn": 43
+      },
+      "excluded_sites": [
+        {
+          "source_position": 16,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint"
+          ]
+        }
+      ]
+    },
+    {
+      "library_id": 10028,
+      "catalog_metadata": {
+        "id": 10028,
+        "pdac": "1",
+        "num": 2005,
+        "sample_date": "2016-12-13T00:00:00.000Z",
+        "elements": [
+          "Zn",
+          "Sn",
+          "N"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 200,
+        "deposition_substrate_material": "Al2O3"
+      },
+      "original_complete_44_exclusions": [
+        "incomplete_or_noncommon_axis"
+      ],
+      "admitted_exact_sites": 0,
+      "admitted": false,
+      "exact_site_channel_orders": {},
+      "excluded_sites": [
+        {
+          "source_position": 1,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition",
+            "invalid_spectrum"
+          ]
+        },
+        {
+          "source_position": 2,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition",
+            "invalid_spectrum"
+          ]
+        },
+        {
+          "source_position": 3,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 4,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 5,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 6,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 7,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 8,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 9,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 10,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 11,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition",
+            "invalid_spectrum"
+          ]
+        },
+        {
+          "source_position": 12,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 13,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 14,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 15,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 16,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 17,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 18,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 19,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 20,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 21,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 22,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 23,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 24,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 25,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 26,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 27,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 28,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 29,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 30,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 31,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 32,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 33,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 34,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition",
+            "invalid_spectrum"
+          ]
+        },
+        {
+          "source_position": 35,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 36,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 37,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 38,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 39,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 40,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 41,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 42,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 43,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 44,
+          "flags": [
+            "invalid_composition"
+          ]
+        }
+      ]
+    },
+    {
+      "library_id": 10058,
+      "catalog_metadata": {
+        "id": 10058,
+        "pdac": "1",
+        "num": 2012,
+        "sample_date": "2017-01-03T00:00:00.000Z",
+        "elements": [
+          "Zn",
+          "Sn",
+          "N"
+        ],
+        "has_xrd": 44,
+        "has_xrf": 44,
+        "has_opt": 44,
+        "deposition_initial_temp_c": 200,
+        "deposition_substrate_material": "Al2O3"
+      },
+      "original_complete_44_exclusions": [
+        "incomplete_or_noncommon_axis"
+      ],
+      "admitted_exact_sites": 0,
+      "admitted": false,
+      "exact_site_channel_orders": {},
+      "excluded_sites": [
+        {
+          "source_position": 1,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition",
+            "invalid_spectrum"
+          ]
+        },
+        {
+          "source_position": 2,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition",
+            "invalid_spectrum"
+          ]
+        },
+        {
+          "source_position": 3,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 4,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 5,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 6,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 7,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 8,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 9,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 10,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 11,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition",
+            "invalid_spectrum"
+          ]
+        },
+        {
+          "source_position": 12,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 13,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 14,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 15,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 16,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 17,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 18,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 19,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 20,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 21,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 22,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 23,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 24,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 25,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 26,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 27,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 28,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 29,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 30,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 31,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 32,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 33,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 34,
+          "flags": [
+            "nonfinite_or_nonscalar_endpoint",
+            "invalid_composition",
+            "invalid_spectrum"
+          ]
+        },
+        {
+          "source_position": 35,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 36,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 37,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 38,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 39,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 40,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 41,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 42,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 43,
+          "flags": [
+            "invalid_composition"
+          ]
+        },
+        {
+          "source_position": 44,
+          "flags": [
+            "invalid_composition"
+          ]
+        }
+      ]
+    }
+  ]
+}

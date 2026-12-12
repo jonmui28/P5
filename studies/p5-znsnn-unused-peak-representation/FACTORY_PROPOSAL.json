@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "4e1bb00a4dbfb27599f4ccfcf200025633d863efe8a9b4d849c23fa0d1759ded",
+  "created_at": "2026-12-12T15:13:05.095501+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "88d2b0160bf681ac872e14d2ef9f51e13fce89cc3b7a6346c65ae9fec5359a0e",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Acquired XRD has lowered final regret on individual measured tasks. In Experiment 83, intact XRD reduced mean regret at measurement 20 by 0.07728 eV versus composition-only expected improvement (EI) and by 0.00849 eV versus composition-local shuffles in Ba–Cu–S pool A. Both registered margins survived every single-start omission. Pool B had too little composition-only regret to permit the practical direct gain.\",\n      \"evidence_ids\": [\"p5:e83:published-result\"]\n    },\n    {\n      \"claim\": \"For a mean gain greater than 0.05 eV, composition EI must leave more than 0.05 eV of mean final regret on the same starts and budget. That condition held on 9 of 14 distinct measured tasks reviewed through Experiment 96. In Experiment 92, four of six pools had that opportunity, yet neither XRD fit met its practical criterion in any pool. Headroom bounds the possible gain retrospectively.\",\n      \"evidence_ids\": [\"p5:e92:published-result\", \"p5:e96:campaign-closeout\"]\n    },\n    {\n      \"claim\": \"Correct specimen pairing and improvement over composition measure different things. Experiment 97 compared raw XRD and fixed peaks on the same 16 starts per Co–Sn–Ta pool, using four matched donor maps and a budget of 20 properties including six initial observations. In pool A, composition EI left 0.25631 eV of mean regret. Intact raw XRD beat its maps by 0.15636 eV, even after any single start or map was omitted, yet raised regret by 0.02525 eV versus composition. Intact peaks raised regret by 0.04131 eV versus composition and by 0.03542 eV versus their maps.\",\n      \"evidence_ids\": [\"p5:e97:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 97 found opposite representation rankings on its two pools. In A, peaks lost 0.01606 eV to raw XRD on intact scans and 0.19178 eV in pairing gain. In B, peaks gained 0.00050 eV on intact scans and 0.01306 eV in pairing gain. Both rankings survived every single-start and single-map omission. Most of each pairing difference came from the change in mapped-control regret. Pool B had only 0.00238 eV of headroom, and none of the four pool–representation combinations met the joint practical criterion.\",\n      \"evidence_ids\": [\"p5:e97:published-result\"]\n    },\n    {\n      \"claim\": \"Controlled studies identify conditions that affect gain at a fixed budget. Stronger coupling increased learned gain by 0.0300 target SD on Experiment 82’s matched worlds. In Experiment 96, with targets, starts, latent fields and source marginal matched, concentrating reliability in two blocks increased the direct gain of separate fits by 0.01997 target SD relative to uniform reliability (paired 95% interval 0.00318 to 0.03701). All six learned fit and reliability combinations fell short of the joint practical criterion. These effects establish sensitivity to coupling strength and location within the tested synthetic families.\",\n      \"evidence_ids\": [\"p5:e82:published-result\", \"p5:e96:published-result\"]\n    },\n    {\n      \"claim\": \"A prospective acquired-only rule for measured XRD remains unvalidated. In Experiment 79, the frozen six-pair information-plus-headroom forecast had a mean absolute error of 0.10909 eV on 22 Zn–Sn–N wafers, versus 0.10518 eV for headroom alone and 0.10336 eV for a constant forecast. Experiment 94’s six-pair rule did improve mean regret over always pooling or always fitting separately across two synthetic regimes. Its demonstrated use was choosing a fitting strategy under those regimes.\",\n      \"evidence_ids\": [\"p5:e74-forecast\", \"p5:e79-forecast\", \"p5:e94:published-result\", \"p5:e96:campaign-closeout\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The decision-changing question is whether a rule frozen before a new measured task can use its first six acquired pairs to choose between composition EI and XRD and lower mean regret at observation 20. That requires a held-out comparison of the rule itself against composition EI and fixed XRD policies on identical starts. Archive-optimum headroom is available to the evaluator only.\",\n    \"Experiment 98 has no terminal result in the supplied snapshot. The proposed 156-site Zn–Sn–N comparison could test whether the raw-versus-peak ranking transfers to four unused depositions. Interpretation requires verifying the starting specimens and seeds across arms, the four shared donor maps, post-commit scan access, and exactly 20 distinct property measurements per trajectory. All qualified sites should contribute regardless of realized headroom. The four depositions form one joint task from the same archive.\",\n    \"Experiment 97 reports paired starts and map-omission checks within each pool. Experiments 89, 91 and 97 reused Co–Sn–Ta surfaces across studies with different starts. Their differences cannot isolate a method change. Omission ranges describe sensitivity on the sampled surfaces, and transfer to a new campaign remains open.\"\n  ],\n  \"competing_explanations\": [\n    \"A small direct gain can reflect either little room to improve or an XRD policy that uses available room poorly. Composition-only regret at the matched endpoint distinguishes those cases. Experiment 97 pool B illustrates the ceiling, while pool A had ample room and both intact policies increased regret.\",\n    \"A large intact-versus-map gain can arise because correct scans improve site selection, because mapped scans steer the search toward worse sites, or both. Composition, intact and mapped terminal regrets distinguish these contributions. Composition-local maps can retain composition-associated spectral information, so the pairing contrast alone cannot identify a physical phase mechanism.\",\n    \"Weak learned gains can reflect limited information about the target variation that matters for search, or difficulty learning the coupling from the acquired history. A paired broad-versus-short target-component comparison with shared targets, starts and source marginals, known and learned fits, and a separately learned independent control for each model would distinguish the fitting penalty from performance with known coupling. Differences in total conditional information would still limit attribution to component location alone.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "3e151f61c422d7c32c3939e5354deceff01849ec4dec873ea8050f2c234c1af2",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"znsnn-unused-exact-pair-representation\",\n  \"question\": null,\n  \"rationale\": \"Use one of the nine remaining slots for a matched comparison on all 156 eligible Zn–Sn–N sites. In Experiment 97 pool A, intact raw XRD beat its mapped controls by 0.15636 eV yet increased mean final regret by 0.02525 eV versus composition EI. Pool B favored peaks over raw XRD but left only 0.00238 eV of composition regret. The four unused depositions provide one new joint task from the same archive on which to test both findings. Freeze 16 matched starts and their seeds, verify that all arms share the same six initial specimens per start, and use the same four within-wafer composition-local donor maps for both representations. Reveal each scan only after site commitment and fit each representation using acquired data alone. Score final confirmed simple regret at exactly 20 distinct property measurements, including the initial six. Retain every eligible site regardless of realized headroom. This tests fixed policies. Prospective selection from six acquired pairs remains an open question.\",\n  \"evidence_ids\": [\n    \"p5:e97:published-result\",\n    \"p5:e79-forecast\"\n  ],\n  \"expected_outcomes\": [\n    \"An intact representation meets the practical criterion if its mean final regret is more than 0.05 eV below composition EI and below the mean of its four mapped controls. Report whether both margins survive every single-start and single-map omission.\",\n    \"Lower intact regret and a larger pairing gain for peaks than for raw XRD would reproduce pool B’s ranking. Both contrasts favoring raw XRD would reproduce pool A’s ranking. If only the pairing contrast changes appreciably, the mapped-control regrets show how much of that difference comes from the controls.\",\n    \"Composition regret at or below 0.05 eV makes the strict direct margin unattainable on these starts. Above that bound, failure to clear the margin means the tested policy left available improvement unrealized. Compute this bound only during evaluation.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Acquired XRD has lowered final regret on individual measured tasks. In Experiment 83, intact XRD reduced mean regret at measurement 20 by 0.07728 eV versus composition-only expected improvement (EI) and by 0.00849 eV versus composition-local shuffles in Ba–Cu–S pool A. Both registered margins survived every single-start omission. Pool B had too little composition-only regret to permit the practical direct gain.",
+        "evidence_ids": [
+          "p5:e83:published-result"
+        ]
+      },
+      {
+        "claim": "For a mean gain greater than 0.05 eV, composition EI must leave more than 0.05 eV of mean final regret on the same starts and budget. That condition held on 9 of 14 distinct measured tasks reviewed through Experiment 96. In Experiment 92, four of six pools had that opportunity, yet neither XRD fit met its practical criterion in any pool. Headroom bounds the possible gain retrospectively.",
+        "evidence_ids": [
+          "p5:e92:published-result",
+          "p5:e96:campaign-closeout"
+        ]
+      },
+      {
+        "claim": "Correct specimen pairing and improvement over composition measure different things. Experiment 97 compared raw XRD and fixed peaks on the same 16 starts per Co–Sn–Ta pool, using four matched donor maps and a budget of 20 properties including six initial observations. In pool A, composition EI left 0.25631 eV of mean regret. Intact raw XRD beat its maps by 0.15636 eV, even after any single start or map was omitted, yet raised regret by 0.02525 eV versus composition. Intact peaks raised regret by 0.04131 eV versus composition and by 0.03542 eV versus their maps.",
+        "evidence_ids": [
+          "p5:e97:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 97 found opposite representation rankings on its two pools. In A, peaks lost 0.01606 eV to raw XRD on intact scans and 0.19178 eV in pairing gain. In B, peaks gained 0.00050 eV on intact scans and 0.01306 eV in pairing gain. Both rankings survived every single-start and single-map omission. Most of each pairing difference came from the change in mapped-control regret. Pool B had only 0.00238 eV of headroom, and none of the four pool–representation combinations met the joint practical criterion.",
+        "evidence_ids": [
+          "p5:e97:published-result"
+        ]
+      },
+      {
+        "claim": "Controlled studies identify conditions that affect gain at a fixed budget. Stronger coupling increased learned gain by 0.0300 target SD on Experiment 82’s matched worlds. In Experiment 96, with targets, starts, latent fields and source marginal matched, concentrating reliability in two blocks increased the direct gain of separate fits by 0.01997 target SD relative to uniform reliability (paired 95% interval 0.00318 to 0.03701). All six learned fit and reliability combinations fell short of the joint practical criterion. These effects establish sensitivity to coupling strength and location within the tested synthetic families.",
+        "evidence_ids": [
+          "p5:e82:published-result",
+          "p5:e96:published-result"
+        ]
+      },
+      {
+        "claim": "A prospective acquired-only rule for measured XRD remains unvalidated. In Experiment 79, the frozen six-pair information-plus-headroom forecast had a mean absolute error of 0.10909 eV on 22 Zn–Sn–N wafers, versus 0.10518 eV for headroom alone and 0.10336 eV for a constant forecast. Experiment 94’s six-pair rule did improve mean regret over always pooling or always fitting separately across two synthetic regimes. Its demonstrated use was choosing a fitting strategy under those regimes.",
+        "evidence_ids": [
+          "p5:e74-forecast",
+          "p5:e79-forecast",
+          "p5:e94:published-result",
+          "p5:e96:campaign-closeout"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The decision-changing question is whether a rule frozen before a new measured task can use its first six acquired pairs to choose between composition EI and XRD and lower mean regret at observation 20. That requires a held-out comparison of the rule itself against composition EI and fixed XRD policies on identical starts. Archive-optimum headroom is available to the evaluator only.",
+      "Experiment 98 has no terminal result in the supplied snapshot. The proposed 156-site Zn–Sn–N comparison could test whether the raw-versus-peak ranking transfers to four unused depositions. Interpretation requires verifying the starting specimens and seeds across arms, the four shared donor maps, post-commit scan access, and exactly 20 distinct property measurements per trajectory. All qualified sites should contribute regardless of realized headroom. The four depositions form one joint task from the same archive.",
+      "Experiment 97 reports paired starts and map-omission checks within each pool. Experiments 89, 91 and 97 reused Co–Sn–Ta surfaces across studies with different starts. Their differences cannot isolate a method change. Omission ranges describe sensitivity on the sampled surfaces, and transfer to a new campaign remains open."
+    ],
+    "competing_explanations": [
+      "A small direct gain can reflect either little room to improve or an XRD policy that uses available room poorly. Composition-only regret at the matched endpoint distinguishes those cases. Experiment 97 pool B illustrates the ceiling, while pool A had ample room and both intact policies increased regret.",
+      "A large intact-versus-map gain can arise because correct scans improve site selection, because mapped scans steer the search toward worse sites, or both. Composition, intact and mapped terminal regrets distinguish these contributions. Composition-local maps can retain composition-associated spectral information, so the pairing contrast alone cannot identify a physical phase mechanism.",
+      "Weak learned gains can reflect limited information about the target variation that matters for search, or difficulty learning the coupling from the acquired history. A paired broad-versus-short target-component comparison with shared targets, starts and source marginals, known and learned fits, and a separately learned independent control for each model would distinguish the fitting penalty from performance with known coupling. Differences in total conditional information would still limit attribution to component location alone."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "znsnn-unused-exact-pair-representation",
+    "question": null,
+    "rationale": "Use one of the nine remaining slots for a matched comparison on all 156 eligible Zn–Sn–N sites. In Experiment 97 pool A, intact raw XRD beat its mapped controls by 0.15636 eV yet increased mean final regret by 0.02525 eV versus composition EI. Pool B favored peaks over raw XRD but left only 0.00238 eV of composition regret. The four unused depositions provide one new joint task from the same archive on which to test both findings. Freeze 16 matched starts and their seeds, verify that all arms share the same six initial specimens per start, and use the same four within-wafer composition-local donor maps for both representations. Reveal each scan only after site commitment and fit each representation using acquired data alone. Score final confirmed simple regret at exactly 20 distinct property measurements, including the initial six. Retain every eligible site regardless of realized headroom. This tests fixed policies. Prospective selection from six acquired pairs remains an open question.",
+    "evidence_ids": [
+      "p5:e97:published-result",
+      "p5:e79-forecast"
+    ],
+    "expected_outcomes": [
+      "An intact representation meets the practical criterion if its mean final regret is more than 0.05 eV below composition EI and below the mean of its four mapped controls. Report whether both margins survive every single-start and single-map omission.",
+      "Lower intact regret and a larger pairing gain for peaks than for raw XRD would reproduce pool B’s ranking. Both contrasts favoring raw XRD would reproduce pool A’s ranking. If only the pairing contrast changes appreciably, the mapped-control regrets show how much of that difference comes from the controls.",
+      "Composition regret at or below 0.05 eV makes the strict direct margin unattainable on these starts. Above that bound, failure to clear the margin means the tested policy left available improvement unrealized. Compute this bound only during evaluation."
+    ],
+    "method_proposal": null
+  }
+}

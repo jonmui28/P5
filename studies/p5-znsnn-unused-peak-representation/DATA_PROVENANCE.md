@@ -1,0 +1,5 @@
+# Experiment 98 data provenance
+
+The earlier Zn–Sn–N source intake retained exact specimen identities, attachment references, native angle hashes, and named XRF channels. E98 includes 156 exactly aligned pairs from four physical depositions with 42, 38, 33 and 43 eligible sites. The earlier 22-library complete-wafer optimization archive includes none of these libraries or deposition records. The qualification verified disjoint physical sample and attachment identities. All four libraries share the previous HTEM source lineage. [Exact-pair source readiness](UNUSED_ZNSNN_EXACT_PAIR_READINESS.json)
+
+Before the native choice, qualification read cached provenance and opaque hashes for the 180 selected payload members. The adapter decoded the already admitted source rows only after the factory chose this exact candidate. It preserves target and native XRD rows, maps the known Zn/Sn column order, and pads the unused composition dimension with a constant zero for the existing replay interface. [Packing receipt](HOLDOUT_PACKING_RECEIPT.json) · [Input binding](input_binding.json)

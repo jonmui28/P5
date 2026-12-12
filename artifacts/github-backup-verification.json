@@ -1,8 +1,8 @@
 {
   "verified": true,
   "repository": "https://github.com/jonmui28/P5",
-  "verified_commit": "dd6ae4ba7f0d4b8d5cbcc9fa2759c238e64264e2",
-  "remote_tree_sha": "6c91d4b494e6531840e49e15b682607cc5ffd5ef",
+  "verified_commit": "8e28effafe6dbbe32e484b8489454efc5e3a915c",
+  "remote_tree_sha": "43e5a291aced3136be80fd142a6054a2ddaf774a",
   "archives": [
     {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
@@ -215,6 +215,13 @@
       "verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0076-smfev-xrd.zip",
+      "bytes": 3582142,
+      "sha256": "f65c32a7ec2b18d1f2cf0ad3380512402627a388cc56a0b87b32d22991a9ea68",
+      "git_blob_sha": "5dc9db87498678514148020290b5a3e38e9330af",
+      "verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -271,7 +278,7 @@
       "verified": true
     }
   ],
-  "archive_count": 38,
-  "total_archive_bytes": 1426594095,
+  "archive_count": 39,
+  "total_archive_bytes": 1430176237,
   "verification_method": "GitHub commit-bound tree blob hashes and bytes match local Git blobs and SHA-256 manifests."
 }

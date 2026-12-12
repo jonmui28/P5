@@ -1,5 +1,11 @@
 # P5 agent guidance
 
+## Experiment 86 closed
+
+Experiment 86 compared uniform and opposite-sign couplings on 2,048 matched synthetic worlds. The estimated pooled direct loss from reversal was +0.0515 target SD. Block-specific fitting changed direct gain by +0.0320 over pooling under reversal. The registered cancellation mechanism was supported. The block-specific direct gain at the 0.05 practical margin was excluded.
+
+[Numbered report](experiments/0086-p5-cross-context-stationarity.md) · [Independent review](studies/p5-cross-context-stationarity/POST_RUN_REVIEW.md)
+
 ## Experiment 85 closed
 
 Experiment 85 completed 608 matched replays comparing fixed peak descriptors and raw PCA1. In primary pool A, peak minus raw pairing gain was -0.01828 eV. The intact-search contribution was -0.00725 eV and the shuffle-control contribution was -0.01103 eV. Raw PCA1 had the larger pairing gain and lower intact final regret in pool A. In descriptive pool B, peak minus raw pairing gain was +0.00141 eV.

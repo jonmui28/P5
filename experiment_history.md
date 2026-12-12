@@ -228,3 +228,10 @@ Experiment 85 completed 608 matched replays comparing fixed peak descriptors and
 
 [Numbered report](experiments/0085-p5-bacus-peak-visibility.md) · [Independent review](studies/p5-bacus-peak-visibility/POST_RUN_REVIEW.md)
 
+
+## Experiment 86 closed
+
+Experiment 86 compared uniform and opposite-sign couplings on 2,048 matched synthetic worlds. The estimated pooled direct loss from reversal was +0.0515 target SD. Block-specific fitting changed direct gain by +0.0320 over pooling under reversal. The registered cancellation mechanism was supported. The block-specific direct gain at the 0.05 practical margin was excluded.
+
+[Numbered report](experiments/0086-p5-cross-context-stationarity.md) · [Independent review](studies/p5-cross-context-stationarity/POST_RUN_REVIEW.md)
+

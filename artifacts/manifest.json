@@ -264,6 +264,12 @@
       "zip_crc_verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0086-cross-context-stationarity.zip",
+      "bytes": 19897437,
+      "sha256": "c843a8f564c8c17082081df94c7dbb62fcd6798aa78fa8cc26d751cb98a09a6b",
+      "zip_crc_verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -5970,10 +5976,145 @@
       "path": "experiments/0085-p5-bacus-peak-visibility.md",
       "bytes": 3877,
       "sha256": "0c9214c4147d452ebe0a8801709abb32266d30cfdc003d682fa2a799ff329f6c"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/AUDITOR_RELEASE.json",
+      "bytes": 1473,
+      "sha256": "28046b85a494c476d029bf1fb1979b528f8f8629232252e0896e497b1a549f4b"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/AUDIT_PLAN.md",
+      "bytes": 4300,
+      "sha256": "18abefc095ba1c39d97ae4f152dae89ca5af291af2ce51620d91bcdf21543604"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/AUDIT_SUBSET.json",
+      "bytes": 532,
+      "sha256": "048062dbafc048f9bf627c1dd75a5a2ba57c440b8cc6eb84ab2e3d27aefa2ed3"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/AUTHORIZATION.md",
+      "bytes": 297,
+      "sha256": "f9bf654b904ebe3d4553477e210c8c9c0e4c742f9a1d3186267fafe8d07fda70"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/CLOSURE.json",
+      "bytes": 776,
+      "sha256": "951478a373b5522a959572b86c49b0b0982673522e45535c62043731d0e5dcc0"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/DESIGN.md",
+      "bytes": 4784,
+      "sha256": "15e947a71d715dbfdeca49fefb8f7c72b38dd3dd88bf271274d80033cd351cf7"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/FACTORY_EVIDENCE.json",
+      "bytes": 147818,
+      "sha256": "27293ccfb700a3befe828f82de9a4d66a518c3b7beda6925a029ac59dd379c60"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/FACTORY_PROPOSAL.json",
+      "bytes": 18124,
+      "sha256": "43c2ff20d974b903f1ce1c4306716dd06388765ff099019d859306ebedbfca6d"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/FACTORY_STAGED_REVIEW.json",
+      "bytes": 303721,
+      "sha256": "c42eb3d0140ac539e45352fcfc09d7962b9d8d22db53850867e07bc3e3718b12"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/FINDINGS.md",
+      "bytes": 4912,
+      "sha256": "1f008bc6968747c6ca82fc46d0a8c1f4815f0a9446c7ef9aec39bc59ea0d6ccd"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/IMPLEMENTATION_CHECKS.json",
+      "bytes": 984,
+      "sha256": "1cd0e2b4550e72586cea135c872d51e64a8edf3e205874da904729cd5a6c2026"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/POST_RUN_REVIEW.md",
+      "bytes": 5349,
+      "sha256": "bc4ef4033ecd2f8f0986bd913a489ae1d2defe6f25d2ca6b1dfa9755acffaeb6"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/STAGED_WORKER.json",
+      "bytes": 56361,
+      "sha256": "8da092e574a32bfb414bfa5a35ecb16442b32c7c1d03c75d16334170815da29a"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/delivery_receipt.json",
+      "bytes": 497,
+      "sha256": "464ab914a5a7bb157fcb9ca9ede8e86056ab1fdcbe26d413de3c98b9748bf02f"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/e86_results.png",
+      "bytes": 95630,
+      "sha256": "4735f020c4cd8ffbd5b4d6e4a739b56c233534462f02de82a718a1708097fc6c"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/independent_audit.json",
+      "bytes": 6772,
+      "sha256": "1f1bff3b267ddb4eaca11553d4b0a58a4d9aea63e9831ad86a8bf9badeb6d44a"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/independent_preflight_e86.json",
+      "bytes": 3583,
+      "sha256": "d2c53fb18c8526647c880852952c6980df6b6dd3182a6d04c0d922bc130646f3"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/input_binding.json",
+      "bytes": 248,
+      "sha256": "6a77f73330e0c996f337c3f91dbcf41c0207030472fbd3b4ad792fc8d8320d87"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/post_run_review_bindings.json",
+      "bytes": 3995,
+      "sha256": "e13ff8d085824f5923262d49804ec799f1d317d1a4d71d2adc98613ca3445959"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/public_summary.json",
+      "bytes": 626,
+      "sha256": "734c7adbc95461fd9cb5c795470bd52a55bb9b4d590569bdb877b3990ffda9e6"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/result/evidence/artifact_manifest.json",
+      "bytes": 2362,
+      "sha256": "3f89e55bf17bd9b7802dfef3b51f396cc2f9e0251f15fa30ce18b3f95e452f7e"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/result/evidence/primary_contrasts.json",
+      "bytes": 6118,
+      "sha256": "b3a9fb72c4558e52759c2bb451e253dd4d9bc496aeb5bb0338c848dc65066017"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/result/evidence/summary.json",
+      "bytes": 1497,
+      "sha256": "7f7d05d758476eda5546c3a556ce976128d7b695a29ef4e9c6d2317600732247"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/review_approval.json",
+      "bytes": 2315,
+      "sha256": "310f638edbc2397bb6f6b9d5877ffdcabd7e9b18716a8c9034f22c01c9dd1d98"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/run_state.json",
+      "bytes": 517,
+      "sha256": "8f0d96b99beeab7eab18c673f12568bb1531869ddac95c1b4e009962e478d80c"
+    },
+    {
+      "path": "studies/p5-cross-context-stationarity/scheduler_receipt.json",
+      "bytes": 137,
+      "sha256": "2ba81782c83c9ae1f151e627e53b48431ab3965dc03364515e47096eaf0b2a7c"
+    },
+    {
+      "path": "experiments/0086-p5-cross-context-stationarity.md",
+      "bytes": 5501,
+      "sha256": "ce97e95fd4a45ee290661fba9df488f1d73571774708c6fc25e85a94cbfd8eff"
     }
   ],
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 48,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "48/48 archives covered by recorded GitHub verification. Local CRC/SHA256 checks pass."
+  "status": "48/49 archives covered by prior GitHub verification."
 }

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "a7098b5ef5deb70ed6213c4ca7c5751de018e59015f0ad52d2b901c5149b4bd9",
+  "created_at": "2026-12-12T09:08:21.846262+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "98381b31f1204851085a7fe0259ba489ceb720e2427abf703d25a89e25ce5115",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Recommend Experiment 86 to test whether a learner needs a consistent source–property relationship across contexts to benefit from correctly paired observations. In Experiment 82, increasing synthetic coupling from 0.80 to 0.96 improved the learned policy’s mean final-regret gain by 0.0300 target SD on 2,048 worlds matched for target, innovations, six starting sites and 20 measurements. At 0.96, its gain over composition was 0.0531, with a 95% interval of 0.0393 to 0.0669. Coupling strength mattered, but the 0.05 practical margin remained unresolved. Experiment 85 supplied no primary-pool advantage to justify prioritizing transfer of the fixed peak descriptor.\",\n      \"evidence_ids\": [\"p5:e82:published-result\", \"p5:e85:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 85’s primary pool A had room for a 0.05 eV improvement. Composition-only mean final regret was 0.06500 eV, fixed peaks tied that mean, and raw PCA1 reduced it by 0.00725 eV. Relative to each representation’s eight matched shuffles, the peak-minus-raw pairing gain was −0.01828 eV. Lower regret with intact raw spectra accounted for −0.00725 eV and differences between shuffle controls accounted for −0.01103 eV. The contrast stayed negative after omitting any one start or map, although only three of 16 starts contributed a nonzero difference.\",\n      \"evidence_ids\": [\"p5:e85:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 85’s descriptive pool B favored peaks over raw PCA1 by 0.00141 eV in pairing gain. Peaks improved on composition by 0.00069 eV. Composition’s mean final regret of 0.00219 eV bounded the largest possible mean direct improvement on those starts, so the 0.05 eV margin was unreachable. Pool B therefore answers a different question from pool A, where the margin was reachable and the tested policies fell short.\",\n      \"evidence_ids\": [\"p5:e85:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 85 compared the two representations on matched starts, donor maps and 20-property budgets, with each policy refitting from its own acquired spectra. Its 16 starts per pool were fresh starts on Experiment 83’s measured surfaces. Experiment 83 found a 0.07728 eV raw-over-composition gain in pool A over 32 starts, and that result informed the choice of pool A for Experiment 85. The change in raw gain across experiments cannot be attributed to peak processing or treated as independent replication.\",\n      \"evidence_ids\": [\"p5:e83:published-result\", \"p5:e85:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"For Experiment 86, use fresh four-block, 177-site synthetic worlds. Within each world, share the target, random draws, six initial sites and 14 adaptive measurements across conditions. Compare uniform 0.96 coupling with the same source recoded by balanced block-specific sign flips. Give learners the block labels and reveal source values only after site commitment. Keep the signs private to the evaluator. This preserves source covariance and the information recoverable from the source when the signs are known.\",\n    \"The deciding observation is each learner’s absolute mean final simple regret at measurement 20 under both encodings. Compare a pooled coupling fit and a block-specific fit against composition and their own matched independent-source controls. Report paired uncertainty for both gains against the 0.05 target-SD margin. Require the known-coupling benchmark to reproduce the same posterior and acquisition path after undoing the flips, and the known-zero benchmark to reproduce composition. The paired runner, frozen parameters, resource check and independent review remain to be completed.\",\n    \"Experiment 86 can establish a condition for these learners on generated readouts. Whether that condition occurs in measured XRD remains open. A measured conclusion would require independent surfaces with enough composition-only regret to resolve the practical margin and a matched comparison of pooled and context-specific fits.\"\n  ],\n  \"competing_explanations\": [\n    \"If the oracle paths agree across encodings, the pooled learner loses direct gain under sign flips, and the block-specific learner recovers it while beating its own null control, the result would support cancellation from fitting one coupling across contexts.\",\n    \"Four block-specific couplings may be difficult to estimate from 20 observations. If the oracle retains useful gain while the block-specific learner falls short, especially if it also deteriorates on the independent source, estimation cost remains plausible. A larger pairing gain driven by worse null-control performance would provide little evidence of better optimization.\",\n    \"In Experiment 85 pool A, the fixed descriptor may discard useful spectral variation, the fitted model may use that descriptor poorly, or local shuffles may retain composition-associated information. The observed contributions from intact and shuffled searches leave all three explanations open. Pool B additionally had a measured ceiling on improvement.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "316bb446b5c2a96a2cc950b083b1a979e3cd1bc6b29c705d22ee0f86fdfd7200",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"cross-context-coupling-stationarity\",\n  \"question\": null,\n  \"rationale\": \"Use the final slot for Experiment 86 to test whether fitting one coupling across contexts costs the learner a useful gain when the source–property relationship changes sign. In E82, increasing uniform coupling from 0.80 to 0.96 added 0.0300 target SD to the learner’s mean gain over composition. At 0.96, the gain was 0.0531, with a paired 95% interval of 0.0393 to 0.0669 spanning the 0.05 practical margin. E85 gives little reason to prioritize fixed-peak transfer. In primary pool A, fixed peaks tied composition despite 0.06500 eV of available improvement. In pool B, composition’s mean regret capped any direct gain at 0.00219 eV.\\n\\nOn fresh four-block, 177-site E82 worlds, compare uniform 0.96 coupling with the same readout sign-flipped in two fixed blocks. The recoding preserves source covariance and is reversible when the signs are known. Match the target, random draws and six starting sites within each world. Give both learners the block labels, keep the signs private to the evaluator, and let each policy choose its own 14 subsequent sites, revealing each source value only after commitment. Under both encodings, compare a pooled fit and a block-specific fit with composition and with each fit’s matched independent-source control. Report every arm’s absolute mean final simple regret at measurement 20 and world-paired 95% intervals for the gains. Assess both gains against 0.05 target SD. The inference applies to the generated readout and these learners. Whether measured XRD exhibits this condition remains open.\",\n  \"evidence_ids\": [\n    \"p5:e82:published-result\",\n    \"p5:e85:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"After the evaluator undoes the flips, the known-coupling benchmark must reproduce the same target posterior and acquisition path in both encodings. The known-zero benchmark must reproduce composition’s path. Failure of either check invalidates the comparison.\",\n    \"If flips reduce the pooled learner’s direct gain and the block-specific fit recovers it while beating its own independent-source control, that supports cancellation from pooling opposite relationships. Lower interval bounds above 0.05 for both gains would establish practical benefit.\",\n    \"If the known-coupling benchmark retains useful gain but the block-specific fit falls short, estimating four couplings from 20 observations remains a plausible limitation. Worse absolute regret on its independent-source control would strengthen that interpretation. A pairing gain driven solely by worse control performance provides no evidence of improved search.\",\n    \"If the pooled learner retains its direct gain under flips with a precise paired estimate, a common sign appears unnecessary under these conditions. Intervals spanning the practical margin leave the size of the benefit unresolved.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Recommend Experiment 86 to test whether a learner needs a consistent source–property relationship across contexts to benefit from correctly paired observations. In Experiment 82, increasing synthetic coupling from 0.80 to 0.96 improved the learned policy’s mean final-regret gain by 0.0300 target SD on 2,048 worlds matched for target, innovations, six starting sites and 20 measurements. At 0.96, its gain over composition was 0.0531, with a 95% interval of 0.0393 to 0.0669. Coupling strength mattered, but the 0.05 practical margin remained unresolved. Experiment 85 supplied no primary-pool advantage to justify prioritizing transfer of the fixed peak descriptor.",
+        "evidence_ids": [
+          "p5:e82:published-result",
+          "p5:e85:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 85’s primary pool A had room for a 0.05 eV improvement. Composition-only mean final regret was 0.06500 eV, fixed peaks tied that mean, and raw PCA1 reduced it by 0.00725 eV. Relative to each representation’s eight matched shuffles, the peak-minus-raw pairing gain was −0.01828 eV. Lower regret with intact raw spectra accounted for −0.00725 eV and differences between shuffle controls accounted for −0.01103 eV. The contrast stayed negative after omitting any one start or map, although only three of 16 starts contributed a nonzero difference.",
+        "evidence_ids": [
+          "p5:e85:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 85’s descriptive pool B favored peaks over raw PCA1 by 0.00141 eV in pairing gain. Peaks improved on composition by 0.00069 eV. Composition’s mean final regret of 0.00219 eV bounded the largest possible mean direct improvement on those starts, so the 0.05 eV margin was unreachable. Pool B therefore answers a different question from pool A, where the margin was reachable and the tested policies fell short.",
+        "evidence_ids": [
+          "p5:e85:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 85 compared the two representations on matched starts, donor maps and 20-property budgets, with each policy refitting from its own acquired spectra. Its 16 starts per pool were fresh starts on Experiment 83’s measured surfaces. Experiment 83 found a 0.07728 eV raw-over-composition gain in pool A over 32 starts, and that result informed the choice of pool A for Experiment 85. The change in raw gain across experiments cannot be attributed to peak processing or treated as independent replication.",
+        "evidence_ids": [
+          "p5:e83:published-result",
+          "p5:e85:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "For Experiment 86, use fresh four-block, 177-site synthetic worlds. Within each world, share the target, random draws, six initial sites and 14 adaptive measurements across conditions. Compare uniform 0.96 coupling with the same source recoded by balanced block-specific sign flips. Give learners the block labels and reveal source values only after site commitment. Keep the signs private to the evaluator. This preserves source covariance and the information recoverable from the source when the signs are known.",
+      "The deciding observation is each learner’s absolute mean final simple regret at measurement 20 under both encodings. Compare a pooled coupling fit and a block-specific fit against composition and their own matched independent-source controls. Report paired uncertainty for both gains against the 0.05 target-SD margin. Require the known-coupling benchmark to reproduce the same posterior and acquisition path after undoing the flips, and the known-zero benchmark to reproduce composition. The paired runner, frozen parameters, resource check and independent review remain to be completed.",
+      "Experiment 86 can establish a condition for these learners on generated readouts. Whether that condition occurs in measured XRD remains open. A measured conclusion would require independent surfaces with enough composition-only regret to resolve the practical margin and a matched comparison of pooled and context-specific fits."
+    ],
+    "competing_explanations": [
+      "If the oracle paths agree across encodings, the pooled learner loses direct gain under sign flips, and the block-specific learner recovers it while beating its own null control, the result would support cancellation from fitting one coupling across contexts.",
+      "Four block-specific couplings may be difficult to estimate from 20 observations. If the oracle retains useful gain while the block-specific learner falls short, especially if it also deteriorates on the independent source, estimation cost remains plausible. A larger pairing gain driven by worse null-control performance would provide little evidence of better optimization.",
+      "In Experiment 85 pool A, the fixed descriptor may discard useful spectral variation, the fitted model may use that descriptor poorly, or local shuffles may retain composition-associated information. The observed contributions from intact and shuffled searches leave all three explanations open. Pool B additionally had a measured ceiling on improvement."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "cross-context-coupling-stationarity",
+    "question": null,
+    "rationale": "Use the final slot for Experiment 86 to test whether fitting one coupling across contexts costs the learner a useful gain when the source–property relationship changes sign. In E82, increasing uniform coupling from 0.80 to 0.96 added 0.0300 target SD to the learner’s mean gain over composition. At 0.96, the gain was 0.0531, with a paired 95% interval of 0.0393 to 0.0669 spanning the 0.05 practical margin. E85 gives little reason to prioritize fixed-peak transfer. In primary pool A, fixed peaks tied composition despite 0.06500 eV of available improvement. In pool B, composition’s mean regret capped any direct gain at 0.00219 eV.\n\nOn fresh four-block, 177-site E82 worlds, compare uniform 0.96 coupling with the same readout sign-flipped in two fixed blocks. The recoding preserves source covariance and is reversible when the signs are known. Match the target, random draws and six starting sites within each world. Give both learners the block labels, keep the signs private to the evaluator, and let each policy choose its own 14 subsequent sites, revealing each source value only after commitment. Under both encodings, compare a pooled fit and a block-specific fit with composition and with each fit’s matched independent-source control. Report every arm’s absolute mean final simple regret at measurement 20 and world-paired 95% intervals for the gains. Assess both gains against 0.05 target SD. The inference applies to the generated readout and these learners. Whether measured XRD exhibits this condition remains open.",
+    "evidence_ids": [
+      "p5:e82:published-result",
+      "p5:e85:published-result"
+    ],
+    "expected_outcomes": [
+      "After the evaluator undoes the flips, the known-coupling benchmark must reproduce the same target posterior and acquisition path in both encodings. The known-zero benchmark must reproduce composition’s path. Failure of either check invalidates the comparison.",
+      "If flips reduce the pooled learner’s direct gain and the block-specific fit recovers it while beating its own independent-source control, that supports cancellation from pooling opposite relationships. Lower interval bounds above 0.05 for both gains would establish practical benefit.",
+      "If the known-coupling benchmark retains useful gain but the block-specific fit falls short, estimating four couplings from 20 observations remains a plausible limitation. Worse absolute regret on its independent-source control would strengthen that interpretation. A pairing gain driven solely by worse control performance provides no evidence of improved search.",
+      "If the pooled learner retains its direct gain under flips with a precise paired estimate, a common sign appears unnecessary under these conditions. Intervals spanning the practical margin leave the size of the benefit unresolved."
+    ],
+    "method_proposal": null
+  }
+}

@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 85: Do fixed diffraction peak descriptors improve acquired XRD optimization on measured Ba–Cu–S?](0085-p5-bacus-peak-visibility.md)
+[Experiment 86: Does context-specific fitting recover final-regret gains under opposite structural couplings?](0086-p5-cross-context-stationarity.md)
 
 Recorded status: `science_complete`.
 

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "68d2e756b2ca1ad5a914f82f84f1a4051fe1802178fc50175f88f7383c6b4dc9",
+  "created_at": "2026-12-12T08:41:02.178049+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "96e4263e1b92074392df48dc40a724e038fc641b6db2f31316451a3499cdf125",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Experiment 83 supports a benefit from correctly paired XRD in Ba–Cu–S pool A. Across 32 matched starts, intact XRD lowered mean final simple regret by 0.07728 eV versus composition and by 0.00849 eV versus the mean of eight within-wafer shuffles. Both gains cleared their registered margins after every single-start omission. All arms shared the same six initial observations and 20-property budget. The pairing gain came from four starts, and intact XRD tied four of the eight individual shuffle means.\",\n      \"evidence_ids\": [\"p5:e83:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 83 did not meet its two-pool criterion. In pool B, intact XRD had slightly higher mean final regret than composition (+0.00031 eV) and the shuffle mean (+0.00025 eV). Composition reached the optimum on 25 of 32 starts. Its mean regret of 0.00156 eV was the largest possible mean improvement on those starts, so even perfect site selection could not deliver the registered 0.05 eV gain.\",\n      \"evidence_ids\": [\"p5:e83:published-result\"]\n    },\n    {\n      \"claim\": \"Experiments 80–82 distinguish room for improvement from the value of source information. Experiment 80 had only 0.01194 target SD of possible mean gain. Experiment 81 had 0.18326 target SD available, yet learned coupling gained only 0.02133 over composition. The target law and initial design both changed between those experiments. Experiment 82 isolated coupling strength on matched worlds with shared targets, six starting observations, source marginal covariance and 20-measurement budgets. Raising coupling from 0.80 to 0.96 increased learned gain by 0.02998 target SD, but the interval for the gain at 0.96 still crossed 0.05. These synthetic results do not identify the cause of the measured pool difference.\",\n      \"evidence_ids\": [\"p5:e80:published-result\", \"p5:e81:published-result\", \"p5:e82:published-result\", \"p5:e83:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"For Experiment 84, I recommend one joint search over all 308 sites on the seven measured Ba–Cu–S wafers. The decision-changing question is whether composition leaves at least 0.05 eV of mean final regret on this joint task and, if so, whether intact XRD recovers that much while also beating the shuffle mean. Experiment 83 leaves this question open because the joint pool has its own optimum.\",\n    \"Use 32 fresh start seeds matched across composition, intact acquired-only raw PCA1 and eight within-wafer shuffle arms, for 320 replays. For each start, select six distinct wafer contexts uniformly and share the six initial site observations across all ten arms. Keep the wafer-blocked model, loading rule and expected improvement policy fixed. Reveal XRD only after committing to a site. The proposed 308-site replay still needs its own runtime check and independent design audit.\",\n    \"Score final simple regret at measurement 20, including the six initial measurements. Report absolute regrets, the composition ceiling, both paired contrasts, individual map means and leave-one-start-out ranges. Average the eight shuffles within each start before averaging across starts. If the ceiling falls below 0.05 eV, retain that outcome and the original margin. The 32 starts describe one reused measured surface and cannot establish transfer to new specimens.\"\n  ],\n  \"competing_explanations\": [\n    \"A low composition regret could again leave too little room for a worthwhile gain, even if XRD carries decision-relevant information. If the joint task leaves sufficient room and intact XRD clears both margins across start omissions, that would support a pairing benefit for the registered policy on this archive. If it clears only the composition margin, the gain could also arise from information preserved by local shuffling.\",\n    \"If ample room remains and intact XRD misses the margins, weak incremental information in the spectra and failure of the raw PCA1 representation or fitted loading to recover that information would both remain plausible. The joint search alone cannot distinguish them.\",\n    \"Joining the wafers changes the candidate set, the optimum and initial context coverage. A different outcome from Experiment 83 could reflect any of those changes. It would not isolate wafer count or deposition context as the cause.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "7fd505c566aed99ae51f42251cc964bcac483b654f04699cff42b7cbe80bd497",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"bacus-seven-context-joint-search\",\n  \"question\": null,\n  \"rationale\": \"Use one of the three remaining slots for Experiment 84, a joint search over all 308 sites on the seven measured Ba–Cu–S wafers. In E83 pool A, intact XRD reduced mean final regret by 0.07728 eV versus composition and 0.00849 eV versus the shuffle mean. Both margins survived every single-start omission, although only four starts contributed to the shuffle advantage. In pool B, composition reached the optimum on 25 of 32 starts and left only 0.00156 eV of mean regret for any policy to recover. The joint search has its own optimum, so its opportunity for a 0.05 eV gain must be measured directly.\\n\\nUse 32 fresh matched starts. For each start, select six distinct wafers uniformly and share one initial site observation per selected wafer across all ten arms: composition, intact XRD and eight within-wafer shuffles. This gives 320 replays of 20 property measurements each, including the initial six. Preserve E83’s wafer-blocked model, acquired-only raw-spectrum PCA1, loading rule and expected improvement policy. Reveal each spectrum only after site commitment. Verify runtime on the 308-site design and complete an independent design audit before execution.\\n\\nScore final simple regret at measurement 20 against the joint optimum. Report absolute mean regrets, the composition ceiling, both paired gains, individual shuffle-map means and leave-one-start-out ranges. Average the eight shuffles within each start first. The starts share one measured surface, and joining the wafers changes the candidate set, optimum and initial context coverage together. Conclusions therefore apply to this archive and policy.\",\n  \"evidence_ids\": [\n    \"p5:e83:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"If composition mean regret is below 0.05 eV, even perfect site selection cannot deliver a 0.05 eV mean gain. Retain that result and the registered margin.\",\n    \"If intact XRD clears the 0.05 eV gain margin over composition and beats the shuffle mean, both overall and after every single-start omission, the result supports a worthwhile benefit from correct pairing on the joint task.\",\n    \"If only the composition margin clears, information preserved by within-wafer shuffling could explain the gain. If only the shuffle margin clears, correct pairing improves on the shuffle control while the practical gain over composition falls short.\",\n    \"If sufficient opportunity exists and neither margin clears, weak incremental spectral information and failure of PCA1 or the fitted loading to capture it remain plausible. If omitting one start changes a margin decision, report that sensitivity.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 83 supports a benefit from correctly paired XRD in Ba–Cu–S pool A. Across 32 matched starts, intact XRD lowered mean final simple regret by 0.07728 eV versus composition and by 0.00849 eV versus the mean of eight within-wafer shuffles. Both gains cleared their registered margins after every single-start omission. All arms shared the same six initial observations and 20-property budget. The pairing gain came from four starts, and intact XRD tied four of the eight individual shuffle means.",
+        "evidence_ids": [
+          "p5:e83:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 83 did not meet its two-pool criterion. In pool B, intact XRD had slightly higher mean final regret than composition (+0.00031 eV) and the shuffle mean (+0.00025 eV). Composition reached the optimum on 25 of 32 starts. Its mean regret of 0.00156 eV was the largest possible mean improvement on those starts, so even perfect site selection could not deliver the registered 0.05 eV gain.",
+        "evidence_ids": [
+          "p5:e83:published-result"
+        ]
+      },
+      {
+        "claim": "Experiments 80–82 distinguish room for improvement from the value of source information. Experiment 80 had only 0.01194 target SD of possible mean gain. Experiment 81 had 0.18326 target SD available, yet learned coupling gained only 0.02133 over composition. The target law and initial design both changed between those experiments. Experiment 82 isolated coupling strength on matched worlds with shared targets, six starting observations, source marginal covariance and 20-measurement budgets. Raising coupling from 0.80 to 0.96 increased learned gain by 0.02998 target SD, but the interval for the gain at 0.96 still crossed 0.05. These synthetic results do not identify the cause of the measured pool difference.",
+        "evidence_ids": [
+          "p5:e80:published-result",
+          "p5:e81:published-result",
+          "p5:e82:published-result",
+          "p5:e83:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "For Experiment 84, I recommend one joint search over all 308 sites on the seven measured Ba–Cu–S wafers. The decision-changing question is whether composition leaves at least 0.05 eV of mean final regret on this joint task and, if so, whether intact XRD recovers that much while also beating the shuffle mean. Experiment 83 leaves this question open because the joint pool has its own optimum.",
+      "Use 32 fresh start seeds matched across composition, intact acquired-only raw PCA1 and eight within-wafer shuffle arms, for 320 replays. For each start, select six distinct wafer contexts uniformly and share the six initial site observations across all ten arms. Keep the wafer-blocked model, loading rule and expected improvement policy fixed. Reveal XRD only after committing to a site. The proposed 308-site replay still needs its own runtime check and independent design audit.",
+      "Score final simple regret at measurement 20, including the six initial measurements. Report absolute regrets, the composition ceiling, both paired contrasts, individual map means and leave-one-start-out ranges. Average the eight shuffles within each start before averaging across starts. If the ceiling falls below 0.05 eV, retain that outcome and the original margin. The 32 starts describe one reused measured surface and cannot establish transfer to new specimens."
+    ],
+    "competing_explanations": [
+      "A low composition regret could again leave too little room for a worthwhile gain, even if XRD carries decision-relevant information. If the joint task leaves sufficient room and intact XRD clears both margins across start omissions, that would support a pairing benefit for the registered policy on this archive. If it clears only the composition margin, the gain could also arise from information preserved by local shuffling.",
+      "If ample room remains and intact XRD misses the margins, weak incremental information in the spectra and failure of the raw PCA1 representation or fitted loading to recover that information would both remain plausible. The joint search alone cannot distinguish them.",
+      "Joining the wafers changes the candidate set, the optimum and initial context coverage. A different outcome from Experiment 83 could reflect any of those changes. It would not isolate wafer count or deposition context as the cause."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "bacus-seven-context-joint-search",
+    "question": null,
+    "rationale": "Use one of the three remaining slots for Experiment 84, a joint search over all 308 sites on the seven measured Ba–Cu–S wafers. In E83 pool A, intact XRD reduced mean final regret by 0.07728 eV versus composition and 0.00849 eV versus the shuffle mean. Both margins survived every single-start omission, although only four starts contributed to the shuffle advantage. In pool B, composition reached the optimum on 25 of 32 starts and left only 0.00156 eV of mean regret for any policy to recover. The joint search has its own optimum, so its opportunity for a 0.05 eV gain must be measured directly.\n\nUse 32 fresh matched starts. For each start, select six distinct wafers uniformly and share one initial site observation per selected wafer across all ten arms: composition, intact XRD and eight within-wafer shuffles. This gives 320 replays of 20 property measurements each, including the initial six. Preserve E83’s wafer-blocked model, acquired-only raw-spectrum PCA1, loading rule and expected improvement policy. Reveal each spectrum only after site commitment. Verify runtime on the 308-site design and complete an independent design audit before execution.\n\nScore final simple regret at measurement 20 against the joint optimum. Report absolute mean regrets, the composition ceiling, both paired gains, individual shuffle-map means and leave-one-start-out ranges. Average the eight shuffles within each start first. The starts share one measured surface, and joining the wafers changes the candidate set, optimum and initial context coverage together. Conclusions therefore apply to this archive and policy.",
+    "evidence_ids": [
+      "p5:e83:published-result"
+    ],
+    "expected_outcomes": [
+      "If composition mean regret is below 0.05 eV, even perfect site selection cannot deliver a 0.05 eV mean gain. Retain that result and the registered margin.",
+      "If intact XRD clears the 0.05 eV gain margin over composition and beats the shuffle mean, both overall and after every single-start omission, the result supports a worthwhile benefit from correct pairing on the joint task.",
+      "If only the composition margin clears, information preserved by within-wafer shuffling could explain the gain. If only the shuffle margin clears, correct pairing improves on the shuffle control while the practical gain over composition falls short.",
+      "If sufficient opportunity exists and neither margin clears, weak incremental spectral information and failure of PCA1 or the fitted loading to capture it remain plausible. If omitting one start changes a margin decision, report that sensitivity."
+    ],
+    "method_proposal": null
+  }
+}

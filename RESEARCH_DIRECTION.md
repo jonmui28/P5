@@ -1,5 +1,11 @@
 # P5 current research direction
 
+## Experiment 84 closed
+
+Experiment 84 completed 320 replays on one 308-site Ba–Cu–S search task. Intact-minus-composition mean final regret was -0.00094 eV, and intact-minus-shuffled mean final regret was -0.00051 eV. Composition EI mean final regret was 0.00437 eV. Composition EI left too little mean final regret to reach the registered direct margin.
+
+[Numbered report](experiments/0084-p5-bacus-seven-context-search.md) · [Independent review](studies/p5-bacus-seven-context-search/POST_RUN_REVIEW.md)
+
 ## Experiment 83 closed
 
 Experiment 83 completed 640 replays on two disjoint measured Ba–Cu–S pools. At measurement 20, intact-minus-composition mean regret was -0.07728 eV in pool A and +0.00031 eV in pool B. Intact-minus-shuffled mean regret was -0.00849 and +0.00025 eV. Pool A cleared both registered margins after every single-start omission. Composition EI left insufficient room to clear the direct margin in pool B.

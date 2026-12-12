@@ -284,3 +284,10 @@ Experiment 93 compared three groupings with exactly two fitted loadings in 1,024
 
 [Numbered report](experiments/0093-p5-fixed-capacity-context-grouping.md) · [Independent review](studies/p5-fixed-capacity-context-grouping/POST_RUN_REVIEW.md)
 
+
+## Experiment 94 closed
+
+Experiment 94 tested the six-pair scope rule in 1,024 paired synthetic worlds. With both sign regimes weighted equally, its mean gains over full pooling and separate fits were +0.01389 and +0.00885 target SD. The registered advantage over both fixed fits was supported. The joint practical criterion was supported under uniform signs and unresolved under mixed signs.
+
+[Numbered report](experiments/0094-p5-six-pair-prospective-scope.md) · [Independent review](studies/p5-six-pair-prospective-scope/POST_RUN_REVIEW.md)
+

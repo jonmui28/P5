@@ -1,0 +1,42 @@
+{
+  "experiment_number": 94,
+  "locust_job": "190086",
+  "reviewed_overview": "Experiment 94 tested the six-pair scope rule in 1,024 paired synthetic worlds. With both sign regimes weighted equally, its mean gains over full pooling and separate fits were +0.01389 and +0.00885 target SD. The registered advantage over both fixed fits was supported. The joint practical criterion was supported under uniform signs and unresolved under mixed signs.",
+  "prospective_scope": "supported",
+  "practical_gate": {
+    "constant": "supported",
+    "flipped": "unresolved"
+  },
+  "gate_selection": {
+    "by_regime_and_source": {
+      "constant": {
+        "independent": {
+          "pooled_count": 433,
+          "separate_count": 591,
+          "separate_frequency": 0.5771484375
+        },
+        "informative": {
+          "pooled_count": 807,
+          "separate_count": 217,
+          "separate_frequency": 0.2119140625
+        }
+      },
+      "flipped": {
+        "independent": {
+          "pooled_count": 437,
+          "separate_count": 587,
+          "separate_frequency": 0.5732421875
+        },
+        "informative": {
+          "pooled_count": 276,
+          "separate_count": 748,
+          "separate_frequency": 0.73046875
+        }
+      }
+    },
+    "separate_frequency_change_flipped_minus_constant": {
+      "independent": -0.00390625,
+      "informative": 0.5185546875
+    }
+  }
+}

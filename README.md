@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 93 compared three groupings with exactly two fitted loadings in 1,024 paired synthetic worlds. Aligned grouping gained +0.06744 and +0.07406 target SD over the two mixed groupings. Both gains had positive lower confidence bounds. Its mean gains over composition and its independent source were +0.05936 and +0.08865 target SD. The two aligned gains over composition and its independent source left the 0.05 target-SD joint criterion unresolved.
+Experiment 94 tested the six-pair scope rule in 1,024 paired synthetic worlds. With both sign regimes weighted equally, its mean gains over full pooling and separate fits were +0.01389 and +0.00885 target SD. The registered advantage over both fixed fits was supported. The joint practical criterion was supported under uniform signs and unresolved under mixed signs.
 
+- [Experiment 94 report and evidence](experiments/0094-p5-six-pair-prospective-scope.md)
+- [Current conclusions and scope](reports/current-state-e94.md)
 - [Experiment 93 report and evidence](experiments/0093-p5-fixed-capacity-context-grouping.md)
-- [Current conclusions and scope](reports/current-state-e93.md)
 - [Experiment 92 report and evidence](experiments/0092-p5-conizno-grouped-transfer.md)
 - [Experiment 91 report and evidence](experiments/0091-p5-cosnta-measured-partial-pooling.md)
 - [Experiment 90 report and evidence](experiments/0090-p5-partial-pooling-sign-variation.md)
@@ -40,7 +41,7 @@ Experiment 93 compared three groupings with exactly two fitted loadings in 1,024
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–93](experiments/INDEX.md)
+- [Numbered experiment reports 1–94](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

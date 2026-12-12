@@ -312,6 +312,12 @@
       "zip_crc_verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0094-six-pair-prospective-scope.zip",
+      "bytes": 23298276,
+      "sha256": "75d40467a6d24dd35ac6439c0484834dcc105b1e48d09f9bc5e6bf58b7ecb7bc",
+      "zip_crc_verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -7258,10 +7264,155 @@
       "path": "experiments/0093-p5-fixed-capacity-context-grouping.md",
       "bytes": 5611,
       "sha256": "30a3ff8e7ddd15d28b489e19022cb96653f121f21735d4aec13970ba6ee23f01"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/AUDITOR_RELEASE.json",
+      "bytes": 1193,
+      "sha256": "a2a70c6cd222c390cdab24f98f161762daa7180e1f5ecc745bd1fbe42ba15f19"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/AUDIT_PLAN.md",
+      "bytes": 2358,
+      "sha256": "06d445798121c6378531ebb35a5dd37c2110e6e162d5b53fdbe04b3cb0a9c586"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/AUDIT_SUBSET.json",
+      "bytes": 447,
+      "sha256": "2dd826bbbed1a596188066d18f7f7dbf6bead9a8c971fdb98a22a985eb03a914"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/AUTHORIZATION.md",
+      "bytes": 340,
+      "sha256": "d4692866a216baf3b3eec663c1563851be9c4736b795127f7c26c9547f696676"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/CLOSURE.json",
+      "bytes": 769,
+      "sha256": "54b483f1050cecfd93c686568277b4a5b5b4a482adf73d0bfb6ed2a15bd33ad8"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/DESIGN.md",
+      "bytes": 3321,
+      "sha256": "1f620b63aeebfdf02b1fd50332dfed0d3bed7ca3434127001adbb1c2ad183254"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/FACTORY_EVIDENCE.json",
+      "bytes": 535407,
+      "sha256": "3a9cf08c338bd528bfbd433a441e2772fbca9339922c7933c21d289700cd7c66"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/FACTORY_PROPOSAL.json",
+      "bytes": 19743,
+      "sha256": "c1b5bc1a8f5553981a3e29beb8ff3ef11459c8df240463e97f3e6527b81d6965"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/FACTORY_STAGED_REVIEW.json",
+      "bytes": 788535,
+      "sha256": "ac676ef6e6208c19e6b2dba674b551bcd90422b610a2c1070f739c2dc3f98d75"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/FINDINGS.md",
+      "bytes": 8101,
+      "sha256": "f9a5c614c52bb4871fdb941ab8a4aa786b1b9b8ca0f51834396c73c3a16709d4"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/POST_RUN_REVIEW.md",
+      "bytes": 2553,
+      "sha256": "4e0411131da388452cc4ed749366ecdcb5b82d126ab5730db557065ed9a8fcfb"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/STAGED_WORKER.json",
+      "bytes": 94553,
+      "sha256": "33d1f7d4ab437c79cf405c59be8b489d032f219221edb9ad05e6418eef51d7a0"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/delivery_receipt.json",
+      "bytes": 496,
+      "sha256": "54eab26602a57609400b4c6d22d8c2533db06597b1d69d873e6167324b5eb2d9"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/e94_results.png",
+      "bytes": 102376,
+      "sha256": "6766eb68359b7784534204001c4901d63d6e9872228170d9e86f9927d427c54f"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/independent_audit.json",
+      "bytes": 12141,
+      "sha256": "93df586b94ba87b79bdc6635f8098fe9d835db2b8e7e427777182ec28f53f6b8"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/independent_fixture_e94.json",
+      "bytes": 310,
+      "sha256": "cfe9ad42c20a2eda0e9e4230d75f1ac54047d84dc4e83109cbfe4c8fc934edfd"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/independent_preflight_e94.json",
+      "bytes": 3686,
+      "sha256": "a4446bcaedca085454aa7f27cbadc6722460a009d68ef001b1a397883d4de3e3"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/input_binding.json",
+      "bytes": 201,
+      "sha256": "af2d2d0e2573d84baf7ad19ca1b8e2be9247f045df134166feef04d1c6fa6e8b"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/post_run_review_bindings.json",
+      "bytes": 4449,
+      "sha256": "7b3715aa4d5dee8df1863856a17e5e7d3574815911982c41550949418207d78d"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/producer_checks.json",
+      "bytes": 1259,
+      "sha256": "b83a0f5180b3497802dd2f6a080fdd22f655544fd3a52f5631041730ab9ec882"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/public_summary.json",
+      "bytes": 1398,
+      "sha256": "6100cdb5307117f9a4b76483c7090d0319f2e42be14f01a845a3a05335e3e576"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/result/evidence/artifact_manifest.json",
+      "bytes": 3066,
+      "sha256": "2d00a899827257cfac4dce47b3be500db26c4e11dfc1c447e1562ffd67b42d56"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/result/evidence/primary_contrasts.json",
+      "bytes": 11625,
+      "sha256": "9a93747efa3d2c0eb447ee8d6e7315e3777f86d51393f59b01523aa0d204754b"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/result/evidence/scope_grid_receipt.json",
+      "bytes": 1097,
+      "sha256": "09cb9ad42760ea41c9f09d986d0a159f2c90aea38a9886991bec65113475a87e"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/result/evidence/summary.json",
+      "bytes": 3138,
+      "sha256": "e3e443fef98b0d233ff3b1598bb30d134ca8935f14c7a1632b4ed95f8ceb8a49"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/review_approval.json",
+      "bytes": 2783,
+      "sha256": "ef47a1d6475ef7da8751a2c365b02c239e3cfcb1e8e6e686f2980bfbf438bd1b"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/run_state.json",
+      "bytes": 517,
+      "sha256": "f34f0d37d4cb30a38c2949679ba4d381f85968b4dfbc5bf190f28c78a67e6613"
+    },
+    {
+      "path": "studies/p5-six-pair-prospective-scope/scheduler_receipt.json",
+      "bytes": 137,
+      "sha256": "8dba941285bce45e98185692adc56c894122a5344c6d43912b9a2aef6c6daaf1"
+    },
+    {
+      "path": "experiments/0094-p5-six-pair-prospective-scope.md",
+      "bytes": 8741,
+      "sha256": "0d382e42adcf772fa04cb1cb6f5971bb50e09d1659587c83e21dfd1fe4c59674"
     }
   ],
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 56,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "56/56 archives covered by recorded GitHub verification. Local CRC/SHA256 checks pass."
+  "status": "56/57 archives covered by prior GitHub verification."
 }

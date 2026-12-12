@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 93: Does compatible context grouping improve acquired-source BO at fixed fitting capacity?](0093-p5-fixed-capacity-context-grouping.md)
+[Experiment 94: Can six acquired pairs choose a useful structural fitting scope?](0094-p5-six-pair-prospective-scope.md)
 
 Recorded status: `science_complete`.
 

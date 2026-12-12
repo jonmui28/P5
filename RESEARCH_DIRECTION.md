@@ -1,5 +1,11 @@
 # P5 current research direction
 
+## Experiment 94 closed
+
+Experiment 94 tested the six-pair scope rule in 1,024 paired synthetic worlds. With both sign regimes weighted equally, its mean gains over full pooling and separate fits were +0.01389 and +0.00885 target SD. The registered advantage over both fixed fits was supported. The joint practical criterion was supported under uniform signs and unresolved under mixed signs.
+
+[Numbered report](experiments/0094-p5-six-pair-prospective-scope.md) · [Independent review](studies/p5-six-pair-prospective-scope/POST_RUN_REVIEW.md)
+
 ## Experiment 93 closed
 
 Experiment 93 compared three groupings with exactly two fitted loadings in 1,024 paired synthetic worlds. Aligned grouping gained +0.06744 and +0.07406 target SD over the two mixed groupings. Both gains had positive lower confidence bounds. Its mean gains over composition and its independent source were +0.05936 and +0.08865 target SD. The two aligned gains over composition and its independent source left the 0.05 target-SD joint criterion unresolved.

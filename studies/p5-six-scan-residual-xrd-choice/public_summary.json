@@ -1,0 +1,29 @@
+{
+  "experiment_number": 104,
+  "locust_job": "190238",
+  "reviewed_overview": "Experiment 104 tested the frozen six-scan choice between raw and composition-residual XRD on ten archived tasks. The rule met the practical criterion on 2 of 10 tasks and beat both fixed fits on 0. Its incremental criterion over raw was met on 2 tasks. Composition left more than 0.05 eV of mean regret on 7 tasks, and 7 tasks showed both intact score signs across their five starting sets. Equal-task gains were -0.03606 eV over composition, +0.00070 eV over fixed raw, -0.00320 eV over fixed residual, and +0.00254 eV over independently scored matched controls. The practical tasks were Zn\u2013Sn\u2013N A and Zn\u2013Sn\u2013N C. In 1 of them the result survived all single-start and single-map omissions. The rule tied fixed raw and fixed residual in Zn\u2013Sn\u2013N A. The rule tied fixed residual in Zn\u2013Sn\u2013N C. Across the 7 mixed-sign tasks, the mean within-task difference in fixed residual-over-raw gain between positive and nonpositive scores was -0.01699 eV.",
+  "tasks_practical": 2,
+  "tasks_beating_both_fixed": 0,
+  "tasks_incremental_over_raw": 2,
+  "tasks_with_both_signs": 7,
+  "task_group_contrasts_eV": {
+    "E102 original tasks": {
+      "gate_over_composition": -0.06043333333333335,
+      "gate_over_raw": 0.0027666666666666877,
+      "gate_over_residual": 0.003166666666666673,
+      "gate_pairing": 0.017908333333333314
+    },
+    "E103 transfer tasks": {
+      "gate_over_composition": 0.0004999999999999666,
+      "gate_over_raw": -0.0024000000000000024,
+      "gate_over_residual": -0.012750000000000018,
+      "gate_pairing": -0.02050000000000001
+    },
+    "All tasks": {
+      "gate_over_composition": -0.03606000000000002,
+      "gate_over_raw": 0.0007000000000000116,
+      "gate_over_residual": -0.003200000000000003,
+      "gate_pairing": 0.002544999999999983
+    }
+  }
+}

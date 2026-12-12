@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "f711e89fd029b12d95ea07035c5bd86afd6de14aa047aba65bae3d293207170e",
+  "created_at": "2026-12-12T16:42:11.634697+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "2ba3f6ec4ab7b17f718b86b370d79204e57b75392faca772db4bcabadbcf77dc",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Acquired XRD lowered final regret on some measured pools. Experiment 83 provides the clearest example. On Ba–Cu–S pool A, intact XRD reduced mean regret at measurement 20 by 0.07728 eV versus composition EI and by 0.00849 eV versus shuffled XRD. Both margins held after omitting any one start. Pool B had too little composition regret to reach the direct margin. Across the measured studies, a rule that identifies this benefit from acquired data remains unvalidated.\",\n      \"evidence_ids\": [\"p5:e83:published-result\", \"p5:e99:published-result\", \"p5:e100:published-result\", \"p5:e101:published-result\", \"p5:e103:published-result\"]\n    },\n    {\n      \"claim\": \"Composition EI must leave more than 0.05 eV of mean final regret for any method to clear the strict 0.05 eV direct-gain margin on the same starts. This is a retrospective bound because it uses the archive optimum. Headroom alone was insufficient in Experiment 97. On Co–Sn–Ta A, composition left 0.25631 eV of regret. Correctly paired raw XRD beat its local donor controls by 0.15636 eV, yet finished 0.02525 eV worse than composition.\",\n      \"evidence_ids\": [\"p5:e96:campaign-closeout\", \"p5:e97:published-result\"]\n    },\n    {\n      \"claim\": \"Controlled experiments identify conditions under which a source can help within the measurement budget. In Experiment 82, increasing coupling from 0.80 to 0.96 improved the learned model’s final-regret gain by 0.0300 target SD on matched worlds. In Experiment 93, grouping contexts with compatible coupling signs improved regret by 0.06744 and 0.07406 target SD over two mixed groupings with the same fitting capacity. The registered joint practical criteria remained unresolved. These results identify mechanisms to test on measured materials.\",\n      \"evidence_ids\": [\"p5:e82:published-result\", \"p5:e93:published-result\"]\n    },\n    {\n      \"claim\": \"The measured six-pair rule for choosing raw XRD or composition met its practical criteria on 0 of 12 tasks in Experiment 99 and 0 of 2 unused-deposition tasks in Experiment 100. Always using raw XRD met its own direct and pairing margins on 2 of the 12 Experiment 99 tasks. In Experiment 101, giving the selector ten pairs improved final regret over six pairs on 2 of 12 tasks with the same continuation options. Even an evaluator choosing the better continuation in hindsight could clear 0.05 eV on only 1 of 12.\",\n      \"evidence_ids\": [\"p5:e99:published-result\", \"p5:e100:published-result\", \"p5:e101:published-result\"]\n    },\n    {\n      \"claim\": \"Experiment 102 found one task out of six, Zn–Sn–N D, where composition-residual XRD met both practical and incremental criteria. It gained 0.06225 eV over composition, 0.05137 eV over its own donor controls and 0.05900 eV over intact raw XRD. The raw-versus-residual advantage survived every single-start omission, but one omission reduced the direct gain over composition to 0.01086 eV. In Experiment 103, neither fixed representation met the practical criterion on any of four disjoint holdouts. Only Cr–Mn–O A had enough headroom, and residual XRD gained 0.00892 eV over composition there.\",\n      \"evidence_ids\": [\"p5:e102:published-result\", \"p5:e103:published-result\"]\n    },\n    {\n      \"claim\": \"The six-scan reconstruction score is a candidate for choosing the XRD representation. In Experiment 103, the residual-over-raw gain was larger on positive-score starts than on nonpositive starts by 0.03033 eV on Cr–Mn–O A, 0.01606 eV on Cr–Mn–O B and 0.00014 eV on Co–Sn–Ta A. All 12 Zn–Sn–N starts had nonpositive scores, so its between-stratum contrast is unobserved. Experiment 102 also supplies a counterexample to treating a positive score as sufficient. All eight Zn–Sn–N B starts scored positive, and residuals averaged 0.05488 eV worse than raw. Both experiments used the score descriptively. Neither used it to choose a continuation.\",\n      \"evidence_ids\": [\"p5:e102:published-result\", \"p5:e103:published-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The decision-changing question for Experiment 104 is whether acting on the frozen score lowers final regret. The snapshot contains no Experiment 104 outcome. A direct test would choose residual XRD only for a strictly positive score, score each donor history independently, and compare the resulting policy with fixed raw, fixed residual and composition EI. Practical support requires more than 0.05 eV over composition and a positive gain over the rule’s own donor controls. An incremental claim over raw also requires a positive intact advantage and a larger pairing gain.\",\n    \"Experiments 102 and 103 report paired comparisons within each task at the common budget of 20 properties, including six initial observations. Experiment 102 used eight starts per task. Experiment 103 used twelve on disjoint pools. The supplied summaries do not expose literal seed values for independent checking. Cross-experiment changes therefore cannot be interpreted as matched-start effects.\",\n    \"Fresh matched starts on the ten previously measured surfaces would test whether the selector works on new trajectories. Transfer to new depositions or providers would remain open. Per-task counts of each score sign, paired terminal gains and single-start and single-map omissions would show where the selector had a meaningful choice and whether its result depended on one case.\"\n  ],\n  \"competing_explanations\": [\n    \"A positive reconstruction score may identify composition-related spectral variation whose removal makes the remaining XRD more useful. It may also track which sites the first six observations happened to cover. A repeatable gain over both fixed representations on fresh matched starts would favor a useful selection rule. On Experiment 103 Cr–Mn–O A, residuals beat raw on average in both score strata, so the between-stratum difference alone gives no advantage to switching back to raw.\",\n    \"A small final gain can arise because composition already approaches the optimum, because raw and residual continuations reach the same terminal value, or because neither representation guides the search well. Experiment 103’s three low-headroom tasks constrain the first explanation. Cr–Mn–O A shows that adequate headroom can coexist with a small observed gain.\",\n    \"A change in the pairing contrast can come from the donor controls themselves. In Experiment 102 Co–Sn–Ta A, intact raw and residual XRD tied on all eight starts, while the pairing gain shifted by −0.22897 eV entirely through changed donor outcomes. Comparing the intact terminal gain and each policy’s own donor contrast separately distinguishes these explanations.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "2588ce4e0f4f73c6eec2d6f2dbdf20252203fe7f153e7c130204ebb35cbf7902",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"measured-reconstruction-rule-selects-residual-xrd\",\n  \"question\": null,\n  \"rationale\": \"Use one of the three remaining replay slots to test whether acting on the six-scan reconstruction score lowers final regret. E103 found a larger residual-over-raw gain on positive-score starts in all three tasks with both score signs. On Cr–Mn–O A, however, residual XRD beat raw in both groups, by 0.03433 eV on positive starts and 0.00400 eV on nonpositive starts. E102 showed the opposite risk on Zn–Sn–N B: all eight scores were positive, yet residual XRD averaged 0.05488 eV worse than raw. Neither experiment used the score to choose a continuation. Test all ten archived tasks with five fresh matched starts each. After six paid scans, use only the spectra and receiver compositions to choose residual XRD for a strictly positive score and raw XRD otherwise. Make that choice independently for the intact data and each of four local donor maps before the remaining 14 queries. This tests new trajectories on known surfaces. Transfer to new depositions or providers remains open.\",\n  \"evidence_ids\": [\n    \"p5:e102:published-result\",\n    \"p5:e103:published-result\"\n  ],\n  \"expected_outcomes\": [\n    \"On each task, practical support requires the intact rule to reduce mean confirmed simple regret at measurement 20 by more than 0.05 eV versus composition EI and to finish below the mean regret of its four independently scored donor controls.\",\n    \"Lower intact regret than both fixed raw and fixed residual XRD would support using the score to choose between them. The registered incremental claim over raw also requires a larger pairing gain than raw achieves against its own controls. A pairing shift with tied intact outcomes would trace the difference to the donor controls.\",\n    \"If one fixed policy matches or beats the rule, compare the paired raw and residual outcomes within each score sign. Report sign counts for each task and donor map, and repeat the contrasts omitting one start or map at a time. A single observed sign limits the test of switching, while mean composition regret at or below 0.05 eV makes the strict practical margin unattainable on those starts.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Acquired XRD lowered final regret on some measured pools. Experiment 83 provides the clearest example. On Ba–Cu–S pool A, intact XRD reduced mean regret at measurement 20 by 0.07728 eV versus composition EI and by 0.00849 eV versus shuffled XRD. Both margins held after omitting any one start. Pool B had too little composition regret to reach the direct margin. Across the measured studies, a rule that identifies this benefit from acquired data remains unvalidated.",
+        "evidence_ids": [
+          "p5:e83:published-result",
+          "p5:e99:published-result",
+          "p5:e100:published-result",
+          "p5:e101:published-result",
+          "p5:e103:published-result"
+        ]
+      },
+      {
+        "claim": "Composition EI must leave more than 0.05 eV of mean final regret for any method to clear the strict 0.05 eV direct-gain margin on the same starts. This is a retrospective bound because it uses the archive optimum. Headroom alone was insufficient in Experiment 97. On Co–Sn–Ta A, composition left 0.25631 eV of regret. Correctly paired raw XRD beat its local donor controls by 0.15636 eV, yet finished 0.02525 eV worse than composition.",
+        "evidence_ids": [
+          "p5:e96:campaign-closeout",
+          "p5:e97:published-result"
+        ]
+      },
+      {
+        "claim": "Controlled experiments identify conditions under which a source can help within the measurement budget. In Experiment 82, increasing coupling from 0.80 to 0.96 improved the learned model’s final-regret gain by 0.0300 target SD on matched worlds. In Experiment 93, grouping contexts with compatible coupling signs improved regret by 0.06744 and 0.07406 target SD over two mixed groupings with the same fitting capacity. The registered joint practical criteria remained unresolved. These results identify mechanisms to test on measured materials.",
+        "evidence_ids": [
+          "p5:e82:published-result",
+          "p5:e93:published-result"
+        ]
+      },
+      {
+        "claim": "The measured six-pair rule for choosing raw XRD or composition met its practical criteria on 0 of 12 tasks in Experiment 99 and 0 of 2 unused-deposition tasks in Experiment 100. Always using raw XRD met its own direct and pairing margins on 2 of the 12 Experiment 99 tasks. In Experiment 101, giving the selector ten pairs improved final regret over six pairs on 2 of 12 tasks with the same continuation options. Even an evaluator choosing the better continuation in hindsight could clear 0.05 eV on only 1 of 12.",
+        "evidence_ids": [
+          "p5:e99:published-result",
+          "p5:e100:published-result",
+          "p5:e101:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 102 found one task out of six, Zn–Sn–N D, where composition-residual XRD met both practical and incremental criteria. It gained 0.06225 eV over composition, 0.05137 eV over its own donor controls and 0.05900 eV over intact raw XRD. The raw-versus-residual advantage survived every single-start omission, but one omission reduced the direct gain over composition to 0.01086 eV. In Experiment 103, neither fixed representation met the practical criterion on any of four disjoint holdouts. Only Cr–Mn–O A had enough headroom, and residual XRD gained 0.00892 eV over composition there.",
+        "evidence_ids": [
+          "p5:e102:published-result",
+          "p5:e103:published-result"
+        ]
+      },
+      {
+        "claim": "The six-scan reconstruction score is a candidate for choosing the XRD representation. In Experiment 103, the residual-over-raw gain was larger on positive-score starts than on nonpositive starts by 0.03033 eV on Cr–Mn–O A, 0.01606 eV on Cr–Mn–O B and 0.00014 eV on Co–Sn–Ta A. All 12 Zn–Sn–N starts had nonpositive scores, so its between-stratum contrast is unobserved. Experiment 102 also supplies a counterexample to treating a positive score as sufficient. All eight Zn–Sn–N B starts scored positive, and residuals averaged 0.05488 eV worse than raw. Both experiments used the score descriptively. Neither used it to choose a continuation.",
+        "evidence_ids": [
+          "p5:e102:published-result",
+          "p5:e103:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The decision-changing question for Experiment 104 is whether acting on the frozen score lowers final regret. The snapshot contains no Experiment 104 outcome. A direct test would choose residual XRD only for a strictly positive score, score each donor history independently, and compare the resulting policy with fixed raw, fixed residual and composition EI. Practical support requires more than 0.05 eV over composition and a positive gain over the rule’s own donor controls. An incremental claim over raw also requires a positive intact advantage and a larger pairing gain.",
+      "Experiments 102 and 103 report paired comparisons within each task at the common budget of 20 properties, including six initial observations. Experiment 102 used eight starts per task. Experiment 103 used twelve on disjoint pools. The supplied summaries do not expose literal seed values for independent checking. Cross-experiment changes therefore cannot be interpreted as matched-start effects.",
+      "Fresh matched starts on the ten previously measured surfaces would test whether the selector works on new trajectories. Transfer to new depositions or providers would remain open. Per-task counts of each score sign, paired terminal gains and single-start and single-map omissions would show where the selector had a meaningful choice and whether its result depended on one case."
+    ],
+    "competing_explanations": [
+      "A positive reconstruction score may identify composition-related spectral variation whose removal makes the remaining XRD more useful. It may also track which sites the first six observations happened to cover. A repeatable gain over both fixed representations on fresh matched starts would favor a useful selection rule. On Experiment 103 Cr–Mn–O A, residuals beat raw on average in both score strata, so the between-stratum difference alone gives no advantage to switching back to raw.",
+      "A small final gain can arise because composition already approaches the optimum, because raw and residual continuations reach the same terminal value, or because neither representation guides the search well. Experiment 103’s three low-headroom tasks constrain the first explanation. Cr–Mn–O A shows that adequate headroom can coexist with a small observed gain.",
+      "A change in the pairing contrast can come from the donor controls themselves. In Experiment 102 Co–Sn–Ta A, intact raw and residual XRD tied on all eight starts, while the pairing gain shifted by −0.22897 eV entirely through changed donor outcomes. Comparing the intact terminal gain and each policy’s own donor contrast separately distinguishes these explanations."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "measured-reconstruction-rule-selects-residual-xrd",
+    "question": null,
+    "rationale": "Use one of the three remaining replay slots to test whether acting on the six-scan reconstruction score lowers final regret. E103 found a larger residual-over-raw gain on positive-score starts in all three tasks with both score signs. On Cr–Mn–O A, however, residual XRD beat raw in both groups, by 0.03433 eV on positive starts and 0.00400 eV on nonpositive starts. E102 showed the opposite risk on Zn–Sn–N B: all eight scores were positive, yet residual XRD averaged 0.05488 eV worse than raw. Neither experiment used the score to choose a continuation. Test all ten archived tasks with five fresh matched starts each. After six paid scans, use only the spectra and receiver compositions to choose residual XRD for a strictly positive score and raw XRD otherwise. Make that choice independently for the intact data and each of four local donor maps before the remaining 14 queries. This tests new trajectories on known surfaces. Transfer to new depositions or providers remains open.",
+    "evidence_ids": [
+      "p5:e102:published-result",
+      "p5:e103:published-result"
+    ],
+    "expected_outcomes": [
+      "On each task, practical support requires the intact rule to reduce mean confirmed simple regret at measurement 20 by more than 0.05 eV versus composition EI and to finish below the mean regret of its four independently scored donor controls.",
+      "Lower intact regret than both fixed raw and fixed residual XRD would support using the score to choose between them. The registered incremental claim over raw also requires a larger pairing gain than raw achieves against its own controls. A pairing shift with tied intact outcomes would trace the difference to the donor controls.",
+      "If one fixed policy matches or beats the rule, compare the paired raw and residual outcomes within each score sign. Report sign counts for each task and donor map, and repeat the contrasts omitting one start or map at a time. A single observed sign limits the test of switching, while mean composition regret at or below 0.05 eV makes the strict practical margin unattainable on those starts."
+    ],
+    "method_proposal": null
+  }
+}

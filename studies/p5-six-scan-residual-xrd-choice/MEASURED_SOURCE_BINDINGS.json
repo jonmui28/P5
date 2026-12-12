@@ -1,0 +1,116 @@
+{
+  "number": 104,
+  "archive_sha256": "a0855a6d7aca3ecc3b46b71a0afb8e9bf92f5906fa4d1f365e569fd1010f7e1c",
+  "archive_bytes": 2926330,
+  "members": [
+    {
+      "basename": "htem_znsnn_canonical.npz",
+      "source_group": "discovery_tasks",
+      "sha256": "fa1495496b410573b9052fdff0ba9914a8d9ed0d5450148015a26690f2b9ffc0",
+      "bytes": 1463654,
+      "layout": "All four E88 groups, 264/264/220/220 sites, exact archived group ordering.",
+      "layout_source": "tmp/p5-adaptive-87-96/e88/e88_science.py"
+    },
+    {
+      "basename": "cosnta_exact_pair_canonical.npz",
+      "source_group": "discovery_tasks",
+      "sha256": "3bdc69582c2fc73552c1a77af37abbe7aed14bb91e43ad473b7332a9228f4209",
+      "bytes": 475461,
+      "layout": "Both E89 groups, 170/147 exact pairs, inherited ragged offsets and ordering.",
+      "layout_source": "tmp/p5-adaptive-87-96/e89/e89_science.py"
+    },
+    {
+      "basename": "znsnn_unused_exact_pair_canonical.npz",
+      "source_group": "previously_heldout_tasks",
+      "prior_experiment": 98,
+      "chemistry": "Zn-Sn-N",
+      "sha256": "5966e40d5575c8691a968581edc1fa77a62561d3f3ae0d6e9e3419ece42f943b",
+      "bytes": 228163,
+      "libraries": [
+        6856,
+        8626,
+        9814,
+        9858
+      ],
+      "library_offsets": [
+        0,
+        42,
+        80,
+        113,
+        156
+      ],
+      "pool_offsets": [
+        0,
+        4
+      ],
+      "sites_per_fixed_pool": [
+        156
+      ]
+    },
+    {
+      "basename": "crmno_2011_canonical.npz",
+      "source_group": "previously_heldout_tasks",
+      "prior_experiment": 100,
+      "chemistry": "Cr-Mn-O",
+      "sha256": "5c6bbfd5253bda4d84ca6b0df0370a9a3c2814ebdc114790706d52389ec53914",
+      "bytes": 560623,
+      "libraries": [
+        9912,
+        9824,
+        8377,
+        8378,
+        8381,
+        8382,
+        8462,
+        8468
+      ],
+      "library_offsets": [
+        0,
+        44,
+        87,
+        131,
+        175,
+        219,
+        263,
+        306,
+        350
+      ],
+      "pool_offsets": [
+        0,
+        4,
+        8
+      ],
+      "sites_per_fixed_pool": [
+        175,
+        175
+      ]
+    },
+    {
+      "basename": "cosnta_heldout_canonical.npz",
+      "source_group": "previously_heldout_tasks",
+      "prior_experiment": 95,
+      "chemistry": "Co-Sn-Ta",
+      "sha256": "3fc3cd6c5736cbfac5b918f2cdc37f1f6c979c7666a587cd81a81313a4b6a57f",
+      "bytes": 197739,
+      "libraries": [
+        7118,
+        7095,
+        6706
+      ],
+      "library_offsets": [
+        0,
+        41,
+        84,
+        124
+      ],
+      "pool_offsets": [
+        0,
+        3
+      ],
+      "sites_per_fixed_pool": [
+        124
+      ]
+    }
+  ],
+  "proposal_sha256": "591f0b3b1e595aa44c7d58c13a5df14b75859fabd8492d60c7c9cecedf431127"
+}

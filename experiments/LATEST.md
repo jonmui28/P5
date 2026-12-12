@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 103: Does composition-residual XRD transfer to disjoint measured tasks?](0103-p5-residual-xrd-heldout-transfer.md)
+[Experiment 104: Can six acquired scans choose between raw and composition-residual XRD?](0104-p5-six-scan-residual-xrd-choice.md)
 
 Recorded status: `science_complete`.
 

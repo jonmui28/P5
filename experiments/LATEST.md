@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 77: Does correct XRD pairing improve terminal regret on Sm–Fe–V?](0077-p5-pairing-replication.md)
+[Experiment 78: Does correct XRD pairing improve band-gap optimization on HTEM 10793?](0078-p5-htem-10793-pairing.md)
 
 Recorded status: `science_complete`.
 

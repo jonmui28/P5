@@ -81,3 +81,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 75 | [When does acquired structural information help at a fixed measurement budget?](0075-p5-structure-opportunity.md) | science_complete |
 | 76 | [Does acquired XRD help optimize coercivity on the Sm–Fe–V wafer?](0076-p5-smfev-xrd.md) | science_complete |
 | 77 | [Does correct XRD pairing improve terminal regret on Sm–Fe–V?](0077-p5-pairing-replication.md) | science_complete |
+| 78 | [Does correct XRD pairing improve band-gap optimization on HTEM 10793?](0078-p5-htem-10793-pairing.md) | science_complete |

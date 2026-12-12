@@ -1,5 +1,11 @@
 # P5 agent guidance
 
+## Experiment 78 closed
+
+Experiment 78 completed 320 replays on the 177-site HTEM 10793 library. After 20 measurements, mean intact-minus-composition regret was -0.00106 eV and intact-minus-mean-local-shuffle regret was -0.00066 eV. The joint descriptive criterion was met. Both differences were small, and each mean changed sign in at least one leave-one-start-out check.
+
+[Numbered report](experiments/0078-p5-htem-10793-pairing.md) · [Independent review](studies/p5-htem-10793-pairing/POST_RUN_REVIEW.md)
+
 ## Experiment 77 closed
 
 Experiment 77 completed 320 replays on one Sm–Fe–V wafer. After 20 measurements, mean intact-minus-composition regret was -36.894 kA/m and intact-minus-mean-local-shuffle regret was +0.679 kA/m. The joint descriptive criterion was not met.

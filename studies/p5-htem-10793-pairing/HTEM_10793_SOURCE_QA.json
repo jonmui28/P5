@@ -1,0 +1,1678 @@
+{
+  "source_url": "https://htem-api.nlr.gov/api/sample_library/10793",
+  "library_response_sha256": "10a3bec2a6ff4f90cbfb0e6ba8c368dd9d7ee713a48b6ce3aeecfc17ffac4a9b",
+  "library_metadata": {
+    "id": 10793,
+    "pdac": "HTEMC",
+    "num": 1,
+    "sample_date": "2017-06-23T00:00:00.000Z",
+    "elements": [
+      "Sn",
+      "Ti",
+      "Zn"
+    ],
+    "has_xrd": 177,
+    "has_xrf": 177,
+    "has_opt": 177
+  },
+  "catalog_candidate_count": 177,
+  "schema_eligible_sites": 168,
+  "unique_positions": 168,
+  "unique_composition_rows": 168,
+  "common_increasing_axis": true,
+  "channels": 721,
+  "composition_channel_order": [
+    "Zn",
+    "Sn",
+    "Ti"
+  ],
+  "endpoint_column": "HTEM API opt_direct_bandgap (eV), independently derived from optical data",
+  "endpoint_fields": [
+    "opt_direct_bandgap"
+  ],
+  "excluded": [
+    {
+      "sample_id": 364014,
+      "reason": "invalid_spectrum"
+    },
+    {
+      "sample_id": 364017,
+      "reason": "invalid_spectrum"
+    },
+    {
+      "sample_id": 364018,
+      "reason": "invalid_spectrum"
+    },
+    {
+      "sample_id": 364040,
+      "reason": "invalid_spectrum"
+    },
+    {
+      "sample_id": 364041,
+      "reason": "invalid_spectrum"
+    },
+    {
+      "sample_id": 364044,
+      "reason": "invalid_spectrum"
+    },
+    {
+      "sample_id": 364084,
+      "reason": "invalid_spectrum"
+    },
+    {
+      "sample_id": 364131,
+      "reason": "invalid_spectrum"
+    },
+    {
+      "sample_id": 364164,
+      "reason": "invalid_spectrum"
+    }
+  ],
+  "distinct_measurement_references": {
+    "xrd": 177,
+    "transmission": 177,
+    "reflection": 177,
+    "composition": 177
+  },
+  "evidence_limit": "Only source, identifiers, geometry, schema and finiteness inspected. No endpoint magnitude, rank, optimizer or model result examined.",
+  "raw_responses_sha256": "b27ed90e278af595f26aa3e6c5288cb82878c40e5087fc254578191466521c21",
+  "rows": [
+    {
+      "sample_id": 363989,
+      "position": 1,
+      "response_sha256": "444353b16250261e273fdc6ccb3df4d06ce8006289d34b1167a14b8ba2b3298f",
+      "raw_xrd": "/xrd/api/sample/363989/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/363989/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/363989/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/363989/file?which=xrf"
+    },
+    {
+      "sample_id": 363990,
+      "position": 2,
+      "response_sha256": "e77c12afdce237a0a9079d824830b33efb1bb006810440dcca597d4cc7ada0d2",
+      "raw_xrd": "/xrd/api/sample/363990/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/363990/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/363990/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/363990/file?which=xrf"
+    },
+    {
+      "sample_id": 363991,
+      "position": 3,
+      "response_sha256": "915d886aa5951056caf2b8a5b5e15718003d99201b1986b7fce012acca71a716",
+      "raw_xrd": "/xrd/api/sample/363991/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/363991/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/363991/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/363991/file?which=xrf"
+    },
+    {
+      "sample_id": 363992,
+      "position": 4,
+      "response_sha256": "df4aa07275ed23bffc8b4028194ae367708e7d37c09f8e7d9e8a0e391cb5a875",
+      "raw_xrd": "/xrd/api/sample/363992/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/363992/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/363992/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/363992/file?which=xrf"
+    },
+    {
+      "sample_id": 363993,
+      "position": 5,
+      "response_sha256": "bd0719168a2e7dc06eb21b50f587d180e3f86122ea1b19957981ac9e8e5042d2",
+      "raw_xrd": "/xrd/api/sample/363993/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/363993/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/363993/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/363993/file?which=xrf"
+    },
+    {
+      "sample_id": 363994,
+      "position": 6,
+      "response_sha256": "650f306991f8609a1cabaf933ef22413855a57dcfb0a0cf067f7ccdbd14b86bc",
+      "raw_xrd": "/xrd/api/sample/363994/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/363994/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/363994/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/363994/file?which=xrf"
+    },
+    {
+      "sample_id": 363995,
+      "position": 7,
+      "response_sha256": "64dbe0bb52c67ba06e217173ba516b7ff022693c324b94036b1432a6c8bae19b",
+      "raw_xrd": "/xrd/api/sample/363995/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/363995/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/363995/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/363995/file?which=xrf"
+    },
+    {
+      "sample_id": 363996,
+      "position": 8,
+      "response_sha256": "cfbb9cedc59fd5d13eaa9f6c5bace8e4bd77f28bd3a789402f291450ddf2083a",
+      "raw_xrd": "/xrd/api/sample/363996/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/363996/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/363996/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/363996/file?which=xrf"
+    },
+    {
+      "sample_id": 363997,
+      "position": 9,
+      "response_sha256": "8e487cd2baa43632e192416c6055e527ead2efb41608bddb2322a28f658a7cbe",
+      "raw_xrd": "/xrd/api/sample/363997/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/363997/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/363997/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/363997/file?which=xrf"
+    },
+    {
+      "sample_id": 363998,
+      "position": 10,
+      "response_sha256": "e80fa8e0c46e5ee1886b4ca52d0d2b0e689b3383ce7e5cb3eef0a6241563e972",
+      "raw_xrd": "/xrd/api/sample/363998/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/363998/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/363998/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/363998/file?which=xrf"
+    },
+    {
+      "sample_id": 363999,
+      "position": 11,
+      "response_sha256": "4707d5200d2c18585d0961cf81ba21416d91f4ce5ba1c1cf6761e91d753d9329",
+      "raw_xrd": "/xrd/api/sample/363999/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/363999/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/363999/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/363999/file?which=xrf"
+    },
+    {
+      "sample_id": 364000,
+      "position": 12,
+      "response_sha256": "df9319c96aa18221cf5446e5469dc348aac85a3ccad8fba02d47bbbce2297ae5",
+      "raw_xrd": "/xrd/api/sample/364000/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364000/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364000/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364000/file?which=xrf"
+    },
+    {
+      "sample_id": 364001,
+      "position": 13,
+      "response_sha256": "d7c6665fdb56dce294fd5e2530b7fab9e2e3c77c6f5dd1c31df4be5ce081d0fd",
+      "raw_xrd": "/xrd/api/sample/364001/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364001/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364001/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364001/file?which=xrf"
+    },
+    {
+      "sample_id": 364002,
+      "position": 14,
+      "response_sha256": "41562d1bb2064b4717e1df6fd7373363c605c1d1e36bf9da9452af1b022932ce",
+      "raw_xrd": "/xrd/api/sample/364002/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364002/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364002/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364002/file?which=xrf"
+    },
+    {
+      "sample_id": 364003,
+      "position": 15,
+      "response_sha256": "e7035d0912598f92583c62a46ad0999a74627155d235f510f258f5e21170f8c9",
+      "raw_xrd": "/xrd/api/sample/364003/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364003/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364003/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364003/file?which=xrf"
+    },
+    {
+      "sample_id": 364004,
+      "position": 16,
+      "response_sha256": "93761647cf4baf6f9596c1f99ac04ce1c337e8074e5a12b6dfb57c2c954dec76",
+      "raw_xrd": "/xrd/api/sample/364004/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364004/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364004/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364004/file?which=xrf"
+    },
+    {
+      "sample_id": 364005,
+      "position": 17,
+      "response_sha256": "5fb585e0d3feba3dfae35de9d54699d8c5753f17c00788b8184d821a3c563b0e",
+      "raw_xrd": "/xrd/api/sample/364005/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364005/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364005/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364005/file?which=xrf"
+    },
+    {
+      "sample_id": 364006,
+      "position": 18,
+      "response_sha256": "14709a4cb2239ee0543f53aa928bf02103f659b68ade9497180cfdeb4fd089cb",
+      "raw_xrd": "/xrd/api/sample/364006/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364006/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364006/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364006/file?which=xrf"
+    },
+    {
+      "sample_id": 364007,
+      "position": 19,
+      "response_sha256": "f923c85dd44f1adc25143968b0aa4f0cbd315f88fd603ab6976c31c96f356eb7",
+      "raw_xrd": "/xrd/api/sample/364007/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364007/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364007/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364007/file?which=xrf"
+    },
+    {
+      "sample_id": 364008,
+      "position": 20,
+      "response_sha256": "65d61a34f0f1088de9e0d3368f7acf0039dd633122b8571b8ff583f72f2e0a97",
+      "raw_xrd": "/xrd/api/sample/364008/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364008/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364008/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364008/file?which=xrf"
+    },
+    {
+      "sample_id": 364009,
+      "position": 21,
+      "response_sha256": "dcdd6e305fa39d993ee5ab443fdf53dab62b4d7c8efc5552effc9d56b448de85",
+      "raw_xrd": "/xrd/api/sample/364009/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364009/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364009/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364009/file?which=xrf"
+    },
+    {
+      "sample_id": 364010,
+      "position": 22,
+      "response_sha256": "6f87ca039a74503f75026470dfed3cf691183678e4cc2110623f23188807673b",
+      "raw_xrd": "/xrd/api/sample/364010/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364010/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364010/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364010/file?which=xrf"
+    },
+    {
+      "sample_id": 364011,
+      "position": 23,
+      "response_sha256": "888d23b10a8ee783a1309e11e33c1409194419672061aab35f52b43a8e1ba249",
+      "raw_xrd": "/xrd/api/sample/364011/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364011/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364011/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364011/file?which=xrf"
+    },
+    {
+      "sample_id": 364012,
+      "position": 24,
+      "response_sha256": "7ee2420a62ab0bcf3cf9b7e50bc2927a49aee841451d12ce9c64ce14fa61d97f",
+      "raw_xrd": "/xrd/api/sample/364012/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364012/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364012/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364012/file?which=xrf"
+    },
+    {
+      "sample_id": 364013,
+      "position": 25,
+      "response_sha256": "bea9ed12e9f6905cff03ee3cd2dfd6473191ada7a8bcd902eb380b79480422b0",
+      "raw_xrd": "/xrd/api/sample/364013/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364013/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364013/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364013/file?which=xrf"
+    },
+    {
+      "sample_id": 364014,
+      "position": 26,
+      "response_sha256": "ee4c2bf432179c4e6024a99b957a7370983ab106d6148c00216521c1e2d676e3",
+      "raw_xrd": "/xrd/api/sample/364014/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364014/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364014/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364014/file?which=xrf"
+    },
+    {
+      "sample_id": 364015,
+      "position": 27,
+      "response_sha256": "2fb299f2b8d9c74aa6ce141749f6fbef7a33b52d1ae159b3ef92492dbeb78c55",
+      "raw_xrd": "/xrd/api/sample/364015/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364015/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364015/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364015/file?which=xrf"
+    },
+    {
+      "sample_id": 364016,
+      "position": 28,
+      "response_sha256": "67674fe23b328ffd7109e0fdbbb2cfaed5197a8da24f8ac95957a5e008076d0b",
+      "raw_xrd": "/xrd/api/sample/364016/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364016/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364016/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364016/file?which=xrf"
+    },
+    {
+      "sample_id": 364017,
+      "position": 29,
+      "response_sha256": "5e92196d930df0bdffd4452bb8742415ab401e596045fb472c9c5f3923532fda",
+      "raw_xrd": "/xrd/api/sample/364017/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364017/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364017/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364017/file?which=xrf"
+    },
+    {
+      "sample_id": 364018,
+      "position": 30,
+      "response_sha256": "8895f51660995aeb6871e26169558e54830c89bac1dc7212b702761a3875e6d8",
+      "raw_xrd": "/xrd/api/sample/364018/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364018/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364018/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364018/file?which=xrf"
+    },
+    {
+      "sample_id": 364019,
+      "position": 31,
+      "response_sha256": "d8a7ec4ae0817cc9b4392816636f66bbeae7854205cfa81cf0cad7d38bf6249c",
+      "raw_xrd": "/xrd/api/sample/364019/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364019/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364019/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364019/file?which=xrf"
+    },
+    {
+      "sample_id": 364020,
+      "position": 32,
+      "response_sha256": "0baeea6741c59c62e2fc8e54459811214207aeaed3812f9f79dc5e7dc181b64e",
+      "raw_xrd": "/xrd/api/sample/364020/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364020/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364020/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364020/file?which=xrf"
+    },
+    {
+      "sample_id": 364021,
+      "position": 33,
+      "response_sha256": "9b76c4e4abf39975101aff835a93be2693a25d20dec49cca6f25e24e31a05858",
+      "raw_xrd": "/xrd/api/sample/364021/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364021/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364021/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364021/file?which=xrf"
+    },
+    {
+      "sample_id": 364022,
+      "position": 34,
+      "response_sha256": "cd00d80bb0c904c8d4718c9522e09e966297434ac955735e1f733bfa7a865a59",
+      "raw_xrd": "/xrd/api/sample/364022/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364022/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364022/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364022/file?which=xrf"
+    },
+    {
+      "sample_id": 364023,
+      "position": 35,
+      "response_sha256": "d95f20a8a5013272a9b4f1a4c86fae0aeb98b731dd1e13bf5b4765d42c3a116e",
+      "raw_xrd": "/xrd/api/sample/364023/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364023/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364023/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364023/file?which=xrf"
+    },
+    {
+      "sample_id": 364024,
+      "position": 36,
+      "response_sha256": "f53e5712ea2d150daade38c25ba68d1df01d392aa291cb62dbaa8f558ec3e914",
+      "raw_xrd": "/xrd/api/sample/364024/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364024/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364024/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364024/file?which=xrf"
+    },
+    {
+      "sample_id": 364025,
+      "position": 37,
+      "response_sha256": "46255d97ebe886013bfb8e36c3dfd9e0a1777e8b6ed2eb1ca7a7268822ac8c2d",
+      "raw_xrd": "/xrd/api/sample/364025/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364025/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364025/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364025/file?which=xrf"
+    },
+    {
+      "sample_id": 364026,
+      "position": 38,
+      "response_sha256": "2b08ae85d94a79194c815c1ff854f9c5baaa27a04c95a36ad232cc0b84b0b557",
+      "raw_xrd": "/xrd/api/sample/364026/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364026/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364026/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364026/file?which=xrf"
+    },
+    {
+      "sample_id": 364027,
+      "position": 39,
+      "response_sha256": "cf15b61936f27c37092339e2888e7f985341c82eb812d3c2bffd910cd9295ce0",
+      "raw_xrd": "/xrd/api/sample/364027/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364027/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364027/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364027/file?which=xrf"
+    },
+    {
+      "sample_id": 364028,
+      "position": 40,
+      "response_sha256": "f1782d208875bd1cf3ad94a749ff98190a10de258f530c07f27f3a7f1f518c96",
+      "raw_xrd": "/xrd/api/sample/364028/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364028/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364028/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364028/file?which=xrf"
+    },
+    {
+      "sample_id": 364029,
+      "position": 41,
+      "response_sha256": "d553373670394e406fddacc2a0adfb02fc8fdff3910bc3720df0b592b29d8dc1",
+      "raw_xrd": "/xrd/api/sample/364029/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364029/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364029/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364029/file?which=xrf"
+    },
+    {
+      "sample_id": 364030,
+      "position": 42,
+      "response_sha256": "fea352ca53513034d650ec5243ca5de6a59ae0ee6f5c14fb1f39784c87a7a116",
+      "raw_xrd": "/xrd/api/sample/364030/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364030/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364030/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364030/file?which=xrf"
+    },
+    {
+      "sample_id": 364031,
+      "position": 43,
+      "response_sha256": "164e44d153ff71d11d2bf2ddbf1f3af21c613635e24cb4c2ff4aedf0820ecb15",
+      "raw_xrd": "/xrd/api/sample/364031/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364031/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364031/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364031/file?which=xrf"
+    },
+    {
+      "sample_id": 364032,
+      "position": 44,
+      "response_sha256": "1e011c8880c17afb652c4959d813a081e272d249799e49c52ad26a4b062a138d",
+      "raw_xrd": "/xrd/api/sample/364032/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364032/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364032/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364032/file?which=xrf"
+    },
+    {
+      "sample_id": 364033,
+      "position": 45,
+      "response_sha256": "73b53db21683ced073ecf34a98c7257f29baecc3513a9e51752dfdb5d309fe0b",
+      "raw_xrd": "/xrd/api/sample/364033/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364033/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364033/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364033/file?which=xrf"
+    },
+    {
+      "sample_id": 364034,
+      "position": 46,
+      "response_sha256": "9fb85d59732b611aa1c520e3b1db9b91b53bcb7562a467222c9507acf81acf27",
+      "raw_xrd": "/xrd/api/sample/364034/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364034/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364034/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364034/file?which=xrf"
+    },
+    {
+      "sample_id": 364035,
+      "position": 47,
+      "response_sha256": "1a5558cd88b8fa0dde9fe6552f61e18ef3328a02434210b85790f8572a12ea00",
+      "raw_xrd": "/xrd/api/sample/364035/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364035/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364035/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364035/file?which=xrf"
+    },
+    {
+      "sample_id": 364036,
+      "position": 48,
+      "response_sha256": "52eb365e8bc292c0a62ca8f564ed48edce25dc6950fe577320c533192dc35b63",
+      "raw_xrd": "/xrd/api/sample/364036/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364036/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364036/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364036/file?which=xrf"
+    },
+    {
+      "sample_id": 364037,
+      "position": 49,
+      "response_sha256": "50cc8444eaafb509025717839a1530b74b58ae5e83a9aa2fa685056501c24ba2",
+      "raw_xrd": "/xrd/api/sample/364037/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364037/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364037/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364037/file?which=xrf"
+    },
+    {
+      "sample_id": 364038,
+      "position": 50,
+      "response_sha256": "2e570661106001d76ffe05004786adcb38fa255edf1f787ee3179ca27df8ae55",
+      "raw_xrd": "/xrd/api/sample/364038/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364038/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364038/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364038/file?which=xrf"
+    },
+    {
+      "sample_id": 364039,
+      "position": 51,
+      "response_sha256": "989d95828ccd5b9dba9ee5db1d9231c3978afb28634c6536fdae6cfb9ad1173e",
+      "raw_xrd": "/xrd/api/sample/364039/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364039/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364039/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364039/file?which=xrf"
+    },
+    {
+      "sample_id": 364040,
+      "position": 52,
+      "response_sha256": "f1a9b07e462c1cf78dd404563e3e69f961b6b15d5343c88127a1d40e395f7973",
+      "raw_xrd": "/xrd/api/sample/364040/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364040/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364040/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364040/file?which=xrf"
+    },
+    {
+      "sample_id": 364041,
+      "position": 53,
+      "response_sha256": "02eb6305eb898aa62f323d83510292583e5ec3fd6da5f653cb09df2be4ed1dc6",
+      "raw_xrd": "/xrd/api/sample/364041/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364041/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364041/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364041/file?which=xrf"
+    },
+    {
+      "sample_id": 364042,
+      "position": 54,
+      "response_sha256": "cea9cd0ffb933c85ac7ab98d07a9355f183b486587b9705285aa623039689f7d",
+      "raw_xrd": "/xrd/api/sample/364042/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364042/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364042/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364042/file?which=xrf"
+    },
+    {
+      "sample_id": 364043,
+      "position": 55,
+      "response_sha256": "abcf9aed0a0de35ca332192f0c75768a92c3064dc0a4c9ecca5443deb91561ab",
+      "raw_xrd": "/xrd/api/sample/364043/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364043/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364043/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364043/file?which=xrf"
+    },
+    {
+      "sample_id": 364044,
+      "position": 56,
+      "response_sha256": "31f40c2fae5162826906e5ca54f4cc0243a15de06580c3d11e07ba3c8b403247",
+      "raw_xrd": "/xrd/api/sample/364044/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364044/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364044/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364044/file?which=xrf"
+    },
+    {
+      "sample_id": 364045,
+      "position": 57,
+      "response_sha256": "c1a2e2a4fa93ee2ecb430c11f89e3b4cbd181a08d94125b9e9df56e098e7162d",
+      "raw_xrd": "/xrd/api/sample/364045/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364045/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364045/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364045/file?which=xrf"
+    },
+    {
+      "sample_id": 364046,
+      "position": 58,
+      "response_sha256": "fbc693be0d310a7cdf86854f8d268c26a332d780b3094787bcd108bf3bedc329",
+      "raw_xrd": "/xrd/api/sample/364046/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364046/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364046/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364046/file?which=xrf"
+    },
+    {
+      "sample_id": 364047,
+      "position": 59,
+      "response_sha256": "4d828cb50acdb7c3e7396100c5602f8572c838d027c68e75fc1fab1f0bf216d8",
+      "raw_xrd": "/xrd/api/sample/364047/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364047/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364047/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364047/file?which=xrf"
+    },
+    {
+      "sample_id": 364048,
+      "position": 60,
+      "response_sha256": "c6de982d5b14013d4c916ad98b97a67aa804110b5e46fef5f77415e2afc2c7ce",
+      "raw_xrd": "/xrd/api/sample/364048/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364048/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364048/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364048/file?which=xrf"
+    },
+    {
+      "sample_id": 364049,
+      "position": 61,
+      "response_sha256": "dcbeb19f30da6c0af465a4b1e0738f9fdcdb400d3790c463db2afb47d9bb6cd9",
+      "raw_xrd": "/xrd/api/sample/364049/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364049/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364049/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364049/file?which=xrf"
+    },
+    {
+      "sample_id": 364050,
+      "position": 62,
+      "response_sha256": "b3833d56d6fcb25a3b764d464c211756de672ef0e3bda08b88a0b5655d8bee82",
+      "raw_xrd": "/xrd/api/sample/364050/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364050/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364050/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364050/file?which=xrf"
+    },
+    {
+      "sample_id": 364051,
+      "position": 63,
+      "response_sha256": "33218a75189baa4a6b550d2bcd62b00d9eff904094a18a3316c5f8481de9a472",
+      "raw_xrd": "/xrd/api/sample/364051/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364051/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364051/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364051/file?which=xrf"
+    },
+    {
+      "sample_id": 364052,
+      "position": 64,
+      "response_sha256": "dce5651bacae6aa70a0bdf23bc0b8bc723342d30243f8084efb60683151383fb",
+      "raw_xrd": "/xrd/api/sample/364052/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364052/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364052/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364052/file?which=xrf"
+    },
+    {
+      "sample_id": 364053,
+      "position": 65,
+      "response_sha256": "ab45d9dd633356ac491e3a36c4475bd36d903d38648dd85924ce6b07b452df59",
+      "raw_xrd": "/xrd/api/sample/364053/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364053/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364053/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364053/file?which=xrf"
+    },
+    {
+      "sample_id": 364054,
+      "position": 66,
+      "response_sha256": "82e58f2b15c7e76130290e7224f4b0d54dc11e20cf606b905ee5a4dc49658ab3",
+      "raw_xrd": "/xrd/api/sample/364054/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364054/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364054/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364054/file?which=xrf"
+    },
+    {
+      "sample_id": 364055,
+      "position": 67,
+      "response_sha256": "6fe98f9024bf0bc16dc10ea049730c4162110ff2f01be5b7bb9e969ccff2c1b9",
+      "raw_xrd": "/xrd/api/sample/364055/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364055/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364055/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364055/file?which=xrf"
+    },
+    {
+      "sample_id": 364056,
+      "position": 68,
+      "response_sha256": "f7abdb7a2cf782cf6f11916073055fc6eb9a065d10f2b634c3c4d6f11cb81638",
+      "raw_xrd": "/xrd/api/sample/364056/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364056/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364056/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364056/file?which=xrf"
+    },
+    {
+      "sample_id": 364057,
+      "position": 69,
+      "response_sha256": "727072a433cd9585210a550a7786f316a4aeedfc302b755c9daab97185ee278f",
+      "raw_xrd": "/xrd/api/sample/364057/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364057/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364057/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364057/file?which=xrf"
+    },
+    {
+      "sample_id": 364058,
+      "position": 70,
+      "response_sha256": "13ba66d586f1e03d261579c80c7e5b79b6be74985d943b7e83a9d429fa0ce974",
+      "raw_xrd": "/xrd/api/sample/364058/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364058/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364058/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364058/file?which=xrf"
+    },
+    {
+      "sample_id": 364059,
+      "position": 71,
+      "response_sha256": "874663e3059d7c92d22219dc99c6472374695815b8f3e4ffbb02c8061d05516c",
+      "raw_xrd": "/xrd/api/sample/364059/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364059/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364059/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364059/file?which=xrf"
+    },
+    {
+      "sample_id": 364060,
+      "position": 72,
+      "response_sha256": "7226a66da16f40ecb5a6e3ae6dc630e31f9fca04323db19116faa2f4929e68f4",
+      "raw_xrd": "/xrd/api/sample/364060/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364060/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364060/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364060/file?which=xrf"
+    },
+    {
+      "sample_id": 364061,
+      "position": 73,
+      "response_sha256": "fcc2f06860a871bab15e362f661230c50b0a92a493ecbdda66c73db6cb9a838d",
+      "raw_xrd": "/xrd/api/sample/364061/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364061/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364061/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364061/file?which=xrf"
+    },
+    {
+      "sample_id": 364062,
+      "position": 74,
+      "response_sha256": "e51ca9a4eecb0c48a1863c7aea4d98b6ae7362d55e22e945a27ad76d3f331bbb",
+      "raw_xrd": "/xrd/api/sample/364062/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364062/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364062/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364062/file?which=xrf"
+    },
+    {
+      "sample_id": 364063,
+      "position": 75,
+      "response_sha256": "558627a00d4bf7c57c39aa8963ac4539be3ac6909d73dcc395c22ed451b420fa",
+      "raw_xrd": "/xrd/api/sample/364063/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364063/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364063/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364063/file?which=xrf"
+    },
+    {
+      "sample_id": 364064,
+      "position": 76,
+      "response_sha256": "89c6d246a835eaf78d084741867cc4ad77d0aafc4cef4daaf3a55f0c925c3dbd",
+      "raw_xrd": "/xrd/api/sample/364064/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364064/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364064/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364064/file?which=xrf"
+    },
+    {
+      "sample_id": 364065,
+      "position": 77,
+      "response_sha256": "b4dfc888f221304ba8fb98e7f71feee8b834c6bab4980b6bcb5ba212553b85dd",
+      "raw_xrd": "/xrd/api/sample/364065/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364065/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364065/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364065/file?which=xrf"
+    },
+    {
+      "sample_id": 364066,
+      "position": 78,
+      "response_sha256": "250031e055b067bb2371f8aff7da55846db52f21a10e3994a7def923e085a69a",
+      "raw_xrd": "/xrd/api/sample/364066/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364066/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364066/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364066/file?which=xrf"
+    },
+    {
+      "sample_id": 364067,
+      "position": 79,
+      "response_sha256": "febc13aac940deeb476d908449e33076b9e58de85d0866331aa308f87ed69edc",
+      "raw_xrd": "/xrd/api/sample/364067/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364067/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364067/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364067/file?which=xrf"
+    },
+    {
+      "sample_id": 364068,
+      "position": 80,
+      "response_sha256": "9aa1acf00c975c4fdf6d3f89f76f31bd3b07eb7d509b7c681d1dc1dc2af7f245",
+      "raw_xrd": "/xrd/api/sample/364068/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364068/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364068/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364068/file?which=xrf"
+    },
+    {
+      "sample_id": 364069,
+      "position": 81,
+      "response_sha256": "07e63f1229ae61eb9c9ce3b836036f66285d5296d52b618b4d5e544c48675474",
+      "raw_xrd": "/xrd/api/sample/364069/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364069/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364069/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364069/file?which=xrf"
+    },
+    {
+      "sample_id": 364070,
+      "position": 82,
+      "response_sha256": "badd651baedbc7903d7f94b88b108d9aae561ef13eeddc67f41a1b6e68a52b49",
+      "raw_xrd": "/xrd/api/sample/364070/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364070/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364070/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364070/file?which=xrf"
+    },
+    {
+      "sample_id": 364071,
+      "position": 83,
+      "response_sha256": "0ec3fcb401428f65087082b7a13a99fd9939692bc7c7a7dabc132488eb9f4e45",
+      "raw_xrd": "/xrd/api/sample/364071/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364071/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364071/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364071/file?which=xrf"
+    },
+    {
+      "sample_id": 364072,
+      "position": 84,
+      "response_sha256": "d74990cafebb79849513c982edaa86150f76eff0f6cde6c3daa8da038aa59977",
+      "raw_xrd": "/xrd/api/sample/364072/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364072/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364072/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364072/file?which=xrf"
+    },
+    {
+      "sample_id": 364073,
+      "position": 85,
+      "response_sha256": "90c6e78c60a4dac5dee158cc53c71f04aaced848168dfa3771abfa28b3832dcd",
+      "raw_xrd": "/xrd/api/sample/364073/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364073/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364073/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364073/file?which=xrf"
+    },
+    {
+      "sample_id": 364074,
+      "position": 86,
+      "response_sha256": "ec63b8e35781739cabc8d63d329d43154b09d46693e0cec35a3231ca6316380e",
+      "raw_xrd": "/xrd/api/sample/364074/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364074/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364074/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364074/file?which=xrf"
+    },
+    {
+      "sample_id": 364075,
+      "position": 87,
+      "response_sha256": "458dc867c7026a288ecdb6aeec355387bbabf2b25d8965eb5ea7d5fe1d20d7d0",
+      "raw_xrd": "/xrd/api/sample/364075/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364075/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364075/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364075/file?which=xrf"
+    },
+    {
+      "sample_id": 364076,
+      "position": 88,
+      "response_sha256": "f527b650a998ddcdaf9f19f75d1ec3863a468463db727bb82e7f1d2446ef0bef",
+      "raw_xrd": "/xrd/api/sample/364076/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364076/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364076/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364076/file?which=xrf"
+    },
+    {
+      "sample_id": 364077,
+      "position": 89,
+      "response_sha256": "7ab833815908646cc78586ace316a8aae27f65f60b040791cea9349748bf00e3",
+      "raw_xrd": "/xrd/api/sample/364077/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364077/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364077/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364077/file?which=xrf"
+    },
+    {
+      "sample_id": 364078,
+      "position": 90,
+      "response_sha256": "d27b62b1ad29ed61b18dad0cb7f33f46d23bc3ce411ad16552f838d54015264c",
+      "raw_xrd": "/xrd/api/sample/364078/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364078/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364078/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364078/file?which=xrf"
+    },
+    {
+      "sample_id": 364079,
+      "position": 91,
+      "response_sha256": "5c0e2e16a46f5ffdf1a98028b313dd3b4d0a1ed17198b5de065083ab8eb7e783",
+      "raw_xrd": "/xrd/api/sample/364079/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364079/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364079/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364079/file?which=xrf"
+    },
+    {
+      "sample_id": 364080,
+      "position": 92,
+      "response_sha256": "74eafc72fa9117bc8b94160091ce99df7b8c10d30b41225bbc8d3b13213ccade",
+      "raw_xrd": "/xrd/api/sample/364080/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364080/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364080/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364080/file?which=xrf"
+    },
+    {
+      "sample_id": 364081,
+      "position": 93,
+      "response_sha256": "8ea2229feb159edf37c77ffce9c8a2652d482994f241a78635accb1878cefc5a",
+      "raw_xrd": "/xrd/api/sample/364081/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364081/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364081/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364081/file?which=xrf"
+    },
+    {
+      "sample_id": 364082,
+      "position": 94,
+      "response_sha256": "f2cf6d8b7ea02f8773b30978974011c55b16afdf792d10e170ad6390afa9eaee",
+      "raw_xrd": "/xrd/api/sample/364082/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364082/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364082/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364082/file?which=xrf"
+    },
+    {
+      "sample_id": 364083,
+      "position": 95,
+      "response_sha256": "648ea243c12b4483e5bb71ef47bb3d0cefb0db1d37c265a349790bf8d39b77cf",
+      "raw_xrd": "/xrd/api/sample/364083/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364083/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364083/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364083/file?which=xrf"
+    },
+    {
+      "sample_id": 364084,
+      "position": 96,
+      "response_sha256": "c28d4c74a068c741d86f83e135455630a7829fe32ce52e2f89334fb24d4acab4",
+      "raw_xrd": "/xrd/api/sample/364084/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364084/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364084/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364084/file?which=xrf"
+    },
+    {
+      "sample_id": 364085,
+      "position": 97,
+      "response_sha256": "2c7a3dfcc2da6c1310df44417def68d21dff0121222dd28218a47c14fef6880e",
+      "raw_xrd": "/xrd/api/sample/364085/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364085/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364085/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364085/file?which=xrf"
+    },
+    {
+      "sample_id": 364086,
+      "position": 98,
+      "response_sha256": "487c84808ba86603a0335b3959747ad810a8d242f088a3428f1bda61c5134c09",
+      "raw_xrd": "/xrd/api/sample/364086/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364086/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364086/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364086/file?which=xrf"
+    },
+    {
+      "sample_id": 364087,
+      "position": 99,
+      "response_sha256": "f80eb5e9b5cd71ca6e5a04377d030d10f704e22f8f2d263fd177810f53f9eefd",
+      "raw_xrd": "/xrd/api/sample/364087/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364087/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364087/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364087/file?which=xrf"
+    },
+    {
+      "sample_id": 364088,
+      "position": 100,
+      "response_sha256": "2c3892f3608321e9e633d6714a60a7f670c5a35fe12b8480c936da0e6a18ca23",
+      "raw_xrd": "/xrd/api/sample/364088/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364088/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364088/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364088/file?which=xrf"
+    },
+    {
+      "sample_id": 364089,
+      "position": 101,
+      "response_sha256": "5759386ce85a75bc0c4a4ef36527f233d7e298140440d2721d7c4dba92490b7b",
+      "raw_xrd": "/xrd/api/sample/364089/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364089/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364089/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364089/file?which=xrf"
+    },
+    {
+      "sample_id": 364090,
+      "position": 102,
+      "response_sha256": "a1fd95deaa14a3823a2cd6c32c1c1b05a0732610ce8879f3a12d085ccec84eef",
+      "raw_xrd": "/xrd/api/sample/364090/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364090/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364090/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364090/file?which=xrf"
+    },
+    {
+      "sample_id": 364091,
+      "position": 103,
+      "response_sha256": "ec36e7336204ee12f21c5af08774b65c4f14fa8f6b6a68bf76596f300f504c73",
+      "raw_xrd": "/xrd/api/sample/364091/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364091/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364091/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364091/file?which=xrf"
+    },
+    {
+      "sample_id": 364092,
+      "position": 104,
+      "response_sha256": "7449a0321feea3b9489ff9c4155d5429eb18c2765b0ea33bf987bb7367a609e5",
+      "raw_xrd": "/xrd/api/sample/364092/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364092/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364092/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364092/file?which=xrf"
+    },
+    {
+      "sample_id": 364093,
+      "position": 105,
+      "response_sha256": "417bfa9970ab9069e35cb1433884dc279e0d4ad6fecc91727ce8bfb8aa49c26c",
+      "raw_xrd": "/xrd/api/sample/364093/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364093/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364093/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364093/file?which=xrf"
+    },
+    {
+      "sample_id": 364094,
+      "position": 106,
+      "response_sha256": "afb83bce16ac60bcfe1e627b500c668e7d1d7c30a3502623970846aa637bdc1c",
+      "raw_xrd": "/xrd/api/sample/364094/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364094/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364094/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364094/file?which=xrf"
+    },
+    {
+      "sample_id": 364095,
+      "position": 107,
+      "response_sha256": "c2807a735ca417783b5b2bee4f7ddbba21d1ff459cfadd21606c1175053523e3",
+      "raw_xrd": "/xrd/api/sample/364095/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364095/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364095/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364095/file?which=xrf"
+    },
+    {
+      "sample_id": 364096,
+      "position": 108,
+      "response_sha256": "d0f409a40e16bd80b981462311302c83e08259bb4bf45bf830ca1dc4a09bf987",
+      "raw_xrd": "/xrd/api/sample/364096/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364096/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364096/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364096/file?which=xrf"
+    },
+    {
+      "sample_id": 364097,
+      "position": 109,
+      "response_sha256": "a1e72a614705b1c5758dd42761c200a617efad46b8079c4677e8889bb70c13c3",
+      "raw_xrd": "/xrd/api/sample/364097/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364097/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364097/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364097/file?which=xrf"
+    },
+    {
+      "sample_id": 364098,
+      "position": 110,
+      "response_sha256": "6c5ccd2f36a844f00d66bcca823e886ea05647c1f3555e6b874344cea9e69ad7",
+      "raw_xrd": "/xrd/api/sample/364098/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364098/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364098/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364098/file?which=xrf"
+    },
+    {
+      "sample_id": 364099,
+      "position": 111,
+      "response_sha256": "72eda75eaddb7dc3386dd4d8223590f49f6a4e97e2824ffafd09a9001595dfc0",
+      "raw_xrd": "/xrd/api/sample/364099/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364099/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364099/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364099/file?which=xrf"
+    },
+    {
+      "sample_id": 364100,
+      "position": 112,
+      "response_sha256": "59fad00b47d9949a69d0a03de0bdcb445a97c969c73a2c5d2762e819259f1c8a",
+      "raw_xrd": "/xrd/api/sample/364100/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364100/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364100/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364100/file?which=xrf"
+    },
+    {
+      "sample_id": 364101,
+      "position": 113,
+      "response_sha256": "eefe9fc4f55446c5cbe140cb02502e29b49a8ed076a791dd7e093ef199a2cee8",
+      "raw_xrd": "/xrd/api/sample/364101/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364101/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364101/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364101/file?which=xrf"
+    },
+    {
+      "sample_id": 364102,
+      "position": 114,
+      "response_sha256": "7dce49c0f42f0a0cba29d0d2c6436f4d647f9bdb4019eafc2e944ded36f7f478",
+      "raw_xrd": "/xrd/api/sample/364102/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364102/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364102/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364102/file?which=xrf"
+    },
+    {
+      "sample_id": 364103,
+      "position": 115,
+      "response_sha256": "e49bb4499e4401d5460bfe4884282ab1c991502f4ac08c5a84bae1a6fcfa0110",
+      "raw_xrd": "/xrd/api/sample/364103/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364103/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364103/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364103/file?which=xrf"
+    },
+    {
+      "sample_id": 364104,
+      "position": 116,
+      "response_sha256": "bfc77afb93525777904ac381e195c7e73687682a9a92c22300f8dac3e9e43143",
+      "raw_xrd": "/xrd/api/sample/364104/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364104/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364104/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364104/file?which=xrf"
+    },
+    {
+      "sample_id": 364105,
+      "position": 117,
+      "response_sha256": "665ee47d4155b42e944819c92a338a41a8701a51a372bbce262249738a935560",
+      "raw_xrd": "/xrd/api/sample/364105/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364105/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364105/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364105/file?which=xrf"
+    },
+    {
+      "sample_id": 364106,
+      "position": 118,
+      "response_sha256": "eb33ce203e76784037cebbecfc2645bf89547315661758123689c97ada489b7f",
+      "raw_xrd": "/xrd/api/sample/364106/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364106/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364106/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364106/file?which=xrf"
+    },
+    {
+      "sample_id": 364107,
+      "position": 119,
+      "response_sha256": "1678e9fd91de3545833e134abfd6ae3308b7dce2bf78e3a01a4c04eff8cbe8ba",
+      "raw_xrd": "/xrd/api/sample/364107/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364107/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364107/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364107/file?which=xrf"
+    },
+    {
+      "sample_id": 364108,
+      "position": 120,
+      "response_sha256": "226201569c36db385470ad50882badbbfb08ceac669fbcb6cb15d42b98fc2560",
+      "raw_xrd": "/xrd/api/sample/364108/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364108/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364108/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364108/file?which=xrf"
+    },
+    {
+      "sample_id": 364109,
+      "position": 121,
+      "response_sha256": "38ff347215874e2361e77411fa7d585c22cf661f1a8d494e7d1aa965a98c35ec",
+      "raw_xrd": "/xrd/api/sample/364109/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364109/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364109/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364109/file?which=xrf"
+    },
+    {
+      "sample_id": 364110,
+      "position": 122,
+      "response_sha256": "d6b9ad53e2e2c61f7408de97452561d76449c4a637d0ecf7c1a9bd1c2c4869e2",
+      "raw_xrd": "/xrd/api/sample/364110/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364110/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364110/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364110/file?which=xrf"
+    },
+    {
+      "sample_id": 364111,
+      "position": 123,
+      "response_sha256": "7485373f0820634ffb7867575f397318943f25116fd5df8920ef3bf71041b009",
+      "raw_xrd": "/xrd/api/sample/364111/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364111/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364111/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364111/file?which=xrf"
+    },
+    {
+      "sample_id": 364112,
+      "position": 124,
+      "response_sha256": "aeef8e1d280f5786881ec034ebaaa5cb11bdb4193e0a0494997a4d9edf22c199",
+      "raw_xrd": "/xrd/api/sample/364112/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364112/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364112/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364112/file?which=xrf"
+    },
+    {
+      "sample_id": 364113,
+      "position": 125,
+      "response_sha256": "3e9074c25159f2f4373e878ec8181af69b59812f944a5fcf4a84d9f0bd9eb8a1",
+      "raw_xrd": "/xrd/api/sample/364113/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364113/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364113/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364113/file?which=xrf"
+    },
+    {
+      "sample_id": 364114,
+      "position": 126,
+      "response_sha256": "4ebb5f2387b85af542ab1b519ff70f3a91d96d93624960a51b145dca669ed5bd",
+      "raw_xrd": "/xrd/api/sample/364114/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364114/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364114/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364114/file?which=xrf"
+    },
+    {
+      "sample_id": 364115,
+      "position": 127,
+      "response_sha256": "14f80167102e873d16c9317339c038d8036b4d1f5bbc1d72ccf4cc87d3a0ce09",
+      "raw_xrd": "/xrd/api/sample/364115/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364115/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364115/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364115/file?which=xrf"
+    },
+    {
+      "sample_id": 364116,
+      "position": 128,
+      "response_sha256": "7c0fe2abd44ff29e25033dc7028322a3a90873b57a41c399ff943d3d812b234a",
+      "raw_xrd": "/xrd/api/sample/364116/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364116/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364116/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364116/file?which=xrf"
+    },
+    {
+      "sample_id": 364117,
+      "position": 129,
+      "response_sha256": "d5f140e2482c5d49db8a6b89a2a6edb8cd79cafdc4a41d0c3cf057f3c2ff2e4a",
+      "raw_xrd": "/xrd/api/sample/364117/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364117/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364117/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364117/file?which=xrf"
+    },
+    {
+      "sample_id": 364118,
+      "position": 130,
+      "response_sha256": "93bdeda88edaae83059491a751136cf59883f1fa165c1791dc74473143a8f618",
+      "raw_xrd": "/xrd/api/sample/364118/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364118/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364118/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364118/file?which=xrf"
+    },
+    {
+      "sample_id": 364119,
+      "position": 131,
+      "response_sha256": "d7ed6dd57862aebaeb7357fccc2eaf42273bd6913c23d2db66da2ea87dbe1c37",
+      "raw_xrd": "/xrd/api/sample/364119/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364119/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364119/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364119/file?which=xrf"
+    },
+    {
+      "sample_id": 364120,
+      "position": 132,
+      "response_sha256": "d8aa96025507a73f49127e169289a0ea032d2a1c315663f9a94f92e00f4a8d20",
+      "raw_xrd": "/xrd/api/sample/364120/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364120/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364120/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364120/file?which=xrf"
+    },
+    {
+      "sample_id": 364121,
+      "position": 133,
+      "response_sha256": "c3174247a9b1787e541a76d7c0d9e42bfe7225ccb953216d4c6ec935d7216e7a",
+      "raw_xrd": "/xrd/api/sample/364121/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364121/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364121/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364121/file?which=xrf"
+    },
+    {
+      "sample_id": 364122,
+      "position": 134,
+      "response_sha256": "716f525b559bde0759fd93de5b7bcb4956435551b3c1e8e66a57e7abba5dc18c",
+      "raw_xrd": "/xrd/api/sample/364122/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364122/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364122/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364122/file?which=xrf"
+    },
+    {
+      "sample_id": 364123,
+      "position": 135,
+      "response_sha256": "1c8235c578012a8091e6d7df3d4ac23e2a2c3a0136d4aabe974a1d10590054ad",
+      "raw_xrd": "/xrd/api/sample/364123/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364123/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364123/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364123/file?which=xrf"
+    },
+    {
+      "sample_id": 364124,
+      "position": 136,
+      "response_sha256": "21db663f696a2a676363c6ed9d9b418d96499196be336304e34c7c7e03f403f6",
+      "raw_xrd": "/xrd/api/sample/364124/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364124/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364124/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364124/file?which=xrf"
+    },
+    {
+      "sample_id": 364125,
+      "position": 137,
+      "response_sha256": "3e934230baa9565bba263b3d75fab2bd88d26611f366f07c5656f92bf618c5b3",
+      "raw_xrd": "/xrd/api/sample/364125/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364125/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364125/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364125/file?which=xrf"
+    },
+    {
+      "sample_id": 364126,
+      "position": 138,
+      "response_sha256": "38d4e53955432c1354279a909b88d7e0f92d9c91e39c04caa61e0c3fa883d6e4",
+      "raw_xrd": "/xrd/api/sample/364126/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364126/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364126/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364126/file?which=xrf"
+    },
+    {
+      "sample_id": 364127,
+      "position": 139,
+      "response_sha256": "a9a72a597ac6c52b6c2a26be5fb772326e6f11786a7bc7c84db2a78eba2e9a71",
+      "raw_xrd": "/xrd/api/sample/364127/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364127/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364127/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364127/file?which=xrf"
+    },
+    {
+      "sample_id": 364128,
+      "position": 140,
+      "response_sha256": "ece4c7d2d3b0050f89e6d51ba1a94c883629c8215898c9e509572ac97eee9819",
+      "raw_xrd": "/xrd/api/sample/364128/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364128/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364128/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364128/file?which=xrf"
+    },
+    {
+      "sample_id": 364129,
+      "position": 141,
+      "response_sha256": "23b0658e989091ebb26916890184d537bedf2ac2e959f08e36c13b9a8d22a08d",
+      "raw_xrd": "/xrd/api/sample/364129/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364129/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364129/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364129/file?which=xrf"
+    },
+    {
+      "sample_id": 364130,
+      "position": 142,
+      "response_sha256": "b76bfc87dfad776caf87a48b06f806d92f14694aa7a0ad6fa85413babcce60f4",
+      "raw_xrd": "/xrd/api/sample/364130/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364130/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364130/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364130/file?which=xrf"
+    },
+    {
+      "sample_id": 364131,
+      "position": 143,
+      "response_sha256": "a916afd27677cd21a9caeab47965a031dac2e2b34a91ad4b9b9902f99a305c2b",
+      "raw_xrd": "/xrd/api/sample/364131/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364131/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364131/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364131/file?which=xrf"
+    },
+    {
+      "sample_id": 364132,
+      "position": 144,
+      "response_sha256": "f154b55af99e92275064383185148ea9306a3e2e16c1219a7d1058375d4e740c",
+      "raw_xrd": "/xrd/api/sample/364132/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364132/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364132/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364132/file?which=xrf"
+    },
+    {
+      "sample_id": 364133,
+      "position": 145,
+      "response_sha256": "218fa49dc53bda7878900fa6b5fb3890e97aee8b8d53757a93ff4b61629876c1",
+      "raw_xrd": "/xrd/api/sample/364133/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364133/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364133/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364133/file?which=xrf"
+    },
+    {
+      "sample_id": 364134,
+      "position": 146,
+      "response_sha256": "8a4c9dde5b9ec1e4e258121389d399f6b16e5415e3773789c65d8102a5edb9f4",
+      "raw_xrd": "/xrd/api/sample/364134/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364134/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364134/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364134/file?which=xrf"
+    },
+    {
+      "sample_id": 364135,
+      "position": 147,
+      "response_sha256": "e9dcf0773de3e420a9dab1ef21c36b3c79a73c7e20deaa7915d086afe96d9875",
+      "raw_xrd": "/xrd/api/sample/364135/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364135/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364135/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364135/file?which=xrf"
+    },
+    {
+      "sample_id": 364136,
+      "position": 148,
+      "response_sha256": "e30a37f0027909f673fd6b2103e3ae018528cb1db73dbf643a8c99fb6f503865",
+      "raw_xrd": "/xrd/api/sample/364136/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364136/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364136/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364136/file?which=xrf"
+    },
+    {
+      "sample_id": 364137,
+      "position": 149,
+      "response_sha256": "d9c14564235f72f636f7c9e7df2ab1a9a466506a9cd6693bd0f4de6da1c97ad4",
+      "raw_xrd": "/xrd/api/sample/364137/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364137/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364137/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364137/file?which=xrf"
+    },
+    {
+      "sample_id": 364138,
+      "position": 150,
+      "response_sha256": "957e4a5752479aca894ba33133d437614968ca72c44ac97274309e9c0390d38b",
+      "raw_xrd": "/xrd/api/sample/364138/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364138/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364138/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364138/file?which=xrf"
+    },
+    {
+      "sample_id": 364139,
+      "position": 151,
+      "response_sha256": "dab731b60cf76e2afb81d61f76daa320b45ff2e4e0ea25526e0cc2ae12d95fd4",
+      "raw_xrd": "/xrd/api/sample/364139/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364139/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364139/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364139/file?which=xrf"
+    },
+    {
+      "sample_id": 364140,
+      "position": 152,
+      "response_sha256": "6c8fb4cbc0cf6bce0603e94f4968fca21c618a9108546b9ab86d7c0c2a3ec5f7",
+      "raw_xrd": "/xrd/api/sample/364140/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364140/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364140/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364140/file?which=xrf"
+    },
+    {
+      "sample_id": 364141,
+      "position": 153,
+      "response_sha256": "a62758b67255bfc3ef64df6eb712792834ce6395266e67b6bdb943c183a031ce",
+      "raw_xrd": "/xrd/api/sample/364141/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364141/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364141/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364141/file?which=xrf"
+    },
+    {
+      "sample_id": 364142,
+      "position": 154,
+      "response_sha256": "440a3689488c4eba11dd2080dd8a7ad4d317a3cb1ec3dee4db042e7470cefd9a",
+      "raw_xrd": "/xrd/api/sample/364142/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364142/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364142/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364142/file?which=xrf"
+    },
+    {
+      "sample_id": 364143,
+      "position": 155,
+      "response_sha256": "52c2b8b4af5971ce256d55cebddd7b8e84f7fa47b77a7bcac64568a3b8cb55ed",
+      "raw_xrd": "/xrd/api/sample/364143/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364143/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364143/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364143/file?which=xrf"
+    },
+    {
+      "sample_id": 364144,
+      "position": 156,
+      "response_sha256": "2681b397d17384dc24dc601bc0df675228b7ae7b68c8c612b28143dbff6edce1",
+      "raw_xrd": "/xrd/api/sample/364144/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364144/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364144/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364144/file?which=xrf"
+    },
+    {
+      "sample_id": 364145,
+      "position": 157,
+      "response_sha256": "fbc5aaf0d70deeca890eb7973989bf96d3822d03e8a95b9efe996a5f0d5d76f0",
+      "raw_xrd": "/xrd/api/sample/364145/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364145/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364145/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364145/file?which=xrf"
+    },
+    {
+      "sample_id": 364146,
+      "position": 158,
+      "response_sha256": "92a24fbfc6799a5af49ba27dcf7b85b0061891ae7a4787dcb3a73b260912d940",
+      "raw_xrd": "/xrd/api/sample/364146/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364146/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364146/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364146/file?which=xrf"
+    },
+    {
+      "sample_id": 364147,
+      "position": 159,
+      "response_sha256": "d9edaca1a0eb31e378197b7d8cd4b306c77af39c3df82029b39784d55e551b08",
+      "raw_xrd": "/xrd/api/sample/364147/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364147/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364147/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364147/file?which=xrf"
+    },
+    {
+      "sample_id": 364148,
+      "position": 160,
+      "response_sha256": "b0374fea72cd2e64b9c493763c98d896c399b8a3b3fa77ef695b74c16a9894ca",
+      "raw_xrd": "/xrd/api/sample/364148/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364148/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364148/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364148/file?which=xrf"
+    },
+    {
+      "sample_id": 364149,
+      "position": 161,
+      "response_sha256": "0a735447af941b2e740142c322acb6294b8932bc7b54fb15a68ca9e06a41b479",
+      "raw_xrd": "/xrd/api/sample/364149/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364149/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364149/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364149/file?which=xrf"
+    },
+    {
+      "sample_id": 364150,
+      "position": 162,
+      "response_sha256": "933465862aab7ee022c7d98a990f7ae827d3f886b38d9ad36dce050d48b7fcef",
+      "raw_xrd": "/xrd/api/sample/364150/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364150/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364150/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364150/file?which=xrf"
+    },
+    {
+      "sample_id": 364151,
+      "position": 163,
+      "response_sha256": "7e1dd200ce8bf9b87479d0c72338942d6b8c3d78f65af04fee250fcb1ca03cec",
+      "raw_xrd": "/xrd/api/sample/364151/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364151/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364151/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364151/file?which=xrf"
+    },
+    {
+      "sample_id": 364152,
+      "position": 164,
+      "response_sha256": "bc84fc97e9ec74d4e5bfa2ab117895b158610baaa187599f93985cc0f47ea00b",
+      "raw_xrd": "/xrd/api/sample/364152/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364152/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364152/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364152/file?which=xrf"
+    },
+    {
+      "sample_id": 364153,
+      "position": 165,
+      "response_sha256": "593e420b5bcb4c0c3b41cec1cd54c8be7929fca6abf2bba7fa05e0022be3003f",
+      "raw_xrd": "/xrd/api/sample/364153/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364153/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364153/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364153/file?which=xrf"
+    },
+    {
+      "sample_id": 364154,
+      "position": 166,
+      "response_sha256": "beeaea46bbe8643c8faaa185c2ec21e9284b0f9c28dd0f6c8c6e00ba7fda0af1",
+      "raw_xrd": "/xrd/api/sample/364154/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364154/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364154/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364154/file?which=xrf"
+    },
+    {
+      "sample_id": 364155,
+      "position": 167,
+      "response_sha256": "714e6ada338f7e6ac6aed14258379a5bae1c64861a2229d2da9910cde05306be",
+      "raw_xrd": "/xrd/api/sample/364155/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364155/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364155/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364155/file?which=xrf"
+    },
+    {
+      "sample_id": 364156,
+      "position": 168,
+      "response_sha256": "5fa2db97f5a0d65bddc675ca768ec99295ad189cfede2ce0b32bb5e3e8ea8a1c",
+      "raw_xrd": "/xrd/api/sample/364156/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364156/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364156/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364156/file?which=xrf"
+    },
+    {
+      "sample_id": 364157,
+      "position": 169,
+      "response_sha256": "eba388e4a449d91d71eb19775f0424f289ddfa5da2a019e057fabe83ef330093",
+      "raw_xrd": "/xrd/api/sample/364157/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364157/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364157/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364157/file?which=xrf"
+    },
+    {
+      "sample_id": 364158,
+      "position": 170,
+      "response_sha256": "b87ca3ef405a1698f4072048ab2846adbb61ccec0382ce86f4ff3425ad998185",
+      "raw_xrd": "/xrd/api/sample/364158/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364158/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364158/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364158/file?which=xrf"
+    },
+    {
+      "sample_id": 364159,
+      "position": 171,
+      "response_sha256": "7996933067c37ddd7ee2b18bb583ba75ecc3ae3df2bd9074be4d4d1f8c4ce3eb",
+      "raw_xrd": "/xrd/api/sample/364159/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364159/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364159/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364159/file?which=xrf"
+    },
+    {
+      "sample_id": 364160,
+      "position": 172,
+      "response_sha256": "890e16f0caceff000b6e201cbdf49cf9b861fc5bd33705d539152bc2878f9346",
+      "raw_xrd": "/xrd/api/sample/364160/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364160/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364160/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364160/file?which=xrf"
+    },
+    {
+      "sample_id": 364161,
+      "position": 173,
+      "response_sha256": "87ef974adcc82285a325117f3f3ed636fef4a86481f8839a8a55367c03af4814",
+      "raw_xrd": "/xrd/api/sample/364161/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364161/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364161/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364161/file?which=xrf"
+    },
+    {
+      "sample_id": 364162,
+      "position": 174,
+      "response_sha256": "05786359d75da4cbd98915496b919440d2e6179ad5b7eb645ed8284240349ece",
+      "raw_xrd": "/xrd/api/sample/364162/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364162/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364162/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364162/file?which=xrf"
+    },
+    {
+      "sample_id": 364163,
+      "position": 175,
+      "response_sha256": "77d2b2b56a9dd4901889317ecb8a8411710819db9c40ef0ec5af63d4333a2886",
+      "raw_xrd": "/xrd/api/sample/364163/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364163/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364163/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364163/file?which=xrf"
+    },
+    {
+      "sample_id": 364164,
+      "position": 176,
+      "response_sha256": "2eccb9bceb55cee763672afabb7be62ac95b9912f04455e8ffb04c4bb4fc1ed1",
+      "raw_xrd": "/xrd/api/sample/364164/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364164/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364164/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364164/file?which=xrf"
+    },
+    {
+      "sample_id": 364165,
+      "position": 177,
+      "response_sha256": "0b099d4e6d85938e00b81d09a68c3bab14c513ff3afd4035b7c0e9790ecb641f",
+      "raw_xrd": "/xrd/api/sample/364165/file?which=xrd_raw",
+      "optical_transmission": "/xrd/api/sample/364165/file?which=opt_uvit",
+      "optical_reflection": "/xrd/api/sample/364165/file?which=opt_uvir",
+      "xrf": "/xrd/api/sample/364165/file?which=xrf"
+    }
+  ],
+  "candidate_snapshot": {
+    "bytes": 300014,
+    "sha256": "cd342aaa662aa9982018928fbd42de23c7aac94ce695170f932af3ac3bc27eec"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": "p5_e78_independent_audit_v1",
+  "experiment_number": 78,
+  "status": "pass",
+  "all_independent_checks_pass": true,
+  "confirmatory_complete": true,
+  "case_count": 32,
+  "episode_count": 320,
+  "pool_size": 177,
+  "map_count": 8,
+  "physical_library_count": 1,
+  "config_sha256": "cde437ec868939495a384dc697c5dbf565fed34c251096aaee9c8696cb9f0745",
+  "manifest_sha256": "eb5ac27797ca9924acfccd349c31cbcd6d460f59664d4cfd794df6656df9a6c8",
+  "summary_sha256": "73bc408b9dec85de26d0690d91b5e1135b1111f5fb745e8c82d891a41d7ff404",
+  "archive_sha256": "968c4ac94e1e46ce852f1172b83e560eba8de037f5128fe14326ce33588e88a9",
+  "source_sha256": {
+    "e71_runner.py": "9c663bc4b8e69da6ced09760e2fab8f6bd0141d09b9d6fab5db25efca8c61845",
+    "e78_runner.py": "403501a435e1a08d6663c6cff557058ae1f260723a9b7986dbc68bb0792ddf71",
+    "lmc_model.py": "1a149b931cdff779fb6f739d2dac8103efacca86477c9f9e3d4329179f64ed4c",
+    "synthetic_bridge.py": "1cff218ed8ae16e300ee663ccca2f71a7517c04dcbfd62bc76b5ea4b0945218d"
+  },
+  "primary_recomputed": {
+    "A_intact_minus_composition": {
+      "mean_eV": -0.0010625000000000218,
+      "threshold_eV": 0.0,
+      "descriptive_support": true
+    },
+    "B_intact_minus_mean8maps": {
+      "mean_eV": -0.0006640624999999876,
+      "threshold_eV": 0.0,
+      "descriptive_support": true
+    }
+  },
+  "all_descriptive_conditions_met": true,
+  "numerical_replay": {
+    "CV_near_min_disagreements": 0,
+    "EI_near_max_disagreements": 0,
+    "replayed_decisions": 4480,
+    "property_receipts": 6400,
+    "source_receipts": 5760
+  },
+  "scope": "One HTEM10793 recorded-gap library; terminal regret after20 only. All32starts and8maps retained. No shorter-horizon efficacy, population inference, physical estimator guarantee or causal influence claim. Paid data/receipts/histories exact; absent floating fit/forecast vectors remain host commitments numerically independently checked.",
+  "transport_audit": {
+    "status": "pass",
+    "job_id": "189717",
+    "freeze_sha256": "6c08b180aee06781449400ec1cc1687282cdec35b85aa871685dc89008babdb4",
+    "returned_zip_sha256": "f44f06410f6ec01f4cba4a24d32a61598bf3df4426fad02c76d603c0b596d766",
+    "returned_zip_bytes": 4317311,
+    "verified_members": 13,
+    "delivery_receipt_sha256": "5f9a67abb97a09203882d5f77716ffd7fb17df536071340c5a0d396956b457f2",
+    "scheduler_receipt_sha256": "fbafb604e9d2bb0551ff1ce438dd62a42ecc843ae3e591f58ca4f4ecc8c080d9",
+    "remote_queries": 0,
+    "scope": "Complete physical/source/job/CRC/SHA/inventory audit from saved terminal receipts."
+  },
+  "input_preflight_receipt_sha256": "145d62b68bb54bb2818f199c5dd8377beebadd59314f6a034e9a6098be96fbf0",
+  "auditor_source_sha256": {
+    "audit_e78.py": "7e624396961cdacbcf937668dd8d40beae4c48cdb6e6438e7ca2798397d85c39",
+    "e76_audit_math.py": "a83ddc63e6c9b8e48f42e2cde7067c570922f9c961545593310430d18fc0a8c5",
+    "e78_audit_math.py": "4dc4dde0db110952767570c24cd1b361fcff4184fa1c9b0dab1e42399f825b23",
+    "e78_transport_audit.py": "506e15f489d9acbfb44c97ccc19a35bdab5573b402ce3f2d863104ad0ada66ae"
+  }
+}

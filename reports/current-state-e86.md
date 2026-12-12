@@ -4,3 +4,4 @@ Experiment 86 compared uniform and opposite-sign couplings on 2,048 matched synt
 
 - [Numbered report and evidence](../experiments/0086-p5-cross-context-stationarity.md)
 - [Independent review](../studies/p5-cross-context-stationarity/POST_RUN_REVIEW.md)
+- [Native factory closing analysis](../studies/p5-cross-context-stationarity/FACTORY_CLOSING_ANALYSIS.json)

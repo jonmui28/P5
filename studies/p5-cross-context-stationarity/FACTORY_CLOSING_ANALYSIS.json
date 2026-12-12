@@ -1,0 +1,100 @@
+{
+  "status": "budget_exhausted",
+  "remaining_experiments": 0,
+  "evidence_sha256": "f0254a821be02b3a8a391a044523d0a8cbfc357efb98325e94243e99bfbff049",
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiments 77–86 exhaust the ten authorized replay blocks. No further experiment is authorized. The strongest measured result came from experiment 83: on one Ba–Cu–S pool, correctly paired XRD reduced mean final simple regret at measurement 20 by 0.07728 eV versus composition-only expected improvement (EI) and by 0.00849 eV versus locally shuffled XRD. Both margins held after omitting any one of the 32 starts. Transfer to another measured pool remains unresolved.",
+        "evidence_ids": [
+          "p5:e77-terminal",
+          "p5:e78-terminal",
+          "p5:e79-terminal",
+          "p5:e80:published-result",
+          "p5:e81:published-result",
+          "p5:e82:published-result",
+          "p5:e83:published-result",
+          "p5:e84:published-result",
+          "p5:e85:published-result",
+          "p5:e86:published-result"
+        ]
+      },
+      {
+        "claim": "The measured results in experiments 77–79 were mixed. In 77, intact XRD reduced regret by 36.89 kA/m versus composition, but one start supplied 91.8% of the absolute contrast, and intact XRD tied one shuffled control and lost to seven. In 78, the mean reductions were 0.00106 eV versus composition and 0.00066 eV versus shuffled XRD. Each contrast could reverse sign on omitting one start. In 79, intact XRD increased mean regret by 0.00203 eV versus composition and 0.00472 eV versus shuffles across 88 starts on 22 wafers. Composition reached the optimum in 61 starts.",
+        "evidence_ids": [
+          "p5:e77-terminal",
+          "p5:e78-terminal",
+          "p5:e79-terminal"
+        ]
+      },
+      {
+        "claim": "The six-observation forecast from experiment 74 did not identify where XRD would help in experiment 79. On the fixed 22-wafer evaluation, the information-plus-headroom forecast had mean absolute error of 0.1091 eV, compared with 0.1052 eV for headroom alone and 0.1034 eV for the frozen constant. These errors assess prediction of the terminal effect on that evaluation subset.",
+        "evidence_ids": [
+          "p5:e74-forecast",
+          "p5:e79-forecast"
+        ]
+      },
+      {
+        "claim": "Experiments 80 and 81 matched the target world, six initial sites and 20-property budget across policies within each experiment. In 80, composition EI left only 0.01194 target standard deviations (SD) of mean regret, making a 0.05-SD reduction impossible on those worlds. In 81, the baseline left 0.18326 SD. Known and learned coupling then reduced regret by 0.03600 and 0.02133 SD, respectively, with both upper 95% interval bounds below 0.05. Fitting an independent source increased regret by 0.02527 SD, explaining why the learned pairing advantage was larger than its direct gain over composition. Both the generating law and initial design changed between experiments.",
+        "evidence_ids": [
+          "p5:e80:published-result",
+          "p5:e81:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 82 isolated coupling strength on 2,048 synthetic worlds by sharing targets, six starts per episode, random innovations and the 20-measurement budget while keeping marginal source covariance fixed. Raising coupling from 0.80 to 0.96 increased direct gain by 0.02308 SD with known coupling and 0.02998 SD with learned coupling. Both paired 95% intervals excluded zero. At 0.96, direct gains were 0.05864 and 0.05312 SD, but both intervals crossed 0.05. The increase was established for this generator, while the registered practical-gain criterion remained unresolved.",
+        "evidence_ids": [
+          "p5:e82:published-result"
+        ]
+      },
+      {
+        "claim": "Composition EI left just 0.00156 eV of mean regret in experiment 83 pool B and 0.00437 eV in experiment 84. A 0.05-eV reduction was therefore impossible on either set of observed starts. Intact XRD slightly increased regret in pool B. In 84, it reduced regret by 0.00094 eV versus composition and 0.00051 eV versus shuffles. Experiment 84 reused the same seven wafers in a joint candidate pool with a different optimum and initial design. It does not independently replicate experiment 83 pool A.",
+        "evidence_ids": [
+          "p5:e83:published-result",
+          "p5:e84:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 85 compared fixed peak descriptors with raw PCA1 on 16 new matched starts per pool, reusing experiment 83’s surfaces and donor maps. In primary pool A, peaks reduced the pairing advantage by 0.01828 eV relative to raw PCA1. Of that difference, 0.00725 eV came from worse intact search and 0.01103 eV from better-performing peak shuffles. The sign held after omitting any one start or map. Descriptive pool B favored peaks by 0.00141 eV. These results do not establish a general choice of representation.",
+        "evidence_ids": [
+          "p5:e83:published-result",
+          "p5:e85:published-result"
+        ]
+      },
+      {
+        "claim": "Experiment 86 demonstrated cancellation under a controlled sign reversal on 2,048 matched synthetic worlds. A pooled fit lost 0.05149 SD of direct gain when two blocks reversed sign (paired pointwise 95% interval 0.03778–0.06523). A block-specific fit preserved its choices and recovered 0.03196 SD over pooling under reversal, but cost 0.01953 SD under uniform signs. Its direct gain over composition was 0.03601 SD (0.02324–0.04885), below the practical margin. Its larger 0.05396-SD pairing advantage included harm from fitting the independent source. The evaluator-only benchmark supplied with the true signed coupling gained 0.06851 SD under both encodings. Whether measured XRD exhibits this mechanism remains open.",
+        "evidence_ids": [
+          "p5:e86:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The question most likely to change deployment is whether fitting the XRD–property relationship separately by a known process context can deliver a practical gain on an independent measured pool where composition EI leaves enough room. Experiments 83–85 reused measured surfaces, and experiment 86 imposed the sign reversal synthetically.",
+      "If a new block is authorized, the most informative comparison would use an independently qualified measured multi-context pool selected before viewing its XRD-policy outcomes. Freeze the raw-PCA1 representation, context labels, fits and practical margin. Compare composition EI with pooled and context-specific fits, each using intact XRD and the same locally shuffled donor maps. Match the six initial property observations, random seeds and tie-breaking across arms. Count those six toward the 20-property budget and reveal each spectrum only after committing to its site.",
+      "The deciding observation would be a prespecified reduction in mean final simple regret versus composition, together with an advantage over matched shuffles and an improvement over the pooled fit on intact XRD. Report composition’s remaining regret, each control’s absolute regret and sensitivity to starts and maps. If composition leaves less regret than the margin, that pool cannot resolve practical benefit. A claim that the relationship changes sign would also need evidence of sign differences across contexts on held-out paired measurements.",
+      "The snapshot supports paired comparisons within the later studies but does not document seed-by-seed identity for experiments 77–79. Repeated starts on a fixed measured surface assess sensitivity to initialization. They cannot establish how often another material or process will benefit."
+    ],
+    "competing_explanations": [
+      "Composition may already locate near-optimal sites by measurement 20, leaving little room for any auxiliary signal. Alternatively, sufficient room may remain while the acquired XRD–property relationship is too weak to exploit. Absolute composition regret distinguishes the ceiling seen in experiment 80 and experiment 83 pool B from the smaller-than-practical gains despite available room in experiment 81.",
+      "Opposite relationships across process contexts could cancel in a pooled fit. A common relationship could instead favor pooling because four separate fits have few acquired pairs each. Experiment 86 produced both outcomes by changing only the sign encoding. Independent measured context effects and the paired direct comparison would distinguish them.",
+      "An intact-versus-shuffled advantage can reflect useful site-specific structure, harm from fitting a control, or both. Local shuffles can also preserve composition-associated spectral information and narrow the contrast. Examining intact and shuffled regret separately against composition distinguishes these contributions.",
+      "Experiment 83 pool A may contain a transferable structural signal, or its gain may depend on that surface and which starts lead to different final discoveries. The original pairing gain came from four of 32 starts, and the raw direct gain was smaller on experiment 85’s new starts. Reproduction on a held-out measured pool would distinguish transfer from sensitivity within the selected pool."
+    ]
+  },
+  "invocation": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 2,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+    "web_search": "disabled",
+    "input_sha256": "c2cb6126ff3ffd878d58e48de30637903c7f018f39a8b9d0cd1478fb6e99ae65",
+    "timeout_seconds": 300,
+    "exit_code": 0
+  }
+}

@@ -1,8 +1,8 @@
 {
   "verified": true,
   "repository": "https://github.com/jonmui28/P5",
-  "verified_commit": "6789a25b96769025185f399a96bff72a613b4a1e",
-  "remote_tree_sha": "987a2ca75ff8568b3e67cb4c0c37a976e018eeb6",
+  "verified_commit": "0620e22c3f7b4630fbf5559a5585d288387a5e07",
+  "remote_tree_sha": "1c240fdfebdb0fac707402045ecddba1d5183326",
   "archives": [
     {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
@@ -285,6 +285,13 @@
       "verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0086-cross-context-stationarity.zip",
+      "bytes": 19897437,
+      "sha256": "c843a8f564c8c17082081df94c7dbb62fcd6798aa78fa8cc26d751cb98a09a6b",
+      "git_blob_sha": "09e1381c54ffcb422fd3d391f7398065ff25602c",
+      "verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -341,7 +348,7 @@
       "verified": true
     }
   ],
-  "archive_count": 48,
-  "total_archive_bytes": 1559377185,
+  "archive_count": 49,
+  "total_archive_bytes": 1579274622,
   "verification_method": "GitHub commit-bound tree blob hashes and bytes match local Git blobs and SHA-256 manifests."
 }

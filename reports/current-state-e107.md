@@ -4,3 +4,6 @@ Experiment 107 compared 6, 10 and 15 paired starts within the same 20-property h
 
 - [Numbered report and evidence](../experiments/0107-p5-six-ten-fifteen-paired-starts.md)
 - [Independent review](../studies/p5-six-ten-fifteen-paired-starts/POST_RUN_REVIEW.md)
+- [Factory closing analysis](../studies/p5-six-ten-fifteen-paired-starts/FACTORY_CLOSING_ANALYSIS.json)
+
+E107 used its one authorized Locust allocation. No slots remain.

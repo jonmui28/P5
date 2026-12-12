@@ -1,0 +1,67 @@
+{
+  "status": "budget_exhausted",
+  "remaining_experiments": 0,
+  "evidence_sha256": "79217483ba99885ba73c928d10e2c25449a0e8aa6cc8a581154b17465240e81a",
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 107 found no supported improvement from increasing the paid starting set from 6 to 10 or 15. Across 16 paired comparisons, none showed lower absolute XRD-assisted final regret at observation 20, and none showed a growing XRD advantage over both synthesis-only and independent-spectrum controls by the registered interval criteria. Fifteen starts gave higher mean regret than six in all eight geometry–descriptor combinations. Four of those paired 95% intervals favored six, as did two intervals comparing ten with six.",
+        "evidence_ids": [
+          "p5:e107:published-result"
+        ]
+      },
+      {
+        "claim": "The comparisons matched the measurement budget. Within each of 96 synthetic worlds, policies in the same cell shared starting recipes, initial target values and a 20-property limit. The 6-, 10- and 15-site prefixes were nested, leaving 14, 10 and 5 adaptive choices. The three main geometries shared start IDs. The two- and six-active generators shared random innovations, while each used its own spatial covariance. All spectra had 661 channels, and deployable policies received scans only after site commitment. The reported intervals used paired whole-world resampling.",
+        "evidence_ids": [
+          "p5:e107:reviewed-design",
+          "p5:e107:published-result"
+        ]
+      },
+      {
+        "claim": "XRD helped within some schedules. With ten covered starts and six active factors, the fixed phase descriptor reduced mean final regret by 0.1163 target SD versus synthesis-only (95% interval 0.0349 to 0.1981) and by 0.1053 versus independent spectra (0.0372 to 0.1727). Both intervals cleared zero, but neither lower bound cleared the registered 0.05 practical margin. Moving from six to ten starts improved this XRD policy’s own regret by an estimated 0.0334 (−0.0335 to 0.0995), while synthesis-only regret worsened by 0.0759 (0.0049 to 0.1483). Across all 24 combinations, the joint practical gain was supported in 0, excluded in 10 and unresolved in 14.",
+        "evidence_ids": [
+          "p5:e107:published-result"
+        ]
+      },
+      {
+        "claim": "Broader starting coverage gave no clear increase in XRD’s contribution in the registered six-start, fixed-descriptor comparison. In identical six-active worlds, switching from confined to covered starts changed the gain over each schedule’s own synthesis-only control by −0.0621 target SD (−0.1556 to 0.0294) and over its independent-spectrum control by −0.0118 (−0.1022 to 0.0812). The data also left open whether start-trained PCA caught up with the fixed descriptor. In covered worlds, the estimated narrowing of their independent-control gain gap from 6 to 15 starts was 0.0037 (−0.0876 to 0.0964).",
+        "evidence_ids": [
+          "p5:e107:reviewed-design",
+          "p5:e107:published-result"
+        ]
+      },
+      {
+        "claim": "Making four inert coordinates visible changed fitted distances on identical targets, spectra and starts. At six starts, synthesis-only mean regret rose from 0.0471 to 0.2534 target SD, yet every interval for the change in XRD gain against either primary control included zero across the tested prefixes and descriptors. Making all six coordinates physically active produced a different result at ten covered starts: the fixed descriptor’s gain increased by 0.1347 versus synthesis-only (0.0486 to 0.2219) and by 0.1318 versus independent spectra (0.0563 to 0.2090), relative to two active factors. That comparison changed the generating covariance and spatial neighborhoods together.",
+        "evidence_ids": [
+          "p5:e107:reviewed-design",
+          "p5:e107:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The decision-relevant measured question is whether ten paid starts lower absolute terminal regret and increase the contribution of acquired XRD on real recipes. E107 supplies synthetic outcomes only. The qualified GPSS archive has 352 synthesis lots with conductivity and XRD measured on separate aliquots of each lot. Its replay registry and protocol still require a seal, and the synthetic phase windows lack measured calibration there. Paired final-regret results on common nested starts, with synthesis-only and prespecified donor controls, would address transfer within that archive. A donor shuffle can retain spatial signal, so it would provide a different control from E107’s exact independent source.",
+      "The 95% intervals are pointwise across 96 worlds under one source coupling and one simulated instrument model. The 14 unresolved practical comparisons leave room for gains on either side of 0.05 target SD. These results establish neither a generally optimal prefix size nor a threshold in the number of active factors."
+    ],
+    "competing_explanations": [
+      "Extra starting scans may improve the descriptor or the estimated source–property relation, while fewer adaptive choices may make the best recipe harder to find. E107 estimates their combined effect at a fixed budget. Separating them would require a comparison that varies the scans available for fitting while holding paid property sites and the number of adaptive choices fixed.",
+      "The ten-start fixed-descriptor result could reflect useful phase information, deterioration of the synthesis-only comparator, or both. Its positive within-ten gain over independent spectra supports a contribution from informative XRD at that prefix. The six-to-ten change in that independent-control gain was unresolved at +0.0691 target SD (−0.0179 to 0.1581), while synthesis-only regret demonstrably worsened.",
+      "Differences between the fixed descriptor and PCA could arise from prior knowledge of the simulated peaks, finite-prefix PCA estimation, or uncertainty in the fitted coupling. The evaluator-only benchmark receives the pre-instrument latent source and knows the true covariance. Its performance cannot separate those explanations or establish an attainable gain from measured scans."
+    ]
+  },
+  "invocation": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 2,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+    "web_search": "disabled",
+    "input_sha256": "58ccc288cc8c60e4a3608ab344806596ca74e85c0c18bcdbad1be591e1eb5db8",
+    "timeout_seconds": 420,
+    "exit_code": 0
+  }
+}

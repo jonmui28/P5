@@ -1,0 +1,1013 @@
+{
+  "schema_version": 1,
+  "source": "replay",
+  "question": "At matched 20, 40 and 60 property measurements in the same measured GPSS recipe bank, does acquired XRD produce earlier, delayed or persistent lower final regret, and how much remaining improvement does the synthesis-only baseline permit at each endpoint?",
+  "remaining_measurements": 1,
+  "context": {
+    "program_id": "p5-e108-run",
+    "experiment_number": 108,
+    "unit": "one budget slot is one reviewed retrospective Locust replay block; all BO episodes have 20 measured property values including six initial points",
+    "authorization": "One GPSS measured replay experiment is authorized. Earlier budgets stay closed.",
+    "endpoint_and_controls": "Final best-observed simple regret at 20 is the sole BO performance metric. No immediate-next scoring or economic analysis. Prefer existing qualified inputs or controlled generators when measured provenance unavailable. Candidate XRD is acquired only after a site is committed for deployable policies; explicitly label any evaluator-only upper bound.",
+    "workflow": "Use reviewed design, stage and verify the actual worker, submit once on Locust after review, independently audit, publish and close.",
+    "latest_verified_study": 107,
+    "researcher_guidance": "can you have the agents design and run this experiment Use the measured GPSS archive and 20, 40 and 60 matched observations.",
+    "prior_publication_commit": "f57f533c5b26db316c0aeedfee23656bd7899f0c"
+  },
+  "evidence": [
+    {
+      "id": "p5:e79-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-cohort-replication/result/evidence/summary.json",
+        "published_sha256": "da5aa5d0c5d3a96e38132cf638b725869da2e093c78f0f99103728941b1ae0ac",
+        "study": 79,
+        "wafers": 22,
+        "episodes": 880,
+        "sites_per_wafer": 44,
+        "initial": 6,
+        "total_per_episode": 20,
+        "mean_contrasts": {
+          "A_intact_minus_composition": 0.002034090909090912,
+          "B_intact_minus_mean8maps": 0.004720170454545455
+        },
+        "wafer_sign_counts": {
+          "intact_minus_composition": {
+            "better": 5,
+            "tied": 14,
+            "worse": 3
+          },
+          "intact_minus_mean8maps": {
+            "better": 5,
+            "tied": 8,
+            "worse": 9
+          }
+        },
+        "baseline_optimum_starts": 61,
+        "starts": 88,
+        "within_wafer_shuffles": 8,
+        "interpretation": "Descriptive reused source lineage, raw PCA1 LMC with adaptive LOO loading; XRD at committed sites; public cation composition."
+      }
+    },
+    {
+      "id": "p5:e79-forecast",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-cohort-replication/result/evidence/frozen_predictor_evaluation.json",
+        "published_sha256": "30dd3dad468a3768bcb60630734ba2d12d52ce8a82b9ffaab1d79a1ce51927f2",
+        "study": 79,
+        "case0_wafers": 22,
+        "meaning": "Original E74 predictive equations learned on 2010 Co–Ni–Zn–O; test on Zn–Sn–N. Fixed six paired observations, forecast terminal intact minus composition effect. Forecast MAE is not BO efficacy.",
+        "MAE_eV": {
+          "H_only": 0.10518328305067683,
+          "IH": 0.10909298744581877,
+          "constant": 0.10336363636363634
+        },
+        "observed_mean_effect_eV": -0.0019545454545454814,
+        "mean_frozen_predicted_effects_eV": {
+          "IH": -0.08761806109688261,
+          "H_only": -0.08609098261600924,
+          "constant": -0.08594444444444439
+        }
+      }
+    },
+    {
+      "id": "p5:e78-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0078-p5-htem-10793-pairing.md",
+        "published_sha256": "2732d73a8ba98f648d9018aa563c4a7ecc48f3f96ba025689fd88c323e8a8d66",
+        "study": 78,
+        "pool": 177,
+        "starts": 32,
+        "model": "same acquired raw PCA1 EI",
+        "intact_minus_composition_eV": -0.0010625,
+        "intact_minus_average_8_local_foils_eV": -0.0006640625,
+        "leave_one_start_sign_reversal": "both",
+        "composition_optimum_starts": 2
+      }
+    },
+    {
+      "id": "p5:e77-terminal",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0077-p5-pairing-replication.md",
+        "published_sha256": "3e91cde0eb73ee908ed77e9caf60ce9df1f5ea0c5279dd903ee6b5819c791651",
+        "study": 77,
+        "pool": 221,
+        "starts": 32,
+        "intact_minus_comp_kA_per_m": -36.8937076,
+        "intact_minus_shuffles_kA_per_m": 0.6794953,
+        "largest_abs_contribution_comp_share": 0.918,
+        "observed": "Intact tied one and was worse than seven controls; local shuffles may preserve composition-associated spectra."
+      }
+    },
+    {
+      "id": "p5:e75-controlled",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0075-p5-structure-opportunity.md",
+        "published_sha256": "74ad822248717231dd2358d04bccb86b51ab12e0a150b014d914ada21f47e237",
+        "study": 75,
+        "controlled_synthetic": true,
+        "terminals": "True residual source improved mean regret by 0.0498 under a flat known public mean; practically worthwhile threshold 0.05 unresolved. Under a concentrated known mean effect +0.0006; baseline optimum 480/512. Known covariance separates decision opportunity but not unknown loading or spectrum-to-property learning."
+      }
+    },
+    {
+      "id": "p5:e74-forecast",
+      "kind": "comparison",
+      "details": {
+        "publication": "https://github.com/jonmui28/P5/blob/main/experiments/0074-p5-xrd-dataset-conditions.md",
+        "published_sha256": "333982ccb1ce7d66413ee4b435e75acc737fb1d8e732b986cf570356509649f7",
+        "study": 74,
+        "observed": "Six-pair information + headroom lost to frozen H-only and training-mean baseline in historical forward-era validation, subsequently also in E79. Measuring more headroom or recalibrating in-sample alone cannot establish a prospective rule."
+      }
+    },
+    {
+      "id": "p5:e80:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 80,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-coupling-learnability/FINDINGS.md",
+        "github_commit": "4616c9e9e2fd12e402ab22e538597cf1b04d1e81",
+        "report_sha256": "dd0b6890979a277fae80924d9950a700de478eaa19b8e6507628c8c995886eb5",
+        "independent_audit_sha256": "d28f35fd5ecdd367c584a03a9056b8e5aa514ae688ad795cfd54025fa0c713a0",
+        "reviewed_overview": "Experiment 80 completed 4,096 independent synthetic worlds and 20,480 full-budget replays. With known coupling, the coupled source changed mean final regret by -0.0009 versus composition EI. Fitting coupling from acquired observations raised mean regret by 0.0026. Known capability was excluded at the registered 0.05 threshold, and learned benefit was excluded at the registered 0.05 threshold."
+      }
+    },
+    {
+      "id": "p5:e81:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 81,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-batch-transfer-opportunity/FINDINGS.md",
+        "github_commit": "e16c5b6436b54398f7bc8571321dafd216317958",
+        "report_sha256": "9a43af00c5abdae3e7e9969970fae053eb7f18cbaed8953db8b59693cb743a92",
+        "independent_audit_sha256": "a814f1c86b3e0e8222ea6c268e00df222ef9b6f55d70775d8baeab64b08a8ab2",
+        "reviewed_overview": "Experiment 81 completed 4,096 independent synthetic worlds and 20,480 full-budget replays. With known coupling, the coupled source changed mean final regret by -0.0360 versus composition EI. Fitting coupling from acquired observations lowered mean regret by 0.0213. Known capability was excluded at the registered 0.05 threshold, and learned benefit was excluded at the registered 0.05 threshold."
+      }
+    },
+    {
+      "id": "p5:e82:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 82,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-conditional-coupling-strength/FINDINGS.md",
+        "github_commit": "26a4fc9cffb4ea07d9ac407f433c072197052513",
+        "report_sha256": "e3a90cab2a67cfe77ddfd3445a0d30d3abea92dd44b1f49288da935f5520650b",
+        "independent_audit_sha256": "21c09bddd66b293318700d380462a8afa7db3ab2e41c9d47a74bd48be8472a0f",
+        "reviewed_overview": "Experiment 82 compared 0.80 and 0.96 coupling on 2,048 matched synthetic worlds. The increase in coupling added +0.0231 in mean final-regret gain with known coupling and +0.0300 with learned coupling. Both paired 95% intervals excluded zero. At 0.96, gains over composition EI were +0.0586 for known coupling and +0.0531 for learned coupling. The registered joint strength and practical-gain criterion was unresolved for known coupling and unresolved for learned coupling at the 0.05 margin."
+      }
+    },
+    {
+      "id": "p5:e83:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 83,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-bacus-cross-process-search/FINDINGS.md",
+        "github_commit": "75173c0c766585895ffd42a9e9e2d9357ef10eef",
+        "report_sha256": "d55ac532e6479c63c0e5c8faa2db3e4ef56f74a4f4d092bac9b7b098bd7fee75",
+        "independent_audit_sha256": "dd0ef33ce7a2f245f0652398d5ae091fc540718fc58df4f76cf825d4f1868300",
+        "reviewed_overview": "Experiment 83 completed 640 replays on two disjoint measured Ba–Cu–S pools. At measurement 20, intact-minus-composition mean regret was -0.07728 eV in pool A and +0.00031 eV in pool B. Intact-minus-shuffled mean regret was -0.00849 and +0.00025 eV. Pool A cleared both registered margins after every single-start omission. Composition EI left insufficient room to clear the direct margin in pool B."
+      }
+    },
+    {
+      "id": "p5:e84:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 84,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-bacus-seven-context-search/FINDINGS.md",
+        "github_commit": "a638351543aaa1444b04ba114fb478b1f9cd9cc0",
+        "report_sha256": "5dad16c11b473b7fbc63f9a2e80920cfa8cdcfbf908f2135620854b94544ad5a",
+        "independent_audit_sha256": "89deaf60d0c21b5b37c13fa357cd055105784f5709d690550d1d9c9a5076118a",
+        "reviewed_overview": "Experiment 84 completed 320 replays on one 308-site Ba–Cu–S search task. Intact-minus-composition mean final regret was -0.00094 eV, and intact-minus-shuffled mean final regret was -0.00051 eV. Composition EI mean final regret was 0.00437 eV. Composition EI left too little mean final regret to reach the registered direct margin."
+      }
+    },
+    {
+      "id": "p5:e85:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 85,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-bacus-peak-visibility/FINDINGS.md",
+        "github_commit": "6789a25b96769025185f399a96bff72a613b4a1e",
+        "report_sha256": "b77d54ea9c2fa12488c0e6e0abe298d5b37e358bfbaf42f7bc0d43318374fabc",
+        "independent_audit_sha256": "1750ff8125f915cadbf858968146140a9d046d9e7b24c6123a004e7fbe868448",
+        "reviewed_overview": "Experiment 85 completed 608 matched replays comparing fixed peak descriptors and raw PCA1. In primary pool A, peak minus raw pairing gain was -0.01828 eV. The intact-search contribution was -0.00725 eV and the shuffle-control contribution was -0.01103 eV. Raw PCA1 had the larger pairing gain and lower intact final regret in pool A. In descriptive pool B, peak minus raw pairing gain was +0.00141 eV."
+      }
+    },
+    {
+      "id": "p5:e86:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 86,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cross-context-stationarity/FINDINGS.md",
+        "github_commit": "0620e22c3f7b4630fbf5559a5585d288387a5e07",
+        "report_sha256": "1f008bc6968747c6ca82fc46d0a8c1f4815f0a9446c7ef9aec39bc59ea0d6ccd",
+        "independent_audit_sha256": "1f1bff3b267ddb4eaca11553d4b0a58a4d9aea63e9831ad86a8bf9badeb6d44a",
+        "reviewed_overview": "Experiment 86 compared uniform and opposite-sign couplings on 2,048 matched synthetic worlds. The estimated pooled direct loss from reversal was +0.0515 target SD. Block-specific fitting changed direct gain by +0.0320 over pooling under reversal. The registered cancellation mechanism was supported. The block-specific direct gain at the 0.05 practical margin was excluded."
+      }
+    },
+    {
+      "id": "p5:e87:cuzno-source-qualification",
+      "kind": "diagnostic",
+      "details": {
+        "libraries": [
+          6741,
+          7162
+        ],
+        "matched_sites": 88,
+        "sites_per_wafer": 44,
+        "qualifying_archive_sha256": "26a9559189fbf2dd3772aa52652b56540ea8e30afe91242306652277f7988c9d",
+        "public_common_native_angle_channels": 661,
+        "recorded_target": "direct optical gap, eV",
+        "independence_scope": "distinct deposition records and site identifiers; both wafers share the same campaign, date and temperature",
+        "target_magnitude_or_optimizer_results_inspected": false
+      }
+    },
+    {
+      "id": "p5:e87:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 87,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cuzno-context-coupling/FINDINGS.md",
+        "github_commit": "70214e8f9938c3eae98758853563d5a5fb70d197",
+        "report_sha256": "1665951673a77b008cda4da16c80d57b4cabc3c7e9c377b0602981a53b8be5a4",
+        "independent_audit_sha256": "6026b2cebc1389fb621098392b87192c8a92d5222b61be31b0925609a4896d6f",
+        "reviewed_overview": "Experiment 87 completed 608 measured replays on one 88-site Cu–Zn–O search. Contextual XRD gained +0.00000 eV versus composition, +0.00174 eV versus its shuffle mean and -0.00278 eV versus pooled intact XRD. Composition EI left 0.01391 eV of mean final regret. Composition EI left insufficient final regret to clear the practical direct-gain margin."
+      }
+    },
+    {
+      "id": "p5:e88:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 88,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-grouped-context-transfer/FINDINGS.md",
+        "github_commit": "53e8b74e30c4682b82212007e2bc0adb4b10ff8b",
+        "report_sha256": "419676833ded7c82687b9fe82d2807a501ea49b56316d94dd6bef435407dc1c2",
+        "independent_audit_sha256": "ba50468da6b664f0d5acf14a78724db173088fcf0dcbb2bffa84cea98f83c1f1",
+        "reviewed_overview": "Experiment 88 completed 264 measured replays on 4 disjoint Zn–Sn–N tasks. Composition regret left room above 0.05 eV in 4 of 4 pools. Contextual fitting cleared all three registered margins in 1 of 4 pools, with 0 retaining all three under every single-start omission. The equal-pool mean contextual gains were +0.01133 eV over composition, +0.02872 eV over matched shuffles and -0.02083 eV over intact pooling."
+      }
+    },
+    {
+      "id": "p5:e89:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 89,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cosnta-context-transfer/FINDINGS.md",
+        "github_commit": "21b0653f42d11df681f131960fe658e1e0d085f8",
+        "report_sha256": "3398453318e5ad2a011e74e19270274c2ca3fa37274d6eed07e62b890cc848c3",
+        "independent_audit_sha256": "b5c62f441701d80b55f152ac7d40cb3f78e1dbcde37f5471bd52c2cd63f264d9",
+        "reviewed_overview": "Experiment 89 completed 352 measured replays on 2 disjoint Co–Sn–Ta tasks. Composition regret left room above 0.05 eV in 1 of 2 pools. Contextual fitting cleared all three registered margins in 0 of 2 pools, with 0 retaining all three under every single-start omission. The equal-pool mean contextual gains were -0.03803 eV over composition, +0.00127 eV over matched shuffles and -0.33547 eV over intact pooling. Pooling gained +0.29744 eV over composition on the same equal-pool scale."
+      }
+    },
+    {
+      "id": "p5:e90:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 90,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-partial-pooling-sign-variation/FINDINGS.md",
+        "github_commit": "1a2948eac1307e8034a0abfb97821686b529ab32",
+        "report_sha256": "c32c98e3c1705886ad09e7808c5c90fd21c6b16907e0fd7d5791fbca28805bc8",
+        "independent_audit_sha256": "81503184c0ecf279eabd6269eb9bbb3b0ea124e57281486ee293ddecc81b2c49",
+        "reviewed_overview": "Experiment 90 compared fixed partial pooling on 1,024 paired synthetic worlds. Partial pooling gained +0.03418 target SD over separate fits with uniform signs and +0.02235 over full pooling with mixed signs. The registered compromise was supported. Its practical direct-and-pairing gain was unresolved under uniform signs and excluded under mixed signs."
+      }
+    },
+    {
+      "id": "p5:e91:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 91,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cosnta-measured-partial-pooling/FINDINGS.md",
+        "github_commit": "9503ce92cc3ad4da0c9b688b1883914062a5e1df",
+        "report_sha256": "b04221c998400e0a9082b99ce1b16997c612ed0ea35439bce0377bf5824f26c7",
+        "independent_audit_sha256": "80d1a1562d9e36e368f38268342e5434f6e8109989ec22b12c4b3c0a2b79ec8b",
+        "reviewed_overview": "Experiment 91 completed 384 measured replays on the two reused Co–Sn–Ta pools. In primary pool A, partial pooling gained +0.18825 eV over composition, -0.07654 eV over its shuffles, +0.00000 eV over pooled XRD, and +0.22025 eV over separate fits. At least one registered primary margin fell short on the full means. The full pooled fit gained +0.18825 eV over composition on those starts."
+      }
+    },
+    {
+      "id": "p5:e92:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 92,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-conizno-grouped-transfer/FINDINGS.md",
+        "github_commit": "79f5375525afa99d6d3c2c9312763090285728fa",
+        "report_sha256": "54351c6ded343a2663ea6fcdd21c3be9529eae6992f012103914a70ec560ca37",
+        "independent_audit_sha256": "5c3221dba70a0f2d4c3fe8cb4867cc01387c0f956c2397995900a8fe34459185",
+        "reviewed_overview": "Experiment 92 completed 264 measured replays on 6 disjoint Co–Ni–Zn–O tasks. Composition regret left room above 0.05 eV in 4 of 6 pools. Contextual fitting cleared all three registered margins in 0 of 6 pools, with 0 retaining all three under every single-start omission. The equal-pool mean contextual gains were -0.00050 eV over composition, +0.00559 eV over matched shuffles and +0.01212 eV over intact pooling. Pooling gained -0.01262 eV over composition on the same equal-pool scale. Pooling cleared the practical direct and pairing margins in 0 of 6 pools, with 0 retaining both after every single-start and single-map omission. Contextual fitting had lower intact regret in 4, pooling in 1, and 1 tied."
+      }
+    },
+    {
+      "id": "p5:e93:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 93,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-fixed-capacity-context-grouping/FINDINGS.md",
+        "github_commit": "53dd50b380159a89ed24208435045befe9034534",
+        "report_sha256": "b709b9f6088ec8f773bb2f89128544c5c834e45632e0db282bc541ddd97125bf",
+        "independent_audit_sha256": "0b16c5e95f632576ad809295f7f243f6f55f1bc8326bdb77886c8b418ef7e5e1",
+        "reviewed_overview": "Experiment 93 compared three groupings with exactly two fitted loadings in 1,024 paired synthetic worlds. Aligned grouping gained +0.06744 and +0.07406 target SD over the two mixed groupings. Both gains had positive lower confidence bounds. Its mean gains over composition and its independent source were +0.05936 and +0.08865 target SD. The two aligned gains over composition and its independent source left the 0.05 target-SD joint criterion unresolved."
+      }
+    },
+    {
+      "id": "p5:e94:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 94,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-six-pair-prospective-scope/FINDINGS.md",
+        "github_commit": "5769d2e4de5de85680d26380f5e0fd7bde6f4040",
+        "report_sha256": "f9a5c614c52bb4871fdb941ab8a4aa786b1b9b8ca0f51834396c73c3a16709d4",
+        "independent_audit_sha256": "93df586b94ba87b79bdc6635f8098fe9d835db2b8e7e427777182ec28f53f6b8",
+        "reviewed_overview": "Experiment 94 tested the six-pair scope rule in 1,024 paired synthetic worlds. With both sign regimes weighted equally, its mean gains over full pooling and separate fits were +0.01389 and +0.00885 target SD. The registered advantage over both fixed fits was supported. The joint practical criterion was supported under uniform signs and unresolved under mixed signs."
+      }
+    },
+    {
+      "id": "p5:e95:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 95,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cosnta-unused-deposition-holdout/FINDINGS.md",
+        "github_commit": "5f8b79909bc70bc2d27ba051403949fc835d584b",
+        "report_sha256": "6f1b58d182ff93cbd044578575b5d0d5eda7e09a8f6c209ce5d13d435e8fe1de",
+        "independent_audit_sha256": "aa520765429ff35b2472ec381c0bb6da164b4d7b7eb3a5021478f50f3a6e212c",
+        "reviewed_overview": "Experiment 95 completed 176 measured replays on one Co–Sn–Ta holdout with 124 eligible sites. Composition EI had 0.000375 eV of mean final regret. Pooling gained -0.00037 eV over composition and +0.00009 eV over its matched shuffles. Wafer-specific fitting gained +0.00013 eV over composition, +0.00056 eV over its shuffles and +0.00050 eV over pooling. Pooling fell short of its joint practical criterion. Wafer-specific fitting fell short of its joint practical criterion. Composition-only regret capped the possible direct gain below the strict practical margin."
+      }
+    },
+    {
+      "id": "p5:e96:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 96,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-structural-signal-coverage/FINDINGS.md",
+        "github_commit": "783909f928553867170c7cc25578abad21de5d61",
+        "report_sha256": "be554ea2438f6bcc6deaaf59f6a678453d5b9ea07b1c401e64f5676912315c0f",
+        "independent_audit_sha256": "ddd8c4bc87286228f0300dbf832fe8e86cd6e6b9258aa5ec556128f17917c1ca",
+        "reviewed_overview": "Experiment 96 compared uniform reliability with two fixed concentration masks in 1,024 paired synthetic worlds. Averaged across masks, concentration changed direct gain by -0.00922 target SD with known loadings, -0.00300 under full pooling, and +0.01997 under separate fits. The corresponding known-to-learned gap changes were -0.00622 and -0.02919 target SD. The joint practical criterion was supported in 0 of six profile and fitting-scope combinations, and excluded in 6."
+      }
+    },
+    {
+      "id": "p5:e96:campaign-closeout",
+      "kind": "comparison",
+      "details": {
+        "report_url": "https://github.com/jonmui28/P5/blob/main/reports/current-state-e96.md",
+        "sha256": "a717d519d1a3a5cb2b76d3e4394a961445c0d4b383f5994aa0aa3a473ff8cbf9",
+        "github_commit": "410696b218457fb1dd69672ecec4b21beb547968",
+        "reviewed_findings": "- **Opportunity for improvement matters.** Composition-only final regret exceeded 0.05 eV on nine of the 14 distinct measured search tasks. E95's held-out Co–Sn–Ta task finished within 0.000375 eV of the archive optimum on average, so a 0.05 eV gain was unattainable there. E92 had sufficient opportunity in four pools, and neither XRD fit met its practical criterion in any of them. This is a retrospective bound from these fully measured archives. [E92](../experiments/0092-p5-conizno-grouped-transfer.md) · [E95](../experiments/0095-p5-cosnta-unused-deposition-holdout.md)\n- **Measured improvement from exact XRD pairing varied across starts.** On Co–Sn–Ta pool A, pooled XRD reduced mean final regret by 0.59450 eV over composition and by 0.16356 eV over composition-local shuffles in E89. On new starts on that surface in E91, full and partial pooling tied. They retained a positive mean gain over composition while local shuffles had lower regret than intact XRD. The local controls probe the contribution of correct site pairing under the registered maps. [E89](../experiments/0089-p5-cosnta-context-transfer.md) · [E91](../experiments/0091-p5-cosnta-measured-partial-pooling.md)\n- **Compatible groups helped under the controlled synthetic relation.** With two loadings in every grouping, E93's sign-aligned grouping reduced regret by about 0.07 target SD versus each mixed grouping. The two grouping effects had positive lower confidence bounds. The joint practical result over composition and the independent source remained unresolved. Useful metadata for grouping measured wafers still requires prospective validation. [E93](../experiments/0093-p5-fixed-capacity-context-grouping.md)\n- **The six-pair rule improved on either single fixed choice across the two synthetic regimes.** Its equal-regime gains were 0.01389 target SD over always pooling and 0.00885 over always fitting separately. Its mean regret was higher than the stronger fixed fit within each regime. Gains over composition and the independent source passed the joint margin under uniform signs. [E94](../experiments/0094-p5-six-pair-prospective-scope.md)\n- **Reliability coverage changed the performance of separate fits in E96.** At the same block-average squared coupling, concentrating reliable signal in two blocks increased the mean direct gain of separate fits by 0.01997 target SD versus uniform reliability. Its paired interval was [0.00318, 0.03701]. The corresponding changes with known loadings and full pooling had intervals crossing zero. All six tested learned fit and profile combinations fell below the registered joint practical criterion. [E96](../experiments/0096-p5-structural-signal-coverage.md)\n\nThe results provide conditions to check in prospective work, including room to improve over composition EI, useful specimen-level pairing and a source–property relationship that can be learned at the acquisition budget. P5 has yet to validate a rule for identifying such measured datasets in advance."
+      }
+    },
+    {
+      "id": "p5:e97:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 97,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cosnta-acquired-peak-representation/FINDINGS.md",
+        "github_commit": "3e67b29dd820c2fd54bb520697eb7eb64f2a1edf",
+        "report_sha256": "704b25e7b9e2b42bbdfc0fc4993c2a78101451df4bbf34edad0bab604caf9615",
+        "independent_audit_sha256": "103500d5be36a7ffee8bc892c579bac65bd34a1c4b80ea2877cbecf32201fc88",
+        "reviewed_overview": "Experiment 97 completed 352 measured replays comparing fixed peaks with raw XRD on both earlier Co–Sn–Ta pools. In pool A, composition EI regret was 0.25631 eV. Raw XRD gained -0.02525 eV over composition and +0.15636 eV over its maps. Peaks gained -0.04131 eV over composition and -0.03542 eV over their maps. Intact peaks gained -0.01606 eV over intact raw XRD, with a -0.19178 eV pairing shift and a -0.17572 eV change in mapped regret. In pool B, composition EI regret was 0.00238 eV. Raw XRD gained -0.00025 eV over composition and +0.00153 eV over its maps. Peaks gained +0.00025 eV over composition and +0.01459 eV over their maps. Intact peaks gained +0.00050 eV over intact raw XRD, with a +0.01306 eV pairing shift and a +0.01256 eV change in mapped regret. The joint practical criterion was met in 0 of four pool and representation combinations."
+      }
+    },
+    {
+      "id": "p5:e98:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 98,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-znsnn-unused-peak-representation/FINDINGS.md",
+        "github_commit": "2d52f843cb5ad15dd1d01dea7f163769208184d6",
+        "report_sha256": "5df7eb24e72b8da2c63fda4434ec769bc68645379bed5e2373d7647f597b636c",
+        "independent_audit_sha256": "e0ed190f86d8206aef8c016a1cb997dd359872671872fad90548eae6fcc2ad22",
+        "reviewed_overview": "Experiment 98 completed 176 measured replays comparing fixed peaks with raw XRD on one 156-site Zn–Sn–N task on four unused depositions. In pool A, composition EI regret was 0.04113 eV. Raw XRD gained +0.00319 eV over composition and -0.01506 eV over its maps. Peaks gained +0.01031 eV over composition and +0.00870 eV over their maps. Intact peaks gained +0.00713 eV over intact raw XRD, with a +0.02377 eV pairing shift and a +0.01664 eV change in mapped regret. The joint practical criterion was met in 0 of 2 task and representation combinations."
+      }
+    },
+    {
+      "id": "p5:e99:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 99,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-measured-six-pair-xrd-use/FINDINGS.md",
+        "github_commit": "438c130b2426d44f07e4156699462389f376dafe",
+        "report_sha256": "fde2105bb1b580bffd516cc3e962b317d164c82e77f8de26bbe1443cd3df1640",
+        "independent_audit_sha256": "e18122627ae174f18af16d89bd0182ee60c7219b3d87bbcb44ab751e722661a1",
+        "reviewed_overview": "Experiment 99 compared the six-pair XRD decision rule with fixed policies on 12 previously studied measured tasks in three material cohorts. Composition EI left more than 0.05 eV of regret in 9 tasks. The gate met all three practical margins in 0 tasks, retaining the result through every single-start omission in 0 and every single-map omission in 0. Always-use raw XRD met its own direct and pairing margins in 2 tasks. The intact gate used raw XRD in 38 of 96 starts. In Zn–Sn–N, equal-pool gains were -0.00956 eV over composition, -0.04147 eV over always-use raw and -0.01494 eV over matched gates. In Co–Sn–Ta, equal-pool gains were -0.02369 eV over composition, -0.01106 eV over always-use raw and -0.02641 eV over matched gates. In Co–Ni–Zn–O, equal-pool gains were +0.00356 eV over composition, +0.00142 eV over always-use raw and -0.00208 eV over matched gates."
+      }
+    },
+    {
+      "id": "p5:e100:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 100,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-crmno-six-pair-xrd-use/FINDINGS.md",
+        "github_commit": "a0178c97342093e721ed97de64afa8265eb96a29",
+        "report_sha256": "23eadcd0ffca899bbef1b5d97c0aaab5dc73945f369db333ff1984fd981d7ad9",
+        "independent_audit_sha256": "2d2980e5384562e5d82eb2f6c7db740587c904fd9492aa71a027f7eb4a668afa",
+        "reviewed_overview": "Experiment 100 tested the frozen six-pair XRD decision rule on two 175-site Cr–Mn–O tasks with unused depositions. Composition EI left more than 0.05 eV of regret in 1 of two tasks. The gate met all three practical margins in 0 of two tasks, retaining the result through every single-start omission in 0 and every single-map omission in 0. Always-use raw XRD met its own direct and pairing margins in 0 of two tasks. The intact gate used raw XRD in 23 of 32 starts. In Cr–Mn–O, equal-pool gains were -0.00722 eV over composition, +0.00094 eV over always-use raw and -0.00584 eV over matched gates."
+      }
+    },
+    {
+      "id": "p5:e101:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 101,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-six-vs-ten-pair-xrd-use/FINDINGS.md",
+        "github_commit": "0f84cfdc55a1ddd2204b95639927b88703b20482",
+        "report_sha256": "1b5375f59d618a9bc39018c167db0ea3e2bf790e46e0f264f0765628a9e32605",
+        "independent_audit_sha256": "f9ca88521fc2d3e312f77a6847fd6b769f76f71b217a0010e3773156be16c7fc",
+        "reviewed_overview": "Experiment 101 compared six- and ten-pair XRD choices with the same two 10-property continuation options on 12 fixed tasks. The ten-pair rule had lower mean final regret than the six-pair rule in 2 of 12 tasks, with 1 retaining the advantage after every single-start omission. The best-of-two continuation bound exceeded 0.05 eV in 1 of 12 tasks. The six-pair and ten-pair rules met the practical criterion in 0 and 0 tasks respectively. The equal-pool ten-minus-six final gain was -0.00812 eV in Zn–Sn–N. The equal-pool ten-minus-six final gain was +0.14250 eV in Co–Sn–Ta. The equal-pool ten-minus-six final gain was -0.00060 eV in Co–Ni–Zn–O. The largest ten-over-six gain was +0.28500 eV in Co–Sn–Ta A, where the ten-pair gain over composition was +0.00600 eV."
+      }
+    },
+    {
+      "id": "p5:e102:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 102,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-composition-residual-xrd/FINDINGS.md",
+        "github_commit": "0212f19f9ea5539c3b59722552f558125d78a39c",
+        "report_sha256": "170a571e100ca7e469e345e0b4668ae505593e1e5a9739df40e5c12d6940b1af",
+        "independent_audit_sha256": "45f3c3d67ec80d3ca88c10aaaa75fe123f9aefa2196eae3ac9f754268ad6f4c6",
+        "reviewed_overview": "Experiment 102 completed 528 measured replays comparing composition-residual XRD with raw XRD on six archived Zn–Sn–N and Co–Sn–Ta pools. In pool Zn–Sn–N A, composition EI regret was 0.17425 eV. Raw XRD gained -0.08712 eV over composition and -0.01625 eV over its maps. Residuals gained -0.06825 eV over composition and +0.02250 eV over their maps. Intact residuals gained +0.01887 eV over intact raw XRD, with a +0.03875 eV pairing shift and a +0.01987 eV change in mapped regret. In pool Zn–Sn–N B, composition EI regret was 0.44337 eV. Raw XRD gained +0.08788 eV over composition and -0.04937 eV over its maps. Residuals gained +0.03300 eV over composition and -0.03309 eV over their maps. Intact residuals gained -0.05488 eV over intact raw XRD, with a +0.01628 eV pairing shift and a +0.07116 eV change in mapped regret. In pool Zn–Sn–N C, composition EI regret was 0.34987 eV. Raw XRD gained -0.06663 eV over composition and -0.06094 eV over its maps. Residuals gained -0.05200 eV over composition and -0.02397 eV over their maps. Intact residuals gained +0.01463 eV over intact raw XRD, with a +0.03697 eV pairing shift and a +0.02234 eV change in mapped regret. In pool Zn–Sn–N D, composition EI regret was 0.33650 eV. Raw XRD gained +0.00325 eV over composition and -0.00206 eV over its maps. Residuals gained +0.06225 eV over composition and +0.05137 eV over their maps. Intact residuals gained +0.05900 eV over intact raw XRD, with a +0.05344 eV pairing shift and a -0.00556 eV change in mapped regret. In pool Co–Sn–Ta A, composition EI regret was 0.47700 eV. Raw XRD gained -0.32412 eV over composition and +0.10516 eV over its maps. Residuals gained -0.32412 eV over composition and -0.12381 eV over their maps. Intact residuals gained +0.00000 eV over intact raw XRD, with a -0.22897 eV pairing shift and a -0.22897 eV change in mapped regret. In pool Co–Sn–Ta B, composition EI regret was 0.01625 eV. Raw XRD gained +0.01450 eV over composition and -0.00038 eV over its maps. Residuals gained +0.01475 eV over composition and -0.00019 eV over their maps. Intact residuals gained +0.00025 eV over intact raw XRD, with a +0.00019 eV pairing shift and a -0.00006 eV change in mapped regret. The joint practical criterion was met in 1 of 12 task and representation combinations. Residual XRD met the practical and incremental criteria together in 1 of six tasks. In Zn–Sn–N D, the residua"
+      }
+    },
+    {
+      "id": "p5:e103:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 103,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-residual-xrd-heldout-transfer/FINDINGS.md",
+        "github_commit": "cafa4e88c8d186ab414b344171f2ab57a025046e",
+        "report_sha256": "0fbb2696e6487d44aca19fe0a34fdd494939fec0ad4a52ee454e26d189aaa34a",
+        "independent_audit_sha256": "853f81b2dd9b12e3771ad6881e74bbd0872dd3e81fc883337b914467794cfadc",
+        "table_scope": "Audited final-regret means and criteria are included. Exact full omissions and per-start evidence are preserved in the linked numbered publication.",
+        "reviewed_overview": "Experiment 103 completed 528 measured replays comparing composition-residual XRD with raw XRD on four measured holdouts disjoint from the E102 inputs. In pool Zn–Sn–N A, composition EI regret was 0.01100 eV. Raw XRD gained +0.00933 eV over composition and +0.00946 eV over its maps. Residuals gained +0.00933 eV over composition and +0.01210 eV over their maps. Intact residuals gained +0.00000 eV over intact raw XRD, with a +0.00265 eV pairing shift and a +0.00265 eV change in mapped regret. In pool Cr–Mn–O A, composition EI regret was 0.07533 eV. Raw XRD gained -0.00267 eV over composition and -0.00033 eV over its maps. Residuals gained +0.00892 eV over composition and +0.00394 eV over their maps. Intact residuals gained +0.01158 eV over intact raw XRD, with a +0.00427 eV pairing shift and a -0.00731 eV change in mapped regret. In pool Cr–Mn–O B, composition EI regret was 0.01358 eV. Raw XRD gained +0.00367 eV over composition and +0.01202 eV over its maps. Residuals gained -0.00017 eV over composition and +0.00517 eV over their maps. Intact residuals gained -0.00383 eV over intact raw XRD, with a -0.00685 eV pairing shift and a -0.00302 eV change in mapped regret. In pool Co–Sn–Ta A, composition EI regret was 0.00017 eV. Raw XRD gained -0.00033 eV over composition and +0.00033 eV over its maps. Residuals gained -0.00042 eV over composition and +0.00021 eV over their maps. Intact residuals gained -0.00008 eV over intact raw XRD, with a -0.00012 eV pairing shift and a -0.00004 eV change in mapped regret. The joint practical criterion was met in 0 of 8 task and representation combinations. Residual XRD met the practical and incremental criteria together in 0 of four tasks. Composition regret exceeded 0.05 eV in 1 of four tasks. The preregistered source-only reconstruction score was positive in 15 of 48 starts. Within-task residual-over-raw gains were higher in the positive stratum in 3 of the 3 tasks with both strata represented. Equal-task gains for residual XRD were +0.00442 eV over composition, +0.00192 eV over raw, and +0.00535 eV over matched maps."
+      }
+    },
+    {
+      "id": "p5:e104:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 104,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-six-scan-residual-xrd-choice/FINDINGS.md",
+        "github_commit": "623191796bc96abcfdabb1b6d020424b9cc39da0",
+        "report_sha256": "192b6c9b2bb9ab1fdc5a4643a3a99acf03b5ccb0413cd8f52e98ed164669fcb6",
+        "independent_audit_sha256": "9a2a5001ff9cacc2394ac8462d86ce14e01c07506cd71709486757cf0dfb329e",
+        "table_scope": "Full exact terminal and sensitivity tables are in the linked published report.",
+        "reviewed_overview": "Experiment 104 tested the frozen six-scan choice between raw and composition-residual XRD on ten archived tasks. The rule met the practical criterion on 2 of 10 tasks and beat both fixed fits on 0. Its incremental criterion over raw was met on 2 tasks. Composition left more than 0.05 eV of mean regret on 7 tasks, and 7 tasks showed both intact score signs across their five starting sets. Equal-task gains were -0.03606 eV over composition, +0.00070 eV over fixed raw, -0.00320 eV over fixed residual, and +0.00254 eV over independently scored matched controls. The practical tasks were Zn–Sn–N A and Zn–Sn–N C. In 1 of them the result survived all single-start and single-map omissions. The rule tied fixed raw and fixed residual in Zn–Sn–N A. The rule tied fixed residual in Zn–Sn–N C. Across the 7 mixed-sign tasks, the mean within-task difference in fixed residual-over-raw gain between positive and nonpositive scores was -0.01699 eV."
+      }
+    },
+    {
+      "id": "p5:e105:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 105,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cross-material-xrd-gate-calibration/FINDINGS.md",
+        "primary_contrasts_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-cross-material-xrd-gate-calibration/result/evidence/primary_contrasts.json",
+        "primary_contrasts_sha256": "94b0bd9c5bbe4b63954cd41a3a8760bc41a6aebc6531a7ab7a0932d7543528c0",
+        "github_commit": "9ba63bedfe286f95ec5ceef5f2ddf5e0dfb61608",
+        "report_sha256": "557647d86704e540f23dd09970204ec1563198f288c00d9a98c3f82dc18fa6d0",
+        "independent_audit_sha256": "4b73f9a782b2afa05f8fda72619aab41050a41d00285cbac17ae7fd7120ee46d",
+        "terminal_task_means": [
+          {
+            "cohort_id": "znsnn",
+            "pool_index": 0,
+            "mean_contrasts_eV": {
+              "calibrated_minus_raw_pairing": 0.030406249999999982,
+              "calibrated_minus_raw_shuffle_regret": -0.06871874999999998,
+              "calibrated_minus_zero_pairing": 0.0,
+              "calibrated_minus_zero_shuffle_regret": 0.0,
+              "calibrated_over_composition": 0.0,
+              "calibrated_over_raw": 0.09912499999999996,
+              "calibrated_over_zero": 0.0,
+              "calibrated_pairing": 0.0,
+              "raw_over_composition": -0.09912499999999996,
+              "raw_pairing": -0.030406249999999982,
+              "zero_minus_raw_pairing": 0.030406249999999982,
+              "zero_minus_raw_shuffle_regret": -0.06871874999999998,
+              "zero_over_composition": 0.0,
+              "zero_over_raw": 0.09912499999999996,
+              "zero_pairing": 0.0
+            },
+            "criteria": {
+              "calibrated_practical": false,
+              "calibrated_transfer": false,
+              "raw_practical": false,
+              "zero_practical": false
+            }
+          },
+          {
+            "cohort_id": "znsnn",
+            "pool_index": 1,
+            "mean_contrasts_eV": {
+              "calibrated_minus_raw_pairing": 0.10665625000000002,
+              "calibrated_minus_raw_shuffle_regret": 0.02015625,
+              "calibrated_minus_zero_pairing": 0.05728125000000002,
+              "calibrated_minus_zero_shuffle_regret": 0.05728125000000002,
+              "calibrated_over_composition": 0.0,
+              "calibrated_over_raw": 0.08650000000000002,
+              "calibrated_over_zero": 0.0,
+              "calibrated_pairing": 0.0,
+              "raw_over_composition": -0.08650000000000002,
+              "raw_pairing": -0.10665625000000002,
+              "zero_minus_raw_pairing": 0.049375,
+              "zero_minus_raw_shuffle_regret": -0.03712500000000002,
+              "zero_over_composition": 0.0,
+              "zero_over_raw": 0.08650000000000002,
+              "zero_pairing": -0.05728125000000002
+            },
+            "criteria": {
+              "calibrated_practical": false,
+              "calibrated_transfer": false,
+              "raw_practical": false,
+              "zero_practical": false
+            }
+          },
+          {
+            "cohort_id": "znsnn",
+            "pool_index": 2,
+            "mean_contrasts_eV": {
+              "calibrated_minus_raw_pairing": -0.043562500000000046,
+              "calibrated_minus_raw_shuffle_regret": -0.00993750000000003,
+              "calibrated_minus_zero_pairing": -0.01921875000000002,
+              "calibrated_minus_zero_shuffle_regret": -0.02284375000000001,
+              "calibrated_over_composition": 0.0,
+              "calibrated_over_raw": -0.033625000000000016,
+              "calibrated_over_zero": 0.0036249999999999893,
+              "calibrated_pairing": 0.0,
+              "raw_over_composition": 0.033625000000000016,
+              "raw_pairing": 0.043562500000000046,
+              "zero_minus_raw_pairing": -0.024343750000000025,
+              "zero_minus_raw_shuffle_regret": 0.01290624999999998,
+              "zero_over_composition": -0.0036249999999999893,
+              "zero_over_raw": -0.037250000000000005,
+              "zero_pairing": 0.01921875000000002
+            },
+            "criteria": {
+              "calibrated_practical": false,
+              "calibrated_transfer": false,
+              "raw_practical": false,
+              "zero_practical": false
+            }
+          },
+          {
+            "cohort_id": "znsnn",
+            "pool_index": 3,
+            "mean_contrasts_eV": {
+              "calibrated_minus_raw_pairing": 0.023062499999999986,
+              "calibrated_minus_raw_shuffle_regret": 0.05731249999999999,
+              "calibrated_minus_zero_pairing": 0.013000000000000012,
+              "calibrated_minus_zero_shuffle_regret": 0.0040000000000000036,
+              "calibrated_over_composition": 0.0,
+              "calibrated_over_raw": -0.03425,
+              "calibrated_over_zero": 0.009000000000000008,
+              "calibrated_pairing": 0.0,
+              "raw_over_composition": 0.03425,
+              "raw_pairing": -0.023062499999999986,
+              "zero_minus_raw_pairing": 0.010062499999999974,
+              "zero_minus_raw_shuffle_regret": 0.053312499999999985,
+              "zero_over_composition": -0.009000000000000008,
+              "zero_over_raw": -0.04325000000000001,
+              "zero_pairing": -0.013000000000000012
+            },
+            "criteria": {
+              "calibrated_practical": false,
+              "calibrated_transfer": false,
+              "raw_practical": false,
+              "zero_practical": false
+            }
+          },
+          {
+            "cohort_id": "cosnta",
+            "pool_index": 4,
+            "mean_contrasts_eV": {
+              "calibrated_minus_raw_pairing": -0.022062500000000013,
+              "calibrated_minus_raw_shuffle_regret": -0.018687499999999996,
+              "calibrated_minus_zero_pairing": 0.007093749999999982,
+              "calibrated_minus_zero_shuffle_regret": -0.0011562499999999976,
+              "calibrated_over_composition": 0.0,
+              "calibrated_over_raw": -0.003375000000000017,
+              "calibrated_over_zero": 0.00824999999999998,
+              "calibrated_pairing": 0.0,
+              "raw_over_composition": 0.003375000000000017,
+              "raw_pairing": 0.022062500000000013,
+              "zero_minus_raw_pairing": -0.029156249999999995,
+              "zero_minus_raw_shuffle_regret": -0.017531249999999998,
+              "zero_over_composition": -0.00824999999999998,
+              "zero_over_raw": -0.011624999999999996,
+              "zero_pairing": -0.007093749999999982
+            },
+            "criteria": {
+              "calibrated_practical": false,
+              "calibrated_transfer": false,
+              "raw_practical": false,
+              "zero_practical": false
+            }
+          },
+          {
+            "cohort_id": "cosnta",
+            "pool_index": 5,
+            "mean_contrasts_eV": {
+              "calibrated_minus_raw_pairing": 0.00031250000000004885,
+              "calibrated_minus_raw_shuffle_regret": 0.014062500000000033,
+              "calibrated_minus_zero_pairing": -0.003374999999999989,
+              "calibrated_minus_zero_shuffle_regret": 0.010374999999999995,
+              "calibrated_over_composition": 0.0,
+              "calibrated_over_raw": -0.013749999999999984,
+              "calibrated_over_zero": -0.013749999999999984,
+              "calibrated_pairing": 0.0,
+              "raw_over_composition": 0.013749999999999984,
+              "raw_pairing": -0.00031250000000004885,
+              "zero_minus_raw_pairing": 0.003687500000000038,
+              "zero_minus_raw_shuffle_regret": 0.003687500000000038,
+              "zero_over_composition": 0.013749999999999984,
+              "zero_over_raw": 0.0,
+              "zero_pairing": 0.003374999999999989
+            },
+            "criteria": {
+              "calibrated_practical": false,
+              "calibrated_transfer": false,
+              "raw_practical": false,
+              "zero_practical": false
+            }
+          },
+          {
+            "cohort_id": "conizno",
+            "pool_index": 6,
+            "mean_contrasts_eV": {
+              "calibrated_minus_raw_pairing": 0.019999999999999962,
+              "calibrated_minus_raw_shuffle_regret": -0.027249999999999996,
+              "calibrated_minus_zero_pairing": 0.019999999999999962,
+              "calibrated_minus_zero_shuffle_regret": -0.027249999999999996,
+              "calibrated_over_composition": 0.0,
+              "calibrated_over_raw": 0.04724999999999996,
+              "calibrated_over_zero": 0.04724999999999996,
+              "calibrated_pairing": 0.0,
+              "raw_over_composition": -0.04724999999999996,
+              "raw_pairing": -0.019999999999999962,
+              "zero_minus_raw_pairing": 0.0,
+              "zero_minus_raw_shuffle_regret": 0.0,
+              "zero_over_composition": -0.04724999999999996,
+              "zero_over_raw": 0.0,
+              "zero_pairing": -0.019999999999999962
+            },
+            "criteria": {
+              "calibrated_practical": false,
+              "calibrated_transfer": false,
+              "raw_practical": false,
+              "zero_practical": false
+            }
+          },
+          {
+            "cohort_id": "conizno",
+            "pool_index": 7,
+            "mean_contrasts_eV": {
+              "calibrated_minus_raw_pairing": 0.0,
+              "calibrated_minus_raw_shuffle_regret": 0.0,
+              "calibrated_minus_zero_pairing": 0.0,
+              "calibrated_minus_zero_shuffle_regret": 0.0,
+              "calibrated_over_composition": 0.0,
+              "calibrated_over_raw": 0.0,
+              "calibrated_over_zero": 0.0,
+              "calibrated_pairing": 0.0,
+              "raw_over_composition": 0.0,
+              "raw_pairing": 0.0,
+              "zero_minus_raw_pairing": 0.0,
+              "zero_minus_raw_shuffle_regret": 0.0,
+              "zero_over_composition": 0.0,
+              "zero_over_raw": 0.0,
+              "zero_pairing": 0.0
+            },
+            "criteria": {
+              "calibrated_practical": false,
+              "calibrated_transfer": false,
+              "raw_practical": false,
+              "zero_practical": false
+            }
+          },
+          {
+            "cohort_id": "conizno",
+            "pool_index": 8,
+            "mean_contrasts_eV": {
+              "calibrated_minus_raw_pairing": 0.016156250000000025,
+              "calibrated_minus_raw_shuffle_regret": -0.0394687499999999,
+              "calibrated_minus_zero_pairing": 0.016156250000000025,
+              "calibrated_minus_zero_shuffle_regret": -0.0394687499999999,
+              "calibrated_over_composition": 0.0,
+              "calibrated_over_raw": 0.055624999999999925,
+              "calibrated_over_zero": 0.055624999999999925,
+              "calibrated_pairing": 0.0,
+              "raw_over_composition": -0.055624999999999925,
+              "raw_pairing": -0.016156250000000025,
+              "zero_minus_raw_pairing": 0.0,
+              "zero_minus_raw_shuffle_regret": 0.0,
+              "zero_over_composition": -0.055624999999999925,
+              "zero_over_raw": 0.0,
+              "zero_pairing": -0.016156250000000025
+            },
+            "criteria": {
+              "calibrated_practical": false,
+              "calibrated_transfer": false,
+              "raw_practical": false,
+              "zero_practical": false
+            }
+          },
+          {
+            "cohort_id": "conizno",
+            "pool_index": 9,
+            "mean_contrasts_eV": {
+              "calibrated_minus_raw_pairing": -0.021312499999999998,
+              "calibrated_minus_raw_shuffle_regret": 0.0049374999999999974,
+              "calibrated_minus_zero_pairing": -0.003124999999999989,
+              "calibrated_minus_zero_shuffle_regret": 0.0005000000000000004,
+              "calibrated_over_composition": 0.0,
+              "calibrated_over_raw": -0.026249999999999996,
+              "calibrated_over_zero": -0.0036249999999999893,
+              "calibrated_pairing": 0.0,
+              "raw_over_composition": 0.026249999999999996,
+              "raw_pairing": 0.021312499999999998,
+              "zero_minus_raw_pairing": -0.01818750000000001,
+              "zero_minus_raw_shuffle_regret": 0.004437499999999997,
+              "zero_over_composition": 0.0036249999999999893,
+              "zero_over_raw": -0.022625000000000006,
+              "zero_pairing": 0.003124999999999989
+            },
+            "criteria": {
+              "calibrated_practical": false,
+              "calibrated_transfer": false,
+              "raw_practical": false,
+              "zero_practical": false
+            }
+          },
+          {
+            "cohort_id": "conizno",
+            "pool_index": 10,
+            "mean_contrasts_eV": {
+              "calibrated_minus_raw_pairing": -0.010781250000000006,
+              "calibrated_minus_raw_shuffle_regret": 0.010593750000000027,
+              "calibrated_minus_zero_pairing": -0.004812499999999997,
+              "calibrated_minus_zero_shuffle_regret": -0.004812499999999997,
+              "calibrated_over_composition": 0.0,
+              "calibrated_over_raw": -0.021375000000000033,
+              "calibrated_over_zero": 0.0,
+              "calibrated_pairing": 0.0,
+              "raw_over_composition": 0.021375000000000033,
+              "raw_pairing": 0.010781250000000006,
+              "zero_minus_raw_pairing": -0.005968750000000009,
+              "zero_minus_raw_shuffle_regret": 0.015406250000000024,
+              "zero_over_composition": 0.0,
+              "zero_over_raw": -0.021375000000000033,
+              "zero_pairing": 0.004812499999999997
+            },
+            "criteria": {
+              "calibrated_practical": false,
+              "calibrated_transfer": false,
+              "raw_practical": false,
+              "zero_practical": false
+            }
+          },
+          {
+            "cohort_id": "conizno",
+            "pool_index": 11,
+            "mean_contrasts_eV": {
+              "calibrated_minus_raw_pairing": -0.0049062500000000425,
+              "calibrated_minus_raw_shuffle_regret": -0.006906250000000044,
+              "calibrated_minus_zero_pairing": -0.0003750000000000281,
+              "calibrated_minus_zero_shuffle_regret": -0.0015000000000000152,
+              "calibrated_over_composition": 0.0,
+              "calibrated_over_raw": 0.0020000000000000018,
+              "calibrated_over_zero": 0.0011249999999999871,
+              "calibrated_pairing": 0.0,
+              "raw_over_composition": -0.0020000000000000018,
+              "raw_pairing": 0.0049062500000000425,
+              "zero_minus_raw_pairing": -0.004531250000000014,
+              "zero_minus_raw_shuffle_regret": -0.005406250000000029,
+              "zero_over_composition": -0.0011249999999999871,
+              "zero_over_raw": 0.0008750000000000147,
+              "zero_pairing": 0.0003750000000000281
+            },
+            "criteria": {
+              "calibrated_practical": false,
+              "calibrated_transfer": false,
+              "raw_practical": false,
+              "zero_practical": false
+            }
+          }
+        ],
+        "table_scope": "Full exact terminal and sensitivity tables are in the linked published report.",
+        "reviewed_overview": "Experiment 105 calibrated the E99 six-pair cutoff on two materials and tested it on the third in each of three folds. The frozen choices were composition only for Zn–Sn–N, composition only for Co–Sn–Ta, composition only for Co–Ni–Zn–O. Calibration improved mean final regret over zero cutoff on 6 of 12 tasks. It met its practical criterion in 0 tasks and met that criterion together with a gain over zero in 0 tasks. Across whole-material means, 0 of 3 met the joint transfer criterion. In 0 tasks the latter conclusion survived every single-start and single-map omission. Across material means weighted equally, calibration gained +0.00571 eV over zero and +0.00000 eV over composition."
+      }
+    },
+    {
+      "id": "p5:e106:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 106,
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-six-pair-xrd-coverage-blind-spot/FINDINGS.md",
+        "primary_contrasts_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-six-pair-xrd-coverage-blind-spot/result/evidence/primary_contrasts.json",
+        "primary_contrasts_sha256": "fcf89b56dbec28e91fafe8325511af53b12684f3d348666d13873aa1981c4d3c",
+        "github_commit": "1650c779502820dac1319fb637489cf5ae8189b3",
+        "report_sha256": "aa16d2c8621d0348c9e94cf40627b005137311f1495c397bac10c234d897a09f",
+        "independent_audit_sha256": "0dbc088bff70036225083d593cd5806917a73423c2de9e84791bcb40a1c26d2d",
+        "terminal_outcome": "# Experiment 106 findings\n\nExperiment 106 found identical gate decisions for the informative and independent sources in all 512 pairs of panel-only worlds. With dispersed starts, the informative gate used structure in 280/512 worlds and its independent-source control did so in 156/512. The dispersed-minus-panel changes in the gate's mean terminal gains were +0.00150 target SD over composition and -0.00812 over the matched independent source. These results did not meet the joint coverage criterion. For dispersed starts, practical gain at 20 measurements was supported for the exact-covariance benchmark, excluded for the pooled learner and excluded for the gate.\n\n![Final-regret gains under panel-only and dispersed starts](e106_results.png)\n\nAll optimization effects use confirmed simple regret after 20 property observations, including the six starting observations. Effects below are expressed in generating-target standard deviations. Positive gains favor the named policy. Brackets are pointwise 95% intervals from 20,000 whole-world paired resamples. Practical support requires both lower bounds above 0.05. An upper bound below 0.05 for either comparison excludes the joint practical result. The dashed line in the figure marks that margin.\n\n| Start schedule | Policy | Gain over composition | Gain over matched independent source | Joint practical result |\n|---|---|---:|---:|---|\n| Panel-only | Exact covariance | +0.05316 [+0.02673, +0.07937] | +0.05316 [+0.02673, +0.07937] | Unresolved |\n| Panel-only | Pooled learner | -0.00245 [-0.03429, +0.02887] | +0.01582 [-0.01499, +0.04603] | Excluded |\n| Panel-only | Six-pair gate | +0.00092 [-0.01981, +0.02208] | +0.02439 [+0.00441, +0.04478] | Excluded |\n| Dispersed | Exact covariance | +0.08101 [+0.05745, +0.10546] | +0.08101 [+0.05745, +0.10546] | Supported |\n| Dispersed | Pooled learner | -0.00149 [-0.02713, +0.02510] | +0.02671 [-0.00191, +0.05553] | Excluded |\n| Dispersed | Six-pair gate | +0.00241 [-0.01737, +0.02236] | +0.01627 [-0.00590, +0.03887] | Excluded |\n\nThe informative and independent worlds share their entire target field, the source marginal covariance, and the exact paid panel inputs. The dispersed schedule changes the initial property and source locations. All methods within a schedule use its own matched baseline. The independently executed zero-cross-covariance benchmark equals composition on every world and schedule, so the two gain columns for exact covariance express the same comparison.\n\n| Start schedule | Informative choices using structure | Independent choices using structure | Paired difference (percentage points) |\n|---|---:|---:|---:|\n| Panel-only | 184/512 | 184/512 | +0.00000 [+0.00000, +0.00000] |\n| Dispersed | 280/512 | 156/512 | +24.21875 [+18.55469, +29.88281] |\n\nThe coverage criterion requires positive lower bounds for dispersed adoption discrimination and for both dispersed-minus-panel gate-gain changes. Adoption is a diagnostic of the six-pair decision. The design measures optimization through final regret.\n\n| Terminal diagnostic | Panel-only | Dispersed | Dispersed minus panel |\n|---|---:|---:|---:|\n| Composition final regret | +0.22416 [+0.19442, +0.25570] | +0.19796 [+0.16876, +0.22857] | -0.02620 [-0.06381, +0.01073] |\n| Independent pooled learner over composition | -0.01827 [-0.04766, +0.01069] | -0.02820 [-0.05394, -0.00266] | -0.00994 [-0.04920, +0.02912] |\n| Independently gated control over composition | -0.02347 [-0.04323, -0.00426] | -0.01385 [-0.02940, +0.00022] | +0.00962 [-0.01547, +0.03409] |\n| Exact covariance over pooled learner | +0.05561 [+0.02592, +0.08607] | +0.08250 [+0.05559, +0.11045] | +0.02689 [-0.01104, +0.06560] |\n| Exact covariance over gate | +0.05225 [+0.02352, +0.08064] | +0.07859 [+0.05407, +0.10350] | +0.02635 [-0.01029, +0.06409] |\n| Gate over pooled learner | +0.00336 [-0.02028, +0.02785] | +0.00390 [-0.01298, +0.02070] | +0.00054 [-0.02741, +0.02847] |\n| Gate over composition | +0.00092 [-0.01981, +0.02208] | +0.00241 [-0.01737, +0.02236] | +0.00150 [-0.02778, +0.03022] |\n| Gate over matched independent source | +0.02439 [+0.00441, +0.04478] | +0.01627 [-0.00590, +0.03887] | -0.00812 [-0.03828, +0.02201] |\n\n| Policy | Panel-only mean final regret | Dispersed mean final regret |\n|---|---:|---:|\n| Composition EI | 0.22416 | 0.19796 |\n| Exact covariance | 0.17100 | 0.11695 |\n| Known-zero control | 0.22416 | 0.19796 |\n| Pooled learner | 0.22661 | 0.19945 |\n| Pooled independent control | 0.24243 | 0.22616 |\n| Six-pair gate | 0.22324 | 0.19555 |\n| Independently gated control | 0.24763 | 0.21181 |\n\nThis controlled generator shows the limits of the paid panel under its specified conditional covariance. The exact-covariance policy uses generator information. The learner and gate use acquired values. The synthetic result leaves measured-material transfer open. [Design](DESIGN.md) · [Data provenance](DATA_PROVENANCE.md) · [Independent review](POST_RUN_REVIEW.md)\n\n[Exact terminal contrasts](result/evidence/primary_contrasts.json) · [Evidence archive](../../artifacts/p5-experiment-0106-six-pair-xrd-coverage-blind-spot.zip)",
+        "table_scope": "Full exact terminal and sensitivity tables are in the linked published report."
+      }
+    },
+    {
+      "id": "p5:e107:reviewed-design",
+      "kind": "diagnostic",
+      "details": {
+        "accepted_plan": "# P5 E107 candidate study\n\n## Question and primary comparison\n\nDoes increasing the number of paid initial experiments change whether concurrent diffraction helps Bayesian optimization? Test six, ten, and fifteen initial experiments on the same finite recipe registry. Start adaptive BO immediately after each initial set and stop at **20 distinct paid properties**. The three arms therefore have fourteen, ten, and five adaptive queries respectively. A gain difference across initial budgets answers whether the resulting complete policies differ. It combines extra initial evidence with the shorter adaptive phase.\n\nThe prespecified main comparison uses the same nested initial order across synthesis dimensions. All source policies have a paired synthesis-only EI comparator for their particular budget and start geometry. The sole BO efficacy endpoint is final confirmed simple regret at 20.\n\n## Fixed public recipes, dimensions, and starting conditions\n\nUse one 192-recipe registry with canonical integer IDs and six continuous coordinates in `[0,1]`. Generate a six-dimensional digitally scrambled Sobol design once. Take the first 192 rows of a fixed 256-point block. Freeze its algorithm, scramble seed and exact file hash before generating any scientific worlds. All cells use these IDs and the same finite candidate set. Coordinates are synthetic normalized synthesis factors and have no material-specific units.\n\n| Cell | Coordinates governing the physical field | Coordinates available to fitted policies | Paid start order |\n|---|---|---|---|\n| Two active | First two | First two | Common |\n| Six recorded, two active | First two, with four inert process settings | All six | Common |\n| Six active | All six | All six | Common |\n| Six active, confined starts | All six, same physical world as the six-active common cell | All six | Confined |\n\nThe first two cells have bit-identical target and spectrum arrays for each world and source law. Only the fitted geometry changes when the four inert factors are visible. In the last two cells, the physical world and fitted geometry are identical and only the starts change. Moving from two to six active factors changes the data-generating spatial covariance. The experiment cannot change intrinsic dimension while keeping the same entire target field and spatial neighborhoods. An outcome-free unit check expands the first two centered coordinates through a fixed orthonormal 6-by-2 embedding and verifies that the same Euclidean design, kernel and acquired-only predictions are invariant to a redundant isometric representation. This check does not add a BO arm.\n\nPer world, select an anchor uniformly from the fixed public recipe subset with third coordinate at most 0.35. Starting there, build one public greedy maximin order through fifteen sites using the full six-coordinate Euclidean distances and the lowest canonical ID at a tie. Its first six, ten and fifteen sites are the complete nested initial sets, **identical across the three main cells**. The confined cell uses the same anchor and algorithm restricted to that third-coordinate subset. The third coordinate can affect latent-field geometry and has no direct term in the diffraction mean or line width. BO may query the whole pool after any registered prefix. Start design uses no spectrum, source, property, or inferred field value. The full recipe registry is used for experimental matching even where the low-dimensional fitted policy sees only two coordinates.\n\nReport public median and 90th-percentile nearest-start distance for unbought sites, mean maximum short-kernel similarity to a paid start, and effective covariance rank. Compute them in both the generating and model-supplied spaces. Also report paid support along the first two coordinates for the confined and covered schedules. These diagnostics describe the starts without filtering tasks or scoring optimization.\n\n## Data-generating fields and controls\n\nFor active dimension `d`, form broad and short Gaussian kernels `L_d` and `H_d` using Euclidean recipe distances. The broad length is the median positive pairwise distance in the **generating** coordinates. The short length is one quarter of that median. For each covariance use `(exp(-r²/(2ℓ²)) + 10⁻⁸ I)/(1+10⁻⁸)` with the diagonal term applied only on the diagonal. This matches the fixed P5 broad/short kernel construction and gives unit diagonals. The fitted banks apply the same construction to their visible coordinates. No length is selected from targets or measured spectra.\n\nDraw independent zero-mean fields `F_d ~ N(0,L_d)`, `W_d ~ N(0,H_d)` and `U_d ~ N(0,H_d)`. Share their underlying white innovations between dimensions and reconstruct each geometry using its fixed covariance factors. Define the property and paired source strengths as\n\n```text\nY_d = (F_d + W_d) / sqrt(2)\nS_informative = 0.96 W_d + 0.28 U_d\nS_independent = U_d\n```\n\nHere `Y_d` is identical between the two source laws. Each source has exactly marginal covariance `H_d`. The informative cross-covariance is `0.96 H_d/sqrt(2)`. The independent source is independent of the **entire** target vector given the fixed public recipe design. Applying the same diffraction forward transform and the same recipe-dependent mean and independent nuisance laws to both sources preserves equality of the source marginal distributions and preserves conditional independence in the null. This permits spectra to predict recipe information in the null without carrying target residual information beyond the public recipes.\n\nAdd one target-blind local shuffle of the realized informative spectra per world and generating geometry as a secondary control. Sort and bisect by the widest active coordinate, breaking axis ties by the lowest coordinate and coordinate ties by canonical ID, until each leaf has at most eight sites. Derange within each leaf and keep the same map for both representations, all initial budgets, and both coverage schedules that share this geometry. The two matched physical cells share their maps exactly. The shuffle exposes the informational sensitivity to donor identity. Nearby donors can still share useful spatial structure, so the exact independent law is the primary null.\n\n## Common diffraction forward model\n\nEvery spectrum uses **661 channels** at `2θ = 19 + 0.05 j` degrees for `j=0,…,660`. Use the same two invented powder phases and the same six nominal reflections at every synthesis dimension. Phase A has centers `[24.2, 31.5, 43.8]°` with relative areas `[0.50, 0.30, 0.20]`. Phase B has `[27.2, 35.7, 47.4]°` with relative areas `[0.50, 0.35, 0.15]`. Use the same function of the source in each law. The phase-A fraction is `logistic(0.7 S + 1.2(x1−0.5) − 0.4(x2−0.5))` and the phase-B fraction is the complement.\n\nUse a discretely unit-area pseudo-Voigt profile for each reflection with fixed mixing fraction 0.35. For offset `δ` and full width at half maximum `w`, normalize the shape `0.65 exp(−4 ln(2) (δ/w)²) + 0.35/(1+4(δ/w)²)` on the recorded axis. Shift all peaks in a scan by the sum of a composition shift `0.16(x2−0.5)°`, a world zero-offset `0.02 clip(Z_world,−3,3)°`, and a specimen shift `0.015 clip(Z_shift,i,−3,3)°`. Use per-scan width `0.18 + 0.08 x1 + 0.02 |clip(Z_width,i,−3,3)|` degrees. Multiply the reference line areas by `exp(0.25 clip(Z_texture,i,r,−3,3))` for independent line texture and renormalize within each phase. Draw the indexed nuisance variables independently as standard normals and share `Z_world` over the entire corresponding world. The fixed mean composition effects are identical under informative and independent laws.\n\nLet `t=(2θ−19)/33`. Use a positive background `35 exp(0.30 clip(Z_background,i,−3,3)) [1 + 0.25(2t−1) + 0.20 exp(−((2θ−28)/3)²/2)]` counts per channel. Add the mixture of unit-area phase patterns with total signal `30000 exp(0.25 clip(Z_flux,i,−3,3))`, then draw independent per-channel Poisson counts given the intensities. The background and flux innovations are separate from the other nuisances. Share nuisance draws and pair the counting substreams across source laws. The ambient comparison and the coverage comparison reuse the relevant complete realized physical arrays exactly. Freeze the sampler, dependencies and substream conventions. Never expose the latent phase strengths, counting parameters, or unbought spectra to a deployable policy.\n\nThe simulated profiles include line width, angular drift, texture, background and counting effects. They are controlled patterns for an analysis experiment, with no claimed crystallographic identification or calibration to a real instrument. [International Tables for Crystallography on powder peak profiles](https://onlinelibrary.wiley.com/iucr/itc/Ha/ch3o3v0001/) · [IUCr Rietveld refinement guidelines](https://journals.iucr.org/j/issues/1999/01/00/gl0561/)\n\n## Fixed and start-learned representations\n\nThe **a priori descriptor** is one log ratio of total phase-A to phase-B peak areas. For each of the six registered reflections use the inclusive ±0.35° window and two sidebands from 0.50° through 0.75° from the center. Linearly interpolate the two sideband mean count levels at their mean angular locations within the central window. Sum the positive net counts per line, and then across each phase. The feature is `log((1 + A_area)/(1 + B_area))`. Neither the window nor the phase labels, smoothing, constants, or descriptor dimension depend on the campaign outcomes, active dimension, or number of starts. The recipe-dependent phase mean remains in the observed spectra under both source laws. Treat the fixed physical descriptor as a favorable calibration prior, as if the phase windows were already known from independent characterization.\n\nThe **start-learned descriptor** is one PCA score from unit-area-normalized raw scans. Keep an all-zero count scan as a zero vector and retain its paid property. Fit PCA using the `s` scans actually received during the matched initial prefix, without their properties. Use centered SVD, orient by the largest absolute basis entry with lowest-channel tie, and freeze the fitted origin and basis through observation 20. Fit the location and scale of the scalar descriptor on the same paid prefix for both representation families, and freeze those scalars. If the initial scalar scale is at most `10⁻¹²`, take the exact synthesis-only path. The informative, independent and shuffled paths fit their own prefix transform. No family learns its feature from the test corpus, full candidate pool or past campaign outcomes. This contrast measures fixed physical knowledge versus finite-start unsupervised representation learning. The feature families have different inductive biases.\n\n## Policies and acquisition accounting\n\nRun seven fixed policies in each geometry/start-budget cell. The first uses only synthesis coordinates and acquired properties. Each of the two representations runs once with intact informative, independent, and locally shuffled spectra.\n\nUse the same causal, fixed-bank EI after each respective start prefix. The target covariance is `(L+H)/2`, and the nominal source covariance is `H`, where the two banks are computed in the fitted coordinates. Given available paired observations, refit one signed scalar loading by exact conditional Gaussian likelihood on the zero-first grid `[0, −0.2, 0.2, −0.4, 0.4, −0.6, 0.6, −0.8, 0.8, −0.96, 0.96]` with model cross-covariance `ρH/sqrt(2)`. The synthesis-only model uses exact zero loading. Hold the covariance lengths, feature preprocessing and EI rule fixed. Break loading ties by the listed grid order and candidate EI ties by lowest canonical unused ID. Use P5's exact paid-only Gaussian conditioning and terminal accounting without the E106 binary adoption gate.\n\nProvide an evaluator-only latent benchmark in the two six-active start-geometry cells. It uses the true target and source marginal banks and exact cross-covariance. It begins with the same paid prefix as the other policies in its cell. During the adaptive suffix, release `Y` and the scalar pre-instrument `S_informative` at the benchmark's own newly committed sites. All policies receive the identical `Y` whenever they visit the same recipe in the same cell and world. In those two cells the synthesis-only comparator uses the same target bank. The benchmark has extra knowledge of the true source and covariance. Its regret provides a diagnostic for the assumed law and acquisition method.\n\nCommit each candidate before releasing its property and structural observation. In a shuffle, the replay service releases exactly the assigned donor's informative spectrum only after receiver commitment, alongside the receiver's own recipe and property. No donor property or other unbought spectrum enters the policy. The independent audit verifies this receiver-side release in the acquisition tape. Fit, feature extraction and EI may read committed observations only. Scans are available alongside each paid property for policies using structure. The evaluator may compute the archive maximum only for terminal scoring. Retain every path, even when starting coverage is low, the learned source is inactive, or the baseline already reaches the optimum.\n\n## Registered analysis and falsifiable predictions\n\nLet `R_{p,g,s}` be confirmed terminal regret for policy `p`, geometry or coverage cell `g`, and start budget `s`. The regret is the fixed pool's maximum target minus the best target among the policy's twenty observed properties, in generating-target SD. For each representation `m`, define the paired within-world contrasts\n\n```text\nD_m(g,s) = R_synthesis-only(g,s) − R_informative,m(g,s)\nB_m(g,s) = R_independent,m(g,s) − R_informative,m(g,s)\nQ_m(g,s) = R_local-shuffle,m(g,s) − R_informative,m(g,s)\n```\n\nPositive values favor correctly paired measured XRD. Publish all absolute arm means, `D_6, D_10, D_15` and `B_6, B_10, B_15`, both adjacent changes `D_10−D_6`, `D_15−D_10`, `B_10−B_6` and `B_15−B_10`, and corresponding `Q` values. Each contrast uses its own synthesis comparator or matched independent control with the same starting set. Retain synthesis-only terminal opportunity as a descriptive bound on possible gain. Report it by cell and budget, and avoid dividing observed gains by near-zero regret.\n\n1. **Larger initial sets.** For each cell and descriptor, compute `R_informative(6)−R_informative(s)` for `s=10,15` directly within each world. A strictly positive lower paired interval bound supports lower absolute final regret. Growth in the XRD advantage additionally requires positive lower bounds for both `D(s)−D(6)` and `B(s)−B(6)`. Calculate 15-versus-6 effects directly from each paired world and retain the adjacent effects. Include absolute paired changes for the synthesis-only baseline to show whether a larger start improves both policies.\n2. **Representation and starting-set interaction.** Test whether the difference between the fixed descriptor and start-trained PCA in matched-source gain shrinks with more starts in the covered six-active cell. The contrast is `[B_fixed(6)−B_PCA(6)]−[B_fixed(15)−B_PCA(15)]` within that cell. A positive lower confidence limit supports narrowing. Check the analogous direct contrast and the six-to-ten and ten-to-fifteen changes. This interaction combines differences in feature learning, coverage and adaptive suffix length. Claims about improved absolute performance use the first comparison.\n3. **Coverage at the same dimensionality and paid cost.** In the two six-active cells, compare covered minus confined `D` and `B` at each start size. Predeclare the six-start fixed-descriptor contrast as the coverage check. Both lower bounds must be positive to support the covered schedule under this law. Compare each arm to its own synthesis-only baseline because the paid property sites differ. The result characterizes these two starting schedules within a fixed physical world. The evaluator benchmark measures whether the true assay can help under each geometry once the initial coverage and horizon are given.\n4. **Ambient geometry and intrinsic activity.** At each start size compare six recorded with two active against two active, using identical fields, start IDs, and spectra. This estimates the effect of adding inert settings to the assumed distance geometry. Separately compare fully six active against two active. That contrast estimates the combined change in the specified intrinsic fields and their spatial geometry at fixed pool size, source law, and measured start order. Report the paired differences in both `D` and `B` and the public coverage diagnostics.\n\nPractical support in each registered geometry, start budget and representation requires both lower 95% bounds for `D` and `B` strictly above 0.05 generating-target SD, using the P5 synthetic criterion. Either upper bound strictly below 0.05 excludes that practical joint result; otherwise it remains unresolved. `Q` is corroborating and may differ from the exact null. The 96 complete worlds are the independent units. Use one common set of 20,000 whole-world bootstrap resamples for all paired effects, linear 2.5% and 97.5% quantiles, and report pointwise intervals. All arm, start-size, law and geometry records for a world stay together. The design does not infer a minimum start count from nonsignificance, a stable threshold from two active dimensions, or a ranking of conditions across untested materials.\n\n## Execution scope and independent checks\n\n- Use 96 complete synthetic worlds. Seven policies across four geometry/coverage cells and three start budgets produce 8,064 full paths. The latent benchmark adds 576, for **8,640 terminal20 paths**, 172,800 paid observations across paths, and 83,520 adaptive decisions. Overlapping prefixes count toward each replay's paid budget. Reuse exact truth arrays in memory only to preserve pairings.\n- Use one candidate worker job with at most eight processes and one BLAS thread per process. Provisional ceiling is 45 worker minutes and 8 GiB aggregate peak RSS, subject to an exact fabricated full-path replay and resource seal before any scientific draws. A packed receipt target of at most 128 bytes per paid event and 384 per adaptive decision, plus 8 MiB for geometry, summaries and audit metadata and 2 MiB for transport, bounds uncompressed data to 64,675,840 bytes. Do not archive every latent or diffraction array. Keep code/environment pins, geometry/seed identities, source hashes, terminal arrays, selected decisions, and enough evidence to regenerate independent audit cases. Store only bootstrap bounds and a pinned reproducibility recipe, rather than all resample matrices.\n- Require an independent audit of the claimed phase/source marginal, handling of nuisance, exact matched-world identities, common nested starts, latent-only evaluator boundary, propensity-free initial design, and every terminal accounting check. On fabricated inputs independently check joint covariances, exact zero-information control, composition/known-zero identity, no unused scan reads, representation fitting only on the paid prefix, no same-index shuffle donor, and equality with dense posterior predictions for sampled steps. Before execution, seal generator version, complete materialization rules, seed namespaces, independent audit sampling and resource bounds. No scientific draw is needed to prepare this design.\n\n## Interpretation and measured complements\n\nThe fixed channels and phase descriptor hold the measurement modality constant while the recipe geometry changes. The simulator still assumes two known powder phases, stationary Gaussian latent fields, one coupling strength and a specific nuisance range. The alternative starts trade early geographic coverage against realistic fixed budgets. Any benefit or failure applies to this controlled setup, and the criterion is a final-regret comparison. It yields a testable shortlist of conditions for a later measured holdout.\n\nKeep measured checks separate. The GPSS source audit verified XRD and conductivity metadata for 352 historically sampled nominal recipes on a common native angle grid. The replay registry and model protocol still need to be frozen. The Sandia Mo study reports XRD and several properties across 27 sputter power/pressure combinations. With only 27 process settings, an exact 20-measurement replay would leave at most seven settings unqueried, so it is a low-dimensional feasibility check on matched inputs. These archives support measured replays within their observed settings. [GPSS source receipt](gpss-source-verification.json) · [Sandia Mo data descriptor](https://www.sandia.gov/research/publications/details/sputter-deposited-mo-thin-films-multimodal-characterization-of-structure-su-2023-04-24/)\n",
+        "native_draft_design": {
+          "methods": [
+            "Controlled synthetic terminal20 replay",
+            "Acquired-only XRD with fixed peak windows and start-only PCA",
+            "Matched independent-spectrum and local-shuffle controls",
+            "Whole-world paired terminal-regret analysis",
+            "Measured GPSS source qualification"
+          ],
+          "controls": [
+            "Main decision rule. For each geometry, each descriptor and each larger prefix s ∈ {10, 15}, compute R_informative(6) − R_informative(s) within each world. A strictly positive lower pointwise 95% bound supports lower absolute terminal regret with s starts. Define D(s) = R_synthesis-only(s) − R_informative(s), B(s) = R_independent(s) − R_informative(s) and Q(s) = R_local-shuffle(s) − R_informative(s), using matched starts and descriptors as applicable. Claim that the XRD advantage grew against both primary comparators only if the lower bounds for D(s) − D(6) and B(s) − B(6) are both strictly positive. Compute every 15-versus-6 interval directly from paired world differences. Retain the 10-versus-6 and 15-versus-10 changes in D, B and Q, and the absolute paired start-size changes for synthesis-only. These tests distinguish a better final XRD policy from a larger advantage caused by a worsening comparator.",
+            "Paid starts and coverage. Freeze canonical IDs and the first 192 rows of one 256-point digitally scrambled six-dimensional Sobol block. In each world draw one anchor uniformly from IDs with third coordinate x3 ≤ 0.35. From that anchor build the common 15-site greedy maximin order in all six public coordinates, breaking distance ties by lowest ID. Use its nested 6-, 10- and 15-site prefixes in all three main cells. For confined starts use the same anchor and algorithm restricted to x3 ≤ 0.35. Start selection reads only public coordinates. After each prefix, EI may choose any unused ID in the full registry. Each start consumes one property observation, leaving exactly 14, 10 or 5 adaptive decisions.",
+            "Geometry. The three main cells are two active factors with two visible, two active factors with six visible, and six active factors with six visible. The first two share bit-identical targets, spectra and start IDs, isolating the effect of inert coordinates on fitted distances. Couple two-active and six-active fields through the same white innovations. Their contrast changes the generating covariance and spatial neighborhoods together. The fourth cell uses confined starts in the identical six-active physical world with the identical fitted geometry. It tests the prescribed schedule change. At each prefix report median and 90th-percentile nearest-start distance for unbought sites, mean maximum short-kernel similarity to a start, and effective covariance rank in generating and fitted spaces. Record paid support along x1 and x2 for both coverage schedules. Pin the rank definition and matrix before use. Check two-dimensional prediction invariance under the registered orthonormal embedding into six coordinates on fabricated inputs.",
+            "Source laws. Use unit-diagonal Gaussian banks L and H with lengths equal to the median positive pairwise distance in generating coordinates and one quarter of that median, respectively. Use the registered 10⁻⁸ diagonal regularization and normalization. Draw independent F ~ N(0,L) and W,U ~ N(0,H). Set Y = (F+W)/√2, S_informative = 0.96W+0.28U and S_independent = U. Both sources have covariance H. Their cross-covariances with Y are 0.96H/√2 and zero, respectively. Apply the same registered two-phase diffraction model on 661 channels at 19+0.05j degrees, j = 0,…,660. Preserve the recipe-dependent phase mean, peak shifts, widths, texture, background, flux and paired Poisson counting substreams. Under the independent law, spectra retain the same distribution given the registry while remaining independent of the entire target vector. Audit that property through the nuisance and counting streams.",
+            "Shuffle control. Within each world and generating geometry, permute the realized informative scans. Recursively bisect on the widest active coordinate to leaves of at most eight IDs, using the registered axis and ID tie rules. Derange donors within each leaf without consulting targets. Freeze the permutation rule and seed, and share the map across descriptors, prefixes and cells with identical physical arrays. On the acquisition tape, receiver commitment must precede release of the receiver’s own property and exactly its mapped donor’s informative scan. The policy cannot read the donor’s property through that assignment or inspect any other unbought scan. Check every receiver–donor mapping for a fixed point. Q measures sensitivity to disturbing the pairing locally. Spatial dependence can preserve some donor signal, so B supplies the exact independent-source comparison.",
+            "Representations. For the fixed feature, use phase-A centers at 24.2°, 31.5° and 43.8° and phase-B centers at 27.2°, 35.7° and 47.4°. Within each inclusive ±0.35° window, subtract the baseline interpolated between the mean counts at the two 0.50°–0.75° sidebands. Sum positive net counts by phase and return log((1+A_area)/(1+B_area)). For PCA, unit-area normalize each received scan, retain an all-zero scan as a zero vector, and fit one centered component using only the arm’s paid prefix scans, without properties. Orient the largest absolute loading positively, breaking ties by lowest channel. Freeze the PCA origin and basis and each descriptor’s prefix-derived location and scale through observation 20. Each source arm fits its own transform. A prefix scale ≤ 10⁻¹² gives the exact synthesis-only path. Pin the scalar scale convention and tied-singular-value rule before execution. The fixed windows assume prior phase knowledge.",
+            "Policies and observation boundary. In every cell and prefix run one synthesis-only policy and, for each descriptor, one informative, one independent and one shuffled policy. Use paid-only EI with target bank (L+H)/2 and source bank H computed in the visible geometry. At each decision fit the signed loading by conditional Gaussian likelihood on the ordered grid [0, −0.2, 0.2, −0.4, 0.4, −0.6, 0.6, −0.8, 0.8, −0.96, 0.96], with cross-covariance ρH/√2. Use exact zero loading for synthesis-only, grid order for likelihood ties and lowest unused ID for EI ties. In each six-active coverage cell add one evaluator-only benchmark with the true covariance. It pays for the shared initial prefix and receives Y and latent pre-instrument S_informative only after committing each of its own IDs, including its adaptive choices. All policies receive identical Y at a shared ID in the same world and cell. Adaptive paths may diverge. The evaluator gap reflects both privileged source quality and covariance knowledge.",
+            "Representation, coverage and dimension contrasts. In the covered six-active cell, test [B_fixed(6)−B_PCA(6)]−[B_fixed(15)−B_PCA(15)]. A strictly positive lower bound supports a narrowing gain gap. Report the D analogue and both adjacent changes. The interaction includes feature learning, coverage and the change from 14 to 5 adaptive choices. PCA regret can worsen even as the gap narrows, so use its absolute-regret contrast for a performance claim. At every prefix report covered-minus-confined D and B using each schedule’s own matched comparators. For the registered six-start fixed-window coverage check, require both lower bounds above zero. At each prefix also report paired D and B differences for six visible versus two visible with two active, and for six active versus two active.",
+            "Inference. Publish absolute terminal-regret means for every arm and all registered paired effects. Use one common set of 20,000 bootstrap resamples of the 96 complete worlds, retaining all policies, starts, laws and geometries together. Use linear 2.5% and 97.5% quantiles for pointwise intervals. Within a cell, prefix and descriptor, practical support requires the lower bounds of both D and B to exceed 0.05 generating-target SD. An upper bound strictly below 0.05 for either excludes that joint practical result. Otherwise it remains unresolved. Report synthesis-only regret as available headroom and retain every world, including zero-headroom, zero-loading and poorly covered cases. Coverage and audit diagnostics are descriptive. Inference is limited to the registered field, source, instrument and schedules.",
+            "Prospective accounting and handoff. The 96 worlds × 4 cells × 3 prefixes × 7 policies give 8,064 deployable paths. The evaluator adds 96 × 2 × 3 = 576 paths. The total is 8,640 terminal20 paths, 172,800 simulated paid property observations and 83,520 adaptive decisions, charging overlapping starts separately to every path. Current review authorizes zero scientific draws, jobs and new physical measurements. Factory preflight would need to seal the registry hash, generator, dependencies, seed namespaces, representation and shuffle conventions, and independent audit cases. A fabricated full-path receipt must verify matched arrays and starts, source marginals, zero-loading identity, prefix-only fits, receiver-side shuffle release, evaluator commitment order, dense-posterior agreement and exact terminal counts. Provisional ceilings are one job, eight processes, one BLAS thread per process, 45 worker minutes, 8 GiB aggregate peak RSS and 64,675,840 uncompressed receipt bytes. Preflight and execution allocation remain separate from scientific draft review.",
+            "Measured companion qualification. The supplied GPSS receipt verifies 352 synthesis-lot IDs, 352 unique normalized nominal-composition–temperature keys, 352 positive publisher-corrected conductivity targets, 352 raw EIS file references and 352 raw XRD scans on one native 8,282-channel axis. XRD and impedance used separate aliquots from the same synthesis lot. Qualification rests on that receipt. A future replay must freeze all 352 IDs, retain every recipe without phase-purity or conductivity filtering, and maximize log10 of the corrected room-temperature conductivity in S/cm. Public pre-query features are normalized nominal elemental fractions and recorded synthesis temperature only. Conductivity, XRD descriptors, raw XRD, EIS, phase fractions and notes stay outside public inputs. Release each property and the applicable scan only after commitment. Reserve batch and provenance for reporting or prespecified sensitivity checks.",
+            "Measured companion protocol and scope. Compare matched nested 6-, 10- and 15-site starts at observation 20 against the best eligible target in the frozen bank. Use one prefix-fitted PCA score on unit-area native scans, frozen through observation 20. The synthetic phase windows lack measured calibration here. Predeclare a target-blind donor derangement minimizing total absolute temperature difference first and total nominal-composition distance second, with canonical-ID tie-breaking. Report donor temperature gaps, including the unavoidable cross-temperature assignment for the singleton 200-degree setting. The archive is one historically adaptive bank with uneven temperature coverage. Sixty composition labels span multiple temperatures, and nominal keys may omit processing differences. Variation across starts measures within-bank sensitivity. Independent physical replication, crossed process-dimensionality effects and transfer to another material remain outside its scope. The measured replay registry and protocol still require a seal."
+          ],
+          "primary_metric": "Confirmed terminal simple regret R20 = max Y over the eligible finite registry minus max Y over the policy’s 20 distinct paid recipe IDs. Report synthetic regret in generating-target SD units (SD = 1) and any separately approved GPSS regret in log10 conductivity units. Only the evaluator may use the registry maximum for terminal scoring. Every efficacy comparison is a paired difference of R20.",
+          "measurement_budget": 0,
+          "stopping_rule": "Stop at prospective design review and GPSS source qualification. Keep E97–E106 closed. The future question to revisit is whether the fixed-feature advantage over start-only PCA narrows from 6 to 15 starts in covered six-active worlds. Record readiness as pass only when a sealed registry and generator, an independently passing fabricated full-path audit within the stated resource ceilings, and a separate researcher-approved scientific allocation are all documented. The audit must verify that the latent benchmark receives its own committed ID’s Y and S_informative after commitment and the shuffle releases exactly the mapped informative scan after receiver commitment. Those receipts and an allocation are absent from this review. Stay stopped while any prerequisite is missing. If separately authorized, stop each synthetic path at exactly 20 distinct paid properties and the study at 96 complete worlds, with no efficacy-driven extension."
+        },
+        "native_draft_review": {
+          "verdict": "ready",
+          "findings": [
+            "The revision resolves all three prior findings. For both 10 and 15 starts, it tests the paired change in absolute informative-policy regret from six starts. A claim that the XRD advantage grew requires positive lower bounds for the gain change against both synthesis-only and independent-spectrum controls. The 15-versus-6 interval uses direct within-world differences, and the adjacent contrasts are retained.",
+            "The observation rules are explicit. The latent benchmark receives its own committed recipe’s target and latent source. After receiver commitment, the shuffle releases the mapped donor’s informative scan alongside the receiver’s property. The independent-spectrum arm supplies the exact null because nearby shuffled donors can retain target-relevant spatial information.",
+            "The conclusions match the contrasts. The representation interaction includes the change from 14 to 5 adaptive choices, so a narrowing gain gap alone cannot establish improved PCA regret. The coverage comparison changes the prescribed start schedule within the same physical world. Adding inert coordinates isolates a change in fitted geometry, while activating six factors also changes the generating covariance.",
+            "Terminal regret is the sole efficacy endpoint. Resampling 96 complete worlds preserves pairing for the pointwise intervals. The prospective totals reconcile to 8,640 paths of exactly 20 distinct paid properties, 172,800 simulated observations and 83,520 adaptive decisions. The current measurement budget is zero. E97–E106 remains closed, and execution still requires a passing fabricated preflight and separate allocation.",
+            "The supplied GPSS receipt supports a separate 352-recipe replay using corrected conductivity and a common native XRD grid. Public recipe inputs are limited to nominal composition and synthesis temperature. The proposed replay can assess start sensitivity within this historically selected bank. It cannot establish physical replication or transfer to another material."
+          ],
+          "requested_changes": [],
+          "unresolved_questions": []
+        },
+        "design_sha256": "6848853bee02e15dd7b8c11aea9886433b761c72dbb7ea68d39cf2ab8c0f72d3",
+        "frozen_public_geometry": {
+          "experiment_number": 107,
+          "worker_path": "data/geometry.npz",
+          "bytes": 11256,
+          "sha256": "8313bb510417636dcf91c578fb0f9de60d712a15991c56832bb9914e33aeeafe",
+          "source": "Public synthetic recipes only"
+        },
+        "user_authorized": "run this experiment please"
+      }
+    },
+    {
+      "id": "p5:e107:published-result",
+      "kind": "comparison",
+      "details": {
+        "experiment_number": 107,
+        "github_commit": "8c8b542815498e8f4f1b76a9b04c5f7e0d109a9b",
+        "report_url": "https://github.com/jonmui28/P5/blob/main/studies/p5-six-ten-fifteen-paired-starts/FINDINGS.md",
+        "report_sha256": "80910f5d8f2447ffe69db5c365bf09daec9233f528bb713da40dad48222e8fbe",
+        "terminal_outcome": "# Experiment 107 findings\n\nExperiment 107 compared 6, 10 and 15 paired starts within the same 20-property horizon across 96 synthetic worlds. Relative to six starts, larger starts supported lower absolute XRD-assisted final regret in 0 of 16 comparisons. The XRD advantage increased against both controls in 0 comparisons, and both conditions held in 0. XRD met the 0.05 target-SD practical margin against both controls in 0 of 24 geometry, start-size and descriptor combinations.\n\n![Mean final regret for each initial sample size and synthesis geometry](e107_results.png)\n\nAll optimization results use confirmed simple regret after 20 paid observations, including the starting set. Units are generating-target standard deviations. Brackets contain pointwise 95% intervals from common whole-world paired resamples. Practical support requires both lower bounds against synthesis-only and independent spectra to exceed 0.05. An upper bound below 0.05 for either comparison excludes the joint practical result.\n\nFifteen starts raised mean XRD-assisted regret relative to six in 8 of eight combinations, with 4 paired intervals entirely favoring six. At ten starts, 2 intervals entirely favored six. Of the 24 practical XRD comparisons, 10 were excluded and 14 remained unresolved.\n\nThe fixed descriptor with ten covered starts in the six-active setting gained +0.1163 [+0.0349, +0.1981] over synthesis-only and +0.1053 [+0.0372, +0.1727] over independent spectra. Both lower bounds were below the practical margin. In the same setting, moving from six to ten starts improved absolute XRD-assisted regret by +0.0334 [-0.0335, +0.0995], with an interval spanning zero. The change in synthesis-only regret expressed on the same improvement scale was -0.0759 [-0.1483, -0.0049].\n\n## XRD gains within a start size\n\n| Synthesis geometry and coverage | Starts | Descriptor | Over synthesis only | Over independent spectra | Over locally shuffled informative spectra | Practical result |\n|---|---:|---|---:|---:|---:|---:|---|\n| Two active inputs | 6 | Fixed phase descriptor | +0.0152 [-0.0069, +0.0408] | +0.0111 [-0.0094, +0.0340] | +0.0059 [-0.0074, +0.0213] | Excluded |\n| Two active inputs | 6 | Start-trained PCA | +0.0148 [-0.0069, +0.0401] | +0.0121 [-0.0064, +0.0344] | +0.0226 [-0.0022, +0.0518] | Excluded |\n| Two active inputs | 10 | Fixed phase descriptor | -0.0184 [-0.0505, +0.0082] | -0.0266 [-0.0581, -0.0014] | +0.0006 [-0.0191, +0.0195] | Excluded |\n| Two active inputs | 10 | Start-trained PCA | -0.0046 [-0.0253, +0.0133] | +0.0020 [-0.0076, +0.0126] | -0.0045 [-0.0212, +0.0078] | Excluded |\n| Two active inputs | 15 | Fixed phase descriptor | +0.0028 [-0.0324, +0.0407] | +0.0060 [-0.0232, +0.0394] | +0.0041 [-0.0191, +0.0298] | Excluded |\n| Two active inputs | 15 | Start-trained PCA | -0.0121 [-0.0439, +0.0162] | -0.0135 [-0.0386, +0.0053] | -0.0144 [-0.0426, +0.0085] | Excluded |\n| Two active and four inert inputs | 6 | Fixed phase descriptor | +0.0077 [-0.0358, +0.0483] | +0.0113 [-0.0439, +0.0644] | +0.0016 [-0.0477, +0.0499] | Excluded |\n| Two active and four inert inputs | 6 | Start-trained PCA | -0.0204 [-0.0801, +0.0337] | +0.0394 [-0.0181, +0.0973] | +0.0037 [-0.0607, +0.0616] | Excluded |\n| Two active and four inert inputs | 10 | Fixed phase descriptor | +0.0036 [-0.0529, +0.0564] | -0.0030 [-0.0606, +0.0508] | -0.0106 [-0.0577, +0.0303] | Unresolved |\n| Two active and four inert inputs | 10 | Start-trained PCA | -0.0133 [-0.0466, +0.0199] | -0.0221 [-0.0721, +0.0250] | -0.0307 [-0.0695, +0.0075] | Excluded |\n| Two active and four inert inputs | 15 | Fixed phase descriptor | +0.0160 [-0.0429, +0.0715] | -0.0092 [-0.0748, +0.0523] | -0.0091 [-0.0562, +0.0339] | Unresolved |\n| Two active and four inert inputs | 15 | Start-trained PCA | -0.0146 [-0.0624, +0.0287] | +0.0062 [-0.0318, +0.0480] | -0.0518 [-0.1034, -0.0070] | Excluded |\n| Six active inputs, covered starts | 6 | Fixed phase descriptor | +0.0070 [-0.0718, +0.0859] | +0.0362 [-0.0393, +0.1119] | -0.0255 [-0.1044, +0.0551] | Unresolved |\n| Six active inputs, covered starts | 6 | Start-trained PCA | +0.0029 [-0.0731, +0.0770] | +0.0335 [-0.0426, +0.1087] | -0.0237 [-0.0963, +0.0482] | Unresolved |\n| Six active inputs, covered starts | 10 | Fixed phase descriptor | +0.1163 [+0.0349, +0.1981] | +0.1053 [+0.0372, +0.1727] | +0.1185 [+0.0408, +0.1941] | Unresolved |\n| Six active inputs, covered starts | 10 | Start-trained PCA | +0.0406 [-0.0264, +0.1117] | +0.0213 [-0.0319, +0.0740] | +0.0217 [-0.0527, +0.0949] | Unresolved |\n| Six active inputs, covered starts | 15 | Fixed phase descriptor | +0.0262 [-0.0451, +0.0957] | +0.0256 [-0.0378, +0.0900] | +0.0067 [-0.0696, +0.0815] | Unresolved |\n| Six active inputs, covered starts | 15 | Start-trained PCA | +0.0135 [-0.0360, +0.0643] | +0.0266 [-0.0312, +0.0855] | +0.0044 [-0.0474, +0.0574] | Unresolved |\n| Six active inputs, confined starts | 6 | Fixed phase descriptor | +0.0691 [-0.0001, +0.1393] | +0.0480 [-0.0385, +0.1345] | +0.0646 [-0.0137, +0.1444] | Unresolved |\n| Six active inputs, confined starts | 6 | Start-trained PCA | +0.1218 [+0.0383, +0.2082] | +0.1016 [+0.0220, +0.1865] | +0.1199 [+0.0315, +0.2093] | Unresolved |\n| Six active inputs, confined starts | 10 | Fixed phase descriptor | +0.0575 [-0.0161, +0.1340] | +0.0927 [+0.0164, +0.1728] | +0.0674 [-0.0075, +0.1438] | Unresolved |\n| Six active inputs, confined starts | 10 | Start-trained PCA | +0.0439 [-0.0276, +0.1139] | +0.0926 [+0.0233, +0.1650] | +0.0596 [-0.0052, +0.1230] | Unresolved |\n| Six active inputs, confined starts | 15 | Fixed phase descriptor | +0.0191 [-0.0439, +0.0834] | +0.0210 [-0.0387, +0.0804] | -0.0215 [-0.0868, +0.0429] | Unresolved |\n| Six active inputs, confined starts | 15 | Start-trained PCA | +0.0479 [-0.0174, +0.1181] | +0.0377 [-0.0195, +0.1002] | -0.0072 [-0.0667, +0.0510] | Unresolved |\n\n## Changing the initial sample size\n\nPositive absolute changes indicate lower final regret at the larger start size. Positive changes in the other columns indicate a larger advantage over the corresponding control. An interval with a strictly positive lower bound supports the corresponding directional change.\n\n| Synthesis geometry and coverage | Starts | Descriptor | Absolute synthesis-only regret improvement | Absolute XRD regret improvement | Change in gain over synthesis only | Change in gain over independent spectra | Change in gain over local shuffle |\n|---|---|---|---:|---:|---:|---:|---:|\n| Two active inputs | 10 vs 6 | Fixed phase descriptor | -0.0114 [-0.0304, +0.0094] | -0.0450 [-0.0814, -0.0149] | -0.0336 [-0.0715, -0.0001] | -0.0377 [-0.0756, -0.0048] | -0.0053 [-0.0274, +0.0158] |\n| Two active inputs | 10 vs 6 | Start-trained PCA | -0.0114 [-0.0304, +0.0094] | -0.0308 [-0.0546, -0.0108] | -0.0194 [-0.0489, +0.0065] | -0.0101 [-0.0345, +0.0118] | -0.0271 [-0.0638, +0.0020] |\n| Two active inputs | 15 vs 10 | Fixed phase descriptor | -0.0646 [-0.1036, -0.0304] | -0.0434 [-0.0769, -0.0116] | +0.0212 [-0.0156, +0.0640] | +0.0326 [-0.0056, +0.0764] | +0.0035 [-0.0273, +0.0355] |\n| Two active inputs | 15 vs 10 | Start-trained PCA | -0.0646 [-0.1036, -0.0304] | -0.0720 [-0.1122, -0.0365] | -0.0074 [-0.0418, +0.0246] | -0.0156 [-0.0426, +0.0064] | -0.0099 [-0.0427, +0.0191] |\n| Two active inputs | 15 vs 6 | Fixed phase descriptor | -0.0760 [-0.1196, -0.0351] | -0.0884 [-0.1301, -0.0506] | -0.0124 [-0.0527, +0.0287] | -0.0051 [-0.0452, +0.0347] | -0.0018 [-0.0299, +0.0276] |\n| Two active inputs | 15 vs 6 | Start-trained PCA | -0.0760 [-0.1196, -0.0351] | -0.1028 [-0.1498, -0.0598] | -0.0268 [-0.0650, +0.0083] | -0.0256 [-0.0577, +0.0014] | -0.0369 [-0.0771, -0.0014] |\n| Two active and four inert inputs | 10 vs 6 | Fixed phase descriptor | -0.0144 [-0.0596, +0.0300] | -0.0185 [-0.0698, +0.0292] | -0.0041 [-0.0621, +0.0522] | -0.0143 [-0.0779, +0.0446] | -0.0122 [-0.0848, +0.0565] |\n| Two active and four inert inputs | 10 vs 6 | Start-trained PCA | -0.0144 [-0.0596, +0.0300] | -0.0072 [-0.0768, +0.0660] | +0.0071 [-0.0577, +0.0761] | -0.0615 [-0.1358, +0.0099] | -0.0344 [-0.1006, +0.0371] |\n| Two active and four inert inputs | 15 vs 10 | Fixed phase descriptor | -0.0416 [-0.0935, +0.0074] | -0.0291 [-0.0811, +0.0192] | +0.0125 [-0.0492, +0.0741] | -0.0062 [-0.0661, +0.0510] | +0.0015 [-0.0541, +0.0554] |\n| Two active and four inert inputs | 15 vs 10 | Start-trained PCA | -0.0416 [-0.0935, +0.0074] | -0.0429 [-0.1044, +0.0156] | -0.0013 [-0.0574, +0.0523] | +0.0283 [-0.0307, +0.0898] | -0.0211 [-0.0752, +0.0264] |\n| Two active and four inert inputs | 15 vs 6 | Fixed phase descriptor | -0.0559 [-0.1110, -0.0047] | -0.0475 [-0.1031, +0.0010] | +0.0084 [-0.0554, +0.0673] | -0.0205 [-0.0975, +0.0524] | -0.0107 [-0.0742, +0.0480] |\n| Two active and four inert inputs | 15 vs 6 | Start-trained PCA | -0.0559 [-0.1110, -0.0047] | -0.0501 [-0.1109, +0.0140] | +0.0058 [-0.0661, +0.0844] | -0.0332 [-0.1050, +0.0405] | -0.0555 [-0.1311, +0.0238] |\n| Six active inputs, covered starts | 10 vs 6 | Fixed phase descriptor | -0.0759 [-0.1483, -0.0049] | +0.0334 [-0.0335, +0.0995] | +0.1093 [+0.0217, +0.2016] | +0.0691 [-0.0179, +0.1581] | +0.1440 [+0.0449, +0.2425] |\n| Six active inputs, covered starts | 10 vs 6 | Start-trained PCA | -0.0759 [-0.1483, -0.0049] | -0.0382 [-0.1222, +0.0478] | +0.0377 [-0.0562, +0.1398] | -0.0122 [-0.0961, +0.0733] | +0.0454 [-0.0456, +0.1354] |\n| Six active inputs, covered starts | 15 vs 10 | Fixed phase descriptor | -0.0054 [-0.0739, +0.0644] | -0.0955 [-0.1524, -0.0416] | -0.0901 [-0.1648, -0.0178] | -0.0796 [-0.1534, -0.0058] | -0.1118 [-0.1935, -0.0325] |\n| Six active inputs, covered starts | 15 vs 10 | Start-trained PCA | -0.0054 [-0.0739, +0.0644] | -0.0324 [-0.1039, +0.0400] | -0.0271 [-0.0950, +0.0377] | +0.0053 [-0.0607, +0.0715] | -0.0173 [-0.0926, +0.0614] |\n| Six active inputs, covered starts | 15 vs 6 | Fixed phase descriptor | -0.0812 [-0.1591, -0.0024] | -0.0620 [-0.1353, +0.0112] | +0.0192 [-0.0686, +0.1073] | -0.0106 [-0.0935, +0.0737] | +0.0322 [-0.0653, +0.1287] |\n| Six active inputs, covered starts | 15 vs 6 | Start-trained PCA | -0.0812 [-0.1591, -0.0024] | -0.0706 [-0.1521, +0.0116] | +0.0106 [-0.0705, +0.0927] | -0.0069 [-0.0992, +0.0829] | +0.0280 [-0.0515, +0.1078] |\n| Six active inputs, confined starts | 10 vs 6 | Fixed phase descriptor | +0.0361 [-0.0282, +0.1039] | +0.0245 [-0.0234, +0.0753] | -0.0116 [-0.0929, +0.0642] | +0.0447 [-0.0534, +0.1434] | +0.0028 [-0.1047, +0.1075] |\n| Six active inputs, confined starts | 10 vs 6 | Start-trained PCA | +0.0361 [-0.0282, +0.1039] | -0.0418 [-0.1065, +0.0201] | -0.0779 [-0.1761, +0.0130] | -0.0090 [-0.0956, +0.0773] | -0.0603 [-0.1636, +0.0345] |\n| Six active inputs, confined starts | 15 vs 10 | Fixed phase descriptor | -0.0808 [-0.1600, -0.0084] | -0.1192 [-0.1939, -0.0476] | -0.0384 [-0.1220, +0.0464] | -0.0718 [-0.1554, +0.0119] | -0.0889 [-0.1805, +0.0023] |\n| Six active inputs, confined starts | 15 vs 10 | Start-trained PCA | -0.0808 [-0.1600, -0.0084] | -0.0768 [-0.1563, +0.0003] | +0.0041 [-0.0740, +0.0901] | -0.0549 [-0.1324, +0.0279] | -0.0668 [-0.1448, +0.0110] |\n| Six active inputs, confined starts | 15 vs 6 | Fixed phase descriptor | -0.0447 [-0.1363, +0.0461] | -0.0947 [-0.1735, -0.0193] | -0.0500 [-0.1304, +0.0305] | -0.0270 [-0.1207, +0.0683] | -0.0861 [-0.1927, +0.0131] |\n| Six active inputs, confined starts | 15 vs 6 | Start-trained PCA | -0.0447 [-0.1363, +0.0461] | -0.1186 [-0.1955, -0.0416] | -0.0738 [-0.1730, +0.0245] | -0.0639 [-0.1571, +0.0275] | -0.1271 [-0.2392, -0.0211] |\n\n## Coverage and representation\n\nWith six starts and the fixed descriptor, the covered-minus-confined changes were -0.0621 [-0.1556, +0.0294] for the gain over synthesis-only and -0.0118 [-0.1022, +0.0812] for the gain over matched independent spectra. The registered joint coverage criterion was unmet.\n\nIn the covered six-active worlds, the change toward a smaller fixed-descriptor advantage over PCA was +0.0037 [-0.0876, +0.0964] for matched-source final gain and -0.0086 [-0.0817, +0.0649] for gain over synthesis-only. A positive value indicates narrowing from 6 to 15 starts. The registered matched-source criterion was unmet. This comparison includes the shorter adaptive suffix at 15 starts.\n\nThe three main geometries share starting recipe IDs. Adding inert coordinates leaves the generated property and spectra fixed. Making six coordinates active changes the generating covariance. The confined schedule changes the initial locations within the same six-active world. The fixed descriptor encodes prior knowledge of the simulated peaks. PCA learns its representation only from the paid start scans. The latent benchmark uses privileged covariance and structural values at its own paid recipes.\n\n| Geometry change | Starts | Descriptor | Change in gain over synthesis only | Change in gain over independent spectra |\n|---|---:|---|---:|---:|\n| Add four inert inputs | 6 | Fixed phase descriptor | -0.0075 [-0.0547, +0.0369] | +0.0002 [-0.0538, +0.0526] |\n| Add four inert inputs | 6 | Start-trained PCA | -0.0352 [-0.0988, +0.0229] | +0.0273 [-0.0337, +0.0895] |\n| Add four inert inputs | 10 | Fixed phase descriptor | +0.0220 [-0.0415, +0.0850] | +0.0236 [-0.0436, +0.0897] |\n| Add four inert inputs | 10 | Start-trained PCA | -0.0087 [-0.0467, +0.0300] | -0.0242 [-0.0752, +0.0243] |\n| Add four inert inputs | 15 | Fixed phase descriptor | +0.0133 [-0.0575, +0.0821] | -0.0152 [-0.0948, +0.0562] |\n| Add four inert inputs | 15 | Start-trained PCA | -0.0026 [-0.0563, +0.0484] | +0.0197 [-0.0157, +0.0592] |\n| Six active vs two active | 6 | Fixed phase descriptor | -0.0082 [-0.0911, +0.0750] | +0.0251 [-0.0524, +0.1029] |\n| Six active vs two active | 6 | Start-trained PCA | -0.0119 [-0.0913, +0.0655] | +0.0214 [-0.0550, +0.0966] |\n| Six active vs two active | 10 | Fixed phase descriptor | +0.1347 [+0.0486, +0.2219] | +0.1318 [+0.0563, +0.2090] |\n| Six active vs two active | 10 | Start-trained PCA | +0.0452 [-0.0245, +0.1180] | +0.0193 [-0.0343, +0.0733] |\n| Six active vs two active | 15 | Fixed phase descriptor | +0.0234 [-0.0573, +0.1015] | +0.0196 [-0.0509, +0.0892] |\n| Six active vs two active | 15 | Start-trained PCA | +0.0256 [-0.0285, +0.0809] | +0.0402 [-0.0152, +0.0972] |\n\n## All absolute policy means\n\n| Synthesis geometry and coverage | Starts | Synthesis only | Fixed informative | Fixed independent | Fixed shuffled | PCA informative | PCA independent | PCA shuffled | Latent benchmark |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| Two active inputs | 6 | 0.0471 | 0.0319 | 0.0431 | 0.0378 | 0.0324 | 0.0444 | 0.0549 | — |\n| Two active inputs | 10 | 0.0585 | 0.0769 | 0.0504 | 0.0775 | 0.0631 | 0.0652 | 0.0586 | — |\n| Two active inputs | 15 | 0.1231 | 0.1203 | 0.1263 | 0.1244 | 0.1352 | 0.1216 | 0.1208 | — |\n| Two active and four inert inputs | 6 | 0.2534 | 0.2457 | 0.2570 | 0.2473 | 0.2738 | 0.3132 | 0.2775 | — |\n| Two active and four inert inputs | 10 | 0.2677 | 0.2642 | 0.2612 | 0.2536 | 0.2810 | 0.2589 | 0.2504 | — |\n| Two active and four inert inputs | 15 | 0.3093 | 0.2933 | 0.2841 | 0.2842 | 0.3239 | 0.3301 | 0.2721 | — |\n| Six active inputs, covered starts | 6 | 0.3812 | 0.3743 | 0.4105 | 0.3488 | 0.3783 | 0.4118 | 0.3546 | 0.3003 |\n| Six active inputs, covered starts | 10 | 0.4571 | 0.3409 | 0.4461 | 0.4594 | 0.4165 | 0.4379 | 0.4382 | 0.3599 |\n| Six active inputs, covered starts | 15 | 0.4625 | 0.4363 | 0.4619 | 0.4430 | 0.4490 | 0.4756 | 0.4533 | 0.4015 |\n| Six active inputs, confined starts | 6 | 0.4711 | 0.4021 | 0.4501 | 0.4667 | 0.3494 | 0.4510 | 0.4693 | 0.2991 |\n| Six active inputs, confined starts | 10 | 0.4351 | 0.3776 | 0.4704 | 0.4450 | 0.3912 | 0.4838 | 0.4508 | 0.3081 |\n| Six active inputs, confined starts | 15 | 0.5159 | 0.4968 | 0.5178 | 0.4753 | 0.4679 | 0.5057 | 0.4608 | 0.4319 |\n\nThe reported effects apply to the prescribed synthetic phase model, geometry and optimizer. The measured GPSS archive remains a separate replay candidate. [Design](DESIGN.md) · [Independent review](POST_RUN_REVIEW.md) · [Exact contrast evidence](result/evidence/primary_contrasts.json) · [Evidence archive](../../artifacts/p5-experiment-0107-six-ten-fifteen-paired-starts.zip)\n",
+        "exact_primary_sha256": "849e3988854c881951b153f672c7af3336cfb6c8f2a8727df72c93e548253b3b",
+        "summary": {
+          "experiment_number": 107,
+          "locust_job": "190299",
+          "reviewed_overview": "Experiment 107 compared 6, 10 and 15 paired starts within the same 20-property horizon across 96 synthetic worlds. Relative to six starts, larger starts supported lower absolute XRD-assisted final regret in 0 of 16 comparisons. The XRD advantage increased against both controls in 0 comparisons, and both conditions held in 0. XRD met the 0.05 target-SD practical margin against both controls in 0 of 24 geometry, start-size and descriptor combinations.",
+          "practical_combinations": 0,
+          "larger_start_absolute_wins": 0,
+          "larger_start_xrd_advantage_growth": 0,
+          "larger_start_both": 0,
+          "practical_excluded": 10,
+          "practical_unresolved": 14,
+          "coverage_check_supported": false,
+          "representation_narrowing_supported": false,
+          "covered_six_active_means": {
+            "10": {
+              "fixed_independent": 0.44610554457187596,
+              "fixed_informative": 0.34085181296555306,
+              "fixed_shuffle": 0.4593787973474308,
+              "latent_benchmark": 0.35988585552191443,
+              "pca_independent": 0.43785499875215567,
+              "pca_informative": 0.4165216743641977,
+              "pca_shuffle": 0.4382175105133849,
+              "synthesis_only": 0.45710485571476617
+            },
+            "15": {
+              "fixed_independent": 0.46191741311698115,
+              "fixed_informative": 0.43630368702418504,
+              "fixed_shuffle": 0.44302322038683833,
+              "latent_benchmark": 0.40154575486812516,
+              "pca_independent": 0.4755953461847935,
+              "pca_informative": 0.44896659609432393,
+              "pca_shuffle": 0.4533195323554334,
+              "synthesis_only": 0.4624615986535208
+            },
+            "6": {
+              "fixed_independent": 0.4104659353894817,
+              "fixed_informative": 0.3742790982579623,
+              "fixed_shuffle": 0.34877176637542656,
+              "latent_benchmark": 0.30028705048529564,
+              "pca_independent": 0.41183697651717627,
+              "pca_informative": 0.3783375391909125,
+              "pca_shuffle": 0.35464873858480694,
+              "synthesis_only": 0.38123207938099535
+            }
+          }
+        },
+        "table_scope": "Full exact terminal and sensitivity tables are in the linked published report."
+      }
+    },
+    {
+      "id": "p5:e108:registered-design",
+      "kind": "diagnostic",
+      "details": {
+        "design_sha256": "1dbb0fa6af4ecf61a892d7fe4f471142b4d75d07581b85328fc05e195977cfa6",
+        "accepted_scope": "# Experiment 108 design\n\n## Question and finite measured task\n\nDoes acquired diffraction improve the final search for ionic conductivity in the GPSS bank at 20, 40, or 60 paid property observations? Use one horizon-agnostic causal replay per arm and start. Record the first 20, 40 and 60 observations from that trajectory. Six initial property observations count at every checkpoint. All arms use the same acquisition rule through the full 60-observation path. There is no restart, early stop, or retuning at a checkpoint.\n\nRetain all 352 qualified A-Lab GPSS synthesis-lot IDs in canonical published index order, 0 through 351. The fixed objective is to maximize log10 of the publisher-corrected room-temperature ionic conductivity in S/cm. All 352 targets passed positive finite eligibility, and every lot has a scan on the common 8,282-channel native XRD axis. Freeze the exact source receipt, verifier, canonical archives, public feature order and source file hashes before worker access. Do not filter by target values, maturity, phase purity, descriptor coverage, or later headroom. The candidate optimum is the best eligible **measured recipe in this bank**. [GPSS release](https://zenodo.org/records/19396297) · [Source qualification](GPSS_SOURCE_VERIFICATION.json) · [Canonical binding](GPSS_INPUT_RECEIPT.json)\n\nThe public inputs are the source-pinned 21 normalized nominal elemental fractions and the recorded synthesis temperature, scaled as `(T−200)/300` in the public matrix. No XRD-derived phase or structural descriptor, assay value, impedance trace, note, batch, or realized synthesis state enters pre-query inputs. XRD and conductivity come from separate aliquots of the same synthesis lot. This is one historically sampled bank, with no new physical measurements.\n\n## Shared synthesis baseline and causal source models\n\nLet `c` be the elemental fraction vector and `t` the scaled temperature. Form the public squared distance\n\n```text\nd(i,j)^2 = [ ||c_i−c_j||₂ / median_positive(||c_i−c_j||₂) ]²\n           + [ |t_i−t_j| / median_positive(|t_i−t_j|) ]².\n```\n\nEach median uses the positive upper-triangle distances of its own component before combining them. Let `ell` be the median positive combined distance. Use Gaussian broad and short banks with lengths `a ell` and `a ell/4` respectively. Add the registered `1e−8 I` and divide each by `1+1e−8` to retain unit marginal variance. The short bank is `H_a` and the broad bank is `L_a`.\n\nAt each adaptive query use **only already paid targets** to choose the shared target geometry scale `a` by MAP over the ordered grid `[1, 0.5, 2]` with probabilities `[0.5, 0.25, 0.25]`. Center paid log conductivity by its mean and scale by the larger of population standard deviation and `1e−8`. Use exact Gaussian log likelihood for this standardized paid target conditional on public geometry plus the fixed log prior. In exact ties use the listed order. The same paid-target-only selector applies to synthesis and XRD policies. It may select different scales on histories that acquired different properties. For a fixed paid target history and public coordinates, the XRD arm cannot change that scale by looking at spectra.\n\nUse `K_T=(L_a+H_a)/2+0.10I`, `K_S=H_a+0.10I`, and `K_{TS}=ρH_a/√2`. The predeclared diagonal terms describe unresolved site variation in standardized units. Keep them in predictive variance for unqueried sites. Fit `ρ` only in XRD branches, using exact conditional Gaussian likelihood on paid pairs and zero-first order `[0,−0.2,+0.2,−0.4,+0.4,−0.6,+0.6,−0.8,+0.8,−0.96,+0.96]`. The synthesis baseline conditions on the same target bank with exact zero source loading. Both arms use expected improvement against their own best observed property, with lowest unused canonical ID at an exact acquisition tie. The candidate pool maximum is reserved for the terminal evaluator. This shared target-only MAP scale is a safeguard against attributing a deliberately weak synthesis model to XRD.\n\n## Fixed XRD options\n\nNormalize only paid raw native-axis scans to unit total counts and use one centered PCA score. No peak windows, phase labels, learned classifier or external fit has been validated prospectively for this bank. Unit-area PCA keeps the complete native axis without choosing a measured spectral region by outcome. The unchanged low-rank dimension and GP prior make the two source options comparable. \n\n1. **Frozen PCA.** Fit on each arm's own first six received spectra. Freeze its origin, basis, score center and scale through observation 60.\n2. **Expanding PCA.** Fit using only that arm's own acquired spectra at paid counts 6, 12, 24 and 48. Reproject the entire currently paid raw history under each new transform before the next query. Freeze each transform between these counts. This doubling schedule is independent of the reporting checkpoints. Choose no further refit in response to performance.\n\nUse a deterministic centered SVD, population score standard deviation, and positive orientation at the largest absolute basis entry with lowest-channel ties. For numerically tied leading singular values within `64 eps` relative to the leading value, normalize the nonzero projection of the lowest qualifying channel basis vector into the leading subspace, using a squared projection threshold of `64 eps`. A flat normalized profile and a score scale at most `1e−12` are handled by exact zero source loading without dropping the paid target. An expanding branch can become active at a later fixed refit. The same conventions apply independently to each intact and donor branch. No descriptor sees an unbought scan or a target while fitting. The policies may use the already paid target only through the registered GP step.\n\nPreflight must show both spectra options and the baseline work causally and within measured resource bounds on fabricated full-shape replay and the pinned public registry. If an option cannot be made prospective, retire it before a new exact design seal and review. No post-outcome substitution, fitted-window search, or new optimization arm.\n\n## Matched starts and local donor controls\n\nUse 24 distinct uniform anchors drawn without replacement from the 352 canonical IDs. For each anchor add five sites by greedy global maximin in the shared public distance, breaking ties by lowest canonical ID. All 11 arms begin with the same six ordered sites for that case. Starts depend on public recipe coordinates only. Freeze the exact table and report temperature mix and public coverage. The use of six initial sites does not cover every temperature stratum by construction.\n\nConstruct four distinct fixed bijective donor maps on the whole registered bank. The sole 200°C recipe is swapped with the lowest-ID nearest-composition recipe at 250°C, the nearest observed temperature, in all four maps. This two-cycle incurs two 50°C offsets and attains the minimum possible total temperature gap of 100°C for a bijective no-self donor control. All other donor links stay at exactly the same temperature. Within each remaining temperature stratum, recursively split on the largest elemental-fraction span, choosing the lowest column at a tie. Sort by that coordinate then canonical site ID and bisect at the median until each leaf has at most eight and at least two sites. Draw seeded derangements inside each leaf and verify complete permutation, no fixed points, local membership and four distinct resulting maps. Report the exception and public composition donor distances. These controls are temperature-primary and local in composition. They do not assume the entire spectral-target association disappears under local swapping.\n\nOn each query the evaluator first commits the physical receiver ID. It reveals the receiver's own property. The intact arm then receives its own raw scan, and a matched branch receives exactly its registered donor's raw scan. The donor's property stays hidden. No other spectra enter the policy. Share the four maps across starts, checkpoints and representations. The four maps are fixed controls and not independent replicates.\n\nUse the reserved masters `2026121310801` for starts, `2026121310802` for paired summaries, `2026121310803` for independent audit sampling, and `2026121310804` for maps. Fabricated verification uses `9026121310803` and never uses the production namespace. Freeze generator library, exact named substreams, and full public start and donor arrays in the sealed implementation before outcomes.\n\n## Endpoints, signs and practical scope\n\nFor each matched case, arm and checkpoint `k∈{20,40,60}`, compute confirmed simple regret `R_p(k) = max_pool y − max_paid(1:k) y`. The unit is a **log10 S/cm difference**, sometimes called a decade. A regret of 0.10 means the best eligible bank conductivity is a factor of about 1.26 above the best observed result. The following contrasts use equal paid budgets:\n\n```text\nD_m(k) = R_synthesis(k) − R_intact,m(k)\nB_m(k) = mean_j R_mapped,m,j(k) − R_intact,m(k)\nA_p(k) = R_p(20) − R_p(k), for k = 40 or 60\n```\n\nPositive `D` favors intact XRD over synthesis. Positive `B` favors correct physical pairing over that representation's four local donor controls. Report both frozen and expanding results against those controls, with each arm mean, each map and optimum hits by checkpoint. Report `D(40)−D(20)`, `D(60)−D(20)`, `B` analogues, the 60-minus-40 differences and absolute progress `A_p(k)`. Compute each contrast within the same matched case before averaging. Report expanding-minus-frozen `D` and `B` at each checkpoint and their changes from 20. Check every case has nested prefixes and nonincreasing terminal regret along its one path.\n\nDraw one common set of 20,000 paired resamples of the 24 complete matched start cases. Retain all 11 arms, four map outcomes and three checkpoints within each case. Report pointwise linear 2.5% and 97.5% percentile intervals, along with leave-one-start and leave-one-map means or ranges. These are stability checks for the fixed archived bank and its start design. The 24 starts do not constitute 24 independent materials experiments. Do not average maps as additional start observations.\n\nThe registered practical direct margin is 0.10 log10 S/cm for each checkpoint and representation. Support requires the lower interval for `D` strictly above 0.10 and the lower interval for `B` strictly above zero. An upper bound strictly below its corresponding limit excludes joint practical support. Other bounds leave it unresolved. Also report sensitivity to direct margins 0.05 and 0.20, about 1.12- and 1.58-fold conductivity respectively, with the matched pairing sign criterion unchanged. These are registered replay thresholds and no claim of process-specific significance.\n\n## Distinguishing headroom, catch-up and source learning\n\nAt each checkpoint report synthesis-only mean regret and its optimum-hit count. For a given start, nonnegative XRD regret implies `D_m(k) ≤ R_synthesis(k)`. If mean synthesis-only regret is at or below a practical margin, the bank and baseline leave insufficient mean opportunity to exceed that margin. Keep those cases and report the headroom cap separately from interval evidence. Large remaining headroom permits improvement and does not establish a source benefit.\n\nA shrinking positive direct advantage can arise if synthesis-only improves faster. The paired identity is `D_m(k)−D_m(20) = A_intact,m(k)−A_synthesis(k)`. Describe catch-up only when the early direct gain has a strictly positive lower bound, its later change has a strictly negative upper bound, and the synthesis-only absolute improvement has a strictly positive lower bound. Then examine `B` separately. An informative pairing can remain detectable even when the direct baseline opportunity vanishes.\n\nDescribe delayed improvement in paired source usefulness only when the later-minus-20 lower bounds of both `D` and `B` are positive and the intact arm's absolute improvement lower bound is positive. Remaining headroom with weak `B` is evidence about this fitted representation under the local controls. It leaves physical conditional dependence and alternative fits open. Improving expanding-minus-frozen pairing can support a later-learning advantage of the registered update rule. Both methods refit the loading as labels accrue, and their trajectories can diverge, so this does not isolate a general learning-curve mechanism. The measured result does not manipulate intrinsic synthesis dimensionality as E107 did.\n\n## Accounting and independent proof\n\nRun 24 matched cases times 11 arms for 264 fixed causal paths. There are 15,840 simulated paid property observations across paths and 14,256 adaptive decisions. Each of the 792 checkpoint observations is a prefix evaluation, not a separate run. Register an exact fabricated full-shape resource proof, bounded compact tapes, and a separate independent audit before the authorized Locust submission. Audit source hashes, paid feature and MAP inputs, donor temperature/leaf membership, true prefix donor release, PCA refit counts, exact zero-loading equivalence, both selected and counterfactual fit values on fabricated cases, dense Gaussian prediction agreement, within-path checkpoint accounting, preregistered contrasts and final-file literal bounds.\n",
+        "gpss_qualified_source": {
+          "experiment_number": 108,
+          "worker_path": "data/gpss_352_canonical.npz",
+          "bytes": 4878334,
+          "sha256": "0faefde02108f9a06180e9904f18b4c76e2faf40e03850c50c6d508981102ac1",
+          "source": "Pinned public GPSS measured XRD and conductivity on 352 unique nominal recipes",
+          "git_commit": "1be61e7751553d6725d9bd1825dabf7ced186101",
+          "index_sha256": "07590a714a214e87bc00371d98d6f68e0115111b28c1f31175cfb9fbe1448d97",
+          "source_verification_sha256": "c94e85a92e71c1d0786e18a0a71bfbe2fb5cc1e764bae182c5ba8cfcb13376f6",
+          "modalities": {
+            "xrd_counts": {
+              "dtype": "uint32",
+              "shape": [
+                352,
+                8282
+              ],
+              "angle_unit": "degrees 2theta"
+            },
+            "ionic_conductivity_s_cm": {
+              "dtype": "float64",
+              "rows": 352
+            }
+          },
+          "recipe_columns": [
+            "Bi",
+            "Ca",
+            "Cl",
+            "Co",
+            "Cr",
+            "Cu",
+            "Fe",
+            "Hf",
+            "In",
+            "Li",
+            "Mg",
+            "Mn",
+            "Nb",
+            "Ni",
+            "Sc",
+            "Sn",
+            "Ta",
+            "V",
+            "Y",
+            "Zn",
+            "Zr",
+            "target_synthesis_temperature_normalized_200_to_500_C"
+          ],
+          "recipe_geometry": {
+            "path": "gpss_public_recipes.npz",
+            "bytes": 6747,
+            "sha256": "d31378bbe16bc6b8f08118813a59d62c9960c1be9decf64a0fbba2c3fad28834"
+          },
+          "groups": 284,
+          "source_file_licence": "CC BY 4.0, Fei et al., https://doi.org/10.5281/zenodo.19396297",
+          "limits": "Published corrected conductivity taken from index. EIS trace inventory is verified by the source receipt. No optimization or outcome filtering during intake."
+        },
+        "user_authorization": "can you have the agents design and run this experiment"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "gpss-paid-xrd-horizon-20-40-60",
+      "description": "At matched 20, 40 and 60 property measurements in the same measured GPSS recipe bank, does acquired XRD produce earlier, delayed or persistent lower final regret, and how much remaining improvement does the synthesis-only baseline permit at each endpoint?",
+      "measurement_cost": 1,
+      "parameters": {
+        "registered_design": "p5:e108:registered-design",
+        "source_sha256": "0faefde02108f9a06180e9904f18b4c76e2faf40e03850c50c6d508981102ac1",
+        "anchor_count": 24,
+        "starting_observations": 6,
+        "horizons": [
+          20,
+          40,
+          60
+        ],
+        "full_paths": 264,
+        "physical_measurements": 0,
+        "max_locust_jobs": 1,
+        "endpoint": "confirmed simple regret at 20, 40 and 60 matched property observations",
+        "objective": "log10 room-temperature ionic conductivity in S/cm",
+        "scope": "Complete causal replays within the fixed historically selected 352-recipe bank."
+      }
+    }
+  ]
+}

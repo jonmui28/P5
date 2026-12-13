@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 107 compared 6, 10 and 15 paired starts within the same 20-property horizon across 96 synthetic worlds. Relative to six starts, larger starts supported lower absolute XRD-assisted final regret in 0 of 16 comparisons. The XRD advantage increased against both controls in 0 comparisons, and both conditions held in 0. XRD met the 0.05 target-SD practical margin against both controls in 0 of 24 geometry, start-size and descriptor combinations.
+Experiment 108 compared XRD-assisted and synthesis-only Bayesian optimization in the fixed 352-recipe GPSS archive. At 20, 40 and 60 matched property observations, mean synthesis-only regret was 0.28608, 0.01300, 0.00102 log10 S/cm, respectively. The number of XRD policies clearing the joint practical criterion was 0, 0, 0 out of two at those endpoints. The paired intervals excluded 6 of the six tested practical gains.
 
+- [Experiment 108 report and evidence](experiments/0108-p5-gpss-long-horizon-xrd-replay.md)
+- [Current conclusions and scope](reports/current-state-e108.md)
 - [Experiment 107 report and evidence](experiments/0107-p5-six-ten-fifteen-paired-starts.md)
-- [Current conclusions and scope](reports/current-state-e107.md)
 - [Experiment 106 report and evidence](experiments/0106-p5-six-pair-xrd-coverage-blind-spot.md)
 - [Experiment 105 report and evidence](experiments/0105-p5-cross-material-xrd-gate-calibration.md)
 - [Experiment 104 report and evidence](experiments/0104-p5-six-scan-residual-xrd-choice.md)
@@ -54,7 +55,7 @@ Experiment 107 compared 6, 10 and 15 paired starts within the same 20-property h
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–107](experiments/INDEX.md)
+- [Numbered experiment reports 1–108](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

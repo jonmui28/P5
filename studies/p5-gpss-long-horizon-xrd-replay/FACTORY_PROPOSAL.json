@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "76eac809c21ed2d48072318f7391e32f44e73b0c0cc47dbf3bad3d60d469698f",
+  "created_at": "2026-12-13T12:53:47.068242+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "f18a5896f7d322a0e66bc2242a8e5426bd43d49ba274d630b02d8c4e9c8cb111",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Experiment 108 has a registered design and a qualified 352-recipe GPSS bank. The supplied snapshot contains no completed replay outcomes. At 20, 40 and 60 property measurements, both the XRD advantage and the remaining improvement possible over synthesis-only are unknown. An early, delayed or persistent advantage remains open.\",\n      \"evidence_ids\": [\"p5:e108:registered-design\"]\n    },\n    {\n      \"claim\": \"The design matches each of 24 starts across all 11 arms using the same six ordered initial recipes and properties. It fixes seeds for starts and donor maps and scores 20, 40 and 60 as nested checkpoints on each 60-observation path, with the six starts included in every budget. XRD is released only after recipe commitment. These are registered controls. The snapshot contains no execution audit verifying them.\",\n      \"evidence_ids\": [\"p5:e108:registered-design\"]\n    },\n    {\n      \"claim\": \"At each checkpoint, synthesis-only mean regret is the maximum possible mean gain over that baseline, in log10 conductivity units. It equals the gap between the best measured recipe in the bank and the best recipe found by synthesis-only, averaged across starts. A value at or below 0.10 would rule out exceeding the registered direct-gain margin at that checkpoint. The snapshot supplies none of the three values.\",\n      \"evidence_ids\": [\"p5:e108:registered-design\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The missing observations are the audited checkpoint regrets for each matched start, including synthesis-only, intact frozen and expanding PCA, and their four donor maps. The start IDs, seeded maps, post-commit scan releases and distinct property counts would verify that the comparisons used the registered inputs and budgets.\",\n    \"For each checkpoint and representation, the decision requires the paired gain over synthesis-only (D) and the gain over the mean donor control (B). Registered practical support requires the pointwise 95% lower bound for D to exceed 0.10 log10 units and the lower bound for B to exceed zero. Synthesis-only mean regret and optimum-hit counts would quantify how much opportunity remained.\",\n    \"Timing requires paired changes within the same starts. Delayed benefit requires positive lower bounds for the later-minus-20 changes in both D and B and for the intact arm’s absolute improvement. Persistence can be assessed only at the observed checkpoints. Variation across starts measures sensitivity within this historically selected bank.\"\n  ],\n  \"competing_explanations\": [\n    \"An early XRD lead could shrink as synthesis-only finds better recipes. Baseline catch-up would be supported by a positive lower bound for early D, a negative upper bound for its later change and a positive lower bound for synthesis-only improvement. A later positive B could still show value from correct scan pairing.\",\n    \"A later advantage could reflect a better PCA representation as scans accumulate. Comparing expanding with frozen PCA on both D and B would test the registered update rule. Both policies also refit the source loading and may visit different recipes, which limits attribution to PCA refitting alone.\",\n    \"A small direct gain could arise because synthesis-only already approaches the bank optimum, or because the fitted XRD policy makes little use of the remaining opportunity. Absolute synthesis-only regret distinguishes those cases. A weak pairing gain remains ambiguous because local donor scans can retain composition- and temperature-associated information.\"\n  ]\n}"
+    },
+    {
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "675d89bc30334cce7d05a900ed7bf641cdb9e32c48f29118ecba5b01ce19a639",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"gpss-paid-xrd-horizon-20-40-60\",\n  \"question\": null,\n  \"rationale\": \"Use the remaining slot for the registered GPSS replay. The 352-recipe bank is qualified, but the snapshot contains no audited regret values at 20, 40 or 60 observations. For each of 24 starts, all 11 arms share the same six initial recipes, counted at every checkpoint. Audit the 264 paths to verify distinct recipe counts, nested checkpoints and scan release after recipe commitment. For each PCA policy, estimate the reduction in regret from intact XRD relative to synthesis-only (D) and relative to the mean of its four local donor controls (B). Resample complete starts so the pointwise 95% intervals preserve pairing across arms and checkpoints.\",\n  \"evidence_ids\": [\"p5:e108:registered-design\"],\n  \"expected_outcomes\": [\n    \"For a given policy, lower bounds above 0.10 log10 conductivity units for D and above zero for B support practical benefit at that checkpoint. Meeting both at 20 supports early benefit. Meeting both at 20, 40 and 60 supports persistence across the observed checkpoints. An upper bound below either threshold excludes the joint criterion. Other intervals leave it unresolved.\",\n    \"At 40 or 60, positive lower bounds for both gains’ changes from 20 and for the intact arm’s absolute regret reduction support delayed improvement. A positive lower bound for D at 20, a negative upper bound for its later change and a positive lower bound for synthesis-only improvement support baseline catch-up. B can remain positive during catch-up.\",\n    \"Report synthesis-only mean regret and the number of starts that reach the bank optimum at each checkpoint. Mean regret at or below 0.10 makes a mean direct gain above 0.10 unattainable on those starts. With more room and a weak B, the value of exact scan pairing remains uncertain because local donors can retain composition and temperature information.\",\n    \"Larger later gains for expanding PCA than for frozen PCA would favor the registered update policy if the paired differences in D and B have positive lower bounds. Both policies refit the source loading and can select different recipes, which limits attribution to PCA refitting alone.\"\n  ],\n  \"method_proposal\": null\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": true,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 108 has a registered design and a qualified 352-recipe GPSS bank. The supplied snapshot contains no completed replay outcomes. At 20, 40 and 60 property measurements, both the XRD advantage and the remaining improvement possible over synthesis-only are unknown. An early, delayed or persistent advantage remains open.",
+        "evidence_ids": [
+          "p5:e108:registered-design"
+        ]
+      },
+      {
+        "claim": "The design matches each of 24 starts across all 11 arms using the same six ordered initial recipes and properties. It fixes seeds for starts and donor maps and scores 20, 40 and 60 as nested checkpoints on each 60-observation path, with the six starts included in every budget. XRD is released only after recipe commitment. These are registered controls. The snapshot contains no execution audit verifying them.",
+        "evidence_ids": [
+          "p5:e108:registered-design"
+        ]
+      },
+      {
+        "claim": "At each checkpoint, synthesis-only mean regret is the maximum possible mean gain over that baseline, in log10 conductivity units. It equals the gap between the best measured recipe in the bank and the best recipe found by synthesis-only, averaged across starts. A value at or below 0.10 would rule out exceeding the registered direct-gain margin at that checkpoint. The snapshot supplies none of the three values.",
+        "evidence_ids": [
+          "p5:e108:registered-design"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The missing observations are the audited checkpoint regrets for each matched start, including synthesis-only, intact frozen and expanding PCA, and their four donor maps. The start IDs, seeded maps, post-commit scan releases and distinct property counts would verify that the comparisons used the registered inputs and budgets.",
+      "For each checkpoint and representation, the decision requires the paired gain over synthesis-only (D) and the gain over the mean donor control (B). Registered practical support requires the pointwise 95% lower bound for D to exceed 0.10 log10 units and the lower bound for B to exceed zero. Synthesis-only mean regret and optimum-hit counts would quantify how much opportunity remained.",
+      "Timing requires paired changes within the same starts. Delayed benefit requires positive lower bounds for the later-minus-20 changes in both D and B and for the intact arm’s absolute improvement. Persistence can be assessed only at the observed checkpoints. Variation across starts measures sensitivity within this historically selected bank."
+    ],
+    "competing_explanations": [
+      "An early XRD lead could shrink as synthesis-only finds better recipes. Baseline catch-up would be supported by a positive lower bound for early D, a negative upper bound for its later change and a positive lower bound for synthesis-only improvement. A later positive B could still show value from correct scan pairing.",
+      "A later advantage could reflect a better PCA representation as scans accumulate. Comparing expanding with frozen PCA on both D and B would test the registered update rule. Both policies also refit the source loading and may visit different recipes, which limits attribution to PCA refitting alone.",
+      "A small direct gain could arise because synthesis-only already approaches the bank optimum, or because the fitted XRD policy makes little use of the remaining opportunity. Absolute synthesis-only regret distinguishes those cases. A weak pairing gain remains ambiguous because local donor scans can retain composition- and temperature-associated information."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "gpss-paid-xrd-horizon-20-40-60",
+    "question": null,
+    "rationale": "Use the remaining slot for the registered GPSS replay. The 352-recipe bank is qualified, but the snapshot contains no audited regret values at 20, 40 or 60 observations. For each of 24 starts, all 11 arms share the same six initial recipes, counted at every checkpoint. Audit the 264 paths to verify distinct recipe counts, nested checkpoints and scan release after recipe commitment. For each PCA policy, estimate the reduction in regret from intact XRD relative to synthesis-only (D) and relative to the mean of its four local donor controls (B). Resample complete starts so the pointwise 95% intervals preserve pairing across arms and checkpoints.",
+    "evidence_ids": [
+      "p5:e108:registered-design"
+    ],
+    "expected_outcomes": [
+      "For a given policy, lower bounds above 0.10 log10 conductivity units for D and above zero for B support practical benefit at that checkpoint. Meeting both at 20 supports early benefit. Meeting both at 20, 40 and 60 supports persistence across the observed checkpoints. An upper bound below either threshold excludes the joint criterion. Other intervals leave it unresolved.",
+      "At 40 or 60, positive lower bounds for both gains’ changes from 20 and for the intact arm’s absolute regret reduction support delayed improvement. A positive lower bound for D at 20, a negative upper bound for its later change and a positive lower bound for synthesis-only improvement support baseline catch-up. B can remain positive during catch-up.",
+      "Report synthesis-only mean regret and the number of starts that reach the bank optimum at each checkpoint. Mean regret at or below 0.10 makes a mean direct gain above 0.10 unattainable on those starts. With more room and a weak B, the value of exact scan pairing remains uncertain because local donors can retain composition and temperature information.",
+      "Larger later gains for expanding PCA than for frozen PCA would favor the registered update policy if the paired differences in D and B have positive lower bounds. Both policies refit the source loading and can select different recipes, which limits attribution to PCA refitting alone."
+    ],
+    "method_proposal": null
+  }
+}

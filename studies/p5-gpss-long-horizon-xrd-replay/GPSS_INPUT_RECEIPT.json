@@ -1,0 +1,56 @@
+{
+  "experiment_number": 108,
+  "worker_path": "data/gpss_352_canonical.npz",
+  "bytes": 4878334,
+  "sha256": "0faefde02108f9a06180e9904f18b4c76e2faf40e03850c50c6d508981102ac1",
+  "source": "Pinned public GPSS measured XRD and conductivity on 352 unique nominal recipes",
+  "git_commit": "1be61e7751553d6725d9bd1825dabf7ced186101",
+  "index_sha256": "07590a714a214e87bc00371d98d6f68e0115111b28c1f31175cfb9fbe1448d97",
+  "source_verification_sha256": "c94e85a92e71c1d0786e18a0a71bfbe2fb5cc1e764bae182c5ba8cfcb13376f6",
+  "modalities": {
+    "xrd_counts": {
+      "dtype": "uint32",
+      "shape": [
+        352,
+        8282
+      ],
+      "angle_unit": "degrees 2theta"
+    },
+    "ionic_conductivity_s_cm": {
+      "dtype": "float64",
+      "rows": 352
+    }
+  },
+  "recipe_columns": [
+    "Bi",
+    "Ca",
+    "Cl",
+    "Co",
+    "Cr",
+    "Cu",
+    "Fe",
+    "Hf",
+    "In",
+    "Li",
+    "Mg",
+    "Mn",
+    "Nb",
+    "Ni",
+    "Sc",
+    "Sn",
+    "Ta",
+    "V",
+    "Y",
+    "Zn",
+    "Zr",
+    "target_synthesis_temperature_normalized_200_to_500_C"
+  ],
+  "recipe_geometry": {
+    "path": "gpss_public_recipes.npz",
+    "bytes": 6747,
+    "sha256": "d31378bbe16bc6b8f08118813a59d62c9960c1be9decf64a0fbba2c3fad28834"
+  },
+  "groups": 284,
+  "source_file_licence": "CC BY 4.0, Fei et al., https://doi.org/10.5281/zenodo.19396297",
+  "limits": "Published corrected conductivity taken from index. EIS trace inventory is verified by the source receipt. No optimization or outcome filtering during intake."
+}

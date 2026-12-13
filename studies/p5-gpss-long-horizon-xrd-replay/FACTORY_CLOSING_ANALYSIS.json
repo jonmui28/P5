@@ -1,0 +1,67 @@
+{
+  "status": "budget_exhausted",
+  "remaining_experiments": 0,
+  "evidence_sha256": "e9affa873d7a67111fbc174d03826bb1807e1b1d7cafe9e710a2a209b6110c40",
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 108 found no supported early, delayed or persistent reduction in best-observed simple regret from either acquired-XRD policy. On the 352-recipe GPSS bank, the paired pointwise 95% intervals excluded the registered practical gain in all six policy-by-checkpoint comparisons. That criterion required a gain above 0.10 log10 S/cm over synthesis-only and a positive gain over the policy’s matched donor controls.",
+        "evidence_ids": [
+          "p5:e108:registered-design",
+          "p5:e108:published-result"
+        ]
+      },
+      {
+        "claim": "The comparisons matched starting observations and measurement budgets. All 11 arms shared the same six ordered recipes within each of 24 start cases. The design fixed separate seeds for starts and donor maps and shared the four maps across cases, representations and checkpoints. Each arm continued on its own trajectory, receiving scans only after committing to a recipe. The 20- and 40-measurement results were prefixes of the same 60-measurement run, with the six starts counted throughout.",
+        "evidence_ids": [
+          "p5:e108:registered-design",
+          "p5:e108:published-result"
+        ]
+      },
+      {
+        "claim": "At 20 measurements, synthesis-only left 0.28608 log10 S/cm of possible mean improvement and reached the bank optimum on 8/24 starts. Frozen and expanding PCA reached it on 1/24 each. Their mean gains over synthesis-only were −0.08970 [−0.18157, +0.01739] and −0.07135 [−0.16980, +0.03921], respectively. Both direct intervals included zero. Correctly paired frozen PCA also trailed its donor controls by −0.11055 [−0.17751, −0.04430]. The expanding-PCA pairing contrast was −0.05988 [−0.14556, +0.02663].",
+        "evidence_ids": [
+          "p5:e108:published-result"
+        ]
+      },
+      {
+        "claim": "At 40 measurements, synthesis-only reached the optimum on 20/24 starts and left just 0.01300 log10 S/cm of possible mean improvement. Frozen and expanding PCA had mean direct gains of −0.03041 [−0.08497, +0.01751] and −0.03245 [−0.07949, +0.01190]. At 60, synthesis-only and both intact XRD policies reached the optimum on 22/24 starts and tied at 0.00102 mean regret. That was also the maximum mean improvement still available over synthesis-only. Both later ceilings were below even the 0.05 sensitivity margin.",
+        "evidence_ids": [
+          "p5:e108:published-result"
+        ]
+      },
+      {
+        "claim": "The frozen-PCA pairing contrast improved by +0.11068 [+0.04478, +0.17726] from 20 to 60 as its early deficit closed. Its change in direct gain over synthesis-only still spanned zero. Expanding PCA’s pairing gain at 60 was +0.00274 [0.00000, +0.00771]. Neither policy met the registered criterion for delayed paired benefit, and neither showed an early positive direct gain for synthesis-only to catch up to.",
+        "evidence_ids": [
+          "p5:e108:registered-design",
+          "p5:e108:published-result"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The decision-relevant open question is whether a prospectively fixed XRD representation can lower regret at 20 on an independent measured bank where synthesis-only still leaves practical room to improve. Positive paired gains over both synthesis-only and local donor controls, with matched starts, equal budgets and scans released after commitment, would distinguish transferable search value from the outcome seen here.",
+      "The 24 starts measure sensitivity within one historically sampled bank. The four donor maps are fixed controls. The pointwise intervals therefore describe within-bank stability, while physical replication and transfer to other materials remain unmeasured."
+    ],
+    "competing_explanations": [
+      "At 20, remaining headroom was ample. The early result is compatible with weak conductivity information in XRD beyond nominal composition and temperature, or with useful information that one PCA score and the fitted loading failed to capture. Both policies used that same one-component representation family.",
+      "Temperature- and composition-local donors can retain structural information associated with conductivity. The negative frozen-PCA pairing contrast establishes that the mapped controls performed better on average at 20. It leaves open which spectral information drove their different search trajectories.",
+      "At 40 and 60, convergence toward the measured bank optimum imposed a separate limit. Even perfect recipe selection could recover only 0.01300 and 0.00102 log10 S/cm on average. Those budgets provide little opportunity to distinguish a small source benefit from no benefit."
+    ]
+  },
+  "invocation": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 2,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+    "web_search": "disabled",
+    "input_sha256": "6bb1dd1c3287da781f671cd31d0812b471589c9891323fa174ecd17eed08a7f5",
+    "timeout_seconds": 420,
+    "exit_code": 0
+  }
+}

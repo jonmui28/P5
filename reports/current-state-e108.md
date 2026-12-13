@@ -4,3 +4,6 @@ Experiment 108 compared XRD-assisted and synthesis-only Bayesian optimization in
 
 - [Numbered report and evidence](../experiments/0108-p5-gpss-long-horizon-xrd-replay.md)
 - [Independent review](../studies/p5-gpss-long-horizon-xrd-replay/POST_RUN_REVIEW.md)
+- [Factory closing analysis](../studies/p5-gpss-long-horizon-xrd-replay/FACTORY_CLOSING_ANALYSIS.json)
+
+E108 used its one authorized Locust allocation. No slots remain.

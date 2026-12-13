@@ -1,0 +1,189 @@
+{
+  "schema_version": 2,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "fec1804874be0a3e4c14ce10aba4aba93782c9960a28b69af2f8776676888ccb",
+  "created_at": "2026-12-13T13:53:31.124531+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "iteration": null,
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "936027bed9321a69cc3c302cf9dd480f84f0d69b07736c87f6607258040a1071",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Experiment 109’s question remains open. The snapshot supplies the measured Cr–Mn–O archive and the registered replay design, but no observed search trajectories, regret estimates, or target-arrival counts. An early XRD lead, a terminal tie, and earlier target attainment are all unmeasured in this snapshot.\",\n      \"evidence_ids\": [\"p5:e100:qualified-banks\", \"p5:e109:registered-design\"]\n    },\n    {\n      \"claim\": \"The design matches starting data and property budgets. Within each of two 175-site pools, all six policies share the same ordered six-site start in each of 24 cases. The protocol specifies start-generation seeds, fixes four local donor maps across starts, and counts the six initial observations toward each policy’s budget of 40. Each policy commits to a site before receiving its property and any permitted spectrum. Actual adherence awaits replay records.\",\n      \"evidence_ids\": [\"p5:e109:registered-design\"]\n    },\n    {\n      \"claim\": \"Experiment 108 provides context from a different bank and property. On GPSS conductivity, neither XRD policy met the registered practical-gain criterion at 20, 40, or 60 matched observations. At 20, both had higher mean regret than synthesis-only, although both direct comparison intervals included zero. The independent Cr–Mn–O tasks measure optical band gap in eV and reuse specimens from Experiment 100.\",\n      \"evidence_ids\": [\"p5:e108:archive-replay\", \"p5:e100:qualified-banks\", \"p5:e109:registered-design\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The most decision-relevant missing result is the paired gain in mean cumulative best-confirmed regret over observations 7–20, reported for each pool and their equal-weight average. The registered practical-benefit criterion requires the lower 95% bound to exceed 0.05 eV over composition-only and zero over the mean of the four local maps. The separate result at 40 would show whether an early lead persisted.\",\n    \"Earlier target attainment requires first-hit counts for both the exact archive optimum and the target within 0.05 eV of it. Compare checkpoint hit fractions and mean restricted first-hit counts across arms, assigning 41 to misses by 40. Paired earlier, tied, and later counts versus composition-only would show how consistently any timing advantage occurred.\",\n    \"Verification requires the realized starts, donor assignments, and commitment/reveal records for all 288 paths and 11,520 observations, plus the prespecified independent decision checks. Even verified paired intervals would describe variation across starts in two fixed pools with shared HTEM lineage. Transfer to new specimens remains open.\"\n  ],\n  \"competing_explanations\": [\n    \"If intact XRD leads composition-only early, the correctly paired spectrum may guide selection, or composition-local mapped spectra may retain enough useful association to produce a similar lead. The paired intact-versus-map gain distinguishes those interpretations.\",\n    \"If policies finish at similar regret, they may have followed comparable trajectories throughout, or composition-only may have caught up after XRD reached useful sites sooner. The registered early window and first-hit counts distinguish these cases.\",\n    \"If the early gain is small despite substantial room to improve, diffraction may add little information beyond composition, or the single PCA score may miss useful spectral variation. The registered replay tests that representation and cannot by itself resolve those explanations.\"\n  ]\n}"
+    },
+    {
+      "iteration": 1,
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "7b7d7423fcc41f7c3698d42bb1065be75ddff358146f1efd02a3af6d94337b29",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"crmno-acquired-xrd-early-gain-40\",\n  \"question\": null,\n  \"rationale\": \"Use the remaining measurement unit for the registered Cr–Mn–O replay. The archive contains all 350 measured band-gap/XRD pairs, but the matched search trajectories are missing. Experiment 108 tested conductivity on a different bank, so its result leaves the band-gap question open. In each 175-site pool, run all six policies from the same 24 ordered six-site starts, counting each start toward the 40-observation budget and revealing spectra only after site commitment. Verify the realized selections, donors and reveals before estimating paired gains for each pool and their equal-weight average.\",\n  \"evidence_ids\": [\n    \"p5:e100:qualified-banks\",\n    \"p5:e109:registered-design\",\n    \"p5:e108:archive-replay\"\n  ],\n  \"expected_outcomes\": [\n    \"For mean best-confirmed regret over observations 7–20, lower paired 95% bounds above 0.05 eV versus composition-only and above zero versus the mean of the four local maps would support a practical early benefit from correctly paired XRD. A lead over composition alone would leave open how much useful information the local maps preserve.\",\n    \"Compare the early gain with the primary endpoint, confirmed regret at 40. An early gain followed by convergence would support catch-up by composition-only. Clearing both gain thresholds at 40 would support a practical benefit at the full budget.\",\n    \"For both the exact optimum and the target within 0.05 eV of it, compare checkpoint hit fractions and mean first-hit counts across arms, assigning 41 to misses by 40. Lower counts for intact XRD would support faster attainment. Paired earlier, tied and later counts versus composition-only would show how consistently that advantage occurred across starts.\",\n    \"If the intervals exclude a practical gain while composition-only still leaves room to improve, the result would limit the benefit attributable to the tested single-component XRD representation in these pools. Intervals spanning the thresholds would leave practical benefit unresolved.\"\n  ],\n  \"method_proposal\": null\n}"
+    },
+    {
+      "iteration": 1,
+      "role_id": "experimental_designer",
+      "status": "valid",
+      "id": "experimental_designer",
+      "version": 6,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "design-input.v3",
+      "output_schema": "draft-design.v1",
+      "role_sha256": "37849554c9fa0fc0ee1dd3807d216095be817ffaeb43ed9403b66279c9ed97b7",
+      "web_search": "disabled",
+      "input_sha256": "a68d065eec9edf915d2f00b9707b79963585dca68ff6dfcc0c21767a5a3200af",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"methods\": [\n    \"crmno-acquired-xrd-early-gain-40\"\n  ],\n  \"controls\": [\n    \"Reuse all 350 measured band-gap/XRD pairs in the two frozen 175-site Cr–Mn–O pools. Verify data/crmno_2011_canonical.npz against SHA-256 5c6bbfd5253bda4d84ca6b0df0370a9a3c2814ebdc114790706d52389ec53914. Preserve direct optical band gap in eV, the native 661-bin XRD axis, normalized CrO and MnO XRF channels, context labels and exact zero padding. Exclude property magnitudes from pool admission, start selection and donor construction. [p5:e100:qualified-banks] [p5:e109:registered-design]\",\n    \"Use the registered E100 geometry routine with namespace E109 and masters 202612130901 and 202612130902. In each pool, generate 24 ordered six-site starts by choosing one uniform site per ordered wafer and filling the remaining positions by composition maximin. Give all six policies the same ordered start within each case. Freeze four bijective, within-wafer, composition-local donor maps without self-pairings per pool and reuse them across all starts. [p5:e109:registered-design]\",\n    \"Replay six expected-improvement policies per start: composition only, intact acquired XRD using pooled first-principal-component scores, and four matched policies using the mapped spectra. Preserve registered target-model capacity and refit the spectral representation and loading using only each arm’s paid history. Each policy commits to its next site before receiving the receiver’s measured band gap and any permitted spectrum. The composition-only arm receives the property alone. Count the six starts and every subsequent property observation, including any confirmation, toward 40 per path. [p5:e109:registered-design]\",\n    \"Compute the prespecified early summary as the arithmetic mean of confirmed simple regret at all 14 counts from 7 through 20 on the same path. For this summary and the primary endpoint, calculate both gains within each matched start: composition-only regret minus intact regret, and mean regret of the four maps minus intact regret. Report each pool and the equal-weight average of the two pool estimates. Use 20,000 paired bootstrap replicates with seed 202612130903, resampling the 24 starts within each fixed pool and keeping all arms and counts together. Report pointwise 95% percentile intervals. [p5:e109:registered-design]\",\n    \"Report full mean regret curves and checkpoints at 10, 15, 20, 30 and 40, retaining early leads even when terminal regrets tie. For each arm, report the fraction reaching the exact pool optimum and the fraction reaching within 0.05 eV of it by each checkpoint. For each target, average first-hit observation counts over all starts, counting hits during initialization and assigning 41 to misses by 40. Report paired counts of earlier, tied and later arrivals for intact XRD versus composition, including misses. Treat differences selected at other counts as exploratory. [p5:e109:registered-design]\",\n    \"One proposed Locust call includes all 2 × 24 × 6 = 288 replay paths and 11,520 archived property observations. Bootstrap replicates reuse those paths. New physical measurements total zero. The archive supplies the measured pairs, but realized trajectories and target-arrival counts are missing. Experiment 108 found no supported practical XRD gain for GPSS conductivity. That finding leaves the Cr–Mn–O band-gap result open because the bank and property differ. The two Cr–Mn–O pools share HTEM lineage, so intervals quantify sensitivity to starts within these fixed pools. [p5:e108:archive-replay] [p5:e100:qualified-banks] [p5:e109:registered-design]\",\n    \"The factory handles setup and the researcher grants separate approval. Before submission, the factory exercises the staged runner on schema-equivalent fabricated arrays and verifies complete receipts. After return, verify realized ordered starts, selections, donor assignments and commitment-before-reveal order across all 11,520 rows. Recompute outcomes from selected positions and archived properties, and independently reconstruct expected-improvement decisions for all arms at start indices 0 and 17 in each pool. Release the numbered report and figure only after verification. [p5:e109:registered-design]\"\n  ],\n  \"primary_metric\": \"Confirmed simple regret at 40 property observations, in eV. At count t, regret equals the evaluator-only maximum measured band gap in the pool minus the highest measured receiver band gap confirmed on that policy’s path through t. Positive paired gains indicate lower regret for intact XRD. The registered early comparison uses the same metric averaged over counts 7–20.\",\n  \"measurement_budget\": 1,\n  \"stopping_rule\": \"Keep the staged worker protocol and decision rule fixed. If the comparison requires an executable change, stop before submission and return it for staging and review. After approval, use at most one Locust call and end every path at 40 observations, including paths that hit a target earlier. If verification fails, record the missing or inconsistent evidence and withhold efficacy conclusions. For each reported pool estimate and the equal-weight average, assess the early window and terminal endpoint separately. Claim practical structure benefit only when the lower paired 95% bound exceeds 0.05 eV versus composition and zero versus the mean of the four maps. A gain over composition alone supports only a policy lead. Report a verified early benefit even if composition catches up by 40. If an interval spans its threshold, leave that contrast unresolved. Stop at the one-call cap regardless of outcome.\"\n}"
+    },
+    {
+      "iteration": 1,
+      "role_id": "plan_reviewer",
+      "status": "valid",
+      "id": "plan_reviewer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "design-review-input.v3",
+      "output_schema": "design-review.v2",
+      "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+      "web_search": "disabled",
+      "input_sha256": "4bcea28c36dfe03aa034731fb70971317636444d6450157c55895f67c6ff5ef8",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The registered mean regret over observations 7–20 captures an early XRD lead even if composition-only catches up by the primary endpoint at 40. First-hit counts include initialization hits and assign 41 to misses, so every start contributes to the target-arrival comparison.\",\n    \"All six policies share ordered starts and equal property budgets. Releasing spectra only after commitment and refitting on paid history prevents access to future observations. Practical XRD benefit requires the lower paired 95% bounds to exceed 0.05 eV over composition-only and zero over the mean of the four local maps.\",\n    \"The budget distinguishes one separately approved replay call from the 350 reused measured pairs and zero new physical measurements. The plan requires verification of all 11,520 commitment and reveal records before drawing efficacy conclusions.\",\n    \"The cited records support the archive, protocol and scope of inference. Experiment 108’s conductivity result stands. The replay addresses missing band-gap trajectories, and its intervals describe variation across starts in the two fixed Cr–Mn–O pools. Transfer to new specimens remains untested.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": false,
+  "iterations": [
+    {
+      "number": 1,
+      "decision": {
+        "action": "propose",
+        "candidate_id": "crmno-acquired-xrd-early-gain-40",
+        "question": null,
+        "rationale": "Use the remaining measurement unit for the registered Cr–Mn–O replay. The archive contains all 350 measured band-gap/XRD pairs, but the matched search trajectories are missing. Experiment 108 tested conductivity on a different bank, so its result leaves the band-gap question open. In each 175-site pool, run all six policies from the same 24 ordered six-site starts, counting each start toward the 40-observation budget and revealing spectra only after site commitment. Verify the realized selections, donors and reveals before estimating paired gains for each pool and their equal-weight average.",
+        "evidence_ids": [
+          "p5:e100:qualified-banks",
+          "p5:e109:registered-design",
+          "p5:e108:archive-replay"
+        ],
+        "expected_outcomes": [
+          "For mean best-confirmed regret over observations 7–20, lower paired 95% bounds above 0.05 eV versus composition-only and above zero versus the mean of the four local maps would support a practical early benefit from correctly paired XRD. A lead over composition alone would leave open how much useful information the local maps preserve.",
+          "Compare the early gain with the primary endpoint, confirmed regret at 40. An early gain followed by convergence would support catch-up by composition-only. Clearing both gain thresholds at 40 would support a practical benefit at the full budget.",
+          "For both the exact optimum and the target within 0.05 eV of it, compare checkpoint hit fractions and mean first-hit counts across arms, assigning 41 to misses by 40. Lower counts for intact XRD would support faster attainment. Paired earlier, tied and later counts versus composition-only would show how consistently that advantage occurred across starts.",
+          "If the intervals exclude a practical gain while composition-only still leaves room to improve, the result would limit the benefit attributable to the tested single-component XRD representation in these pools. Intervals spanning the thresholds would leave practical benefit unresolved."
+        ],
+        "method_proposal": null
+      },
+      "status": "ready_for_review",
+      "design": {
+        "methods": [
+          "crmno-acquired-xrd-early-gain-40"
+        ],
+        "controls": [
+          "Reuse all 350 measured band-gap/XRD pairs in the two frozen 175-site Cr–Mn–O pools. Verify data/crmno_2011_canonical.npz against SHA-256 5c6bbfd5253bda4d84ca6b0df0370a9a3c2814ebdc114790706d52389ec53914. Preserve direct optical band gap in eV, the native 661-bin XRD axis, normalized CrO and MnO XRF channels, context labels and exact zero padding. Exclude property magnitudes from pool admission, start selection and donor construction. [p5:e100:qualified-banks] [p5:e109:registered-design]",
+          "Use the registered E100 geometry routine with namespace E109 and masters 202612130901 and 202612130902. In each pool, generate 24 ordered six-site starts by choosing one uniform site per ordered wafer and filling the remaining positions by composition maximin. Give all six policies the same ordered start within each case. Freeze four bijective, within-wafer, composition-local donor maps without self-pairings per pool and reuse them across all starts. [p5:e109:registered-design]",
+          "Replay six expected-improvement policies per start: composition only, intact acquired XRD using pooled first-principal-component scores, and four matched policies using the mapped spectra. Preserve registered target-model capacity and refit the spectral representation and loading using only each arm’s paid history. Each policy commits to its next site before receiving the receiver’s measured band gap and any permitted spectrum. The composition-only arm receives the property alone. Count the six starts and every subsequent property observation, including any confirmation, toward 40 per path. [p5:e109:registered-design]",
+          "Compute the prespecified early summary as the arithmetic mean of confirmed simple regret at all 14 counts from 7 through 20 on the same path. For this summary and the primary endpoint, calculate both gains within each matched start: composition-only regret minus intact regret, and mean regret of the four maps minus intact regret. Report each pool and the equal-weight average of the two pool estimates. Use 20,000 paired bootstrap replicates with seed 202612130903, resampling the 24 starts within each fixed pool and keeping all arms and counts together. Report pointwise 95% percentile intervals. [p5:e109:registered-design]",
+          "Report full mean regret curves and checkpoints at 10, 15, 20, 30 and 40, retaining early leads even when terminal regrets tie. For each arm, report the fraction reaching the exact pool optimum and the fraction reaching within 0.05 eV of it by each checkpoint. For each target, average first-hit observation counts over all starts, counting hits during initialization and assigning 41 to misses by 40. Report paired counts of earlier, tied and later arrivals for intact XRD versus composition, including misses. Treat differences selected at other counts as exploratory. [p5:e109:registered-design]",
+          "One proposed Locust call includes all 2 × 24 × 6 = 288 replay paths and 11,520 archived property observations. Bootstrap replicates reuse those paths. New physical measurements total zero. The archive supplies the measured pairs, but realized trajectories and target-arrival counts are missing. Experiment 108 found no supported practical XRD gain for GPSS conductivity. That finding leaves the Cr–Mn–O band-gap result open because the bank and property differ. The two Cr–Mn–O pools share HTEM lineage, so intervals quantify sensitivity to starts within these fixed pools. [p5:e108:archive-replay] [p5:e100:qualified-banks] [p5:e109:registered-design]",
+          "The factory handles setup and the researcher grants separate approval. Before submission, the factory exercises the staged runner on schema-equivalent fabricated arrays and verifies complete receipts. After return, verify realized ordered starts, selections, donor assignments and commitment-before-reveal order across all 11,520 rows. Recompute outcomes from selected positions and archived properties, and independently reconstruct expected-improvement decisions for all arms at start indices 0 and 17 in each pool. Release the numbered report and figure only after verification. [p5:e109:registered-design]"
+        ],
+        "primary_metric": "Confirmed simple regret at 40 property observations, in eV. At count t, regret equals the evaluator-only maximum measured band gap in the pool minus the highest measured receiver band gap confirmed on that policy’s path through t. Positive paired gains indicate lower regret for intact XRD. The registered early comparison uses the same metric averaged over counts 7–20.",
+        "measurement_budget": 1,
+        "stopping_rule": "Keep the staged worker protocol and decision rule fixed. If the comparison requires an executable change, stop before submission and return it for staging and review. After approval, use at most one Locust call and end every path at 40 observations, including paths that hit a target earlier. If verification fails, record the missing or inconsistent evidence and withhold efficacy conclusions. For each reported pool estimate and the equal-weight average, assess the early window and terminal endpoint separately. Claim practical structure benefit only when the lower paired 95% bound exceeds 0.05 eV versus composition and zero versus the mean of the four maps. A gain over composition alone supports only a policy lead. Report a verified early benefit even if composition catches up by 40. If an interval spans its threshold, leave that contrast unresolved. Stop at the one-call cap regardless of outcome."
+      },
+      "review": {
+        "verdict": "ready",
+        "findings": [
+          "The registered mean regret over observations 7–20 captures an early XRD lead even if composition-only catches up by the primary endpoint at 40. First-hit counts include initialization hits and assign 41 to misses, so every start contributes to the target-arrival comparison.",
+          "All six policies share ordered starts and equal property budgets. Releasing spectra only after commitment and refitting on paid history prevents access to future observations. Practical XRD benefit requires the lower paired 95% bounds to exceed 0.05 eV over composition-only and zero over the mean of the four local maps.",
+          "The budget distinguishes one separately approved replay call from the 350 reused measured pairs and zero new physical measurements. The plan requires verification of all 11,520 commitment and reveal records before drawing efficacy conclusions.",
+          "The cited records support the archive, protocol and scope of inference. Experiment 108’s conductivity result stands. The replay addresses missing band-gap trajectories, and its intervals describe variation across starts in the two fixed Cr–Mn–O pools. Transfer to new specimens remains untested."
+        ],
+        "requested_changes": [],
+        "unresolved_questions": []
+      }
+    }
+  ],
+  "max_iterations": 1,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 109’s question remains open. The snapshot supplies the measured Cr–Mn–O archive and the registered replay design, but no observed search trajectories, regret estimates, or target-arrival counts. An early XRD lead, a terminal tie, and earlier target attainment are all unmeasured in this snapshot.",
+        "evidence_ids": [
+          "p5:e100:qualified-banks",
+          "p5:e109:registered-design"
+        ]
+      },
+      {
+        "claim": "The design matches starting data and property budgets. Within each of two 175-site pools, all six policies share the same ordered six-site start in each of 24 cases. The protocol specifies start-generation seeds, fixes four local donor maps across starts, and counts the six initial observations toward each policy’s budget of 40. Each policy commits to a site before receiving its property and any permitted spectrum. Actual adherence awaits replay records.",
+        "evidence_ids": [
+          "p5:e109:registered-design"
+        ]
+      },
+      {
+        "claim": "Experiment 108 provides context from a different bank and property. On GPSS conductivity, neither XRD policy met the registered practical-gain criterion at 20, 40, or 60 matched observations. At 20, both had higher mean regret than synthesis-only, although both direct comparison intervals included zero. The independent Cr–Mn–O tasks measure optical band gap in eV and reuse specimens from Experiment 100.",
+        "evidence_ids": [
+          "p5:e108:archive-replay",
+          "p5:e100:qualified-banks",
+          "p5:e109:registered-design"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The most decision-relevant missing result is the paired gain in mean cumulative best-confirmed regret over observations 7–20, reported for each pool and their equal-weight average. The registered practical-benefit criterion requires the lower 95% bound to exceed 0.05 eV over composition-only and zero over the mean of the four local maps. The separate result at 40 would show whether an early lead persisted.",
+      "Earlier target attainment requires first-hit counts for both the exact archive optimum and the target within 0.05 eV of it. Compare checkpoint hit fractions and mean restricted first-hit counts across arms, assigning 41 to misses by 40. Paired earlier, tied, and later counts versus composition-only would show how consistently any timing advantage occurred.",
+      "Verification requires the realized starts, donor assignments, and commitment/reveal records for all 288 paths and 11,520 observations, plus the prespecified independent decision checks. Even verified paired intervals would describe variation across starts in two fixed pools with shared HTEM lineage. Transfer to new specimens remains open."
+    ],
+    "competing_explanations": [
+      "If intact XRD leads composition-only early, the correctly paired spectrum may guide selection, or composition-local mapped spectra may retain enough useful association to produce a similar lead. The paired intact-versus-map gain distinguishes those interpretations.",
+      "If policies finish at similar regret, they may have followed comparable trajectories throughout, or composition-only may have caught up after XRD reached useful sites sooner. The registered early window and first-hit counts distinguish these cases.",
+      "If the early gain is small despite substantial room to improve, diffraction may add little information beyond composition, or the single PCA score may miss useful spectral variation. The registered replay tests that representation and cannot by itself resolve those explanations."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "crmno-acquired-xrd-early-gain-40",
+    "question": null,
+    "rationale": "Use the remaining measurement unit for the registered Cr–Mn–O replay. The archive contains all 350 measured band-gap/XRD pairs, but the matched search trajectories are missing. Experiment 108 tested conductivity on a different bank, so its result leaves the band-gap question open. In each 175-site pool, run all six policies from the same 24 ordered six-site starts, counting each start toward the 40-observation budget and revealing spectra only after site commitment. Verify the realized selections, donors and reveals before estimating paired gains for each pool and their equal-weight average.",
+    "evidence_ids": [
+      "p5:e100:qualified-banks",
+      "p5:e109:registered-design",
+      "p5:e108:archive-replay"
+    ],
+    "expected_outcomes": [
+      "For mean best-confirmed regret over observations 7–20, lower paired 95% bounds above 0.05 eV versus composition-only and above zero versus the mean of the four local maps would support a practical early benefit from correctly paired XRD. A lead over composition alone would leave open how much useful information the local maps preserve.",
+      "Compare the early gain with the primary endpoint, confirmed regret at 40. An early gain followed by convergence would support catch-up by composition-only. Clearing both gain thresholds at 40 would support a practical benefit at the full budget.",
+      "For both the exact optimum and the target within 0.05 eV of it, compare checkpoint hit fractions and mean first-hit counts across arms, assigning 41 to misses by 40. Lower counts for intact XRD would support faster attainment. Paired earlier, tied and later counts versus composition-only would show how consistently that advantage occurred across starts.",
+      "If the intervals exclude a practical gain while composition-only still leaves room to improve, the result would limit the benefit attributable to the tested single-component XRD representation in these pools. Intervals spanning the thresholds would leave practical benefit unresolved."
+    ],
+    "method_proposal": null
+  }
+}

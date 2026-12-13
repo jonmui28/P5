@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "source": "replay",
+  "question": "Does acquired XRD reduce early sequential regret or reach a useful target sooner than composition-only and matched local maps at equal property budgets up to 40?",
+  "remaining_measurements": 1,
+  "context": {
+    "program_id": "p5-e109-run",
+    "experiment_number": 109,
+    "latest_verified_study": 108,
+    "researcher_guidance": "Maximum 40 matched synthesis/property observations per policy, including starts and confirmations. Report early trajectory leads even in terminal ties. Use cumulative best-confirmed performance from sequential campaigns.",
+    "workflow": "One measured retrospective replay on Locust, native review, independent post-run verification, numbered report, and verified GitHub publication."
+  },
+  "evidence": [
+    {
+      "id": "p5:e108:archive-replay",
+      "kind": "comparison",
+      "details": {
+        "summary": {
+          "experiment_number": 108,
+          "locust_job": "191014",
+          "reviewed_overview": "Experiment 108 compared XRD-assisted and synthesis-only Bayesian optimization in the fixed 352-recipe GPSS archive. At 20, 40 and 60 matched property observations, mean synthesis-only regret was 0.28608, 0.01300, 0.00102 log10 S/cm, respectively. The number of XRD policies clearing the joint practical criterion was 0, 0, 0 out of two at those endpoints. The paired intervals excluded 6 of the six tested practical gains.",
+          "baseline_headroom": {
+            "20": 0.2860783782852634,
+            "40": 0.012998854282108119,
+            "60": 0.0010195380347509664
+          },
+          "starts_within_margin": {
+            "20": 9,
+            "40": 23,
+            "60": 24
+          },
+          "optimum_hits": {
+            "20": {
+              "synthesis_only": 8,
+              "fixed_intact": 1,
+              "expanding_intact": 1,
+              "fixed_map_1": 6,
+              "fixed_map_2": 7,
+              "fixed_map_3": 6,
+              "fixed_map_4": 6,
+              "expanding_map_1": 5,
+              "expanding_map_2": 5,
+              "expanding_map_3": 6,
+              "expanding_map_4": 6
+            },
+            "40": {
+              "synthesis_only": 20,
+              "fixed_intact": 17,
+              "expanding_intact": 16,
+              "fixed_map_1": 18,
+              "fixed_map_2": 17,
+              "fixed_map_3": 18,
+              "fixed_map_4": 19,
+              "expanding_map_1": 19,
+              "expanding_map_2": 18,
+              "expanding_map_3": 21,
+              "expanding_map_4": 20
+            },
+            "60": {
+              "synthesis_only": 22,
+              "fixed_intact": 22,
+              "expanding_intact": 22,
+              "fixed_map_1": 22,
+              "fixed_map_2": 21,
+              "fixed_map_3": 22,
+              "fixed_map_4": 22,
+              "expanding_map_1": 22,
+              "expanding_map_2": 22,
+              "expanding_map_3": 23,
+              "expanding_map_4": 21
+            }
+          },
+          "practical_counts": {
+            "20": 0,
+            "40": 0,
+            "60": 0
+          },
+          "practical_excluded_counts": {
+            "20": 2,
+            "40": 2,
+            "60": 2
+          },
+          "catch_up_supported": {
+            "40_vs_20": {
+              "expanding": false,
+              "fixed": false
+            },
+            "60_vs_20": {
+              "expanding": false,
+              "fixed": false
+            }
+          },
+          "delayed_paired_benefit_supported": {
+            "40_vs_20": {
+              "expanding": false,
+              "fixed": false
+            },
+            "60_vs_20": {
+              "expanding": false,
+              "fixed": false
+            }
+          },
+          "direct_effects": {
+            "20_fixed": {
+              "leave_one_start_out_means": [
+                -0.09359576642585794,
+                -0.07756177599408297,
+                -0.09359576642585794,
+                -0.09359576642585794,
+                -0.07756177599408297,
+                -0.09070697992931336,
+                -0.09359576642585794,
+                -0.09359576642585794,
+                -0.08825126880094603,
+                -0.09359576642585794,
+                -0.07756177599408297,
+                -0.08313507516672254,
+                -0.08952999919058557,
+                -0.07756177599408297,
+                -0.07756177599408297,
+                -0.09331909673212502,
+                -0.127618203633949,
+                -0.07756177599408297,
+                -0.09359576642585794,
+                -0.09359576642585794,
+                -0.09359576642585794,
+                -0.07756177599408297,
+                -0.10038325584259007,
+                -0.09446441870719892
+              ],
+              "leave_one_start_out_range": [
+                -0.127618203633949,
+                -0.07756177599408297
+              ],
+              "mean": -0.08969594282478054,
+              "paired_pointwise_interval": [
+                -0.18156896621018695,
+                0.017392108492536078
+              ]
+            },
+            "20_expanding": {
+              "leave_one_start_out_means": [
+                -0.07444954391194573,
+                -0.058415553480170745,
+                -0.07444954391194573,
+                -0.07444954391194573,
+                -0.058415553480170745,
+                -0.08123703332867786,
+                -0.07444954391194573,
+                -0.07444954391194573,
+                -0.08123703332867786,
+                -0.07444954391194573,
+                -0.058415553480170745,
+                -0.06398885265281033,
+                -0.07038377667667337,
+                -0.058415553480170745,
+                -0.058415553480170745,
+                -0.0741728742182128,
+                -0.10847198112003678,
+                -0.058415553480170745,
+                -0.07444954391194573,
+                -0.07444954391194573,
+                -0.07444954391194573,
+                -0.0557535130391622,
+                -0.08123703332867786,
+                -0.07531819619328671
+              ],
+              "leave_one_start_out_range": [
+                -0.10847198112003678,
+                -0.0557535130391622
+              ],
+              "mean": -0.07134747958228133,
+              "paired_pointwise_interval": [
+                -0.16979760803028848,
+                0.03921194673822705
+              ]
+            },
+            "40_fixed": {
+              "leave_one_start_out_means": [
+                -0.019763038273402537,
+                -0.031731261469905146,
+                -0.031731261469905146,
+                -0.031731261469905146,
+                -0.031731261469905146,
+                -0.031731261469905146,
+                -0.031731261469905146,
+                -0.031731261469905146,
+                -0.031199328582208995,
+                -0.031731261469905146,
+                -0.031731261469905146,
+                -0.031731261469905146,
+                -0.031731261469905146,
+                -0.031731261469905146,
+                -0.031731261469905146,
+                -0.04316755177871161,
+                -0.031731261469905146,
+                -0.031731261469905146,
+                -0.032263194357601305,
+                -0.031731261469905146,
+                -0.015697271038130168,
+                -0.031731261469905146,
+                -0.031731261469905146,
+                -0.01656592331947114
+              ],
+              "leave_one_start_out_range": [
+                -0.04316755177871161,
+                -0.015697271038130168
+              ],
+              "mean": -0.03040912557532577,
+              "paired_pointwise_interval": [
+                -0.08496925097042973,
+                0.017513427140700866
+              ]
+            },
+            "40_expanding": {
+              "leave_one_start_out_means": [
+                -0.021891816896331205,
+                -0.03386004009283382,
+                -0.03386004009283382,
+                -0.03386004009283382,
+                -0.03386004009283382,
+                -0.03386004009283382,
+                -0.03386004009283382,
+                -0.03386004009283382,
+                -0.025624700479185684,
+                -0.03386004009283382,
+                -0.03386004009283382,
+                -0.03163601737773027,
+                -0.03386004009283382,
+                -0.03386004009283382,
+                -0.03386004009283382,
+                -0.04529633040164027,
+                -0.03386004009283382,
+                -0.03386004009283382,
+                -0.034391972980529976,
+                -0.03386004009283382,
+                -0.03386004009283382,
+                -0.03386004009283382,
+                -0.025624700479185684,
+                -0.01869470194239981
+              ],
+              "leave_one_start_out_range": [
+                -0.04529633040164027,
+                -0.01869470194239981
+              ],
+              "mean": -0.03244920508896574,
+              "paired_pointwise_interval": [
+                -0.07948767864966867,
+                0.011901667765547378
+              ]
+            },
+            "60_fixed": {
+              "leave_one_start_out_means": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0005319328876961564,
+                0.0,
+                0.0,
+                -0.0005319328876961564,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "leave_one_start_out_range": [
+                -0.0005319328876961564,
+                0.0005319328876961564
+              ],
+              "mean": 0.0,
+              "paired_pointwise_interval": [
+                -0.0015293070521264496,
+                0.0015293070521264496
+              ]
+            },
+            "60_expanding": {
+              "leave_one_start_out_means": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0005319328876961564,
+                0.0,
+                0.0,
+                -0.0005319328876961564,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "leave_one_start_out_range": [
+                -0.0005319328876961564,
+                0.0005319328876961564
+              ],
+              "mean": 0.0,
+              "paired_pointwise_interval": [
+                -0.0015293070521264496,
+                0.0015293070521264496
+              ]
+            }
+          }
+        },
+        "analysis": {
+          "findings": [
+            {
+              "claim": "Experiment 108 found no supported early, delayed or persistent reduction in best-observed simple regret from either acquired-XRD policy. On the 352-recipe GPSS bank, the paired pointwise 95% intervals excluded the registered practical gain in all six policy-by-checkpoint comparisons. That criterion required a gain above 0.10 log10 S/cm over synthesis-only and a positive gain over the policy’s matched donor controls.",
+              "evidence_ids": [
+                "p5:e108:registered-design",
+                "p5:e108:published-result"
+              ]
+            },
+            {
+              "claim": "The comparisons matched starting observations and measurement budgets. All 11 arms shared the same six ordered recipes within each of 24 start cases. The design fixed separate seeds for starts and donor maps and shared the four maps across cases, representations and checkpoints. Each arm continued on its own trajectory, receiving scans only after committing to a recipe. The 20- and 40-measurement results were prefixes of the same 60-measurement run, with the six starts counted throughout.",
+              "evidence_ids": [
+                "p5:e108:registered-design",
+                "p5:e108:published-result"
+              ]
+            },
+            {
+              "claim": "At 20 measurements, synthesis-only left 0.28608 log10 S/cm of possible mean improvement and reached the bank optimum on 8/24 starts. Frozen and expanding PCA reached it on 1/24 each. Their mean gains over synthesis-only were −0.08970 [−0.18157, +0.01739] and −0.07135 [−0.16980, +0.03921], respectively. Both direct intervals included zero. Correctly paired frozen PCA also trailed its donor controls by −0.11055 [−0.17751, −0.04430]. The expanding-PCA pairing contrast was −0.05988 [−0.14556, +0.02663].",
+              "evidence_ids": [
+                "p5:e108:published-result"
+              ]
+            },
+            {
+              "claim": "At 40 measurements, synthesis-only reached the optimum on 20/24 starts and left just 0.01300 log10 S/cm of possible mean improvement. Frozen and expanding PCA had mean direct gains of −0.03041 [−0.08497, +0.01751] and −0.03245 [−0.07949, +0.01190]. At 60, synthesis-only and both intact XRD policies reached the optimum on 22/24 starts and tied at 0.00102 mean regret. That was also the maximum mean improvement still available over synthesis-only. Both later ceilings were below even the 0.05 sensitivity margin.",
+              "evidence_ids": [
+                "p5:e108:published-result"
+              ]
+            },
+            {
+              "claim": "The frozen-PCA pairing contrast improved by +0.11068 [+0.04478, +0.17726] from 20 to 60 as its early deficit closed. Its change in direct gain over synthesis-only still spanned zero. Expanding PCA’s pairing gain at 60 was +0.00274 [0.00000, +0.00771]. Neither policy met the registered criterion for delayed paired benefit, and neither showed an early positive direct gain for synthesis-only to catch up to.",
+              "evidence_ids": [
+                "p5:e108:registered-design",
+                "p5:e108:published-result"
+              ]
+            }
+          ],
+          "uncertainties": [
+            "The decision-relevant open question is whether a prospectively fixed XRD representation can lower regret at 20 on an independent measured bank where synthesis-only still leaves practical room to improve. Positive paired gains over both synthesis-only and local donor controls, with matched starts, equal budgets and scans released after commitment, would distinguish transferable search value from the outcome seen here.",
+            "The 24 starts measure sensitivity within one historically sampled bank. The four donor maps are fixed controls. The pointwise intervals therefore describe within-bank stability, while physical replication and transfer to other materials remain unmeasured."
+          ],
+          "competing_explanations": [
+            "At 20, remaining headroom was ample. The early result is compatible with weak conductivity information in XRD beyond nominal composition and temperature, or with useful information that one PCA score and the fitted loading failed to capture. Both policies used that same one-component representation family.",
+            "Temperature- and composition-local donors can retain structural information associated with conductivity. The negative frozen-PCA pairing contrast establishes that the mapped controls performed better on average at 20. It leaves open which spectral information drove their different search trajectories.",
+            "At 40 and 60, convergence toward the measured bank optimum imposed a separate limit. Even perfect recipe selection could recover only 0.01300 and 0.00102 log10 S/cm on average. Those budgets provide little opportunity to distinguish a small source benefit from no benefit."
+          ]
+        }
+      }
+    },
+    {
+      "id": "p5:e100:qualified-banks",
+      "kind": "diagnostic",
+      "details": {
+        "input_binding": {
+          "experiment_number": 109,
+          "worker_path": "data/crmno_2011_canonical.npz",
+          "bytes": 560623,
+          "sha256": "5c6bbfd5253bda4d84ca6b0df0370a9a3c2814ebdc114790706d52389ec53914",
+          "source": "Exact qualified measured archive"
+        },
+        "scope": "The two exact E100 Cr–Mn–O pools are independent of GPSS. These are reused HTEM retrospective sources."
+      }
+    },
+    {
+      "id": "p5:e109:registered-design",
+      "kind": "diagnostic",
+      "details": {
+        "protocol": "# Experiment 109 design\n\nDoes acquired diffraction improve early search for high optical band gaps in\nCr–Mn–O even when the structure-aware and composition-only policies finish at\nsimilar regret? The two fixed Cr–Mn–O tasks are independent of GPSS and come\nfrom the already qualified HTEM source used in Experiment 100. This extends the\nbudget and evaluates the early trajectories on new matched starts. It reuses\nthe same measured specimens and requires zero new physical experiments.\n\nUse both frozen 175-site pools and all 350 exact property/XRD pairs from the\nExperiment 100 canonical snapshot. Preserve its direct optical band gap in\neV, 661-bin native XRD axis, normalized named XRF channels CrO and MnO, context\nlabels, and exact zero padding. No property magnitude enters pool admission,\ninitialization or donor construction. These two pools share HTEM lineage.\n\nEach pool has 24 fresh ordered six-site starts. Use the Experiment 100 public\ngeometry routine with namespace E109 and distinct masters 202612130901 and\n202612130902. For each ordered wafer choose one uniform site, then fill by\ncomposition maximin. All arms within a case use the same initial sites. Freeze\nfour bijective within-wafer composition-local derangements for each pool and\nreuse them in every start. Match the Experiment 100 composition EI, acquired\npooled PCA1 EI and four mapped PCA1 EI arms, including target-model capacity,\npaid-history PCA and loading refits. Each arm selects, commits, reveals the\nreceiver's property and permitted source, and updates until 40 total\nmeasurements, including six initial measurements. Spectra are revealed after\ncommitment. The composition policy receives no diffraction.\n\nPrimary endpoint is confirmed simple regret at 40 observations. Compare\nintact XRD both with composition-only and with the mean of its four mapped\ncontrols within each matched start. An early comparison averages confirmed\nsimple regret over counts 7 through 20, using complete trajectories. This\nwindow spans the adaptive portion of a 20-measurement campaign and avoids\nselection of a favorable single count. Report the full mean curves with\ncheckpoints at 10, 15, 20, 30 and 40. For the terminal and early summaries,\nreport gains with paired bootstrap intervals. Practical structure benefit\nrequires a lower bound above 0.05 eV over composition and above zero over\nmapped spectra. Positive gain over composition alone shows a policy lead.\nReport both pools and their equal-weight average. Resample the 24 starts\nwithin each fixed pool, preserving all arm pairings. Use 20,000 replicates and\npointwise 95% percentile intervals with seed 202612130903. The intervals\ndescribe within-bank replay variation.\n\nFor both exact archive optimum and within 0.05 eV of it, report each arm's\nfraction reaching target by each checkpoint, and restricted time to first\ntarget across all starts. Set the restricted count to 41 for a target unreached\nby 40. Also report how often the intact policy arrived earlier, tied or\narrived later than composition, including unreached cases. The archive\noptimum is evaluator-only. A difference at an unregistered count can be\ndescribed with the full curve as exploratory. Hold the locally mapped controls\nfixed. These controls preserve geometry-local spectral distributions and\nmay retain some useful association. Across-pool transfer and dataset rules\nremain hypotheses beyond this fixed-bank comparison.\n\nThe complete evidence contains 288 paths and 11,520 commitment/reveal rows.\nBefore submission, exercise the real runner and verify full receipts on\nschema-equivalent fabricated arrays. After return, recompute all outcomes\nfrom the archived properties and selected positions, validate every paid\nreceipt and donor, and independently reconstruct EI decisions for two\npredeclared matched starts per pool (indices 0 and 17). Deliver the numbered\nreport and figure after evidence verification.\n",
+        "sha256": "42fd88a5f3c15b2ecc90a46c52142e305de6456860d1d7712e9f42c6de3ce7e7"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "crmno-acquired-xrd-early-gain-40",
+      "description": "Does acquired XRD reduce early sequential regret or reach a useful target sooner than composition-only and matched local maps at equal property budgets up to 40?",
+      "measurement_cost": 1,
+      "parameters": {
+        "design_id": "p5:e109:registered-design",
+        "horizon": 40,
+        "prespecified_early_window": [
+          7,
+          20
+        ],
+        "starting_samples": 6,
+        "matched_starts_per_pool": 24,
+        "arms": 6,
+        "pool_candidates": [
+          175,
+          175
+        ],
+        "physical_measurements": 0,
+        "max_locust_jobs": 1
+      }
+    }
+  ]
+}

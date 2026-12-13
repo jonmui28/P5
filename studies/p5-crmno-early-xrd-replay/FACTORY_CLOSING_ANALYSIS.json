@@ -1,0 +1,69 @@
+{
+  "status": "budget_exhausted",
+  "remaining_experiments": 0,
+  "evidence_sha256": "78b528aee56a5c741806789e41709ff01f39a7063e27778bd064751452d25700",
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 109 found no consistent early advantage from acquired XRD in the two Cr–Mn–O pools. Averaged equally across pools and over measurements 7–20, XRD’s gain in best-confirmed band-gap regret was −0.0100 eV versus composition-only (95% interval −0.0208 to +0.0007) and −0.0004 eV versus the mean of four local spectral maps (−0.0066 to +0.0059). Positive gains favor XRD. At 40 measurements the gains were −0.0003 eV (−0.0031 to +0.0025) and −0.0005 eV (−0.0017 to +0.0006), respectively. All four intervals include zero. The direct comparisons exclude the registered 0.05 eV practical gain.",
+        "evidence_ids": [
+          "p5:e109:registered-design",
+          "p5:e109:audited-early-and-terminal-outcomes"
+        ]
+      },
+      {
+        "claim": "The comparison followed complete sequential campaigns at equal property budgets. Experiment 109 reused Experiment 100’s two 175-site pools and all 350 measured property/XRD pairs. Each pool had 24 fresh starts generated with a distinct registered seed. All six policies in a case received the same six ordered starting sites, then selected sites on their own histories through 40 total observations, including those starts. Spectra became available only after site commitment. Four within-wafer, composition-local donor maps were fixed per pool and reused across starts. The audit checked all 11,520 receipt and regret rows across 288 paths and reconstructed 816 acquisition decisions for two designated starts per pool.",
+        "evidence_ids": [
+          "p5:e100:qualified-banks",
+          "p5:e109:registered-design",
+          "p5:e109:audited-early-and-terminal-outcomes"
+        ]
+      },
+      {
+        "claim": "The early result also held within each fixed pool. Over measurements 7–20, XRD’s mean gains versus composition-only and local maps were −0.0152 and +0.0021 eV in Pool A, and −0.0048 and −0.0030 eV in Pool B. At 40 the corresponding gains were −0.0007 and −0.0008 eV in A, and 0.0000 and −0.0003 eV in B. Every pool-specific paired interval included zero, and every direct upper bound was below +0.05 eV. The pointwise 95% intervals used 20,000 bootstrap resamples of matched starts within each fixed pool, with the registered seed.",
+        "evidence_ids": [
+          "p5:e109:registered-design",
+          "p5:e109:audited-early-and-terminal-outcomes"
+        ]
+      },
+      {
+        "claim": "Pool B showed a target-specific early lead despite its terminal tie. By measurement 10, acquired XRD had found the exact archive optimum on 4/24 starts versus 1/24 for composition-only. At 20 the counts were 9/24 versus 7/24, at 30 they were 21/24 versus 18/24, and at 40 both reached 23/24. Counting an unreached target as measurement 41, mean time to the exact optimum was 21.75 measurements for XRD, 25.13 for composition-only and 22.57 across mapped controls. XRD arrived earlier than composition on 13 starts, tied on one and arrived later on 10. These are descriptive timing differences. Pool A showed no corresponding exact-target lead: XRD reached it on 1/24 starts versus 3/24 for composition, and both missed it on 21 starts.",
+        "evidence_ids": [
+          "p5:e109:registered-design",
+          "p5:e109:audited-early-and-terminal-outcomes"
+        ]
+      },
+      {
+        "claim": "For the useful target within 0.05 eV of the optimum, XRD did not shorten mean time versus composition-only in either pool. In Pool A, restricted mean counts were 24.75 for XRD, 22.79 for composition and 24.81 for local maps. XRD trailed composition at measurement 20 (4/24 versus 9/24 hits), led at 30 (18/24 versus 15/24) and finished at 24/24 versus 23/24. In Pool B, XRD led at 10 (15/24 versus 13/24), trailed at 20 (20/24 versus 23/24), and both reached 24/24 by 30. Restricted means there were 10.63 for XRD, 10.08 for composition and 10.05 for local maps.",
+        "evidence_ids": [
+          "p5:e109:audited-early-and-terminal-outcomes"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The decision-relevant question is whether Pool B’s earlier exact-optimum hits recur on independent measured pools and beat both composition-only and local maps. A prespecified paired time-to-target comparison with uncertainty intervals would distinguish a repeatable timing advantage from variation across starts. The supplied intervals cover regret, while the timing results are descriptive.",
+      "The two pools share HTEM lineage, and the replay added no physical measurements. Resampling starts measures sensitivity within these fixed archives. Transfer to other materials, physical reproducibility and performance with other spectral representations or optimizers remain unmeasured."
+    ],
+    "competing_explanations": [
+      "Diffraction may add little band-gap information beyond composition in these pools, or the single acquired PCA score and expected-improvement policy may fail to exploit information in the spectra. Comparing prospectively fixed representations under the same sequential budget would help distinguish these explanations.",
+      "The local maps preserve within-wafer and composition-local spectral similarity. They may retain useful structural associations, so near-zero intact-versus-map gains leave the value of those shared associations unresolved.",
+      "Convergence limited the terminal comparison. At 40, composition-only mean regret was 0.0273 eV in Pool A and 0.0008 eV in Pool B, bounding the mean improvement even perfect selection could deliver below the 0.05 eV margin in both pools. This ceiling helps explain terminal ties. The separate 7–20 comparison still provides evidence against a practical early gain for the tested policy."
+    ]
+  },
+  "invocation": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 2,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+    "web_search": "disabled",
+    "input_sha256": "1be24a56deef8cff3da1b181054a0bee6ffb0aeccef60943fa5781dd2a0e717f",
+    "timeout_seconds": 300,
+    "exit_code": 0
+  }
+}

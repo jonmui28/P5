@@ -1,5 +1,16 @@
 # P5 agent guidance
 
+## Standing campaign budget and reporting
+
+Design and review each policy trajectory for at most 40 matched
+synthesis/property observations, including starts and confirmations. Register
+the terminal endpoint and choose earlier checkpoints or targets suited to the
+study. Analyze full best-confirmed-property or simple-regret curves. If
+terminal results tie, report any earlier lead, how large it was and whether
+structure reached a meaningful target or known optimum sooner. Follow the
+[evaluation policy](docs/p5-evaluation-policy.md#campaign-budget-and-earlier-performance-2026-12-13)
+for confirmatory and exploratory reporting.
+
 ## Experiment 108 closed
 
 Experiment 108 compared XRD-assisted and synthesis-only Bayesian optimization in the fixed 352-recipe GPSS archive. At 20, 40 and 60 matched property observations, mean synthesis-only regret was 0.28608, 0.01300, 0.00102 log10 S/cm, respectively. The number of XRD policies clearing the joint practical criterion was 0, 0, 0 out of two at those endpoints. The paired intervals excluded 6 of the six tested practical gains.

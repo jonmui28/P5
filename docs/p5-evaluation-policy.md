@@ -1,5 +1,29 @@
 # P5 optimization evaluation policy
 
+## Campaign budget and earlier performance, 2026-12-13
+
+Use at most 40 matched synthesis/property observations per policy trajectory,
+including initialization and final property confirmations. Register the
+campaign endpoint before execution. A shorter budget may suit the dataset or
+research question.
+
+Report terminal confirmed simple regret and show how the best confirmed
+property or simple regret changes over the full sequential campaign. The
+early checkpoints or windows can vary with the dataset, starting sample
+count and expected time to find strong candidates. Predeclare the early
+checkpoints, targets and comparisons used for confirmatory claims. Mark
+patterns selected after inspecting outcomes as exploratory and show the full
+curves for context.
+
+If the structure-aware and composition-only policies reach the same best
+value by the endpoint, report whether either had lower regret earlier and
+whether it reached a prespecified practical target or the known archive
+optimum in fewer observations. Use matched starts and quantify the size
+and uncertainty of early effects. Report target attainment across all
+matched starts, including campaigns that have yet to reach the target at
+the cap. Keep any matched structural controls in the early comparison.
+These are cumulative outcomes from complete sequential campaigns.
+
 ## Research priority correction, 2026-12-05
 
 The researcher does not want further investigation of economic advantage:

@@ -264,10 +264,12 @@ does nothing or harms performance. The intended output is a validated account
 of dataset and observation conditions, including its limits of applicability.
 No particular representation or acquisition function must win.
 
-Here, improvement means improved optimization outcomes at matched synthesis
-and property-measurement counts, using the registered terminal confirmed
-regret and complete episodes. Prediction, reconstruction and uncertainty
-reduction are explanatory diagnostics, not substitutes for optimization.
+Compare optimization at matched synthesis/property counts using complete
+campaigns capped at 40 observations. Assess terminal confirmed regret and
+earlier performance, including whether one policy reaches the same outcome
+sooner. The [evaluation policy](docs/p5-evaluation-policy.md) specifies how
+to report earlier gains. Prediction, reconstruction and uncertainty
+reduction can help explain the optimization outcomes.
 
 ## Questions proposals should distinguish
 
@@ -278,7 +280,7 @@ reduction are explanatory diagnostics, not substitutes for optimization.
 3. **Decision relevance:** Does the information affect promising candidates
    and useful rankings at the remaining synthesis budget?
 4. **Exploitation:** Can the chosen policy use that information accurately
-   enough to improve the full-budget result?
+   enough to improve results earlier in the campaign or at its endpoint?
 
 These are research questions, not established sufficient conditions. Dataset
 characteristics interact with the model, observation process, policy and

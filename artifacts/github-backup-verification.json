@@ -1,8 +1,8 @@
 {
   "verified": true,
   "repository": "https://github.com/jonmui28/P5",
-  "verified_commit": "858ce1aac560b0892ebf32094d4497039bed1ece",
-  "remote_tree_sha": "da1208fa5c005529cde56522a6c754a4686d9950",
+  "verified_commit": "8bd1876d5a1c33088c9b305bcb37ce7c29da2d22",
+  "remote_tree_sha": "f07aaf85a9e07ab186859899744d7ebb8ddd53b9",
   "archives": [
     {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
@@ -453,6 +453,13 @@
       "verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0110-htem-xrd-timing-replication.zip",
+      "bytes": 1742142,
+      "sha256": "75f234a321cfa4eeaf11e32d587e7d66919bfd141d9050fcf17126cdb9654ba1",
+      "git_blob_sha": "3f7b1697a1ca4301df4dab933518728bc05b9064",
+      "verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -509,7 +516,7 @@
       "verified": true
     }
   ],
-  "archive_count": 72,
-  "total_archive_bytes": 1868680562,
+  "archive_count": 73,
+  "total_archive_bytes": 1870422704,
   "verification_method": "Remote main equals the local commit, whose Git tree binds every archive. Prior archive blob hashes were retained and the new ZIP hash was computed from its bytes."
 }

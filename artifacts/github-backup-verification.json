@@ -1,8 +1,8 @@
 {
   "verified": true,
   "repository": "https://github.com/jonmui28/P5",
-  "verified_commit": "b7bb9e7a373ab3d2309b7cc4d9bf34d8e31918f9",
-  "remote_tree_sha": "1ac8cd419d4ab2a1d2575c62e7604e2c68c41d8e",
+  "verified_commit": "858ce1aac560b0892ebf32094d4497039bed1ece",
+  "remote_tree_sha": "da1208fa5c005529cde56522a6c754a4686d9950",
   "archives": [
     {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
@@ -446,6 +446,13 @@
       "verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0109-crmno-early-xrd-replay.zip",
+      "bytes": 1553318,
+      "sha256": "ae5186f702278acfaec7a6dd8a717e99ba18fb606e2ad87d040edfc08c9998d2",
+      "git_blob_sha": "efd0f785a3c844cdcb7f71e224a827ac2bd74e2a",
+      "verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -502,7 +509,7 @@
       "verified": true
     }
   ],
-  "archive_count": 71,
-  "total_archive_bytes": 1867127244,
-  "verification_method": "GitHub commit-bound tree blob hashes and bytes match local Git blobs and SHA-256 manifests."
+  "archive_count": 72,
+  "total_archive_bytes": 1868680562,
+  "verification_method": "Remote main equals the local commit, whose Git tree binds every archive. Prior archive blob hashes were retained and the new ZIP hash was computed from its bytes."
 }

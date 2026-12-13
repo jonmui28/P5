@@ -1,0 +1,60 @@
+{
+  "experiment_number": 110,
+  "worker_path": "data/crmno_e110_holdout.npz",
+  "bytes": 600305,
+  "sha256": "ef9f77a17636a5885b62507d9d29dde35a71567bcbeeca3b58abbc227bcc0a9c",
+  "source_qa_sha256": "d246dc6e63cdb7a6a62c072d1fc1350e87d66d85be7fa13a167fa336c3f8504d",
+  "library_ids": [
+    6837,
+    6959,
+    7213,
+    6934,
+    7449,
+    7153,
+    7439,
+    6936,
+    6790
+  ],
+  "library_offsets": [
+    0,
+    44,
+    88,
+    132,
+    176,
+    220,
+    264,
+    308,
+    352,
+    396
+  ],
+  "pool_offsets": [
+    0,
+    3,
+    9
+  ],
+  "axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+  "pools": [
+    {
+      "id": "A",
+      "libraries": [
+        6837,
+        6959,
+        7213
+      ],
+      "pairs": 132
+    },
+    {
+      "id": "B",
+      "libraries": [
+        6934,
+        7449,
+        7153,
+        7439,
+        6936,
+        6790
+      ],
+      "pairs": 264
+    }
+  ],
+  "target_unit": "eV"
+}

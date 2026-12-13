@@ -1,0 +1,24 @@
+{
+  "official_api": "https://htem-api.nlr.gov/api/",
+  "catalog_sha256": "93093ed9f4c87d436fde55483b2105fbd02ef002ccd21d9937ef17e1089a61d2",
+  "previous_crmno_libraries": [9912, 9824, 8377, 8378, 8381, 8382, 8462, 8468],
+  "pools": [
+    {"id": "A", "libraries_in_deposition_order": [6837, 6959, 7213], "depositions": [1095, 1096, 1108], "targets": ["MnO", "Cr2O3", null]},
+    {"id": "B", "libraries_in_deposition_order": [6934, 7449, 7153, 7439, 6936, 6790], "depositions": [1169, 1170, 1171, 1172, 1173, 1174], "targets": ["MnO", "Cr2O3", "ZnO"]}
+  ],
+  "require_catalog_elements": ["Cr", "Mn", "O"],
+  "require_site_xrf_channels": ["CrO", "MnO"],
+  "site_count_per_wafer": 44,
+  "min_exact_pairs_per_wafer": 33,
+  "min_qualified_wafers_per_pool": 2,
+  "min_distinct_compositions_per_wafer": 8,
+  "axis_channels": 661,
+  "axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+  "target_field": "opt_direct_bandgap",
+  "target_unit": "eV",
+  "membership": "Keep every passing wafer in its fixed pool and every eligible site. Require exact site/library metadata and attachment references. Reject shared deposition keys, sample IDs and raw attachment references. Pool B's third deposition target remains part of the provenance. It qualifies only where exact measured XRF reports the same two CrO/MnO channels. No claim about absent unmeasured elements.",
+  "source_screen": "Only provenance, exact joins, finite scalar target availability and measurement validity. No target magnitude or ranks, model fits, policy outcomes, retrospective filtering or group reassignment. Require two eligible pools before a replay.",
+  "maximum_response_bytes": 2000000,
+  "maximum_response_total_bytes": 52428800,
+  "network_concurrency": 2
+}

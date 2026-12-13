@@ -1,0 +1,245 @@
+{
+  "status": "pass",
+  "experiment_number": 110,
+  "qualification_sha256": "d246dc6e63cdb7a6a62c072d1fc1350e87d66d85be7fa13a167fa336c3f8504d",
+  "qualification_plan_sha256": "aba0b5fa2d6dd7387defe7cffad6793cb310451462101245becdc2ed1952a2f7",
+  "catalog_sha256": "93093ed9f4c87d436fde55483b2105fbd02ef002ccd21d9937ef17e1089a61d2",
+  "identity_sha256": "6306994f576f0f7450753b37b0ab0920396f07f2d6fe44315737643d2110b77f",
+  "identity_schema": "Canonical JSON of [library id, sample id, position as reported string, four attachment references by role, raw sample SHA-256] per row, sorted by numeric library and position. Keys sorted, ASCII JSON, no whitespace.",
+  "library_id_count": 9,
+  "unique_deposition_count": 9,
+  "unique_specimen_count": 396,
+  "unique_attachment_reference_count": 1584,
+  "previous_source_archives_screened": [
+    "tmp/p5-adaptive-87-96/source-qualification/cosnta-2012/private/source_responses.zip",
+    "tmp/p5-adaptive-97-106/source-qualification/crmno-2011/private/pilot_responses.zip",
+    "tmp/p5-adaptive-97-106/source-qualification/crmno-2011/private/source_responses.zip",
+    "tmp/p5-fresh-wafer/private/source_responses.zip",
+    "tmp/p5-htem-cohort-qualification/private/source_responses.zip",
+    "tmp/p5-measured-followon-qualification/cuzno-pdac3/private/fresh_pilot_source_responses.zip",
+    "tmp/p5-measured-followon-qualification/private/bacus_source_responses.zip",
+    "tmp/p5-measured-followon-qualification/private/fresh_pilot_source_responses.zip",
+    "tmp/p5-zn-snti-o-intake/private/htem_10793_responses.zip"
+  ],
+  "bridge_overlap_scope": "Previously used bridge library/deposition/specimen IDs, with raw bridge attachments unavailable.",
+  "discovery_and_prior_overlaps": {
+    "library": 0,
+    "deposition": 0,
+    "site": 0,
+    "attachments": 0
+  },
+  "measurement_schema": {
+    "xrf_channels_in_model_order": [
+      "CrO",
+      "MnO"
+    ],
+    "native_xrd_axis_bins": 661,
+    "native_xrd_axis_sha256": "f07d63d507e454ad1781b1b77fb008a1db032ea7fad3fd64f3c949942e3265f5",
+    "direct_gap_field": "opt_direct_bandgap"
+  },
+  "deposition_power_note": "All six February source records list a ZnO target with zero recorded power. This supports treating the third listed target as unpowered and does not measure zinc concentration.",
+  "target_value_use": "For audit and enrollment only check recorded scalar type and finiteness; no magnitude, rank, threshold attainment, policy outcomes, or fit used.",
+  "pools": [
+    {
+      "id": "A",
+      "pairs": 132,
+      "wafers": [
+        {
+          "library_id": 6837,
+          "deposition_key": [
+            "1",
+            1095
+          ],
+          "source_library_sha256": "75626992ac83bff4c27b36e39f77c7331a98dc18a22b484aa1124f108f5062c2",
+          "registered_deposition_targets": [
+            "MnO",
+            "Cr2O3",
+            null
+          ],
+          "recorded_target_powers": [
+            27,
+            53,
+            null
+          ],
+          "eligible": 44,
+          "total": 44,
+          "distinct_normalized_compositions": 43
+        },
+        {
+          "library_id": 6959,
+          "deposition_key": [
+            "1",
+            1096
+          ],
+          "source_library_sha256": "4a9a2d83a3644ffda8f8106f73a27dfd66320af15f72e5942971887de65ca6ed",
+          "registered_deposition_targets": [
+            "MnO",
+            "Cr2O3",
+            null
+          ],
+          "recorded_target_powers": [
+            27,
+            53,
+            null
+          ],
+          "eligible": 44,
+          "total": 44,
+          "distinct_normalized_compositions": 44
+        },
+        {
+          "library_id": 7213,
+          "deposition_key": [
+            "1",
+            1108
+          ],
+          "source_library_sha256": "25c3a67875e77e6672163bf05947e8b5888f098eca2eb7d2b53163ec3fb04486",
+          "registered_deposition_targets": [
+            "MnO",
+            "Cr2O3",
+            null
+          ],
+          "recorded_target_powers": [
+            27,
+            53,
+            null
+          ],
+          "eligible": 44,
+          "total": 44,
+          "distinct_normalized_compositions": 43
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "pairs": 264,
+      "wafers": [
+        {
+          "library_id": 6934,
+          "deposition_key": [
+            "1",
+            1169
+          ],
+          "source_library_sha256": "aec488b4bc8653a6e9810a7bc00a29167a15311d153d73ca7f4623bd9dbcc334",
+          "registered_deposition_targets": [
+            "MnO",
+            "Cr2O3",
+            "ZnO"
+          ],
+          "recorded_target_powers": [
+            30,
+            50,
+            0
+          ],
+          "eligible": 44,
+          "total": 44,
+          "distinct_normalized_compositions": 44
+        },
+        {
+          "library_id": 7449,
+          "deposition_key": [
+            "1",
+            1170
+          ],
+          "source_library_sha256": "1b48b3bf20dbdcdb75fd752cf9bd6637bec61ffb39bfae3d537e85f5dcc58896",
+          "registered_deposition_targets": [
+            "MnO",
+            "Cr2O3",
+            "ZnO"
+          ],
+          "recorded_target_powers": [
+            30,
+            50,
+            0
+          ],
+          "eligible": 44,
+          "total": 44,
+          "distinct_normalized_compositions": 44
+        },
+        {
+          "library_id": 7153,
+          "deposition_key": [
+            "1",
+            1171
+          ],
+          "source_library_sha256": "dea6cc1fc4d1806c9b8f63be971885c40f60614bb5d9beffb3f7f94a7c5ed649",
+          "registered_deposition_targets": [
+            "MnO",
+            "Cr2O3",
+            "ZnO"
+          ],
+          "recorded_target_powers": [
+            30,
+            50,
+            0
+          ],
+          "eligible": 44,
+          "total": 44,
+          "distinct_normalized_compositions": 44
+        },
+        {
+          "library_id": 7439,
+          "deposition_key": [
+            "1",
+            1172
+          ],
+          "source_library_sha256": "56c975d2941cbb802ad022b5bb9371b122c4478039500828e4fecc3fbd6c4cd1",
+          "registered_deposition_targets": [
+            "MnO",
+            "Cr2O3",
+            "ZnO"
+          ],
+          "recorded_target_powers": [
+            33,
+            47,
+            0
+          ],
+          "eligible": 44,
+          "total": 44,
+          "distinct_normalized_compositions": 44
+        },
+        {
+          "library_id": 6936,
+          "deposition_key": [
+            "1",
+            1173
+          ],
+          "source_library_sha256": "d86acc50edcfb5e03bd7af6a088e70789cf69ebb39fd4444d672d7f25e1fadc1",
+          "registered_deposition_targets": [
+            "MnO",
+            "Cr2O3",
+            "ZnO"
+          ],
+          "recorded_target_powers": [
+            33,
+            47,
+            0
+          ],
+          "eligible": 44,
+          "total": 44,
+          "distinct_normalized_compositions": 44
+        },
+        {
+          "library_id": 6790,
+          "deposition_key": [
+            "1",
+            1174
+          ],
+          "source_library_sha256": "7628ec24ca10c40837cb4e876588e9077db17935ef3cb11592f9d5f8302988a5",
+          "registered_deposition_targets": [
+            "MnO",
+            "Cr2O3",
+            "ZnO"
+          ],
+          "recorded_target_powers": [
+            33,
+            47,
+            0
+          ],
+          "eligible": 44,
+          "total": 44,
+          "distinct_normalized_compositions": 44
+        }
+      ]
+    }
+  ]
+}

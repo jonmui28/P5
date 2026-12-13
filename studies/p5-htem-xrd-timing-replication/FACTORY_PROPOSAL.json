@@ -1,0 +1,193 @@
+{
+  "schema_version": 2,
+  "evidence_mode": "replay",
+  "snapshot_sha256": "3760c60704be0e3b84d75802f540c4ed8c388c7b6d880fe865520d11d242babc",
+  "created_at": "2026-12-13T14:32:43.318805+00:00",
+  "status": "ready_for_review",
+  "invocations": [
+    {
+      "iteration": null,
+      "role_id": "results_analyst",
+      "status": "valid",
+      "id": "results_analyst",
+      "version": 2,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "research-evidence.v1",
+      "output_schema": "research-analysis.v1",
+      "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+      "web_search": "disabled",
+      "input_sha256": "2cd9bd071da42c80386137b5cd182945dd9197bf7b9931ecf6bbccb5b9de119a",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"findings\": [\n    {\n      \"claim\": \"Experiment 110 leaves the held-out timing question unanswered. The supplied records establish that both Cr–Mn–O pools qualified and that the comparison was registered. They contain no observed first-hit counts or audited timing contrasts for either pool.\",\n      \"evidence_ids\": [\"p5:e110:source-qualification\", \"p5:e110:registered-design\"]\n    },\n    {\n      \"claim\": \"The earlier timing lead occurred in only one of Experiment 109’s two pools. In discovery pool B, acquired XRD reached the exact optimum at a mean restricted count of 21.75, compared with 25.12 for composition-only and 22.57 for the four local maps averaged together. XRD and composition each reached the optimum on 23 of 24 starts and tied at 0.0008 eV mean regret at observation 40. In discovery pool A, XRD was slower on average at 39.83 observations versus 38.46 and 39.25, respectively. Both XRD and composition missed the optimum on 21 of 24 matched starts there. All means assign 41 to a miss by observation 40.\",\n      \"evidence_ids\": [\"p5:e109:audited-early-and-terminal-outcomes\", \"p5:e109:registered-design\"]\n    },\n    {\n      \"claim\": \"Experiment 109 used the same six starting sites across all six arms within each case, separate seeds for starts and donor maps, and equal budgets of 40 property observations including the starts. Four fixed maps were reused across starts. The audit checked all 11,520 receipt and regret rows and reconstructed 816 adaptive decisions. Experiment 110 registers the same matching and budget rules with fresh, separate start and map seeds. Their execution on the held-out pools remains unverified.\",\n      \"evidence_ids\": [\"p5:e109:registered-design\", \"p5:e109:audited-early-and-terminal-outcomes\", \"p5:e110:registered-design\"]\n    },\n    {\n      \"claim\": \"Experiment 110 qualified 132 measured property–XRD pairs in pool A and 264 in pool B without using endpoint magnitudes or model outcomes. The pools have distinct specimens and depositions from discovery and from each other. Both share the HTEM archive and apparatus. Pool B lists a third ZnO deposition target while retaining the same two measured XRF channels.\",\n      \"evidence_ids\": [\"p5:e110:source-qualification\", \"p5:e110:registered-design\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The deciding evidence is Experiment 110’s audited, paired difference in restricted first-hit counts across 24 starts per pool. Count each miss by observation 40 as 41 and subtract the intact-XRD count from each control count, averaging the four maps within each start. The registered claim requires positive mean savings against both controls in each pool and pointwise 95% lower bounds above zero for both equal-pool contrasts. The registered bootstrap uses 20,000 draws of whole matched starts within pools.\",\n    \"The first-hit records and attainment curves would show whether a timing advantage reflects earlier hits among successful searches, fewer misses by 40, or both. Timing within 0.05 eV, mean regret over observations 7–20, and final regret at 40 answer separate questions. Even a positive primary result would establish repeatability only within these fixed retrospective pools.\"\n  ],\n  \"competing_explanations\": [\n    \"Correctly paired diffraction may help the optimizer distinguish sites with similar measured composition and select an optimum earlier. A positive advantage over both composition-only and locally mapped XRD in each held-out pool would support that explanation.\",\n    \"Local donor spectra may retain useful wafer and composition information. If intact and mapped XRD both beat composition-only by similar amounts, the timing lead could arise from information the two spectral policies share.\",\n    \"The discovery lead may depend on the pool or the starting sites. Discovery pool B had frequent exact hits, while most paired searches in pool A reached the observation limit. Pool-specific hit counts and paired timing intervals would show whether the advantage repeats across the two held-out settings.\"\n  ]\n}"
+    },
+    {
+      "iteration": 1,
+      "role_id": "next_step_proposer",
+      "status": "valid",
+      "id": "next_step_proposer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "proposal-input.v4",
+      "output_schema": "experiment-proposal.v2",
+      "role_sha256": "a8d54746d356642a4d60073b01df128188e259331096e9b63e6a98f0b2a761d6",
+      "web_search": "disabled",
+      "input_sha256": "7e061e51df85eee7bc4da1dd88486d05e4439d658eb1a7702a4e49ae90877bb0",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"crmno-heldout-confirmatory-optimum-timing\",\n  \"question\": null,\n  \"rationale\": \"Use the one remaining budget unit for the registered Experiment 110 replay. In discovery pool B, intact XRD reached the exact optimum in a mean restricted count of 21.75 observations, compared with 25.12 for composition alone and 22.57 for locally mapped XRD. Intact XRD and composition had identical mean regret at observation 40. In discovery pool A, intact XRD trailed both controls, and on 21 of 24 matched starts neither intact XRD nor composition reached the optimum. Both held-out pools qualified, but their timing outcomes are still missing. Use 24 matched six-site starts per pool, count a miss by observation 40 as 41, and audit the first-hit counts. Within each start, subtract the intact-XRD count from each control count, averaging the four local maps before subtraction. Estimate pointwise 95% intervals with 20,000 bootstrap draws of whole matched starts within each pool.\",\n  \"evidence_ids\": [\n    \"p5:e109:audited-early-and-terminal-outcomes\",\n    \"p5:e110:source-qualification\",\n    \"p5:e110:registered-design\"\n  ],\n  \"expected_outcomes\": [\n    \"Positive mean savings against both controls in each pool, with both equal-weight, across-pool 95% lower bounds above zero, would confirm a repeatable timing benefit from correctly paired XRD within these two held-out pools.\",\n    \"If intact and locally mapped XRD both reach the optimum sooner than composition alone by similar amounts, the result would be consistent with useful information preserved by the local maps. The added value of correct site pairing would remain unresolved.\",\n    \"A lead confined to one pool, or an across-pool lower bound at or below zero for either comparison, would leave repeatability unconfirmed. Per-pool attainment curves and hit counts at 40 would show whether the observed savings reflect earlier hits, fewer misses, or both.\"\n  ],\n  \"method_proposal\": null\n}"
+    },
+    {
+      "iteration": 1,
+      "role_id": "experimental_designer",
+      "status": "valid",
+      "id": "experimental_designer",
+      "version": 6,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "design-input.v3",
+      "output_schema": "draft-design.v1",
+      "role_sha256": "37849554c9fa0fc0ee1dd3807d216095be817ffaeb43ed9403b66279c9ed97b7",
+      "web_search": "disabled",
+      "input_sha256": "aac7949163a8b7ef5d342631ea5f4a06793c01ad94509d446763ba92aada49c8",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"methods\": [\n    \"crmno-heldout-confirmatory-optimum-timing\"\n  ],\n  \"controls\": [\n    \"Use the two pools that passed qualification before endpoint magnitudes or model outcomes were examined. Pool A contains 132 measured property–XRD pairs from libraries 6837, 6959 and 7213. Pool B contains 264 pairs from libraries 6934, 7449, 7153, 7439, 6936 and 6790. Verify the staged archive against its registered SHA-256 binding. Retain the two measured XRF channels and record pool B’s third ZnO deposition target as provenance. [p5:e110:source-qualification]\",\n    \"Use the registered E110 geometry routine with start seed 202612131101 and map seed 202612131102. Within each pool, give all six arms the same 24 ordered six-site starts. Compare composition-only expected improvement, intact acquired-XRD pooled PCA1 expected improvement, and four mapped PCA1 arms. Each map uses a fixed within-wafer, composition-local donor derangement across all starts. Preserve the registered fitting, refitting and acquisition rules. [p5:e110:registered-design]\",\n    \"Count the six starting observations in each path’s budget of 40. At every adaptive step, commit to a previously unmeasured site before revealing its property and permitted spectrum. Only the evaluator uses the archive optimum to score the path. Audit first hits in observation order, including hits during the six-site start. [p5:e110:registered-design]\",\n    \"For each of the two primary contrasts, report each pool mean and the equally weighted mean of the two pool means. Use 20,000 percentile bootstrap draws with seed 202612131103. Within each draw, resample whole matched starts within each fixed pool, retaining all six arm results together. Report pointwise 95% intervals. They quantify variation across starts within these pools, which share the HTEM archive and apparatus. [p5:e110:registered-design]\",\n    \"Report full exact-target attainment curves and hit counts at 40 alongside restricted counts so earlier hits and fewer misses can be distinguished. Repeat the timing analysis for the secondary target within 0.05 eV. Report full simple-regret curves, the matched mean regret over observations 7–20, and final confirmed regret at 40. Discovery pool B motivated the timing hypothesis: intact XRD reached the exact optimum sooner on average despite tying composition on mean terminal regret. In discovery pool A, intact XRD trailed both controls and missed alongside composition on 21 of 24 starts. Held-out first-hit outcomes are still missing. [p5:e109:audited-early-and-terminal-outcomes] [p5:e110:registered-design]\",\n    \"Budget one new Locust call for the entire replication. It includes both pools, 24 starts per pool and six arms, totaling 288 replay paths and 11,520 archived property observations counted across paths. The 396 distinct archived pairs, qualification records and discovery results are reused. New physical measurements total zero. The factory handles the fabricated-data preflight and native review, and the researcher provides separate approval before execution. Any required executable change goes back for staging and review. [p5:e110:source-qualification] [p5:e110:registered-design]\"\n  ],\n  \"primary_metric\": \"Mean paired property observations saved by intact XRD to first hit of the exact pool optimum. For each arm and start, T is the first observation count attaining the optimum, or 41 for a miss through 40. Within each start compute T_composition − T_intact and (T_map1 + T_map2 + T_map3 + T_map4)/4 − T_intact. Positive values favor intact XRD.\",\n  \"measurement_budget\": 1,\n  \"stopping_rule\": \"End each path at 40 observations, including paths that hit early, and stop after the single allocation. Before issuing a numbered result, audit all donor/property receipts, regret rows and first-hit counts, and independently reconstruct adaptive decisions for starts 0 and 17 in each pool using the fixed model. Withhold the result if the audit fails or required paths are missing. On audited data, confirm a repeatable exact-target lead only if both control contrasts have strictly positive mean savings in each pool and both equal-weight across-pool pointwise 95% lower bounds exceed zero. Otherwise report repeatability unconfirmed and stop. Secondary endpoints do not change this decision. [p5:e110:registered-design]\"\n}"
+    },
+    {
+      "iteration": 1,
+      "role_id": "plan_reviewer",
+      "status": "valid",
+      "id": "plan_reviewer",
+      "version": 4,
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "input_schema": "design-review-input.v3",
+      "output_schema": "design-review.v2",
+      "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+      "web_search": "disabled",
+      "input_sha256": "d6a5e6c55f0dd97cfab012930b8c7ca4c5bc11d7b48d8d80361e9b61abdb00bb",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The plan addresses the missing held-out timing evidence. Within each matched start, it compares intact XRD with composition alone and with the mean of four fixed, locally mapped XRD controls. All six arms receive the same ordered start and 40-observation budget.\",\n    \"The primary endpoint and decision rule match the registration. A miss counts as 41. Confirmation requires positive mean observations saved against both controls in each pool and a pointwise 95% lower bound above zero for each equal-weight across-pool contrast. The bootstrap preserves pairing by resampling whole starts within each pool.\",\n    \"First-hit audits, attainment curves and hit counts at 40 distinguish earlier hits from fewer misses. Early and terminal regret remain separate outcomes. Any confirmed timing benefit applies to the registered optimizer and the two fixed HTEM pools, which share an archive and apparatus.\",\n    \"The single proposed Locust call fits the cap and requires separate approval. Its 288 replay paths reuse 396 archived pairs and require zero new physical measurements. The cited evidence supports the qualification, protocol and discovery claims. Held-out timing remains unanswered pending audited results.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+    }
+  ],
+  "execution_authorized": false,
+  "open_proposals": false,
+  "iterations": [
+    {
+      "number": 1,
+      "decision": {
+        "action": "propose",
+        "candidate_id": "crmno-heldout-confirmatory-optimum-timing",
+        "question": null,
+        "rationale": "Use the one remaining budget unit for the registered Experiment 110 replay. In discovery pool B, intact XRD reached the exact optimum in a mean restricted count of 21.75 observations, compared with 25.12 for composition alone and 22.57 for locally mapped XRD. Intact XRD and composition had identical mean regret at observation 40. In discovery pool A, intact XRD trailed both controls, and on 21 of 24 matched starts neither intact XRD nor composition reached the optimum. Both held-out pools qualified, but their timing outcomes are still missing. Use 24 matched six-site starts per pool, count a miss by observation 40 as 41, and audit the first-hit counts. Within each start, subtract the intact-XRD count from each control count, averaging the four local maps before subtraction. Estimate pointwise 95% intervals with 20,000 bootstrap draws of whole matched starts within each pool.",
+        "evidence_ids": [
+          "p5:e109:audited-early-and-terminal-outcomes",
+          "p5:e110:source-qualification",
+          "p5:e110:registered-design"
+        ],
+        "expected_outcomes": [
+          "Positive mean savings against both controls in each pool, with both equal-weight, across-pool 95% lower bounds above zero, would confirm a repeatable timing benefit from correctly paired XRD within these two held-out pools.",
+          "If intact and locally mapped XRD both reach the optimum sooner than composition alone by similar amounts, the result would be consistent with useful information preserved by the local maps. The added value of correct site pairing would remain unresolved.",
+          "A lead confined to one pool, or an across-pool lower bound at or below zero for either comparison, would leave repeatability unconfirmed. Per-pool attainment curves and hit counts at 40 would show whether the observed savings reflect earlier hits, fewer misses, or both."
+        ],
+        "method_proposal": null
+      },
+      "status": "ready_for_review",
+      "design": {
+        "methods": [
+          "crmno-heldout-confirmatory-optimum-timing"
+        ],
+        "controls": [
+          "Use the two pools that passed qualification before endpoint magnitudes or model outcomes were examined. Pool A contains 132 measured property–XRD pairs from libraries 6837, 6959 and 7213. Pool B contains 264 pairs from libraries 6934, 7449, 7153, 7439, 6936 and 6790. Verify the staged archive against its registered SHA-256 binding. Retain the two measured XRF channels and record pool B’s third ZnO deposition target as provenance. [p5:e110:source-qualification]",
+          "Use the registered E110 geometry routine with start seed 202612131101 and map seed 202612131102. Within each pool, give all six arms the same 24 ordered six-site starts. Compare composition-only expected improvement, intact acquired-XRD pooled PCA1 expected improvement, and four mapped PCA1 arms. Each map uses a fixed within-wafer, composition-local donor derangement across all starts. Preserve the registered fitting, refitting and acquisition rules. [p5:e110:registered-design]",
+          "Count the six starting observations in each path’s budget of 40. At every adaptive step, commit to a previously unmeasured site before revealing its property and permitted spectrum. Only the evaluator uses the archive optimum to score the path. Audit first hits in observation order, including hits during the six-site start. [p5:e110:registered-design]",
+          "For each of the two primary contrasts, report each pool mean and the equally weighted mean of the two pool means. Use 20,000 percentile bootstrap draws with seed 202612131103. Within each draw, resample whole matched starts within each fixed pool, retaining all six arm results together. Report pointwise 95% intervals. They quantify variation across starts within these pools, which share the HTEM archive and apparatus. [p5:e110:registered-design]",
+          "Report full exact-target attainment curves and hit counts at 40 alongside restricted counts so earlier hits and fewer misses can be distinguished. Repeat the timing analysis for the secondary target within 0.05 eV. Report full simple-regret curves, the matched mean regret over observations 7–20, and final confirmed regret at 40. Discovery pool B motivated the timing hypothesis: intact XRD reached the exact optimum sooner on average despite tying composition on mean terminal regret. In discovery pool A, intact XRD trailed both controls and missed alongside composition on 21 of 24 starts. Held-out first-hit outcomes are still missing. [p5:e109:audited-early-and-terminal-outcomes] [p5:e110:registered-design]",
+          "Budget one new Locust call for the entire replication. It includes both pools, 24 starts per pool and six arms, totaling 288 replay paths and 11,520 archived property observations counted across paths. The 396 distinct archived pairs, qualification records and discovery results are reused. New physical measurements total zero. The factory handles the fabricated-data preflight and native review, and the researcher provides separate approval before execution. Any required executable change goes back for staging and review. [p5:e110:source-qualification] [p5:e110:registered-design]"
+        ],
+        "primary_metric": "Mean paired property observations saved by intact XRD to first hit of the exact pool optimum. For each arm and start, T is the first observation count attaining the optimum, or 41 for a miss through 40. Within each start compute T_composition − T_intact and (T_map1 + T_map2 + T_map3 + T_map4)/4 − T_intact. Positive values favor intact XRD.",
+        "measurement_budget": 1,
+        "stopping_rule": "End each path at 40 observations, including paths that hit early, and stop after the single allocation. Before issuing a numbered result, audit all donor/property receipts, regret rows and first-hit counts, and independently reconstruct adaptive decisions for starts 0 and 17 in each pool using the fixed model. Withhold the result if the audit fails or required paths are missing. On audited data, confirm a repeatable exact-target lead only if both control contrasts have strictly positive mean savings in each pool and both equal-weight across-pool pointwise 95% lower bounds exceed zero. Otherwise report repeatability unconfirmed and stop. Secondary endpoints do not change this decision. [p5:e110:registered-design]"
+      },
+      "review": {
+        "verdict": "ready",
+        "findings": [
+          "The plan addresses the missing held-out timing evidence. Within each matched start, it compares intact XRD with composition alone and with the mean of four fixed, locally mapped XRD controls. All six arms receive the same ordered start and 40-observation budget.",
+          "The primary endpoint and decision rule match the registration. A miss counts as 41. Confirmation requires positive mean observations saved against both controls in each pool and a pointwise 95% lower bound above zero for each equal-weight across-pool contrast. The bootstrap preserves pairing by resampling whole starts within each pool.",
+          "First-hit audits, attainment curves and hit counts at 40 distinguish earlier hits from fewer misses. Early and terminal regret remain separate outcomes. Any confirmed timing benefit applies to the registered optimizer and the two fixed HTEM pools, which share an archive and apparatus.",
+          "The single proposed Locust call fits the cap and requires separate approval. Its 288 replay paths reuse 396 archived pairs and require zero new physical measurements. The cited evidence supports the qualification, protocol and discovery claims. Held-out timing remains unanswered pending audited results."
+        ],
+        "requested_changes": [],
+        "unresolved_questions": []
+      }
+    }
+  ],
+  "max_iterations": 1,
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 110 leaves the held-out timing question unanswered. The supplied records establish that both Cr–Mn–O pools qualified and that the comparison was registered. They contain no observed first-hit counts or audited timing contrasts for either pool.",
+        "evidence_ids": [
+          "p5:e110:source-qualification",
+          "p5:e110:registered-design"
+        ]
+      },
+      {
+        "claim": "The earlier timing lead occurred in only one of Experiment 109’s two pools. In discovery pool B, acquired XRD reached the exact optimum at a mean restricted count of 21.75, compared with 25.12 for composition-only and 22.57 for the four local maps averaged together. XRD and composition each reached the optimum on 23 of 24 starts and tied at 0.0008 eV mean regret at observation 40. In discovery pool A, XRD was slower on average at 39.83 observations versus 38.46 and 39.25, respectively. Both XRD and composition missed the optimum on 21 of 24 matched starts there. All means assign 41 to a miss by observation 40.",
+        "evidence_ids": [
+          "p5:e109:audited-early-and-terminal-outcomes",
+          "p5:e109:registered-design"
+        ]
+      },
+      {
+        "claim": "Experiment 109 used the same six starting sites across all six arms within each case, separate seeds for starts and donor maps, and equal budgets of 40 property observations including the starts. Four fixed maps were reused across starts. The audit checked all 11,520 receipt and regret rows and reconstructed 816 adaptive decisions. Experiment 110 registers the same matching and budget rules with fresh, separate start and map seeds. Their execution on the held-out pools remains unverified.",
+        "evidence_ids": [
+          "p5:e109:registered-design",
+          "p5:e109:audited-early-and-terminal-outcomes",
+          "p5:e110:registered-design"
+        ]
+      },
+      {
+        "claim": "Experiment 110 qualified 132 measured property–XRD pairs in pool A and 264 in pool B without using endpoint magnitudes or model outcomes. The pools have distinct specimens and depositions from discovery and from each other. Both share the HTEM archive and apparatus. Pool B lists a third ZnO deposition target while retaining the same two measured XRF channels.",
+        "evidence_ids": [
+          "p5:e110:source-qualification",
+          "p5:e110:registered-design"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The deciding evidence is Experiment 110’s audited, paired difference in restricted first-hit counts across 24 starts per pool. Count each miss by observation 40 as 41 and subtract the intact-XRD count from each control count, averaging the four maps within each start. The registered claim requires positive mean savings against both controls in each pool and pointwise 95% lower bounds above zero for both equal-pool contrasts. The registered bootstrap uses 20,000 draws of whole matched starts within pools.",
+      "The first-hit records and attainment curves would show whether a timing advantage reflects earlier hits among successful searches, fewer misses by 40, or both. Timing within 0.05 eV, mean regret over observations 7–20, and final regret at 40 answer separate questions. Even a positive primary result would establish repeatability only within these fixed retrospective pools."
+    ],
+    "competing_explanations": [
+      "Correctly paired diffraction may help the optimizer distinguish sites with similar measured composition and select an optimum earlier. A positive advantage over both composition-only and locally mapped XRD in each held-out pool would support that explanation.",
+      "Local donor spectra may retain useful wafer and composition information. If intact and mapped XRD both beat composition-only by similar amounts, the timing lead could arise from information the two spectral policies share.",
+      "The discovery lead may depend on the pool or the starting sites. Discovery pool B had frequent exact hits, while most paired searches in pool A reached the observation limit. Pool-specific hit counts and paired timing intervals would show whether the advantage repeats across the two held-out settings."
+    ]
+  },
+  "decision": {
+    "action": "propose",
+    "candidate_id": "crmno-heldout-confirmatory-optimum-timing",
+    "question": null,
+    "rationale": "Use the one remaining budget unit for the registered Experiment 110 replay. In discovery pool B, intact XRD reached the exact optimum in a mean restricted count of 21.75 observations, compared with 25.12 for composition alone and 22.57 for locally mapped XRD. Intact XRD and composition had identical mean regret at observation 40. In discovery pool A, intact XRD trailed both controls, and on 21 of 24 matched starts neither intact XRD nor composition reached the optimum. Both held-out pools qualified, but their timing outcomes are still missing. Use 24 matched six-site starts per pool, count a miss by observation 40 as 41, and audit the first-hit counts. Within each start, subtract the intact-XRD count from each control count, averaging the four local maps before subtraction. Estimate pointwise 95% intervals with 20,000 bootstrap draws of whole matched starts within each pool.",
+    "evidence_ids": [
+      "p5:e109:audited-early-and-terminal-outcomes",
+      "p5:e110:source-qualification",
+      "p5:e110:registered-design"
+    ],
+    "expected_outcomes": [
+      "Positive mean savings against both controls in each pool, with both equal-weight, across-pool 95% lower bounds above zero, would confirm a repeatable timing benefit from correctly paired XRD within these two held-out pools.",
+      "If intact and locally mapped XRD both reach the optimum sooner than composition alone by similar amounts, the result would be consistent with useful information preserved by the local maps. The added value of correct site pairing would remain unresolved.",
+      "A lead confined to one pool, or an across-pool lower bound at or below zero for either comparison, would leave repeatability unconfirmed. Per-pool attainment curves and hit counts at 40 would show whether the observed savings reflect earlier hits, fewer misses, or both."
+    ],
+    "method_proposal": null
+  }
+}

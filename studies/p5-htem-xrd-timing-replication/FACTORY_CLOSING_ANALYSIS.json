@@ -1,0 +1,77 @@
+{
+  "status": "budget_exhausted",
+  "remaining_experiments": 0,
+  "evidence_sha256": "04e72af97d131f445fe885c88547cbf1fe64635ca9f17fdce0e5a166397a8648",
+  "analysis": {
+    "findings": [
+      {
+        "claim": "No. Experiment 110 failed the registered test for reaching the exact archive optimum sooner than both controls. Giving the two held-out pools equal weight, intact XRD saved −1.88 property observations versus composition-only (paired pointwise 95% interval [−4.00, +0.02]) and −0.47 versus the mean of four local spectral maps [−1.63, +0.70]. Positive savings favor intact XRD. The criterion required both lower bounds above zero and positive mean savings against both controls in each pool. Only Pool A had both positive means.",
+        "evidence_ids": [
+          "p5:e110:registered-design",
+          "p5:e110:audited-heldout-timing"
+        ]
+      },
+      {
+        "claim": "The comparison covered 288 complete sequential campaigns. Within each of 24 starts per pool, all six arms began with the same six ordered sites and had 40 property observations in total. Each policy then chose its own sites, committing before the property and any permitted spectrum were revealed. The design specified separate seeds for starts and donor maps and fixed the four maps within each pool. The timing audit reproduced the registered 20,000-draw bootstrap with seed 202612131103, resampling whole matched starts and counting a miss at 40 as 41. The replay audit checked all 11,520 receipt and regret rows and reconstructed 816 decisions on the preselected starts.",
+        "evidence_ids": [
+          "p5:e110:registered-design",
+          "p5:e110:audited-heldout-timing"
+        ]
+      },
+      {
+        "claim": "The exact-target results differed by pool. In Pool A, every arm reached the optimum on all 24 starts. Intact XRD saved +0.63 observations versus composition [−0.79, +2.17] and +0.73 versus local maps [−0.36, +1.90]. In Pool B, intact XRD saved −4.38 versus composition [−8.38, −0.92] and −1.67 versus maps [−3.71, +0.39]. Composition had already reached the optimum on 7/24 starts by observation 20, compared with 3/24 for intact XRD. By 40 the counts were 11/24 and 9/24, respectively. The Pool B interval supports a delay relative to composition, while the comparison with maps remains uncertain.",
+        "evidence_ids": [
+          "p5:e110:audited-heldout-timing"
+        ]
+      },
+      {
+        "claim": "For the secondary target within 0.05 eV, every arm succeeded on all 48 starts by observation 40. Equal-pool savings were −0.08 observations versus composition [−0.88, +0.75] and +0.23 versus local maps [−0.42, +0.89], also falling short of recurrence. In Pool A the two targets had identical first-hit counts on every path. In Pool B, 13/24 starts already met the secondary target during initialization. Intact XRD saved −0.79 observations versus composition [−1.50, −0.17] and −0.27 versus maps [−1.04, +0.32].",
+        "evidence_ids": [
+          "p5:e110:registered-design",
+          "p5:e110:audited-heldout-timing"
+        ]
+      },
+      {
+        "claim": "Across observations 7–20, intact XRD reduced equal-pool mean simple regret by +0.0023 eV versus composition [−0.0056, +0.0111] and +0.0051 eV versus maps [−0.0002, +0.0108]. Pool A showed an early gain over maps of +0.0107 eV [+0.0003, +0.0218], while its gain over composition was +0.0057 eV [−0.0097, +0.0228]. Pool B's early means were slightly negative against both controls. By 40 every Pool A arm had zero regret, and Pool B mean regret ranged from 0.0085 to 0.0091 eV across composition, intact XRD and the map average. Equal-pool terminal gains were −0.0003 eV versus composition [−0.0024, +0.0020] and −0.0003 eV versus maps [−0.0018, +0.0012]. Similar final band gaps therefore coexisted with different times to the exact optimum.",
+        "evidence_ids": [
+          "p5:e110:audited-heldout-timing"
+        ]
+      },
+      {
+        "claim": "The timing lead that motivated replication came from Pool B of Experiment 109. There, intact XRD's restricted mean count was 21.75 observations, compared with 25.12 for composition and 22.57 for local maps. In Experiment 109 Pool A, intact XRD took 39.83 observations versus 38.46 and 39.25, respectively. Experiment 109's primary endpoint was terminal regret, with an equal-pool gain over composition of −0.0003 eV at 40. Experiment 110 prospectively tested timing on 132 and 264 held-out sites qualified without using property magnitudes or model outcomes. Their specimens and depositions were disjoint from the discovery pools, although they shared the HTEM archive and apparatus.",
+        "evidence_ids": [
+          "p5:e109:registered-design",
+          "p5:e109:audited-early-and-terminal-outcomes",
+          "p5:e110:source-qualification",
+          "p5:e110:registered-design"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The decision-relevant question is whether a prospectively chosen XRD representation can save property observations against both controls on independently sourced pools. A positive paired timing result across such pools, using matched starts and equal budgets, would support transfer beyond this archive. The current intervals quantify variation across starts within two fixed pools.",
+      "For paths that missed the exact optimum by observation 40, the eventual hit time is unknown. In Pool B, both intact XRD and composition missed on 11 matched starts. The assigned count of 41 defines the budget-limited comparison. Later observations would be needed to determine whether those paths eventually diverge or converge.",
+      "The general summary lists bootstrap seed 202612130903, whereas the timing-specific summary and independent timing audit both identify and reproduce the registered seed 202612131103. The timing intervals have explicit seed verification. The corresponding seed provenance for the regret intervals remains unclear."
+    ],
+    "competing_explanations": [
+      "The spectra may add little band-gap information beyond measured composition, or the single PCA component and expected-improvement policy may fail to use information present in the spectra. Comparing prospectively fixed representations under the same sequential protocol would help distinguish these explanations.",
+      "The local maps reassign spectra within wafer and among similar compositions. They can preserve useful spectral associations, so a small intact-versus-map difference is compatible with either weak spectral information or information shared by both arms. Measuring what association survives the mapping would clarify that contrast.",
+      "Target difficulty and starting sites changed how much the policies could influence timing. Pool A reached the exact optimum on every path, while Pool B often reached a near-optimal site during initialization and missed the exact optimum by 40. Pool B also had more sites and a recorded third ZnO deposition target, with the same two measured XRF channels. These features varied together, so the observed delay cannot be attributed to any one of them."
+    ]
+  },
+  "invocation": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 2,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+    "web_search": "disabled",
+    "input_sha256": "20c33e5812e51a4092c6763d358d8a22187b96ae62fadc18aa542d98a1d96f0d",
+    "timeout_seconds": 300,
+    "exit_code": 0
+  }
+}

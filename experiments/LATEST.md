@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 109: Does acquired XRD improve early Cr–Mn–O optimization under a 40-measurement cap?](0109-p5-crmno-early-xrd-replay.md)
+[Experiment 110: Does acquired XRD speed optimum discovery on held-out HTEM pools?](0110-p5-htem-xrd-timing-replication.md)
 
 Recorded status: `science_complete`.
 

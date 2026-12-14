@@ -1,8 +1,8 @@
 {
   "verified": true,
   "repository": "https://github.com/jonmui28/P5",
-  "verified_commit": "d0bbd693d902cff4b5570989431c0fa42c07ed5f",
-  "remote_tree_sha": "44ac6e0cae75266fd00c976d0769e537cf032113",
+  "verified_commit": "7d3c2898fc4ddfada8a181114ff807de8946c94d",
+  "remote_tree_sha": "44ef6b709b1def31a4a1f989f642c37c032d8a34",
   "archives": [
     {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
@@ -467,6 +467,13 @@
       "verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0112-pca-component-dimension-corrected-replay.zip",
+      "bytes": 3121876,
+      "sha256": "877aa1e457e26bc3535072a07658a2b1cd1b9b518d73bd899eade3a2982fb9cc",
+      "git_blob_sha": "7cd9ad24c23234245f5bf4c9caef013ffcc58398",
+      "verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -523,7 +530,7 @@
       "verified": true
     }
   ],
-  "archive_count": 74,
-  "total_archive_bytes": 1870741179,
+  "archive_count": 75,
+  "total_archive_bytes": 1873863055,
   "verification_method": "Remote main equals the local commit, whose tree binds every archive. Prior blob hashes were retained and the new ZIP hash was computed directly."
 }

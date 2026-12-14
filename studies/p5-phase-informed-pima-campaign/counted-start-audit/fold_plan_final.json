@@ -1,0 +1,829 @@
+{
+  "registration_sha256": "81597823ad8076b4d68be4e27e2e570943f202f1851b88d6e491db9bce9f36e2",
+  "audit_plan_sha256": "a9363146dc2c222320cf4331a8e9cd1c064efb3464577ab460c4d3a484c206e0",
+  "script_sha256": "beda1796f274b1a9c7ed0f679ec0d5894ee18b102846defeacae55ba120a091c",
+  "counted_indices": [
+    8,
+    9,
+    15,
+    16,
+    18,
+    32,
+    35,
+    38,
+    69,
+    70,
+    71,
+    88,
+    95,
+    99,
+    108,
+    112,
+    119,
+    120,
+    126,
+    146,
+    178,
+    181,
+    185,
+    188,
+    222,
+    223,
+    225,
+    233,
+    236,
+    237,
+    239,
+    285,
+    291,
+    297,
+    299,
+    330,
+    343
+  ],
+  "counted_lot_ids": [
+    8,
+    9,
+    15,
+    16,
+    18,
+    32,
+    35,
+    38,
+    69,
+    70,
+    71,
+    88,
+    95,
+    99,
+    108,
+    112,
+    119,
+    120,
+    126,
+    146,
+    178,
+    181,
+    185,
+    188,
+    222,
+    223,
+    225,
+    233,
+    236,
+    237,
+    239,
+    285,
+    291,
+    297,
+    299,
+    330,
+    343
+  ],
+  "starts": [
+    {
+      "seed": 114101,
+      "folds": [
+        {
+          "held_out": [
+            8,
+            35,
+            108,
+            297
+          ],
+          "training": [
+            69,
+            70,
+            71,
+            95,
+            99,
+            178,
+            222,
+            233
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.4577255359070065
+        },
+        {
+          "held_out": [
+            69,
+            70,
+            71,
+            99
+          ],
+          "training": [
+            8,
+            35,
+            95,
+            108,
+            178,
+            222,
+            233,
+            297
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.2674027422995511
+        },
+        {
+          "held_out": [
+            95,
+            178,
+            222,
+            233
+          ],
+          "training": [
+            8,
+            35,
+            69,
+            70,
+            71,
+            99,
+            108,
+            297
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.3072715397434865
+        }
+      ]
+    },
+    {
+      "seed": 114102,
+      "folds": [
+        {
+          "held_out": [
+            9,
+            35,
+            108,
+            119
+          ],
+          "training": [
+            16,
+            69,
+            71,
+            88,
+            178,
+            222,
+            233,
+            291
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.45482560332451466
+        },
+        {
+          "held_out": [
+            16,
+            69,
+            71,
+            291
+          ],
+          "training": [
+            9,
+            35,
+            88,
+            108,
+            119,
+            178,
+            222,
+            233
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.24868321592881865
+        },
+        {
+          "held_out": [
+            88,
+            178,
+            222,
+            233
+          ],
+          "training": [
+            9,
+            16,
+            35,
+            69,
+            71,
+            108,
+            119,
+            291
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.2423594786196707
+        }
+      ]
+    },
+    {
+      "seed": 114103,
+      "folds": [
+        {
+          "held_out": [
+            35,
+            119,
+            181,
+            223
+          ],
+          "training": [
+            69,
+            71,
+            88,
+            126,
+            178,
+            222,
+            225,
+            233
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.36929565462580105
+        },
+        {
+          "held_out": [
+            69,
+            71,
+            126,
+            225
+          ],
+          "training": [
+            35,
+            88,
+            119,
+            178,
+            181,
+            222,
+            223,
+            233
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.24446638334925117
+        },
+        {
+          "held_out": [
+            88,
+            178,
+            222,
+            233
+          ],
+          "training": [
+            35,
+            69,
+            71,
+            119,
+            126,
+            181,
+            223,
+            225
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.30331816073084783
+        }
+      ]
+    },
+    {
+      "seed": 114104,
+      "folds": [
+        {
+          "held_out": [
+            8,
+            35,
+            108,
+            299
+          ],
+          "training": [
+            69,
+            70,
+            71,
+            178,
+            185,
+            225,
+            233,
+            236
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.4530211085075622
+        },
+        {
+          "held_out": [
+            69,
+            70,
+            71,
+            225
+          ],
+          "training": [
+            8,
+            35,
+            108,
+            178,
+            185,
+            233,
+            236,
+            299
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.25861114822690456
+        },
+        {
+          "held_out": [
+            178,
+            185,
+            233,
+            236
+          ],
+          "training": [
+            8,
+            35,
+            69,
+            70,
+            71,
+            108,
+            225,
+            299
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.33518908332106984
+        }
+      ]
+    },
+    {
+      "seed": 114105,
+      "folds": [
+        {
+          "held_out": [
+            8,
+            35,
+            285,
+            299
+          ],
+          "training": [
+            69,
+            70,
+            95,
+            112,
+            178,
+            222,
+            223,
+            330
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.3541688898950505
+        },
+        {
+          "held_out": [
+            69,
+            70,
+            223,
+            330
+          ],
+          "training": [
+            8,
+            35,
+            95,
+            112,
+            178,
+            222,
+            285,
+            299
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.2505049631643848
+        },
+        {
+          "held_out": [
+            95,
+            112,
+            178,
+            222
+          ],
+          "training": [
+            8,
+            35,
+            69,
+            70,
+            223,
+            285,
+            299,
+            330
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.3081380421030153
+        }
+      ]
+    },
+    {
+      "seed": 114106,
+      "folds": [
+        {
+          "held_out": [
+            9,
+            35,
+            108,
+            119
+          ],
+          "training": [
+            18,
+            38,
+            69,
+            95,
+            178,
+            222,
+            233,
+            236
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.460934030169194
+        },
+        {
+          "held_out": [
+            18,
+            178,
+            233,
+            236
+          ],
+          "training": [
+            9,
+            35,
+            38,
+            69,
+            95,
+            108,
+            119,
+            222
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.24800072907950368
+        },
+        {
+          "held_out": [
+            38,
+            69,
+            95,
+            222
+          ],
+          "training": [
+            9,
+            18,
+            35,
+            108,
+            119,
+            178,
+            233,
+            236
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.23525920377278833
+        }
+      ]
+    },
+    {
+      "seed": 114107,
+      "folds": [
+        {
+          "held_out": [
+            8,
+            35,
+            285,
+            299
+          ],
+          "training": [
+            15,
+            69,
+            70,
+            71,
+            178,
+            223,
+            233,
+            330
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.3541688898950505
+        },
+        {
+          "held_out": [
+            15,
+            71,
+            178,
+            233
+          ],
+          "training": [
+            8,
+            35,
+            69,
+            70,
+            223,
+            285,
+            299,
+            330
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.2953205663220464
+        },
+        {
+          "held_out": [
+            69,
+            70,
+            223,
+            330
+          ],
+          "training": [
+            8,
+            15,
+            35,
+            71,
+            178,
+            233,
+            285,
+            299
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.21880552337114034
+        }
+      ]
+    },
+    {
+      "seed": 114108,
+      "folds": [
+        {
+          "held_out": [
+            16,
+            69,
+            188,
+            225
+          ],
+          "training": [
+            35,
+            88,
+            119,
+            178,
+            181,
+            222,
+            223,
+            233
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.23162492949362803
+        },
+        {
+          "held_out": [
+            35,
+            119,
+            181,
+            223
+          ],
+          "training": [
+            16,
+            69,
+            88,
+            178,
+            188,
+            222,
+            225,
+            233
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.3696551693194686
+        },
+        {
+          "held_out": [
+            88,
+            178,
+            222,
+            233
+          ],
+          "training": [
+            16,
+            35,
+            69,
+            119,
+            181,
+            188,
+            223,
+            225
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.2423594786196707
+        }
+      ]
+    },
+    {
+      "seed": 114109,
+      "folds": [
+        {
+          "held_out": [
+            8,
+            35,
+            285,
+            299
+          ],
+          "training": [
+            69,
+            70,
+            71,
+            95,
+            222,
+            223,
+            330,
+            343
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.3541688898950505
+        },
+        {
+          "held_out": [
+            69,
+            70,
+            71,
+            223
+          ],
+          "training": [
+            8,
+            35,
+            95,
+            222,
+            285,
+            299,
+            330,
+            343
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.21100916644339984
+        },
+        {
+          "held_out": [
+            95,
+            222,
+            330,
+            343
+          ],
+          "training": [
+            8,
+            35,
+            69,
+            70,
+            71,
+            223,
+            285,
+            299
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.2874697405280777
+        }
+      ]
+    },
+    {
+      "seed": 114110,
+      "folds": [
+        {
+          "held_out": [
+            8,
+            35,
+            285,
+            299
+          ],
+          "training": [
+            69,
+            70,
+            71,
+            95,
+            222,
+            223,
+            237,
+            330
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.3541688898950505
+        },
+        {
+          "held_out": [
+            69,
+            71,
+            223,
+            330
+          ],
+          "training": [
+            8,
+            35,
+            70,
+            95,
+            222,
+            237,
+            285,
+            299
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.21880552337114037
+        },
+        {
+          "held_out": [
+            70,
+            95,
+            222,
+            237
+          ],
+          "training": [
+            8,
+            35,
+            69,
+            71,
+            223,
+            285,
+            299,
+            330
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.26166479728566555
+        }
+      ]
+    },
+    {
+      "seed": 114111,
+      "folds": [
+        {
+          "held_out": [
+            9,
+            35,
+            120,
+            181
+          ],
+          "training": [
+            16,
+            32,
+            69,
+            88,
+            178,
+            222,
+            223,
+            233
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.35123415031818545
+        },
+        {
+          "held_out": [
+            16,
+            32,
+            69,
+            223
+          ],
+          "training": [
+            9,
+            35,
+            88,
+            120,
+            178,
+            181,
+            222,
+            233
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.230709701946251
+        },
+        {
+          "held_out": [
+            88,
+            178,
+            222,
+            233
+          ],
+          "training": [
+            9,
+            16,
+            32,
+            35,
+            69,
+            120,
+            181,
+            223
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.2423594786196707
+        }
+      ]
+    },
+    {
+      "seed": 114112,
+      "folds": [
+        {
+          "held_out": [
+            9,
+            35,
+            108,
+            119
+          ],
+          "training": [
+            16,
+            69,
+            71,
+            88,
+            146,
+            178,
+            233,
+            239
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.45794971701471976
+        },
+        {
+          "held_out": [
+            16,
+            146,
+            178,
+            233
+          ],
+          "training": [
+            9,
+            35,
+            69,
+            71,
+            88,
+            108,
+            119,
+            239
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.25013926626463273
+        },
+        {
+          "held_out": [
+            69,
+            71,
+            88,
+            239
+          ],
+          "training": [
+            9,
+            16,
+            35,
+            108,
+            119,
+            146,
+            178,
+            233
+          ],
+          "mean_distance_to_nearest_training_recipe": 0.2455496489262705
+        }
+      ]
+    }
+  ]
+}

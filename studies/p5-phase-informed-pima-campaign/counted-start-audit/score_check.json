@@ -1,0 +1,4642 @@
+{
+  "schema_version": 1,
+  "scope": "Exploratory scan evidence audit of exactly the 37 unique counted GPSS E114 starting lots.",
+  "boundary": {
+    "never_opened_npz_member": "y.npy",
+    "adaptive_rows_loaded": 0,
+    "new_bayesian_optimization_trajectories": 0,
+    "note": "Deflate seek internally skips stream bytes. Only registered starting scan rows were decoded into numeric arrays."
+  },
+  "source_sha256": {
+    "registration.json": "81597823ad8076b4d68be4e27e2e570943f202f1851b88d6e491db9bce9f36e2",
+    "public.npz": "e28b6d6a3e25cf5bf6443f0bdbb4ca5cd0c17c0f79ea722b1ad675832a17d0d0",
+    "evaluator.npz": "e736147331e52282faf8011bc1806ab06490951acd1cb216f9cae0ccb67404cb",
+    "templates.npz": "b69a813d305b44495241c96bdee7bf77910353d29127edc299be8e0a0b7e75d8",
+    "model.py": "b07790c7f3b7a5c854492ddc9390671a09150301f41dd50a09dfbd9dd444147f"
+  },
+  "counted_unique_sites": 37,
+  "phase_order": [
+    "Li2MgCl4_spinel_family",
+    "LiCl_rocksalt"
+  ],
+  "spinel_column_zero_based": 0,
+  "phase_grid_weights": [
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.1,
+      0.9
+    ],
+    [
+      0.2,
+      0.8
+    ],
+    [
+      0.3,
+      0.7
+    ],
+    [
+      0.4,
+      0.6
+    ],
+    [
+      0.5,
+      0.5
+    ],
+    [
+      0.6,
+      0.4
+    ],
+    [
+      0.7,
+      0.3
+    ],
+    [
+      0.8,
+      0.2
+    ],
+    [
+      0.9,
+      0.1
+    ],
+    [
+      1.0,
+      0.0
+    ]
+  ],
+  "phase_grid_helmert_coordinates": [
+    [
+      -0.7071067811865475
+    ],
+    [
+      -0.565685424949238
+    ],
+    [
+      -0.4242640687119285
+    ],
+    [
+      -0.28284271247461895
+    ],
+    [
+      -0.14142135623730945
+    ],
+    [
+      0.0
+    ],
+    [
+      0.14142135623730945
+    ],
+    [
+      0.28284271247461895
+    ],
+    [
+      0.4242640687119285
+    ],
+    [
+      0.565685424949238
+    ],
+    [
+      0.7071067811865475
+    ]
+  ],
+  "log_evidence_normalization": "Frozen E114 nuisance-marginalized log-score relative to each scan's maximum grid log-score.",
+  "phase_posterior_definition": "Softmax of frozen log_evidence. Uses a discrete flat prior on the frozen phase grid and no recipe or property information.",
+  "interpretation": "Prototype profile evidence and phase-grid weights are model-dependent proxies, not known physical phase fractions.",
+  "profile_precision": 32.0,
+  "peak_fingerprint_definition": "Exploratory template-only markers at least 0.60 degrees from competing strong template peaks, with local five-bin smoothed scan maxima within 0.20 degrees and flank-median contrast. A nearby excursion can come from a different phase or nuisance; these proxies are not phase identifications.",
+  "peak_fingerprint_markers_deg_by_phase": {
+    "Li2MgCl4_spinel_family": [
+      49.41114466,
+      28.362850379999998,
+      14.7037353,
+      45.15150018
+    ],
+    "LiCl_rocksalt": [
+      50.16092902,
+      59.603865379999995,
+      84.16201978000001,
+      94.47427134
+    ]
+  },
+  "quantile_probabilities": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "summary_quantiles": {
+    "profile_agreement": [
+      0.0,
+      0.005530532691695678,
+      0.06985090768472492,
+      0.18416877130604603,
+      0.5135846856244033
+    ],
+    "max_min_log_evidence_span": [
+      0.0,
+      0.00046706515270811266,
+      0.05228641510339593,
+      0.5068601410075886,
+      5.979317010970281
+    ],
+    "max_min_evidence_ratio": [
+      1.0,
+      1.0004671742446203,
+      1.0536774884458049,
+      1.660070615642903,
+      395.1703789322996
+    ],
+    "max_min_evidence_ratio_bound": [
+      1.0,
+      1.0009792564981825,
+      1.1689814074953708,
+      2.9605656924191854,
+      4631.403986106377
+    ]
+  },
+  "flat_phase_posterior_effective_grid_points_quantiles": [
+    4.155859650473078,
+    10.837572373312085,
+    10.99819528685355,
+    10.999999855488738,
+    11.000000000000002
+  ],
+  "sites_by_lot_id": {
+    "8": {
+      "site_index": 8,
+      "initial_seeds": [
+        114101,
+        114104,
+        114105,
+        114107,
+        114109,
+        114110
+      ],
+      "profile_agreement": 0.002653444648013834,
+      "log_evidence": [
+        -7.365320088936755e-05,
+        -7.365320088936755e-05,
+        -7.365320088936755e-05,
+        -7.365320088936755e-05,
+        -7.365320088936755e-05,
+        -7.365320088936755e-05,
+        -7.365320088936755e-05,
+        -7.23199564671706e-05,
+        -5.7724325252639375e-05,
+        -3.0736613363835374e-05,
+        0.0
+      ],
+      "max_min_log_evidence_span": 7.365320088936755e-05,
+      "max_min_evidence_ratio": 1.000073655913353,
+      "max_min_log_evidence_span_bound": 0.00022530459200234432,
+      "max_min_evidence_ratio_bound": 1.0002253299749881,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.500005367235595,
+          0.49999463276440514
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 10,
+        "map_probability": 0.09091468075328873,
+        "effective_number_of_grid_points": 10.99999999705299,
+        "grid_probabilities": [
+          0.09090798484263407,
+          0.09090798484263407,
+          0.09090798484263407,
+          0.09090798484263407,
+          0.09090798484263407,
+          0.09090798484263407,
+          0.09090798484263407,
+          0.09090810604527859,
+          0.09090943291615207,
+          0.09091188638684222,
+          0.09091468075328873
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.33507958,
+            "background_subtracted_height_counts": 2065.1000000000004,
+            "robust_local_contrast_snr": 11.260233366169096,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.167254460000002,
+            "background_subtracted_height_counts": 414.7999999999993,
+            "robust_local_contrast_snr": 0.25126067986608996,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.88846478,
+            "background_subtracted_height_counts": 174.4000000000001,
+            "robust_local_contrast_snr": 2.8208918094177164,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 44.97763714,
+            "background_subtracted_height_counts": 301.0,
+            "robust_local_contrast_snr": 3.896770030757295,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.2369941,
+            "background_subtracted_height_counts": 46.10000000000002,
+            "robust_local_contrast_snr": 0.2534150286216059,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.65819758,
+            "background_subtracted_height_counts": 226.9000000000001,
+            "robust_local_contrast_snr": 3.1233051699028476,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.02075606000001,
+            "background_subtracted_height_counts": -5.600000000000023,
+            "robust_local_contrast_snr": -0.11208155053617043,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.60466862,
+            "background_subtracted_height_counts": 11.899999999999977,
+            "robust_local_contrast_snr": 0.7717730805549462,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "9": {
+      "site_index": 9,
+      "initial_seeds": [
+        114102,
+        114106,
+        114111,
+        114112
+      ],
+      "profile_agreement": 0.11476275364383359,
+      "log_evidence": [
+        0.0,
+        -0.005512035577543539,
+        -0.014921249250545277,
+        -0.029559389657085156,
+        -0.04987668127555067,
+        -0.0741055772347543,
+        -0.097394914495049,
+        -0.11422548486931094,
+        -0.12281095167741163,
+        -0.12500891748779774,
+        -0.12500891748779774
+      ],
+      "max_min_log_evidence_span": 0.12500891748779774,
+      "max_min_evidence_ratio": 1.1331585579493846,
+      "max_min_log_evidence_span_bound": 0.4214556679652877,
+      "max_min_evidence_ratio_bound": 1.5241786395771002,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.48502143449912605,
+          0.5149785655008737
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09728431208542236,
+        "effective_number_of_grid_points": 10.98711600788286,
+        "grid_probabilities": [
+          0.09728431208542236,
+          0.09674955265651441,
+          0.09584348482049253,
+          0.09445073295060423,
+          0.09255111277943154,
+          0.0903356489970495,
+          0.08825610123900834,
+          0.08678313095148255,
+          0.08604124653026675,
+          0.08585233849486384,
+          0.08585233849486384
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.5850077,
+            "background_subtracted_height_counts": -191.79999999999995,
+            "robust_local_contrast_snr": -1.0316373817193847,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.188987339999997,
+            "background_subtracted_height_counts": 19.09999999999991,
+            "robust_local_contrast_snr": 0.07932742306652031,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 111.90000000000009,
+            "robust_local_contrast_snr": 0.1508605156614652,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.30363034,
+            "background_subtracted_height_counts": 17.000000000000057,
+            "robust_local_contrast_snr": 0.30990115975951776,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.35652494,
+            "background_subtracted_height_counts": 364.79999999999995,
+            "robust_local_contrast_snr": 0.25374263076937387,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.7994613,
+            "background_subtracted_height_counts": 388.4000000000001,
+            "robust_local_contrast_snr": 0.7848178878990704,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.35761570000001,
+            "background_subtracted_height_counts": 250.10000000000002,
+            "robust_local_contrast_snr": 0.6993786855103502,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.66986726,
+            "background_subtracted_height_counts": 313.29999999999995,
+            "robust_local_contrast_snr": 1.5379763824164283,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "15": {
+      "site_index": 15,
+      "initial_seeds": [
+        114107
+      ],
+      "profile_agreement": 0.4538680910697803,
+      "log_evidence": [
+        -3.444314309888794,
+        -3.1588172480354144,
+        -2.764514226016022,
+        -2.2128452017866636,
+        -1.500099706240352,
+        -0.7500074639154812,
+        -0.18695845599242666,
+        0.0,
+        -0.21751592782282358,
+        -0.7037338951041301,
+        -1.2851826846406373
+      ],
+      "max_min_log_evidence_span": 3.444314309888794,
+      "max_min_evidence_ratio": 31.321799033823773,
+      "max_min_log_evidence_span_bound": 6.591879810922445,
+      "max_min_evidence_ratio_bound": 729.1502470089893,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.6758331883273236,
+          0.3241668116726764
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.3,
+            1.0
+          ],
+          [
+            0.0,
+            0.7
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 7,
+        "map_probability": 0.23001212960388087,
+        "effective_number_of_grid_points": 7.521425151018118,
+        "grid_probabilities": [
+          0.007343515912208473,
+          0.00976998369242494,
+          0.014492305000275658,
+          0.025160790321271494,
+          0.051317526381884804,
+          0.10864922579793981,
+          0.190790046211091,
+          0.23001212960388087,
+          0.18504816029493523,
+          0.11379495059486432,
+          0.06362136618922347
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.49807618,
+            "background_subtracted_height_counts": 4498.900000000001,
+            "robust_local_contrast_snr": 6.770340200377631,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.46064834,
+            "background_subtracted_height_counts": 430.4000000000001,
+            "robust_local_contrast_snr": 8.513220612279396,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.76893394,
+            "background_subtracted_height_counts": 1368.199999999999,
+            "robust_local_contrast_snr": 1.2660697724185443,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.24929814,
+            "background_subtracted_height_counts": 820.6999999999998,
+            "robust_local_contrast_snr": 17.244690539016826,
+            "excursion_above_4_mad_scales": true
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.139196139999996,
+            "background_subtracted_height_counts": 832.4999999999995,
+            "robust_local_contrast_snr": 1.1366671199681475,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.603865379999995,
+            "background_subtracted_height_counts": 511.30000000000007,
+            "robust_local_contrast_snr": 9.881579522074023,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.07508826,
+            "background_subtracted_height_counts": 197.10000000000002,
+            "robust_local_contrast_snr": 2.804686259342554,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.37647338000001,
+            "background_subtracted_height_counts": 145.0999999999999,
+            "robust_local_contrast_snr": 2.90411303264255,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "16": {
+      "site_index": 16,
+      "initial_seeds": [
+        114102,
+        114108,
+        114111,
+        114112
+      ],
+      "profile_agreement": 0.178081599478495,
+      "log_evidence": [
+        -0.3515544512625426,
+        -0.3515544512625426,
+        -0.34909930718915705,
+        -0.3371949396445122,
+        -0.30998049322679777,
+        -0.261810075289991,
+        -0.1942089624836303,
+        -0.12032716659363096,
+        -0.058430464263861115,
+        -0.01870819893982345,
+        0.0
+      ],
+      "max_min_log_evidence_span": 0.3515544512625426,
+      "max_min_evidence_ratio": 1.4212751352842414,
+      "max_min_log_evidence_span_bound": 1.0148177943302115,
+      "max_min_evidence_ratio_bound": 2.758860671521414,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.5417551934336007,
+          0.4582448065663995
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 10,
+        "map_probability": 0.11155455341305472,
+        "effective_number_of_grid_points": 10.897405839101767,
+        "grid_probabilities": [
+          0.07848906284478471,
+          0.07848906284478471,
+          0.0786820015514996,
+          0.07962425837534012,
+          0.08182094370078993,
+          0.08585876374850315,
+          0.09186359162578608,
+          0.09890764865838356,
+          0.10522314391108371,
+          0.10948696932598977,
+          0.11155455341305472
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.215548739999996,
+            "background_subtracted_height_counts": 1254.3999999999999,
+            "robust_local_contrast_snr": 3.490434029238618,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.188987339999997,
+            "background_subtracted_height_counts": 1286.2000000000003,
+            "robust_local_contrast_snr": 9.06509942360289,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.63853666,
+            "background_subtracted_height_counts": 1527.1999999999994,
+            "robust_local_contrast_snr": 6.894794430205209,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 44.95590426,
+            "background_subtracted_height_counts": 324.5,
+            "robust_local_contrast_snr": 4.386217463930967,
+            "excursion_above_4_mad_scales": true
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.1826619,
+            "background_subtracted_height_counts": 204.80000000000007,
+            "robust_local_contrast_snr": 8.474583284712093,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.57126606,
+            "background_subtracted_height_counts": 87.60000000000002,
+            "robust_local_contrast_snr": 9.378633417484071,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.17288622000001,
+            "background_subtracted_height_counts": 89.50000000000011,
+            "robust_local_contrast_snr": 7.2731232497777425,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.40907270000001,
+            "background_subtracted_height_counts": 30.09999999999991,
+            "robust_local_contrast_snr": 2.1148095687755757,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "18": {
+      "site_index": 18,
+      "initial_seeds": [
+        114106
+      ],
+      "profile_agreement": 0.0007250459186011963,
+      "log_evidence": [
+        0.0,
+        -8.719722923711259e-07,
+        -1.8590721859723658e-06,
+        -2.871421808547936e-06,
+        -3.7009045044111843e-06,
+        -4.190786557112247e-06,
+        -4.384321743877706e-06,
+        -4.3844457069397436e-06,
+        -4.3844457069397436e-06,
+        -4.3844457069397436e-06,
+        -4.3844457069397436e-06
+      ],
+      "max_min_log_evidence_span": 4.3844457069397436e-06,
+      "max_min_evidence_ratio": 1.0000043844553186,
+      "max_min_log_evidence_span_bound": 1.6822130690568084e-05,
+      "max_min_evidence_ratio_bound": 1.0000168222721835,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.49999957038420395,
+          0.5000004296157962
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09090938360583498,
+        "effective_number_of_grid_points": 10.999999999987095,
+        "grid_probabilities": [
+          0.09090938360583498,
+          0.09090930433540591,
+          0.09090921459888557,
+          0.09090912256702306,
+          0.09090904715951027,
+          0.09090900262481055,
+          0.09090898503072145,
+          0.09090898501945209,
+          0.09090898501945209,
+          0.09090898501945209,
+          0.09090898501945209
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.33507958,
+            "background_subtracted_height_counts": 1133.9999999999998,
+            "robust_local_contrast_snr": 24.75315602739351,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.167254460000002,
+            "background_subtracted_height_counts": 192.10000000000036,
+            "robust_local_contrast_snr": 0.1788648190163642,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.6494031,
+            "background_subtracted_height_counts": 105.30000000000018,
+            "robust_local_contrast_snr": 1.1876902503827031,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 44.95590426,
+            "background_subtracted_height_counts": 105.0,
+            "robust_local_contrast_snr": 4.023950553695592,
+            "excursion_above_4_mad_scales": true
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.09573038,
+            "background_subtracted_height_counts": 213.0999999999999,
+            "robust_local_contrast_snr": 1.3019382322867963,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.603865379999995,
+            "background_subtracted_height_counts": 267.59999999999997,
+            "robust_local_contrast_snr": 5.6404289761230215,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.10768758,
+            "background_subtracted_height_counts": 27.299999999999955,
+            "robust_local_contrast_snr": 2.593464469536755,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.32214118,
+            "background_subtracted_height_counts": 27.600000000000023,
+            "robust_local_contrast_snr": 2.2161839239945347,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "32": {
+      "site_index": 32,
+      "initial_seeds": [
+        114111
+      ],
+      "profile_agreement": 0.1998128423348173,
+      "log_evidence": [
+        -0.11534661529511547,
+        -0.07635743708469,
+        -0.038146170701169435,
+        -0.008229163956037233,
+        0.0,
+        -0.031017124739917357,
+        -0.11204762299493654,
+        -0.23139484744461658,
+        -0.3575993752382205,
+        -0.4631542524920498,
+        -0.5385451837761877
+      ],
+      "max_min_log_evidence_span": 0.5385451837761877,
+      "max_min_evidence_ratio": 1.7135122026371636,
+      "max_min_log_evidence_span_bound": 1.277605502781394,
+      "max_min_evidence_ratio_bound": 3.5880378844024237,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.45698050590159073,
+          0.5430194940984094
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 4,
+        "map_probability": 0.10705433187609996,
+        "effective_number_of_grid_points": 10.837572373312085,
+        "grid_probabilities": [
+          0.09539153709620436,
+          0.09918423130596427,
+          0.1030475270453968,
+          0.10617697911786048,
+          0.10705433187609996,
+          0.10378478244322847,
+          0.09570675270363443,
+          0.08493970337315913,
+          0.07486878926083111,
+          0.06736881515175516,
+          0.062476550625866024
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.60674058,
+            "background_subtracted_height_counts": 496.80000000000064,
+            "robust_local_contrast_snr": 0.5838769982714292,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.5584463,
+            "background_subtracted_height_counts": 196.0,
+            "robust_local_contrast_snr": 0.9932395857055821,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 300.2000000000003,
+            "robust_local_contrast_snr": 0.3720729988880454,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.347096099999995,
+            "background_subtracted_height_counts": 77.69999999999982,
+            "robust_local_contrast_snr": 0.4062630388475297,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 49.976199539999996,
+            "background_subtracted_height_counts": 404.4000000000001,
+            "robust_local_contrast_snr": 0.887326165036874,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.71252978,
+            "background_subtracted_height_counts": 152.30000000000018,
+            "robust_local_contrast_snr": 3.0572899603656505,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.25981774,
+            "background_subtracted_height_counts": 140.4000000000001,
+            "robust_local_contrast_snr": 3.929398449398937,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.41993914,
+            "background_subtracted_height_counts": 79.80000000000018,
+            "robust_local_contrast_snr": 3.3224915189032265,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "35": {
+      "site_index": 35,
+      "initial_seeds": [
+        114101,
+        114102,
+        114103,
+        114104,
+        114105,
+        114106,
+        114107,
+        114108,
+        114109,
+        114110,
+        114111,
+        114112
+      ],
+      "profile_agreement": 0.05817811973457518,
+      "log_evidence": [
+        0.0,
+        -0.0026463446025459803,
+        -0.007162366111630014,
+        -0.014246199837082418,
+        -0.02424983619149801,
+        -0.0363965704401632,
+        -0.0482982778758787,
+        -0.0570106129881105,
+        -0.06157346012560039,
+        -0.06307788959154093,
+        -0.0633441897580167
+      ],
+      "max_min_log_evidence_span": 0.0633441897580167,
+      "max_min_evidence_ratio": 1.0653934736536688,
+      "max_min_log_evidence_span_bound": 0.1083101957072181,
+      "max_min_evidence_ratio_bound": 1.1143933718178687,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.4924346418021909,
+          0.5075653581978091
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09405937038777946,
+        "effective_number_of_grid_points": 10.99671999576597,
+        "grid_probabilities": [
+          0.09405937038777946,
+          0.09381078594575572,
+          0.093388089589946,
+          0.09272888150819858,
+          0.09180587988161465,
+          0.09069748358186565,
+          0.08962442693681116,
+          0.08884698049969429,
+          0.08844250878209987,
+          0.08830955330199394,
+          0.08828603958424067
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.367678899999994,
+            "background_subtracted_height_counts": -58.5,
+            "robust_local_contrast_snr": -0.2385593073118552,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.5584463,
+            "background_subtracted_height_counts": -34.09999999999991,
+            "robust_local_contrast_snr": -0.44747344159828595,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.88846478,
+            "background_subtracted_height_counts": 27.600000000000364,
+            "robust_local_contrast_snr": 0.03195870379665972,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.21669882,
+            "background_subtracted_height_counts": 5.900000000000318,
+            "robust_local_contrast_snr": 0.0671078495937967,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.16092902,
+            "background_subtracted_height_counts": 543.3000000000002,
+            "robust_local_contrast_snr": 1.8313384788787308,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.777728419999995,
+            "background_subtracted_height_counts": 348.69999999999936,
+            "robust_local_contrast_snr": 8.908898781420021,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.17288622000001,
+            "background_subtracted_height_counts": 186.9000000000001,
+            "robust_local_contrast_snr": 8.575668227630974,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.41993914,
+            "background_subtracted_height_counts": 105.89999999999964,
+            "robust_local_contrast_snr": 5.6242969628796,
+            "excursion_above_4_mad_scales": true
+          }
+        ]
+      }
+    },
+    "38": {
+      "site_index": 38,
+      "initial_seeds": [
+        114106
+      ],
+      "profile_agreement": 0.002519315013812084,
+      "log_evidence": [
+        0.0,
+        -3.1442925736202554e-05,
+        -6.26789784758941e-05,
+        -8.762697084074844e-05,
+        -0.00010011999548087402,
+        -0.00010068884321245974,
+        -0.00010068884321245974,
+        -0.00010068884321245974,
+        -0.00010068884321245974,
+        -0.00010068884321245974,
+        -0.00010068884321245974
+      ],
+      "max_min_log_evidence_span": 0.00010068884321245974,
+      "max_min_evidence_ratio": 1.0001006939125041,
+      "max_min_log_evidence_span_bound": 0.00020310234044220742,
+      "max_min_evidence_ratio_bound": 1.0002031229671189,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.4999916257382611,
+          0.5000083742617386
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09091641348404238,
+        "effective_number_of_grid_points": 10.999999993956962,
+        "grid_probabilities": [
+          0.09091641348404238,
+          0.09091355485094713,
+          0.09091071511470436,
+          0.09090844710316907,
+          0.09090731138879368,
+          0.09090725967639053,
+          0.09090725967639053,
+          0.09090725967639053,
+          0.09090725967639053,
+          0.09090725967639053,
+          0.09090725967639053
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.541541939999995,
+            "background_subtracted_height_counts": 11.5,
+            "robust_local_contrast_snr": 0.3541846453872535,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.265052419999996,
+            "background_subtracted_height_counts": 9.400000000000091,
+            "robust_local_contrast_snr": 0.4433715481874144,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 57.900000000000546,
+            "robust_local_contrast_snr": 0.10705322087087517,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.11890086,
+            "background_subtracted_height_counts": 17.800000000000182,
+            "robust_local_contrast_snr": 0.9840930753019331,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.139196139999996,
+            "background_subtracted_height_counts": 519.5000000000002,
+            "robust_local_contrast_snr": 3.2444254587786268,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.72339622,
+            "background_subtracted_height_counts": 95.39999999999998,
+            "robust_local_contrast_snr": 4.407288935210056,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.3032835,
+            "background_subtracted_height_counts": 81.50000000000011,
+            "robust_local_contrast_snr": 1.9153657455520072,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.66986726,
+            "background_subtracted_height_counts": 53.0,
+            "robust_local_contrast_snr": 2.6677619591238515,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "69": {
+      "site_index": 69,
+      "initial_seeds": [
+        114101,
+        114102,
+        114103,
+        114104,
+        114105,
+        114106,
+        114107,
+        114108,
+        114109,
+        114110,
+        114111,
+        114112
+      ],
+      "profile_agreement": 0.0009996450824836017,
+      "log_evidence": [
+        0.0,
+        -3.330658379319118e-06,
+        -6.343362590754964e-06,
+        -8.408142803117968e-06,
+        -8.780949655395887e-06,
+        -8.780949655395887e-06,
+        -8.780949655395887e-06,
+        -8.780949655395887e-06,
+        -8.780949655395887e-06,
+        -8.780949655395887e-06,
+        -8.780949655395887e-06
+      ],
+      "max_min_log_evidence_span": 8.780949655395887e-06,
+      "max_min_evidence_ratio": 1.0000087809882081,
+      "max_min_log_evidence_span_bound": 3.19772893098767e-05,
+      "max_min_evidence_ratio_bound": 1.0000319778005888,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.4999993294142251,
+          0.5000006705857747
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09090974833930374,
+        "effective_number_of_grid_points": 10.99999999995675,
+        "grid_probabilities": [
+          0.09090974833930374,
+          0.0909094455504929,
+          0.09090917166763601,
+          0.090908983960371,
+          0.09090895006888516,
+          0.09090895006888516,
+          0.09090895006888516,
+          0.09090895006888516,
+          0.09090895006888516,
+          0.09090895006888516,
+          0.09090895006888516
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.215548739999996,
+            "background_subtracted_height_counts": -35.000000000000114,
+            "robust_local_contrast_snr": -0.26644668828082246,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.46064834,
+            "background_subtracted_height_counts": -40.09999999999991,
+            "robust_local_contrast_snr": -1.2020924202227292,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.714601739999999,
+            "background_subtracted_height_counts": 861.3999999999996,
+            "robust_local_contrast_snr": 3.807380997464853,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.281897459999996,
+            "background_subtracted_height_counts": 25.300000000000068,
+            "robust_local_contrast_snr": 1.5655611206199986,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.35652494,
+            "background_subtracted_height_counts": 213.4000000000001,
+            "robust_local_contrast_snr": 0.9960991562097266,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.7994613,
+            "background_subtracted_height_counts": 76.99999999999994,
+            "robust_local_contrast_snr": 0.9095584672451449,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.34674926000001,
+            "background_subtracted_height_counts": 15.400000000000034,
+            "robust_local_contrast_snr": 0.7366778507758577,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.27867542,
+            "background_subtracted_height_counts": 6.39999999999992,
+            "robust_local_contrast_snr": 0.8464197765980707,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "70": {
+      "site_index": 70,
+      "initial_seeds": [
+        114101,
+        114104,
+        114105,
+        114107,
+        114109,
+        114110
+      ],
+      "profile_agreement": 0.05651078579946278,
+      "log_evidence": [
+        0.0,
+        -0.002177090520843583,
+        -0.005324521124389303,
+        -0.009675488791177633,
+        -0.01515497320157455,
+        -0.021054585134640647,
+        -0.026005570738347084,
+        -0.02892210383589955,
+        -0.029900278739809938,
+        -0.029910206089278635,
+        -0.029910206089278635
+      ],
+      "max_min_log_evidence_span": 0.029910206089278635,
+      "max_min_evidence_ratio": 1.0303620095652182,
+      "max_min_log_evidence_span_bound": 0.10219100517352846,
+      "max_min_evidence_ratio_bound": 1.107595007901722,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.49650757803151857,
+          0.5034924219684814
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09255453946272046,
+        "effective_number_of_grid_points": 10.99928298448342,
+        "grid_probabilities": [
+          0.09255453946272046,
+          0.09235325903455235,
+          0.09206304052162753,
+          0.09166334736555744,
+          0.0911624530572082,
+          0.09062621331981775,
+          0.09017863313813729,
+          0.0899160073344837,
+          0.0898280967556199,
+          0.08982720500513766,
+          0.08982720500513766
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.5306755,
+            "background_subtracted_height_counts": 9.300000000000182,
+            "robust_local_contrast_snr": 0.31841441944834736,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.330251060000002,
+            "background_subtracted_height_counts": -25.400000000000546,
+            "robust_local_contrast_snr": -0.6640335383994483,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 115.29999999999927,
+            "robust_local_contrast_snr": 0.14465919748446965,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.05370222,
+            "background_subtracted_height_counts": 70.30000000000018,
+            "robust_local_contrast_snr": 3.855016291967882,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.35652494,
+            "background_subtracted_height_counts": 659.2999999999997,
+            "robust_local_contrast_snr": 1.3207358411729095,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.788594859999996,
+            "background_subtracted_height_counts": 198.90000000000055,
+            "robust_local_contrast_snr": 1.740028690789838,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.31414994000001,
+            "background_subtracted_height_counts": 105.30000000000018,
+            "robust_local_contrast_snr": 0.6498067426613507,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.66986726,
+            "background_subtracted_height_counts": 53.899999999999636,
+            "robust_local_contrast_snr": 0.5164069877242641,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "71": {
+      "site_index": 71,
+      "initial_seeds": [
+        114101,
+        114102,
+        114103,
+        114104,
+        114107,
+        114109,
+        114110,
+        114112
+      ],
+      "profile_agreement": 0.07712611451520723,
+      "log_evidence": [
+        0.0,
+        -0.005230125042406497,
+        -0.013265178159785451,
+        -0.02489464048166945,
+        -0.04020413459912131,
+        -0.057529547109663515,
+        -0.07312929565906501,
+        -0.08308101721130523,
+        -0.08652202312621915,
+        -0.08670647127305053,
+        -0.08670647127305053
+      ],
+      "max_min_log_evidence_span": 0.08670647127305053,
+      "max_min_evidence_ratio": 1.0905765171953943,
+      "max_min_log_evidence_span_bound": 0.1903500012868115,
+      "max_min_evidence_ratio_bound": 1.2096729106482322,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.4897048763654137,
+          0.5102951236345865
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09557971591681332,
+        "effective_number_of_grid_points": 10.99382327441791,
+        "grid_probabilities": [
+          0.09557971591681332,
+          0.09508112702870695,
+          0.09432020623594628,
+          0.09322966643783448,
+          0.09181323747852486,
+          0.09023623581463382,
+          0.08883949594610652,
+          0.08795977465068104,
+          0.08765762469386222,
+          0.08764145789844535,
+          0.08764145789844535
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.41114466,
+            "background_subtracted_height_counts": 13.600000000000136,
+            "robust_local_contrast_snr": 0.5918112470246293,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.188987339999997,
+            "background_subtracted_height_counts": 7.600000000000136,
+            "robust_local_contrast_snr": 0.20922978661315167,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.88846478,
+            "background_subtracted_height_counts": -74.09999999999945,
+            "robust_local_contrast_snr": -0.06270986860378337,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.021102899999995,
+            "background_subtracted_height_counts": 13.200000000000045,
+            "robust_local_contrast_snr": 1.2903301485639405,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.09573038,
+            "background_subtracted_height_counts": 1242.6000000000004,
+            "robust_local_contrast_snr": 59.022691389128276,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.527800299999996,
+            "background_subtracted_height_counts": 451.3000000000002,
+            "robust_local_contrast_snr": 47.5621374612174,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.06422182,
+            "background_subtracted_height_counts": 186.0000000000001,
+            "robust_local_contrast_snr": 13.636443615505017,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.38733982000001,
+            "background_subtracted_height_counts": 107.60000000000002,
+            "robust_local_contrast_snr": 8.063911746631346,
+            "excursion_above_4_mad_scales": true
+          }
+        ]
+      }
+    },
+    "88": {
+      "site_index": 88,
+      "initial_seeds": [
+        114102,
+        114103,
+        114108,
+        114111,
+        114112
+      ],
+      "profile_agreement": 0.0,
+      "log_evidence": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_min_log_evidence_span": 0.0,
+      "max_min_evidence_ratio": 1.0,
+      "max_min_log_evidence_span_bound": 0.0,
+      "max_min_evidence_ratio_bound": 1.0,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.5,
+          0.5
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09090909090909091,
+        "effective_number_of_grid_points": 11.000000000000002,
+        "grid_probabilities": [
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.35681246,
+            "background_subtracted_height_counts": 6.099999999999909,
+            "robust_local_contrast_snr": 0.4784178642798832,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.2324531,
+            "background_subtracted_height_counts": 13.299999999999727,
+            "robust_local_contrast_snr": 0.16460049726676207,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.8667319,
+            "background_subtracted_height_counts": 15.600000000000364,
+            "robust_local_contrast_snr": 0.057845276788538354,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.097167979999995,
+            "background_subtracted_height_counts": 31.199999999999818,
+            "robust_local_contrast_snr": 1.3403892799789547,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.32392562,
+            "background_subtracted_height_counts": 118.59999999999991,
+            "robust_local_contrast_snr": 0.329602818598781,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.75599554,
+            "background_subtracted_height_counts": 49.09999999999968,
+            "robust_local_contrast_snr": 1.6314037581429,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.28155062,
+            "background_subtracted_height_counts": 58.0,
+            "robust_local_contrast_snr": 0.8579049133693532,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.55033642000001,
+            "background_subtracted_height_counts": 17.700000000000045,
+            "robust_local_contrast_snr": 0.6217961688924827,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "95": {
+      "site_index": 95,
+      "initial_seeds": [
+        114101,
+        114105,
+        114106,
+        114109,
+        114110
+      ],
+      "profile_agreement": 0.11064545280544476,
+      "log_evidence": [
+        -0.11193553349427088,
+        -0.11193553349427088,
+        -0.11193553349427088,
+        -0.11056711249081141,
+        -0.10409636773191688,
+        -0.0907276176337466,
+        -0.07071091581640165,
+        -0.04731152680377626,
+        -0.02587448920373081,
+        -0.009955225225155573,
+        0.0
+      ],
+      "max_min_log_evidence_span": 0.11193553349427088,
+      "max_min_evidence_ratio": 1.118440756353487,
+      "max_min_log_evidence_span_bound": 0.3917573192487009,
+      "max_min_evidence_ratio_bound": 1.4795786025827709,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.5127126813600908,
+          0.48728731863990926
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 10,
+        "map_probability": 0.09763613365209987,
+        "effective_number_of_grid_points": 10.99014690836891,
+        "grid_probabilities": [
+          0.0872966521449274,
+          0.0872966521449274,
+          0.0872966521449274,
+          0.08741619248935924,
+          0.08798367439396929,
+          0.08916780367797905,
+          0.09097063216171095,
+          0.09312438940425155,
+          0.09514225166138074,
+          0.09666896612446713,
+          0.09763613365209987
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.215548739999996,
+            "background_subtracted_height_counts": 1283.9,
+            "robust_local_contrast_snr": 6.590400959604264,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.167254460000002,
+            "background_subtracted_height_counts": 908.6999999999998,
+            "robust_local_contrast_snr": 7.069316645171627,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.529872260000001,
+            "background_subtracted_height_counts": 1152.6999999999998,
+            "robust_local_contrast_snr": 11.656454249605257,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 44.95590426,
+            "background_subtracted_height_counts": 307.20000000000005,
+            "robust_local_contrast_snr": 5.988542234428043,
+            "excursion_above_4_mad_scales": true
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.139196139999996,
+            "background_subtracted_height_counts": 87.09999999999991,
+            "robust_local_contrast_snr": 2.4684094601013236,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.49520098,
+            "background_subtracted_height_counts": 40.5,
+            "robust_local_contrast_snr": 3.7940105220558538,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.16201978000001,
+            "background_subtracted_height_counts": 50.5,
+            "robust_local_contrast_snr": 4.366895301739488,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.32214118,
+            "background_subtracted_height_counts": 28.299999999999955,
+            "robust_local_contrast_snr": 3.078723950514123,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "99": {
+      "site_index": 99,
+      "initial_seeds": [
+        114101
+      ],
+      "profile_agreement": 0.00354760886797971,
+      "log_evidence": [
+        0.0,
+        -3.2449387988187084e-05,
+        -6.485359659191836e-05,
+        -9.233650502782353e-05,
+        -0.00011034996873071634,
+        -0.0001189724414736304,
+        -0.00011974452885499254,
+        -0.00011974452885499254,
+        -0.00011974452885499254,
+        -0.00011974452885499254,
+        -0.00011974452885499254
+      ],
+      "max_min_log_evidence_span": 0.00011974452885499254,
+      "max_min_evidence_ratio": 1.0001197516985172,
+      "max_min_log_evidence_span_bound": 0.00040273691776538496,
+      "max_min_evidence_ratio_bound": 1.000402818027166,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.4999893017184217,
+          0.500010698281578
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09091750184125877,
+        "effective_number_of_grid_points": 10.99999999117099,
+        "grid_probabilities": [
+          0.09091750184125877,
+          0.09091455167183246,
+          0.09091160570546608,
+          0.09090910722446363,
+          0.09090746965130962,
+          0.09090668580750977,
+          0.09090661561963187,
+          0.09090661561963187,
+          0.09090661561963187,
+          0.09090661561963187,
+          0.09090661561963187
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.57414126,
+            "background_subtracted_height_counts": 90.29999999999995,
+            "robust_local_contrast_snr": 0.5012881940801364,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.5584463,
+            "background_subtracted_height_counts": 35.30000000000018,
+            "robust_local_contrast_snr": 1.1614401858304357,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 371.2000000000007,
+            "robust_local_contrast_snr": 0.7903124050432849,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.347096099999995,
+            "background_subtracted_height_counts": 31.399999999999977,
+            "robust_local_contrast_snr": 1.144811343111622,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.063131059999996,
+            "background_subtracted_height_counts": 619.8000000000002,
+            "robust_local_contrast_snr": 13.187677372984012,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.46260166,
+            "background_subtracted_height_counts": 214.19999999999993,
+            "robust_local_contrast_snr": 8.65125273532253,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.1946191,
+            "background_subtracted_height_counts": 75.19999999999993,
+            "robust_local_contrast_snr": 3.130969451397506,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.27867542,
+            "background_subtracted_height_counts": 48.39999999999998,
+            "robust_local_contrast_snr": 4.66362182266678,
+            "excursion_above_4_mad_scales": true
+          }
+        ]
+      }
+    },
+    "108": {
+      "site_index": 108,
+      "initial_seeds": [
+        114101,
+        114102,
+        114104,
+        114106,
+        114112
+      ],
+      "profile_agreement": 0.18416877130604603,
+      "log_evidence": [
+        -0.5068601410075886,
+        -0.45054025158551747,
+        -0.3758304702194297,
+        -0.2814329576628083,
+        -0.17365994426881093,
+        -0.07230434020759846,
+        -0.007487374969759486,
+        0.0,
+        -0.04401098531786474,
+        -0.11564385492506624,
+        -0.19270330897523413
+      ],
+      "max_min_log_evidence_span": 0.5068601410075886,
+      "max_min_evidence_ratio": 1.660070615642903,
+      "max_min_log_evidence_span_bound": 1.085380362380118,
+      "max_min_evidence_ratio_bound": 2.9605656924191854,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.5392564161099854,
+          0.46074358389001474
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 7,
+        "map_probability": 0.10968614738466931,
+        "effective_number_of_grid_points": 10.851209511880974,
+        "grid_probabilities": [
+          0.06607318167738947,
+          0.06990120097781113,
+          0.07532353319643914,
+          0.0827803011595667,
+          0.09220027726582553,
+          0.10203529081646197,
+          0.10886795295683319,
+          0.10968614738466931,
+          0.10496343975664787,
+          0.09770758846557236,
+          0.09046108634278344
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.291613819999995,
+            "background_subtracted_height_counts": 2117.6000000000004,
+            "robust_local_contrast_snr": 15.49134091396572,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.504114100000002,
+            "background_subtracted_height_counts": 1117.1000000000004,
+            "robust_local_contrast_snr": 13.126718247583712,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 618.5999999999995,
+            "robust_local_contrast_snr": 0.7669852643607011,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.14063374,
+            "background_subtracted_height_counts": 268.5000000000002,
+            "robust_local_contrast_snr": 10.844357420327274,
+            "excursion_above_4_mad_scales": true
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.3456585,
+            "background_subtracted_height_counts": 815.5,
+            "robust_local_contrast_snr": 3.3195365983896394,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.603865379999995,
+            "background_subtracted_height_counts": 522.6000000000004,
+            "robust_local_contrast_snr": 25.1777764930337,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.2489513,
+            "background_subtracted_height_counts": 343.4000000000001,
+            "robust_local_contrast_snr": 4.070652492166304,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.43080558,
+            "background_subtracted_height_counts": 95.49999999999977,
+            "robust_local_contrast_snr": 3.1888053232680558,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "112": {
+      "site_index": 112,
+      "initial_seeds": [
+        114105
+      ],
+      "profile_agreement": 0.17879311710654358,
+      "log_evidence": [
+        -0.010705430966508,
+        -0.0005597274096516003,
+        0.0,
+        -0.015985574934648028,
+        -0.055688909199556935,
+        -0.12187159280544746,
+        -0.208146476029059,
+        -0.2996846137635716,
+        -0.38011095305163867,
+        -0.4394030223403298,
+        -0.4791334716750497
+      ],
+      "max_min_log_evidence_span": 0.4791334716750497,
+      "max_min_evidence_ratio": 1.6146746345049283,
+      "max_min_log_evidence_span_bound": 1.0229433191895747,
+      "max_min_evidence_ratio_bound": 2.7813691853938933,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.44799609626956716,
+          0.5520039037304328
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 2,
+        "map_probability": 0.10747262165157948,
+        "effective_number_of_grid_points": 10.836880148787532,
+        "grid_probabilities": [
+          0.10632821751905297,
+          0.10741248311161865,
+          0.10747262165157948,
+          0.10576826882847032,
+          0.10165118763937549,
+          0.09514143177360367,
+          0.08727723460021909,
+          0.07964279062335872,
+          0.07348822429929193,
+          0.06925761552349569,
+          0.06655992442993408
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.60674058,
+            "background_subtracted_height_counts": 124.60000000000036,
+            "robust_local_contrast_snr": 0.06766630324539775,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.5584463,
+            "background_subtracted_height_counts": 174.5,
+            "robust_local_contrast_snr": 0.4033537955060517,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 706.1999999999998,
+            "robust_local_contrast_snr": 0.7711273665895606,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.347096099999995,
+            "background_subtracted_height_counts": 44.69999999999982,
+            "robust_local_contrast_snr": 0.10680034342403003,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 49.965333099999995,
+            "background_subtracted_height_counts": 2270.3,
+            "robust_local_contrast_snr": 2.8159182994478025,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.40826946,
+            "background_subtracted_height_counts": 49.69999999999982,
+            "robust_local_contrast_snr": 0.2404748260113817,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.04248894,
+            "background_subtracted_height_counts": 9.399999999999864,
+            "robust_local_contrast_snr": 0.10931401963930867,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.37647338000001,
+            "background_subtracted_height_counts": 19.90000000000009,
+            "robust_local_contrast_snr": 1.0168459176957771,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "119": {
+      "site_index": 119,
+      "initial_seeds": [
+        114102,
+        114103,
+        114106,
+        114108,
+        114112
+      ],
+      "profile_agreement": 0.0002667518151795552,
+      "log_evidence": [
+        -4.2671871680610707e-07,
+        -4.2671871680610707e-07,
+        -4.2671871680610707e-07,
+        -4.2671871680610707e-07,
+        -4.2671871680610707e-07,
+        -4.2671871680610707e-07,
+        -4.2671871680610707e-07,
+        -4.2671871680610707e-07,
+        -4.2671871680610707e-07,
+        -3.167225921529848e-07,
+        0.0
+      ],
+      "max_min_log_evidence_span": 4.2671871680610707e-07,
+      "max_min_evidence_ratio": 1.0000004267188078,
+      "max_min_log_evidence_span_bound": 2.2770089888508018e-06,
+      "max_min_evidence_ratio_bound": 1.0000022770115813,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.5000000233961676,
+          0.4999999766038323
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 10,
+        "map_probability": 0.09090912526604747,
+        "effective_number_of_grid_points": 10.999999999999913,
+        "grid_probabilities": [
+          0.09090908647343046,
+          0.09090908647343046,
+          0.09090908647343046,
+          0.09090908647343046,
+          0.09090908647343046,
+          0.09090908647343046,
+          0.09090908647343046,
+          0.09090908647343046,
+          0.09090908647343046,
+          0.09090909647307822,
+          0.09090912526604747
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.24814806,
+            "background_subtracted_height_counts": 1283.6999999999998,
+            "robust_local_contrast_snr": 7.980127077788983,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.178120899999996,
+            "background_subtracted_height_counts": 701.3999999999996,
+            "robust_local_contrast_snr": 0.6237149883940456,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.823266140000001,
+            "background_subtracted_height_counts": 85.90000000000055,
+            "robust_local_contrast_snr": 2.355233993456915,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 44.95590426,
+            "background_subtracted_height_counts": 63.399999999999864,
+            "robust_local_contrast_snr": 0.9002676663329705,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 49.965333099999995,
+            "background_subtracted_height_counts": -5.0,
+            "robust_local_contrast_snr": -0.058753550477055355,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.4734681,
+            "background_subtracted_height_counts": 115.20000000000005,
+            "robust_local_contrast_snr": 3.237555645487658,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 83.96642386,
+            "background_subtracted_height_counts": 16.100000000000023,
+            "robust_local_contrast_snr": 0.7647395230685341,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.53946998,
+            "background_subtracted_height_counts": 3.3999999999999773,
+            "robust_local_contrast_snr": 0.20847896202003768,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "120": {
+      "site_index": 120,
+      "initial_seeds": [
+        114111
+      ],
+      "profile_agreement": 0.0,
+      "log_evidence": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_min_log_evidence_span": 0.0,
+      "max_min_evidence_ratio": 1.0,
+      "max_min_log_evidence_span_bound": 0.0,
+      "max_min_evidence_ratio_bound": 1.0,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.5,
+          0.5
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09090909090909091,
+        "effective_number_of_grid_points": 11.000000000000002,
+        "grid_probabilities": [
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.215548739999996,
+            "background_subtracted_height_counts": 949.9,
+            "robust_local_contrast_snr": 3.8924591277449436,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.167254460000002,
+            "background_subtracted_height_counts": 201.5,
+            "robust_local_contrast_snr": 0.6419928579807931,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.8667319,
+            "background_subtracted_height_counts": 265.0,
+            "robust_local_contrast_snr": 2.5103939783890032,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.347096099999995,
+            "background_subtracted_height_counts": -15.100000000000136,
+            "robust_local_contrast_snr": -0.3202770587451779,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.03053174,
+            "background_subtracted_height_counts": 103.60000000000014,
+            "robust_local_contrast_snr": 3.7367509455494754,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.430002339999994,
+            "background_subtracted_height_counts": 107.60000000000002,
+            "robust_local_contrast_snr": 3.7603733533513846,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 83.99902318000001,
+            "background_subtracted_height_counts": 42.30000000000001,
+            "robust_local_contrast_snr": 2.5937235568963626,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.41993914,
+            "background_subtracted_height_counts": 20.400000000000034,
+            "robust_local_contrast_snr": 1.8848782867565201,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "126": {
+      "site_index": 126,
+      "initial_seeds": [
+        114103
+      ],
+      "profile_agreement": 0.27594505592371804,
+      "log_evidence": [
+        0.0,
+        -0.011236814349337987,
+        -0.06399204349318977,
+        -0.17978042694364982,
+        -0.3753410914685271,
+        -0.6454738513818041,
+        -0.951738575020245,
+        -1.2347764358856357,
+        -1.445292639996132,
+        -1.5679705683863772,
+        -1.6251176773708094
+      ],
+      "max_min_log_evidence_span": 1.6251176773708094,
+      "max_min_evidence_ratio": 5.079016687344505,
+      "max_min_log_evidence_span_bound": 2.436661564439804,
+      "max_min_evidence_ratio_bound": 11.434802598899333,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.3309839531291685,
+          0.6690160468708315
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            0.9
+          ],
+          [
+            0.1,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.15893795104449548,
+        "effective_number_of_grid_points": 9.408760014553177,
+        "grid_probabilities": [
+          0.15893795104449548,
+          0.15716199154603444,
+          0.14908577889220317,
+          0.13278528884120974,
+          0.10919909651267598,
+          0.08334928489949667,
+          0.06136105226997006,
+          0.046235016558440506,
+          0.03745803505126001,
+          0.033133448891696185,
+          0.0312930554925178
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.60674058,
+            "background_subtracted_height_counts": -189.30000000000064,
+            "robust_local_contrast_snr": -0.2813598518486553,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.5584463,
+            "background_subtracted_height_counts": 32.5,
+            "robust_local_contrast_snr": 0.07801049709248883,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 680.6999999999998,
+            "robust_local_contrast_snr": 0.7724190107263083,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.347096099999995,
+            "background_subtracted_height_counts": -49.19999999999982,
+            "robust_local_contrast_snr": -0.17310873952137898,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 49.965333099999995,
+            "background_subtracted_height_counts": 1304.1999999999998,
+            "robust_local_contrast_snr": 7.175129270060189,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.54953318,
+            "background_subtracted_height_counts": 196.69999999999982,
+            "robust_local_contrast_snr": 4.987681668761108,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.00988962000001,
+            "background_subtracted_height_counts": 89.90000000000009,
+            "robust_local_contrast_snr": 0.5666983109994951,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.28954186,
+            "background_subtracted_height_counts": 43.30000000000018,
+            "robust_local_contrast_snr": 0.4148501404167139,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "146": {
+      "site_index": 146,
+      "initial_seeds": [
+        114112
+      ],
+      "profile_agreement": 0.4234836991554591,
+      "log_evidence": [
+        -4.117356239997352,
+        -4.071971700621042,
+        -3.9514858898299323,
+        -3.7057727154398123,
+        -3.2691975664886694,
+        -2.591343217350243,
+        -1.7246040347141864,
+        -0.8832669447463433,
+        -0.29602802669037853,
+        -0.026170230869784206,
+        0.0
+      ],
+      "max_min_log_evidence_span": 4.117356239997352,
+      "max_min_evidence_ratio": 61.39670934561961,
+      "max_min_log_evidence_span_bound": 5.738830190412524,
+      "max_min_evidence_ratio_bound": 310.70073760687694,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.8382740056203057,
+          0.1617259943796944
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.5,
+            1.0
+          ],
+          [
+            0.0,
+            0.5
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 10,
+        "map_probability": 0.28573842137705124,
+        "effective_number_of_grid_points": 5.434618868811788,
+        "grid_probabilities": [
+          0.0046539696414110415,
+          0.004870054271694955,
+          0.005493639079326201,
+          0.007023797781712302,
+          0.010868614316779714,
+          0.02140733380288092,
+          0.05093104948090943,
+          0.11813284980626025,
+          0.21252268913150796,
+          0.278357581310466,
+          0.28573842137705124
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.389411779999996,
+            "background_subtracted_height_counts": 3461.4999999999995,
+            "robust_local_contrast_snr": 25.713103126962928,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.3954497,
+            "background_subtracted_height_counts": 359.6999999999998,
+            "robust_local_contrast_snr": 16.732022495429735,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.736334620000001,
+            "background_subtracted_height_counts": 496.0000000000009,
+            "robust_local_contrast_snr": 3.5252625574329897,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.14063374,
+            "background_subtracted_height_counts": 555.8,
+            "robust_local_contrast_snr": 49.32657422593296,
+            "excursion_above_4_mad_scales": true
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.052264619999995,
+            "background_subtracted_height_counts": 142.20000000000005,
+            "robust_local_contrast_snr": 0.6066577229447935,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.440868779999995,
+            "background_subtracted_height_counts": 19.600000000000136,
+            "robust_local_contrast_snr": 0.2018323494006314,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.35761570000001,
+            "background_subtracted_height_counts": 14.099999999999966,
+            "robust_local_contrast_snr": 0.6891536020739089,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.49600422,
+            "background_subtracted_height_counts": 16.400000000000034,
+            "robust_local_contrast_snr": 0.7681700316261235,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "178": {
+      "site_index": 178,
+      "initial_seeds": [
+        114101,
+        114102,
+        114103,
+        114104,
+        114105,
+        114106,
+        114107,
+        114108,
+        114111,
+        114112
+      ],
+      "profile_agreement": 0.057285323966354676,
+      "log_evidence": [
+        0.0,
+        -0.003285372585601909,
+        -0.008116960143508711,
+        -0.014856569658330265,
+        -0.023427069400013822,
+        -0.032764896692601075,
+        -0.04074520260726677,
+        -0.04569954400618603,
+        -0.047261301992382654,
+        -0.047284714406037986,
+        -0.047284714406037986
+      ],
+      "max_min_log_evidence_span": 0.047284714406037986,
+      "max_min_evidence_ratio": 1.0484204670005448,
+      "max_min_log_evidence_span_bound": 0.1050114669417667,
+      "max_min_evidence_ratio_bound": 1.1107233468826183,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.49445188758591985,
+          0.5055481124140802
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09349837701342437,
+        "effective_number_of_grid_points": 10.99819528685355,
+        "grid_probabilities": [
+          0.09349837701342437,
+          0.09319170405210005,
+          0.09274252616924612,
+          0.0921195793246611,
+          0.09133344210033019,
+          0.0904845557372972,
+          0.08976533492000971,
+          0.08932170665538894,
+          0.08918231664174471,
+          0.08918022869289881,
+          0.08918022869289881
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.26988094,
+            "background_subtracted_height_counts": -18.59999999999991,
+            "robust_local_contrast_snr": -0.3301454770069634,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.46064834,
+            "background_subtracted_height_counts": -58.0,
+            "robust_local_contrast_snr": -1.2784465375700256,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.88846478,
+            "background_subtracted_height_counts": 337.1999999999998,
+            "robust_local_contrast_snr": 0.2807186917989482,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.173233059999994,
+            "background_subtracted_height_counts": 25.40000000000009,
+            "robust_local_contrast_snr": 1.3928508366427224,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.2369941,
+            "background_subtracted_height_counts": 1703.1000000000001,
+            "robust_local_contrast_snr": 61.10240491832901,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.72339622,
+            "background_subtracted_height_counts": 486.9000000000003,
+            "robust_local_contrast_snr": 19.31820886995039,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.35761570000001,
+            "background_subtracted_height_counts": 202.20000000000005,
+            "robust_local_contrast_snr": 2.265482251929692,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.66986726,
+            "background_subtracted_height_counts": 71.20000000000005,
+            "robust_local_contrast_snr": 0.6420286373627482,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "181": {
+      "site_index": 181,
+      "initial_seeds": [
+        114103,
+        114108,
+        114111
+      ],
+      "profile_agreement": 0.30795884697966774,
+      "log_evidence": [
+        0.0,
+        -0.06341891570218161,
+        -0.19002398454854763,
+        -0.4031945997403139,
+        -0.7080259092708703,
+        -1.062328482438295,
+        -1.3791390341402456,
+        -1.5907305618106369,
+        -1.692765268489162,
+        -1.7192019267989982,
+        -1.7194379728492923
+      ],
+      "max_min_log_evidence_span": 1.7194379728492923,
+      "max_min_evidence_ratio": 5.581390689495136,
+      "max_min_log_evidence_span_bound": 3.0348368458574853,
+      "max_min_evidence_ratio_bound": 20.79758441060145,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.3056896924022901,
+          0.69431030759771
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            0.9
+          ],
+          [
+            0.1,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.1897570956627131,
+        "effective_number_of_grid_points": 8.966907021690789,
+        "grid_probabilities": [
+          0.1897570956627131,
+          0.1780965634824637,
+          0.15691759984591905,
+          0.12679228681689303,
+          0.09347732570931276,
+          0.0655895462912407,
+          0.047779934748598055,
+          0.038668072075691104,
+          0.03491719990934884,
+          0.034006200769948626,
+          0.03399817468787113
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.59587414,
+            "background_subtracted_height_counts": -18.30000000000001,
+            "robust_local_contrast_snr": -0.605057887177535,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.29765174,
+            "background_subtracted_height_counts": 23.899999999999864,
+            "robust_local_contrast_snr": 0.31240947968004895,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": -74.10000000000036,
+            "robust_local_contrast_snr": -0.07990370148235958,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.010236459999994,
+            "background_subtracted_height_counts": 13.299999999999955,
+            "robust_local_contrast_snr": 0.7008380547686498,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.35652494,
+            "background_subtracted_height_counts": 2630.5,
+            "robust_local_contrast_snr": 13.796640301735478,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.7994613,
+            "background_subtracted_height_counts": 1400.7000000000003,
+            "robust_local_contrast_snr": 10.846833602742452,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.23808486,
+            "background_subtracted_height_counts": 652.9000000000001,
+            "robust_local_contrast_snr": 6.419460887205089,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.52860354,
+            "background_subtracted_height_counts": 456.6,
+            "robust_local_contrast_snr": 6.538693859384568,
+            "excursion_above_4_mad_scales": true
+          }
+        ]
+      }
+    },
+    "185": {
+      "site_index": 185,
+      "initial_seeds": [
+        114104
+      ],
+      "profile_agreement": 0.5135846856244033,
+      "log_evidence": [
+        -5.979317010970281,
+        -5.891183843300783,
+        -5.765601723434302,
+        -5.556560839765536,
+        -5.1103216946052825,
+        -4.162081173770785,
+        -2.7534521673928083,
+        -1.3790517117954355,
+        -0.44725851711434217,
+        -0.03182975398724963,
+        0.0
+      ],
+      "max_min_log_evidence_span": 5.979317010970281,
+      "max_min_evidence_ratio": 395.1703789322996,
+      "max_min_log_evidence_span_bound": 8.44061533785335,
+      "max_min_evidence_ratio_bound": 4631.403986106377,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.8825324492116408,
+          0.11746755078835919
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.7,
+            1.0
+          ],
+          [
+            0.0,
+            0.3
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 10,
+        "map_probability": 0.33812639702227454,
+        "effective_number_of_grid_points": 4.155859650473078,
+        "grid_probabilities": [
+          0.0008556471209604557,
+          0.0009344809270981928,
+          0.001059522206405203,
+          0.001305856231218108,
+          0.0020403025111892627,
+          0.005266355711468042,
+          0.02154120502751255,
+          0.08514605444154638,
+          0.21619078120084279,
+          0.3275333975994844,
+          0.33812639702227454
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.552408379999996,
+            "background_subtracted_height_counts": 6073.200000000001,
+            "robust_local_contrast_snr": 12.709640957037724,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.536713419999998,
+            "background_subtracted_height_counts": 1079.0000000000005,
+            "robust_local_contrast_snr": 3.7533549740858563,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.79066682,
+            "background_subtracted_height_counts": 2281.7,
+            "robust_local_contrast_snr": 6.995388935898851,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.2927639,
+            "background_subtracted_height_counts": 959.9000000000001,
+            "robust_local_contrast_snr": 13.717027119101354,
+            "excursion_above_4_mad_scales": true
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 49.965333099999995,
+            "background_subtracted_height_counts": -69.70000000000005,
+            "robust_local_contrast_snr": -0.08823574687597355,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.506067419999994,
+            "background_subtracted_height_counts": 44.39999999999998,
+            "robust_local_contrast_snr": 0.26338953140510823,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.31414994000001,
+            "background_subtracted_height_counts": 20.69999999999999,
+            "robust_local_contrast_snr": 2.7923917442331025,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.33300762,
+            "background_subtracted_height_counts": 37.099999999999966,
+            "robust_local_contrast_snr": 6.416309532456779,
+            "excursion_above_4_mad_scales": true
+          }
+        ]
+      }
+    },
+    "188": {
+      "site_index": 188,
+      "initial_seeds": [
+        114108
+      ],
+      "profile_agreement": 0.06994806724894516,
+      "log_evidence": [
+        0.0,
+        -0.0014068960165714017,
+        -0.003906149899695288,
+        -0.007621903654868367,
+        -0.012491362826117847,
+        -0.0178932964770524,
+        -0.022578731937422214,
+        -0.025398381186541696,
+        -0.0261180956980247,
+        -0.02572006762940937,
+        -0.025910312975667038
+      ],
+      "max_min_log_evidence_span": 0.0261180956980247,
+      "max_min_evidence_ratio": 1.0264621620814254,
+      "max_min_log_evidence_span_bound": 0.15656742757961453,
+      "max_min_evidence_ratio_bound": 1.1694896155147316,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.49691344728934844,
+          0.5030865527106516
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09231222932145748,
+        "effective_number_of_grid_points": 10.999437101966354,
+        "grid_probabilities": [
+          0.09231222932145748,
+          0.09218244693031599,
+          0.09195234725040084,
+          0.09161130897033103,
+          0.09116629580772032,
+          0.09067514929135304,
+          0.09025129048844653,
+          0.08999717193594405,
+          0.08993242296849,
+          0.08996822572188776,
+          0.08995111131365298
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.60674058,
+            "background_subtracted_height_counts": 542.0000000000002,
+            "robust_local_contrast_snr": 1.0135125911735925,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.5584463,
+            "background_subtracted_height_counts": 478.1999999999998,
+            "robust_local_contrast_snr": 12.453339041764734,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.83413258,
+            "background_subtracted_height_counts": 1483.1,
+            "robust_local_contrast_snr": 6.722696541530501,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.347096099999995,
+            "background_subtracted_height_counts": 137.9000000000001,
+            "robust_local_contrast_snr": 1.4953742079071164,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.052264619999995,
+            "background_subtracted_height_counts": 771.5999999999999,
+            "robust_local_contrast_snr": 1.5415789988511268,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.48433454,
+            "background_subtracted_height_counts": 167.20000000000016,
+            "robust_local_contrast_snr": 2.379216349883689,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.02075606000001,
+            "background_subtracted_height_counts": 137.4000000000001,
+            "robust_local_contrast_snr": 2.951434087645997,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.27867542,
+            "background_subtracted_height_counts": 79.89999999999986,
+            "robust_local_contrast_snr": 2.7356249584862735,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "222": {
+      "site_index": 222,
+      "initial_seeds": [
+        114101,
+        114102,
+        114103,
+        114105,
+        114106,
+        114108,
+        114109,
+        114110,
+        114111
+      ],
+      "profile_agreement": 0.27065336698631076,
+      "log_evidence": [
+        -0.07982034576719643,
+        -0.031051967818429116,
+        0.0,
+        -0.009843712736615995,
+        -0.09480886167867464,
+        -0.2854494455886232,
+        -0.5722262156878677,
+        -0.8857734663934225,
+        -1.1436190132364175,
+        -1.310181154884591,
+        -1.4031689622988053
+      ],
+      "max_min_log_evidence_span": 1.4031689622988053,
+      "max_min_evidence_ratio": 4.068071125991402,
+      "max_min_log_evidence_span_bound": 2.3441038419528515,
+      "max_min_evidence_ratio_bound": 10.423927054461558,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.36769837466959215,
+          0.6323016253304077
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            0.9
+          ],
+          [
+            0.1,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 2,
+        "map_probability": 0.1359610133019768,
+        "effective_number_of_grid_points": 9.872832189881299,
+        "grid_probabilities": [
+          0.12553038388949117,
+          0.13180403154097017,
+          0.1359610133019768,
+          0.13462921780389128,
+          0.12366290010003075,
+          0.1021986769665867,
+          0.07671842967113725,
+          0.056069652435090704,
+          0.04332583743285591,
+          0.03667836320872952,
+          0.033421493649239645
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.60674058,
+            "background_subtracted_height_counts": 370.0,
+            "robust_local_contrast_snr": 0.2306484112812756,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.40631614,
+            "background_subtracted_height_counts": -6.099999999999909,
+            "robust_local_contrast_snr": -0.12172762227240164,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 194.0,
+            "robust_local_contrast_snr": 0.19091217878386252,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.347096099999995,
+            "background_subtracted_height_counts": 90.0,
+            "robust_local_contrast_snr": 0.36480870404383153,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.03053174,
+            "background_subtracted_height_counts": 1452.1999999999998,
+            "robust_local_contrast_snr": 3.928983076261178,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.40826946,
+            "background_subtracted_height_counts": 272.3000000000002,
+            "robust_local_contrast_snr": 0.6886532951086505,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.35761570000001,
+            "background_subtracted_height_counts": -13.699999999999989,
+            "robust_local_contrast_snr": -0.5885683697343548,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.5177371,
+            "background_subtracted_height_counts": 60.89999999999998,
+            "robust_local_contrast_snr": 0.8522092790897224,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "223": {
+      "site_index": 223,
+      "initial_seeds": [
+        114103,
+        114105,
+        114107,
+        114108,
+        114109,
+        114110,
+        114111
+      ],
+      "profile_agreement": 0.21514926987199484,
+      "log_evidence": [
+        -0.8065639219334382,
+        -0.748881243945078,
+        -0.6653025285801522,
+        -0.5486585636133201,
+        -0.39798051067125284,
+        -0.22961480938050638,
+        -0.0832329448850384,
+        -0.0023385455942559474,
+        0.0,
+        -0.05454088113118338,
+        -0.1348256141305635
+      ],
+      "max_min_log_evidence_span": 0.8065639219334382,
+      "max_min_evidence_ratio": 2.2401972542735273,
+      "max_min_log_evidence_span_bound": 1.481254666446479,
+      "max_min_evidence_ratio_bound": 4.398460821573285,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.5800790643112971,
+          0.419920935688703
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 8,
+        "map_probability": 0.12171031185705845,
+        "effective_number_of_grid_points": 10.572148622699372,
+        "grid_probabilities": [
+          0.05433017633821172,
+          0.05755623582658327,
+          0.06257345831374386,
+          0.0703150012124945,
+          0.0817497880822568,
+          0.09674018877900138,
+          0.11199013457842391,
+          0.12142601928861779,
+          0.12171031185705845,
+          0.11524990378603739,
+          0.10635878193757099
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.389411779999996,
+            "background_subtracted_height_counts": 3443.4,
+            "robust_local_contrast_snr": 34.15502178208394,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.536713419999998,
+            "background_subtracted_height_counts": 1350.0000000000002,
+            "robust_local_contrast_snr": 30.453596163659007,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 306.80000000000064,
+            "robust_local_contrast_snr": 0.4250899034663514,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.15150018,
+            "background_subtracted_height_counts": 421.79999999999995,
+            "robust_local_contrast_snr": 25.40180378100264,
+            "excursion_above_4_mad_scales": true
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.35652494,
+            "background_subtracted_height_counts": -29.399999999999864,
+            "robust_local_contrast_snr": -0.07677130595668523,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.7994613,
+            "background_subtracted_height_counts": 190.89999999999986,
+            "robust_local_contrast_snr": 3.344423012573557,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.35761570000001,
+            "background_subtracted_height_counts": 275.2000000000003,
+            "robust_local_contrast_snr": 2.228329615941888,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.65900082,
+            "background_subtracted_height_counts": 88.40000000000009,
+            "robust_local_contrast_snr": 3.507351949278322,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "225": {
+      "site_index": 225,
+      "initial_seeds": [
+        114103,
+        114104,
+        114108
+      ],
+      "profile_agreement": 0.046938647684102365,
+      "log_evidence": [
+        -0.035730885742675245,
+        -0.03345209146925465,
+        -0.030009824241680416,
+        -0.02508836473480036,
+        -0.018667212038172565,
+        -0.011453845728299994,
+        -0.005023132128437524,
+        -0.0010239111513030696,
+        0.0,
+        -0.0012649159498892004,
+        -0.003737103063345737
+      ],
+      "max_min_log_evidence_span": 0.035730885742675245,
+      "max_min_evidence_ratio": 1.0363769051579224,
+      "max_min_log_evidence_span_bound": 0.07050357268519322,
+      "max_min_evidence_ratio_bound": 1.073048403088006,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.503996304814306,
+          0.49600369518569404
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 8,
+        "map_probability": 0.09227858758265466,
+        "effective_number_of_grid_points": 10.999023509283367,
+        "grid_probabilities": [
+          0.08903960241046989,
+          0.08924273670928423,
+          0.08955046339203555,
+          0.08999226864303013,
+          0.0905719819635235,
+          0.09122767287308692,
+          0.09181622227780449,
+          0.0921841508634578,
+          0.09227858758265466,
+          0.0921619367177115,
+          0.09193437656694134
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.476343299999996,
+            "background_subtracted_height_counts": 822.0999999999999,
+            "robust_local_contrast_snr": 1.9996352447375,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.29765174,
+            "background_subtracted_height_counts": 240.70000000000005,
+            "robust_local_contrast_snr": 8.544732937158814,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.88846478,
+            "background_subtracted_height_counts": 287.89999999999964,
+            "robust_local_contrast_snr": 0.5314337428935727,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.22756526,
+            "background_subtracted_height_counts": 173.5999999999999,
+            "robust_local_contrast_snr": 2.8698920550278557,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 49.965333099999995,
+            "background_subtracted_height_counts": 96.29999999999995,
+            "robust_local_contrast_snr": 0.1762166579967338,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.64733114,
+            "background_subtracted_height_counts": 47.200000000000045,
+            "robust_local_contrast_snr": 1.0902727344964134,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.05335538,
+            "background_subtracted_height_counts": 48.39999999999998,
+            "robust_local_contrast_snr": 7.772703037777819,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.33300762,
+            "background_subtracted_height_counts": 38.0,
+            "robust_local_contrast_snr": 4.928970934636614,
+            "excursion_above_4_mad_scales": true
+          }
+        ]
+      }
+    },
+    "233": {
+      "site_index": 233,
+      "initial_seeds": [
+        114101,
+        114102,
+        114103,
+        114104,
+        114106,
+        114107,
+        114108,
+        114111,
+        114112
+      ],
+      "profile_agreement": 0.2658386143698036,
+      "log_evidence": [
+        0.0,
+        -0.02810917794622192,
+        -0.09469114633352227,
+        -0.21539718819028764,
+        -0.3969804671691759,
+        -0.6216252760693148,
+        -0.8456235297616863,
+        -1.0266269291159977,
+        -1.1470425502087418,
+        -1.2104784813652862,
+        -1.2383448691736036
+      ],
+      "max_min_log_evidence_span": 1.2383448691736036,
+      "max_min_evidence_ratio": 3.4498987030367982,
+      "max_min_log_evidence_span_bound": 2.261445404481829,
+      "max_min_evidence_ratio_bound": 9.596950622087338,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.36096949934047495,
+          0.6390305006595252
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            0.9
+          ],
+          [
+            0.1,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.15173192552770795,
+        "effective_number_of_grid_points": 9.931596296537414,
+        "grid_probabilities": [
+          0.15173192552770795,
+          0.14752625176303957,
+          0.13802352886020053,
+          0.1223294882574033,
+          0.10201652895917873,
+          0.0814907926198392,
+          0.06513693760182455,
+          0.05435237912881537,
+          0.048186204468148565,
+          0.045224403183078396,
+          0.043981559630763896
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.60674058,
+            "background_subtracted_height_counts": -508.60000000000036,
+            "robust_local_contrast_snr": -0.36030459013737676,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.5584463,
+            "background_subtracted_height_counts": 304.5999999999999,
+            "robust_local_contrast_snr": 1.0339702331986451,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 1604.9000000000005,
+            "robust_local_contrast_snr": 1.9465747525336965,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.347096099999995,
+            "background_subtracted_height_counts": -87.59999999999991,
+            "robust_local_contrast_snr": -0.1899851785535358,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 49.965333099999995,
+            "background_subtracted_height_counts": 3241.2000000000003,
+            "robust_local_contrast_snr": 28.135900252452245,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.40826946,
+            "background_subtracted_height_counts": 165.9000000000001,
+            "robust_local_contrast_snr": 1.2981208468348824,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.3032835,
+            "background_subtracted_height_counts": -82.0,
+            "robust_local_contrast_snr": -0.3253426016298871,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.37647338000001,
+            "background_subtracted_height_counts": 38.29999999999973,
+            "robust_local_contrast_snr": 0.48926128954457054,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "236": {
+      "site_index": 236,
+      "initial_seeds": [
+        114104,
+        114106
+      ],
+      "profile_agreement": 0.005530532691695678,
+      "log_evidence": [
+        0.0,
+        -0.00010126781483088543,
+        -0.0002144624292537145,
+        -0.0003282991822797232,
+        -0.00041970753179909615,
+        -0.00046139325319360935,
+        -0.00046706515270811266,
+        -0.00046706515270811266,
+        -0.00046706515270811266,
+        -0.00046706515270811266,
+        -0.00046706515270811266
+      ],
+      "max_min_log_evidence_span": 0.00046706515270811266,
+      "max_min_evidence_ratio": 1.0004671742446203,
+      "max_min_log_evidence_span_bound": 0.0009787773393252683,
+      "max_min_evidence_ratio_bound": 1.0009792564981825,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.49995562204423594,
+          0.5000443779557644
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09094099990839147,
+        "effective_number_of_grid_points": 10.999999855488738,
+        "grid_probabilities": [
+          0.09094099990839147,
+          0.0909317909783442,
+          0.0909214985718591,
+          0.09091114895277612,
+          0.0909028392944893,
+          0.0908990500230363,
+          0.09089853445422073,
+          0.09089853445422073,
+          0.09089853445422073,
+          0.09089853445422073,
+          0.09089853445422073
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.48720974,
+            "background_subtracted_height_counts": -88.79999999999984,
+            "robust_local_contrast_snr": -0.44730977924960086,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.54757986,
+            "background_subtracted_height_counts": 129.5,
+            "robust_local_contrast_snr": 2.0172414169103736,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 137.4000000000001,
+            "robust_local_contrast_snr": 0.8172401265615887,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.347096099999995,
+            "background_subtracted_height_counts": -41.19999999999993,
+            "robust_local_contrast_snr": -0.412912619471555,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.041398179999995,
+            "background_subtracted_height_counts": 401.2000000000003,
+            "robust_local_contrast_snr": 5.78217292098313,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.40826946,
+            "background_subtracted_height_counts": 323.70000000000005,
+            "robust_local_contrast_snr": 12.129592157920694,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.07508826,
+            "background_subtracted_height_counts": 66.5,
+            "robust_local_contrast_snr": 9.344507396915418,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.33300762,
+            "background_subtracted_height_counts": 102.30000000000007,
+            "robust_local_contrast_snr": 1.540187604786958,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "237": {
+      "site_index": 237,
+      "initial_seeds": [
+        114110
+      ],
+      "profile_agreement": 0.0,
+      "log_evidence": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_min_log_evidence_span": 0.0,
+      "max_min_evidence_ratio": 1.0,
+      "max_min_log_evidence_span_bound": 0.0,
+      "max_min_evidence_ratio_bound": 1.0,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.5,
+          0.5
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09090909090909091,
+        "effective_number_of_grid_points": 11.000000000000002,
+        "grid_probabilities": [
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.09090909090909091
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.4220111,
+            "background_subtracted_height_counts": 50.50000000000023,
+            "robust_local_contrast_snr": 1.913583334470117,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.428049020000003,
+            "background_subtracted_height_counts": 45.899999999999864,
+            "robust_local_contrast_snr": 0.7514350936887301,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.779800380000001,
+            "background_subtracted_height_counts": 62.30000000000018,
+            "robust_local_contrast_snr": 0.3537102215100335,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.31449678,
+            "background_subtracted_height_counts": 19.800000000000182,
+            "robust_local_contrast_snr": 0.7809893004465849,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.35652494,
+            "background_subtracted_height_counts": -3.700000000000273,
+            "robust_local_contrast_snr": -0.01673786592933324,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.788594859999996,
+            "background_subtracted_height_counts": 24.59999999999991,
+            "robust_local_contrast_snr": 0.2480190236640378,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.35761570000001,
+            "background_subtracted_height_counts": 47.600000000000364,
+            "robust_local_contrast_snr": 0.2303139178700585,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.66986726,
+            "background_subtracted_height_counts": 79.59999999999991,
+            "robust_local_contrast_snr": 0.5835811353732274,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "239": {
+      "site_index": 239,
+      "initial_seeds": [
+        114112
+      ],
+      "profile_agreement": 0.07440940138380243,
+      "log_evidence": [
+        -0.05228641510339593,
+        -0.044161373116320624,
+        -0.034195010683712335,
+        -0.02275411716449427,
+        -0.011287286457287493,
+        -0.0026334676707300275,
+        0.0,
+        -0.004562932665944652,
+        -0.014357720115774963,
+        -0.026065056613841175,
+        -0.03720057062833826
+      ],
+      "max_min_log_evidence_span": 0.05228641510339593,
+      "max_min_evidence_ratio": 1.0536774884458049,
+      "max_min_log_evidence_span_bound": 0.17717628845746622,
+      "max_min_evidence_ratio_bound": 1.1938415350600269,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.5022986553422544,
+          0.4977013446577458
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 6,
+        "map_probability": 0.09298143187629873,
+        "effective_number_of_grid_points": 10.99843628293499,
+        "grid_probabilities": [
+          0.08824467913179788,
+          0.088964591553715,
+          0.08985567798614502,
+          0.09088961050808357,
+          0.09193782464623268,
+          0.0927368904188132,
+          0.09298143187629873,
+          0.09255813034609432,
+          0.09165596858655162,
+          0.09058917814225545,
+          0.08958601680401268
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.40027822,
+            "background_subtracted_height_counts": 1070.4,
+            "robust_local_contrast_snr": 2.317736465308982,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.2867853,
+            "background_subtracted_height_counts": 111.60000000000014,
+            "robust_local_contrast_snr": 3.1495049689367294,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 259.3000000000002,
+            "robust_local_contrast_snr": 0.7376442595203774,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.15150018,
+            "background_subtracted_height_counts": 229.10000000000002,
+            "robust_local_contrast_snr": 6.807305418329862,
+            "excursion_above_4_mad_scales": true
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 49.965333099999995,
+            "background_subtracted_height_counts": 182.69999999999982,
+            "robust_local_contrast_snr": 0.3551281318627489,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.4734681,
+            "background_subtracted_height_counts": 51.80000000000001,
+            "robust_local_contrast_snr": 0.6771050647458845,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.04248894,
+            "background_subtracted_height_counts": 30.399999999999977,
+            "robust_local_contrast_snr": 2.847849873345615,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.65900082,
+            "background_subtracted_height_counts": 26.80000000000004,
+            "robust_local_contrast_snr": 4.7569348299928755,
+            "excursion_above_4_mad_scales": true
+          }
+        ]
+      }
+    },
+    "285": {
+      "site_index": 285,
+      "initial_seeds": [
+        114105,
+        114107,
+        114109,
+        114110
+      ],
+      "profile_agreement": 0.11771401875670674,
+      "log_evidence": [
+        -0.09300497119056361,
+        -0.08915196549239601,
+        -0.08375838486898379,
+        -0.07524345175319413,
+        -0.06273806188823672,
+        -0.046351557956997747,
+        -0.028276013322481308,
+        -0.0126643025848856,
+        -0.0030506179362759234,
+        0.0,
+        -0.0020721954202134185
+      ],
+      "max_min_log_evidence_span": 0.09300497119056361,
+      "max_min_evidence_ratio": 1.0974671909730649,
+      "max_min_log_evidence_span_bound": 0.4434108867793378,
+      "max_min_evidence_ratio_bound": 1.55801236952646,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.511020480298221,
+          0.488979519701779
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 9,
+        "map_probability": 0.0950445494293437,
+        "effective_number_of_grid_points": 10.993036084723453,
+        "grid_probabilities": [
+          0.08660354515479668,
+          0.08693787277726764,
+          0.08740804602216579,
+          0.08815549742105959,
+          0.08926483819753764,
+          0.09073962713654951,
+          0.09239470850269316,
+          0.09384846626196389,
+          0.09475504662784462,
+          0.0950445494293437,
+          0.0948478024687778
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.60674058,
+            "background_subtracted_height_counts": 1060.1999999999998,
+            "robust_local_contrast_snr": 2.8916097986133678,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.417182580000002,
+            "background_subtracted_height_counts": 527.4000000000001,
+            "robust_local_contrast_snr": 14.460423843412848,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.68200242,
+            "background_subtracted_height_counts": 1059.4000000000005,
+            "robust_local_contrast_snr": 4.707216802302401,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.30363034,
+            "background_subtracted_height_counts": 261.89999999999986,
+            "robust_local_contrast_snr": 8.332506127684896,
+            "excursion_above_4_mad_scales": true
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.08486394,
+            "background_subtracted_height_counts": 518.6000000000001,
+            "robust_local_contrast_snr": 1.1757677575279413,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.48433454,
+            "background_subtracted_height_counts": 499.70000000000005,
+            "robust_local_contrast_snr": 7.695046404348287,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.04248894,
+            "background_subtracted_height_counts": 106.19999999999982,
+            "robust_local_contrast_snr": 4.093195351795102,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.41993914,
+            "background_subtracted_height_counts": 78.09999999999991,
+            "robust_local_contrast_snr": 4.4642142639934095,
+            "excursion_above_4_mad_scales": true
+          }
+        ]
+      }
+    },
+    "291": {
+      "site_index": 291,
+      "initial_seeds": [
+        114102
+      ],
+      "profile_agreement": 0.02111793466775342,
+      "log_evidence": [
+        -0.002525931464731679,
+        -0.0024440843703044113,
+        -0.0023691809150039322,
+        -0.0022741669863135527,
+        -0.002066560944676832,
+        -0.001704026162395067,
+        -0.0012245267395745163,
+        -0.000734437415054856,
+        -0.00034135374438326593,
+        -9.904950717376515e-05,
+        0.0
+      ],
+      "max_min_log_evidence_span": 0.002525931464731679,
+      "max_min_evidence_ratio": 1.0025291243173569,
+      "max_min_log_evidence_span_bound": 0.014270949268208056,
+      "max_min_evidence_ratio_bound": 1.0143732654014566,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.5002910778161772,
+          0.4997089221838228
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 10,
+        "map_probability": 0.09103958449260645,
+        "effective_number_of_grid_points": 10.999995083175351,
+        "grid_probabilities": [
+          0.09080991492850365,
+          0.09081734776035943,
+          0.0908241505482809,
+          0.0908327805176216,
+          0.09085163990922981,
+          0.09088458275982801,
+          0.09092817231455262,
+          0.0909727461627935,
+          0.09100851309302381,
+          0.0910305675132002,
+          0.09103958449260645
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.57414126,
+            "background_subtracted_height_counts": 373.0,
+            "robust_local_contrast_snr": 2.2422910274934904,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.504114100000002,
+            "background_subtracted_height_counts": 310.70000000000005,
+            "robust_local_contrast_snr": 1.6846003132586673,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 688.7000000000003,
+            "robust_local_contrast_snr": 1.5371336401440476,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.347096099999995,
+            "background_subtracted_height_counts": 77.79999999999995,
+            "robust_local_contrast_snr": 0.3830319787392627,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 49.965333099999995,
+            "background_subtracted_height_counts": 139.20000000000005,
+            "robust_local_contrast_snr": 0.3013129451833829,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.48433454,
+            "background_subtracted_height_counts": 193.30000000000018,
+            "robust_local_contrast_snr": 2.0629598703611727,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.02075606000001,
+            "background_subtracted_height_counts": 14.400000000000091,
+            "robust_local_contrast_snr": 0.8301424732019572,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.43080558,
+            "background_subtracted_height_counts": 53.899999999999864,
+            "robust_local_contrast_snr": 3.335325865668632,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "297": {
+      "site_index": 297,
+      "initial_seeds": [
+        114101
+      ],
+      "profile_agreement": 0.010664190200473964,
+      "log_evidence": [
+        0.0,
+        -8.455639608695442e-05,
+        -0.00019663937073377546,
+        -0.0003485304151087387,
+        -0.0005385511600517479,
+        -0.0007419677446185435,
+        -0.0009223952342967134,
+        -0.0010555070865712057,
+        -0.001120451939746303,
+        -0.001129329188171324,
+        -0.001129329188171324
+      ],
+      "max_min_log_evidence_span": 0.001129329188171324,
+      "max_min_evidence_ratio": 1.0011299671205016,
+      "max_min_log_evidence_span_bound": 0.0036391984842203177,
+      "max_min_evidence_ratio_bound": 1.0036458284071197,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.49986913037531633,
+          0.5001308696246834
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09096916255602515,
+        "effective_number_of_grid_points": 10.999999011049741,
+        "grid_probabilities": [
+          0.09096916255602515,
+          0.09096147085668013,
+          0.0909512761957829,
+          0.09093746256056458,
+          0.09092018419786127,
+          0.09090169140545765,
+          0.0908852917209913,
+          0.09087319461661766,
+          0.09086729306197561,
+          0.0908664864140218,
+          0.0908664864140218
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.60674058,
+            "background_subtracted_height_counts": 168.8000000000003,
+            "robust_local_contrast_snr": 0.7819645618107798,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.514980539999996,
+            "background_subtracted_height_counts": 26.600000000000136,
+            "robust_local_contrast_snr": 0.5453329544704418,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.8667319,
+            "background_subtracted_height_counts": 10.199999999999363,
+            "robust_local_contrast_snr": 0.03622857159905659,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.06456866,
+            "background_subtracted_height_counts": 25.200000000000045,
+            "robust_local_contrast_snr": 0.9339102823522197,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.35652494,
+            "background_subtracted_height_counts": 356.0,
+            "robust_local_contrast_snr": 5.219971964644955,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.7994613,
+            "background_subtracted_height_counts": 424.70000000000005,
+            "robust_local_contrast_snr": 13.640772645224324,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.34674926000001,
+            "background_subtracted_height_counts": 201.29999999999995,
+            "robust_local_contrast_snr": 3.8792854252182325,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.61553506,
+            "background_subtracted_height_counts": 218.19999999999993,
+            "robust_local_contrast_snr": 5.638846119455667,
+            "excursion_above_4_mad_scales": true
+          }
+        ]
+      }
+    },
+    "299": {
+      "site_index": 299,
+      "initial_seeds": [
+        114104,
+        114105,
+        114107,
+        114109,
+        114110
+      ],
+      "profile_agreement": 0.0273832080008234,
+      "log_evidence": [
+        0.0,
+        -0.0007317655483316532,
+        -0.0016875450899378475,
+        -0.0028717416715282607,
+        -0.004191929216000645,
+        -0.005439287483757882,
+        -0.006391670240341929,
+        -0.006815028526711897,
+        -0.006830367570341611,
+        -0.006830367570341611,
+        -0.006830367570341611
+      ],
+      "max_min_log_evidence_span": 0.006830367570341611,
+      "max_min_evidence_ratio": 1.0068537477323014,
+      "max_min_log_evidence_span_bound": 0.023994882573323478,
+      "max_min_evidence_ratio_bound": 1.0242850761734363,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.49923538147338403,
+          0.5007646185266159
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.0913115035729678,
+        "effective_number_of_grid_points": 10.999964394519433,
+        "grid_probabilities": [
+          0.0913115035729678,
+          0.09124470940230378,
+          0.09115754123918653,
+          0.09104965668133462,
+          0.09092953336875283,
+          0.09081618237286987,
+          0.09072973178032044,
+          0.09069132872625028,
+          0.09068993761867128,
+          0.09068993761867128,
+          0.09068993761867128
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.43287754,
+            "background_subtracted_height_counts": -1.599999999999909,
+            "robust_local_contrast_snr": -0.026580916629618062,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.21072022,
+            "background_subtracted_height_counts": -3.099999999999909,
+            "robust_local_contrast_snr": -0.09956768354178072,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": -83.10000000000036,
+            "robust_local_contrast_snr": -0.20538725581716868,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.05370222,
+            "background_subtracted_height_counts": 9.099999999999909,
+            "robust_local_contrast_snr": 0.4119373094789877,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 50.35652494,
+            "background_subtracted_height_counts": 908.6000000000004,
+            "robust_local_contrast_snr": 4.346399319577558,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.777728419999995,
+            "background_subtracted_height_counts": 528.0999999999999,
+            "robust_local_contrast_snr": 20.830325735648504,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 84.3032835,
+            "background_subtracted_height_counts": 292.0,
+            "robust_local_contrast_snr": 11.517619986383988,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.53946998,
+            "background_subtracted_height_counts": 189.5999999999999,
+            "robust_local_contrast_snr": 4.471449230656024,
+            "excursion_above_4_mad_scales": true
+          }
+        ]
+      }
+    },
+    "330": {
+      "site_index": 330,
+      "initial_seeds": [
+        114105,
+        114107,
+        114109,
+        114110
+      ],
+      "profile_agreement": 0.05665194575014847,
+      "log_evidence": [
+        -0.027562332182563765,
+        -0.027707031429976325,
+        -0.027928636532172257,
+        -0.028182696052938105,
+        -0.027414202159269374,
+        -0.024544808249183925,
+        -0.019527349087014034,
+        -0.013353739902760564,
+        -0.007505885992428851,
+        -0.002968887882157656,
+        0.0
+      ],
+      "max_min_log_evidence_span": 0.028182696052938105,
+      "max_min_evidence_ratio": 1.02858358541769,
+      "max_min_log_evidence_span_bound": 0.1027021746328885,
+      "max_min_evidence_ratio_bound": 1.1081613213718449,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.5030597441085295,
+          0.49694025589147045
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 10,
+        "map_probability": 0.0926284194172864,
+        "effective_number_of_grid_points": 10.999398991178742,
+        "grid_probabilities": [
+          0.09011022719383208,
+          0.09009718925508567,
+          0.0900772254703732,
+          0.09005434340046523,
+          0.09012357621255619,
+          0.09038254762110186,
+          0.09083717795355487,
+          0.09139970581657603,
+          0.0919357638104083,
+          0.09235382384876012,
+          0.0926284194172864
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.60674058,
+            "background_subtracted_height_counts": 1933.7,
+            "robust_local_contrast_snr": 7.93830055751608,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.514980539999996,
+            "background_subtracted_height_counts": 245.89999999999986,
+            "robust_local_contrast_snr": 6.142862139084987,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 777.3999999999996,
+            "robust_local_contrast_snr": 12.279838791969656,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.347096099999995,
+            "background_subtracted_height_counts": 276.79999999999995,
+            "robust_local_contrast_snr": 12.1233144300728,
+            "excursion_above_4_mad_scales": true
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 49.965333099999995,
+            "background_subtracted_height_counts": -20.59999999999991,
+            "robust_local_contrast_snr": -0.031802494038035714,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.451735219999996,
+            "background_subtracted_height_counts": 17.40000000000009,
+            "robust_local_contrast_snr": 0.2342542757463638,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 83.96642386,
+            "background_subtracted_height_counts": -8.399999999999977,
+            "robust_local_contrast_snr": -0.6909417536101697,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.65900082,
+            "background_subtracted_height_counts": 32.600000000000136,
+            "robust_local_contrast_snr": 1.6914152891489924,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    },
+    "343": {
+      "site_index": 343,
+      "initial_seeds": [
+        114109
+      ],
+      "profile_agreement": 0.06985090768472492,
+      "log_evidence": [
+        0.0,
+        -0.002899996421008799,
+        -0.007892085312785957,
+        -0.015747205372985018,
+        -0.026847539913461338,
+        -0.0403465318188585,
+        -0.05367024246034591,
+        -0.06363458003887601,
+        -0.06861337880297835,
+        -0.07045002473508033,
+        -0.07160561167025414
+      ],
+      "max_min_log_evidence_span": 0.07160561167025414,
+      "max_min_evidence_ratio": 1.0742315961037334,
+      "max_min_log_evidence_span_bound": 0.1561327777401588,
+      "max_min_evidence_ratio_bound": 1.1689814074953708,
+      "flat_phase_posterior": {
+        "mean_by_phase_order": [
+          0.4915091085479917,
+          0.5084908914520083
+        ],
+        "central_90pct_grid_interval_by_phase_order": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "map_grid_index_first_in_frozen_order": 0,
+        "map_probability": 0.09442658602534594,
+        "effective_number_of_grid_points": 10.99587955711262,
+        "grid_probabilities": [
+          0.09442658602534594,
+          0.09415314594308974,
+          0.09368429631229944,
+          0.09295127766087921,
+          0.09192519286109012,
+          0.09069263329917669,
+          0.0894922851983895,
+          0.0886049818943637,
+          0.08816493188923785,
+          0.08800315273671766,
+          0.08790151617941018
+        ]
+      },
+      "peak_fingerprint_by_phase": {
+        "Li2MgCl4_spinel_family": [
+          {
+            "marker_angle_deg": 49.41114466,
+            "local_max_angle_deg": 49.60674058,
+            "background_subtracted_height_counts": 21.100000000000136,
+            "robust_local_contrast_snr": 0.025404775124877273,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 28.362850379999998,
+            "local_max_angle_deg": 28.5584463,
+            "background_subtracted_height_counts": 76.49999999999977,
+            "robust_local_contrast_snr": 0.9297034792785436,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 14.7037353,
+            "local_max_angle_deg": 14.89933122,
+            "background_subtracted_height_counts": 1069.0,
+            "robust_local_contrast_snr": 12.671891421449544,
+            "excursion_above_4_mad_scales": true
+          },
+          {
+            "marker_angle_deg": 45.15150018,
+            "local_max_angle_deg": 45.347096099999995,
+            "background_subtracted_height_counts": -4.900000000000091,
+            "robust_local_contrast_snr": -0.028590006240790434,
+            "excursion_above_4_mad_scales": false
+          }
+        ],
+        "LiCl_rocksalt": [
+          {
+            "marker_angle_deg": 50.16092902,
+            "local_max_angle_deg": 49.965333099999995,
+            "background_subtracted_height_counts": 969.4000000000001,
+            "robust_local_contrast_snr": 2.3502923876226154,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 59.603865379999995,
+            "local_max_angle_deg": 59.56039962,
+            "background_subtracted_height_counts": 76.20000000000005,
+            "robust_local_contrast_snr": 0.6075200457696994,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 84.16201978000001,
+            "local_max_angle_deg": 83.96642386,
+            "background_subtracted_height_counts": 42.90000000000032,
+            "robust_local_contrast_snr": 0.35201525038377435,
+            "excursion_above_4_mad_scales": false
+          },
+          {
+            "marker_angle_deg": 94.47427134,
+            "local_max_angle_deg": 94.40907270000001,
+            "background_subtracted_height_counts": 39.40000000000009,
+            "robust_local_contrast_snr": 0.746486964139831,
+            "excursion_above_4_mad_scales": false
+          }
+        ]
+      }
+    }
+  }
+}

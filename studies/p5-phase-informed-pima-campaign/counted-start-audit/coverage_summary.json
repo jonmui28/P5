@@ -1,0 +1,1024 @@
+{
+  "counted_lots": 37,
+  "author_refinement_components": 68,
+  "unrepresented_any": 24,
+  "unrepresented_majority": 10,
+  "represented_families_only": 13,
+  "unresolved_family_lots": 0,
+  "median_author_relative_omitted": 0.17188961237230002,
+  "median_profile_agreement": 0.06985090768472492,
+  "median_agreement_families_only": 0.11771401875670674,
+  "median_agreement_with_omitted_phases": 0.05696863485825157,
+  "coverage_agreement_spearman": 0.36222676746903265,
+  "model_author_spinel_score_spearman_all": -0.052290634596331154,
+  "model_author_spinel_score_spearman_families_only": 0.04373865675678983,
+  "median_model_evidence_ratio": 1.0536774884458049,
+  "model_ratio_at_most_2_lots": 29,
+  "model_ratio_at_most_1p10_lots": 23,
+  "author_relative_weight_scope": "Listed phases only, as normalized from the same-scan manual refinement.",
+  "scope": "Phase family coverage only. Multiple substitutions within the spinel family share one E114 prototype.",
+  "lots": [
+    {
+      "lot_id": 8,
+      "reported_components": [
+        {
+          "space_group": 62,
+          "family": "omitted",
+          "name": "Li2ZnCl462icsd732222",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.0,
+        "LiCl": 0.0,
+        "omitted": 1.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.0,
+      "author_rwp_percent": 9.19,
+      "e114_profile_agreement": 0.002653444648013834,
+      "e114_evidence_ratio": 1.000073655913353,
+      "e114_flat_prior_expected_spinel_score": 0.500005367235595
+    },
+    {
+      "lot_id": 9,
+      "reported_components": [
+        {
+          "space_group": 14,
+          "family": "omitted",
+          "name": "ZnCl214icsd261531",
+          "listed_weight": 0.13518686115620418
+        },
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.8648131388437957
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.8648131388437957,
+        "LiCl": 0.0,
+        "omitted": 0.13518686115620418,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.8648131388437957,
+      "author_rwp_percent": 12.85,
+      "e114_profile_agreement": 0.11476275364383359,
+      "e114_evidence_ratio": 1.1331585579493846,
+      "e114_flat_prior_expected_spinel_score": 0.4850214344991261
+    },
+    {
+      "lot_id": 15,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.7138247936459027
+        },
+        {
+          "space_group": 225,
+          "family": "LiCl",
+          "name": "LiCl225icsd269090",
+          "listed_weight": 0.23458113098749694
+        },
+        {
+          "space_group": 166,
+          "family": "omitted",
+          "name": "MgCl2166icsd261570",
+          "listed_weight": 0.05159407536660027
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.7138247936459027,
+        "LiCl": 0.23458113098749694,
+        "omitted": 0.05159407536660027,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.9484059246333996,
+      "author_rwp_percent": 11.0,
+      "e114_profile_agreement": 0.4538680910697803,
+      "e114_evidence_ratio": 31.321799033823773,
+      "e114_flat_prior_expected_spinel_score": 0.6758331883273236
+    },
+    {
+      "lot_id": 16,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.9529678700538466
+        },
+        {
+          "space_group": 225,
+          "family": "LiCl",
+          "name": "LiCl225icsd269090",
+          "listed_weight": 0.04703212994615337
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.9529678700538466,
+        "LiCl": 0.04703212994615337,
+        "omitted": 0.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 1.0,
+      "author_rwp_percent": 5.02,
+      "e114_profile_agreement": 0.178081599478495,
+      "e114_evidence_ratio": 1.4212751352842414,
+      "e114_flat_prior_expected_spinel_score": 0.5417551934336006
+    },
+    {
+      "lot_id": 18,
+      "reported_components": [
+        {
+          "space_group": 225,
+          "family": "LiCl",
+          "name": "LiCl225icsd269090",
+          "listed_weight": 0.13370277236313383
+        },
+        {
+          "space_group": 62,
+          "family": "omitted",
+          "name": "Li2ZnCl462icsd732222",
+          "listed_weight": 0.8662972276368661
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.0,
+        "LiCl": 0.13370277236313383,
+        "omitted": 0.8662972276368661,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.13370277236313383,
+      "author_rwp_percent": 8.05,
+      "e114_profile_agreement": 0.0007250459186011963,
+      "e114_evidence_ratio": 1.0000043844553186,
+      "e114_flat_prior_expected_spinel_score": 0.49999957038420406
+    },
+    {
+      "lot_id": 32,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 1.0,
+        "LiCl": 0.0,
+        "omitted": 0.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 1.0,
+      "author_rwp_percent": 3.78,
+      "e114_profile_agreement": 0.1998128423348173,
+      "e114_evidence_ratio": 1.7135122026371636,
+      "e114_flat_prior_expected_spinel_score": 0.4569805059015908
+    },
+    {
+      "lot_id": 35,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 1.0,
+        "LiCl": 0.0,
+        "omitted": 0.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 1.0,
+      "author_rwp_percent": 4.33,
+      "e114_profile_agreement": 0.05817811973457518,
+      "e114_evidence_ratio": 1.0653934736536688,
+      "e114_flat_prior_expected_spinel_score": 0.4924346418021909
+    },
+    {
+      "lot_id": 38,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.8258880606781858
+        },
+        {
+          "space_group": 65,
+          "family": "omitted",
+          "name": "Li2CoCl465icsd7322718",
+          "listed_weight": 0.17411193932181412
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.8258880606781858,
+        "LiCl": 0.0,
+        "omitted": 0.17411193932181412,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.8258880606781858,
+      "author_rwp_percent": 4.51,
+      "e114_profile_agreement": 0.002519315013812084,
+      "e114_evidence_ratio": 1.0001006939125041,
+      "e114_flat_prior_expected_spinel_score": 0.49999162573826117
+    },
+    {
+      "lot_id": 69,
+      "reported_components": [
+        {
+          "space_group": 12,
+          "family": "omitted",
+          "name": "Li2CrCl412icsd40303550",
+          "listed_weight": 0.5010210098376935
+        },
+        {
+          "space_group": 58,
+          "family": "omitted",
+          "name": "CrCl258icsd19294270",
+          "listed_weight": 0.49897899016230635
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.0,
+        "LiCl": 0.0,
+        "omitted": 0.9999999999999998,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.0,
+      "author_rwp_percent": 7.7,
+      "e114_profile_agreement": 0.0009996450824836017,
+      "e114_evidence_ratio": 1.0000087809882081,
+      "e114_flat_prior_expected_spinel_score": 0.4999993294142251
+    },
+    {
+      "lot_id": 70,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 1.0,
+        "LiCl": 0.0,
+        "omitted": 0.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 1.0,
+      "author_rwp_percent": 3.32,
+      "e114_profile_agreement": 0.05651078579946278,
+      "e114_evidence_ratio": 1.0303620095652182,
+      "e114_flat_prior_expected_spinel_score": 0.4965075780315186
+    },
+    {
+      "lot_id": 71,
+      "reported_components": [
+        {
+          "space_group": 166,
+          "family": "omitted",
+          "name": "NiCl2166icsd142080",
+          "listed_weight": 0.26506691718062875
+        },
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.24364388895696332
+        },
+        {
+          "space_group": 225,
+          "family": "LiCl",
+          "name": "LiCl225icsd269090",
+          "listed_weight": 0.4912891938624079
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.24364388895696332,
+        "LiCl": 0.4912891938624079,
+        "omitted": 0.26506691718062875,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.7349330828193712,
+      "author_rwp_percent": 5.97,
+      "e114_profile_agreement": 0.07712611451520723,
+      "e114_evidence_ratio": 1.0905765171953943,
+      "e114_flat_prior_expected_spinel_score": 0.48970487636541377
+    },
+    {
+      "lot_id": 88,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 1.0
+        },
+        {
+          "space_group": 225,
+          "family": "omitted",
+          "name": "Li6CoCl8225icsd20240131",
+          "listed_weight": 0.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 1.0,
+        "LiCl": 0.0,
+        "omitted": 0.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 1.0,
+      "author_rwp_percent": 3.33,
+      "e114_profile_agreement": 0.0,
+      "e114_evidence_ratio": 1.0,
+      "e114_flat_prior_expected_spinel_score": 0.5
+    },
+    {
+      "lot_id": 95,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.9668962218798383
+        },
+        {
+          "space_group": 216,
+          "family": "omitted",
+          "name": "Li2VCl4227icsd74959None",
+          "listed_weight": 0.03310377812016177
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.9668962218798383,
+        "LiCl": 0.0,
+        "omitted": 0.03310377812016177,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.9668962218798383,
+      "author_rwp_percent": 5.37,
+      "e114_profile_agreement": 0.11064545280544476,
+      "e114_evidence_ratio": 1.118440756353487,
+      "e114_flat_prior_expected_spinel_score": 0.5127126813600908
+    },
+    {
+      "lot_id": 99,
+      "reported_components": [
+        {
+          "space_group": 12,
+          "family": "omitted",
+          "name": "TaCl5",
+          "listed_weight": 0.2675552653600363
+        },
+        {
+          "space_group": 225,
+          "family": "omitted",
+          "name": "Li6FeCl8225icsd7321731",
+          "listed_weight": 0.7324447346399636
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.0,
+        "LiCl": 0.0,
+        "omitted": 1.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.0,
+      "author_rwp_percent": 6.26,
+      "e114_profile_agreement": 0.00354760886797971,
+      "e114_evidence_ratio": 1.0001197516985172,
+      "e114_flat_prior_expected_spinel_score": 0.49998930171842176
+    },
+    {
+      "lot_id": 108,
+      "reported_components": [
+        {
+          "space_group": 166,
+          "family": "omitted",
+          "name": "MnCl2166icsd337520",
+          "listed_weight": 0.15011681330064935
+        },
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.8498831866993506
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.8498831866993506,
+        "LiCl": 0.0,
+        "omitted": 0.15011681330064935,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.8498831866993506,
+      "author_rwp_percent": 7.79,
+      "e114_profile_agreement": 0.18416877130604603,
+      "e114_evidence_ratio": 1.660070615642903,
+      "e114_flat_prior_expected_spinel_score": 0.5392564161099854
+    },
+    {
+      "lot_id": 112,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 1.0,
+        "LiCl": 0.0,
+        "omitted": 0.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 1.0,
+      "author_rwp_percent": 3.15,
+      "e114_profile_agreement": 0.17879311710654358,
+      "e114_evidence_ratio": 1.6146746345049283,
+      "e114_flat_prior_expected_spinel_score": 0.4479960962695672
+    },
+    {
+      "lot_id": 119,
+      "reported_components": [
+        {
+          "space_group": 62,
+          "family": "omitted",
+          "name": "Li2ZnCl462icsd732222",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.0,
+        "LiCl": 0.0,
+        "omitted": 1.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.0,
+      "author_rwp_percent": 6.78,
+      "e114_profile_agreement": 0.0002667518151795552,
+      "e114_evidence_ratio": 1.0000004267188078,
+      "e114_flat_prior_expected_spinel_score": 0.5000000233961674
+    },
+    {
+      "lot_id": 120,
+      "reported_components": [
+        {
+          "space_group": 62,
+          "family": "omitted",
+          "name": "Li2ZnCl462icsd732222",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.0,
+        "LiCl": 0.0,
+        "omitted": 1.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.0,
+      "author_rwp_percent": 7.38,
+      "e114_profile_agreement": 0.0,
+      "e114_evidence_ratio": 1.0,
+      "e114_flat_prior_expected_spinel_score": 0.5
+    },
+    {
+      "lot_id": 126,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.8199854986487377
+        },
+        {
+          "space_group": 225,
+          "family": "LiCl",
+          "name": "LiCl225icsd269090",
+          "listed_weight": 0.09140045900971351
+        },
+        {
+          "space_group": 166,
+          "family": "omitted",
+          "name": "CoCl2166icsd443980",
+          "listed_weight": 0.08861404234154877
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.8199854986487377,
+        "LiCl": 0.09140045900971351,
+        "omitted": 0.08861404234154877,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.9113859576584512,
+      "author_rwp_percent": 2.56,
+      "e114_profile_agreement": 0.27594505592371804,
+      "e114_evidence_ratio": 5.079016687344505,
+      "e114_flat_prior_expected_spinel_score": 0.3309839531291685
+    },
+    {
+      "lot_id": 146,
+      "reported_components": [
+        {
+          "space_group": 164,
+          "family": "omitted",
+          "name": "Li3YCl6164icsd29965None",
+          "listed_weight": 0.12749537342486209
+        },
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.8281103876277
+        },
+        {
+          "space_group": 166,
+          "family": "omitted",
+          "name": "MgCl2166icsd261570",
+          "listed_weight": 0.04439423894743793
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.8281103876277,
+        "LiCl": 0.0,
+        "omitted": 0.17188961237230002,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.8281103876277,
+      "author_rwp_percent": 6.92,
+      "e114_profile_agreement": 0.4234836991554591,
+      "e114_evidence_ratio": 61.39670934561961,
+      "e114_flat_prior_expected_spinel_score": 0.8382740056203056
+    },
+    {
+      "lot_id": 178,
+      "reported_components": [
+        {
+          "space_group": 166,
+          "family": "omitted",
+          "name": "NiCl2166icsd142080",
+          "listed_weight": 0.4848785074177128
+        },
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.5151214925822871
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.5151214925822871,
+        "LiCl": 0.0,
+        "omitted": 0.4848785074177128,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.5151214925822871,
+      "author_rwp_percent": 6.14,
+      "e114_profile_agreement": 0.057285323966354676,
+      "e114_evidence_ratio": 1.0484204670005448,
+      "e114_flat_prior_expected_spinel_score": 0.49445188758591985
+    },
+    {
+      "lot_id": 181,
+      "reported_components": [
+        {
+          "space_group": 148,
+          "family": "omitted",
+          "name": "VCl3",
+          "listed_weight": 0.26905600863024215
+        },
+        {
+          "space_group": 216,
+          "family": "omitted",
+          "name": "Li10352V9648Cl32",
+          "listed_weight": 0.7309439913697577
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.0,
+        "LiCl": 0.0,
+        "omitted": 0.9999999999999999,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.0,
+      "author_rwp_percent": 17.22,
+      "e114_profile_agreement": 0.30795884697966774,
+      "e114_evidence_ratio": 5.581390689495136,
+      "e114_flat_prior_expected_spinel_score": 0.3056896924022901
+    },
+    {
+      "lot_id": 185,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 1.0,
+        "LiCl": 0.0,
+        "omitted": 0.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 1.0,
+      "author_rwp_percent": 13.11,
+      "e114_profile_agreement": 0.5135846856244033,
+      "e114_evidence_ratio": 395.1703789322996,
+      "e114_flat_prior_expected_spinel_score": 0.8825324492116409
+    },
+    {
+      "lot_id": 188,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "Li2FeCl4227icsd73951None",
+          "listed_weight": 0.49493556193696303
+        },
+        {
+          "space_group": 225,
+          "family": "omitted",
+          "name": "Li6FeCl8225icsd7321731",
+          "listed_weight": 0.505064438063037
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.49493556193696303,
+        "LiCl": 0.0,
+        "omitted": 0.505064438063037,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.49493556193696303,
+      "author_rwp_percent": 4.77,
+      "e114_profile_agreement": 0.06994806724894516,
+      "e114_evidence_ratio": 1.0264621620814254,
+      "e114_flat_prior_expected_spinel_score": 0.4969134472893484
+    },
+    {
+      "lot_id": 222,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.9309667427396492
+        },
+        {
+          "space_group": 225,
+          "family": "LiCl",
+          "name": "LiCl",
+          "listed_weight": 0.06903325726035087
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.9309667427396492,
+        "LiCl": 0.06903325726035087,
+        "omitted": 0.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 1.0,
+      "author_rwp_percent": 11.51,
+      "e114_profile_agreement": 0.27065336698631076,
+      "e114_evidence_ratio": 4.068071125991402,
+      "e114_flat_prior_expected_spinel_score": 0.3676983746695922
+    },
+    {
+      "lot_id": 223,
+      "reported_components": [
+        {
+          "space_group": 166,
+          "family": "omitted",
+          "name": "MnCl2166icsd337520",
+          "listed_weight": 0.31004581589595964
+        },
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.6899541841040403
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.6899541841040403,
+        "LiCl": 0.0,
+        "omitted": 0.31004581589595964,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.6899541841040403,
+      "author_rwp_percent": 6.31,
+      "e114_profile_agreement": 0.21514926987199484,
+      "e114_evidence_ratio": 2.2401972542735273,
+      "e114_flat_prior_expected_spinel_score": 0.5800790643112971
+    },
+    {
+      "lot_id": 225,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 1.0,
+        "LiCl": 0.0,
+        "omitted": 0.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 1.0,
+      "author_rwp_percent": 5.85,
+      "e114_profile_agreement": 0.046938647684102365,
+      "e114_evidence_ratio": 1.0363769051579224,
+      "e114_flat_prior_expected_spinel_score": 0.503996304814306
+    },
+    {
+      "lot_id": 233,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 1.0,
+        "LiCl": 0.0,
+        "omitted": 0.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 1.0,
+      "author_rwp_percent": 2.93,
+      "e114_profile_agreement": 0.2658386143698036,
+      "e114_evidence_ratio": 3.4498987030367982,
+      "e114_flat_prior_expected_spinel_score": 0.36096949934047495
+    },
+    {
+      "lot_id": 236,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.7787524046447307
+        },
+        {
+          "space_group": 225,
+          "family": "omitted",
+          "name": "Li6CoCl8225icsd20240131",
+          "listed_weight": 0.22124759535526936
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.7787524046447307,
+        "LiCl": 0.0,
+        "omitted": 0.22124759535526936,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.7787524046447307,
+      "author_rwp_percent": 4.87,
+      "e114_profile_agreement": 0.005530532691695678,
+      "e114_evidence_ratio": 1.0004671742446203,
+      "e114_flat_prior_expected_spinel_score": 0.49995562204423594
+    },
+    {
+      "lot_id": 237,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 1.0,
+        "LiCl": 0.0,
+        "omitted": 0.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 1.0,
+      "author_rwp_percent": 3.69,
+      "e114_profile_agreement": 0.0,
+      "e114_evidence_ratio": 1.0,
+      "e114_flat_prior_expected_spinel_score": 0.5
+    },
+    {
+      "lot_id": 239,
+      "reported_components": [
+        {
+          "space_group": 12,
+          "family": "omitted",
+          "name": "Li602Sc2Cl1212icsd18229None",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.0,
+        "LiCl": 0.0,
+        "omitted": 1.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.0,
+      "author_rwp_percent": 10.72,
+      "e114_profile_agreement": 0.07440940138380243,
+      "e114_evidence_ratio": 1.0536774884458049,
+      "e114_flat_prior_expected_spinel_score": 0.5022986553422544
+    },
+    {
+      "lot_id": 285,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 1.0,
+        "LiCl": 0.0,
+        "omitted": 0.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 1.0,
+      "author_rwp_percent": 5.58,
+      "e114_profile_agreement": 0.11771401875670674,
+      "e114_evidence_ratio": 1.0974671909730649,
+      "e114_flat_prior_expected_spinel_score": 0.511020480298221
+    },
+    {
+      "lot_id": 291,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "Li2FeCl4227icsd73952None",
+          "listed_weight": 0.03362507338980351
+        },
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.6701010600700493
+        },
+        {
+          "space_group": 164,
+          "family": "omitted",
+          "name": "Li3YCl6",
+          "listed_weight": 0.2962738665401472
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.7037261334598528,
+        "LiCl": 0.0,
+        "omitted": 0.2962738665401472,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.7037261334598528,
+      "author_rwp_percent": 6.18,
+      "e114_profile_agreement": 0.02111793466775342,
+      "e114_evidence_ratio": 1.0025291243173569,
+      "e114_flat_prior_expected_spinel_score": 0.5002910778161772
+    },
+    {
+      "lot_id": 297,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.8132206612497068
+        },
+        {
+          "space_group": 148,
+          "family": "omitted",
+          "name": "FeCl3148icsd2750073",
+          "listed_weight": 0.1867793387502931
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.8132206612497068,
+        "LiCl": 0.0,
+        "omitted": 0.1867793387502931,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.8132206612497068,
+      "author_rwp_percent": 6.46,
+      "e114_profile_agreement": 0.010664190200473964,
+      "e114_evidence_ratio": 1.0011299671205016,
+      "e114_flat_prior_expected_spinel_score": 0.49986913037531633
+    },
+    {
+      "lot_id": 299,
+      "reported_components": [
+        {
+          "space_group": 225,
+          "family": "omitted",
+          "name": "Li6VCl8225icsd1008340",
+          "listed_weight": 0.23174780709529572
+        },
+        {
+          "space_group": 149,
+          "family": "omitted",
+          "name": "FeCl3149icsd397650",
+          "listed_weight": 0.2092719285656273
+        },
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.5245107939608055
+        },
+        {
+          "space_group": 225,
+          "family": "LiCl",
+          "name": "LiCl225icsd269090",
+          "listed_weight": 0.02469378852669948
+        },
+        {
+          "space_group": 65,
+          "family": "omitted",
+          "name": "Li366Fe217Cl865icsd73950None",
+          "listed_weight": 0.009775681851571981
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.5245107939608055,
+        "LiCl": 0.02469378852669948,
+        "omitted": 0.45079541751249497,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.5492045824875049,
+      "author_rwp_percent": 5.2,
+      "e114_profile_agreement": 0.0273832080008234,
+      "e114_evidence_ratio": 1.0068537477323014,
+      "e114_flat_prior_expected_spinel_score": 0.49923538147338403
+    },
+    {
+      "lot_id": 330,
+      "reported_components": [
+        {
+          "space_group": 12,
+          "family": "omitted",
+          "name": "Li6In203Cl1212icsd89617None",
+          "listed_weight": 0.7175992695429612
+        },
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 0.28240073045703895
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 0.28240073045703895,
+        "LiCl": 0.0,
+        "omitted": 0.7175992695429612,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 0.28240073045703895,
+      "author_rwp_percent": 7.54,
+      "e114_profile_agreement": 0.05665194575014847,
+      "e114_evidence_ratio": 1.02858358541769,
+      "e114_flat_prior_expected_spinel_score": 0.5030597441085294
+    },
+    {
+      "lot_id": 343,
+      "reported_components": [
+        {
+          "space_group": 227,
+          "family": "spinel",
+          "name": "spinel",
+          "listed_weight": 1.0
+        }
+      ],
+      "listed_fraction_by_family": {
+        "spinel": 1.0,
+        "LiCl": 0.0,
+        "omitted": 0.0,
+        "unresolved": 0.0
+      },
+      "listed_fraction_in_represented_families": 1.0,
+      "author_rwp_percent": 4.81,
+      "e114_profile_agreement": 0.06985090768472492,
+      "e114_evidence_ratio": 1.0742315961037334,
+      "e114_flat_prior_expected_spinel_score": 0.4915091085479916
+    }
+  ],
+  "annotation_sha256": "335b9121484ffe61a025759b60971c287bdf3d6a30787f6e20a49dd060b6d764",
+  "score_sha256": "3e1261af1dc5181932864bb16639faf2d1554b24d874dac77744a3f661af60f3"
+}

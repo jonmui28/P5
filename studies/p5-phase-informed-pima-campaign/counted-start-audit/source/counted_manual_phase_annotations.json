@@ -1,0 +1,1840 @@
+{
+  "annotation_schema": "e114-counted-manual-bgmn-v1",
+  "data_use": "Evaluation-only reference from the source authors' post-campaign diffraction reinspection. The report characterizes their fits to the same scans and is not an independent assay or a campaign training source.",
+  "upstream_commit": "1be61e7751553d6725d9bd1825dabf7ced186101",
+  "registration_sha256": "81597823ad8076b4d68be4e27e2e570943f202f1851b88d6e491db9bce9f36e2",
+  "public_index_sha256": "e28b6d6a3e25cf5bf6443f0bdbb4ca5cd0c17c0f79ea722b1ad675832a17d0d0",
+  "lot_count": 37,
+  "phase_count": 68,
+  "relative_weight_definition": "MeanValue(GEWICHT) or literal numeric GEWICHT divided by the sum over this listing's modelled phases when all weights are finite and nonnegative and no internal standard marker is present. Not an absolute mass balance, and does not quantify unknown or amorphous components. No uncertainty propagated from raw phase terms without full model covariance.",
+  "weight_reference": "https://www.profex-xrd.org/wp-content/uploads/2022/04/Profex-BGMN-Part-3-UI-Reference-EN.pdf#page=47",
+  "raw_scale_min_total": 1e-12,
+  "normalized_sum_absolute_tolerance": 1e-10,
+  "manual_scope_and_limitations": "Authors note preferred-orientation spinel overfitting and missed low-intensity or overlapping phases. The native phase labels and residuals are preserved. No label is treated as true solely due to low residual, no threshold on residual drives admission, and no structural template coverage is declared by this parser.",
+  "source_methods": "https://arxiv.org/html/2604.11957v1#S4.SS3",
+  "raw_lookups": "Only the verified counted manual_refinement.lst files were fetched. All other fields were discarded and raw content was not written or emitted.",
+  "lots": [
+    {
+      "lot_id": 8,
+      "initialization_appearances": 6,
+      "upstream_path": "data/008_Li2ZnCl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/008_Li2ZnCl4/manual_refinement.lst",
+      "git_blob_sha1": "9728f1a069126a6dc414c5e453b936c454c89327",
+      "source_bytes": 1158,
+      "source_sha256": "d8450964908077a4c674e37850eb0e246f44441b0ad7e65a7c0507d0ed8c1db7",
+      "global_profile": {
+        "rp_percent": 7.01,
+        "rwp_percent": 9.19,
+        "rpb_percent": 32.69,
+        "rexp_percent": 3.18
+      },
+      "raw_scale_total": 0.166923,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "Li2ZnCl462icsd732222",
+          "phase_heading_line": 15,
+          "nominal_formula_text": "Li2ZnCl4",
+          "formula_limitation": null,
+          "space_group_number": 62,
+          "hermann_mauguin": "P2_1/n2_1/m2_1/a",
+          "rphase_percent": 11.34,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.166923,
+          "weight_raw_esd": null,
+          "weight_line": 28,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": []
+    },
+    {
+      "lot_id": 9,
+      "initialization_appearances": 4,
+      "upstream_path": "data/009_Li2Zn0.5Mg0.5Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/009_Li2Zn0.5Mg0.5Cl4/manual_refinement.lst",
+      "git_blob_sha1": "1aebd66d610fb46782d1903914df7cf9cf20ca94",
+      "source_bytes": 1960,
+      "source_sha256": "01b537b9840f35a2f4d5da90c3e9185dfd4c41e544cfb55040603c498fa87b2b",
+      "global_profile": {
+        "rp_percent": 9.26,
+        "rwp_percent": 12.85,
+        "rpb_percent": 35.59,
+        "rexp_percent": 3.46
+      },
+      "raw_scale_total": 0.2388886,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "ZnCl214icsd261531",
+          "phase_heading_line": 16,
+          "nominal_formula_text": "ZnCl2",
+          "formula_limitation": null,
+          "space_group_number": 14,
+          "hermann_mauguin": "P12_1/c1",
+          "rphase_percent": 13.9,
+          "orientation_scale_mode": "SPHAR2",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0322946,
+          "weight_raw_esd": null,
+          "weight_line": 30,
+          "relative_listed_phase_weight_fraction": 0.13518686115620418
+        },
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 43,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 17.75,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.206594,
+          "weight_raw_esd": null,
+          "weight_line": 54,
+          "relative_listed_phase_weight_fraction": 0.8648131388437957
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 15,
+      "initialization_appearances": 1,
+      "upstream_path": "data/015_Li1.6Mg0.8Zr0.2Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/015_Li1.6Mg0.8Zr0.2Cl4/manual_refinement.lst",
+      "git_blob_sha1": "25d88b5541df507559894541bd34f2fd8a7b1c29",
+      "source_bytes": 2100,
+      "source_sha256": "02edb1ba0169d771fa122fb3b6e30654770964b1d242d74c9f0213ce19756a84",
+      "global_profile": {
+        "rp_percent": 8.17,
+        "rwp_percent": 11.0,
+        "rpb_percent": 31.83,
+        "rexp_percent": 3.2
+      },
+      "raw_scale_total": 0.29273710000000003,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 17,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 17.02,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.208963,
+          "weight_raw_esd": null,
+          "weight_line": 28,
+          "relative_listed_phase_weight_fraction": 0.7138247936459027
+        },
+        {
+          "source_phase_label": "LiCl225icsd269090",
+          "phase_heading_line": 36,
+          "nominal_formula_text": "LiCl",
+          "formula_limitation": null,
+          "space_group_number": 225,
+          "hermann_mauguin": "F4/m-32/m",
+          "rphase_percent": 17.16,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0686706,
+          "weight_raw_esd": null,
+          "weight_line": 47,
+          "relative_listed_phase_weight_fraction": 0.23458113098749694
+        },
+        {
+          "source_phase_label": "MgCl2166icsd261570",
+          "phase_heading_line": 53,
+          "nominal_formula_text": "MgCl2",
+          "formula_limitation": null,
+          "space_group_number": 166,
+          "hermann_mauguin": "R-32/m",
+          "rphase_percent": 13.3,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0151035,
+          "weight_raw_esd": null,
+          "weight_line": 65,
+          "relative_listed_phase_weight_fraction": 0.05159407536660027
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 16,
+      "initialization_appearances": 4,
+      "upstream_path": "data/016_Li1.4Mn0.8Nb0.2Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/016_Li1.4Mn0.8Nb0.2Cl4/manual_refinement.lst",
+      "git_blob_sha1": "47e37b0e025f3664e26489fa119850a3f710b2d0",
+      "source_bytes": 1537,
+      "source_sha256": "c9eee53732dfe5e99f6a7a1fa3c11f69a3d5d5fcfa7c65f4a93c515b1a9602a4",
+      "global_profile": {
+        "rp_percent": 3.97,
+        "rwp_percent": 5.02,
+        "rpb_percent": 41.42,
+        "rexp_percent": 2.75
+      },
+      "raw_scale_total": 0.11514553999999999,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 16,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 7.34,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.10973,
+          "weight_raw_esd": null,
+          "weight_line": 27,
+          "relative_listed_phase_weight_fraction": 0.9529678700538466
+        },
+        {
+          "source_phase_label": "LiCl225icsd269090",
+          "phase_heading_line": 35,
+          "nominal_formula_text": "LiCl",
+          "formula_limitation": null,
+          "space_group_number": 225,
+          "hermann_mauguin": "F4/m-32/m",
+          "rphase_percent": 5.72,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.00541554,
+          "weight_raw_esd": null,
+          "weight_line": 46,
+          "relative_listed_phase_weight_fraction": 0.04703212994615337
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 18,
+      "initialization_appearances": 1,
+      "upstream_path": "data/018_Li1.4Zn0.8Nb0.2Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/018_Li1.4Zn0.8Nb0.2Cl4/manual_refinement.lst",
+      "git_blob_sha1": "95043f18a2b92bde81496520eca950a86bbcc881",
+      "source_bytes": 1704,
+      "source_sha256": "d46fce50d35813e8379ccd47f52fbcfcb4b23d389ebec0305e214690722dbdda",
+      "global_profile": {
+        "rp_percent": 6.11,
+        "rwp_percent": 8.05,
+        "rpb_percent": 41.51,
+        "rexp_percent": 3.28
+      },
+      "raw_scale_total": 0.1018842,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "LiCl225icsd269090",
+          "phase_heading_line": 16,
+          "nominal_formula_text": "LiCl",
+          "formula_limitation": null,
+          "space_group_number": 225,
+          "hermann_mauguin": "F4/m-32/m",
+          "rphase_percent": 9.22,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0136222,
+          "weight_raw_esd": null,
+          "weight_line": 27,
+          "relative_listed_phase_weight_fraction": 0.13370277236313383
+        },
+        {
+          "source_phase_label": "Li2ZnCl462icsd732222",
+          "phase_heading_line": 33,
+          "nominal_formula_text": "Li2ZnCl4",
+          "formula_limitation": null,
+          "space_group_number": 62,
+          "hermann_mauguin": "P2_1/n2_1/m2_1/a",
+          "rphase_percent": 9.05,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.088262,
+          "weight_raw_esd": null,
+          "weight_line": 46,
+          "relative_listed_phase_weight_fraction": 0.8662972276368661
+        }
+      ],
+      "annotation_flags": []
+    },
+    {
+      "lot_id": 32,
+      "initialization_appearances": 1,
+      "upstream_path": "data/032_Li2Fe0.8Mn0.2Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/032_Li2Fe0.8Mn0.2Cl4/manual_refinement.lst",
+      "git_blob_sha1": "bcdec5aab99139bdd092c29bd3ce3ce3ce8c70a1",
+      "source_bytes": 988,
+      "source_sha256": "39e42bc4c8a913f1307b610229d9f9245d54cd456d655f98b2485f0b6fd9d585",
+      "global_profile": {
+        "rp_percent": 2.81,
+        "rwp_percent": 3.78,
+        "rpb_percent": 42.8,
+        "rexp_percent": 2.07
+      },
+      "raw_scale_total": 0.158294,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 15,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 5.63,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.158294,
+          "weight_raw_esd": null,
+          "weight_line": 26,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 35,
+      "initialization_appearances": 12,
+      "upstream_path": "data/035_Li1.4Fe0.8Ta0.2Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/035_Li1.4Fe0.8Ta0.2Cl4/manual_refinement.lst",
+      "git_blob_sha1": "c1954b7f4c64585d8297db97f7cbcee8ab412c9f",
+      "source_bytes": 986,
+      "source_sha256": "ac55d13efe073261015e824e42ff24af1da1008d36e317819962d33322aba811",
+      "global_profile": {
+        "rp_percent": 3.03,
+        "rwp_percent": 4.33,
+        "rpb_percent": 58.28,
+        "rexp_percent": 2.07
+      },
+      "raw_scale_total": 0.10509,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 15,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 7.34,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.10509,
+          "weight_raw_esd": null,
+          "weight_line": 26,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 38,
+      "initialization_appearances": 1,
+      "upstream_path": "data/038_Li1.5Co0.5V0.5Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/038_Li1.5Co0.5V0.5Cl4/manual_refinement.lst",
+      "git_blob_sha1": "f321646b54914612fcce677e6ec7025839d94ffd",
+      "source_bytes": 1684,
+      "source_sha256": "25f7ff1bdda936cd59215e5701b90079a4d6a1ca99dd60523e90cc378df70c5b",
+      "global_profile": {
+        "rp_percent": 3.51,
+        "rwp_percent": 4.51,
+        "rpb_percent": 63.26,
+        "rexp_percent": 2.59
+      },
+      "raw_scale_total": 0.06571060000000001,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 16,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 5.89,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0542696,
+          "weight_raw_esd": null,
+          "weight_line": 27,
+          "relative_listed_phase_weight_fraction": 0.8258880606781858
+        },
+        {
+          "source_phase_label": "Li2CoCl465icsd7322718",
+          "phase_heading_line": 35,
+          "nominal_formula_text": "Li2CoCl4",
+          "formula_limitation": null,
+          "space_group_number": 65,
+          "hermann_mauguin": "C2/m2/m2/m",
+          "rphase_percent": 6.33,
+          "orientation_scale_mode": "SPHAR2",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.011441,
+          "weight_raw_esd": null,
+          "weight_line": 48,
+          "relative_listed_phase_weight_fraction": 0.17411193932181412
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 69,
+      "initialization_appearances": 12,
+      "upstream_path": "data/069_Li1.4Cr1.2Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/069_Li1.4Cr1.2Cl4/manual_refinement.lst",
+      "git_blob_sha1": "c422193ec13313b1b746519a96c0d3624e975cd9",
+      "source_bytes": 1669,
+      "source_sha256": "ba4bfabde2da6d55a2fe565a31776d04ad9fc8bd874ecfdc4b3f2a58de29c1e1",
+      "global_profile": {
+        "rp_percent": 5.69,
+        "rwp_percent": 7.7,
+        "rpb_percent": 55.36,
+        "rexp_percent": 3.3
+      },
+      "raw_scale_total": 0.064446,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "Li2CrCl412icsd40303550",
+          "phase_heading_line": 16,
+          "nominal_formula_text": "Li2CrCl4",
+          "formula_limitation": null,
+          "space_group_number": 12,
+          "hermann_mauguin": "C12/m1",
+          "rphase_percent": 10.19,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0322888,
+          "weight_raw_esd": null,
+          "weight_line": 30,
+          "relative_listed_phase_weight_fraction": 0.5010210098376935
+        },
+        {
+          "source_phase_label": "CrCl258icsd19294270",
+          "phase_heading_line": 38,
+          "nominal_formula_text": "CrCl2",
+          "formula_limitation": null,
+          "space_group_number": 58,
+          "hermann_mauguin": "P2_1/n2_1/n2/m",
+          "rphase_percent": 6.68,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0321572,
+          "weight_raw_esd": null,
+          "weight_line": 51,
+          "relative_listed_phase_weight_fraction": 0.49897899016230635
+        }
+      ],
+      "annotation_flags": []
+    },
+    {
+      "lot_id": 70,
+      "initialization_appearances": 6,
+      "upstream_path": "data/070_Li2CoCl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/070_Li2CoCl4/manual_refinement.lst",
+      "git_blob_sha1": "76f5c6046fafb332715470ee9336fdaac92203c2",
+      "source_bytes": 975,
+      "source_sha256": "9c924a2a0ec429898c65817a4808ae9497ab413cca88457e7095f4bc14209987",
+      "global_profile": {
+        "rp_percent": 2.25,
+        "rwp_percent": 3.32,
+        "rpb_percent": 61.39,
+        "rexp_percent": 1.69
+      },
+      "raw_scale_total": 0.111142,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 15,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 5.17,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.111142,
+          "weight_raw_esd": null,
+          "weight_line": 26,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 71,
+      "initialization_appearances": 8,
+      "upstream_path": "data/071_Li2NiCl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/071_Li2NiCl4/manual_refinement.lst",
+      "git_blob_sha1": "4db37659d62baef4854b93379c2a1d58ca54e2b0",
+      "source_bytes": 2071,
+      "source_sha256": "cf0292dc705232d27aa3ac24f2e3a9974e56ea6f31027dc4af9e90f1bccae30d",
+      "global_profile": {
+        "rp_percent": 4.51,
+        "rwp_percent": 5.97,
+        "rpb_percent": 50.7,
+        "rexp_percent": 2.67
+      },
+      "raw_scale_total": 0.073449,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "NiCl2166icsd142080",
+          "phase_heading_line": 17,
+          "nominal_formula_text": "NiCl2",
+          "formula_limitation": null,
+          "space_group_number": 166,
+          "hermann_mauguin": "R-32/m",
+          "rphase_percent": 10.68,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0194689,
+          "weight_raw_esd": null,
+          "weight_line": 29,
+          "relative_listed_phase_weight_fraction": 0.26506691718062875
+        },
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 35,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 6.05,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0178954,
+          "weight_raw_esd": null,
+          "weight_line": 46,
+          "relative_listed_phase_weight_fraction": 0.24364388895696332
+        },
+        {
+          "source_phase_label": "LiCl225icsd269090",
+          "phase_heading_line": 54,
+          "nominal_formula_text": "LiCl",
+          "formula_limitation": null,
+          "space_group_number": 225,
+          "hermann_mauguin": "F4/m-32/m",
+          "rphase_percent": 7.52,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0360847,
+          "weight_raw_esd": null,
+          "weight_line": 65,
+          "relative_listed_phase_weight_fraction": 0.4912891938624079
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 88,
+      "initialization_appearances": 5,
+      "upstream_path": "data/088_Li2Co0.9Zn0.1Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/088_Li2Co0.9Zn0.1Cl4/manual_refinement.lst",
+      "git_blob_sha1": "0abc4971c24b84f32229e07de8e2fc8e35b843f1",
+      "source_bytes": 1580,
+      "source_sha256": "5acbb1f6ec1da323c0b878136f3e8a5783020b188f2681edd972b94bdb25b8c6",
+      "global_profile": {
+        "rp_percent": 2.68,
+        "rwp_percent": 3.33,
+        "rpb_percent": 71.72,
+        "rexp_percent": 2.38
+      },
+      "raw_scale_total": 0.0414268,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 16,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 3.77,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0414268,
+          "weight_raw_esd": null,
+          "weight_line": 27,
+          "relative_listed_phase_weight_fraction": 1.0
+        },
+        {
+          "source_phase_label": "Li6CoCl8225icsd20240131",
+          "phase_heading_line": 35,
+          "nominal_formula_text": "Li6CoCl8",
+          "formula_limitation": null,
+          "space_group_number": 225,
+          "hermann_mauguin": "F4/m-32/m",
+          "rphase_percent": 100.0,
+          "orientation_scale_mode": null,
+          "weight_raw_kind": "GEWICHT",
+          "weight_raw_value": 0.0,
+          "weight_raw_esd": null,
+          "weight_line": 46,
+          "relative_listed_phase_weight_fraction": 0.0
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 95,
+      "initialization_appearances": 5,
+      "upstream_path": "data/095_Li1.65Mn0.95V0.15Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/095_Li1.65Mn0.95V0.15Cl4/manual_refinement.lst",
+      "git_blob_sha1": "e8a60f1b77945c421eb9dac8209c7714d3d50aef",
+      "source_bytes": 1716,
+      "source_sha256": "8759dd606f76a09ea8143f1818a4e2e91ab087b07f83ccc4ba3b16dbe80b3ef3",
+      "global_profile": {
+        "rp_percent": 4.29,
+        "rwp_percent": 5.37,
+        "rpb_percent": 46.78,
+        "rexp_percent": 3.04
+      },
+      "raw_scale_total": 0.08526489,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 16,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 7.91,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0824423,
+          "weight_raw_esd": null,
+          "weight_line": 27,
+          "relative_listed_phase_weight_fraction": 0.9668962218798383
+        },
+        {
+          "source_phase_label": "Li2VCl4227icsd74959None",
+          "phase_heading_line": 35,
+          "nominal_formula_text": null,
+          "formula_limitation": "native ICSD label suffix does not match the reported space group",
+          "space_group_number": 216,
+          "hermann_mauguin": "F-43m",
+          "rphase_percent": 6.54,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.00282259,
+          "weight_raw_esd": null,
+          "weight_line": 46,
+          "relative_listed_phase_weight_fraction": 0.03310377812016177
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 99,
+      "initialization_appearances": 1,
+      "upstream_path": "data/099_Li1.34Fe0.78Ta0.22Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/099_Li1.34Fe0.78Ta0.22Cl4/manual_refinement.lst",
+      "git_blob_sha1": "f359dad780b88196f44ca413a9620c13fe766398",
+      "source_bytes": 2017,
+      "source_sha256": "a71f27fe1e0e20be6c6eb3915e263c5c919eb043d94f7e86697866a24c9c3c18",
+      "global_profile": {
+        "rp_percent": 4.72,
+        "rwp_percent": 6.26,
+        "rpb_percent": 82.11,
+        "rexp_percent": 2.85
+      },
+      "raw_scale_total": 0.0266487,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "TaCl5",
+          "phase_heading_line": 16,
+          "nominal_formula_text": "TaCl5",
+          "formula_limitation": null,
+          "space_group_number": 12,
+          "hermann_mauguin": "C12/m1",
+          "rphase_percent": 9.35,
+          "orientation_scale_mode": null,
+          "weight_raw_kind": "GEWICHT",
+          "weight_raw_value": 0.00713,
+          "weight_raw_esd": 0.00022,
+          "weight_line": 30,
+          "relative_listed_phase_weight_fraction": 0.2675552653600363
+        },
+        {
+          "source_phase_label": "Li6FeCl8225icsd7321731",
+          "phase_heading_line": 45,
+          "nominal_formula_text": "Li6FeCl8",
+          "formula_limitation": null,
+          "space_group_number": 225,
+          "hermann_mauguin": "F4/m-32/m",
+          "rphase_percent": 7.59,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0195187,
+          "weight_raw_esd": null,
+          "weight_line": 56,
+          "relative_listed_phase_weight_fraction": 0.7324447346399636
+        }
+      ],
+      "annotation_flags": []
+    },
+    {
+      "lot_id": 108,
+      "initialization_appearances": 5,
+      "upstream_path": "data/108_Li2MnCl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/108_Li2MnCl4/manual_refinement.lst",
+      "git_blob_sha1": "0574e8f8b2633d8e7dc822612ea70a3e8308b61e",
+      "source_bytes": 1545,
+      "source_sha256": "2efa6a0d20629d163c24cb9e36da8491e70449ad8a772a85d84087831f0a837f",
+      "global_profile": {
+        "rp_percent": 5.11,
+        "rwp_percent": 7.79,
+        "rpb_percent": 45.34,
+        "rexp_percent": 2.56
+      },
+      "raw_scale_total": 0.15995610000000002,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "MnCl2166icsd337520",
+          "phase_heading_line": 16,
+          "nominal_formula_text": "MnCl2",
+          "formula_limitation": null,
+          "space_group_number": 166,
+          "hermann_mauguin": "R-32/m",
+          "rphase_percent": 13.26,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0240121,
+          "weight_raw_esd": null,
+          "weight_line": 28,
+          "relative_listed_phase_weight_fraction": 0.15011681330064935
+        },
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 34,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 11.34,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.135944,
+          "weight_raw_esd": null,
+          "weight_line": 45,
+          "relative_listed_phase_weight_fraction": 0.8498831866993506
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 112,
+      "initialization_appearances": 1,
+      "upstream_path": "data/112_Li1.8Fe0.9Mn0.2Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/112_Li1.8Fe0.9Mn0.2Cl4/manual_refinement.lst",
+      "git_blob_sha1": "b35e894e88fceee3cba26e48bcadad71452f067a",
+      "source_bytes": 988,
+      "source_sha256": "6522b60dfaf265add5fd54e2c5788ac4449e26e348fa5e615e9d7e1f73d86727",
+      "global_profile": {
+        "rp_percent": 2.46,
+        "rwp_percent": 3.15,
+        "rpb_percent": 36.23,
+        "rexp_percent": 2.05
+      },
+      "raw_scale_total": 0.165793,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 15,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 4.66,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.165793,
+          "weight_raw_esd": null,
+          "weight_line": 26,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 119,
+      "initialization_appearances": 5,
+      "upstream_path": "data/119_Li1.7Zn0.85Zr0.15Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/119_Li1.7Zn0.85Zr0.15Cl4/manual_refinement.lst",
+      "git_blob_sha1": "4f62a9949452857da6a8e2d9b18da244709e37ee",
+      "source_bytes": 1158,
+      "source_sha256": "f9c123e01b30b5a2d4d096c90e2b02b17804528c29f962db80f7b6756777a45c",
+      "global_profile": {
+        "rp_percent": 5.23,
+        "rwp_percent": 6.78,
+        "rpb_percent": 34.55,
+        "rexp_percent": 3.4
+      },
+      "raw_scale_total": 0.0995356,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "Li2ZnCl462icsd732222",
+          "phase_heading_line": 15,
+          "nominal_formula_text": "Li2ZnCl4",
+          "formula_limitation": null,
+          "space_group_number": 62,
+          "hermann_mauguin": "P2_1/n2_1/m2_1/a",
+          "rphase_percent": 7.53,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0995356,
+          "weight_raw_esd": null,
+          "weight_line": 28,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": []
+    },
+    {
+      "lot_id": 120,
+      "initialization_appearances": 1,
+      "upstream_path": "data/120_Li1.6Hf0.2Zn0.8Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/120_Li1.6Hf0.2Zn0.8Cl4/manual_refinement.lst",
+      "git_blob_sha1": "ce88d9fde1b2ca2a74961a272a49a34eea25a428",
+      "source_bytes": 1157,
+      "source_sha256": "6b9c90487f76dbf7470f864163f10e223437a0a2f777a5e6fc29598fcff24129",
+      "global_profile": {
+        "rp_percent": 5.77,
+        "rwp_percent": 7.38,
+        "rpb_percent": 46.15,
+        "rexp_percent": 3.25
+      },
+      "raw_scale_total": 0.0830758,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "Li2ZnCl462icsd732222",
+          "phase_heading_line": 15,
+          "nominal_formula_text": "Li2ZnCl4",
+          "formula_limitation": null,
+          "space_group_number": 62,
+          "hermann_mauguin": "P2_1/n2_1/m2_1/a",
+          "rphase_percent": 7.63,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0830758,
+          "weight_raw_esd": null,
+          "weight_line": 28,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": []
+    },
+    {
+      "lot_id": 126,
+      "initialization_appearances": 1,
+      "upstream_path": "data/126_Li1.6Fe1.0Co0.2Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/126_Li1.6Fe1.0Co0.2Cl4/manual_refinement.lst",
+      "git_blob_sha1": "c86ca81eca052eecf3f7bdb6a2aba87b7e68797e",
+      "source_bytes": 2100,
+      "source_sha256": "d19f3cf0650f4fb5dcf30bef92bfb2e4e1680458a24d5978c58275a59788f32b",
+      "global_profile": {
+        "rp_percent": 1.98,
+        "rwp_percent": 2.56,
+        "rpb_percent": 41.42,
+        "rexp_percent": 1.84
+      },
+      "raw_scale_total": 0.1335048,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 17,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 3.42,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.109472,
+          "weight_raw_esd": null,
+          "weight_line": 28,
+          "relative_listed_phase_weight_fraction": 0.8199854986487377
+        },
+        {
+          "source_phase_label": "LiCl225icsd269090",
+          "phase_heading_line": 36,
+          "nominal_formula_text": "LiCl",
+          "formula_limitation": null,
+          "space_group_number": 225,
+          "hermann_mauguin": "F4/m-32/m",
+          "rphase_percent": 3.87,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0122024,
+          "weight_raw_esd": null,
+          "weight_line": 47,
+          "relative_listed_phase_weight_fraction": 0.09140045900971351
+        },
+        {
+          "source_phase_label": "CoCl2166icsd443980",
+          "phase_heading_line": 53,
+          "nominal_formula_text": "CoCl2",
+          "formula_limitation": null,
+          "space_group_number": 166,
+          "hermann_mauguin": "R-32/m",
+          "rphase_percent": 3.64,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0118304,
+          "weight_raw_esd": null,
+          "weight_line": 65,
+          "relative_listed_phase_weight_fraction": 0.08861404234154877
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 146,
+      "initialization_appearances": 1,
+      "upstream_path": "data/146_Li1.8Mg0.8Y0.2Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/146_Li1.8Mg0.8Y0.2Cl4/manual_refinement.lst",
+      "git_blob_sha1": "933d5232e2e529dfd89cd73ea25c14880acd596a",
+      "source_bytes": 2439,
+      "source_sha256": "a4683fb0cabf4667a1a651661f3fd47001ce96c57b000881c7d6021ecdb3b52c",
+      "global_profile": {
+        "rp_percent": 5.33,
+        "rwp_percent": 6.92,
+        "rpb_percent": 32.31,
+        "rexp_percent": 3.24
+      },
+      "raw_scale_total": 0.1771829,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "Li3YCl6164icsd29965None",
+          "phase_heading_line": 17,
+          "nominal_formula_text": "Li3YCl6",
+          "formula_limitation": null,
+          "space_group_number": 164,
+          "hermann_mauguin": "P-32/m1",
+          "rphase_percent": 8.31,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.02259,
+          "weight_raw_esd": null,
+          "weight_line": 29,
+          "relative_listed_phase_weight_fraction": 0.12749537342486209
+        },
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 41,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 9.94,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.146727,
+          "weight_raw_esd": null,
+          "weight_line": 52,
+          "relative_listed_phase_weight_fraction": 0.8281103876277
+        },
+        {
+          "source_phase_label": "MgCl2166icsd261570",
+          "phase_heading_line": 60,
+          "nominal_formula_text": "MgCl2",
+          "formula_limitation": null,
+          "space_group_number": 166,
+          "hermann_mauguin": "R-32/m",
+          "rphase_percent": 7.66,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0078659,
+          "weight_raw_esd": null,
+          "weight_line": 72,
+          "relative_listed_phase_weight_fraction": 0.04439423894743793
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 178,
+      "initialization_appearances": 10,
+      "upstream_path": "data/178_Li1.4Ni1.0V0.2Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/178_Li1.4Ni1.0V0.2Cl4/manual_refinement.lst",
+      "git_blob_sha1": "bf4df10e5f21918ef4495f3a4c878389924ba14b",
+      "source_bytes": 1552,
+      "source_sha256": "0bc3a5c1b6d0f1452c608099f2f3cf0110329f5c542da043f1c6bdcd606adabf",
+      "global_profile": {
+        "rp_percent": 4.4,
+        "rwp_percent": 6.14,
+        "rpb_percent": 46.21,
+        "rexp_percent": 2.47
+      },
+      "raw_scale_total": 0.10487060000000001,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "NiCl2166icsd142080",
+          "phase_heading_line": 16,
+          "nominal_formula_text": "NiCl2",
+          "formula_limitation": null,
+          "space_group_number": 166,
+          "hermann_mauguin": "R-32/m",
+          "rphase_percent": 11.8,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0508495,
+          "weight_raw_esd": null,
+          "weight_line": 28,
+          "relative_listed_phase_weight_fraction": 0.4848785074177128
+        },
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 34,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 9.71,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0540211,
+          "weight_raw_esd": null,
+          "weight_line": 45,
+          "relative_listed_phase_weight_fraction": 0.5151214925822871
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 181,
+      "initialization_appearances": 3,
+      "upstream_path": "data/181_Li3VCl6/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/181_Li3VCl6/manual_refinement.lst",
+      "git_blob_sha1": "15058e5bcf420b3ab837460593526f266b7c149b",
+      "source_bytes": 1524,
+      "source_sha256": "a7d8bb0a71d9f5bea1ac989a6c4d7d7d50b9a3a275112adda2344e36dcdd4c2b",
+      "global_profile": {
+        "rp_percent": 10.87,
+        "rwp_percent": 17.22,
+        "rpb_percent": 58.65,
+        "rexp_percent": 3.34
+      },
+      "raw_scale_total": 0.1193941,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "VCl3",
+          "phase_heading_line": 16,
+          "nominal_formula_text": "VCl3",
+          "formula_limitation": null,
+          "space_group_number": 148,
+          "hermann_mauguin": "R-3",
+          "rphase_percent": 17.76,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0321237,
+          "weight_raw_esd": null,
+          "weight_line": 28,
+          "relative_listed_phase_weight_fraction": 0.26905600863024215
+        },
+        {
+          "source_phase_label": "Li10352V9648Cl32",
+          "phase_heading_line": 34,
+          "nominal_formula_text": null,
+          "formula_limitation": "large integer stoichiometry in source label may encode suppressed decimals",
+          "space_group_number": 216,
+          "hermann_mauguin": "F-43m",
+          "rphase_percent": 32.01,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0872704,
+          "weight_raw_esd": null,
+          "weight_line": 45,
+          "relative_listed_phase_weight_fraction": 0.7309439913697577
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 185,
+      "initialization_appearances": 1,
+      "upstream_path": "data/185_Li1.4Mg0.8Ta0.17Sc0.05Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/185_Li1.4Mg0.8Ta0.17Sc0.05Cl4/manual_refinement.lst",
+      "git_blob_sha1": "006ea66c445d0b24a29d90e08c2d567b6162d142",
+      "source_bytes": 994,
+      "source_sha256": "ced550abd179324bb59b4f0579cdffe951d34ee1d2a2e0c5040d5c4774355208",
+      "global_profile": {
+        "rp_percent": 9.18,
+        "rwp_percent": 13.11,
+        "rpb_percent": 44.66,
+        "rexp_percent": 3.1
+      },
+      "raw_scale_total": 0.225161,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 15,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 21.05,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.225161,
+          "weight_raw_esd": null,
+          "weight_line": 26,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 188,
+      "initialization_appearances": 1,
+      "upstream_path": "data/188_Li1.95Fe0.95Bi0.05Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/188_Li1.95Fe0.95Bi0.05Cl4/manual_refinement.lst",
+      "git_blob_sha1": "6715b0c5df061d2a7b3a03381e3f960449af94e8",
+      "source_bytes": 1697,
+      "source_sha256": "de29df1f32947991e6711ae9384b0549f6d531f009f2a2a64947f356bb0c89e5",
+      "global_profile": {
+        "rp_percent": 3.69,
+        "rwp_percent": 4.77,
+        "rpb_percent": 56.41,
+        "rexp_percent": 2.61
+      },
+      "raw_scale_total": 0.0690896,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "Li2FeCl4227icsd73951None",
+          "phase_heading_line": 16,
+          "nominal_formula_text": "Li2FeCl4",
+          "formula_limitation": null,
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 7.12,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0341949,
+          "weight_raw_esd": null,
+          "weight_line": 27,
+          "relative_listed_phase_weight_fraction": 0.49493556193696303
+        },
+        {
+          "source_phase_label": "Li6FeCl8225icsd7321731",
+          "phase_heading_line": 35,
+          "nominal_formula_text": "Li6FeCl8",
+          "formula_limitation": null,
+          "space_group_number": 225,
+          "hermann_mauguin": "F4/m-32/m",
+          "rphase_percent": 6.87,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0348947,
+          "weight_raw_esd": null,
+          "weight_line": 46,
+          "relative_listed_phase_weight_fraction": 0.505064438063037
+        }
+      ],
+      "annotation_flags": []
+    },
+    {
+      "lot_id": 222,
+      "initialization_appearances": 9,
+      "upstream_path": "data/222_Li1.5Mg1.25Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/222_Li1.5Mg1.25Cl4/manual_refinement.lst",
+      "git_blob_sha1": "e9aa3a1db9592be1f6a2062c5f0efcd261362d08",
+      "source_bytes": 1488,
+      "source_sha256": "1a922e3323b0de5777ecc174fc9105c3a3cec977b44511daf00ba624e50ba67b",
+      "global_profile": {
+        "rp_percent": 8.43,
+        "rwp_percent": 11.51,
+        "rpb_percent": 31.14,
+        "rexp_percent": 3.34
+      },
+      "raw_scale_total": 0.2857782,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 16,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 15.34,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.26605,
+          "weight_raw_esd": null,
+          "weight_line": 27,
+          "relative_listed_phase_weight_fraction": 0.9309667427396492
+        },
+        {
+          "source_phase_label": "LiCl",
+          "phase_heading_line": 35,
+          "nominal_formula_text": "LiCl",
+          "formula_limitation": null,
+          "space_group_number": 225,
+          "hermann_mauguin": "F4/m-32/m",
+          "rphase_percent": 14.36,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0197282,
+          "weight_raw_esd": null,
+          "weight_line": 46,
+          "relative_listed_phase_weight_fraction": 0.06903325726035087
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 223,
+      "initialization_appearances": 7,
+      "upstream_path": "data/223_Li1.2Mn0.9Nb0.2Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/223_Li1.2Mn0.9Nb0.2Cl4/manual_refinement.lst",
+      "git_blob_sha1": "909a4b703c2d8fca132a9a5449c91699c7a3f4b6",
+      "source_bytes": 1548,
+      "source_sha256": "b8172db6301ba4ff739da05bbbfe2d93deed3c5e02c30274b60ed62ad2951bfc",
+      "global_profile": {
+        "rp_percent": 3.95,
+        "rwp_percent": 6.31,
+        "rpb_percent": 40.72,
+        "rexp_percent": 2.56
+      },
+      "raw_scale_total": 0.12707380000000001,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "MnCl2166icsd337520",
+          "phase_heading_line": 16,
+          "nominal_formula_text": "MnCl2",
+          "formula_limitation": null,
+          "space_group_number": 166,
+          "hermann_mauguin": "R-32/m",
+          "rphase_percent": 10.09,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0393987,
+          "weight_raw_esd": null,
+          "weight_line": 28,
+          "relative_listed_phase_weight_fraction": 0.31004581589595964
+        },
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 34,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 7.85,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0876751,
+          "weight_raw_esd": null,
+          "weight_line": 45,
+          "relative_listed_phase_weight_fraction": 0.6899541841040403
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 225,
+      "initialization_appearances": 3,
+      "upstream_path": "data/225_Li1.2Mn0.5V0.6Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/225_Li1.2Mn0.5V0.6Cl4/manual_refinement.lst",
+      "git_blob_sha1": "adfe119cc3386786d2f766fff547e81567530c52",
+      "source_bytes": 987,
+      "source_sha256": "22d1fa276ffdf63b45a0f5c838dd684bf203f05f0dcdc7feffa6476179a19cc5",
+      "global_profile": {
+        "rp_percent": 4.45,
+        "rwp_percent": 5.85,
+        "rpb_percent": 40.37,
+        "rexp_percent": 3.13
+      },
+      "raw_scale_total": 0.113889,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 15,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 7.81,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.113889,
+          "weight_raw_esd": null,
+          "weight_line": 26,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 233,
+      "initialization_appearances": 9,
+      "upstream_path": "data/233_Li1.6Fe1.2Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/233_Li1.6Fe1.2Cl4/manual_refinement.lst",
+      "git_blob_sha1": "0d95ab9ec9cea61c486b54e932e116c829e123fc",
+      "source_bytes": 979,
+      "source_sha256": "43f724b15ef4cf693c094dafe9a6cfd60d2fefd09a616ac2006a0f0aca1b614f",
+      "global_profile": {
+        "rp_percent": 2.28,
+        "rwp_percent": 2.93,
+        "rpb_percent": 38.97,
+        "rexp_percent": 1.9
+      },
+      "raw_scale_total": 0.152264,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 15,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 4.06,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.152264,
+          "weight_raw_esd": null,
+          "weight_line": 26,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 236,
+      "initialization_appearances": 2,
+      "upstream_path": "data/236_Li2Co0.5Zn0.5Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/236_Li2Co0.5Zn0.5Cl4/manual_refinement.lst",
+      "git_blob_sha1": "0a79d7b4aa5e5e08c9abae256d62fc4431592208",
+      "source_bytes": 1640,
+      "source_sha256": "9a4e56472db719284e42caf2677d650051895c9a4ab12314aedd0f0102e971a9",
+      "global_profile": {
+        "rp_percent": 3.72,
+        "rwp_percent": 4.87,
+        "rpb_percent": 69.99,
+        "rexp_percent": 2.85
+      },
+      "raw_scale_total": 0.04141984,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 16,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 6.3,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0322558,
+          "weight_raw_esd": null,
+          "weight_line": 27,
+          "relative_listed_phase_weight_fraction": 0.7787524046447307
+        },
+        {
+          "source_phase_label": "Li6CoCl8225icsd20240131",
+          "phase_heading_line": 35,
+          "nominal_formula_text": "Li6CoCl8",
+          "formula_limitation": null,
+          "space_group_number": 225,
+          "hermann_mauguin": "F4/m-32/m",
+          "rphase_percent": 7.43,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.00916404,
+          "weight_raw_esd": null,
+          "weight_line": 46,
+          "relative_listed_phase_weight_fraction": 0.22124759535526936
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 237,
+      "initialization_appearances": 1,
+      "upstream_path": "data/237_Li1.85Co0.425Fe0.425Sc0.15Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/237_Li1.85Co0.425Fe0.425Sc0.15Cl4/manual_refinement.lst",
+      "git_blob_sha1": "d2749a8a8231fb9ccf495d8bfd0239b534bc6d3f",
+      "source_bytes": 998,
+      "source_sha256": "6c08197fc68cbe4f1feec1d8624a6e9559634ae0a0a2d28a8ad876b8aeb5ea61",
+      "global_profile": {
+        "rp_percent": 2.8,
+        "rwp_percent": 3.69,
+        "rpb_percent": 55.87,
+        "rexp_percent": 2.29
+      },
+      "raw_scale_total": 0.0830884,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 15,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 6.37,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0830884,
+          "weight_raw_esd": null,
+          "weight_line": 26,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 239,
+      "initialization_appearances": 1,
+      "upstream_path": "data/239_Li1.5Mg0.7Zr0.2Sc0.1Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/239_Li1.5Mg0.7Zr0.2Sc0.1Cl4/manual_refinement.lst",
+      "git_blob_sha1": "cfcb39643a92af6c9bdd763f5beb00dc6093970d",
+      "source_bytes": 1192,
+      "source_sha256": "eac91e6734e6cbf5eed4078c3b70589c3841868d82a7aaba3dc33f7333429d06",
+      "global_profile": {
+        "rp_percent": 7.37,
+        "rwp_percent": 10.72,
+        "rpb_percent": 56.69,
+        "rexp_percent": 3.62
+      },
+      "raw_scale_total": 0.0774459,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "Li602Sc2Cl1212icsd18229None",
+          "phase_heading_line": 15,
+          "nominal_formula_text": null,
+          "formula_limitation": "large integer stoichiometry in source label may encode suppressed decimals",
+          "space_group_number": 12,
+          "hermann_mauguin": "C12/m1",
+          "rphase_percent": 16.65,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0774459,
+          "weight_raw_esd": null,
+          "weight_line": 29,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 285,
+      "initialization_appearances": 4,
+      "upstream_path": "data/285_Li1.9Fe0.9Bi0.1Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/285_Li1.9Fe0.9Bi0.1Cl4/manual_refinement.lst",
+      "git_blob_sha1": "46904b2f6b5a423aacb62a7208bd23baf8d36c7b",
+      "source_bytes": 988,
+      "source_sha256": "c6c3f662dc22fb68e7412d9c1d11dfed9c051cab3a26f37719f217427e72679e",
+      "global_profile": {
+        "rp_percent": 3.7,
+        "rwp_percent": 5.58,
+        "rpb_percent": 64.97,
+        "rexp_percent": 2.64
+      },
+      "raw_scale_total": 0.0637311,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 15,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 10.81,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0637311,
+          "weight_raw_esd": null,
+          "weight_line": 26,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 291,
+      "initialization_appearances": 1,
+      "upstream_path": "data/291_Li1.3Mn0.1Zr0.2Y0.3Fe0.4Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/291_Li1.3Mn0.1Zr0.2Y0.3Fe0.4Cl4/manual_refinement.lst",
+      "git_blob_sha1": "2e38fb6277a578ff40ca76d34551b11586d1512c",
+      "source_bytes": 2507,
+      "source_sha256": "c9ec3e0ace260635a0bf32dfadfda82eca9dba4bd51f978833a6bddd255286bc",
+      "global_profile": {
+        "rp_percent": 4.5,
+        "rwp_percent": 6.18,
+        "rpb_percent": 52.02,
+        "rexp_percent": 2.44
+      },
+      "raw_scale_total": 0.11360569999999999,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "Li2FeCl4227icsd73952None",
+          "phase_heading_line": 17,
+          "nominal_formula_text": "Li2FeCl4",
+          "formula_limitation": null,
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 6.59,
+          "orientation_scale_mode": null,
+          "weight_raw_kind": "GEWICHT",
+          "weight_raw_value": 0.00382,
+          "weight_raw_esd": 0.00066,
+          "weight_line": 28,
+          "relative_listed_phase_weight_fraction": 0.03362507338980351
+        },
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 36,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 6.7,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0761273,
+          "weight_raw_esd": null,
+          "weight_line": 47,
+          "relative_listed_phase_weight_fraction": 0.6701010600700493
+        },
+        {
+          "source_phase_label": "Li3YCl6",
+          "phase_heading_line": 55,
+          "nominal_formula_text": "Li3YCl6",
+          "formula_limitation": null,
+          "space_group_number": 164,
+          "hermann_mauguin": "P-32/m1",
+          "rphase_percent": 8.21,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0336584,
+          "weight_raw_esd": null,
+          "weight_line": 67,
+          "relative_listed_phase_weight_fraction": 0.2962738665401472
+        }
+      ],
+      "annotation_flags": [
+        "repeated_space_group_not_merged",
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 297,
+      "initialization_appearances": 1,
+      "upstream_path": "data/297_Li1.3Zr0.2V0.5Fe0.1Mn0.1Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/297_Li1.3Zr0.2V0.5Fe0.1Mn0.1Cl4/manual_refinement.lst",
+      "git_blob_sha1": "7618570626a22e8c16550ba8ce826fbeaeae7594",
+      "source_bytes": 1566,
+      "source_sha256": "d716abce2469962bc309801baf11cc51567349494d832809b69fb37af3a91d0a",
+      "global_profile": {
+        "rp_percent": 4.7,
+        "rwp_percent": 6.46,
+        "rpb_percent": 57.62,
+        "rexp_percent": 2.98
+      },
+      "raw_scale_total": 0.0784696,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 16,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 9.4,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0638131,
+          "weight_raw_esd": null,
+          "weight_line": 27,
+          "relative_listed_phase_weight_fraction": 0.8132206612497068
+        },
+        {
+          "source_phase_label": "FeCl3148icsd2750073",
+          "phase_heading_line": 35,
+          "nominal_formula_text": "FeCl3",
+          "formula_limitation": null,
+          "space_group_number": 148,
+          "hermann_mauguin": "R-3",
+          "rphase_percent": 8.48,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0146565,
+          "weight_raw_esd": null,
+          "weight_line": 47,
+          "relative_listed_phase_weight_fraction": 0.1867793387502931
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 299,
+      "initialization_appearances": 5,
+      "upstream_path": "data/299_Li1.4Fe0.4V0.6Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/299_Li1.4Fe0.4V0.6Cl4/manual_refinement.lst",
+      "git_blob_sha1": "df0e972788e541d26073b71a4e50d396f8c29d40",
+      "source_bytes": 3704,
+      "source_sha256": "efbe50f247ea839c58166dcbc3120c310536727bf6c3aacfef9eb77ea4f5c436",
+      "global_profile": {
+        "rp_percent": 3.84,
+        "rwp_percent": 5.2,
+        "rpb_percent": 51.86,
+        "rexp_percent": 2.63
+      },
+      "raw_scale_total": 0.08828131,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "Li6VCl8225icsd1008340",
+          "phase_heading_line": 19,
+          "nominal_formula_text": "Li6VCl8",
+          "formula_limitation": null,
+          "space_group_number": 225,
+          "hermann_mauguin": "F4/m-32/m",
+          "rphase_percent": 6.1,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.020459,
+          "weight_raw_esd": null,
+          "weight_line": 30,
+          "relative_listed_phase_weight_fraction": 0.23174780709529572
+        },
+        {
+          "source_phase_label": "FeCl3149icsd397650",
+          "phase_heading_line": 38,
+          "nominal_formula_text": "FeCl3",
+          "formula_limitation": null,
+          "space_group_number": 149,
+          "hermann_mauguin": "P312",
+          "rphase_percent": 6.82,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0184748,
+          "weight_raw_esd": null,
+          "weight_line": 50,
+          "relative_listed_phase_weight_fraction": 0.2092719285656273
+        },
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 61,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 6.87,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0463045,
+          "weight_raw_esd": null,
+          "weight_line": 72,
+          "relative_listed_phase_weight_fraction": 0.5245107939608055
+        },
+        {
+          "source_phase_label": "LiCl225icsd269090",
+          "phase_heading_line": 80,
+          "nominal_formula_text": "LiCl",
+          "formula_limitation": null,
+          "space_group_number": 225,
+          "hermann_mauguin": "F4/m-32/m",
+          "rphase_percent": 5.04,
+          "orientation_scale_mode": null,
+          "weight_raw_kind": "GEWICHT",
+          "weight_raw_value": 0.00218,
+          "weight_raw_esd": 0.00045,
+          "weight_line": 91,
+          "relative_listed_phase_weight_fraction": 0.02469378852669948
+        },
+        {
+          "source_phase_label": "Li366Fe217Cl865icsd73950None",
+          "phase_heading_line": 97,
+          "nominal_formula_text": null,
+          "formula_limitation": "large integer stoichiometry in source label may encode suppressed decimals",
+          "space_group_number": 65,
+          "hermann_mauguin": "C2/m2/m2/m",
+          "rphase_percent": 6.48,
+          "orientation_scale_mode": "SPHAR2",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.00086301,
+          "weight_raw_esd": null,
+          "weight_line": 110,
+          "relative_listed_phase_weight_fraction": 0.009775681851571981
+        }
+      ],
+      "annotation_flags": [
+        "repeated_space_group_not_merged",
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 330,
+      "initialization_appearances": 4,
+      "upstream_path": "data/330_Li1.2Mn0.1V0.1Mg0.3Fe0.1In0.5Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/330_Li1.2Mn0.1V0.1Mg0.3Fe0.1In0.5Cl4/manual_refinement.lst",
+      "git_blob_sha1": "b6c19d76aef5dc34ae172f7604850d4bac3f791a",
+      "source_bytes": 1861,
+      "source_sha256": "c4a52b46d2729b1f673ff7ea9d361a563e4952adc1cc08ca236f950686d465f5",
+      "global_profile": {
+        "rp_percent": 5.33,
+        "rwp_percent": 7.54,
+        "rpb_percent": 59.88,
+        "rexp_percent": 2.88
+      },
+      "raw_scale_total": 0.0695455,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "Li6In203Cl1212icsd89617None",
+          "phase_heading_line": 16,
+          "nominal_formula_text": null,
+          "formula_limitation": "large integer stoichiometry in source label may encode suppressed decimals",
+          "space_group_number": 12,
+          "hermann_mauguin": "C12/m1",
+          "rphase_percent": 13.3,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0499058,
+          "weight_raw_esd": null,
+          "weight_line": 30,
+          "relative_listed_phase_weight_fraction": 0.7175992695429612
+        },
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 40,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 8.42,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0196397,
+          "weight_raw_esd": null,
+          "weight_line": 51,
+          "relative_listed_phase_weight_fraction": 0.28240073045703895
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    },
+    {
+      "lot_id": 343,
+      "initialization_appearances": 1,
+      "upstream_path": "data/343_Li1.7Fe0.7In0.3Cl4/manual_refinement.lst",
+      "upstream_url": "https://raw.githubusercontent.com/CederGroupHub/alab_gpss_public/1be61e7751553d6725d9bd1825dabf7ced186101/data/343_Li1.7Fe0.7In0.3Cl4/manual_refinement.lst",
+      "git_blob_sha1": "0ff1aa7a3ac6c91ded3df65e6ca1bb16c89e4c83",
+      "source_bytes": 989,
+      "source_sha256": "544cc55bcec8e6c72b4a59150166db64f7dfcdf08837872caf32ffef14d4a4be",
+      "global_profile": {
+        "rp_percent": 3.49,
+        "rwp_percent": 4.81,
+        "rpb_percent": 53.87,
+        "rexp_percent": 2.5
+      },
+      "raw_scale_total": 0.0799956,
+      "internal_standard_marker": false,
+      "phases": [
+        {
+          "source_phase_label": "spinel",
+          "phase_heading_line": 15,
+          "nominal_formula_text": null,
+          "formula_limitation": "native phase label gives a family or name without an unambiguous formula",
+          "space_group_number": 227,
+          "hermann_mauguin": "F4_1/d-32/m",
+          "rphase_percent": 8.35,
+          "orientation_scale_mode": "SPHAR4",
+          "weight_raw_kind": "MeanValue(GEWICHT)",
+          "weight_raw_value": 0.0799956,
+          "weight_raw_esd": null,
+          "weight_line": 26,
+          "relative_listed_phase_weight_fraction": 1.0
+        }
+      ],
+      "annotation_flags": [
+        "one_or_more_literal_formulas_unresolved"
+      ]
+    }
+  ]
+}

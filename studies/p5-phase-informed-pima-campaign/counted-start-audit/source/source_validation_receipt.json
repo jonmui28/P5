@@ -1,0 +1,20 @@
+{
+  "validation_status": "pass",
+  "expected_lots": 37,
+  "parsed_manual_listings": 37,
+  "charged_start_appearances": 144,
+  "phase_weights_valid_lots": 37,
+  "total_phase_entries": 68,
+  "explicit_literal_formula_entries": 35,
+  "native_phase_label_limitations": {
+    "native phase label gives a family or name without an unambiguous formula": 28,
+    "native ICSD label suffix does not match the reported space group": 1,
+    "large integer stoichiometry in source label may encode suppressed decimals": 4
+  },
+  "maximum_relative_weight_sum_error": 2.220446049250313e-16,
+  "absolute_tolerance": 1e-10,
+  "normalized_phase_scale_scope": "conditional on the listed diffraction model only",
+  "annotations_sha256": "335b9121484ffe61a025759b60971c287bdf3d6a30787f6e20a49dd060b6d764",
+  "source_path_manifest_sha256": "703e5415fa5e6cc1671294e815ab3601243da5d96866bc5dbbe77c5a5f0231f7",
+  "extractor_sha256": "abc190497e80dfc0ec5725505c21c33142b19380e38dcfd3324dccced820ee01"
+}

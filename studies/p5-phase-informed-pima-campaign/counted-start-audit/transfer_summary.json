@@ -1,0 +1,308 @@
+{
+  "scope": "paid start recipe-neighborhood diagnostics within one archive",
+  "distinct_counted_lots": 37,
+  "freeze_sha256": "dfc194744a2dedf41e4f109be1734107130fc9cb8f1c34dd068449bbb06c1f79",
+  "profiles_sha256": "3e1261af1dc5181932864bb16639faf2d1554b24d874dac77744a3f661af60f3",
+  "e114_profiles": {
+    "start_count": 12,
+    "means": {
+      "recipe_mae": 1.0585408411969914,
+      "transfer_mae": 1.0704640384337913,
+      "own_scan_mae": 1.0706444249971756,
+      "recipe_to_phase_mae": 0.0825642857501106,
+      "constant_phase_mae": 0.05105767474243914
+    },
+    "contrasts": {
+      "transfer_mae_improvement_over_recipe_mae": {
+        "mean": -0.011923197236800012,
+        "start_min": -0.03154028072989101,
+        "start_max": 0.011540008029924831,
+        "positive_starts": 3,
+        "negative_starts": 9
+      },
+      "own_scan_mae_improvement_over_recipe_mae": {
+        "mean": -0.012103583800184226,
+        "start_min": -0.02972670263530297,
+        "start_max": 0.013975953733911695,
+        "positive_starts": 3,
+        "negative_starts": 9
+      },
+      "own_scan_mae_improvement_over_transfer_mae": {
+        "mean": -0.00018038656338421424,
+        "start_min": -0.0037604631942229627,
+        "start_max": 0.0024359457039868637,
+        "positive_starts": 5,
+        "negative_starts": 7
+      },
+      "recipe_to_phase_mae_improvement_over_constant_phase_mae": {
+        "mean": -0.03150661100767145,
+        "start_min": -0.08110786493331021,
+        "start_max": -0.014886454127533092,
+        "positive_starts": 0,
+        "negative_starts": 12
+      }
+    },
+    "starts": [
+      {
+        "seed": 114101,
+        "targets_scored": 12,
+        "recipe_mae": 1.0256148615621692,
+        "transfer_mae": 1.034587541804802,
+        "own_scan_mae": 1.0355041927414417,
+        "recipe_to_phase_mae": 0.07834681978672525,
+        "constant_phase_mae": 0.047257121466460515
+      },
+      {
+        "seed": 114102,
+        "targets_scored": 12,
+        "recipe_mae": 0.9041718462655511,
+        "transfer_mae": 0.9298619821626709,
+        "own_scan_mae": 0.93122670927141,
+        "recipe_to_phase_mae": 0.08628321444142133,
+        "constant_phase_mae": 0.05018528913707603
+      },
+      {
+        "seed": 114103,
+        "targets_scored": 12,
+        "recipe_mae": 0.8226290421490093,
+        "transfer_mae": 0.8406540571675216,
+        "own_scan_mae": 0.8392065589017509,
+        "recipe_to_phase_mae": 0.09789009229978425,
+        "constant_phase_mae": 0.07567022966176967
+      },
+      {
+        "seed": 114104,
+        "targets_scored": 12,
+        "recipe_mae": 1.074577556021332,
+        "transfer_mae": 1.0830913783636007,
+        "own_scan_mae": 1.0818548918236155,
+        "recipe_to_phase_mae": 0.1462131457774489,
+        "constant_phase_mae": 0.06510528084413869
+      },
+      {
+        "seed": 114105,
+        "targets_scored": 12,
+        "recipe_mae": 1.009287286325775,
+        "transfer_mae": 1.0372604111808965,
+        "own_scan_mae": 1.0379199406730988,
+        "recipe_to_phase_mae": 0.05702166060287963,
+        "constant_phase_mae": 0.036788622746338505
+      },
+      {
+        "seed": 114106,
+        "targets_scored": 12,
+        "recipe_mae": 1.3120363575158642,
+        "transfer_mae": 1.3004963494859394,
+        "own_scan_mae": 1.2980604037819525,
+        "recipe_to_phase_mae": 0.06040041768985597,
+        "constant_phase_mae": 0.04041376312648764
+      },
+      {
+        "seed": 114107,
+        "targets_scored": 12,
+        "recipe_mae": 1.0376770123804553,
+        "transfer_mae": 1.0359347649762476,
+        "own_scan_mae": 1.0358255125915685,
+        "recipe_to_phase_mae": 0.06404333432734535,
+        "constant_phase_mae": 0.04046091130094153
+      },
+      {
+        "seed": 114108,
+        "targets_scored": 12,
+        "recipe_mae": 1.095378501369888,
+        "transfer_mae": 1.0956119595605844,
+        "own_scan_mae": 1.0966502791634818,
+        "recipe_to_phase_mae": 0.10240815250385484,
+        "constant_phase_mae": 0.06943039372865545
+      },
+      {
+        "seed": 114109,
+        "targets_scored": 12,
+        "recipe_mae": 1.540521375395292,
+        "transfer_mae": 1.5322098666812085,
+        "own_scan_mae": 1.5331631807214467,
+        "recipe_to_phase_mae": 0.04219095330623645,
+        "constant_phase_mae": 0.027304499178703357
+      },
+      {
+        "seed": 114110,
+        "targets_scored": 12,
+        "recipe_mae": 1.027596351446593,
+        "transfer_mae": 1.0463465604691036,
+        "own_scan_mae": 1.0468609558437845,
+        "recipe_to_phase_mae": 0.04310828240174521,
+        "constant_phase_mae": 0.027567782234600463
+      },
+      {
+        "seed": 114111,
+        "targets_scored": 12,
+        "recipe_mae": 0.8811210686018135,
+        "transfer_mae": 0.9060944732928763,
+        "own_scan_mae": 0.9098549364870993,
+        "recipe_to_phase_mae": 0.1044760024866443,
+        "constant_phase_mae": 0.06772902181013507
+      },
+      {
+        "seed": 114112,
+        "targets_scored": 12,
+        "recipe_mae": 0.9718788353301537,
+        "transfer_mae": 1.0034191160600447,
+        "own_scan_mae": 1.0016055379654567,
+        "recipe_to_phase_mae": 0.10838935337738564,
+        "constant_phase_mae": 0.06477918167396275
+      }
+    ]
+  },
+  "author_refinement_sensitivity": {
+    "start_count": 12,
+    "means": {
+      "recipe_mae": 1.0585408411969914,
+      "transfer_mae": 1.076025014165597,
+      "own_scan_mae": 0.9179744455726758,
+      "recipe_to_phase_mae": 0.39252129700537813,
+      "constant_phase_mae": 0.3815350104254574
+    },
+    "contrasts": {
+      "transfer_mae_improvement_over_recipe_mae": {
+        "mean": -0.01748417296860556,
+        "start_min": -0.06824117282429842,
+        "start_max": 0.03451155885770829,
+        "positive_starts": 4,
+        "negative_starts": 8
+      },
+      "own_scan_mae_improvement_over_recipe_mae": {
+        "mean": 0.1405663956243155,
+        "start_min": 0.007182493310109783,
+        "start_max": 0.27640579962202294,
+        "positive_starts": 12,
+        "negative_starts": 0
+      },
+      "own_scan_mae_improvement_over_transfer_mae": {
+        "mean": 0.15805056859292108,
+        "start_min": 0.007020559157202566,
+        "start_max": 0.31785110780333603,
+        "positive_starts": 12,
+        "negative_starts": 0
+      },
+      "recipe_to_phase_mae_improvement_over_constant_phase_mae": {
+        "mean": -0.010986286579920743,
+        "start_min": -0.037575472650889286,
+        "start_max": 0.006499907789509818,
+        "positive_starts": 3,
+        "negative_starts": 9
+      }
+    },
+    "starts": [
+      {
+        "seed": 114101,
+        "targets_scored": 12,
+        "recipe_mae": 1.0256148615621692,
+        "transfer_mae": 0.9911033027044609,
+        "own_scan_mae": 0.7492090619401462,
+        "recipe_to_phase_mae": 0.4680683378872857,
+        "constant_phase_mae": 0.4361612947907401
+      },
+      {
+        "seed": 114102,
+        "targets_scored": 12,
+        "recipe_mae": 0.9041718462655511,
+        "transfer_mae": 0.9724130190898496,
+        "own_scan_mae": 0.8888649075561098,
+        "recipe_to_phase_mae": 0.3686863806921099,
+        "constant_phase_mae": 0.3488308730918506
+      },
+      {
+        "seed": 114103,
+        "targets_scored": 12,
+        "recipe_mae": 0.8226290421490093,
+        "transfer_mae": 0.8891902386966567,
+        "own_scan_mae": 0.5713391308933207,
+        "recipe_to_phase_mae": 0.4084967371069433,
+        "constant_phase_mae": 0.4029660202719067
+      },
+      {
+        "seed": 114104,
+        "targets_scored": 12,
+        "recipe_mae": 1.074577556021332,
+        "transfer_mae": 1.0879384975165074,
+        "own_scan_mae": 0.8322603495741608,
+        "recipe_to_phase_mae": 0.34909110880703365,
+        "constant_phase_mae": 0.34923749570331214
+      },
+      {
+        "seed": 114105,
+        "targets_scored": 12,
+        "recipe_mae": 1.009287286325775,
+        "transfer_mae": 1.0196921593646682,
+        "own_scan_mae": 0.9086722293235717,
+        "recipe_to_phase_mae": 0.3526669834491292,
+        "constant_phase_mae": 0.3538360957646241
+      },
+      {
+        "seed": 114106,
+        "targets_scored": 12,
+        "recipe_mae": 1.3120363575158642,
+        "transfer_mae": 1.312957383153676,
+        "own_scan_mae": 1.1731398738698455,
+        "recipe_to_phase_mae": 0.3680646170746617,
+        "constant_phase_mae": 0.3496274563816291
+      },
+      {
+        "seed": 114107,
+        "targets_scored": 12,
+        "recipe_mae": 1.0376770123804553,
+        "transfer_mae": 1.032416682345259,
+        "own_scan_mae": 1.0253961231880564,
+        "recipe_to_phase_mae": 0.3224617185095591,
+        "constant_phase_mae": 0.3198418393160707
+      },
+      {
+        "seed": 114108,
+        "targets_scored": 12,
+        "recipe_mae": 1.095378501369888,
+        "transfer_mae": 1.1154828628677629,
+        "own_scan_mae": 0.9915561224451751,
+        "recipe_to_phase_mae": 0.3787464994583802,
+        "constant_phase_mae": 0.38524640724789
+      },
+      {
+        "seed": 114109,
+        "targets_scored": 12,
+        "recipe_mae": 1.540521375395292,
+        "transfer_mae": 1.533724096759051,
+        "own_scan_mae": 1.3145408766754076,
+        "recipe_to_phase_mae": 0.37517350873490846,
+        "constant_phase_mae": 0.37241831438704337
+      },
+      {
+        "seed": 114110,
+        "targets_scored": 12,
+        "recipe_mae": 1.027596351446593,
+        "transfer_mae": 1.026832812843996,
+        "own_scan_mae": 0.8664719855684732,
+        "recipe_to_phase_mae": 0.46362514781372016,
+        "constant_phase_mae": 0.4581904539742801
+      },
+      {
+        "seed": 114111,
+        "targets_scored": 12,
+        "recipe_mae": 0.8811210686018135,
+        "transfer_mae": 0.9115942856654806,
+        "own_scan_mae": 0.729546343817799,
+        "recipe_to_phase_mae": 0.3879452861510411,
+        "constant_phase_mae": 0.3724101084472659
+      },
+      {
+        "seed": 114112,
+        "targets_scored": 12,
+        "recipe_mae": 0.9718788353301537,
+        "transfer_mae": 1.0189548289797945,
+        "own_scan_mae": 0.964696342020044,
+        "recipe_to_phase_mae": 0.46722923837976493,
+        "constant_phase_mae": 0.42965376572887565
+      }
+    ],
+    "lot_count": 37,
+    "labels_sha256": "445a62d392892f454473881668e8d76bab0c343117792bba173cede2f1638d19"
+  }
+}

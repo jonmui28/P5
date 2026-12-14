@@ -24,6 +24,10 @@ The three intact policies took different paths on every start. The negligible PI
 
 The confirmed optimum and uncertainty belong to the finite 352-recipe GPSS archive. P5 previously used that archive in Experiment 108. It has no exact repeated nominal recipe keys, so the proposed condition comparing a recipe-induced phase shift with repeat-to-repeat variation was unavailable. The two map seeds have overlapping donors, with identical assignments at the shared initialization in two of 12 starts. The map controls operate on recipe proximity within the single publication campaign.
 
+## Counted-start audit
+
+The supplement compared all 37 distinct counted GPSS starting scans with the authors' manual phase refinements. Twenty-four lots had an additional fitted phase family outside the two E114 templates. In held-out recipe neighborhoods, the author-derived phase fraction improved conductivity prediction when the test specimen's own scan was available. Forecasting that fraction from recipe alone did not reproduce the gain. [Counted-start audit](../studies/p5-phase-informed-pima-campaign/counted-start-audit/AUDIT.md)
+
 ## Source qualification and execution
 
 TEXplorer was the intended SnSe source. The ordinary public guest catalogue exposed only ten SnSe records across all nine available pages, fewer than the registered 12 initial observations. This disposition was outcome-blind. Same-final-lot linkage, independent preparation records, and coverage of the proposed 500 K assay remain unverified. GPSS was the prespecified measured development fallback. It supports the causal observation sequence in the replay and provides a scoped test of the model. Independent experimental validation of PIMA and the candidate dataset condition remains open. [TEXplorer methods](https://doi.org/10.1063/5.0137642) · [GPSS data provenance](https://github.com/jonmui28/P5/blob/main/studies/p5-gpss-long-horizon-xrd-replay/DATA_PROVENANCE.md)

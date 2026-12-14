@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 111 was stopped on Locust before it returned a verified result. The submitted worker still recorded both planted XRD coefficients for the synthetic one-score control. The exact implementation review required one coefficient at that boundary and a fabricated invariance check before submission.
+Experiment 112 compared PCA1 and PCA1+PC2 on the two fixed Cr–Mn–O pools and 16 matched synthetic worlds. Across measurements 7–20, intact PC2 gained -0.0010 [-0.0091, +0.0079] eV on measured data. The measured pairing-specific criterion was unmet. In the synthetic second-direction regime, learned PC2 gained -0.006 [-0.020, +0.006] target SD, and the known-score model gained +0.006 [-0.012, +0.025] target SD. The synthetic result did not meet the full registered criterion.
 
+- [Experiment 112 report and evidence](experiments/0112-p5-pca-component-dimension-corrected-replay.md)
+- [Current conclusions and scope](reports/current-state-e112.md)
 - [Experiment 111 cancellation record](experiments/0111-p5-pca-component-dimension-replay.md)
-- [Current conclusions and scope](reports/current-state-e111.md)
 - [Experiment 110 report and evidence](experiments/0110-p5-htem-xrd-timing-replication.md)
 - [Experiment 109 report and evidence](experiments/0109-p5-crmno-early-xrd-replay.md)
 - [Experiment 108 report and evidence](experiments/0108-p5-gpss-long-horizon-xrd-replay.md)
@@ -58,7 +59,7 @@ Experiment 111 was stopped on Locust before it returned a verified result. The s
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–111](experiments/INDEX.md)
+- [Numbered experiment reports 1–112](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

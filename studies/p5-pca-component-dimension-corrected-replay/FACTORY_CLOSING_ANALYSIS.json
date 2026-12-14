@@ -1,0 +1,76 @@
+{
+  "status": "budget_exhausted",
+  "remaining_experiments": 0,
+  "evidence_sha256": "219156faaefa5f196d130843a9d2642597766d6007da1a1a37d3ee7834dabf68",
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 112 found no supported early search benefit from adding PC2 on the measured Cr–Mn–O banks. Across observations 7–20, the equal-pool reduction in confirmed regret was −0.0010 eV [−0.0091, +0.0079]. After subtracting the average dimension gain on four local donor maps, the gain was +0.0011 eV [−0.0063, +0.0098]. Both paired 95% intervals crossed zero, so the registered pairing-specific criterion was unmet. The intact point estimates were slightly negative in both pools.",
+        "evidence_ids": [
+          "p5:e111:audited-measured-and-synthetic-dimension",
+          "p5:e111:reviewed-combined-plan"
+        ]
+      },
+      {
+        "claim": "The separate practical comparison excluded the registered early gain of 0.05 eV over composition-only search. The two-score policy gained −0.0038 eV [−0.0134, +0.0063] over composition and +0.0023 eV [−0.0046, +0.0106] over the two-score donor controls. The upper bound against composition was below the practical margin, while the comparison with donor controls left the sign uncertain.",
+        "evidence_ids": [
+          "p5:e111:audited-measured-and-synthetic-dimension",
+          "p5:e111:reviewed-combined-plan"
+        ]
+      },
+      {
+        "claim": "The comparisons used matched starts and equal budgets. The measured replay used 350 archived sites, 24 shared six-site starts per pool, four fixed donor maps and 11 policies. The design fixed separate start and map seeds. Each of 16 synthetic worlds shared its target array, candidate geometry and seeded start across all three signal regimes and 13 policies. All 528 measured and 624 synthetic paths completed 40 observations including the six starts. The outcome audit reconstructed the endpoints and 20,000-draw intervals from verified paths, resampling whole matched starts within each measured pool and whole worlds across synthetic regimes.",
+        "evidence_ids": [
+          "p5:e111:reviewed-combined-plan",
+          "p5:e111:audited-measured-and-synthetic-dimension"
+        ]
+      },
+      {
+        "claim": "The synthetic benchmark showed no selective early gain when the weaker spectral direction carried target information. In that regime, adding PC2 gained −0.006 [−0.020, +0.006] target SD on intact spectra and −0.007 [−0.020, +0.003] target SD after donor-map adjustment. Its intact gain exceeded the dominant-direction gain by +0.013 [−0.012, +0.043] target SD and differed from the absent-signal gain by −0.002 [−0.021, +0.016] target SD. All four intervals crossed zero. The dominant regime did show a negative map-adjusted gain of −0.018 [−0.040, −0.002] target SD.",
+        "evidence_ids": [
+          "p5:e111:audited-measured-and-synthetic-dimension",
+          "p5:e111:reviewed-combined-plan"
+        ]
+      },
+      {
+        "claim": "Supplying the planted scores directly still left the early search gain unresolved. In the second-direction regime, two known scores gained +0.006 [−0.012, +0.025] target SD over one known score. Each control received only its assigned coefficient or coefficients after site commitment and still had to fit the coupling and select the next site by expected improvement (EI). Learned PC2 tracked the planted second coefficient imperfectly: median absolute correlation was 0.889 at six observations, 0.666 at 20 and 0.918 at 40. One of 16 worlds showed a rank reversal at each reported checkpoint. By 40, every synthetic arm had reached the optimum, leaving zero terminal headroom.",
+        "evidence_ids": [
+          "p5:e112:measured-and-synthetic-control-correction",
+          "p5:e111:audited-measured-and-synthetic-dimension"
+        ]
+      },
+      {
+        "claim": "Measured PC2 became more stable as scans accumulated, with little change in prediction or site selection on common histories. From six to 20 observations, the median angle after deleting one site fell from 23.1° to 5.9° in A and from 10.9° to 2.5° in B. The median reduction in held-out composition-band absolute error was 0 eV at every reported checkpoint. At 20, median EI rank correlations were 0.9995 in A and 1.0000 in B, and the policies chose the same next site on 19/24 and 24/24 starts, respectively. Composition still left 0.0840 eV of mean improvement available in A at 20, compared with 0.0130 eV in B. By 40 those ceilings had fallen to 0.0273 and 0.0008 eV.",
+        "evidence_ids": [
+          "p5:e111:audited-measured-and-synthetic-dimension"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The decision-relevant question is whether a reliably recovered second score can change early site choices enough to reduce regret while headroom remains. On common early histories, the fitted PC2 contribution, held-out prediction errors, changes in the top EI choices and subsequent regret would distinguish loss of signal during fitting from a prediction gain that leaves the acquisition decision unchanged.",
+      "The measured intervals describe variation across starts in two reused HTEM pools. The diagnostic digest gives median prediction gains without per-band coverage or error distributions. A zero median leaves individual-band effects unresolved. Transfer to independent measured specimens or another laboratory remains untested.",
+      "The known-score interval across 16 worlds admits both a modest benefit and a loss under the registered generator and optimizer. The evidence does not establish how much of the learned-policy result arose from imperfect recovery versus the fitted coupling and acquisition rule."
+    ],
+    "competing_explanations": [
+      "Measured PC2 may carry little incremental band-gap information beyond composition and PC1. Alternatively, the early PCA basis or fitted coupling may use that information unreliably. The declining deletion angles support early instability, while the persistent zero median prediction gain and similar EI choices also support limited incremental value under this fit.",
+      "Composition-local donor spectra may preserve some property-relevant structure, reducing the intact-versus-map contrast. The direct comparison with composition still bounds the practical gain on these pools.",
+      "Shrinking headroom can explain terminal convergence and limits the early comparison in pool B. Pool A retained more than 0.05 eV of mean headroom at observation 20, so saturation alone does not explain the measured early result. In the synthetic worlds, variable recovery and an acquisition rule that gains little from even the known coordinates are both consistent with the early intervals."
+    ]
+  },
+  "invocation": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 2,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "95244d39b1803f80b2c1739845144bdc3e42cd76b3b7f5d244ea60cc895da52a",
+    "web_search": "disabled",
+    "input_sha256": "45ec989fc942f0510d903510c127e827ccb213d7227839ecdc45b79105fe57d8",
+    "timeout_seconds": 300,
+    "exit_code": 0
+  }
+}

@@ -4,6 +4,14 @@
 
 P5 aims to develop a structure-aware optimizer that improves real experimental campaigns. If the benefit is conditional, establish a criterion that an experimenter can measure before or early in a new campaign, and explain why it matters where the evidence allows. Use synthetic data that reflect real experimental measurements and acquisition timing to test mechanisms and stress-test the method. Validate any method or condition on held-out measured campaigns.
 
+## PIMA for structure-aware optimization
+
+Treat the physics-informed multimodal autoencoder (PIMA) as an eligible method for improving experimental synthesis optimization with structure. Consider phase-informed PIMA when the data support it, including studies of measurable conditions under which structure helps and the mechanisms behind those conditions.
+
+Judge PIMA using the standing optimization criteria on held-out measured campaigns. Compare confirmed regret at the registered endpoint of at most 40 matched synthesis/property observations and at prespecified earlier checkpoints. Give comparators the same historical property data and relevant physical knowledge. Include a strong recipe-only baseline, a simple structural comparator when available, and matched spectral controls.
+
+Use spectral reconstruction and clustering to diagnose how the model works. The earlier PIMA screening decisions apply to the variants and metrics tested there. Use experimentally grounded synthetic data to probe mechanisms and stress-test the method. Measured campaigns determine whether to recommend the method or a condition for using structure.
+
 ## Experiment 113 closed
 
 Experiment 113 tested a fixed acquired-XRD optimizer in two previously unused measured hydrogen evolution archives and four historical optical-gap pools. Neither new archive showed a clear benefit over inputs-only Bayesian optimization and matched spectrum controls. The early cross-deposition rank diagnostic was zero on all 12 Au–Ir–Rh starts and unavailable on the single-deposition Ir–Pd–Pt–Rh–Ru archive. The study did not validate a dataset-selection rule.

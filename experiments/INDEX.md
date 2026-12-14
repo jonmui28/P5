@@ -114,3 +114,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 108 | [Does XRD improve Bayesian optimization after 20, 40, and 60 property measurements on GPSS?](0108-p5-gpss-long-horizon-xrd-replay.md) | science_complete |
 | 109 | [Does acquired XRD improve early Cr–Mn–O optimization under a 40-measurement cap?](0109-p5-crmno-early-xrd-replay.md) | science_complete |
 | 110 | [Does acquired XRD speed optimum discovery on held-out HTEM pools?](0110-p5-htem-xrd-timing-replication.md) | science_complete |
+| 111 | [PCA1 versus PCA1+PC2 replay stopped before verified results](0111-p5-pca-component-dimension-replay.md) | stopped |

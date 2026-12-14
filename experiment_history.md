@@ -403,3 +403,10 @@ Experiment 110 tested whether acquired XRD speeds discovery across two held-out 
 
 [Numbered report](experiments/0110-p5-htem-xrd-timing-replication.md) · [Independent review](studies/p5-htem-xrd-timing-replication/POST_RUN_REVIEW.md)
 
+
+## Experiment 111 stopped
+
+Experiment 111 was stopped on Locust before it returned a verified result. The submitted worker still recorded both planted XRD coefficients for the synthetic one-score control. The exact implementation review required one coefficient at that boundary and a fabricated invariance check before submission.
+
+[Numbered record](experiments/0111-p5-pca-component-dimension-replay.md)
+

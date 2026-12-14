@@ -7,10 +7,11 @@ matched controls. See [the current research direction](RESEARCH_DIRECTION.md).
 
 ## Current status
 
-Experiment 110 tested whether acquired XRD speeds discovery across two held-out HTEM pools using 24 matched starts per pool and 40 observations per path. For the exact archive optimum, intact XRD saved an equal-pool mean of -1.88 [-4.00, +0.02] observations over composition and -0.47 [-1.62, +0.70] over the local maps, with paired pointwise 95% intervals in brackets. The registered recurrence criterion was unmet for the exact optimum and unmet for the target within 0.05 eV.
+Experiment 111 was stopped on Locust before it returned a verified result. The submitted worker still recorded both planted XRD coefficients for the synthetic one-score control. The exact implementation review required one coefficient at that boundary and a fabricated invariance check before submission.
 
+- [Experiment 111 cancellation record](experiments/0111-p5-pca-component-dimension-replay.md)
+- [Current conclusions and scope](reports/current-state-e111.md)
 - [Experiment 110 report and evidence](experiments/0110-p5-htem-xrd-timing-replication.md)
-- [Current conclusions and scope](reports/current-state-e110.md)
 - [Experiment 109 report and evidence](experiments/0109-p5-crmno-early-xrd-replay.md)
 - [Experiment 108 report and evidence](experiments/0108-p5-gpss-long-horizon-xrd-replay.md)
 - [Experiment 107 report and evidence](experiments/0107-p5-six-ten-fifteen-paired-starts.md)
@@ -57,7 +58,7 @@ Experiment 110 tested whether acquired XRD speeds discovery across two held-out 
 - [Experiment 66: Shared-pattern learning](experiments/0066-p5-shared-pattern-learning.md)
 - [Experiment 65: Candidate-selection repair study](experiments/0065-p5-candidate-selection-repair.md)
 - [Experiment 64: Locust-only F1024 planning study](experiments/0064-p5-planning-locust-1024.md)
-- [Numbered experiment reports 1–110](experiments/INDEX.md)
+- [Numbered experiment reports 1–111](experiments/INDEX.md)
 - [Illustrated project results summary — 6 December 2026](reports/0001-0063-P5-results-summary-2026-12-06.md)
 - [Revised validation and experiment design](studies/p5-planning-validation-v2/DESIGN.md)
 - [Verified result archives and checksums](artifacts/manifest.json)

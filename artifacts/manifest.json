@@ -414,6 +414,12 @@
       "zip_crc_verified": true
     },
     {
+      "path": "artifacts/p5-experiment-0111-pca-component-dimension-replay.zip",
+      "bytes": 318475,
+      "sha256": "73a4ec1c96a292d4b707cfa2488fabc8c52b5e1fc3af3cfe47d44994807ebda5",
+      "zip_crc_verified": true
+    },
+    {
       "path": "artifacts/p5-experiment-count-v1.zip",
       "bytes": 6590896,
       "sha256": "763a054508c83981e37b76b96ccc11bbe1a598c71b177019a90f364122760cd5",
@@ -10355,10 +10361,90 @@
       "path": "experiments/0110-p5-htem-xrd-timing-replication.md",
       "bytes": 5575,
       "sha256": "fed307c5979a3704f4c215771cd4c0240a4ec6f1d5c46d9e231d038ca501d384"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/AUTHORIZATION.md",
+      "bytes": 293,
+      "sha256": "0eb95377d968c9c0d81c7c85578dee4a155d83215b74f022beca20d4567aa865"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/CLOSURE.json",
+      "bytes": 595,
+      "sha256": "60aedc4d5a1ef55b1a73528ecc1415f04fc707e9130af51d37bddbe02d178dfd"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/DATA_PROVENANCE.md",
+      "bytes": 387,
+      "sha256": "01da66244de70d2479dc58934b7a61c525e28ebee45563819f4c511f344af426"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/DESIGN.md",
+      "bytes": 14641,
+      "sha256": "3afb3ef45fa69b1aa002c20fdb3486d3cf696394fe42aa425eb07db0fa78ff43"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/FACTORY_PROPOSAL.json",
+      "bytes": 48218,
+      "sha256": "cb5b83593b39e1dc12e55db9f5c6081594eaad89a2c17b3ffd6f99a9f4d766d1"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/FACTORY_STAGED_REVIEW.json",
+      "bytes": 251172,
+      "sha256": "f4923b8c5832bbd4acee55c070243dc225e403b18ba941b8c65051f99c12b81a"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/FINDINGS.md",
+      "bytes": 1218,
+      "sha256": "70c68d3786f64e386302cfbf393204e294888e31359b6fe02ea5bc299c2a420c"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/GEOMETRY_BINDING.json",
+      "bytes": 1226,
+      "sha256": "864e5cb2a0fc5d00fe5b6575f32d12987359c7891fed07535de6430ce99a26ea"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/independent_preflight_e111.json",
+      "bytes": 2193,
+      "sha256": "41f352a77c19eefee7928663c838ac4afc3fe216ecbc06907ba4901229fc7239"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/input_binding.json",
+      "bytes": 264,
+      "sha256": "5c9503fc3cb7e214c9d5b4987e8e9e01e98859383c831582cfe61cb4f1aa7bd4"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/PRIOR_DESIGN_REVIEW.json",
+      "bytes": 23936,
+      "sha256": "82ba30c44ee15306314aade0e873ec8f456307a3151a6b1f6339e58bb597efa4"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/review_approval.json",
+      "bytes": 3246,
+      "sha256": "3611589306f112a3e64a89fc3b05459911b4e9a12aabc22bbee913dcc0ab6b8d"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/run_state.json",
+      "bytes": 535,
+      "sha256": "228b66915cb76ccdff131a6bf066005ee0c40eb343bb4558896a67e90989aef2"
+    },
+    {
+      "path": "studies/p5-pca-component-dimension-replay/scheduler_receipt.json",
+      "bytes": 147,
+      "sha256": "452d09f73596d4e57d1703f4ff3f0ff2a83fb5d6f1975e4e0dbcdd3616e1a488"
+    },
+    {
+      "path": "reports/current-state-e111.md",
+      "bytes": 422,
+      "sha256": "dfdad8a01cb4bedcb03db86f915e40f3459f7cc97da89d2bae6d57fa6a9c782a"
+    },
+    {
+      "path": "experiments/0111-p5-pca-component-dimension-replay.md",
+      "bytes": 1748,
+      "sha256": "99e3b49c8d1a34bcb2cbef74ce3b4a342a035294f977ee6075fcf9d61c2aec70"
     }
   ],
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 73,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "73/73 archives verified against GitHub Git objects."
+  "status": "73/74 archives covered by prior GitHub verification."
 }

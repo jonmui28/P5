@@ -1,7 +1,7 @@
 # Latest experiment publication
 
-[Experiment 110: Does acquired XRD speed optimum discovery on held-out HTEM pools?](0110-p5-htem-xrd-timing-replication.md)
+[Experiment 111: PCA1 versus PCA1+PC2 replay stopped before verified results](0111-p5-pca-component-dimension-replay.md)
 
-Recorded status: `science_complete`.
+Recorded status: `stopped`.
 
 See the numbered report for conclusions, uncertainty and evidence.

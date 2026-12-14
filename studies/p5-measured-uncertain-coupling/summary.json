@@ -1,0 +1,716 @@
+{
+  "Au-Ir-Rh HER": {
+    "terminal_40": {
+      "gain": {
+        "over_recipe": {
+          "mean": -0.004319141991125375,
+          "paired_start_interval": [
+            -0.010849343507715492,
+            0.0
+          ]
+        },
+        "over_blocked_recipe": {
+          "mean": 0.0019260776565746356,
+          "paired_start_interval": [
+            -0.006199536382629369,
+            0.011874048541694765
+          ]
+        },
+        "over_mean_donor": {
+          "mean": -0.003895241354570367,
+          "paired_start_interval": [
+            -0.009799534026913451,
+            0.00022593821980173198
+          ]
+        }
+      },
+      "mean_regret": {
+        "recipe": 0.00953262100552621,
+        "recipe_blocked": 0.01577784065322622,
+        "structure": 0.013851762996651584,
+        "donor_1": 0.00953262100552621,
+        "donor_2": 0.008806460990366341,
+        "donor_3": 0.011073737467869474,
+        "donor_4": 0.010413267104562843
+      },
+      "exact_optimum_hits": {
+        "recipe": 2,
+        "recipe_blocked": 2,
+        "structure": 1,
+        "donor_1": 2,
+        "donor_2": 2,
+        "donor_3": 2,
+        "donor_4": 1
+      },
+      "diagnostic_groups": {
+        "positive": {
+          "count": 0
+        },
+        "nonpositive": {
+          "count": 12,
+          "over_recipe": -0.004319141991125375,
+          "over_blocked_recipe": 0.0019260776565746356,
+          "over_mean_donor": -0.003895241354570367
+        },
+        "unavailable": {
+          "count": 0
+        }
+      }
+    },
+    "early_13_to_20": {
+      "gain": {
+        "over_recipe": {
+          "mean": 0.003926648184411023,
+          "paired_start_interval": [
+            -0.0018125322410172025,
+            0.012395244955561643
+          ]
+        },
+        "over_blocked_recipe": {
+          "mean": 0.0018218902595689725,
+          "paired_start_interval": [
+            -0.0219772996689326,
+            0.024714808241918938
+          ]
+        },
+        "over_mean_donor": {
+          "mean": -0.000708707156130565,
+          "paired_start_interval": [
+            -0.0038581703774958147,
+            0.002382740933736456
+          ]
+        }
+      },
+      "mean_regret": {
+        "recipe": 0.06337024191593944,
+        "recipe_blocked": 0.06126548399109738,
+        "structure": 0.05944359373152842,
+        "donor_1": 0.05853732761101981,
+        "donor_2": 0.05853732761101981,
+        "donor_3": 0.05842129734802335,
+        "donor_4": 0.05944359373152842
+      },
+      "exact_optimum_hits": {
+        "recipe": 2,
+        "recipe_blocked": 2,
+        "structure": 1,
+        "donor_1": 2,
+        "donor_2": 2,
+        "donor_3": 2,
+        "donor_4": 1
+      },
+      "diagnostic_groups": {
+        "positive": {
+          "count": 0
+        },
+        "nonpositive": {
+          "count": 12,
+          "over_recipe": 0.003926648184411023,
+          "over_blocked_recipe": 0.0018218902595689725,
+          "over_mean_donor": -0.000708707156130565
+        },
+        "unavailable": {
+          "count": 0
+        }
+      }
+    }
+  },
+  "Ir-Pd-Pt-Rh-Ru HER": {
+    "terminal_40": {
+      "gain": {
+        "over_recipe": {
+          "mean": -0.0015155371666666362,
+          "paired_start_interval": [
+            -0.0037888429166665905,
+            0.0
+          ]
+        },
+        "over_blocked_recipe": {
+          "mean": -0.0015155371666666362,
+          "paired_start_interval": [
+            -0.0037888429166665905,
+            0.0
+          ]
+        },
+        "over_mean_donor": {
+          "mean": -0.00037888429166665905,
+          "paired_start_interval": [
+            -0.0022733057499999543,
+            0.0011366528749999771
+          ]
+        }
+      },
+      "mean_regret": {
+        "recipe": 0.0,
+        "recipe_blocked": 0.0,
+        "structure": 0.0015155371666666362,
+        "donor_1": 0.0015155371666666362,
+        "donor_2": 0.0007577685833333181,
+        "donor_3": 0.0007577685833333181,
+        "donor_4": 0.0015155371666666362
+      },
+      "exact_optimum_hits": {
+        "recipe": 12,
+        "recipe_blocked": 12,
+        "structure": 10,
+        "donor_1": 10,
+        "donor_2": 11,
+        "donor_3": 11,
+        "donor_4": 10
+      },
+      "diagnostic_groups": {
+        "positive": {
+          "count": 0
+        },
+        "nonpositive": {
+          "count": 0
+        },
+        "unavailable": {
+          "count": 12,
+          "over_recipe": -0.0015155371666666362,
+          "over_blocked_recipe": -0.0015155371666666362,
+          "over_mean_donor": -0.00037888429166665905
+        }
+      }
+    },
+    "early_13_to_20": {
+      "gain": {
+        "over_recipe": {
+          "mean": -0.013363787375000047,
+          "paired_start_interval": [
+            -0.03756717097031252,
+            0.010013602558333286
+          ]
+        },
+        "over_blocked_recipe": {
+          "mean": -0.013363787375000047,
+          "paired_start_interval": [
+            -0.03756717097031252,
+            0.010013602558333286
+          ]
+        },
+        "over_mean_donor": {
+          "mean": -0.011434527312500012,
+          "paired_start_interval": [
+            -0.029190675893294306,
+            0.0005358019680338543
+          ]
+        }
+      },
+      "mean_regret": {
+        "recipe": 0.06298755917708311,
+        "recipe_blocked": 0.06298755917708311,
+        "structure": 0.07635134655208317,
+        "donor_1": 0.06750394997916649,
+        "donor_2": 0.061748210249999824,
+        "donor_3": 0.060285559999999815,
+        "donor_4": 0.07012955672916649
+      },
+      "exact_optimum_hits": {
+        "recipe": 0,
+        "recipe_blocked": 0,
+        "structure": 1,
+        "donor_1": 3,
+        "donor_2": 4,
+        "donor_3": 2,
+        "donor_4": 2
+      },
+      "diagnostic_groups": {
+        "positive": {
+          "count": 0
+        },
+        "nonpositive": {
+          "count": 0
+        },
+        "unavailable": {
+          "count": 12,
+          "over_recipe": -0.013363787375000047,
+          "over_blocked_recipe": -0.013363787375000047,
+          "over_mean_donor": -0.011434527312500012
+        }
+      }
+    }
+  },
+  "Ba-Cu-S A (historical)": {
+    "terminal_40": {
+      "gain": {
+        "over_recipe": {
+          "mean": -0.009666666666666676,
+          "paired_start_interval": [
+            -0.029000000000000026,
+            0.0
+          ]
+        },
+        "over_blocked_recipe": {
+          "mean": -0.009666666666666676,
+          "paired_start_interval": [
+            -0.029000000000000026,
+            0.0
+          ]
+        },
+        "over_mean_donor": {
+          "mean": 0.002416666666666669,
+          "paired_start_interval": [
+            0.0,
+            0.0072500000000000064
+          ]
+        }
+      },
+      "mean_regret": {
+        "recipe": 0.0,
+        "recipe_blocked": 0.0,
+        "structure": 0.009666666666666676,
+        "donor_1": 0.009666666666666676,
+        "donor_2": 0.009666666666666676,
+        "donor_3": 0.01933333333333335,
+        "donor_4": 0.009666666666666676
+      },
+      "exact_optimum_hits": {
+        "recipe": 12,
+        "recipe_blocked": 12,
+        "structure": 11,
+        "donor_1": 11,
+        "donor_2": 11,
+        "donor_3": 10,
+        "donor_4": 11
+      },
+      "diagnostic_groups": {
+        "positive": {
+          "count": 1,
+          "over_recipe": 0.0,
+          "over_blocked_recipe": 0.0,
+          "over_mean_donor": 0.0
+        },
+        "nonpositive": {
+          "count": 11,
+          "over_recipe": -0.010545454545454554,
+          "over_blocked_recipe": -0.010545454545454554,
+          "over_mean_donor": 0.0026363636363636385
+        },
+        "unavailable": {
+          "count": 0
+        }
+      }
+    },
+    "early_13_to_20": {
+      "gain": {
+        "over_recipe": {
+          "mean": 0.0,
+          "paired_start_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "over_blocked_recipe": {
+          "mean": -0.0013125000000000127,
+          "paired_start_interval": [
+            -0.014500000000000013,
+            0.014187499999999978
+          ]
+        },
+        "over_mean_donor": {
+          "mean": 0.0,
+          "paired_start_interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "mean_regret": {
+        "recipe": 0.06697916666666671,
+        "recipe_blocked": 0.06566666666666669,
+        "structure": 0.06697916666666671,
+        "donor_1": 0.06697916666666671,
+        "donor_2": 0.06697916666666671,
+        "donor_3": 0.06697916666666671,
+        "donor_4": 0.06697916666666671
+      },
+      "exact_optimum_hits": {
+        "recipe": 6,
+        "recipe_blocked": 8,
+        "structure": 6,
+        "donor_1": 6,
+        "donor_2": 6,
+        "donor_3": 6,
+        "donor_4": 6
+      },
+      "diagnostic_groups": {
+        "positive": {
+          "count": 1,
+          "over_recipe": 0.0,
+          "over_blocked_recipe": 0.07124999999999992,
+          "over_mean_donor": 0.0
+        },
+        "nonpositive": {
+          "count": 11,
+          "over_recipe": 0.0,
+          "over_blocked_recipe": -0.007909090909090916,
+          "over_mean_donor": 0.0
+        },
+        "unavailable": {
+          "count": 0
+        }
+      }
+    }
+  },
+  "Ba-Cu-S B (historical)": {
+    "terminal_40": {
+      "gain": {
+        "over_recipe": {
+          "mean": 0.0,
+          "paired_start_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "over_blocked_recipe": {
+          "mean": 0.0,
+          "paired_start_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "over_mean_donor": {
+          "mean": 0.0,
+          "paired_start_interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "mean_regret": {
+        "recipe": 0.0,
+        "recipe_blocked": 0.0,
+        "structure": 0.0,
+        "donor_1": 0.0,
+        "donor_2": 0.0,
+        "donor_3": 0.0,
+        "donor_4": 0.0
+      },
+      "exact_optimum_hits": {
+        "recipe": 12,
+        "recipe_blocked": 12,
+        "structure": 12,
+        "donor_1": 12,
+        "donor_2": 12,
+        "donor_3": 12,
+        "donor_4": 12
+      },
+      "diagnostic_groups": {
+        "positive": {
+          "count": 1,
+          "over_recipe": 0.0,
+          "over_blocked_recipe": 0.0,
+          "over_mean_donor": 0.0
+        },
+        "nonpositive": {
+          "count": 11,
+          "over_recipe": 0.0,
+          "over_blocked_recipe": 0.0,
+          "over_mean_donor": 0.0
+        },
+        "unavailable": {
+          "count": 0
+        }
+      }
+    },
+    "early_13_to_20": {
+      "gain": {
+        "over_recipe": {
+          "mean": 0.0009166666666666721,
+          "paired_start_interval": [
+            0.0,
+            0.002666666666666683
+          ]
+        },
+        "over_blocked_recipe": {
+          "mean": 0.001416666666666654,
+          "paired_start_interval": [
+            -0.00125026041666673,
+            0.004302083333333294
+          ]
+        },
+        "over_mean_donor": {
+          "mean": 0.0008932291666666724,
+          "paired_start_interval": [
+            0.0,
+            0.002679687500000017
+          ]
+        }
+      },
+      "mean_regret": {
+        "recipe": 0.010312499999999997,
+        "recipe_blocked": 0.01081249999999998,
+        "structure": 0.009395833333333325,
+        "donor_1": 0.010270833333333331,
+        "donor_2": 0.010187499999999997,
+        "donor_3": 0.010270833333333331,
+        "donor_4": 0.010427083333333332
+      },
+      "exact_optimum_hits": {
+        "recipe": 5,
+        "recipe_blocked": 3,
+        "structure": 6,
+        "donor_1": 5,
+        "donor_2": 5,
+        "donor_3": 5,
+        "donor_4": 5
+      },
+      "diagnostic_groups": {
+        "positive": {
+          "count": 1,
+          "over_recipe": 0.0,
+          "over_blocked_recipe": 0.0011250000000000426,
+          "over_mean_donor": 0.0
+        },
+        "nonpositive": {
+          "count": 11,
+          "over_recipe": 0.0010000000000000059,
+          "over_blocked_recipe": 0.0014431818181818005,
+          "over_mean_donor": 0.0009744318181818244
+        },
+        "unavailable": {
+          "count": 0
+        }
+      }
+    }
+  },
+  "Cr-Mn-O A (historical)": {
+    "terminal_40": {
+      "gain": {
+        "over_recipe": {
+          "mean": -8.333333333332416e-05,
+          "paired_start_interval": [
+            -0.04716666666666669,
+            0.04183958333333333
+          ]
+        },
+        "over_blocked_recipe": {
+          "mean": -0.14383333333333337,
+          "paired_start_interval": [
+            -0.19017708333333339,
+            -0.09258333333333335
+          ]
+        },
+        "over_mean_donor": {
+          "mean": 0.007249999999999997,
+          "paired_start_interval": [
+            -0.014749999999999985,
+            0.03285468750000004
+          ]
+        }
+      },
+      "mean_regret": {
+        "recipe": 0.1702500000000001,
+        "recipe_blocked": 0.02650000000000004,
+        "structure": 0.17033333333333342,
+        "donor_1": 0.19158333333333344,
+        "donor_2": 0.19116666666666673,
+        "donor_3": 0.15700000000000003,
+        "donor_4": 0.17058333333333342
+      },
+      "exact_optimum_hits": {
+        "recipe": 2,
+        "recipe_blocked": 10,
+        "structure": 2,
+        "donor_1": 1,
+        "donor_2": 1,
+        "donor_3": 3,
+        "donor_4": 2
+      },
+      "diagnostic_groups": {
+        "positive": {
+          "count": 0
+        },
+        "nonpositive": {
+          "count": 12,
+          "over_recipe": -8.333333333332416e-05,
+          "over_blocked_recipe": -0.14383333333333337,
+          "over_mean_donor": 0.007249999999999997
+        },
+        "unavailable": {
+          "count": 0
+        }
+      }
+    },
+    "early_13_to_20": {
+      "gain": {
+        "over_recipe": {
+          "mean": 5.208333333333685e-05,
+          "paired_start_interval": [
+            0.0,
+            0.00015625000000001055
+          ]
+        },
+        "over_blocked_recipe": {
+          "mean": -0.06584374999999996,
+          "paired_start_interval": [
+            -0.12062083333333334,
+            -0.018602083333333262
+          ]
+        },
+        "over_mean_donor": {
+          "mean": 0.0004166666666666717,
+          "paired_start_interval": [
+            0.0,
+            0.0011458333333333414
+          ]
+        }
+      },
+      "mean_regret": {
+        "recipe": 0.23646875000000014,
+        "recipe_blocked": 0.17057291666666682,
+        "structure": 0.2364166666666668,
+        "donor_1": 0.23646875000000014,
+        "donor_2": 0.23646875000000014,
+        "donor_3": 0.23792708333333348,
+        "donor_4": 0.23646875000000014
+      },
+      "exact_optimum_hits": {
+        "recipe": 0,
+        "recipe_blocked": 5,
+        "structure": 0,
+        "donor_1": 0,
+        "donor_2": 0,
+        "donor_3": 0,
+        "donor_4": 0
+      },
+      "diagnostic_groups": {
+        "positive": {
+          "count": 0
+        },
+        "nonpositive": {
+          "count": 12,
+          "over_recipe": 5.208333333333685e-05,
+          "over_blocked_recipe": -0.06584374999999996,
+          "over_mean_donor": 0.0004166666666666717
+        },
+        "unavailable": {
+          "count": 0
+        }
+      }
+    }
+  },
+  "Cr-Mn-O B (historical)": {
+    "terminal_40": {
+      "gain": {
+        "over_recipe": {
+          "mean": 0.00024999999999997247,
+          "paired_start_interval": [
+            -0.0004999999999999449,
+            0.0009999999999998899
+          ]
+        },
+        "over_blocked_recipe": {
+          "mean": -0.00824999999999998,
+          "paired_start_interval": [
+            -0.012583333333333318,
+            -0.00366666666666667
+          ]
+        },
+        "over_mean_donor": {
+          "mean": 0.00024999999999997247,
+          "paired_start_interval": [
+            0.0,
+            0.0007499999999999174
+          ]
+        }
+      },
+      "mean_regret": {
+        "recipe": 0.016750000000000043,
+        "recipe_blocked": 0.00825000000000009,
+        "structure": 0.01650000000000007,
+        "donor_1": 0.016750000000000043,
+        "donor_2": 0.016750000000000043,
+        "donor_3": 0.016750000000000043,
+        "donor_4": 0.016750000000000043
+      },
+      "exact_optimum_hits": {
+        "recipe": 2,
+        "recipe_blocked": 3,
+        "structure": 2,
+        "donor_1": 2,
+        "donor_2": 2,
+        "donor_3": 2,
+        "donor_4": 2
+      },
+      "diagnostic_groups": {
+        "positive": {
+          "count": 2,
+          "over_recipe": 0.0,
+          "over_blocked_recipe": 0.0,
+          "over_mean_donor": 0.0
+        },
+        "nonpositive": {
+          "count": 10,
+          "over_recipe": 0.00029999999999996696,
+          "over_blocked_recipe": -0.009899999999999975,
+          "over_mean_donor": 0.00029999999999996696
+        },
+        "unavailable": {
+          "count": 0
+        }
+      }
+    },
+    "early_13_to_20": {
+      "gain": {
+        "over_recipe": {
+          "mean": 0.008197916666666666,
+          "paired_start_interval": [
+            0.0,
+            0.020854166666666663
+          ]
+        },
+        "over_blocked_recipe": {
+          "mean": 0.05003125,
+          "paired_start_interval": [
+            -0.043406250000000035,
+            0.1525
+          ]
+        },
+        "over_mean_donor": {
+          "mean": 0.007958333333333343,
+          "paired_start_interval": [
+            0.0009066406250000133,
+            0.01745312500000001
+          ]
+        }
+      },
+      "mean_regret": {
+        "recipe": 0.1389479166666667,
+        "recipe_blocked": 0.1807812500000001,
+        "structure": 0.13075000000000003,
+        "donor_1": 0.13075000000000003,
+        "donor_2": 0.14272916666666668,
+        "donor_3": 0.13770833333333335,
+        "donor_4": 0.14364583333333336
+      },
+      "exact_optimum_hits": {
+        "recipe": 0,
+        "recipe_blocked": 3,
+        "structure": 0,
+        "donor_1": 0,
+        "donor_2": 0,
+        "donor_3": 0,
+        "donor_4": 0
+      },
+      "diagnostic_groups": {
+        "positive": {
+          "count": 2,
+          "over_recipe": 0.0,
+          "over_blocked_recipe": 0.0029374999999999263,
+          "over_mean_donor": 0.0
+        },
+        "nonpositive": {
+          "count": 10,
+          "over_recipe": 0.009837499999999999,
+          "over_blocked_recipe": 0.05944999999999999,
+          "over_mean_donor": 0.009550000000000013
+        },
+        "unavailable": {
+          "count": 0
+        }
+      }
+    }
+  }
+}

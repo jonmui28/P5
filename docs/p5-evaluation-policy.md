@@ -1,5 +1,9 @@
 # P5 optimization evaluation policy
 
+## Research objective and evidence, 2026-12-14
+
+P5 aims to develop a structure-aware optimizer that improves real experimental campaigns. If the benefit is conditional, establish a criterion that an experimenter can measure before or early in a new campaign, and explain why it matters where the evidence allows. Use synthetic data that reflect real experimental measurements and acquisition timing to test mechanisms and stress-test the method. Validate any method or condition on held-out measured campaigns.
+
 ## Campaign budget and earlier performance, 2026-12-13
 
 Use at most 40 matched synthesis/property observations per policy trajectory,

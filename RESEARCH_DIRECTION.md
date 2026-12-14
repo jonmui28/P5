@@ -1,5 +1,11 @@
 # P5 current research direction
 
+## Experiment 113 closed
+
+Experiment 113 tested a fixed acquired-XRD optimizer in two previously unused measured hydrogen evolution archives and four historical optical-gap pools. Neither new archive showed a clear benefit over inputs-only Bayesian optimization and matched spectrum controls. The early cross-deposition rank diagnostic was zero on all 12 Au–Ir–Rh starts and unavailable on the single-deposition Ir–Pd–Pt–Rh–Ru archive. The study did not validate a dataset-selection rule.
+
+[Numbered report](experiments/0113-p5-measured-uncertain-coupling.md)
+
 ## Experiment 112 closed
 
 Experiment 112 compared PCA1 and PCA1+PC2 on the two fixed Cr–Mn–O pools and 16 matched synthetic worlds. Across measurements 7–20, intact PC2 gained -0.0010 [-0.0091, +0.0079] eV on measured data. The measured pairing-specific criterion was unmet. In the synthetic second-direction regime, learned PC2 gained -0.006 [-0.020, +0.006] target SD, and the known-score model gained +0.006 [-0.012, +0.025] target SD. The synthetic result did not meet the full registered criterion.

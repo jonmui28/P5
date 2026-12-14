@@ -417,3 +417,10 @@ Experiment 112 compared PCA1 and PCA1+PC2 on the two fixed Cr–Mn–O pools and
 
 [Numbered report](experiments/0112-p5-pca-component-dimension-corrected-replay.md) · [Independent review](studies/p5-pca-component-dimension-corrected-replay/POST_RUN_REVIEW.md)
 
+
+
+## Experiment 113 closed
+
+Experiment 113 tested a fixed acquired-XRD optimizer in two previously unused measured hydrogen evolution archives and four historical optical-gap pools. Neither new archive showed a clear benefit over inputs-only Bayesian optimization and matched spectrum controls. The early cross-deposition rank diagnostic was zero on all 12 Au–Ir–Rh starts and unavailable on the single-deposition Ir–Pd–Pt–Rh–Ru archive. The study did not validate a dataset-selection rule.
+
+[Numbered report](experiments/0113-p5-measured-uncertain-coupling.md)

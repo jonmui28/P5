@@ -1,0 +1,55 @@
+{
+  "experiment_number": 113,
+  "status": "complete",
+  "jobs": [
+    {
+      "id": "192022",
+      "input_archive_sha256": "bf8f59d1cd35b0a7ab12c5bad929bc95dcef59d93ac24ff6a413771a6dbc9d30"
+    },
+    {
+      "id": "192027",
+      "input_archive_sha256": "590f2bb5c89a7d12e39750779c5944040dcada09382cb58df86717b88b8f228c"
+    }
+  ],
+  "trajectories": 504,
+  "observation_entries": 20160,
+  "adaptive_choices": 14112,
+  "case_receipts": {
+    "au_ir_rh": {
+      "result_sha256": "315a72b092a441f10b24d83fa9f9dea3c70f113a9c5ec20eb9c9d3ae16bfb6fe",
+      "registration_sha256": "691155d1a2729ea7ca42a87770dcbf74aba28234824786a31e0c91ce880b8e05",
+      "candidates": 966,
+      "depositions": 3
+    },
+    "bacus_a": {
+      "result_sha256": "7cadcb466abfc065a599f21f6cd0f8be9f64f7a5e4ce141187cb503ea29cbcde",
+      "registration_sha256": "5772f9760d2cbe9bb57d4af3092e440e3633c1374dc979ecabe7c9e5d57f0f88",
+      "candidates": 176,
+      "depositions": 4
+    },
+    "bacus_b": {
+      "result_sha256": "ac9bcb3da51116a4d6caba06105ad88ea7acfabbebad389635fc3dd971c985cc",
+      "registration_sha256": "9475dd6314f4ee9cdbf0d47b820eb2586eb9f6c7393670d5cbb4d62ead08840e",
+      "candidates": 132,
+      "depositions": 3
+    },
+    "crmno_a": {
+      "result_sha256": "1f524d21a9f3e1e633f14416f8234d308cbd08d4e488a5001c0cff8349c91803",
+      "registration_sha256": "bb77bd943e692230eb878f05b52584e110b020ae3978b11f5f3cdc1341df1578",
+      "candidates": 132,
+      "depositions": 3
+    },
+    "crmno_b": {
+      "result_sha256": "42d02b4a6a94d636a400f93e647f32737899ea28948183515438a5c865fafeaa",
+      "registration_sha256": "af52679f814ad198990999f40cc783ad6e26e34820f474d0ad71c3f4d76cc4b3",
+      "candidates": 264,
+      "depositions": 6
+    },
+    "ir_pd_pt_rh_ru": {
+      "result_sha256": "709eaabfa215bab69a9a2845745ad9d996c9d1faad1e48f90a862cd531d77ec9",
+      "registration_sha256": "0d92bbe7b8fdbbdab53a66e62ab6b7458f742f13e78cdfe9f51255d7f3102591",
+      "candidates": 338,
+      "depositions": 1
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "disposition": "not admitted to E114 measured replay",
+  "hard_blocker": "The public TEXplorer data explorer offers only ten listed SnSe records across all public guest-readable groups, even before further eligibility filters. The frozen design has twelve common initial observations and forty matched total observations.",
+  "route": "all pages of all groups enumerated by the ordinary public guest DataExplorer (no authenticated/private access)",
+  "publisher": "https://www.texplorer.org/dataExplorer",
+  "primary_methods": "https://doi.org/10.1063/5.0137642",
+  "public_inventory": "https://www.texplorer.org/about",
+  "guest_readable_group_count": 7,
+  "catalogue_pages_checked": 9,
+  "distinct_public_records": 43,
+  "public_counts_by_publisher_host": {
+    "Bi2Te3": 27,
+    "SnSe": 10,
+    "PbTe": 4,
+    "CaSb": 1,
+    "Zn2Sb2": 1
+  },
+  "snse_records": [
+    "TE01246",
+    "TE01245",
+    "TE00231",
+    "TE00230",
+    "TE00229",
+    "TE00228",
+    "TE00223",
+    "TE00222",
+    "TE00142",
+    "TE00141"
+  ],
+  "snse_sba_perpendicular_reports": 10,
+  "snse_xrd_reports_without_direction": 10,
+  "associated_measurement_note": "Publisher record-level co-listing is verified. Final-lot identities and independent preparation, native raw scan validation, thermal branch or exact 500 K coverage were not determined after the record-count failure.",
+  "outcome_plaintext_disclosed": false,
+  "qualification_filter": "Only guest catalogue membership, sample host, metadata keys and directions used to reach disposition. No property values, ranks, statistics, optimizer or fitted model were used.",
+  "catalogue_probe": {
+    "path": "texplorer_catalogue_probe.json",
+    "sha256": "7ea9a43b2ae339dd16694d87e118d642ec852f45bb480a869f9db49a3c05288b"
+  },
+  "fallback": {
+    "path": "gpss_development_source_receipt.json",
+    "status": "separate development-only GPSS pack available"
+  }
+}

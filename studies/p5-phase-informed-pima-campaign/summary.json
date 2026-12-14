@@ -1,0 +1,205 @@
+{
+  "case": "GPSS measured development",
+  "scope": "development",
+  "units": "log10(S/cm)",
+  "practical_reference": 0.1,
+  "candidate_count": 352,
+  "starts": 12,
+  "paths": 84,
+  "observations": 3360,
+  "adaptive_observations": 2352,
+  "differing_paths": {
+    "recipe_vs_simple": 12,
+    "recipe_vs_pima": 12,
+    "simple_vs_pima": 12
+  },
+  "donor_remapped_fraction": {
+    "simple_map1": 1.0,
+    "simple_map2": 1.0,
+    "pima_map1": 1.0,
+    "pima_map2": 1.0
+  },
+  "initial_map_overlap": {
+    "simple": {
+      "starts_with_identical_mappings": 2,
+      "average_initial_donor_overlap": 0.6458333333333334
+    },
+    "pima": {
+      "starts_with_identical_mappings": 2,
+      "average_initial_donor_overlap": 0.6458333333333334
+    }
+  },
+  "repeat_based_condition": "unavailable",
+  "endpoints": {
+    "terminal_40": {
+      "mean_regret": {
+        "recipe": 0.12480019355072129,
+        "simple": 0.07892200463079461,
+        "pima": 0.11764550001691687,
+        "simple_map1": 0.09033940836854748,
+        "simple_map2": 0.08318471483474306,
+        "pima_map1": 0.11764550001691687,
+        "pima_map2": 0.11764550001691687
+      },
+      "optimum_hits_by_window_end": {
+        "recipe": 5,
+        "simple": 7,
+        "pima": 5,
+        "simple_map1": 6,
+        "simple_map2": 6,
+        "pima_map1": 5,
+        "pima_map2": 5
+      },
+      "gain": {
+        "pima_over_recipe": {
+          "mean": 0.007154693533804417,
+          "paired_start_ci95": [
+            0.0,
+            0.02146408060141325
+          ]
+        },
+        "pima_over_simple": {
+          "mean": -0.03872349538612226,
+          "paired_start_ci95": [
+            -0.07892200463079461,
+            0.0
+          ]
+        },
+        "pima_over_mean_maps": {
+          "mean": 0.0,
+          "paired_start_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "pima_over_map1": {
+          "mean": 0.0,
+          "paired_start_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "pima_over_map2": {
+          "mean": 0.0,
+          "paired_start_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "simple_over_recipe": {
+          "mean": 0.04587818891992668,
+          "paired_start_ci95": [
+            0.0,
+            0.10038608523220786
+          ]
+        },
+        "simple_over_mean_maps": {
+          "mean": 0.007840056970850662,
+          "paired_start_ci95": [
+            0.0,
+            0.01925746070860353
+          ]
+        },
+        "simple_over_map1": {
+          "mean": 0.01141740373775287,
+          "paired_start_ci95": [
+            0.0,
+            0.028618774135217667
+          ]
+        },
+        "simple_over_map2": {
+          "mean": 0.004262710203948454,
+          "paired_start_ci95": [
+            0.0,
+            0.01278813061184536
+          ]
+        }
+      }
+    },
+    "early_13_to_20": {
+      "mean_regret": {
+        "recipe": 0.4076227245665531,
+        "simple": 0.38385652323710434,
+        "pima": 0.3919651559235686,
+        "simple_map1": 0.38279348416471065,
+        "simple_map2": 0.38279348416471065,
+        "pima_map1": 0.3942834303611245,
+        "pima_map2": 0.3942834303611245
+      },
+      "optimum_hits_by_window_end": {
+        "recipe": 0,
+        "simple": 0,
+        "pima": 0,
+        "simple_map1": 0,
+        "simple_map2": 0,
+        "pima_map1": 0,
+        "pima_map2": 0
+      },
+      "gain": {
+        "pima_over_recipe": {
+          "mean": 0.015657568642984353,
+          "paired_start_ci95": [
+            -0.002551551300412125,
+            0.0472059827918093
+          ]
+        },
+        "pima_over_simple": {
+          "mean": -0.008108632686464279,
+          "paired_start_ci95": [
+            -0.01986164900867421,
+            0.001063039072393653
+          ]
+        },
+        "pima_over_mean_maps": {
+          "mean": 0.0023182744375558804,
+          "paired_start_ci95": [
+            0.0,
+            0.006954823312667641
+          ]
+        },
+        "pima_over_map1": {
+          "mean": 0.0023182744375558804,
+          "paired_start_ci95": [
+            0.0,
+            0.006954823312667641
+          ]
+        },
+        "pima_over_map2": {
+          "mean": 0.0023182744375558804,
+          "paired_start_ci95": [
+            0.0,
+            0.006954823312667641
+          ]
+        },
+        "simple_over_recipe": {
+          "mean": 0.023766201329448632,
+          "paired_start_ci95": [
+            0.0010628244668375215,
+            0.06472924628899605
+          ]
+        },
+        "simple_over_mean_maps": {
+          "mean": -0.001063039072393653,
+          "paired_start_ci95": [
+            -0.003189117217180959,
+            0.0
+          ]
+        },
+        "simple_over_map1": {
+          "mean": -0.001063039072393653,
+          "paired_start_ci95": [
+            -0.003189117217180959,
+            0.0
+          ]
+        },
+        "simple_over_map2": {
+          "mean": -0.001063039072393653,
+          "paired_start_ci95": [
+            -0.003189117217180959,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

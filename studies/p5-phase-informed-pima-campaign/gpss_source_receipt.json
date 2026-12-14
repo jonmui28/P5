@@ -1,0 +1,74 @@
+{
+  "scope": "Development-only E114 candidate environment from measured E108 archive. Holds one finite adaptive historical campaign.",
+  "source": {
+    "file": "ARCHIVED_GPSS_INPUT.npz",
+    "bytes": 4878334,
+    "sha256": "0faefde02108f9a06180e9904f18b4c76e2faf40e03850c50c6d508981102ac1"
+  },
+  "source_record": "https://zenodo.org/records/19396297",
+  "p5_archive_provenance": "https://github.com/jonmui28/P5/blob/main/studies/p5-gpss-long-horizon-xrd-replay/DATA_PROVENANCE.md",
+  "recipe_rows": 352,
+  "nominal_formula_groups": 284,
+  "known_independent_campaigns": 1,
+  "native_angle_channels": 8282,
+  "eligible_same_lot_records": 352,
+  "objective": "maximize log10 publisher-corrected room-temperature ionic conductivity in S/cm",
+  "physically_independent_repeats": "No eligible independently prepared exactly repeated total recipe in this deduplicated design archive.",
+  "repeat_based_phase_diagnostic": "unavailable",
+  "input": {
+    "public_recipe_npz": {
+      "file": "gpss_development_public.npz",
+      "bytes": 67086,
+      "sha256": "e28b6d6a3e25cf5bf6443f0bdbb4ca5cd0c17c0f79ea722b1ad675832a17d0d0"
+    },
+    "public_schema": {
+      "x": "E108 21 normalized nominal elemental fractions and a scaled target temperature",
+      "ids": "canonical publisher synthesis lot ID",
+      "blocks": "one known campaign only",
+      "formula_group": "same nominal normalized elemental composition",
+      "theta": "public calibrated instrument axis in degrees 2theta"
+    },
+    "evaluator_only_npz": {
+      "file": "gpss_development_evaluator.npz",
+      "bytes": 4872266,
+      "sha256": "e736147331e52282faf8011bc1806ab06490951acd1cb216f9cae0ccb67404cb"
+    },
+    "evaluator_schema": {
+      "ids": "same canonical keys/order as public file",
+      "y": "finite log10 conductivity",
+      "spectra": "native integer count spectra",
+      "angle": "native increasing 2theta angle grid in degrees"
+    },
+    "release_rule": "No evaluator values accompany the recipe model. It receives rows only through each trajectory's charged observation API."
+  },
+  "historical_batch_labels": {
+    "rows_with_numbered_batch": 263,
+    "rows_without_numbered_batch": 89,
+    "distinct_labels": 20,
+    "scope": "Historical batch numbers are available for part of the A-Lab campaign. They do not establish independently validated campaigns or matched repeat recipes. The policy bundle has one cohort label. Individual batch values, which are not fully available in the frozen E108 array, are not imputed."
+  },
+  "record_columns": [
+    "Bi",
+    "Ca",
+    "Cl",
+    "Co",
+    "Cr",
+    "Cu",
+    "Fe",
+    "Hf",
+    "In",
+    "Li",
+    "Mg",
+    "Mn",
+    "Nb",
+    "Ni",
+    "Sc",
+    "Sn",
+    "Ta",
+    "V",
+    "Y",
+    "Zn",
+    "Zr",
+    "target_synthesis_temperature_normalized_200_to_500_C"
+  ]
+}

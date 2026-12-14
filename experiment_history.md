@@ -424,3 +424,9 @@ Experiment 112 compared PCA1 and PCA1+PC2 on the two fixed Cr–Mn–O pools and
 Experiment 113 tested a fixed acquired-XRD optimizer in two previously unused measured hydrogen evolution archives and four historical optical-gap pools. Neither new archive showed a clear benefit over inputs-only Bayesian optimization and matched spectrum controls. The early cross-deposition rank diagnostic was zero on all 12 Au–Ir–Rh starts and unavailable on the single-deposition Ir–Pd–Pt–Rh–Ru archive. The study did not validate a dataset-selection rule.
 
 [Numbered report](experiments/0113-p5-measured-uncertain-coupling.md)
+
+## Experiment 114 development replay closed
+
+Experiment 114 completed 84 measured development trajectories on the 352-recipe GPSS archive. Each policy counted 12 shared initial observations within a 40-observation budget. Intact joint PIMA had mean final regret 0.11765 log10(S/cm), versus 0.12480 for recipe-only and 0.07892 for simple phase. Its final regret tied both mapped-spectrum controls on every start. The public TEXplorer SnSe record count was below the registered start size. Independent measured validation and the repeat-based condition remain open.
+
+[Numbered report](experiments/0114-p5-phase-informed-pima-campaign.md)

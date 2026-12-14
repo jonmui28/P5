@@ -1,0 +1,37 @@
+{
+  "experiment_number": 114,
+  "status": "development replay complete",
+  "texplorer_status": "insufficient public guest records",
+  "jobs": [
+    {
+      "id": "192277",
+      "input_archive_sha256": "07bfda11c4062c21f159bfbdda9c92001e36fa64084da0af1311b5c9b5c8526c"
+    },
+    {
+      "id": "192279",
+      "input_archive_sha256": "58fbbb006483eefa78889792028154cad1b6912042715c413e36ab8d9d1a0214"
+    }
+  ],
+  "initial_attempt": "Argument parsing failed before scientific execution.",
+  "recovery": "Changed the shell wrapper only.",
+  "completed_slurm_accounting": "192279|COMPLETED|0:0|00:00:10|4",
+  "starts": 12,
+  "paths": 84,
+  "observations": 3360,
+  "adaptive_observations": 2352,
+  "audited_model_input_spectral_positions": 51408,
+  "result_sha256": {
+    "start-0.json": "841a14ee27b3cfcf4d9a64a159bf36ce2a6988cc844261157d50d807112682e5",
+    "start-1.json": "5e60147185c393a3d7417c00c4d20355e04ad0bce0e0106b5a3ba138b8055aaa",
+    "start-10.json": "2cd642ed0e7b0b1eb4aaead212f47cf952b3d2c14e8e0c4bf5be106e91e9e75c",
+    "start-11.json": "f90cd3718ea57060e1fabea37eb730a21a4ef496739effcf061223dc86149cc2",
+    "start-2.json": "df4bca658b15a67541d2b4542f801906c2db28c01a5724c8316a55519a489a9c",
+    "start-3.json": "0e9e917af685d3dc36dfaafb1b0f08159b08099ff8cb61ff2bf1190fff26a9b4",
+    "start-4.json": "4523821e35cfa0125569488729bb82054991f0ebbbf4edf7ddca3f125145e44c",
+    "start-5.json": "5f57848dc784832025efd7afd70e51baded6928b6cae7080fac0d995bd0112d6",
+    "start-6.json": "3bdb41f9bc8955e49755e07a53e62b47d9940ceaeda5a3228348cdf48d6b5272",
+    "start-7.json": "ccb93c7775ebd157d142c149196d4095071218ed1f2926f26a3f4d59c46c0d2d",
+    "start-8.json": "9c94ea5856f9630a1769834e7824fe48d56e027fab03d294b12fbdd33bd2f756",
+    "start-9.json": "e08a18a85e4385f223210966275f31b04c6932b602172b25c64c2852e23a4b9c"
+  }
+}

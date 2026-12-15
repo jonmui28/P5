@@ -1,0 +1,89 @@
+{
+  "scope": "Frozen public precomputed records. No property values or diffraction arrays released by validation.",
+  "diffraction": {
+    "revision": "68aaa60d8c363e2d33912ee7d19845cd50d76d50",
+    "repository": "knc6/diffractgpt_dft"
+  },
+  "metadata": {
+    "doi": "10.6084/m9.figshare.6815699.v11",
+    "file_id": 64391379
+  },
+  "public_downloads": [
+    {
+      "name": "diffractgpt_train.json",
+      "url": "https://huggingface.co/datasets/knc6/diffractgpt_dft/resolve/68aaa60d8c363e2d33912ee7d19845cd50d76d50/train.json",
+      "bytes": 50907774,
+      "sha256": "c808319af4c484f95f8894851d247f0ed971b989885957760b9ef62c70ee4318",
+      "publisher_digest": "c808319af4c484f95f8894851d247f0ed971b989885957760b9ef62c70ee4318",
+      "publisher_digest_algorithm": "sha256"
+    },
+    {
+      "name": "diffractgpt_val.json",
+      "url": "https://huggingface.co/datasets/knc6/diffractgpt_dft/resolve/68aaa60d8c363e2d33912ee7d19845cd50d76d50/val.json",
+      "bytes": 5638843,
+      "sha256": "511f067456a4d529f756087c9192fb9911df7c0ab6b645653ca903149ae199d8",
+      "publisher_digest": null,
+      "publisher_digest_algorithm": null
+    },
+    {
+      "name": "jarvis_2025.zip",
+      "url": "https://ndownloader.figshare.com/files/64391379",
+      "bytes": 48447610,
+      "sha256": "f9e0a3309f0000d5de1ec9e49c93963109ea45e63f451103f8f6595d2eabf7f5",
+      "publisher_digest": "c3179161ef0d029cf1fa70da463aac6e",
+      "publisher_digest_algorithm": "md5"
+    }
+  ],
+  "counts": {
+    "diffractgpt_train": 73374,
+    "diffractgpt_val": 8152,
+    "diffractgpt_unique_ids": 81526,
+    "diffractgpt_id_collisions": 0,
+    "jarvis_rows": 93902,
+    "id_join_rows": 81526,
+    "id_formula_agrees": 81526,
+    "id_formula_and_peaks": 81526,
+    "id_formula_peaks_optb88vdw_finite_gap": 81526,
+    "complete_with_rounded_cell_and_ordered_elements": 54716,
+    "complete_with_rounded_periodic_coords": 54712,
+    "nominal_abo3_optb88vdw": 1943,
+    "nominal_abo3_complete_before_structure_or_duplicates": 1843,
+    "jarvis_unique_ids": 93902,
+    "jarvis_id_collisions": 0,
+    "joined_unique_ids": 81526,
+    "jarvis_ids_without_diffraction": 12376,
+    "diffraction_ids_without_jarvis": 0,
+    "nominal_abo3_complete_unique_formula": 705,
+    "nominal_abo3_complete_strict_pool": 632
+  },
+  "diffraction_duplicate_ids_by_split": {},
+  "target_finite_counts": {
+    "formation_energy_available": 81526
+  },
+  "known_initial_prototype_field_coverage": {
+    "initial_prototype": 0,
+    "prototype": 0,
+    "starting_structure": 0,
+    "initial_structure": 0
+  },
+  "primary_pool_shape": {
+    "definition": "ABO3 nominal reduced formula, two chemically distinct nonoxygen elements, OptB88vdW, one JVASP ID and one formula in entire pinned archive, verified published archived diffraction and rounded atomic record.",
+    "n": 632,
+    "by_existing_diffraction_split_not_independent_chemistry": {
+      "train": 563,
+      "val": 69
+    },
+    "distinct_nonoxygen_elements": 79,
+    "max_fixed_element_pool_size": 52,
+    "shared_nonoxygen_element_neighbor_count_range": [
+      3,
+      87
+    ],
+    "shared_nonoxygen_element_pairs": 12708,
+    "distinct_finite_gap_values": 113,
+    "strictly_positive_gap_count": 113,
+    "maximum_gap_tie_count_anonymous": 1
+  },
+  "selection_rule": "No property ranking or relaxed space group used to select candidates. Numeric target presence only. Full-archive reduced-formula collisions excluded.",
+  "ceiling_limit": "Capacity and anonymous variation alone do not demonstrate headroom against a composition-only optimizer. No search run or target preference selected."
+}

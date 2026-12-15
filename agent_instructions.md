@@ -2,7 +2,15 @@
 
 ## Standing research objective
 
-P5 aims to develop a structure-aware optimizer that improves real experimental campaigns. If the benefit is conditional, establish a criterion that an experimenter can measure before or early in a new campaign, and explain why it matters where the evidence allows. Use synthetic data that reflect real experimental measurements and acquisition timing to test mechanisms and stress-test the method. Validate any method or condition on held-out measured campaigns.
+P5 aims to develop a structure-aware optimizer for composition-controlled materials campaigns and identify early evidence that predicts when acquired structure can help. Explain why a condition matters where the eligible evidence allows. Distinguish results on precomputed benchmarks from validation in real experimental campaigns.
+
+## Required data for every future experiment
+
+Use only publicly accessible, previously calculated datasets for benchmark inputs and evaluation outcomes. Eligible examples include already published computational materials datasets, simulation outputs, and precomputed synthetic datasets. Each proposal must identify the public download or artifact, release or persistent identifier, what was calculated, and how the required structure and property records join. The plan reviewer verifies eligibility before execution. If suitable data are unavailable, record the gap and stop that proposal.
+
+Run offline replays, deterministic preprocessing and feature extraction, model fitting, controls, and analysis on eligible data. New synthesis, characterization, property measurements, private or unreleased datasets, fresh simulations that create benchmark outcomes, and locally generated synthetic benchmark datasets are outside scope. Calculate replay metrics and model predictions from the archived data as part of the experiment. Use public experimental measurements as historical context only unless the researcher expands data eligibility.
+
+The prospective Li–Zn–Zr–Cl 12-lot pilot is closed without execution. This data rule applies to every future design, review, execution, and follow-up. Earlier experiments remain historical evidence.
 
 ## Check the full experiment record before proposing a test
 
@@ -20,21 +28,21 @@ Define the materials problem, target property, and controllable composition doma
 
 Propose a different synthesis control only when a specific physical mechanism gives a reason to expect that acquired structure could better inform future choices. Explain how the control affects property-relevant structure and what can be learned before selecting an unmade recipe. Compare that rationale with the composition-only case.
 
-## Synthetic data grounded in measured campaigns
+## Mechanism studies using archived calculations
 
-Use existing synthetic datasets or generate new ones to identify and challenge conditions under which acquired structure improves composition-only optimization. Start with measured development archives. Match their nominal composition geometry, local structural variation, property scale and the timing of structure and property observations. For XRD, match the available angular grid and measured variation in background, peak positions, widths, intensities and noise as appropriate. Document which features and ranges are measured, and which are assumptions being stress-tested. Reserve independent measured campaigns for validation.
+Select publicly released precomputed benchmarks that capture relevant composition geometry, structural variation, property scale, and information available at each selection. Use existing variation or prespecified archived subsets to study how much structure explains property differences beyond composition and how well structure from observed recipes transfers to unseen recipes. Document which mechanisms the archived data actually cover. Keep hidden ground truth and unselected structural readouts in evaluator diagnostics.
 
-Vary two factors separately: how much structure explains property differences among nearby compositions beyond composition alone, and how well structure from measured recipes predicts those differences at new recipes. Include a case where a specimen's own XRD is informative and hidden-scan prediction is weak, and a case where structure is predictable but adds little property information. Use any true simulated phase, hidden scan or generating parameter only in evaluator diagnostics. Test early criteria from the counted starting data on unseen synthetic worlds. Judge campaign performance by full confirmed regret curves, with 12 matched counted starts, the registered early window of observations 13–20 and the primary endpoint at 40. Compare with a strong composition-only baseline and a paid-data control that demonstrably perturbs the structural information. Independent measured campaigns determine whether the proposed condition is actionable.
+Test early criteria on independent eligible held-out groups. Judge campaign performance by full confirmed regret curves, with 12 matched counted starts, the registered early window of observations 13–20 and the primary endpoint at 40. Compare with a strong composition-only baseline and a paid-data control that demonstrably perturbs the structural information.
 
 ## PIMA for structure-aware optimization
 
 Treat the physics-informed multimodal autoencoder (PIMA) as an eligible method for improving experimental synthesis optimization with structure. Consider phase-informed PIMA when the data support it, including studies of measurable conditions under which structure helps and the mechanisms behind those conditions.
 
-Judge PIMA using the standing optimization criteria on held-out measured campaigns. Compare confirmed regret at the registered endpoint of at most 40 matched synthesis/property observations and at prespecified earlier checkpoints. Give comparators the same counted initial property observations and relevant physical knowledge. Include a strong recipe-only baseline, a simple structural comparator when available, and matched spectral controls.
+Judge PIMA using the standing optimization criteria on held-out eligible replays. Compare confirmed regret at the registered endpoint of at most 40 matched synthesis/property observations and at prespecified earlier checkpoints. Give comparators the same counted initial property observations and relevant physical knowledge. Include a strong recipe-only baseline, a simple structural comparator when available, and matched spectral controls.
 
-Use campaign-only learning for the planned PIMA study and as the default P5 comparison. Count the common initial synthesis/property samples within the same campaign cap, including existing samples if used as initial observations. Fit and calibrate models on each policy's charged observations. Declare external physical knowledge and crystallographic references up front and share them across appropriate comparators. A measured archive can serve as a sealed replay environment. Release each row only as a charged initial observation or after the policy commits its selection.
+Use campaign-only learning for the planned PIMA study and as the default P5 comparison. Count the common initial synthesis/property samples within the same campaign cap, including existing samples if used as initial observations. Fit and calibrate models on each policy's charged observations. Declare external physical knowledge and crystallographic references up front and share them across appropriate comparators. An eligible public archive can serve as a sealed replay environment. Release each row only as a charged initial observation or after the policy commits its selection.
 
-Use spectral reconstruction and clustering to diagnose how the model works. The earlier PIMA screening decisions apply to the variants and metrics tested there. Use experimentally grounded synthetic data to probe mechanisms and stress-test the method. Measured campaigns determine whether to recommend the method or a condition for using structure.
+Use spectral reconstruction and clustering to diagnose how the model works. The earlier PIMA screening decisions apply to the variants and metrics tested there. Use eligible precomputed benchmarks to probe mechanisms and stress-test the method. Describe how directly each benchmark supports applying the method or condition to an experimental campaign.
 
 ## Experiment 117 closed
 

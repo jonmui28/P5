@@ -1,12 +1,10 @@
 # P5 current research direction
 
-## Sub-goal — Identify conditions with experimentally grounded synthetic data
+## Current data rule — Public precomputed datasets
 
-Start by reusing or adapting a synthetic generator for composition-only campaigns with fixed processing. Use GPSS at 400 °C to anchor raw diffraction variability and the scale and spatial variation of conductivity. Use W–Re–Os to anchor the geometry of a dense nominal-composition grid, the frequency of local phase changes and hardness differences. W–Re–Os provides phase labels for this purpose. Document unmeasured quantities, including independent preparation variability where repeats are unavailable, as sensitivity ranges. [GPSS replay](experiments/0115-p5-gpss-400c-whole-pattern.md) · [W–Re–Os qualification](studies/p5-wreos-phase-label/QUALIFICATION.md)
+Every future P5 experiment uses existing publicly accessible calculated data and runs as an offline analysis or replay. Screen public computational, simulation, or precomputed synthetic releases for the structural inputs, target outcomes, provenance, and independent groups that the question requires. Use historical experimental studies to interpret relevance. The prospective Li–Zn–Zr–Cl physical repeat-lot pilot is closed without execution. [Standing agent requirements](agent_instructions.md#required-data-for-every-future-experiment)
 
-Start with matched synthetic campaign families that vary the strength of the local structure–property relationship and the predictability of the relevant structural signal at an unmade recipe. Cross low and high values of these factors so a structural readout can explain existing measurements yet offer little help for choosing new compositions. Hold the candidate domain, paid observation schedule and baseline comparisons fixed. Include a composition-dominated or independent-structure case. Check that the simulated XRD and property behavior still span plausible measured ranges. Use synthetic ground truth to diagnose the bottleneck, then test a candidate early rule that uses only the first 12 counted observations and evaluates held-out comparisons with their scans hidden. Use regret over observations 13–20 and at 40 to determine whether those diagnostics predict a real advantage in the simulated campaigns.
-
-Evaluate the early rule on synthetic worlds outside the design set. Freeze the rule and its practical threshold for testing on independent measured campaigns, beginning with a qualified fixed-process composition series that spans a structural transition. Use the measured validation to judge whether the condition is usable in experimental work.
+Use eligible held-out groups to evaluate whether early structural information predicts an advantage over composition-only selection. Keep the registered information boundary and matched budgets, and evaluate complete regret curves including observations 13–20 and 40. When eligible public archives lack the coverage or variation required to test a condition, document the evidence gap.
 
 ## Garel source qualification closed
 

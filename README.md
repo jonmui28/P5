@@ -1,8 +1,6 @@
 # P5 — Structural information for Bayesian optimization
 
-P5 aims to develop a structure-aware optimizer that improves real experimental campaigns. If the benefit is conditional, establish a criterion that an experimenter can measure before or early in a new campaign, and explain why it matters where the evidence allows. Use synthetic data that reflect real experimental measurements and acquisition timing to test mechanisms and stress-test the method. Validate any method or condition on held-out measured campaigns. [Current research direction](RESEARCH_DIRECTION.md)
-
-A synthetic-data sub-goal uses measured archives to build or select realistic simulations, isolate when acquired structure can help a composition campaign, and propose early diagnostics for independent measured validation. [Synthetic-data research direction](RESEARCH_DIRECTION.md#sub-goal--identify-conditions-with-experimentally-grounded-synthetic-data)
+P5 aims to develop a structure-aware optimizer for composition-controlled materials campaigns and identify early evidence that predicts when acquired structure can help. Every future P5 experiment uses publicly available, previously calculated data. The project uses offline replays to test methods and conditions on independent eligible groups under matched observation budgets. The prospective 12-lot physical pilot is closed without execution. [Current research direction](RESEARCH_DIRECTION.md) · [Agent data requirements](agent_instructions.md#required-data-for-every-future-experiment)
 
 ## Current status
 

@@ -1,0 +1,166 @@
+{
+  "experiment": 118,
+  "registered_target": {
+    "field": "formation_energy_peratom",
+    "method": "OptB88vdW",
+    "unit": "eV/atom",
+    "goal": "minimize"
+  },
+  "archived_peaks": "Published DiffractGPT simulated Cu K-alpha rounded 2theta degrees and relative intensity, source order, zero-padded.",
+  "prior_audit_sha256": {
+    "qualify_jarvis.py": "f07850c7c751336b14932273c0304ada3f9e822dd1cd4b1f69e83adbf96d143b",
+    "jarvis_public_nominal_pool.json": "382b56c2e98159c29aa72c9928314495fa5c05b40b8f0d526f405134928d26f6",
+    "jarvis_candidate_provenance.json": "bdc773de0147fb3a9b33ae4049b7b8a31e4bbcfff6c9aa0e82c55f5c2abde51f",
+    "public_download_receipt.json": "4dbfab55060107b786952460a3cf2a73c72249af6325499eccf2aca3bde213f5"
+  },
+  "public_sources": [
+    {
+      "name": "diffractgpt_train.json",
+      "url": "https://huggingface.co/datasets/knc6/diffractgpt_dft/resolve/68aaa60d8c363e2d33912ee7d19845cd50d76d50/train.json",
+      "bytes": 50907774,
+      "sha256": "c808319af4c484f95f8894851d247f0ed971b989885957760b9ef62c70ee4318",
+      "publisher_digest": "c808319af4c484f95f8894851d247f0ed971b989885957760b9ef62c70ee4318",
+      "publisher_digest_algorithm": "sha256"
+    },
+    {
+      "name": "diffractgpt_val.json",
+      "url": "https://huggingface.co/datasets/knc6/diffractgpt_dft/resolve/68aaa60d8c363e2d33912ee7d19845cd50d76d50/val.json",
+      "bytes": 5638843,
+      "sha256": "511f067456a4d529f756087c9192fb9911df7c0ab6b645653ca903149ae199d8",
+      "publisher_digest": null,
+      "publisher_digest_algorithm": null
+    },
+    {
+      "name": "jarvis_2025.zip",
+      "url": "https://ndownloader.figshare.com/files/64391379",
+      "bytes": 48447610,
+      "sha256": "f9e0a3309f0000d5de1ec9e49c93963109ea45e63f451103f8f6595d2eabf7f5",
+      "publisher_digest": "c3179161ef0d029cf1fa70da463aac6e",
+      "publisher_digest_algorithm": "md5"
+    }
+  ],
+  "cohorts": {
+    "alkaline_transition": 98,
+    "lanthanide_transition": 75
+  },
+  "nominal_chemistry_groups": {
+    "group_1_2_metals": [
+      "Ba",
+      "Be",
+      "Ca",
+      "Cs",
+      "Fr",
+      "K",
+      "Li",
+      "Mg",
+      "Na",
+      "Ra",
+      "Rb",
+      "Sr"
+    ],
+    "lanthanides": [
+      "Ce",
+      "Dy",
+      "Er",
+      "Eu",
+      "Gd",
+      "Ho",
+      "La",
+      "Lu",
+      "Nd",
+      "Pm",
+      "Pr",
+      "Sm",
+      "Tb",
+      "Tm",
+      "Yb"
+    ],
+    "transition_set": [
+      "Ag",
+      "Au",
+      "Bh",
+      "Cd",
+      "Cn",
+      "Co",
+      "Cr",
+      "Cu",
+      "Db",
+      "Ds",
+      "Fe",
+      "Hf",
+      "Hg",
+      "Hs",
+      "Ir",
+      "Mn",
+      "Mo",
+      "Mt",
+      "Nb",
+      "Ni",
+      "Os",
+      "Pd",
+      "Pt",
+      "Re",
+      "Rf",
+      "Rg",
+      "Rh",
+      "Ru",
+      "Sc",
+      "Sg",
+      "Ta",
+      "Tc",
+      "Ti",
+      "V",
+      "W",
+      "Y",
+      "Zn",
+      "Zr"
+    ]
+  },
+  "join": "Exact unique JVASP ID, equal nominal and atomic formula, OptB88vdW, rounded cell and ordered species plus fractional coordinates modulo periodic translations, selected formula unique in entire source release.",
+  "availability_only_counts": {
+    "strict_nominal_manifest": 632,
+    "complete_registered_target_and_peak_list": 173,
+    "eligible_rows_dropped_for_target_or_peaks": 0
+  },
+  "inputs_sha256": {
+    "public.npz": "1de636d1207d27509b42cb8bbcd472a532833b2d1dd17ae7ff3a821593c4aeda",
+    "evaluator.npz": "884cbb7d7169cb6e54b12849a21d1bc8cd6ac0708f58e9fa65be54c7c36afd12"
+  },
+  "array_schema": {
+    "public.npz": {
+      "ids": [
+        173
+      ],
+      "stratum": [
+        173
+      ],
+      "pair": [
+        173,
+        2
+      ],
+      "x": [
+        173,
+        118
+      ]
+    },
+    "evaluator.npz": {
+      "ids": [
+        173
+      ],
+      "y": [
+        173
+      ],
+      "peaks": [
+        173,
+        20,
+        2
+      ]
+    }
+  },
+  "custody": {
+    "public_ids": "SHA-256 over a fixed namespace and sorted nominal atomic numbers, sorted by opaque ID.",
+    "public_features": "Only nominal chemistry and its cohort. A column k in x is atomic fraction for Z=k+1.",
+    "evaluator_only": "Target and archived peaks. No published source ID, split, per-row availability or targets are included in the public input.",
+    "target_inspection": "Automated alignment and finite checks only. No property magnitudes, performance, or targets per row are reported."
+  }
+}

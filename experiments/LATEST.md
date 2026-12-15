@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 117: When can acquired structure guide composition optimization? A calibrated synthetic study](0117-p5-synthetic-structure-conditions.md)
+[Experiment 118: Archived diffraction in nominal ABO₃ formation-energy optimization](0118-p5-jarvis-formation-energy-xrd.md)
 
 Recorded status: `science_complete`.
 

@@ -12,6 +12,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 118 closed
+
+Experiment 118 replayed archived diffraction in two JARVIS nominal ABO₃ chemistry strata, with 173 distinct formulas and 96 matched search trajectories. Correctly paired peaks changed mean regret over observations 13–20 by −0.000528 eV/atom versus composition only [−0.004957, +0.003901]. Every policy reached the archive minimum by observation 40 on all 24 starts. Formation-energy contrast error increased with the tested structural representation both when held-out peaks were supplied and when they were hidden. The replay yielded no evidence of an archive-search advantage or a transferable early dataset rule.
+
+[Numbered report](experiments/0118-p5-jarvis-formation-energy-xrd.md)
+
 ## Experiment 117 closed
 
 Experiment 117 used 64 matched synthetic families on the W–Re–Os composition grid with GPSS-calibrated diffraction scales. Strong property relevance and cross-recipe structural transfer produced an early gain of +0.02788 target SD with a simultaneous interval spanning zero, and a terminal gain of −0.03221 [−0.09575, +0.02019] versus composition alone. The registered practical terminal gain of 0.05 target SD was excluded for this design. The frozen 12-sample rule also failed to improve held-out synthetic campaigns. A usable condition for measured campaigns remains unestablished.

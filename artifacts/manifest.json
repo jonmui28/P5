@@ -510,6 +510,12 @@
       "bytes": 1067326,
       "sha256": "c75327dcf226e354920eb1af196ea6c5d9cb568d653aea7742201c9f1883af7e",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0118-p5-jarvis-formation-energy-xrd.zip",
+      "bytes": 387550,
+      "sha256": "8bb07ad442e4f536971ffeabcd98f09cea72aca41000b64316ddd2ee6d9983ec",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -11212,6 +11218,116 @@
       "path": "studies/p5-synthetic-structure-conditions/result_sha256.txt",
       "bytes": 1476,
       "sha256": "935259e2e76bfeeb15bbf59b0e128a553bd74b390f6470fd68113ebcbbdf14e0"
+    },
+    {
+      "path": "experiments/0118-p5-jarvis-formation-energy-xrd.md",
+      "bytes": 6299,
+      "sha256": "4064c6b6e61bd95e084cef531a72d024b94bae301a76dd76aba75c2f1126d350"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/FINDINGS.md",
+      "bytes": 5607,
+      "sha256": "98fcc1345a89f08cd5e162fa9eb3e42ed61107267d7309a3d76499c51ed44507"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/STATUS.md",
+      "bytes": 624,
+      "sha256": "1b1fce27e67f0cd0bcb63ae158337c1a6b6717d307014d74af719da299c806d0"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/PLAN_REVIEW.md",
+      "bytes": 1397,
+      "sha256": "dd616f358de7ecf5fa4093996dd940cc034741b7cdbc129731746fce2c36391a"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/POST_RUN_REVIEW.md",
+      "bytes": 3169,
+      "sha256": "c099ebac630b5de54a65df9cc961dccb92e0a5cc36ddfe0aafe75225bc54a419"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/DATA_INTAKE.md",
+      "bytes": 2726,
+      "sha256": "1e668758e0e72b44a35faf74bbfa992ed760b78f05cc3db5621387f60632ac3f"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/DATA_RECEIPT.json",
+      "bytes": 4547,
+      "sha256": "634d55b2a35e09b47d7c2941b859121c0c5470af9e21e4dbd94380d671d58454"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/registration.json",
+      "bytes": 15929,
+      "sha256": "3848d4c87258ad5b2250494fd1cdbf86905b2be8ab74c4764aa79f5535f0873d"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/preflight.json",
+      "bytes": 24367,
+      "sha256": "63d98c074c8780ad9b9b70708f0495156d2644e83479c751f48f6df76941f3ee"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/summary.json",
+      "bytes": 16143,
+      "sha256": "ffb7c709318c9d9d0e5fbd58d5017352cd852e06badc9c3d2f3592098e37439f"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/scheduler.json",
+      "bytes": 445,
+      "sha256": "5b8f1cc164d6471bb98a91a571b8835b63d7e7987a61712dab5070a6149cdc59"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/slurm_completed.txt",
+      "bytes": 35,
+      "sha256": "3f2897f3c09a1d58a1ad1c149decd9277224f7dcebc378f802884bc41bc23f2c"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/launch_sha256.txt",
+      "bytes": 633,
+      "sha256": "90d952d19825c07699ec05721b614ceeabb9326f6bc43ef18926b61044917371"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/results_tar_sha256.txt",
+      "bytes": 81,
+      "sha256": "6c81d853f5c4619d17db102d7b0e7ac0ae0c0629a85cd3982d982a162698fe1d"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/figure_sha256.txt",
+      "bytes": 86,
+      "sha256": "92dd4eb45bdcf0f600a0c9e1ec3b94567e54511613de6a93e6df3dad0a2b5d60"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/campaign_regret.png",
+      "bytes": 118579,
+      "sha256": "861a44ee6623204c25c41ee703acd01c9fad086e940d7a69bca5e704bcc0414e"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/prepare_inputs.py",
+      "bytes": 12383,
+      "sha256": "1ef69fd74fd6df58a0f08ec9b80b9230c8da0c4d78424969e3b94901b9b1b827"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/model.py",
+      "bytes": 11000,
+      "sha256": "1d2c8e3219a365b58b3413236278301602713df9aac33e8ff7f96ba59c67252c"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/replay.py",
+      "bytes": 16185,
+      "sha256": "0e280fc914cea5168740ed37dfe71e1cbdfbf15c53dc297f38ff8682db50bfff"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/test_replay.py",
+      "bytes": 5537,
+      "sha256": "220262c15c7ee5bb76f4167fe4a026b1bcb4153df9b6340b5702b9dd6568a145"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/analyze.py",
+      "bytes": 9956,
+      "sha256": "49380078c0c436d6e2b4bd10af148a06b5d09e889ffc9efb4a68394828c04ae6"
+    },
+    {
+      "path": "studies/p5-jarvis-formation-energy-xrd/locust_job.sh",
+      "bytes": 1041,
+      "sha256": "c998fbd473ec06690824d4170e4f29ef009a7623a13b611428a5f4c2b0d113a0"
     }
   ],
   "archive_hash_algorithm": "sha256",

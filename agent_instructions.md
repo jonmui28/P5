@@ -4,6 +4,14 @@
 
 P5 aims to develop a structure-aware optimizer that improves real experimental campaigns. If the benefit is conditional, establish a criterion that an experimenter can measure before or early in a new campaign, and explain why it matters where the evidence allows. Use synthetic data that reflect real experimental measurements and acquisition timing to test mechanisms and stress-test the method. Validate any method or condition on held-out measured campaigns.
 
+## Check the full experiment record before proposing a test
+
+Before suggesting a next experiment, screen the complete P5 record, including the numbered reports under `experiments/`, the project history, and relevant study designs and code. The numbered index helps navigation. Include reports outside that index and earlier unnumbered work. Consider successful, null, inconclusive, and stopped studies, and identify comparable designs by how they work even when their names differ. Distinguish a scientific result from an implementation, data-access, or execution stop.
+
+For each proposal, cite the closest experiment numbers and explain what those experiments established, which question remains open, and how the proposed comparison would answer it. Compare the mechanism, information available to each policy, data lineage, initialization, budget, controls, and registered outcomes. Reuse archived evidence or existing trajectories when they can answer the question. Remove redundant tests before presenting recommendations. Label deliberate replications and state what independent validation or uncertainty they address.
+
+The next-step proposer and experimental designer do this check before presenting a test. The plan reviewer verifies it independently and requests revision for unresolved overlap or unsupported novelty. The factory history packet includes numbered report excerpts and the project narrative. Use the full source reports for the closest matches when available. Flag gaps in the evidence when the overlap cannot be resolved. The coordinator refreshes the packet from current reports before planning when the catalog has changed.
+
 ## Composition as the synthesis control
 
 Use nominal composition as the sole adjustable synthesis input in P5's primary experiments. Hold processing settings such as firing temperature, dwell, and route fixed within each comparison. Use production and measurement metadata to assess comparability and variability. Give every policy the same known composition inputs and observation budget.

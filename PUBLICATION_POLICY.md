@@ -46,3 +46,12 @@ Normal publication does not stage unrelated work, push unrelated unpublished
 commits, guess a destination branch, merge divergent history or force-push.
 An explicit `experiment report --local-only` is for draft preparation; it does
 not satisfy the final publication requirement.
+
+## Keep the planning history current
+
+Refresh the factory history packet after writing a numbered report and before custom study synchronization. Refresh it again before automated planning if any numbered or historical report changed. The packet includes all numbered reports with status and a source excerpt, alongside the project history. The factory passes both the standing objective and this evidence to its project roles. [Full-history review instructions](agent_instructions.md#check-the-full-experiment-record-before-proposing-a-test)
+
+```powershell
+python scripts/refresh_research_evidence.py
+python scripts/refresh_research_evidence.py --check
+```

@@ -1,0 +1,823 @@
+{
+  "registration_sha256": "c4111ac39114f108a9ee998e0f2c8a98d71093909bcbd94f4680e412c02162db",
+  "counts": {
+    "adaptive_choices": 1344,
+    "trajectories": 48,
+    "adaptive_phase_assignments": 25704,
+    "diagnostic_phase_assignments": 17136,
+    "same_history_prefixes": 336,
+    "prefixes_with_different_donors": 129,
+    "prefixes_with_different_phase_assignments": 36,
+    "adequate_starts": 2
+  },
+  "maximum_ei_score_absolute_error": 7.757683384568281e-15,
+  "minimum_top_two_ei_gap": 4.759915889968047e-06,
+  "endpoints": {
+    "early_13_to_20": {
+      "mean_regret": {
+        "recipe": 82.48958333333333,
+        "phase": 142.04166666666666,
+        "phase_map1": 141.57291666666666,
+        "phase_map2": 141.33333333333334
+      },
+      "optimum_hits": {
+        "recipe": 0,
+        "phase": 0,
+        "phase_map1": 1,
+        "phase_map2": 1
+      },
+      "over_recipe": {
+        "mean": -59.552083333333336,
+        "pointwise_ci": [
+          -158.76067708333332,
+          1.0317708333332878
+        ],
+        "simultaneous_ci": [
+          -198.52115885416669,
+          4.010416666666667
+        ]
+      },
+      "over_average_maps": {
+        "mean": -0.5885416666666666,
+        "pointwise_ci": [
+          -4.916666666666667,
+          2.6302083333333335
+        ],
+        "simultaneous_ci": [
+          -6.416666666666667,
+          3.3333333333333335
+        ]
+      }
+    },
+    "terminal_40": {
+      "mean_regret": {
+        "recipe": 14.833333333333334,
+        "phase": 11.666666666666666,
+        "phase_map1": 13.333333333333334,
+        "phase_map2": 13.5
+      },
+      "optimum_hits": {
+        "recipe": 3,
+        "phase": 2,
+        "phase_map1": 2,
+        "phase_map2": 1
+      },
+      "over_recipe": {
+        "mean": 3.1666666666666665,
+        "pointwise_ci": [
+          -0.3333333333333333,
+          8.166666666666666
+        ],
+        "simultaneous_ci": [
+          -0.5,
+          9.666666666666666
+        ]
+      },
+      "over_average_maps": {
+        "mean": 1.75,
+        "pointwise_ci": [
+          -0.16666666666666666,
+          5.166666666666667
+        ],
+        "simultaneous_ci": [
+          -0.25,
+          6.833333333333333
+        ]
+      }
+    }
+  },
+  "same_history_coverage": [
+    {
+      "seed": 116101,
+      "phase_map1": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "30": {
+            "paid": 30,
+            "moved": 28,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          }
+        }
+      },
+      "phase_map2": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "30": {
+            "paid": 30,
+            "moved": 28,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": 116102,
+      "phase_map1": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 0,
+            "distinct_phase_transitions": 0
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 0,
+            "distinct_phase_transitions": 0
+          },
+          "30": {
+            "paid": 30,
+            "moved": 28,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "39": {
+            "paid": 39,
+            "moved": 36,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 1
+          }
+        }
+      },
+      "phase_map2": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 0,
+            "distinct_phase_transitions": 0
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 0,
+            "distinct_phase_transitions": 0
+          },
+          "30": {
+            "paid": 30,
+            "moved": 28,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "39": {
+            "paid": 39,
+            "moved": 36,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": 116103,
+      "phase_map1": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 0,
+            "distinct_phase_transitions": 0
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 0,
+            "distinct_phase_transitions": 0
+          },
+          "30": {
+            "paid": 30,
+            "moved": 26,
+            "phase_changed": 0,
+            "distinct_phase_transitions": 0
+          },
+          "39": {
+            "paid": 39,
+            "moved": 36,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          }
+        }
+      },
+      "phase_map2": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 0,
+            "distinct_phase_transitions": 0
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 0,
+            "distinct_phase_transitions": 0
+          },
+          "30": {
+            "paid": 30,
+            "moved": 26,
+            "phase_changed": 0,
+            "distinct_phase_transitions": 0
+          },
+          "39": {
+            "paid": 39,
+            "moved": 36,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": 116104,
+      "phase_map1": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 20,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "30": {
+            "paid": 30,
+            "moved": 30,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          }
+        }
+      },
+      "phase_map2": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 20,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "30": {
+            "paid": 30,
+            "moved": 30,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          }
+        }
+      }
+    },
+    {
+      "seed": 116105,
+      "phase_map1": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "30": {
+            "paid": 30,
+            "moved": 28,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "39": {
+            "paid": 39,
+            "moved": 36,
+            "phase_changed": 6,
+            "distinct_phase_transitions": 2
+          }
+        }
+      },
+      "phase_map2": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "30": {
+            "paid": 30,
+            "moved": 28,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "39": {
+            "paid": 39,
+            "moved": 36,
+            "phase_changed": 6,
+            "distinct_phase_transitions": 2
+          }
+        }
+      }
+    },
+    {
+      "seed": 116106,
+      "phase_map1": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 16,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "30": {
+            "paid": 30,
+            "moved": 26,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "39": {
+            "paid": 39,
+            "moved": 36,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          }
+        }
+      },
+      "phase_map2": {
+        "passed": true,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 16,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "30": {
+            "paid": 30,
+            "moved": 26,
+            "phase_changed": 6,
+            "distinct_phase_transitions": 2
+          },
+          "39": {
+            "paid": 39,
+            "moved": 36,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          }
+        }
+      }
+    },
+    {
+      "seed": 116107,
+      "phase_map1": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "30": {
+            "paid": 30,
+            "moved": 28,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          }
+        }
+      },
+      "phase_map2": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "30": {
+            "paid": 30,
+            "moved": 28,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          }
+        }
+      }
+    },
+    {
+      "seed": 116108,
+      "phase_map1": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 20,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "30": {
+            "paid": 30,
+            "moved": 30,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          }
+        }
+      },
+      "phase_map2": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 20,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "30": {
+            "paid": 30,
+            "moved": 30,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          }
+        }
+      }
+    },
+    {
+      "seed": 116109,
+      "phase_map1": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 0,
+            "distinct_phase_transitions": 0
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 0,
+            "distinct_phase_transitions": 0
+          },
+          "30": {
+            "paid": 30,
+            "moved": 28,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 1
+          }
+        }
+      },
+      "phase_map2": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 0,
+            "distinct_phase_transitions": 0
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "30": {
+            "paid": 30,
+            "moved": 28,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": 116110,
+      "phase_map1": {
+        "passed": true,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 8,
+            "distinct_phase_transitions": 2
+          },
+          "30": {
+            "paid": 30,
+            "moved": 28,
+            "phase_changed": 8,
+            "distinct_phase_transitions": 2
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 10,
+            "distinct_phase_transitions": 2
+          }
+        }
+      },
+      "phase_map2": {
+        "passed": true,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "20": {
+            "paid": 20,
+            "moved": 18,
+            "phase_changed": 8,
+            "distinct_phase_transitions": 2
+          },
+          "30": {
+            "paid": 30,
+            "moved": 28,
+            "phase_changed": 8,
+            "distinct_phase_transitions": 2
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 10,
+            "distinct_phase_transitions": 2
+          }
+        }
+      }
+    },
+    {
+      "seed": 116111,
+      "phase_map1": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 20,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "30": {
+            "paid": 30,
+            "moved": 30,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          }
+        }
+      },
+      "phase_map2": {
+        "passed": false,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 2,
+            "distinct_phase_transitions": 1
+          },
+          "20": {
+            "paid": 20,
+            "moved": 20,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "30": {
+            "paid": 30,
+            "moved": 30,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "39": {
+            "paid": 39,
+            "moved": 38,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          }
+        }
+      }
+    },
+    {
+      "seed": 116112,
+      "phase_map1": {
+        "passed": true,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "20": {
+            "paid": 20,
+            "moved": 20,
+            "phase_changed": 6,
+            "distinct_phase_transitions": 2
+          },
+          "30": {
+            "paid": 30,
+            "moved": 30,
+            "phase_changed": 6,
+            "distinct_phase_transitions": 2
+          },
+          "39": {
+            "paid": 39,
+            "moved": 36,
+            "phase_changed": 6,
+            "distinct_phase_transitions": 2
+          }
+        }
+      },
+      "phase_map2": {
+        "passed": true,
+        "checkpoints": {
+          "12": {
+            "paid": 12,
+            "moved": 12,
+            "phase_changed": 4,
+            "distinct_phase_transitions": 2
+          },
+          "20": {
+            "paid": 20,
+            "moved": 20,
+            "phase_changed": 6,
+            "distinct_phase_transitions": 2
+          },
+          "30": {
+            "paid": 30,
+            "moved": 30,
+            "phase_changed": 6,
+            "distinct_phase_transitions": 2
+          },
+          "39": {
+            "paid": 39,
+            "moved": 36,
+            "phase_changed": 6,
+            "distinct_phase_transitions": 2
+          }
+        }
+      }
+    }
+  ]
+}

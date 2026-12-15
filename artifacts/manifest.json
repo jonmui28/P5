@@ -498,6 +498,12 @@
       "bytes": 183952,
       "sha256": "59f481a9b609af8c8a254e8ea94871e0ed6ffbc07e85f0ddee1c07e4bcb0b88d",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0116-p5-wreos-phase-label.zip",
+      "bytes": 190134,
+      "sha256": "0cd1ba31f0122dbb7c54a6f0ea98c0098edfed80c8f1d48c66d9c0fe7038cbd1",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -10980,6 +10986,106 @@
       "path": "studies/p5-gpss-400c-whole-pattern/result_sha256.txt",
       "bytes": 1046,
       "sha256": "e05467a16da3b2b50673d8e3296a5b4d7e8a47c9dfc3e4ac800981aef350cc9a"
+    },
+    {
+      "path": "experiments/0116-p5-wreos-phase-label.md",
+      "bytes": 4445,
+      "sha256": "fe83181ee2bfca205c16060dc69d7e4452c26572495e1c420b8485a6ea9c2abf"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/ANALYSIS_PLAN.md",
+      "bytes": 3903,
+      "sha256": "a92662094600d647a51cd603c9e2a9afb5e0ab4338277070193bae47d03f5afa"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/analyze.py",
+      "bytes": 13200,
+      "sha256": "6090834fc375ec7b81e583f372feeeb07714ae4f1010b718ec4acf30dd9ef8d7"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/launch_sha256.txt",
+      "bytes": 718,
+      "sha256": "4c65fa77e8c5ec08dd6684ad0b0a8840eb5bb2f47a8be7aa578dca40ef010716"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/locust_job.sh",
+      "bytes": 691,
+      "sha256": "19f9507be382029d1caef2a9485c37c6739feb918e3109d27442cb271f6ea83b"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/model.py",
+      "bytes": 6831,
+      "sha256": "48d0a9be9097b53492bfb2844cd8eb72cea6c2ed5a5364d08a8827ea5b0f1b47"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/registration.json",
+      "bytes": 17848,
+      "sha256": "c4111ac39114f108a9ee998e0f2c8a98d71093909bcbd94f4680e412c02162db"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/replay.py",
+      "bytes": 15906,
+      "sha256": "fd32e3ff26c1e7691474c8ac9b1df993b23c70f43e4e4379fc21cee0a386ad83"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/source_receipt.json",
+      "bytes": 2882,
+      "sha256": "2ac18a173a0a5087c421c7e7fa737f43427cea09bb57207b3390fea73531b7d5"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/FINDINGS.md",
+      "bytes": 3955,
+      "sha256": "7c3459f9a24cc8f1900a596797c0f947030b63a986447dcbb94c453556161f4a"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/POST_RUN_REVIEW.md",
+      "bytes": 2925,
+      "sha256": "a8a684bffa011ce910ac7495b0ca7579f3474b4459a25911d605665ce528f1e6"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/campaign_regret.png",
+      "bytes": 101120,
+      "sha256": "064722a5103b6b63666f7d45f60470e3b7411b07112255c072fd22d6425ef1ae"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/summary.json",
+      "bytes": 8841,
+      "sha256": "f004128bf4e28e11dccba5b99d03df320b465854627d552177873c830d9a9cf2"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/QUALIFICATION.md",
+      "bytes": 7694,
+      "sha256": "e05fe9bfaf26ebad9564e56001a353fb9476b6de8f0e655145d59625be59871d"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/qualify_wreos.py",
+      "bytes": 11299,
+      "sha256": "422ea84d01f8f8c0835b0b1600a70572c4346dbaaaf5d4ba08899b1d015316a1"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/test_replay.py",
+      "bytes": 7191,
+      "sha256": "d8aae3088570f1981d8688fc7a75180e022b0aaa8c9e54da4c2fd3887a11295d"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/scheduler.json",
+      "bytes": 250,
+      "sha256": "d7b7b41f58ae1de8b380045233c0771256c7a838b094db88f393f06b47aab510"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/slurm_completed.txt",
+      "bytes": 33,
+      "sha256": "cfe45e884713ab7ed2c7c4ef80b29270cbfc13f133b105068676aaef6b93e00d"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/result_sha256.txt",
+      "bytes": 1046,
+      "sha256": "b6fce965893738887ce35b119044186206f94f7c0dfbdf7a00be0694c86efb78"
+    },
+    {
+      "path": "studies/p5-wreos-phase-label/independent_audit_receipt.json",
+      "bytes": 20626,
+      "sha256": "70bc9811be0c4b751ccbd49ac421aecc00e9853218b48a33075784199bfd852d"
     }
   ],
   "archive_hash_algorithm": "sha256",

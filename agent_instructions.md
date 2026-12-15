@@ -22,6 +22,12 @@ Use campaign-only learning for the planned PIMA study and as the default P5 comp
 
 Use spectral reconstruction and clustering to diagnose how the model works. The earlier PIMA screening decisions apply to the variants and metrics tested there. Use experimentally grounded synthetic data to probe mechanisms and stress-test the method. Measured campaigns determine whether to recommend the method or a condition for using structure.
 
+## Experiment 116 closed
+
+Experiment 116 replayed 496 fixed-process W–Re–Os compositions with published XRD phase labels and Vickers hardness. Intact phase-assisted BO lowered mean terminal regret from 14.83 to 11.67 HV with a simultaneous interval on improvement of [−0.50, +9.67] HV. It had higher mean regret over observations 13–20 (142.04 versus 82.49 HV). Local swaps passed the phase-change convention on 2 of 12 starts. A phase-specific benefit and a dataset selection rule remain unestablished.
+
+[Numbered report](experiments/0116-p5-wreos-phase-label.md)
+
 ## Experiment 115 development replay closed
 
 Experiment 115 compared composition-only Bayesian optimization with whole-pattern XRD at a fixed 400 °C firing setpoint on 167 GPSS compositions. Intact XRD reduced mean regret over observations 13–20 from 0.16504 to 0.12922 log₁₀(S/cm). The simultaneous interval on direct improvement was [−0.01139, +0.08924], below the registered 0.10 practical benchmark at its upper end. Every arm found the archive optimum on all 12 starts by observation 40. The reused archive and sparse validated phase annotations leave the dataset condition open.

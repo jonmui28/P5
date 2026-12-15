@@ -2,6 +2,8 @@
 
 P5 aims to develop a structure-aware optimizer that improves real experimental campaigns. If the benefit is conditional, establish a criterion that an experimenter can measure before or early in a new campaign, and explain why it matters where the evidence allows. Use synthetic data that reflect real experimental measurements and acquisition timing to test mechanisms and stress-test the method. Validate any method or condition on held-out measured campaigns. [Current research direction](RESEARCH_DIRECTION.md)
 
+A synthetic-data sub-goal uses measured archives to build or select realistic simulations, isolate when acquired structure can help a composition campaign, and propose early diagnostics for independent measured validation. [Synthetic-data research direction](RESEARCH_DIRECTION.md#sub-goal--identify-conditions-with-experimentally-grounded-synthetic-data)
+
 ## Current status
 
 Experiment 116 replayed 496 fixed-process W–Re–Os compositions with published XRD phase labels and Vickers hardness. Intact phase-assisted BO lowered mean terminal regret from 14.83 to 11.67 HV with a simultaneous interval on improvement of [−0.50, +9.67] HV. It had higher mean regret over observations 13–20 (142.04 versus 82.49 HV). Local swaps passed the phase-change convention on 2 of 12 starts. A phase-specific benefit and a dataset selection rule remain unestablished.

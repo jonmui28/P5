@@ -12,6 +12,12 @@ Define the materials problem, target property, and controllable composition doma
 
 Propose a different synthesis control only when a specific physical mechanism gives a reason to expect that acquired structure could better inform future choices. Explain how the control affects property-relevant structure and what can be learned before selecting an unmade recipe. Compare that rationale with the composition-only case.
 
+## Synthetic data grounded in measured campaigns
+
+Use existing synthetic datasets or generate new ones to identify and challenge conditions under which acquired structure improves composition-only optimization. Start with measured development archives. Match their nominal composition geometry, local structural variation, property scale and the timing of structure and property observations. For XRD, match the available angular grid and measured variation in background, peak positions, widths, intensities and noise as appropriate. Document which features and ranges are measured, and which are assumptions being stress-tested. Reserve independent measured campaigns for validation.
+
+Vary two factors separately: how much structure explains property differences among nearby compositions beyond composition alone, and how well structure from measured recipes predicts those differences at new recipes. Include a case where a specimen's own XRD is informative and hidden-scan prediction is weak, and a case where structure is predictable but adds little property information. Use any true simulated phase, hidden scan or generating parameter only in evaluator diagnostics. Test early criteria from the counted starting data on unseen synthetic worlds. Judge campaign performance by full confirmed regret curves, with 12 matched counted starts, the registered early window of observations 13–20 and the primary endpoint at 40. Compare with a strong composition-only baseline and a paid-data control that demonstrably perturbs the structural information. Independent measured campaigns determine whether the proposed condition is actionable.
+
 ## PIMA for structure-aware optimization
 
 Treat the physics-informed multimodal autoencoder (PIMA) as an eligible method for improving experimental synthesis optimization with structure. Consider phase-informed PIMA when the data support it, including studies of measurable conditions under which structure helps and the mechanisms behind those conditions.

@@ -1,5 +1,13 @@
 # P5 current research direction
 
+## Sub-goal — Identify conditions with experimentally grounded synthetic data
+
+Start by reusing or adapting a synthetic generator for composition-only campaigns with fixed processing. Use GPSS at 400 °C to anchor raw diffraction variability and the scale and spatial variation of conductivity. Use W–Re–Os to anchor the geometry of a dense nominal-composition grid, the frequency of local phase changes and hardness differences. W–Re–Os provides phase labels for this purpose. Document unmeasured quantities, including independent preparation variability where repeats are unavailable, as sensitivity ranges. [GPSS replay](experiments/0115-p5-gpss-400c-whole-pattern.md) · [W–Re–Os qualification](studies/p5-wreos-phase-label/QUALIFICATION.md)
+
+Start with matched synthetic campaign families that vary the strength of the local structure–property relationship and the predictability of the relevant structural signal at an unmade recipe. Cross low and high values of these factors so a structural readout can explain existing measurements yet offer little help for choosing new compositions. Hold the candidate domain, paid observation schedule and baseline comparisons fixed. Include a composition-dominated or independent-structure case. Check that the simulated XRD and property behavior still span plausible measured ranges. Use synthetic ground truth to diagnose the bottleneck, then test a candidate early rule that uses only the first 12 counted observations and evaluates held-out comparisons with their scans hidden. Use regret over observations 13–20 and at 40 to determine whether those diagnostics predict a real advantage in the simulated campaigns.
+
+Evaluate the early rule on synthetic worlds outside the design set. Freeze the rule and its practical threshold for testing on independent measured campaigns, beginning with a qualified fixed-process composition series that spans a structural transition. Use the measured validation to judge whether the condition is usable in experimental work.
+
 ## Experiment 116 closed
 
 Experiment 116 replayed 496 fixed-process W–Re–Os compositions with published XRD phase labels and Vickers hardness. Intact phase-assisted BO lowered mean terminal regret from 14.83 to 11.67 HV with a simultaneous interval on improvement of [−0.50, +9.67] HV. It had higher mean regret over observations 13–20 (142.04 versus 82.49 HV). Local swaps passed the phase-change convention on 2 of 12 starts. A phase-specific benefit and a dataset selection rule remain unestablished.

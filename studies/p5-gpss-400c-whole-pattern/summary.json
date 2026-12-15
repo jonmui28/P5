@@ -1,0 +1,942 @@
+{
+  "registration_sha256": "8a040c13741e689cc2c28f3b1c766bc59e78939c22bb7adf4561037ea3fa8a5e",
+  "result_sha256": {
+    "start-0.json": "c7cb47f5abdc8fcbc5a756f5879793e22eca87a3f6b65fdd64ae856c9f991697",
+    "start-1.json": "f7354e15467e8ba4b2cb6d279905396b77f30c03f871dbc6dcb2f6327875b17a",
+    "start-2.json": "6b266ebd21ad960b66204ee0dbb155abb825adc30e2c431d6cefa3dd9287f2a9",
+    "start-3.json": "1aded793101c3a70d0622d47620a2a08bd2ddee3afaaccb11ab2f5ded789b16d",
+    "start-4.json": "2d5c02cae9ce33b732f1b07c2a3b7580ae69cd23a27dd3715da1fb1f67f9aee0",
+    "start-5.json": "7422ca756cff69a68aec221111dd64e7a41bd87016b787e5d9c7477b96bc0b69",
+    "start-6.json": "b3c0c86d7817e1731b4017900001b595e61ed0cde6a3471787cb2a09c4ea3352",
+    "start-7.json": "b40a8571e75cc53c87e6a3fd161bff72cfca241296ff55328f28a83a54e61b70",
+    "start-8.json": "e39c126abc64998b6bd72bc77ba2ab324559e53c8125da47c638bb940722975b",
+    "start-9.json": "a778ca75d77adfa9eed15b6f688cedc0ae9577f0695ecc2954e270cc8a2f8077",
+    "start-10.json": "6d427b8cf350d57d66d75a5501d57459db8ad0f4a5c07f14d0c9f7eab0dffc85",
+    "start-11.json": "fe9f5cd7d4c5b9460e4608d0b43b88dc81b82de3169c30d4bf588fc5ec039e0c"
+  },
+  "cohort_size": 167,
+  "starts": 12,
+  "paths": 48,
+  "choice_count": 1344,
+  "observation_count": 1920,
+  "paid_spectrum_positions_audited": 25704,
+  "maps_mean_donor_hellinger_by_step_median": {
+    "whole_pattern_map1": 0.20575665849793384,
+    "whole_pattern_map2": 0.2040252951496205
+  },
+  "shared_start_maps_mean_donor_overlap": 0.5694444444444445,
+  "shared_start_maps_identical": 0,
+  "optimum_lot_ids": [
+    199
+  ],
+  "optimum_log10_s_per_cm": -3.853871964321762,
+  "held_out_spectrum_transfer_diagnostics": [
+    {
+      "status": "descriptive",
+      "folds": [
+        {
+          "train": [
+            21,
+            23,
+            28,
+            34,
+            61,
+            142,
+            155,
+            159
+          ],
+          "test": [
+            6,
+            9,
+            100,
+            132
+          ],
+          "forecast_mean_squared_feature_distance": 0.0837237213311388,
+          "training_mean_squared_feature_distance": 0.08458879944926215
+        },
+        {
+          "train": [
+            6,
+            9,
+            28,
+            34,
+            100,
+            132,
+            155,
+            159
+          ],
+          "test": [
+            21,
+            23,
+            61,
+            142
+          ],
+          "forecast_mean_squared_feature_distance": 0.08662623149555915,
+          "training_mean_squared_feature_distance": 0.08787296887248797
+        },
+        {
+          "train": [
+            6,
+            9,
+            21,
+            23,
+            61,
+            100,
+            132,
+            142
+          ],
+          "test": [
+            28,
+            155,
+            34,
+            159
+          ],
+          "forecast_mean_squared_feature_distance": 0.0807968981076896,
+          "training_mean_squared_feature_distance": 0.08338272921392159
+        }
+      ]
+    },
+    {
+      "status": "descriptive",
+      "folds": [
+        {
+          "train": [
+            21,
+            23,
+            34,
+            61,
+            95,
+            99,
+            100,
+            125
+          ],
+          "test": [
+            14,
+            154,
+            84,
+            155
+          ],
+          "forecast_mean_squared_feature_distance": 0.07269876581981648,
+          "training_mean_squared_feature_distance": 0.07412915706605716
+        },
+        {
+          "train": [
+            14,
+            34,
+            84,
+            95,
+            100,
+            125,
+            154,
+            155
+          ],
+          "test": [
+            21,
+            23,
+            99,
+            61
+          ],
+          "forecast_mean_squared_feature_distance": 0.10214976235676577,
+          "training_mean_squared_feature_distance": 0.10322989779191302
+        },
+        {
+          "train": [
+            14,
+            21,
+            23,
+            61,
+            84,
+            99,
+            154,
+            155
+          ],
+          "test": [
+            34,
+            100,
+            95,
+            125
+          ],
+          "forecast_mean_squared_feature_distance": 0.07198498986983899,
+          "training_mean_squared_feature_distance": 0.07451744657193479
+        }
+      ]
+    },
+    {
+      "status": "descriptive",
+      "folds": [
+        {
+          "train": [
+            21,
+            23,
+            28,
+            61,
+            71,
+            133,
+            142,
+            144
+          ],
+          "test": [
+            6,
+            9,
+            33,
+            100
+          ],
+          "forecast_mean_squared_feature_distance": 0.09044389254334557,
+          "training_mean_squared_feature_distance": 0.09191850608922827
+        },
+        {
+          "train": [
+            6,
+            9,
+            28,
+            33,
+            71,
+            100,
+            133,
+            144
+          ],
+          "test": [
+            21,
+            23,
+            61,
+            142
+          ],
+          "forecast_mean_squared_feature_distance": 0.08694845791630824,
+          "training_mean_squared_feature_distance": 0.08767136257884577
+        },
+        {
+          "train": [
+            6,
+            9,
+            21,
+            23,
+            33,
+            61,
+            100,
+            142
+          ],
+          "test": [
+            28,
+            144,
+            71,
+            133
+          ],
+          "forecast_mean_squared_feature_distance": 0.07179760718212681,
+          "training_mean_squared_feature_distance": 0.07368102657690237
+        }
+      ]
+    },
+    {
+      "status": "descriptive",
+      "folds": [
+        {
+          "train": [
+            28,
+            34,
+            36,
+            89,
+            100,
+            155,
+            157,
+            161
+          ],
+          "test": [
+            21,
+            23,
+            60,
+            142
+          ],
+          "forecast_mean_squared_feature_distance": 0.11800983035380554,
+          "training_mean_squared_feature_distance": 0.11849338294705734
+        },
+        {
+          "train": [
+            21,
+            23,
+            36,
+            60,
+            89,
+            100,
+            142,
+            157
+          ],
+          "test": [
+            28,
+            155,
+            161,
+            34
+          ],
+          "forecast_mean_squared_feature_distance": 0.07258253846102232,
+          "training_mean_squared_feature_distance": 0.0739751269562505
+        },
+        {
+          "train": [
+            21,
+            23,
+            28,
+            34,
+            60,
+            142,
+            155,
+            161
+          ],
+          "test": [
+            36,
+            157,
+            100,
+            89
+          ],
+          "forecast_mean_squared_feature_distance": 0.05864650389261468,
+          "training_mean_squared_feature_distance": 0.06223977028460088
+        }
+      ]
+    },
+    {
+      "status": "descriptive",
+      "folds": [
+        {
+          "train": [
+            28,
+            34,
+            36,
+            89,
+            100,
+            155,
+            157,
+            161
+          ],
+          "test": [
+            21,
+            23,
+            99,
+            142
+          ],
+          "forecast_mean_squared_feature_distance": 0.10500032715055445,
+          "training_mean_squared_feature_distance": 0.10588834861075884
+        },
+        {
+          "train": [
+            21,
+            23,
+            36,
+            89,
+            99,
+            100,
+            142,
+            157
+          ],
+          "test": [
+            28,
+            155,
+            161,
+            34
+          ],
+          "forecast_mean_squared_feature_distance": 0.07005134620942596,
+          "training_mean_squared_feature_distance": 0.07222492651959979
+        },
+        {
+          "train": [
+            21,
+            23,
+            28,
+            34,
+            99,
+            142,
+            155,
+            161
+          ],
+          "test": [
+            36,
+            157,
+            100,
+            89
+          ],
+          "forecast_mean_squared_feature_distance": 0.060769888919413644,
+          "training_mean_squared_feature_distance": 0.06411490030612016
+        }
+      ]
+    },
+    {
+      "status": "descriptive",
+      "folds": [
+        {
+          "train": [
+            28,
+            34,
+            89,
+            100,
+            142,
+            155,
+            157,
+            161
+          ],
+          "test": [
+            21,
+            23,
+            99,
+            121
+          ],
+          "forecast_mean_squared_feature_distance": 0.12063957749014692,
+          "training_mean_squared_feature_distance": 0.12176553635678777
+        },
+        {
+          "train": [
+            21,
+            23,
+            34,
+            89,
+            99,
+            100,
+            121,
+            157
+          ],
+          "test": [
+            28,
+            142,
+            155,
+            161
+          ],
+          "forecast_mean_squared_feature_distance": 0.06515126721624179,
+          "training_mean_squared_feature_distance": 0.06667340910812845
+        },
+        {
+          "train": [
+            21,
+            23,
+            28,
+            99,
+            121,
+            142,
+            155,
+            161
+          ],
+          "test": [
+            34,
+            100,
+            89,
+            157
+          ],
+          "forecast_mean_squared_feature_distance": 0.04742745333933157,
+          "training_mean_squared_feature_distance": 0.050885643039019476
+        }
+      ]
+    },
+    {
+      "status": "descriptive",
+      "folds": [
+        {
+          "train": [
+            28,
+            33,
+            55,
+            59,
+            128,
+            129,
+            144,
+            160
+          ],
+          "test": [
+            21,
+            23,
+            61,
+            127
+          ],
+          "forecast_mean_squared_feature_distance": 0.08599853317814249,
+          "training_mean_squared_feature_distance": 0.08656384209210051
+        },
+        {
+          "train": [
+            21,
+            23,
+            33,
+            55,
+            61,
+            127,
+            129,
+            144
+          ],
+          "test": [
+            28,
+            160,
+            128,
+            59
+          ],
+          "forecast_mean_squared_feature_distance": 0.06460522443677348,
+          "training_mean_squared_feature_distance": 0.06610329725399618
+        },
+        {
+          "train": [
+            21,
+            23,
+            28,
+            59,
+            61,
+            127,
+            128,
+            160
+          ],
+          "test": [
+            33,
+            129,
+            144,
+            55
+          ],
+          "forecast_mean_squared_feature_distance": 0.061869948742371686,
+          "training_mean_squared_feature_distance": 0.06384416275093413
+        }
+      ]
+    },
+    {
+      "status": "descriptive",
+      "folds": [
+        {
+          "train": [
+            28,
+            34,
+            67,
+            100,
+            142,
+            152,
+            160,
+            161
+          ],
+          "test": [
+            21,
+            23,
+            99,
+            33
+          ],
+          "forecast_mean_squared_feature_distance": 0.12030767604266697,
+          "training_mean_squared_feature_distance": 0.12141160893125312
+        },
+        {
+          "train": [
+            21,
+            23,
+            33,
+            34,
+            67,
+            99,
+            100,
+            152
+          ],
+          "test": [
+            28,
+            142,
+            160,
+            161
+          ],
+          "forecast_mean_squared_feature_distance": 0.06981441590806706,
+          "training_mean_squared_feature_distance": 0.072539128675221
+        },
+        {
+          "train": [
+            21,
+            23,
+            28,
+            33,
+            99,
+            142,
+            160,
+            161
+          ],
+          "test": [
+            34,
+            100,
+            152,
+            67
+          ],
+          "forecast_mean_squared_feature_distance": 0.10071400136558449,
+          "training_mean_squared_feature_distance": 0.10547126881309751
+        }
+      ]
+    },
+    {
+      "status": "descriptive",
+      "folds": [
+        {
+          "train": [
+            21,
+            23,
+            35,
+            99,
+            100,
+            104,
+            131,
+            154
+          ],
+          "test": [
+            6,
+            8,
+            33,
+            126
+          ],
+          "forecast_mean_squared_feature_distance": 0.07177525652565142,
+          "training_mean_squared_feature_distance": 0.07263110082032058
+        },
+        {
+          "train": [
+            6,
+            8,
+            33,
+            100,
+            104,
+            126,
+            131,
+            154
+          ],
+          "test": [
+            21,
+            23,
+            99,
+            35
+          ],
+          "forecast_mean_squared_feature_distance": 0.0850269624769649,
+          "training_mean_squared_feature_distance": 0.08704070952086251
+        },
+        {
+          "train": [
+            6,
+            8,
+            21,
+            23,
+            33,
+            35,
+            99,
+            126
+          ],
+          "test": [
+            100,
+            131,
+            154,
+            104
+          ],
+          "forecast_mean_squared_feature_distance": 0.0918961997980231,
+          "training_mean_squared_feature_distance": 0.09515715559335625
+        }
+      ]
+    },
+    {
+      "status": "descriptive",
+      "folds": [
+        {
+          "train": [
+            28,
+            34,
+            93,
+            95,
+            100,
+            141,
+            155,
+            156
+          ],
+          "test": [
+            21,
+            23,
+            99,
+            61
+          ],
+          "forecast_mean_squared_feature_distance": 0.10620890340057271,
+          "training_mean_squared_feature_distance": 0.1074009491253819
+        },
+        {
+          "train": [
+            21,
+            23,
+            61,
+            93,
+            95,
+            99,
+            100,
+            141
+          ],
+          "test": [
+            28,
+            155,
+            156,
+            34
+          ],
+          "forecast_mean_squared_feature_distance": 0.06722043892888321,
+          "training_mean_squared_feature_distance": 0.0698508163831238
+        },
+        {
+          "train": [
+            21,
+            23,
+            28,
+            34,
+            61,
+            99,
+            155,
+            156
+          ],
+          "test": [
+            93,
+            141,
+            100,
+            95
+          ],
+          "forecast_mean_squared_feature_distance": 0.05504179350320135,
+          "training_mean_squared_feature_distance": 0.057840118108275135
+        }
+      ]
+    },
+    {
+      "status": "descriptive",
+      "folds": [
+        {
+          "train": [
+            21,
+            23,
+            35,
+            84,
+            99,
+            104,
+            139,
+            160
+          ],
+          "test": [
+            6,
+            8,
+            33,
+            100
+          ],
+          "forecast_mean_squared_feature_distance": 0.05915990667243218,
+          "training_mean_squared_feature_distance": 0.06054028497052228
+        },
+        {
+          "train": [
+            6,
+            8,
+            33,
+            35,
+            100,
+            104,
+            139,
+            160
+          ],
+          "test": [
+            21,
+            23,
+            99,
+            84
+          ],
+          "forecast_mean_squared_feature_distance": 0.12989850676173456,
+          "training_mean_squared_feature_distance": 0.13116852454211606
+        },
+        {
+          "train": [
+            6,
+            8,
+            21,
+            23,
+            33,
+            84,
+            99,
+            100
+          ],
+          "test": [
+            35,
+            160,
+            139,
+            104
+          ],
+          "forecast_mean_squared_feature_distance": 0.06095523442964243,
+          "training_mean_squared_feature_distance": 0.06270664429973682
+        }
+      ]
+    },
+    {
+      "status": "descriptive",
+      "folds": [
+        {
+          "train": [
+            21,
+            23,
+            34,
+            49,
+            67,
+            84,
+            99,
+            161
+          ],
+          "test": [
+            17,
+            155,
+            35,
+            143
+          ],
+          "forecast_mean_squared_feature_distance": 0.10758827284512995,
+          "training_mean_squared_feature_distance": 0.10584794245021859
+        },
+        {
+          "train": [
+            17,
+            34,
+            35,
+            49,
+            67,
+            143,
+            155,
+            161
+          ],
+          "test": [
+            21,
+            23,
+            99,
+            84
+          ],
+          "forecast_mean_squared_feature_distance": 0.11479964208598588,
+          "training_mean_squared_feature_distance": 0.11609563145276827
+        },
+        {
+          "train": [
+            17,
+            21,
+            23,
+            35,
+            84,
+            99,
+            143,
+            155
+          ],
+          "test": [
+            34,
+            49,
+            161,
+            67
+          ],
+          "forecast_mean_squared_feature_distance": 0.11428193468796324,
+          "training_mean_squared_feature_distance": 0.11983748586430241
+        }
+      ]
+    }
+  ],
+  "different_paths_vs_recipe": {
+    "whole_pattern": 12,
+    "whole_pattern_map1": 12,
+    "whole_pattern_map2": 12
+  },
+  "units": "log10(S/cm)",
+  "practical_margin": 0.1,
+  "endpoints": {
+    "terminal_40": {
+      "mean_regret": {
+        "recipe": 0.0,
+        "whole_pattern": 0.0,
+        "whole_pattern_map1": 0.0,
+        "whole_pattern_map2": 0.0
+      },
+      "optimum_hits": {
+        "recipe": 12,
+        "whole_pattern": 12,
+        "whole_pattern_map1": 12,
+        "whole_pattern_map2": 12
+      },
+      "within_practical_margin_hits": {
+        "recipe": 12,
+        "whole_pattern": 12,
+        "whole_pattern_map1": 12,
+        "whole_pattern_map2": 12
+      },
+      "gain": {
+        "over_recipe": {
+          "mean": 0.0,
+          "paired_start_ci95": [
+            0.0,
+            0.0
+          ],
+          "simultaneous_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "over_average_maps": {
+          "mean": 0.0,
+          "paired_start_ci95": [
+            0.0,
+            0.0
+          ],
+          "simultaneous_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "over_map1": {
+          "mean": 0.0,
+          "paired_start_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "over_map2": {
+          "mean": 0.0,
+          "paired_start_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "joint_practical_criterion": "excluded"
+    },
+    "early_13_to_20": {
+      "mean_regret": {
+        "recipe": 0.16503815820625686,
+        "whole_pattern": 0.12921804939780343,
+        "whole_pattern_map1": 0.1649814795080173,
+        "whole_pattern_map2": 0.18802891088149012
+      },
+      "optimum_hits": {
+        "recipe": 11,
+        "whole_pattern": 10,
+        "whole_pattern_map1": 9,
+        "whole_pattern_map2": 10
+      },
+      "within_practical_margin_hits": {
+        "recipe": 12,
+        "whole_pattern": 12,
+        "whole_pattern_map1": 11,
+        "whole_pattern_map2": 11
+      },
+      "gain": {
+        "over_recipe": {
+          "mean": 0.03582010880845343,
+          "paired_start_ci95": [
+            -0.00219243766979652,
+            0.0779918186250555
+          ],
+          "simultaneous_ci95": [
+            -0.01138928372150296,
+            0.0892419578411401
+          ]
+        },
+        "over_average_maps": {
+          "mean": 0.04728714579695029,
+          "paired_start_ci95": [
+            0.006924125781822303,
+            0.0883817048616097
+          ],
+          "simultaneous_ci95": [
+            -0.003170740663534737,
+            0.09933182404143394
+          ]
+        },
+        "over_map1": {
+          "mean": 0.03576343011021388,
+          "paired_start_ci95": [
+            0.0002693721559678443,
+            0.0711410426908278
+          ]
+        },
+        "over_map2": {
+          "mean": 0.05881086148368672,
+          "paired_start_ci95": [
+            0.009949140036755894,
+            0.10982638417677516
+          ]
+        }
+      },
+      "joint_practical_criterion": "excluded"
+    }
+  }
+}

@@ -116,3 +116,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 110 | [Does acquired XRD speed optimum discovery on held-out HTEM pools?](0110-p5-htem-xrd-timing-replication.md) | science_complete |
 | 111 | [PCA1 versus PCA1+PC2 replay stopped before verified results](0111-p5-pca-component-dimension-replay.md) | stopped |
 | 112 | [Does a second acquired-XRD component improve early Bayesian optimization?](0112-p5-pca-component-dimension-corrected-replay.md) | science_complete |
+| 115 | [Whole-pattern XRD in GPSS composition optimization at 400 °C](0115-p5-gpss-400c-whole-pattern.md) | science_complete |

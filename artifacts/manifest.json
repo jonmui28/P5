@@ -492,6 +492,12 @@
       "bytes": 310766,
       "sha256": "bb9f83fd1250d0ab2496f264b958b9fae80616c8ad2f477f1d4629592b95cb86",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0115-p5-gpss-400c-whole-pattern.zip",
+      "bytes": 183952,
+      "sha256": "59f481a9b609af8c8a254e8ea94871e0ed6ffbc07e85f0ddee1c07e4bcb0b88d",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -10894,6 +10900,86 @@
       "path": "studies/p5-phase-informed-pima-campaign/counted-start-audit/source/source_validation_receipt.json",
       "bytes": 998,
       "sha256": "b5dbb38d4eabfa9c4bca52c898ab792463b9aa4d4fd72bb3b7e0255aec86b245"
+    },
+    {
+      "path": "experiments/0115-p5-gpss-400c-whole-pattern.md",
+      "bytes": 4859,
+      "sha256": "e62c03c33218bd5fa65e35d5f0b88d808206bbd5c44b463ebfb534a633c78337"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/ANALYSIS_PLAN.md",
+      "bytes": 3742,
+      "sha256": "8d85dd385ec33b807e46869c63f870a817f11b72ad1bdb890fc7c6ebd5da1819"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/analyze.py",
+      "bytes": 10394,
+      "sha256": "6307b64a1aa9765fc888ef25f8fdbb48bc0b02d7f348fb45624a983af3246918"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/launch_sha256.txt",
+      "bytes": 475,
+      "sha256": "bbb5c2b5342ea372ae17339cb1a46e05d0220e570d50e9e89bafe9ee79040149"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/locust_job.sh",
+      "bytes": 1032,
+      "sha256": "4bda23345eefe4dd01e922ae7d4f6383e9aa09d48e63270393ec8545078c60b3"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/model.py",
+      "bytes": 10544,
+      "sha256": "946577403fd11ea0c4ee8e7812d47bdbe2821e8c8509be1e5289f0a050cd6f82"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/registration.json",
+      "bytes": 9123,
+      "sha256": "8a040c13741e689cc2c28f3b1c766bc59e78939c22bb7adf4561037ea3fa8a5e"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/replay.py",
+      "bytes": 11297,
+      "sha256": "c7139f71a540f384efec0bf2d81a86cd9c2111c7d12b5339682a6eaed09c4699"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/FINDINGS.md",
+      "bytes": 4395,
+      "sha256": "c7dc051c10de1e93296c02780a1a2d7feaf6853f52d2c33c68371b3c25d55ce3"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/POST_RUN_REVIEW.md",
+      "bytes": 2119,
+      "sha256": "c5fc023eac3a2102d287ecc02d4e28c9793c0a5d227a18d99a654ad9a4947bee"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/campaign_regret.png",
+      "bytes": 102610,
+      "sha256": "b88be00d23339f119786fde3b70bf7f50f3c5370849fda1b64df8eb858d6b8e4"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/summary.json",
+      "bytes": 21905,
+      "sha256": "870ca9171915d5d75bf01603d0936f86839dab585de9298e84a98db17443caaf"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/test_replay.py",
+      "bytes": 6846,
+      "sha256": "ad09eeb3742c9744331849cb6adff2fc0c11efdf078776f668eb69a7828a577e"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/scheduler.json",
+      "bytes": 318,
+      "sha256": "dbd0c35c2e0c4909b05e7a36b89191edf54ba577457bcd5afe5d2889f98f5675"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/slurm_completed.txt",
+      "bytes": 33,
+      "sha256": "59fd1e7c6fe1201ed5b3fd42d81b817b1a0cae92d23c4187fae6b6c8a5f125dd"
+    },
+    {
+      "path": "studies/p5-gpss-400c-whole-pattern/result_sha256.txt",
+      "bytes": 1046,
+      "sha256": "e05467a16da3b2b50673d8e3296a5b4d7e8a47c9dfc3e4ac800981aef350cc9a"
     }
   ],
   "archive_hash_algorithm": "sha256",

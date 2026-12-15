@@ -22,6 +22,12 @@ Use campaign-only learning for the planned PIMA study and as the default P5 comp
 
 Use spectral reconstruction and clustering to diagnose how the model works. The earlier PIMA screening decisions apply to the variants and metrics tested there. Use experimentally grounded synthetic data to probe mechanisms and stress-test the method. Measured campaigns determine whether to recommend the method or a condition for using structure.
 
+## Experiment 115 development replay closed
+
+Experiment 115 compared composition-only Bayesian optimization with whole-pattern XRD at a fixed 400 °C firing setpoint on 167 GPSS compositions. Intact XRD reduced mean regret over observations 13–20 from 0.16504 to 0.12922 log₁₀(S/cm). The simultaneous interval on direct improvement was [−0.01139, +0.08924], below the registered 0.10 practical benchmark at its upper end. Every arm found the archive optimum on all 12 starts by observation 40. The reused archive and sparse validated phase annotations leave the dataset condition open.
+
+[Numbered report](experiments/0115-p5-gpss-400c-whole-pattern.md)
+
 ## Experiment 114 development replay closed
 
 Experiment 114 completed 84 measured development trajectories on the 352-recipe GPSS archive. Each policy counted 12 shared initial observations within a 40-observation budget. Intact joint PIMA had mean final regret 0.11765 log10(S/cm), versus 0.12480 for recipe-only and 0.07892 for simple phase. Its final regret tied both mapped-spectrum controls on every start. The public TEXplorer SnSe record count was below the registered start size. Independent measured validation and the repeat-based condition remain open.

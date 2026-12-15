@@ -4,6 +4,12 @@
 
 P5 aims to develop a structure-aware optimizer that improves real experimental campaigns. If the benefit is conditional, establish a criterion that an experimenter can measure before or early in a new campaign, and explain why it matters where the evidence allows. Use synthetic data that reflect real experimental measurements and acquisition timing to test mechanisms and stress-test the method. Validate any method or condition on held-out measured campaigns.
 
+## Composition as the synthesis control
+
+Use nominal composition as the sole adjustable synthesis input in P5's primary experiments. Hold processing settings such as firing temperature, dwell, and route fixed within each comparison. Use production and measurement metadata to assess comparability and variability. Give every policy the same known composition inputs and observation budget.
+
+Propose an additional synthesis control only when there is an evidence-based reason it would better answer the P5 research question or improve the optimization. Explain the expected benefit and compare that proposal with a composition-only design.
+
 ## PIMA for structure-aware optimization
 
 Treat the physics-informed multimodal autoencoder (PIMA) as an eligible method for improving experimental synthesis optimization with structure. Consider phase-informed PIMA when the data support it, including studies of measurable conditions under which structure helps and the mechanisms behind those conditions.

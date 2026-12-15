@@ -8,7 +8,9 @@ P5 aims to develop a structure-aware optimizer that improves real experimental c
 
 Use nominal composition as the sole adjustable synthesis input in P5's primary experiments. Hold processing settings such as firing temperature, dwell, and route fixed within each comparison. Use production and measurement metadata to assess comparability and variability. Give every policy the same known composition inputs and observation budget.
 
-Propose an additional synthesis control only when there is an evidence-based reason it would better answer the P5 research question or improve the optimization. Explain the expected benefit and compare that proposal with a composition-only design.
+Define the materials problem, target property, and controllable composition domain before comparing policies. Judge each policy on how well it optimizes that property inside the same domain and measurement budget.
+
+Propose a different synthesis control only when a specific physical mechanism gives a reason to expect that acquired structure could better inform future choices. Explain how the control affects property-relevant structure and what can be learned before selecting an unmade recipe. Compare that rationale with the composition-only case.
 
 ## PIMA for structure-aware optimization
 

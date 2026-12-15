@@ -1,0 +1,1523 @@
+{
+  "paper": "https://doi.org/10.1016/j.matdes.2023.112055",
+  "release": "https://doi.org/10.5281/zenodo.8025653",
+  "author_repository_commit": "c4dd310dbb4b48c8733ffced768a9680fee1ad94",
+  "original_repository_commit": "0d20110b7acb13d592a3fffd1b3069502877fc15",
+  "source_archives": [
+    {
+      "filename": "dataset_initial.zip",
+      "bytes": 468645,
+      "url": "https://zenodo.org/api/records/8025653/files/dataset_initial.zip/content",
+      "md5": "827ea841a3b74d2c27e40b1ef188257b",
+      "sha256": "acada61b1d69a51f7b04685986f52736612fc9209528cceccaa9a493fe6e6a19"
+    },
+    {
+      "filename": "XRD.zip",
+      "bytes": 25603765,
+      "url": "https://zenodo.org/api/records/8025653/files/XRD.zip/content",
+      "md5": "be08974860082945a9db5528bc8d7653",
+      "sha256": "5747b0bd5243f147d9fdaf0afcc719dfa970b57feb907a5a9c8f0c03193aaf19"
+    },
+    {
+      "filename": "dataset_adding_binaries.zip",
+      "bytes": 646616,
+      "url": "https://zenodo.org/api/records/8025653/files/dataset_adding_binaries.zip/content",
+      "md5": "89db782cbb6ed57cc2129af110ef5c0b",
+      "sha256": "328bdf0669bb099756502fb4db71530e426c8afeaa4549b04d026aaa2214b9a5"
+    }
+  ],
+  "raw_resolved_source_unit": "Physical gradient strip and native instrument X/Y stage position.",
+  "mechanical_source_unit": "Physical gradient ID, named cathode-end half, and ordinal sample number.",
+  "case_supported_by_named_phase_table": "XRD-derived amorphous or nanocrystalline/crystalline class and indentation hardness share a named sample identity.",
+  "wide_scope_registration": "Not eligible for planned raw-XRD and nominal composition optimization.",
+  "fields": {
+    "indentation_note": "Raw and corrected per-indent tables contain five within-site indents each.",
+    "mechanical_sample_fields": [
+      "",
+      "Sample",
+      "Zr_at",
+      "Nb_at",
+      "Mo_at",
+      "Ti_at",
+      "Cr_at",
+      "Zr_m",
+      "Nb_m",
+      "Mo_m",
+      "Ti_m",
+      "Cr_m",
+      "E (GPa)",
+      "H (GPa)",
+      "stdE (GPa)",
+      "stdH (GPa)",
+      "CI",
+      "IQ",
+      "Phase class (0: amorphe)"
+    ],
+    "derived_phase_sample_fields": [
+      "",
+      "Sample",
+      "Zr_at",
+      "Nb_at",
+      "Mo_at",
+      "Ti_at",
+      "Cr_at",
+      "Zr_m",
+      "Nb_m",
+      "Mo_m",
+      "Ti_m",
+      "Cr_m",
+      "XRD (0: amorphous)"
+    ],
+    "per_indent_fields": [
+      "",
+      "Indent",
+      "Zr_at",
+      "Nb_at",
+      "Mo_at",
+      "Ti_at",
+      "Cr_at",
+      "Zr_m",
+      "Nb_m",
+      "Mo_m",
+      "Ti_m",
+      "Cr_m",
+      "E (GPa)",
+      "H (GPa)",
+      "CI",
+      "IQ",
+      "Phase class (0: amorphous)"
+    ],
+    "hardness_target": "H (GPa), nanoindentation hardness.",
+    "hardness_used_in_audit_selection": false,
+    "nominal_pointwise_fields_found": [],
+    "mechanical_stage_coordinates_found": []
+  },
+  "counts": {
+    "initial_named_sites": 464,
+    "raw_indents": 2320,
+    "cumulative_mechanical_named_sites": 531,
+    "cumulative_derived_phase_sites": 525,
+    "derived_phase_initial_named_id_matches": 458,
+    "derived_phase_all_named_id_matches": 525,
+    "derived_phase_cumulative_exact_edx_agreement": 525,
+    "native_ras_positions": 412,
+    "raw_xrd_to_mechanical_exact_verified_pairs": 0,
+    "common_nominal_input_eligible_pairs": 0,
+    "gradient_strips_with_public_ras": 20,
+    "same_recipe_independent_remakes_verified": 0
+  },
+  "missing_initial_derived_phase_site_keys": [
+    [
+      "grad",
+      8,
+      "crmo",
+      1
+    ],
+    [
+      "grad",
+      8,
+      "tizr",
+      11
+    ],
+    [
+      "grad",
+      13,
+      "timo",
+      13
+    ],
+    [
+      "grad",
+      13,
+      "timo",
+      14
+    ],
+    [
+      "grad",
+      16,
+      "ti",
+      1
+    ],
+    [
+      "grad",
+      23,
+      "mo",
+      1
+    ]
+  ],
+  "xrd_member_format_counts": {
+    ".asc": 392,
+    ".txt": 413,
+    ".raw": 432,
+    ".ras": 412,
+    ".m": 1,
+    ".xrdml": 20,
+    ".xy": 1,
+    "": 1,
+    ".dir": 1,
+    ".set": 1
+  },
+  "xrd_axis_types": [
+    {
+      "points": 3968,
+      "start": 25.0,
+      "stop": 144.01,
+      "median_step": 0.03,
+      "variable_step": false,
+      "n": 227
+    },
+    {
+      "points": 5727,
+      "start": 29.5,
+      "stop": 144.02,
+      "median_step": 0.02,
+      "variable_step": false,
+      "n": 112
+    },
+    {
+      "points": 5811,
+      "start": 27.0,
+      "stop": 143.2,
+      "median_step": 0.02,
+      "variable_step": false,
+      "n": 73
+    }
+  ],
+  "thin_film_inventory": [
+    {
+      "gradient": 6,
+      "mechanical_named_sites": 23,
+      "derived_phase_named_sites": 23,
+      "ras_stage_positions": 25,
+      "native_stage_y_positions": [
+        15.0
+      ],
+      "native_stage_x_positions": [
+        -48.0,
+        -44.0,
+        -40.0,
+        -36.0,
+        -32.0,
+        -28.0,
+        -24.0,
+        -20.0,
+        -16.0,
+        -12.0,
+        -8.0,
+        -4.0,
+        0.0,
+        4.0,
+        8.0,
+        12.0,
+        16.0,
+        20.0,
+        24.0,
+        28.0,
+        32.0,
+        36.0,
+        40.0,
+        44.0,
+        48.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "crmo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "nbti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "named_phase_classes": {
+        "1": 23
+      },
+      "neighbor_ordinal_comparisons": 21,
+      "neighbor_ordinal_phase_changes": 0
+    },
+    {
+      "gradient": 7,
+      "mechanical_named_sites": 23,
+      "derived_phase_named_sites": 23,
+      "ras_stage_positions": 15,
+      "native_stage_y_positions": [
+        0.15
+      ],
+      "native_stage_x_positions": [
+        -44.0,
+        -40.0,
+        -36.0,
+        -32.0,
+        -28.0,
+        -24.0,
+        -20.0,
+        -16.0,
+        -12.0,
+        -8.0,
+        -4.0,
+        0.0,
+        10.0,
+        25.0,
+        40.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "crmo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "nbzr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "named_phase_classes": {
+        "1": 9,
+        "0": 14
+      },
+      "neighbor_ordinal_comparisons": 21,
+      "neighbor_ordinal_phase_changes": 1
+    },
+    {
+      "gradient": 8,
+      "mechanical_named_sites": 22,
+      "derived_phase_named_sites": 20,
+      "ras_stage_positions": 20,
+      "native_stage_y_positions": [
+        0.0
+      ],
+      "native_stage_x_positions": [
+        -38.0,
+        -34.0,
+        -30.0,
+        -26.0,
+        -22.0,
+        -18.0,
+        -14.0,
+        -10.0,
+        -6.0,
+        -2.0,
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "crmo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "tizr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "named_phase_classes": {
+        "0": 10,
+        "1": 10
+      },
+      "neighbor_ordinal_comparisons": 18,
+      "neighbor_ordinal_phase_changes": 5
+    },
+    {
+      "gradient": 9,
+      "mechanical_named_sites": 24,
+      "derived_phase_named_sites": 24,
+      "ras_stage_positions": 5,
+      "native_stage_y_positions": [
+        15.9
+      ],
+      "native_stage_x_positions": [
+        -42.0,
+        -22.0,
+        -2.0,
+        18.0,
+        38.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "nbcr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "tizr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "named_phase_classes": {
+        "0": 23,
+        "1": 1
+      },
+      "neighbor_ordinal_comparisons": 22,
+      "neighbor_ordinal_phase_changes": 1
+    },
+    {
+      "gradient": 10,
+      "mechanical_named_sites": 25,
+      "derived_phase_named_sites": 25,
+      "ras_stage_positions": 24,
+      "native_stage_y_positions": [
+        1.5
+      ],
+      "native_stage_x_positions": [
+        -46.0,
+        -42.0,
+        -38.0,
+        -34.0,
+        -30.0,
+        -26.0,
+        -22.0,
+        -18.0,
+        -14.0,
+        -10.0,
+        -6.0,
+        -2.0,
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0,
+        42.0,
+        46.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "nbmo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "tizr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "named_phase_classes": {
+        "1": 24,
+        "0": 1
+      },
+      "neighbor_ordinal_comparisons": 23,
+      "neighbor_ordinal_phase_changes": 1
+    },
+    {
+      "gradient": 11,
+      "mechanical_named_sites": 24,
+      "derived_phase_named_sites": 24,
+      "ras_stage_positions": 24,
+      "native_stage_y_positions": [
+        -17.1
+      ],
+      "native_stage_x_positions": [
+        -46.0,
+        -42.0,
+        -38.0,
+        -34.0,
+        -30.0,
+        -26.0,
+        -22.0,
+        -18.0,
+        -14.0,
+        -10.0,
+        -6.0,
+        -2.0,
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0,
+        42.0,
+        46.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "nb": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "tizr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "named_phase_classes": {
+        "1": 24
+      },
+      "neighbor_ordinal_comparisons": 22,
+      "neighbor_ordinal_phase_changes": 0
+    },
+    {
+      "gradient": 12,
+      "mechanical_named_sites": 25,
+      "derived_phase_named_sites": 25,
+      "ras_stage_positions": 7,
+      "native_stage_y_positions": [
+        -15.7
+      ],
+      "native_stage_x_positions": [
+        -48.0,
+        -34.0,
+        -20.0,
+        -4.0,
+        10.0,
+        25.0,
+        40.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "nb": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "tizrcrmo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "named_phase_classes": {
+        "0": 11,
+        "1": 14
+      },
+      "neighbor_ordinal_comparisons": 23,
+      "neighbor_ordinal_phase_changes": 1
+    },
+    {
+      "gradient": 13,
+      "mechanical_named_sites": 26,
+      "derived_phase_named_sites": 24,
+      "ras_stage_positions": 24,
+      "native_stage_y_positions": [
+        0.2
+      ],
+      "native_stage_x_positions": [
+        -46.0,
+        -42.0,
+        -38.0,
+        -34.0,
+        -30.0,
+        -26.0,
+        -22.0,
+        -18.0,
+        -14.0,
+        -10.0,
+        -6.0,
+        -2.0,
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0,
+        42.0,
+        46.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "nb": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "timo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "named_phase_classes": {
+        "1": 24
+      },
+      "neighbor_ordinal_comparisons": 22,
+      "neighbor_ordinal_phase_changes": 0
+    },
+    {
+      "gradient": 14,
+      "mechanical_named_sites": 25,
+      "derived_phase_named_sites": 25,
+      "ras_stage_positions": 24,
+      "native_stage_y_positions": [
+        24.9
+      ],
+      "native_stage_x_positions": [
+        -46.0,
+        -42.0,
+        -38.0,
+        -34.0,
+        -30.0,
+        -26.0,
+        -22.0,
+        -18.0,
+        -14.0,
+        -10.0,
+        -6.0,
+        -2.0,
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0,
+        42.0,
+        46.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "ti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "zrcr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "named_phase_classes": {
+        "0": 21,
+        "1": 4
+      },
+      "neighbor_ordinal_comparisons": 23,
+      "neighbor_ordinal_phase_changes": 1
+    },
+    {
+      "gradient": 15,
+      "mechanical_named_sites": 22,
+      "derived_phase_named_sites": 22,
+      "ras_stage_positions": 20,
+      "native_stage_y_positions": [
+        0.2
+      ],
+      "native_stage_x_positions": [
+        -38.0,
+        -34.0,
+        -30.0,
+        -26.0,
+        -22.0,
+        -18.0,
+        -14.0,
+        -10.0,
+        -6.0,
+        -2.0,
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "ti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "zrmo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "named_phase_classes": {
+        "1": 11,
+        "0": 11
+      },
+      "neighbor_ordinal_comparisons": 20,
+      "neighbor_ordinal_phase_changes": 0
+    },
+    {
+      "gradient": 16,
+      "mechanical_named_sites": 25,
+      "derived_phase_named_sites": 24,
+      "ras_stage_positions": 24,
+      "native_stage_y_positions": [
+        -19.6
+      ],
+      "native_stage_x_positions": [
+        -46.0,
+        -42.0,
+        -38.0,
+        -34.0,
+        -30.0,
+        -26.0,
+        -22.0,
+        -18.0,
+        -14.0,
+        -10.0,
+        -6.0,
+        -2.0,
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0,
+        42.0,
+        46.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "nbzrcrmo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "ti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "named_phase_classes": {
+        "0": 14,
+        "1": 10
+      },
+      "neighbor_ordinal_comparisons": 22,
+      "neighbor_ordinal_phase_changes": 3
+    },
+    {
+      "gradient": 17,
+      "mechanical_named_sites": 21,
+      "derived_phase_named_sites": 21,
+      "ras_stage_positions": 21,
+      "native_stage_y_positions": [
+        21.2
+      ],
+      "native_stage_x_positions": [
+        -42.0,
+        -38.0,
+        -34.0,
+        -30.0,
+        -26.0,
+        -22.0,
+        -18.0,
+        -14.0,
+        -10.0,
+        -6.0,
+        -2.0,
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "nbcr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "zr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "named_phase_classes": {
+        "0": 17,
+        "1": 4
+      },
+      "neighbor_ordinal_comparisons": 19,
+      "neighbor_ordinal_phase_changes": 1
+    },
+    {
+      "gradient": 18,
+      "mechanical_named_sites": 22,
+      "derived_phase_named_sites": 22,
+      "ras_stage_positions": 22,
+      "native_stage_y_positions": [
+        0.78
+      ],
+      "native_stage_x_positions": [
+        -42.0,
+        -38.0,
+        -34.0,
+        -30.0,
+        -26.0,
+        -22.0,
+        -18.0,
+        -14.0,
+        -10.0,
+        -6.0,
+        -2.0,
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0,
+        42.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "crmo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "zr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "named_phase_classes": {
+        "1": 21,
+        "0": 1
+      },
+      "neighbor_ordinal_comparisons": 20,
+      "neighbor_ordinal_phase_changes": 1
+    },
+    {
+      "gradient": 19,
+      "mechanical_named_sites": 24,
+      "derived_phase_named_sites": 24,
+      "ras_stage_positions": 24,
+      "native_stage_y_positions": [
+        23.2
+      ],
+      "native_stage_x_positions": [
+        -46.0,
+        -42.0,
+        -38.0,
+        -34.0,
+        -30.0,
+        -26.0,
+        -22.0,
+        -18.0,
+        -14.0,
+        -10.0,
+        -6.0,
+        -2.0,
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0,
+        42.0,
+        46.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "nbticrmo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "zr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "named_phase_classes": {
+        "1": 15,
+        "0": 9
+      },
+      "neighbor_ordinal_comparisons": 22,
+      "neighbor_ordinal_phase_changes": 5
+    },
+    {
+      "gradient": 20,
+      "mechanical_named_sites": 20,
+      "derived_phase_named_sites": 20,
+      "ras_stage_positions": 21,
+      "native_stage_y_positions": [
+        20.0
+      ],
+      "native_stage_x_positions": [
+        -40.0,
+        -36.0,
+        -32.0,
+        -28.0,
+        -24.0,
+        -20.0,
+        -16.0,
+        -12.0,
+        -8.0,
+        -4.0,
+        0.0,
+        4.0,
+        8.0,
+        12.0,
+        16.0,
+        20.0,
+        24.0,
+        28.0,
+        32.0,
+        36.0,
+        40.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "cr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "nbti": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "named_phase_classes": {
+        "1": 14,
+        "0": 6
+      },
+      "neighbor_ordinal_comparisons": 18,
+      "neighbor_ordinal_phase_changes": 2
+    },
+    {
+      "gradient": 21,
+      "mechanical_named_sites": 24,
+      "derived_phase_named_sites": 24,
+      "ras_stage_positions": 23,
+      "native_stage_y_positions": [
+        2.1
+      ],
+      "native_stage_x_positions": [
+        -44.0,
+        -40.0,
+        -36.0,
+        -32.0,
+        -28.0,
+        -24.0,
+        -20.0,
+        -16.0,
+        -12.0,
+        -8.0,
+        -4.0,
+        0.0,
+        4.0,
+        8.0,
+        12.0,
+        16.0,
+        20.0,
+        24.0,
+        28.0,
+        32.0,
+        36.0,
+        40.0,
+        44.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "cr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "nbmo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "named_phase_classes": {
+        "1": 24
+      },
+      "neighbor_ordinal_comparisons": 22,
+      "neighbor_ordinal_phase_changes": 0
+    },
+    {
+      "gradient": 22,
+      "mechanical_named_sites": 20,
+      "derived_phase_named_sites": 20,
+      "ras_stage_positions": 21,
+      "native_stage_y_positions": [
+        -19.3
+      ],
+      "native_stage_x_positions": [
+        -40.0,
+        -36.0,
+        -32.0,
+        -28.0,
+        -24.0,
+        -20.0,
+        -16.0,
+        -12.0,
+        -8.0,
+        -4.0,
+        0.0,
+        4.0,
+        8.0,
+        12.0,
+        16.0,
+        20.0,
+        24.0,
+        28.0,
+        32.0,
+        36.0,
+        40.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "cr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "nbtizrmo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "named_phase_classes": {
+        "0": 11,
+        "1": 9
+      },
+      "neighbor_ordinal_comparisons": 18,
+      "neighbor_ordinal_phase_changes": 2
+    },
+    {
+      "gradient": 23,
+      "mechanical_named_sites": 23,
+      "derived_phase_named_sites": 22,
+      "ras_stage_positions": 22,
+      "native_stage_y_positions": [
+        -18.4
+      ],
+      "native_stage_x_positions": [
+        -46.0,
+        -42.0,
+        -38.0,
+        -34.0,
+        -30.0,
+        -26.0,
+        -22.0,
+        -18.0,
+        -14.0,
+        -10.0,
+        -6.0,
+        -2.0,
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "mo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "nbzr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "named_phase_classes": {
+        "1": 22
+      },
+      "neighbor_ordinal_comparisons": 20,
+      "neighbor_ordinal_phase_changes": 0
+    },
+    {
+      "gradient": 24,
+      "mechanical_named_sites": 22,
+      "derived_phase_named_sites": 22,
+      "ras_stage_positions": 22,
+      "native_stage_y_positions": [
+        1.1
+      ],
+      "native_stage_x_positions": [
+        -42.0,
+        -38.0,
+        -34.0,
+        -30.0,
+        -26.0,
+        -22.0,
+        -18.0,
+        -14.0,
+        -10.0,
+        -6.0,
+        -2.0,
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0,
+        42.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "mo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "ticr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "named_phase_classes": {
+        "1": 22
+      },
+      "neighbor_ordinal_comparisons": 20,
+      "neighbor_ordinal_phase_changes": 0
+    },
+    {
+      "gradient": 25,
+      "mechanical_named_sites": 24,
+      "derived_phase_named_sites": 24,
+      "ras_stage_positions": 24,
+      "native_stage_y_positions": [
+        -21.6
+      ],
+      "native_stage_x_positions": [
+        -46.0,
+        -42.0,
+        -38.0,
+        -34.0,
+        -30.0,
+        -26.0,
+        -22.0,
+        -18.0,
+        -14.0,
+        -10.0,
+        -6.0,
+        -2.0,
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0,
+        22.0,
+        26.0,
+        30.0,
+        34.0,
+        38.0,
+        42.0,
+        46.0
+      ],
+      "mech_sample_ids_by_endpoint": {
+        "mo": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "nbtizrcr": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "named_phase_classes": {
+        "1": 21,
+        "0": 3
+      },
+      "neighbor_ordinal_comparisons": 22,
+      "neighbor_ordinal_phase_changes": 1
+    }
+  ],
+  "limitations": [
+    "The shared 4 mm characterization convention does not establish a row-level transform between the raw scan stage and the indentation site identifiers.",
+    "The planned cathode endpoint chemistries and broad gradient design do not establish calibrated composition values at individual sites before measurement.",
+    "The named row-level chemical fields are post-synthesis EDX, not prospective nominal inputs.",
+    "Common reported fabrication settings apply across gradients, but the archive does not establish independent remakes of the same recipe."
+  ]
+}

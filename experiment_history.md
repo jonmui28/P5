@@ -451,3 +451,9 @@ Experiment 116 replayed 496 fixed-process W–Re–Os compositions with publishe
 Experiment 117 used 64 matched synthetic families on the W–Re–Os composition grid with GPSS-calibrated diffraction scales. Strong property relevance and cross-recipe structural transfer produced an early gain of +0.02788 target SD with a simultaneous interval spanning zero, and a terminal gain of −0.03221 [−0.09575, +0.02019] versus composition alone. The registered practical terminal gain of 0.05 target SD was excluded for this design. The frozen 12-sample rule also failed to improve held-out synthetic campaigns. A usable condition for measured campaigns remains unestablished.
 
 [Numbered report](experiments/0117-p5-synthetic-structure-conditions.md)
+
+## Garel source qualification closed
+
+The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 initial hardness sites, and exact joins for 458 published phase labels. The archive supplied zero verified native-scan-to-hardness site pairs with a preselection nominal recipe. The named composition fields are post-deposition EDX. P5 closed the outcome-blind qualification before optimizer execution. A site-level crosswalk and nominal recipe calibration are the outstanding dependencies.
+
+[Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)

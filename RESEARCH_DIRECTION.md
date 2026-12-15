@@ -8,6 +8,12 @@ Start with matched synthetic campaign families that vary the strength of the loc
 
 Evaluate the early rule on synthetic worlds outside the design set. Freeze the rule and its practical threshold for testing on independent measured campaigns, beginning with a qualified fixed-process composition series that spans a structural transition. Use the measured validation to judge whether the condition is usable in experimental work.
 
+## Garel source qualification closed
+
+The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 initial hardness sites, and exact joins for 458 published phase labels. The archive supplied zero verified native-scan-to-hardness site pairs with a preselection nominal recipe. The named composition fields are post-deposition EDX. P5 closed the outcome-blind qualification before optimizer execution. A site-level crosswalk and nominal recipe calibration are the outstanding dependencies.
+
+[Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
+
 ## Experiment 117 closed
 
 Experiment 117 used 64 matched synthetic families on the W–Re–Os composition grid with GPSS-calibrated diffraction scales. Strong property relevance and cross-recipe structural transfer produced an early gain of +0.02788 target SD with a simultaneous interval spanning zero, and a terminal gain of −0.03221 [−0.09575, +0.02019] versus composition alone. The registered practical terminal gain of 0.05 target SD was excluded for this design. The frozen 12-sample rule also failed to improve held-out synthetic campaigns. A usable condition for measured campaigns remains unestablished.

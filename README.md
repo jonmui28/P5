@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+Experiment 119 tested the named Li₃YCl₆ secondary phase on 28 measured GPSS lots at 400 °C across 10 archived batch groups. The held-batch mean conductivity error was 0.21372 log₁₀(S/cm) for composition alone, 0.23079 with the specimen's own phase fraction and 0.21446 with a phase forecast. In matched synthetic series and parallel mixing cases, the parallel case produced a mean gain of 0.31062 log₁₀(S/cm) with the own phase fraction, and the gain disappeared when it was forecast from chemistry. The measured archive failed the predictive check for this descriptor. The study closed at the mechanism diagnostic.
+
+- [Numbered report](experiments/0119-p5-gpss-li3ycl6-mechanism.md)
+
 Experiment 118 replayed archived diffraction in two JARVIS nominal ABO₃ chemistry strata, with 173 distinct formulas and 96 matched search trajectories. Correctly paired peaks changed mean regret over observations 13–20 by −0.000528 eV/atom versus composition only [−0.004957, +0.003901]. Every policy reached the archive minimum by observation 40 on all 24 starts. Formation-energy contrast error increased with the tested structural representation both when held-out peaks were supplied and when they were hidden. The replay yielded no evidence of an archive-search advantage or a transferable early dataset rule.
 
 - [Numbered report](experiments/0118-p5-jarvis-formation-energy-xrd.md)

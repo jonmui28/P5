@@ -1,0 +1,7 @@
+# Verification of the GPSS mechanism comparison
+
+The official pinned 631,972-byte GPSS table matched Git blob `aba95cc216eae5b1adfe4708ddfa64e12a840524` and SHA-256 `07590a714a214e87bc00371d98d6f68e0115111b28c1f31175cfb9fbe1448d97`. The analyst froze the cohort, model, synthetic cases, and code before opening the conductivity values. A separate metadata census counted 29 yttrium-bearing lots at 400 °C, 28 with reported batch codes, 10 batch groups, and 15 retained lots whose refinement listed Li₃YCl₆. [Registration receipt](registration_receipt.json) · [Frozen plan](PREREGISTRATION.md)
+
+A separate aggregation check reconstructed the mean measured errors from the 28 case predictions and the three synthetic comparisons from all 10,752 archived simulated targets. Changing the held-out conductivity values left all three predictions for the held-out batch exactly unchanged within the registered numerical tolerance. Changing its phase values left the composition and hidden-phase predictions unchanged. The exact analysis replay reproduced SHA-256 for both the summary and compressed synthetic tapes. [Verification code](verify_mechanism.py) · [Numerical results](summary.json)
+
+The source release supplies fitted fractions, nominal compositions, recorded batch codes, and conductivity. It remains an observational dataset. The synthetic cases vary a conductivity law at identical chemistry, phase readout and noise, so their differences identify the simulated intervention. They do not identify the real phase connectivity.

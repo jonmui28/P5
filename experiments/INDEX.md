@@ -120,3 +120,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 116 | [Acquired phase labels in W–Re–Os composition optimization](0116-p5-wreos-phase-label.md) | science_complete |
 | 117 | [When can acquired structure guide composition optimization? A calibrated synthetic study](0117-p5-synthetic-structure-conditions.md) | science_complete |
 | 118 | [Archived diffraction in nominal ABO₃ formation-energy optimization](0118-p5-jarvis-formation-energy-xrd.md) | science_complete |
+| 119 | [Does fitted Li₃YCl₆ phase fraction explain or predict conductivity?](0119-p5-gpss-li3ycl6-mechanism.md) | science_complete |

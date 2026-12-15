@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 118: Archived diffraction in nominal ABO₃ formation-energy optimization](0118-p5-jarvis-formation-energy-xrd.md)
+[Experiment 119: Does fitted Li₃YCl₆ phase fraction explain or predict conductivity?](0119-p5-gpss-li3ycl6-mechanism.md)
 
 Recorded status: `science_complete`.
 

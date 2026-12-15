@@ -504,6 +504,12 @@
       "bytes": 190134,
       "sha256": "0cd1ba31f0122dbb7c54a6f0ea98c0098edfed80c8f1d48c66d9c0fe7038cbd1",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0117-p5-synthetic-structure-conditions.zip",
+      "bytes": 1067326,
+      "sha256": "c75327dcf226e354920eb1af196ea6c5d9cb568d653aea7742201c9f1883af7e",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -11086,6 +11092,126 @@
       "path": "studies/p5-wreos-phase-label/independent_audit_receipt.json",
       "bytes": 20626,
       "sha256": "70bc9811be0c4b751ccbd49ac421aecc00e9853218b48a33075784199bfd852d"
+    },
+    {
+      "path": "experiments/0117-p5-synthetic-structure-conditions.md",
+      "bytes": 7239,
+      "sha256": "64d479d40d1afcf19c7949d72d6f837a6927a8c38d5ee9d877fd1f271015b554"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/ANALYSIS_PLAN.md",
+      "bytes": 4905,
+      "sha256": "d44c5d9d0e7b7b4e1abcdcd2e83e05deb6833a80cecc9b4832cb22a720f6d307"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/GENERATOR_NOTES.md",
+      "bytes": 4285,
+      "sha256": "9e0095eb3b7e52af495992f571b4f1b1def95330c2524b13ff1c196fbd1c6be4"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/analyze.py",
+      "bytes": 8524,
+      "sha256": "55d8c20a82ff803a90495aa327b45156b92c638a5d9cb6b61ae620e44841e3bd"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/audit_inputs.py",
+      "bytes": 1770,
+      "sha256": "c9771cf3cabd2d65441b0ef524fb201cb73dc473ba2f0bcd508ac9d230e61ff5"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/calibrate.py",
+      "bytes": 4148,
+      "sha256": "bfb5d1b1aaac0e67942143e935f74530e7c8afb1c27466701aaf2390b64797f1"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/calibration.json",
+      "bytes": 2363,
+      "sha256": "4278267f57681efef94529083937d40f13f22648fead379eae3e508a248248b6"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/check_generator.py",
+      "bytes": 3660,
+      "sha256": "86fd3d41dad1e6876124bb43c22c43774b315df8fc98ec95851dfcc1ea91c274"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/generator.py",
+      "bytes": 9600,
+      "sha256": "1e44194050afb078d1b87bd497d0bd0a6d937373528109cc7c065ec3972124b6"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/generator_smoke_receipt.json",
+      "bytes": 5191,
+      "sha256": "969970fc46503bf5d9ff46aa3015b1c9ab67ef1e12304373d214a1dbb90d9d96"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/launch_sha256.txt",
+      "bytes": 1221,
+      "sha256": "a2f9e938372a6b755ec20dd3292a2f9a31656b090b13bedd8ba480fe6aca3b51"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/locust_job.sh",
+      "bytes": 783,
+      "sha256": "672abd7b33b95569bfbfe90fa40c600d5e4488a94e6d8a87094c00a836bdc27c"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/metrics.py",
+      "bytes": 6613,
+      "sha256": "22c504c2b3cb4f13b45af568e48367e598fd27be51ea01537e869790646641bd"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/model.py",
+      "bytes": 10367,
+      "sha256": "90dc4af479ae0b15e76d75643287d3724c25c1a096ebae5ceb8b23aad775dea3"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/registration.json",
+      "bytes": 21007,
+      "sha256": "781864ea3c2f3417c529748a0b9fb80c2c9b280e4ef400cda1d93c277857eda8"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/replay.py",
+      "bytes": 11854,
+      "sha256": "25e71a9b97a8ebc5f52ad886fd14da2e8cf3d72c113c137856004dd79f4cfb8f"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/test_replay.py",
+      "bytes": 6708,
+      "sha256": "864d6c51c6315b3dc9e4322ddcedbc06d165a19e454a77f056c8886f902c86ec"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/FINDINGS.md",
+      "bytes": 6644,
+      "sha256": "ec8de9770c2fec7a14d6cd778f0e1de7de1ead42d112d4a4013a8b51fec8198c"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/POST_RUN_REVIEW.md",
+      "bytes": 2340,
+      "sha256": "1b6b7e058b4862cb8680cabfb8ac2ded300a0f7a104e82e89240995277c9eeed"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/campaign_regret.png",
+      "bytes": 223507,
+      "sha256": "b0d8f40b2f6cd69e11d4c4f921cfaca34bf95802b17a009e9c89cddc8b43cfd1"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/summary.json",
+      "bytes": 39925,
+      "sha256": "434a47f36597e9d1a5f1b06b959c81f98082af70375ffa1372ac9943a903abd7"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/scheduler.json",
+      "bytes": 344,
+      "sha256": "4df9a1409f7227a0244cdd8d157577a881d096e785ae62df09514d8c192ab5da"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/slurm_completed.txt",
+      "bytes": 33,
+      "sha256": "4efb482e808f720829ef8159995c6caebc4abfe415109d113ed501bbeb989317"
+    },
+    {
+      "path": "studies/p5-synthetic-structure-conditions/result_sha256.txt",
+      "bytes": 1476,
+      "sha256": "935259e2e76bfeeb15bbf59b0e128a553bd74b390f6470fd68113ebcbbdf14e0"
     }
   ],
   "archive_hash_algorithm": "sha256",

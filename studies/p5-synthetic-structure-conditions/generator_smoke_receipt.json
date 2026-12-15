@@ -1,0 +1,209 @@
+{
+  "scope": "Disjoint generator calibration checks only. No BO or registered family outcomes.",
+  "calibration_seeds": [
+    117001,
+    117002,
+    117003,
+    117004,
+    117005,
+    117006,
+    117007,
+    117008
+  ],
+  "common_nominal_geometry": "496 archived W/Re/Os nominal recipes only",
+  "targets_shared_exactly_across_cells": true,
+  "checks": [
+    "raw scan replay of fixed decoder",
+    "shape, binary-code, and finite-target checks"
+  ],
+  "cell_order": [
+    "relevance",
+    "transport"
+  ],
+  "means": {
+    "0-0": {
+      "objective_sd": {
+        "mean": 0.7234980620763347,
+        "n": 8
+      },
+      "phase_positive_rate": {
+        "mean": 0.49974798387096775,
+        "n": 8
+      },
+      "decoded_positive_rate": {
+        "mean": 0.4952116935483871,
+        "n": 8
+      },
+      "readout_accuracy": {
+        "mean": 0.799899193548387,
+        "n": 8
+      },
+      "null_readout_accuracy": {
+        "mean": 0.7956149193548387,
+        "n": 8
+      },
+      "latent_aligned_residual_correlation": {
+        "mean": 0.014533540091865508,
+        "n": 8
+      },
+      "readout_aligned_residual_correlation": {
+        "mean": -0.0001242560204193291,
+        "n": 8
+      },
+      "latent_neighbor_residual_correlation": {
+        "mean": -0.002928525834772641,
+        "n": 8
+      },
+      "readout_neighbor_residual_correlation": {
+        "mean": -0.0056574130976084665,
+        "n": 8
+      },
+      "latent_neighbor_phase_agreement": {
+        "mean": 0.49587813620071686,
+        "n": 8
+      },
+      "readout_neighbor_phase_agreement": {
+        "mean": 0.4985663082437276,
+        "n": 8
+      }
+    },
+    "0-1": {
+      "objective_sd": {
+        "mean": 0.7234980620763347,
+        "n": 8
+      },
+      "phase_positive_rate": {
+        "mean": 0.3654233870967742,
+        "n": 8
+      },
+      "decoded_positive_rate": {
+        "mean": 0.4271673387096774,
+        "n": 8
+      },
+      "readout_accuracy": {
+        "mean": 0.8001512096774193,
+        "n": 8
+      },
+      "null_readout_accuracy": {
+        "mean": 0.7951108870967742,
+        "n": 8
+      },
+      "latent_aligned_residual_correlation": {
+        "mean": 0.030442711687732903,
+        "n": 8
+      },
+      "readout_aligned_residual_correlation": {
+        "mean": 0.02085448217200728,
+        "n": 8
+      },
+      "latent_neighbor_residual_correlation": {
+        "mean": 0.049851517322338404,
+        "n": 8
+      },
+      "readout_neighbor_residual_correlation": {
+        "mean": 0.0407567557224746,
+        "n": 8
+      },
+      "latent_neighbor_phase_agreement": {
+        "mean": 0.9292114695340501,
+        "n": 8
+      },
+      "readout_neighbor_phase_agreement": {
+        "mean": 0.650179211469534,
+        "n": 8
+      }
+    },
+    "1-0": {
+      "objective_sd": {
+        "mean": 0.7234980620763347,
+        "n": 8
+      },
+      "phase_positive_rate": {
+        "mean": 0.4964717741935484,
+        "n": 8
+      },
+      "decoded_positive_rate": {
+        "mean": 0.4889112903225806,
+        "n": 8
+      },
+      "readout_accuracy": {
+        "mean": 0.8004032258064515,
+        "n": 8
+      },
+      "null_readout_accuracy": {
+        "mean": 0.7956149193548387,
+        "n": 8
+      },
+      "latent_aligned_residual_correlation": {
+        "mean": 0.5178148064085648,
+        "n": 8
+      },
+      "readout_aligned_residual_correlation": {
+        "mean": 0.2989769404461712,
+        "n": 8
+      },
+      "latent_neighbor_residual_correlation": {
+        "mean": -0.0010318051789196363,
+        "n": 8
+      },
+      "readout_neighbor_residual_correlation": {
+        "mean": -0.013547356677066271,
+        "n": 8
+      },
+      "latent_neighbor_phase_agreement": {
+        "mean": 0.5021505376344086,
+        "n": 8
+      },
+      "readout_neighbor_phase_agreement": {
+        "mean": 0.4974910394265233,
+        "n": 8
+      }
+    },
+    "1-1": {
+      "objective_sd": {
+        "mean": 0.7234980620763347,
+        "n": 8
+      },
+      "phase_positive_rate": {
+        "mean": 0.4926915322580645,
+        "n": 8
+      },
+      "decoded_positive_rate": {
+        "mean": 0.4926915322580645,
+        "n": 8
+      },
+      "readout_accuracy": {
+        "mean": 0.8009072580645162,
+        "n": 8
+      },
+      "null_readout_accuracy": {
+        "mean": 0.7951108870967742,
+        "n": 8
+      },
+      "latent_aligned_residual_correlation": {
+        "mean": 0.40090161331362917,
+        "n": 8
+      },
+      "readout_aligned_residual_correlation": {
+        "mean": 0.20445065777384708,
+        "n": 8
+      },
+      "latent_neighbor_residual_correlation": {
+        "mean": 0.3638843809452799,
+        "n": 8
+      },
+      "readout_neighbor_residual_correlation": {
+        "mean": 0.18518958191148005,
+        "n": 8
+      },
+      "latent_neighbor_phase_agreement": {
+        "mean": 0.9136200716845878,
+        "n": 8
+      },
+      "readout_neighbor_phase_agreement": {
+        "mean": 0.646236559139785,
+        "n": 8
+      }
+    }
+  }
+}

@@ -118,3 +118,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 112 | [Does a second acquired-XRD component improve early Bayesian optimization?](0112-p5-pca-component-dimension-corrected-replay.md) | science_complete |
 | 115 | [Whole-pattern XRD in GPSS composition optimization at 400 °C](0115-p5-gpss-400c-whole-pattern.md) | science_complete |
 | 116 | [Acquired phase labels in W–Re–Os composition optimization](0116-p5-wreos-phase-label.md) | science_complete |
+| 117 | [When can acquired structure guide composition optimization? A calibrated synthetic study](0117-p5-synthetic-structure-conditions.md) | science_complete |

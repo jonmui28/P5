@@ -8,6 +8,12 @@ Start with matched synthetic campaign families that vary the strength of the loc
 
 Evaluate the early rule on synthetic worlds outside the design set. Freeze the rule and its practical threshold for testing on independent measured campaigns, beginning with a qualified fixed-process composition series that spans a structural transition. Use the measured validation to judge whether the condition is usable in experimental work.
 
+## Experiment 117 closed
+
+Experiment 117 used 64 matched synthetic families on the W–Re–Os composition grid with GPSS-calibrated diffraction scales. Strong property relevance and cross-recipe structural transfer produced an early gain of +0.02788 target SD with a simultaneous interval spanning zero, and a terminal gain of −0.03221 [−0.09575, +0.02019] versus composition alone. The registered practical terminal gain of 0.05 target SD was excluded for this design. The frozen 12-sample rule also failed to improve held-out synthetic campaigns. A usable condition for measured campaigns remains unestablished.
+
+[Numbered report](experiments/0117-p5-synthetic-structure-conditions.md)
+
 ## Experiment 116 closed
 
 Experiment 116 replayed 496 fixed-process W–Re–Os compositions with published XRD phase labels and Vickers hardness. Intact phase-assisted BO lowered mean terminal regret from 14.83 to 11.67 HV with a simultaneous interval on improvement of [−0.50, +9.67] HV. It had higher mean regret over observations 13–20 (142.04 versus 82.49 HV). Local swaps passed the phase-change convention on 2 of 12 starts. A phase-specific benefit and a dataset selection rule remain unestablished.

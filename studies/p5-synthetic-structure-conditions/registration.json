@@ -1,0 +1,1338 @@
+{
+  "case": "synthetic-conditions-relevance-transport",
+  "scope": "controlled_synthetic_mechanism_only",
+  "geometry": "496 public W\u2013Re\u2013Os nominal composition recipes",
+  "geometry_sha256": "203255cb8e0c6d276c710546eef9cac9c5ec815f50e10e71b0c162a5534a8740",
+  "source_sha256": {
+    "replay.py": "25e71a9b97a8ebc5f52ad886fd14da2e8cf3d72c113c137856004dd79f4cfb8f",
+    "model.py": "90dc4af479ae0b15e76d75643287d3724c25c1a096ebae5ceb8b23aad775dea3",
+    "generator.py": "1e44194050afb078d1b87bd497d0bd0a6d937373528109cc7c065ec3972124b6",
+    "calibration.json": "4278267f57681efef94529083937d40f13f22648fead379eae3e508a248248b6"
+  },
+  "cells": {
+    "s0_t0": [
+      0,
+      0
+    ],
+    "s0_t1": [
+      0,
+      1
+    ],
+    "s1_t0": [
+      1,
+      0
+    ],
+    "s1_t1": [
+      1,
+      1
+    ]
+  },
+  "arms": {
+    "recipe": "none",
+    "structure": "observed",
+    "structure_independent": "independent",
+    "structure_local_map": "mapped"
+  },
+  "counts": {
+    "initial": 12,
+    "total": 40,
+    "early_inclusive": [
+      13,
+      20
+    ]
+  },
+  "independent_family_count": 64,
+  "held_out_first_zero_based_index": 32,
+  "regret_units": "raw synthetic log10(S/cm); normalize downstream by family objective SD",
+  "initial_rule": "Frozen: both observed signal classes and positive hidden-structure property contrast MAE gain",
+  "diagnostic": "Six leave-one-pair-out fits inside the 12 counted specimens, no selected-test signal used for forecast",
+  "alignment_control": "independent phase stream primary; chemistry-local paid map is sensitivity",
+  "local_map": {
+    "seed": 117401,
+    "jitter_fraction": 0.12,
+    "order": "canonical public index"
+  },
+  "tape_serialization": "compact UTF-8 JSON arrays [paid_count,source_kind,donor_sites,codes], LF per adaptive step",
+  "families": [
+    {
+      "family_index": 0,
+      "seed": 117101,
+      "geometry_seed": 117201,
+      "start_sites": [
+        487,
+        488,
+        0,
+        1,
+        30,
+        29,
+        254,
+        232,
+        325,
+        307,
+        417,
+        404
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 1,
+      "seed": 117102,
+      "geometry_seed": 117202,
+      "start_sites": [
+        162,
+        161,
+        495,
+        494,
+        0,
+        1,
+        360,
+        343,
+        30,
+        29,
+        402,
+        416
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 2,
+      "seed": 117103,
+      "geometry_seed": 117203,
+      "start_sites": [
+        58,
+        27,
+        495,
+        493,
+        31,
+        32,
+        295,
+        296,
+        15,
+        46,
+        306,
+        325
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 3,
+      "seed": 117104,
+      "geometry_seed": 117204,
+      "start_sites": [
+        6,
+        36,
+        495,
+        493,
+        117,
+        88,
+        317,
+        297,
+        360,
+        376,
+        17,
+        18
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 4,
+      "seed": 117105,
+      "geometry_seed": 117205,
+      "start_sites": [
+        344,
+        327,
+        30,
+        60,
+        495,
+        494,
+        0,
+        1,
+        358,
+        357,
+        16,
+        15
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 5,
+      "seed": 117106,
+      "geometry_seed": 117206,
+      "start_sites": [
+        39,
+        40,
+        495,
+        494,
+        30,
+        29,
+        338,
+        356,
+        360,
+        376,
+        79,
+        50
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 6,
+      "seed": 117107,
+      "geometry_seed": 117207,
+      "start_sites": [
+        154,
+        180,
+        495,
+        494,
+        30,
+        60,
+        0,
+        1,
+        358,
+        374,
+        405,
+        418
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 7,
+      "seed": 117108,
+      "geometry_seed": 117208,
+      "start_sites": [
+        417,
+        416,
+        0,
+        1,
+        27,
+        28,
+        327,
+        345,
+        14,
+        45,
+        495,
+        493
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 8,
+      "seed": 117109,
+      "geometry_seed": 117209,
+      "start_sites": [
+        206,
+        181,
+        495,
+        494,
+        30,
+        29,
+        0,
+        31,
+        342,
+        323,
+        406,
+        419
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 9,
+      "seed": 117110,
+      "geometry_seed": 117210,
+      "start_sites": [
+        390,
+        389,
+        0,
+        31,
+        28,
+        27,
+        155,
+        128,
+        495,
+        493,
+        391,
+        405
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 10,
+      "seed": 117111,
+      "geometry_seed": 117211,
+      "start_sites": [
+        275,
+        254,
+        495,
+        493,
+        0,
+        1,
+        30,
+        60,
+        391,
+        376,
+        324,
+        304
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 11,
+      "seed": 117112,
+      "geometry_seed": 117212,
+      "start_sites": [
+        353,
+        370,
+        0,
+        1,
+        30,
+        29,
+        495,
+        493,
+        15,
+        16,
+        306,
+        287
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 12,
+      "seed": 117113,
+      "geometry_seed": 117213,
+      "start_sites": [
+        355,
+        337,
+        0,
+        1,
+        30,
+        60,
+        495,
+        494,
+        16,
+        15,
+        306,
+        286
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 13,
+      "seed": 117114,
+      "geometry_seed": 117214,
+      "start_sites": [
+        426,
+        414,
+        0,
+        1,
+        30,
+        29,
+        104,
+        105,
+        343,
+        360,
+        495,
+        493
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 14,
+      "seed": 117115,
+      "geometry_seed": 117215,
+      "start_sites": [
+        294,
+        293,
+        30,
+        29,
+        495,
+        493,
+        0,
+        1,
+        359,
+        358,
+        16,
+        46
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 15,
+      "seed": 117116,
+      "geometry_seed": 117216,
+      "start_sites": [
+        452,
+        461,
+        30,
+        60,
+        0,
+        31,
+        158,
+        184,
+        324,
+        323,
+        306,
+        325
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 16,
+      "seed": 117117,
+      "geometry_seed": 117217,
+      "start_sites": [
+        493,
+        491,
+        0,
+        1,
+        30,
+        29,
+        275,
+        296,
+        16,
+        15,
+        285,
+        284
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 17,
+      "seed": 117118,
+      "geometry_seed": 117218,
+      "start_sites": [
+        350,
+        332,
+        30,
+        60,
+        0,
+        1,
+        495,
+        494,
+        14,
+        44,
+        214,
+        189
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 18,
+      "seed": 117119,
+      "geometry_seed": 117219,
+      "start_sites": [
+        153,
+        178,
+        495,
+        493,
+        30,
+        29,
+        357,
+        339,
+        0,
+        1,
+        392,
+        393
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 19,
+      "seed": 117120,
+      "geometry_seed": 117220,
+      "start_sites": [
+        279,
+        280,
+        0,
+        31,
+        495,
+        493,
+        30,
+        29,
+        360,
+        361,
+        12,
+        43
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 20,
+      "seed": 117121,
+      "geometry_seed": 117221,
+      "start_sites": [
+        353,
+        336,
+        0,
+        31,
+        30,
+        60,
+        495,
+        493,
+        16,
+        17,
+        307,
+        308
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 21,
+      "seed": 117122,
+      "geometry_seed": 117222,
+      "start_sites": [
+        60,
+        30,
+        0,
+        31,
+        495,
+        493,
+        275,
+        295,
+        429,
+        417,
+        14,
+        15
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 22,
+      "seed": 117123,
+      "geometry_seed": 117223,
+      "start_sites": [
+        11,
+        41,
+        495,
+        493,
+        264,
+        242,
+        364,
+        379,
+        0,
+        1,
+        416,
+        428
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 23,
+      "seed": 117124,
+      "geometry_seed": 117224,
+      "start_sites": [
+        71,
+        70,
+        495,
+        493,
+        30,
+        60,
+        357,
+        374,
+        377,
+        376,
+        0,
+        1
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 24,
+      "seed": 117125,
+      "geometry_seed": 117225,
+      "start_sites": [
+        165,
+        164,
+        495,
+        493,
+        0,
+        31,
+        328,
+        310,
+        12,
+        43,
+        417,
+        404
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 25,
+      "seed": 117126,
+      "geometry_seed": 117226,
+      "start_sites": [
+        59,
+        28,
+        495,
+        493,
+        31,
+        1,
+        274,
+        273,
+        417,
+        403,
+        16,
+        17
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 26,
+      "seed": 117127,
+      "geometry_seed": 117227,
+      "start_sites": [
+        71,
+        42,
+        495,
+        494,
+        30,
+        60,
+        339,
+        320,
+        376,
+        360,
+        0,
+        1
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 27,
+      "seed": 117128,
+      "geometry_seed": 117228,
+      "start_sites": [
+        269,
+        290,
+        30,
+        29,
+        495,
+        494,
+        0,
+        31,
+        374,
+        373,
+        48,
+        18
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 28,
+      "seed": 117129,
+      "geometry_seed": 117229,
+      "start_sites": [
+        297,
+        276,
+        0,
+        1,
+        30,
+        29,
+        495,
+        493,
+        405,
+        392,
+        12,
+        11
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 29,
+      "seed": 117130,
+      "geometry_seed": 117230,
+      "start_sites": [
+        361,
+        377,
+        30,
+        60,
+        0,
+        31,
+        15,
+        45,
+        495,
+        493,
+        375,
+        358
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 30,
+      "seed": 117131,
+      "geometry_seed": 117231,
+      "start_sites": [
+        255,
+        233,
+        0,
+        31,
+        495,
+        493,
+        30,
+        29,
+        391,
+        405,
+        10,
+        9
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 31,
+      "seed": 117132,
+      "geometry_seed": 117232,
+      "start_sites": [
+        201,
+        202,
+        30,
+        60,
+        495,
+        493,
+        357,
+        374,
+        18,
+        49,
+        0,
+        31
+      ],
+      "split": "development"
+    },
+    {
+      "family_index": 32,
+      "seed": 117133,
+      "geometry_seed": 117233,
+      "start_sites": [
+        32,
+        31,
+        495,
+        493,
+        30,
+        60,
+        295,
+        294,
+        18,
+        49,
+        404,
+        403
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 33,
+      "seed": 117134,
+      "geometry_seed": 117234,
+      "start_sites": [
+        68,
+        67,
+        495,
+        493,
+        30,
+        29,
+        337,
+        319,
+        376,
+        391,
+        49,
+        19
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 34,
+      "seed": 117135,
+      "geometry_seed": 117235,
+      "start_sites": [
+        235,
+        212,
+        0,
+        31,
+        495,
+        494,
+        360,
+        344,
+        30,
+        60,
+        11,
+        10
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 35,
+      "seed": 117136,
+      "geometry_seed": 117236,
+      "start_sites": [
+        495,
+        493,
+        30,
+        29,
+        0,
+        1,
+        275,
+        295,
+        16,
+        15,
+        404,
+        389
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 36,
+      "seed": 117137,
+      "geometry_seed": 117237,
+      "start_sites": [
+        447,
+        446,
+        0,
+        31,
+        30,
+        60,
+        157,
+        156,
+        283,
+        284,
+        325,
+        343
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 37,
+      "seed": 117138,
+      "geometry_seed": 117238,
+      "start_sites": [
+        103,
+        75,
+        495,
+        493,
+        0,
+        1,
+        30,
+        60,
+        390,
+        375,
+        360,
+        361
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 38,
+      "seed": 117139,
+      "geometry_seed": 117239,
+      "start_sites": [
+        27,
+        57,
+        495,
+        494,
+        0,
+        31,
+        294,
+        293,
+        375,
+        374,
+        15,
+        16
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 39,
+      "seed": 117140,
+      "geometry_seed": 117240,
+      "start_sites": [
+        342,
+        324,
+        0,
+        31,
+        430,
+        419,
+        15,
+        16,
+        29,
+        30,
+        224,
+        247
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 40,
+      "seed": 117141,
+      "geometry_seed": 117241,
+      "start_sites": [
+        465,
+        472,
+        0,
+        1,
+        30,
+        29,
+        183,
+        208,
+        325,
+        306,
+        305,
+        324
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 41,
+      "seed": 117142,
+      "geometry_seed": 117242,
+      "start_sites": [
+        28,
+        29,
+        495,
+        493,
+        0,
+        31,
+        253,
+        274,
+        324,
+        323,
+        17,
+        47
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 42,
+      "seed": 117143,
+      "geometry_seed": 117243,
+      "start_sites": [
+        265,
+        266,
+        30,
+        60,
+        495,
+        493,
+        355,
+        371,
+        15,
+        16,
+        1,
+        2
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 43,
+      "seed": 117144,
+      "geometry_seed": 117244,
+      "start_sites": [
+        69,
+        40,
+        495,
+        493,
+        30,
+        60,
+        338,
+        356,
+        376,
+        377,
+        0,
+        31
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 44,
+      "seed": 117145,
+      "geometry_seed": 117245,
+      "start_sites": [
+        37,
+        36,
+        495,
+        493,
+        30,
+        60,
+        318,
+        336,
+        18,
+        49,
+        343,
+        325
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 45,
+      "seed": 117146,
+      "geometry_seed": 117246,
+      "start_sites": [
+        432,
+        442,
+        30,
+        29,
+        0,
+        1,
+        131,
+        104,
+        375,
+        358,
+        286,
+        306
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 46,
+      "seed": 117147,
+      "geometry_seed": 117247,
+      "start_sites": [
+        351,
+        367,
+        0,
+        1,
+        30,
+        60,
+        495,
+        494,
+        16,
+        46,
+        286,
+        266
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 47,
+      "seed": 117148,
+      "geometry_seed": 117248,
+      "start_sites": [
+        108,
+        109,
+        495,
+        494,
+        0,
+        31,
+        346,
+        362,
+        390,
+        404,
+        30,
+        60
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 48,
+      "seed": 117149,
+      "geometry_seed": 117249,
+      "start_sites": [
+        126,
+        99,
+        495,
+        493,
+        30,
+        60,
+        357,
+        340,
+        0,
+        31,
+        391,
+        376
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 49,
+      "seed": 117150,
+      "geometry_seed": 117250,
+      "start_sites": [
+        452,
+        451,
+        30,
+        29,
+        1,
+        31,
+        157,
+        156,
+        342,
+        359,
+        306,
+        307
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 50,
+      "seed": 117151,
+      "geometry_seed": 117251,
+      "start_sites": [
+        236,
+        259,
+        0,
+        1,
+        495,
+        494,
+        360,
+        376,
+        30,
+        29,
+        12,
+        13
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 51,
+      "seed": 117152,
+      "geometry_seed": 117252,
+      "start_sites": [
+        102,
+        73,
+        495,
+        494,
+        30,
+        29,
+        358,
+        374,
+        0,
+        1,
+        391,
+        377
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 52,
+      "seed": 117153,
+      "geometry_seed": 117253,
+      "start_sites": [
+        251,
+        273,
+        30,
+        29,
+        495,
+        494,
+        0,
+        1,
+        404,
+        389,
+        137,
+        164
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 53,
+      "seed": 117154,
+      "geometry_seed": 117254,
+      "start_sites": [
+        279,
+        300,
+        0,
+        31,
+        495,
+        494,
+        30,
+        60,
+        376,
+        377,
+        12,
+        42
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 54,
+      "seed": 117155,
+      "geometry_seed": 117255,
+      "start_sites": [
+        123,
+        124,
+        495,
+        494,
+        30,
+        29,
+        338,
+        320,
+        391,
+        392,
+        18,
+        48
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 55,
+      "seed": 117156,
+      "geometry_seed": 117256,
+      "start_sites": [
+        113,
+        114,
+        495,
+        493,
+        0,
+        31,
+        312,
+        292,
+        417,
+        403,
+        13,
+        44
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 56,
+      "seed": 117157,
+      "geometry_seed": 117257,
+      "start_sites": [
+        278,
+        279,
+        0,
+        1,
+        495,
+        493,
+        30,
+        60,
+        360,
+        344,
+        99,
+        71
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 57,
+      "seed": 117158,
+      "geometry_seed": 117258,
+      "start_sites": [
+        31,
+        61,
+        30,
+        60,
+        494,
+        491,
+        276,
+        277,
+        405,
+        391,
+        13,
+        12
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 58,
+      "seed": 117159,
+      "geometry_seed": 117259,
+      "start_sites": [
+        150,
+        149,
+        30,
+        29,
+        495,
+        493,
+        338,
+        356,
+        48,
+        77,
+        392,
+        405
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 59,
+      "seed": 117160,
+      "geometry_seed": 117260,
+      "start_sites": [
+        328,
+        345,
+        30,
+        60,
+        495,
+        494,
+        0,
+        1,
+        375,
+        390,
+        15,
+        45
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 60,
+      "seed": 117161,
+      "geometry_seed": 117261,
+      "start_sites": [
+        409,
+        421,
+        30,
+        60,
+        0,
+        31,
+        104,
+        132,
+        342,
+        324,
+        495,
+        493
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 61,
+      "seed": 117162,
+      "geometry_seed": 117262,
+      "start_sites": [
+        123,
+        149,
+        495,
+        494,
+        30,
+        29,
+        338,
+        339,
+        48,
+        78,
+        405,
+        392
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 62,
+      "seed": 117163,
+      "geometry_seed": 117263,
+      "start_sites": [
+        6,
+        5,
+        495,
+        494,
+        30,
+        60,
+        317,
+        336,
+        18,
+        19,
+        306,
+        325
+      ],
+      "split": "held_out"
+    },
+    {
+      "family_index": 63,
+      "seed": 117164,
+      "geometry_seed": 117264,
+      "start_sites": [
+        67,
+        38,
+        495,
+        493,
+        30,
+        29,
+        318,
+        317,
+        391,
+        405,
+        18,
+        49
+      ],
+      "split": "held_out"
+    }
+  ]
+}

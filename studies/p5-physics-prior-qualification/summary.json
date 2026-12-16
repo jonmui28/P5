@@ -1,0 +1,28 @@
+{
+  "experiment": 129,
+  "development_rows": 76,
+  "shared_starts": 24,
+  "distinct_unordered_starts": 21,
+  "geometry_mae_angstrom": {
+    "paid_mean": 0.30704600694444445,
+    "recipe_gp": 0.12105333412342074,
+    "frozen_prior": 0.25594335937500023,
+    "prior_with_paid_update": 0.06690043884054458
+  },
+  "headroom_margin_slme_pp": 2,
+  "headroom": {
+    "early": {
+      "mean_regret_slme_pp": 3.660277292136945,
+      "starts_with_margin": 24,
+      "mean_meets_margin": true
+    },
+    "terminal": {
+      "mean_regret_slme_pp": 0.0,
+      "starts_with_margin": 0,
+      "mean_meets_margin": false
+    }
+  },
+  "exact_optimum_by_20": 0,
+  "exact_optimum_by_40": 24,
+  "full_diffraction_campaign_run": false
+}

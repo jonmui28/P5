@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 128: Does XRD identify productive local composition neighborhoods?](0128-p5-xrd-local-search-screen.md)
+[Experiment 129: Physics-prior qualification for halide composition search](0129-p5-physics-prior-qualification.md)
 
 Recorded status: `science_complete`.
 

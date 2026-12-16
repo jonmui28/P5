@@ -1,0 +1,21 @@
+{
+  "experiment": 129,
+  "question": "Does an independent ionic-size prior predict published relaxed halide cell size, and is there recipe-only early or terminal efficiency headroom in a held-in development family?",
+  "source_doi": "10.1039/D3DD00015J",
+  "publisher_commit": "b84ed4decff4dda40f7e8eea46988824a62cd67a",
+  "publisher_workbook_sha256": "5ee941331477bb6038696c98e570846c3411b2e4b7216df5a4e6da0fabf7f862",
+  "publisher_table_sha256": "e7cdd3e374f091353252f6ecf66cfd2ef865ce233b510e267b538b6af49cc362",
+  "nominal_rows": 488,
+  "development_scope": "All 76 exact pure-Cs A-site compositions in the author PBE workbook. The other 412 rows are reserved. Use only this development group for property target and lattice forecast evaluation, with no tuning to either.",
+  "counts": {"start": 12, "early": [13, 20], "total": 40},
+  "starts": 24,
+  "seed": 12920261216,
+  "headroom_margin_slme_pp": 2,
+  "property": "Maximize the published PBE spectroscopic limited maximum efficiency at a thickness of 5 micrometers. Convert fraction to absolute percentage points. The headroom on each history is the finite development-bank optimum minus the best confirmed property.",
+  "prior_sources": ["https://doi.org/10.1107/S0567739476001551", "https://doi.org/10.1039/C5SC04845A"],
+  "ionic_radius_angstrom": {"Ca": 1.00, "Sr": 1.18, "Ba": 1.35, "Ge": 0.73, "Sn": 1.15, "Pb": 1.19, "Cl": 1.81, "Br": 1.96, "I": 2.20},
+  "prior": "Pseudocubic length a0 = 2 times the sum of B-site and halide-site effective radii, each averaged over nominal site fractions. Fixed octahedral effective ionic values and conventional Sn(II) estimate; no fitting to this source, no supplied tolerance-factor or property columns. This is an approximate geometry prior, without a phase or thermodynamic stability claim.",
+  "recipe_only_headroom": "Canonical-sort the 14-vector of normalized nominal site fractions. Choose 24 distinct anchor IDs by fixed independent seed, fill each start to 12 by maximin distance. Fit the same two-length Matérn 5/2 Bayesian model averaged EI as E125 with median distance scales 0.5 and 1.5 and noise 0.10, no context variation. Canonical ties. Run to 40. At 13–20 and 40 report mean headroom and number of starts with at least 2 percentage points; a mean below 2 precludes the corresponding 2-point gain for this recipe reference on these starts.",
+  "geometry_only_screen": "Archived published PBE lattice constant in correlation CSV column 2, joined by canonical 14 site fractions exactly to the sole workbook row. At the same 24 starts use only the first 12 lattice constants for predicted versus held-out absolute cell-length error. Compare frozen prior, paid mean, paid-only recipe Matérn GP, and the same GP applied to paid residuals from the frozen prior. Single median-length GP, nugget 0.10, remove the paid mean of values or residuals. Unselected lattice constants remain evaluator-only.",
+  "decision": "This stage performs source qualification and recipe-only headroom, not a structure-assisted campaign. A four-policy XRD campaign needs an exact public same-record diffraction/relaxed-coordinate join and adequate headroom for its chosen endpoint, together with an independent review of an active pairing control. No unlabeled proxy may be presented as acquired diffraction."
+}

@@ -1,0 +1,430 @@
+{
+  "experiment": 124,
+  "registration_sha256": "460bdfdda320fc9bb11cc879b8cd54856af309310862e278dc522566042045b6",
+  "cases": {
+    "crmno_a_700": {
+      "12": {
+        "folds": 72,
+        "means": {
+          "composition": {
+            "contrast_mae": 0.3191909851228696,
+            "site_mae": 0.2883512523019289
+          },
+          "both_shared": {
+            "contrast_mae": 0.31918906019662097,
+            "site_mae": 0.28829681525345746,
+            "own_scan_contrast_mae": 0.31849786618157183,
+            "own_scan_site_mae": 0.2866888014983478,
+            "hidden_spectrum_rmse": 0.002642150426724849
+          },
+          "shared_private": {
+            "contrast_mae": 0.3191901181018209,
+            "site_mae": 0.2883150378133875,
+            "own_scan_contrast_mae": 0.31916269386844676,
+            "own_scan_site_mae": 0.2879570684397236,
+            "hidden_spectrum_rmse": 0.002639383197272688
+          },
+          "rotated": {
+            "contrast_mae": 0.3191890644883706,
+            "site_mae": 0.28830666138716077
+          }
+        },
+        "absolute_gain": {
+          "composition": 8.67021048678307e-07,
+          "both_shared": -1.0579051999415334e-06,
+          "rotated": -1.0536134503191796e-06
+        },
+        "relative_gain": {
+          "composition": 2.716308069742494e-06,
+          "both_shared": -3.314352939570868e-06,
+          "rotated": -3.300907103468663e-06
+        },
+        "adequate_spectral_rotation_fraction": 1.0,
+        "mean_rotation_contrast_shift": 1.3060261098513302e-05
+      },
+      "24": {
+        "folds": 72,
+        "means": {
+          "composition": {
+            "contrast_mae": 0.29961959635966534,
+            "site_mae": 0.2780776536939087
+          },
+          "both_shared": {
+            "contrast_mae": 0.29961682804262735,
+            "site_mae": 0.2780336797121558,
+            "own_scan_contrast_mae": 0.2970672689459495,
+            "own_scan_site_mae": 0.27232753156301764,
+            "hidden_spectrum_rmse": 0.0026445710811554843
+          },
+          "shared_private": {
+            "contrast_mae": 0.2996214259586661,
+            "site_mae": 0.27804823268466045,
+            "own_scan_contrast_mae": 0.29953145096701433,
+            "own_scan_site_mae": 0.2775054045441576,
+            "hidden_spectrum_rmse": 0.002624507994992471
+          },
+          "rotated": {
+            "contrast_mae": 0.2996190757941317,
+            "site_mae": 0.2780446636671706
+          }
+        },
+        "absolute_gain": {
+          "composition": -1.82959900074664e-06,
+          "both_shared": -4.597916038739935e-06,
+          "rotated": -2.3501645343704247e-06
+        },
+        "relative_gain": {
+          "composition": -6.106406333150444e-06,
+          "both_shared": -1.5345987302441424e-05,
+          "rotated": -7.843841478188201e-06
+        },
+        "adequate_spectral_rotation_fraction": 1.0,
+        "mean_rotation_contrast_shift": 1.535684687444266e-05
+      }
+    },
+    "bacus_a_300": {
+      "12": {
+        "folds": 72,
+        "means": {
+          "composition": {
+            "contrast_mae": 0.12919952018473163,
+            "site_mae": 0.3117698606086836
+          },
+          "both_shared": {
+            "contrast_mae": 0.12919098903011986,
+            "site_mae": 0.31170838109222365,
+            "own_scan_contrast_mae": 0.12891220814717663,
+            "own_scan_site_mae": 0.31012713705577,
+            "hidden_spectrum_rmse": 0.011467633758314581
+          },
+          "shared_private": {
+            "contrast_mae": 0.1291882837238771,
+            "site_mae": 0.3116196412407422,
+            "own_scan_contrast_mae": 0.1291155727953464,
+            "own_scan_site_mae": 0.30727787034135556,
+            "hidden_spectrum_rmse": 0.011797838270644997
+          },
+          "rotated": {
+            "contrast_mae": 0.12918859569594243,
+            "site_mae": 0.3115990178485506
+          }
+        },
+        "absolute_gain": {
+          "composition": 1.1236460854519015e-05,
+          "both_shared": 2.7053062427451202e-06,
+          "rotated": 3.1197206531996535e-07
+        },
+        "relative_gain": {
+          "composition": 8.696983424127997e-05,
+          "both_shared": 2.0940363279627804e-05,
+          "rotated": 2.414857624540026e-06
+        },
+        "adequate_spectral_rotation_fraction": 1.0,
+        "mean_rotation_contrast_shift": 2.1741216454285354e-05
+      },
+      "24": {
+        "folds": 72,
+        "means": {
+          "composition": {
+            "contrast_mae": 0.13704409894646888,
+            "site_mae": 0.2947725256266285
+          },
+          "both_shared": {
+            "contrast_mae": 0.13702564209105667,
+            "site_mae": 0.294655798374218,
+            "own_scan_contrast_mae": 0.13651537975861305,
+            "own_scan_site_mae": 0.29023488961552835,
+            "hidden_spectrum_rmse": 0.011030096287943207
+          },
+          "shared_private": {
+            "contrast_mae": 0.13701334536175466,
+            "site_mae": 0.29458524678907616,
+            "own_scan_contrast_mae": 0.13686770065164294,
+            "own_scan_site_mae": 0.2873814696890209,
+            "hidden_spectrum_rmse": 0.011379515809534526
+          },
+          "rotated": {
+            "contrast_mae": 0.13701677051502617,
+            "site_mae": 0.2945746954024424
+          }
+        },
+        "absolute_gain": {
+          "composition": 3.0753584714215965e-05,
+          "both_shared": 1.2296729302002651e-05,
+          "rotated": 3.4251532715079414e-06
+        },
+        "relative_gain": {
+          "composition": 0.00022440648631086768,
+          "both_shared": 8.974035161850359e-05,
+          "rotated": 2.4998058694810036e-05
+        },
+        "adequate_spectral_rotation_fraction": 1.0,
+        "mean_rotation_contrast_shift": 2.032826413358647e-05
+      }
+    },
+    "gpss_400": {
+      "12": {
+        "folds": 36,
+        "means": {
+          "composition": {
+            "contrast_mae": 0.48694780116540415,
+            "site_mae": 0.6677117255487955
+          },
+          "both_shared": {
+            "contrast_mae": 0.4869550883532611,
+            "site_mae": 0.6680395311558219,
+            "own_scan_contrast_mae": 0.48807716435923193,
+            "own_scan_site_mae": 0.6657308849563708,
+            "hidden_spectrum_rmse": 0.032786366932392286
+          },
+          "shared_private": {
+            "contrast_mae": 0.48694484572160374,
+            "site_mae": 0.6678983896802707,
+            "own_scan_contrast_mae": 0.4869758243127259,
+            "own_scan_site_mae": 0.6679588310934295,
+            "hidden_spectrum_rmse": 0.034736600407671146
+          },
+          "rotated": {
+            "contrast_mae": 0.4869427631583382,
+            "site_mae": 0.6678193846591314
+          }
+        },
+        "absolute_gain": {
+          "composition": 2.9554438004120165e-06,
+          "both_shared": 1.0242631657386703e-05,
+          "rotated": -2.082563265559667e-06
+        },
+        "relative_gain": {
+          "composition": 6.069323638670925e-06,
+          "both_shared": 2.1034037639948008e-05,
+          "rotated": -4.276813258404426e-06
+        },
+        "adequate_spectral_rotation_fraction": 1.0,
+        "mean_rotation_contrast_shift": 0.00015620517489951628
+      },
+      "24": {
+        "folds": 36,
+        "means": {
+          "composition": {
+            "contrast_mae": 0.41281197984051876,
+            "site_mae": 0.5357802381636143
+          },
+          "both_shared": {
+            "contrast_mae": 0.4129346985567716,
+            "site_mae": 0.535761227085522,
+            "own_scan_contrast_mae": 0.41235160488218076,
+            "own_scan_site_mae": 0.5355368377400805,
+            "hidden_spectrum_rmse": 0.030110053980640303
+          },
+          "shared_private": {
+            "contrast_mae": 0.41288836692677805,
+            "site_mae": 0.53596825427861,
+            "own_scan_contrast_mae": 0.4130016536060098,
+            "own_scan_site_mae": 0.5366553260513398,
+            "hidden_spectrum_rmse": 0.03427192497352031
+          },
+          "rotated": {
+            "contrast_mae": 0.4128606976701842,
+            "site_mae": 0.5359063916399449
+          }
+        },
+        "absolute_gain": {
+          "composition": -7.638708625928858e-05,
+          "both_shared": 4.633162999356788e-05,
+          "rotated": -2.766925659386521e-05
+        },
+        "relative_gain": {
+          "composition": -0.00018504086603494192,
+          "both_shared": 0.00011220086409667037,
+          "rotated": -6.701838356134576e-05
+        },
+        "adequate_spectral_rotation_fraction": 1.0,
+        "mean_rotation_contrast_shift": 0.0001337370973826538
+      }
+    }
+  },
+  "gate": {
+    "late_improves_recipe_and_both_shared_by_5_percent": false,
+    "late_gain_vs_rotate": false,
+    "late_positive_two_or_more_wafers_each": false,
+    "late_positive_under_each_start_omission": false,
+    "early_direction_positive_each": false,
+    "adequate_paid_rotation": false
+  },
+  "gate_support": {
+    "positive_wafers_at_24": {
+      "composition": 2,
+      "both_shared": 1,
+      "rotated": 2
+    },
+    "min_leave_one_start_out_gain_at_24": {
+      "composition": -2.6971458064544454e-06,
+      "both_shared": -9.91947068952172e-06,
+      "rotated": -3.363793155687855e-06
+    },
+    "informatively_shifted_starts": 0
+  },
+  "synthetic": {
+    "0.25": {
+      "12": {
+        "folds": 32,
+        "means": {
+          "composition": {
+            "contrast_mae": 0.5498417800854272,
+            "site_mae": 0.6672932726247021
+          },
+          "both_shared": {
+            "contrast_mae": 0.5499323297906454,
+            "site_mae": 0.667693458488544,
+            "own_scan_contrast_mae": 0.5503013755057253,
+            "own_scan_site_mae": 0.6677896134152044,
+            "hidden_spectrum_rmse": 0.8458740597993284
+          },
+          "shared_private": {
+            "contrast_mae": 0.5498700213196763,
+            "site_mae": 0.6672696353192049,
+            "own_scan_contrast_mae": 0.5500395720530435,
+            "own_scan_site_mae": 0.667787984236972,
+            "hidden_spectrum_rmse": 0.8229876087987588
+          },
+          "rotated": {
+            "contrast_mae": 0.5498316416307718,
+            "site_mae": 0.6673631463359708
+          }
+        },
+        "absolute_gain": {
+          "composition": -2.824123424916003e-05,
+          "both_shared": 6.230847096910797e-05,
+          "rotated": -3.8379688904521814e-05
+        },
+        "relative_gain": {
+          "composition": -5.1362474209894124e-05,
+          "both_shared": 0.00011330206935247519,
+          "rotated": -6.980261956312603e-05
+        },
+        "adequate_spectral_rotation_fraction": 0.0,
+        "mean_rotation_contrast_shift": 0.0002699686484147717
+      },
+      "24": {
+        "folds": 32,
+        "means": {
+          "composition": {
+            "contrast_mae": 0.5128840359658091,
+            "site_mae": 0.6079803009663101
+          },
+          "both_shared": {
+            "contrast_mae": 0.5130016873210179,
+            "site_mae": 0.6084858907294353,
+            "own_scan_contrast_mae": 0.5121951068328509,
+            "own_scan_site_mae": 0.6086862626644118,
+            "hidden_spectrum_rmse": 0.8372975694600724
+          },
+          "shared_private": {
+            "contrast_mae": 0.5129306313807245,
+            "site_mae": 0.608000454601463,
+            "own_scan_contrast_mae": 0.5126577991720391,
+            "own_scan_site_mae": 0.6080010354183705,
+            "hidden_spectrum_rmse": 0.7998524348165321
+          },
+          "rotated": {
+            "contrast_mae": 0.5128714579979531,
+            "site_mae": 0.6080496386230344
+          }
+        },
+        "absolute_gain": {
+          "composition": -4.6595414915362454e-05,
+          "both_shared": 7.105594029344076e-05,
+          "rotated": -5.917338277139361e-05
+        },
+        "relative_gain": {
+          "composition": -9.084980550743577e-05,
+          "both_shared": 0.00013851014928334244,
+          "rotated": -0.00011537663453213608
+        },
+        "adequate_spectral_rotation_fraction": 0.0,
+        "mean_rotation_contrast_shift": 0.0003336226815432975
+      }
+    },
+    "2.0": {
+      "12": {
+        "folds": 32,
+        "means": {
+          "composition": {
+            "contrast_mae": 0.5498417800854272,
+            "site_mae": 0.6672932726247021
+          },
+          "both_shared": {
+            "contrast_mae": 0.5498675925611465,
+            "site_mae": 0.6678214605021242,
+            "own_scan_contrast_mae": 0.5504998978993703,
+            "own_scan_site_mae": 0.6677036413931993,
+            "hidden_spectrum_rmse": 2.0244949125546956
+          },
+          "shared_private": {
+            "contrast_mae": 0.5498413664271888,
+            "site_mae": 0.6671528890321644,
+            "own_scan_contrast_mae": 0.550005084521944,
+            "own_scan_site_mae": 0.6675941944359796,
+            "hidden_spectrum_rmse": 1.9011140499019716
+          },
+          "rotated": {
+            "contrast_mae": 0.549827537970944,
+            "site_mae": 0.6673404281915534
+          }
+        },
+        "absolute_gain": {
+          "composition": 4.1365823832961723e-07,
+          "both_shared": 2.622613395764084e-05,
+          "rotated": -1.3828456244868725e-05
+        },
+        "relative_gain": {
+          "composition": 7.523223103659901e-07,
+          "both_shared": 4.769536214252241e-05,
+          "rotated": -2.5150534103658336e-05
+        },
+        "adequate_spectral_rotation_fraction": 0.0,
+        "mean_rotation_contrast_shift": 0.0001199139832484887
+      },
+      "24": {
+        "folds": 32,
+        "means": {
+          "composition": {
+            "contrast_mae": 0.5128840359658091,
+            "site_mae": 0.6079803009663101
+          },
+          "both_shared": {
+            "contrast_mae": 0.5129741955628653,
+            "site_mae": 0.6077289886817531,
+            "own_scan_contrast_mae": 0.5125025188153534,
+            "own_scan_site_mae": 0.6086637840092228,
+            "hidden_spectrum_rmse": 2.0134239372917526
+          },
+          "shared_private": {
+            "contrast_mae": 0.5128864379261422,
+            "site_mae": 0.6078241445806268,
+            "own_scan_contrast_mae": 0.512858541540876,
+            "own_scan_site_mae": 0.6082147806505116,
+            "hidden_spectrum_rmse": 1.8670811352545778
+          },
+          "rotated": {
+            "contrast_mae": 0.5128752159862525,
+            "site_mae": 0.6079170521901193
+          }
+        },
+        "absolute_gain": {
+          "composition": -2.4019603330760475e-06,
+          "both_shared": 8.775763672308479e-05,
+          "rotated": -1.1221939889671795e-05
+        },
+        "relative_gain": {
+          "composition": -4.683242535620999e-06,
+          "both_shared": 0.00017107612328684873,
+          "rotated": -2.1880448771719544e-05
+        },
+        "adequate_spectral_rotation_fraction": 0.0,
+        "mean_rotation_contrast_shift": 0.00011046232347475582
+      }
+    }
+  },
+  "advance_to_replay": false
+}

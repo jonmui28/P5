@@ -48,6 +48,12 @@ Use campaign-only learning for the planned PIMA study and as the default P5 comp
 
 Use spectral reconstruction and clustering to diagnose how the model works. The earlier PIMA screening decisions apply to the variants and metrics tested there. Use eligible precomputed benchmarks to probe mechanisms and stress-test the method. Describe how directly each benchmark supports applying the method or condition to an experimental campaign.
 
+## Experiment 124 closed
+
+Experiment 124 completed 488 held-out fits comparing an overlapping shared/private XRD latent with an equally sized both-shared model and matched recipe-only and paired-spectrum controls. At 24 counted samples, Cr–Mn–O held-out property contrast MAE was 0.299620 eV with recipe alone and 0.299621 eV with the shared/private latent. The paid-spectrum perturbation changed predicted contrasts by only 0.000015 eV on average. None of the registered primary transfer checks passed, so the conditional full campaign was not run. On the high-nuisance archived synthetic slice the split improved reconstruction without improving hidden-scan property contrast error.
+
+[Numbered report](experiments/0124-p5-shared-private-xrd-latent.md)
+
 ## Experiment 123 closed
 
 Experiment 123 tested acquired XRD as a near-tied expected-improvement reranker while keeping the property GP composition-only. It completed 448 trajectories across two fixed-temperature measured archives and two marker conditions from the same 32 synthetic worlds. Geometry-only reranking gave lower observed mean regret than intact XRD in both measured pools over counts 13–20 and at 40. The simultaneous upper bounds against geometry were below the registered 0.05 eV margin at both measured endpoints, and both measured pairing controls passed. No case met the registered practical benefit criterion.

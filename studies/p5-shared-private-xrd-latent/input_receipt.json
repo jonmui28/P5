@@ -1,0 +1,335 @@
+{
+  "archive_sha256": "0dac15c2eebd6fc2bdaf0b948db88ac8065e09c46af064f4a4f9693a7620ec2b",
+  "source_pins": {
+    "bacus_raw": {
+      "path": "p5-adaptive-80-86/e83/private/bacus_7wafer_canonical.npz",
+      "sha256": "5a302cc035c55801f79518e8bd5ec1dbac49e0a107e0f16f5ee6125a60977b86"
+    },
+    "crmno_raw": {
+      "path": "p5-e110-run/e110/private/crmno_e110_holdout.npz",
+      "sha256": "ef9f77a17636a5885b62507d9d29dde35a71567bcbeeca3b58abbc227bcc0a9c"
+    },
+    "crmno_replay": {
+      "path": "p5-e123-xrd-rerank/crmno.npz",
+      "sha256": "98315a642dfdc794efaed232a99bd4239ea6f611f25608e484875cd20236b551"
+    },
+    "bacus_starts": {
+      "path": "p5-e123-xrd-rerank/ba_starts.json",
+      "sha256": "3332debf6c3f41125535e752a36102433919ef30f0fbcec3fde24b11468a3f95"
+    },
+    "crmno_starts": {
+      "path": "p5-e123-xrd-rerank/collected/results/crmno_a_700.json",
+      "sha256": "89c3adfcad3ee5c7ae5ede74d1708aaa608c1d875822c404ac785a7083ad5e22"
+    },
+    "e121_pools": {
+      "path": "p5-e123-xrd-rerank/pools.npz",
+      "sha256": "2433e205fe90a3a77ffaa147cb1a52046902293bca83fea07acd4d9c8156364b"
+    },
+    "gpss_public": {
+      "path": "p5-e114/data-audit/gpss_development_public.npz",
+      "sha256": "e28b6d6a3e25cf5bf6443f0bdbb4ca5cd0c17c0f79ea722b1ad675832a17d0d0"
+    },
+    "gpss_evaluator": {
+      "path": "p5-e114/data-audit/gpss_development_evaluator.npz",
+      "sha256": "e736147331e52282faf8011bc1806ab06490951acd1cb216f9cae0ccb67404cb"
+    },
+    "gpss_registration": {
+      "path": "p5-e115-analysis/launch/registration.json",
+      "sha256": "8a040c13741e689cc2c28f3b1c766bc59e78939c22bb7adf4561037ea3fa8a5e"
+    },
+    "gpss_metadata": {
+      "path": "p5-e119-gpss-phase-mechanism/gpss_dataset.json",
+      "sha256": "07590a714a214e87bc00371d98d6f68e0115111b28c1f31175cfb9fbe1448d97"
+    },
+    "synthetic": {
+      "path": "p5-e117-analysis/collected/results/evaluator_tapes.npz",
+      "sha256": "4b04c4f79a24cd1a0e00673e1dd8364200c3620acec7b8126aac9d5ff210a96c"
+    },
+    "synthetic_registration": {
+      "path": "p5-e117-synthetic-conditions/registration.json",
+      "sha256": "781864ea3c2f3417c529748a0b9fb80c2c9b280e4ef400cda1d93c277857eda8"
+    }
+  },
+  "public_releases": {
+    "HTEM": "https://data.nlr.gov/submissions/75",
+    "GPSS": "https://doi.org/10.5281/zenodo.19396297",
+    "E117": "https://github.com/jonmui28/P5/blob/main/experiments/0117-p5-synthetic-structure-conditions.md"
+  },
+  "bins": {
+    "count": 12,
+    "range": "12 equal-angle bins across each native axis",
+    "integration": "Signed counts integrated using local piecewise-constant angle cells, including fractional overlap with bins.",
+    "normalization": "Signed square-root of each integrated bin's absolute fraction of total absolute integrated bin area, within each scan."
+  },
+  "contexts": {
+    "bacus_a_300": {
+      "setpoint_celsius": 300,
+      "wafer_ids": [
+        10037,
+        10038,
+        10044
+      ]
+    },
+    "crmno_a_700": {
+      "setpoint_celsius": 700,
+      "wafer_ids": [
+        6837,
+        6959,
+        7213
+      ]
+    },
+    "gpss_400": {
+      "setpoint_celsius": 400,
+      "known_batches": 18,
+      "missing_batch_code": -1,
+      "batch_use": "Archive metadata for diagnostics only. Public policy context has one campaign."
+    }
+  },
+  "synthetic": {
+    "families": "Exact E117 held-out families, two paired signal regimes, no generated outcome.",
+    "marker_columns": [
+      "archived high-transfer decode",
+      "archived independent low-transfer decode (s0_t0)"
+    ],
+    "control_columns": [
+      "archived independent high-transfer decode",
+      "same low-transfer nuisance decode"
+    ],
+    "scope": "Two-coordinate latent mechanism fixture, not a measured spectrum or nuisance-independence proof."
+  },
+  "fields": {
+    "bacus_a_300_x": {
+      "shape": [
+        132,
+        3
+      ],
+      "dtype": "float64"
+    },
+    "bacus_a_300_y": {
+      "shape": [
+        132
+      ],
+      "dtype": "float64"
+    },
+    "bacus_a_300_z": {
+      "shape": [
+        132,
+        12
+      ],
+      "dtype": "float64"
+    },
+    "bacus_a_300_group": {
+      "shape": [
+        132
+      ],
+      "dtype": "int64"
+    },
+    "bacus_a_300_ids": {
+      "shape": [
+        132
+      ],
+      "dtype": "int64"
+    },
+    "bacus_a_300_starts": {
+      "shape": [
+        24,
+        12
+      ],
+      "dtype": "int64"
+    },
+    "bacus_a_300_bin_edges": {
+      "shape": [
+        13
+      ],
+      "dtype": "float64"
+    },
+    "crmno_a_700_x": {
+      "shape": [
+        132,
+        3
+      ],
+      "dtype": "float64"
+    },
+    "crmno_a_700_y": {
+      "shape": [
+        132
+      ],
+      "dtype": "float64"
+    },
+    "crmno_a_700_z": {
+      "shape": [
+        132,
+        12
+      ],
+      "dtype": "float64"
+    },
+    "crmno_a_700_group": {
+      "shape": [
+        132
+      ],
+      "dtype": "int64"
+    },
+    "crmno_a_700_ids": {
+      "shape": [
+        132
+      ],
+      "dtype": "int64"
+    },
+    "crmno_a_700_starts": {
+      "shape": [
+        24,
+        12
+      ],
+      "dtype": "int64"
+    },
+    "crmno_a_700_bin_edges": {
+      "shape": [
+        13
+      ],
+      "dtype": "float64"
+    },
+    "gpss_400_x": {
+      "shape": [
+        167,
+        21
+      ],
+      "dtype": "float64"
+    },
+    "gpss_400_y": {
+      "shape": [
+        167
+      ],
+      "dtype": "float64"
+    },
+    "gpss_400_z": {
+      "shape": [
+        167,
+        12
+      ],
+      "dtype": "float64"
+    },
+    "gpss_400_group": {
+      "shape": [
+        167
+      ],
+      "dtype": "int16"
+    },
+    "gpss_400_ids": {
+      "shape": [
+        167
+      ],
+      "dtype": "int64"
+    },
+    "gpss_400_starts": {
+      "shape": [
+        12,
+        12
+      ],
+      "dtype": "int64"
+    },
+    "gpss_400_bin_edges": {
+      "shape": [
+        13
+      ],
+      "dtype": "float64"
+    },
+    "gpss_400_batch": {
+      "shape": [
+        167
+      ],
+      "dtype": "int64"
+    },
+    "e117_s0_t1_z": {
+      "shape": [
+        32,
+        496,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "e117_s0_t1_control": {
+      "shape": [
+        32,
+        496,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "e117_s1_t1_z": {
+      "shape": [
+        32,
+        496,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "e117_s1_t1_control": {
+      "shape": [
+        32,
+        496,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "e117_related": {
+      "shape": [
+        32,
+        496
+      ],
+      "dtype": "uint8"
+    },
+    "e117_independent": {
+      "shape": [
+        32,
+        496
+      ],
+      "dtype": "uint8"
+    },
+    "e117_x": {
+      "shape": [
+        496,
+        3
+      ],
+      "dtype": "float64"
+    },
+    "e117_y": {
+      "shape": [
+        32,
+        496
+      ],
+      "dtype": "float64"
+    },
+    "e117_group": {
+      "shape": [
+        496
+      ],
+      "dtype": "int64"
+    },
+    "e117_ids": {
+      "shape": [
+        496
+      ],
+      "dtype": "int64"
+    },
+    "e117_starts": {
+      "shape": [
+        32,
+        12
+      ],
+      "dtype": "int64"
+    },
+    "e117_seed": {
+      "shape": [
+        32
+      ],
+      "dtype": "int64"
+    },
+    "e117_nuisance": {
+      "shape": [
+        32,
+        496
+      ],
+      "dtype": "uint8"
+    }
+  }
+}

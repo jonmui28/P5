@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 119: Does fitted Li₃YCl₆ phase fraction explain or predict conductivity?](0119-p5-gpss-li3ycl6-mechanism.md)
+[Experiment 120: Acquired XRD peak width in Nb–Mo–Ta–W hardness optimization](0120-p5-nbmotaw-width-replay.md)
 
 Recorded status: `science_complete`.
 

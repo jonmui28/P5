@@ -1,0 +1,143 @@
+{
+  "experiment": 120,
+  "candidate_count": 342,
+  "starts": 24,
+  "trajectory_count": 96,
+  "archive_max_hardness_gpa": 10.3,
+  "arms": {
+    "composition": {
+      "early_gpa": 0.4631250000000009,
+      "terminal_gpa": 0.05833333333333416,
+      "optimum_by_20": 2,
+      "optimum_by_40": 10
+    },
+    "paired_width": {
+      "early_gpa": 0.4616145833333342,
+      "terminal_gpa": 0.05000000000000071,
+      "optimum_by_20": 4,
+      "optimum_by_40": 12
+    },
+    "locally_swapped_width": {
+      "early_gpa": 0.3999479166666675,
+      "terminal_gpa": 0.04583333333333398,
+      "optimum_by_20": 3,
+      "optimum_by_40": 13
+    },
+    "zero_capacity": {
+      "early_gpa": 0.4631250000000009,
+      "terminal_gpa": 0.05833333333333416,
+      "optimum_by_20": 2,
+      "optimum_by_40": 10
+    }
+  },
+  "paired_improvement": {
+    "early": {
+      "composition": {
+        "gain_gpa": 0.0015104166666667362,
+        "simultaneous_ci_gpa": [
+          -0.07296874999999993,
+          0.06614615885416675
+        ],
+        "starts_better_tied_worse": [
+          6,
+          11,
+          7
+        ]
+      },
+      "locally_swapped_width": {
+        "gain_gpa": -0.0616666666666666,
+        "simultaneous_ci_gpa": [
+          -0.15270865885416662,
+          0.006770833333333347
+        ],
+        "starts_better_tied_worse": [
+          3,
+          12,
+          9
+        ]
+      }
+    },
+    "terminal": {
+      "composition": {
+        "gain_gpa": 0.008333333333333451,
+        "simultaneous_ci_gpa": [
+          0.0,
+          0.025000000000000355
+        ],
+        "starts_better_tied_worse": [
+          2,
+          22,
+          0
+        ]
+      },
+      "locally_swapped_width": {
+        "gain_gpa": -0.004166666666666726,
+        "simultaneous_ci_gpa": [
+          -0.016666666666666902,
+          0.0
+        ],
+        "starts_better_tied_worse": [
+          0,
+          23,
+          1
+        ]
+      }
+    }
+  },
+  "swap_adequate_starts": 8,
+  "swap_pass": false,
+  "swap_radius_fractions": 0.03196873472629157,
+  "swap_median_fraction_moved_by_0p15_sd": 0.43243243243243246,
+  "swap_median_rms_shift_sd": 0.35112721427037435,
+  "swap_median_donor_coverage": 0.6666666666666666,
+  "swap_max_donor_distance_fractions": 0.03196873472629153,
+  "qualification": {
+    "early": false,
+    "terminal": false
+  },
+  "mechanism": {
+    "width_degrees": [
+      0.6321767734195234,
+      0.7525525309287175
+    ],
+    "peak_center_degrees": [
+      38.6199997849762,
+      39.1799997724593
+    ],
+    "hardness_mae_gpa": {
+      "recipe": 0.6218562277678531,
+      "forecast_width": 0.6306748416882034,
+      "own_width": 0.6217966310167443
+    },
+    "hardness_mae_gpa_by_block": {
+      "recipe": [
+        0.6568807745496189,
+        0.38125030556882483,
+        0.36794255141777354,
+        0.43713979584024787,
+        0.48422272571045405,
+        1.4037012135201994
+      ],
+      "forecast_width": [
+        0.7084853610006578,
+        0.38173659924092934,
+        0.3743392497622526,
+        0.4454083329413582,
+        0.4700528714906161,
+        1.4040266356934066
+      ],
+      "own_width": [
+        0.7351618587331793,
+        0.3759300107969129,
+        0.38387005068461727,
+        0.4341127235887504,
+        0.46410906113008277,
+        1.3375960811669236
+      ]
+    },
+    "log_width_rmse": {
+      "log_width_affine": 0.05391531905062167,
+      "log_width_forecast": 0.021522330371000844
+    }
+  }
+}

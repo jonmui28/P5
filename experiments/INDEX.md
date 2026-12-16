@@ -121,3 +121,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 117 | [When can acquired structure guide composition optimization? A calibrated synthetic study](0117-p5-synthetic-structure-conditions.md) | science_complete |
 | 118 | [Archived diffraction in nominal ABO₃ formation-energy optimization](0118-p5-jarvis-formation-energy-xrd.md) | science_complete |
 | 119 | [Does fitted Li₃YCl₆ phase fraction explain or predict conductivity?](0119-p5-gpss-li3ycl6-mechanism.md) | science_complete |
+| 120 | [Acquired XRD peak width in Nb–Mo–Ta–W hardness optimization](0120-p5-nbmotaw-width-replay.md) | science_complete |

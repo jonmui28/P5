@@ -1,0 +1,951 @@
+{
+  "experiment": 126,
+  "trajectories": 480,
+  "cases": {
+    "crmno_a_700": {
+      "spec": {
+        "sites": 132,
+        "starts": 24,
+        "unit": "eV",
+        "margin": 0.05,
+        "role": "primary measured development archive"
+      },
+      "arms": {
+        "composition": {
+          "early": 0.19057291666666676,
+          "terminal": 0.1435833333333334,
+          "optimum_by_20": 4,
+          "optimum_by_40": 7
+        },
+        "composition_context": {
+          "early": 0.19328125000000007,
+          "terminal": 0.07220833333333342,
+          "optimum_by_20": 4,
+          "optimum_by_40": 14
+        },
+        "recipe_tail": {
+          "early": 0.1902500000000001,
+          "terminal": 0.057208333333333396,
+          "optimum_by_20": 4,
+          "optimum_by_40": 16
+        },
+        "xrd_tail": {
+          "early": 0.1902500000000001,
+          "terminal": 0.06383333333333341,
+          "optimum_by_20": 4,
+          "optimum_by_40": 15
+        },
+        "xrd_rotated": {
+          "early": 0.1902500000000001,
+          "terminal": 0.057208333333333396,
+          "optimum_by_20": 4,
+          "optimum_by_40": 16
+        },
+        "xrd_ungated": {
+          "early": 0.19437500000000008,
+          "terminal": 0.057375000000000065,
+          "optimum_by_20": 4,
+          "optimum_by_40": 16
+        }
+      },
+      "contrasts": {
+        "early": {
+          "composition": {
+            "gain": 0.0003229166666666704,
+            "simultaneous_ci": [
+              -0.02988545572916662,
+              0.029286566840277566
+            ],
+            "wins_ties_losses": [
+              8,
+              10,
+              6
+            ]
+          },
+          "composition_context": {
+            "gain": 0.0030312499999999875,
+            "simultaneous_ci": [
+              0.0,
+              0.008380243055555452
+            ],
+            "wins_ties_losses": [
+              4,
+              20,
+              0
+            ]
+          },
+          "recipe_tail": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              24,
+              0
+            ]
+          },
+          "xrd_rotated": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              24,
+              0
+            ]
+          },
+          "xrd_ungated": {
+            "gain": 0.004124999999999992,
+            "simultaneous_ci": [
+              -0.0017968880208333274,
+              0.015020876736110982
+            ],
+            "wins_ties_losses": [
+              5,
+              18,
+              1
+            ]
+          }
+        },
+        "terminal": {
+          "composition": {
+            "gain": 0.07974999999999999,
+            "simultaneous_ci": [
+              -0.0005836111111111946,
+              0.15479215277777683
+            ],
+            "wins_ties_losses": [
+              14,
+              7,
+              3
+            ]
+          },
+          "composition_context": {
+            "gain": 0.008375000000000002,
+            "simultaneous_ci": [
+              -0.03312500000000005,
+              0.05162500000000005
+            ],
+            "wins_ties_losses": [
+              2,
+              21,
+              1
+            ]
+          },
+          "recipe_tail": {
+            "gain": -0.00662500000000001,
+            "simultaneous_ci": [
+              -0.03312500000000005,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              23,
+              1
+            ]
+          },
+          "xrd_rotated": {
+            "gain": -0.00662500000000001,
+            "simultaneous_ci": [
+              -0.03312500000000005,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              23,
+              1
+            ]
+          },
+          "xrd_ungated": {
+            "gain": -0.006458333333333344,
+            "simultaneous_ci": [
+              -0.0462084722222223,
+              0.02945847222222194
+            ],
+            "wins_ties_losses": [
+              2,
+              19,
+              3
+            ]
+          }
+        }
+      },
+      "qualification": {
+        "early": false,
+        "terminal": false
+      },
+      "criteria": {
+        "early": {
+          "context_headroom": true,
+          "practical_gain_vs_context": false,
+          "positive_primary_lower_bounds": false,
+          "companion_context_lower_bound": true,
+          "active_pairing_control": true
+        },
+        "terminal": {
+          "context_headroom": true,
+          "practical_gain_vs_context": false,
+          "positive_primary_lower_bounds": false,
+          "companion_context_lower_bound": true,
+          "active_pairing_control": true
+        }
+      },
+      "controls": {
+        "adequate": true,
+        "qualifying_starts": 20,
+        "affected_steps": 402,
+        "adaptive_decisions": 672,
+        "mean_moved_fraction": 0.9996014030612246,
+        "mean_probability_shift": 0.02274752104167494,
+        "same_history_choice_changes": 25,
+        "same_history_changed_fraction": 0.03720238095238095
+      },
+      "telemetry": {
+        "composition": {
+          "steps": 0,
+          "recipe_active": 0,
+          "structure_active": 0,
+          "brier": {
+            "recipe_brier": {
+              "count": 0,
+              "mean": null
+            },
+            "structure_brier": {
+              "count": 0,
+              "mean": null
+            },
+            "baseline_brier": {
+              "count": 0,
+              "mean": null
+            }
+          }
+        },
+        "composition_context": {
+          "steps": 0,
+          "recipe_active": 0,
+          "structure_active": 0,
+          "brier": {
+            "recipe_brier": {
+              "count": 0,
+              "mean": null
+            },
+            "structure_brier": {
+              "count": 0,
+              "mean": null
+            },
+            "baseline_brier": {
+              "count": 0,
+              "mean": null
+            }
+          }
+        },
+        "recipe_tail": {
+          "steps": 672,
+          "recipe_active": 191,
+          "structure_active": 0,
+          "brier": {
+            "recipe_brier": {
+              "count": 672,
+              "mean": 0.1933401591014503
+            },
+            "structure_brier": {
+              "count": 672,
+              "mean": 0.1933401591014503
+            },
+            "baseline_brier": {
+              "count": 672,
+              "mean": 0.1987951388615521
+            }
+          }
+        },
+        "xrd_tail": {
+          "steps": 672,
+          "recipe_active": 217,
+          "structure_active": 180,
+          "brier": {
+            "recipe_brier": {
+              "count": 672,
+              "mean": 0.19317256057253523
+            },
+            "structure_brier": {
+              "count": 672,
+              "mean": 0.18745049113089784
+            },
+            "baseline_brier": {
+              "count": 672,
+              "mean": 0.19922275210067972
+            }
+          }
+        },
+        "xrd_rotated": {
+          "steps": 672,
+          "recipe_active": 196,
+          "structure_active": 10,
+          "brier": {
+            "recipe_brier": {
+              "count": 672,
+              "mean": 0.19359994058293578
+            },
+            "structure_brier": {
+              "count": 672,
+              "mean": 0.19276615629005195
+            },
+            "baseline_brier": {
+              "count": 672,
+              "mean": 0.1991163406141388
+            }
+          }
+        },
+        "xrd_ungated": {
+          "steps": 672,
+          "recipe_active": 203,
+          "structure_active": 672,
+          "brier": {
+            "recipe_brier": {
+              "count": 672,
+              "mean": 0.19358833521846003
+            },
+            "structure_brier": {
+              "count": 672,
+              "mean": 0.18797283714920113
+            },
+            "baseline_brier": {
+              "count": 672,
+              "mean": 0.19928187444565731
+            }
+          }
+        }
+      }
+    },
+    "bacus_a_300": {
+      "spec": {
+        "sites": 132,
+        "starts": 24,
+        "unit": "eV",
+        "margin": 0.05,
+        "role": "secondary measured development archive with early headroom"
+      },
+      "arms": {
+        "composition": {
+          "early": 0.2700364583333333,
+          "terminal": 0.09183333333333342,
+          "optimum_by_20": 2,
+          "optimum_by_40": 5
+        },
+        "composition_context": {
+          "early": 0.22675520833333337,
+          "terminal": 0.048333333333333374,
+          "optimum_by_20": 2,
+          "optimum_by_40": 14
+        },
+        "recipe_tail": {
+          "early": 0.24613020833333335,
+          "terminal": 0.048333333333333374,
+          "optimum_by_20": 2,
+          "optimum_by_40": 14
+        },
+        "xrd_tail": {
+          "early": 0.24252604166666666,
+          "terminal": 0.048333333333333374,
+          "optimum_by_20": 2,
+          "optimum_by_40": 14
+        },
+        "xrd_rotated": {
+          "early": 0.24372395833333335,
+          "terminal": 0.04350000000000004,
+          "optimum_by_20": 2,
+          "optimum_by_40": 15
+        },
+        "xrd_ungated": {
+          "early": 0.24841145833333333,
+          "terminal": 0.04350000000000004,
+          "optimum_by_20": 2,
+          "optimum_by_40": 15
+        }
+      },
+      "contrasts": {
+        "early": {
+          "composition": {
+            "gain": 0.02751041666666666,
+            "simultaneous_ci": [
+              -0.07546368489583334,
+              0.12141671440972215
+            ],
+            "wins_ties_losses": [
+              12,
+              3,
+              9
+            ]
+          },
+          "composition_context": {
+            "gain": -0.015770833333333324,
+            "simultaneous_ci": [
+              -0.08376093315972222,
+              0.025026067708333294
+            ],
+            "wins_ties_losses": [
+              5,
+              14,
+              5
+            ]
+          },
+          "recipe_tail": {
+            "gain": 0.003604166666666672,
+            "simultaneous_ci": [
+              -0.012437499999999976,
+              0.029094357638887697
+            ],
+            "wins_ties_losses": [
+              4,
+              18,
+              2
+            ]
+          },
+          "xrd_rotated": {
+            "gain": 0.0011979166666666735,
+            "simultaneous_ci": [
+              -0.012286484374999981,
+              0.014781250000000018
+            ],
+            "wins_ties_losses": [
+              3,
+              19,
+              2
+            ]
+          },
+          "xrd_ungated": {
+            "gain": 0.005885416666666668,
+            "simultaneous_ci": [
+              -0.0013124999999999942,
+              0.023083368055555498
+            ],
+            "wins_ties_losses": [
+              3,
+              20,
+              1
+            ]
+          }
+        },
+        "terminal": {
+          "composition": {
+            "gain": 0.04350000000000004,
+            "simultaneous_ci": [
+              -0.004833333333333338,
+              0.08700000000000008
+            ],
+            "wins_ties_losses": [
+              11,
+              11,
+              2
+            ]
+          },
+          "composition_context": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              24,
+              0
+            ]
+          },
+          "recipe_tail": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              24,
+              0
+            ]
+          },
+          "xrd_rotated": {
+            "gain": -0.004833333333333338,
+            "simultaneous_ci": [
+              -0.024166666666666687,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              23,
+              1
+            ]
+          },
+          "xrd_ungated": {
+            "gain": -0.004833333333333338,
+            "simultaneous_ci": [
+              -0.024166666666666687,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              23,
+              1
+            ]
+          }
+        }
+      },
+      "qualification": {
+        "early": false,
+        "terminal": false
+      },
+      "criteria": {
+        "early": {
+          "context_headroom": true,
+          "practical_gain_vs_context": false,
+          "positive_primary_lower_bounds": false,
+          "companion_context_lower_bound": true,
+          "active_pairing_control": true
+        },
+        "terminal": {
+          "context_headroom": false,
+          "practical_gain_vs_context": false,
+          "positive_primary_lower_bounds": false,
+          "companion_context_lower_bound": false,
+          "active_pairing_control": true
+        }
+      },
+      "controls": {
+        "adequate": true,
+        "qualifying_starts": 21,
+        "affected_steps": 311,
+        "adaptive_decisions": 672,
+        "mean_moved_fraction": 0.9286258568910286,
+        "mean_probability_shift": 0.019472637487243642,
+        "same_history_choice_changes": 22,
+        "same_history_changed_fraction": 0.03273809523809524
+      },
+      "telemetry": {
+        "composition": {
+          "steps": 0,
+          "recipe_active": 0,
+          "structure_active": 0,
+          "brier": {
+            "recipe_brier": {
+              "count": 0,
+              "mean": null
+            },
+            "structure_brier": {
+              "count": 0,
+              "mean": null
+            },
+            "baseline_brier": {
+              "count": 0,
+              "mean": null
+            }
+          }
+        },
+        "composition_context": {
+          "steps": 0,
+          "recipe_active": 0,
+          "structure_active": 0,
+          "brier": {
+            "recipe_brier": {
+              "count": 0,
+              "mean": null
+            },
+            "structure_brier": {
+              "count": 0,
+              "mean": null
+            },
+            "baseline_brier": {
+              "count": 0,
+              "mean": null
+            }
+          }
+        },
+        "recipe_tail": {
+          "steps": 672,
+          "recipe_active": 345,
+          "structure_active": 0,
+          "brier": {
+            "recipe_brier": {
+              "count": 672,
+              "mean": 0.1896778723105846
+            },
+            "structure_brier": {
+              "count": 672,
+              "mean": 0.1896778723105846
+            },
+            "baseline_brier": {
+              "count": 672,
+              "mean": 0.2018602266379038
+            }
+          }
+        },
+        "xrd_tail": {
+          "steps": 672,
+          "recipe_active": 364,
+          "structure_active": 226,
+          "brier": {
+            "recipe_brier": {
+              "count": 672,
+              "mean": 0.18863052136614109
+            },
+            "structure_brier": {
+              "count": 672,
+              "mean": 0.1809600694385558
+            },
+            "baseline_brier": {
+              "count": 672,
+              "mean": 0.2012289298124659
+            }
+          }
+        },
+        "xrd_rotated": {
+          "steps": 672,
+          "recipe_active": 351,
+          "structure_active": 188,
+          "brier": {
+            "recipe_brier": {
+              "count": 672,
+              "mean": 0.18953384455519903
+            },
+            "structure_brier": {
+              "count": 672,
+              "mean": 0.18256106019725607
+            },
+            "baseline_brier": {
+              "count": 672,
+              "mean": 0.20187272916739593
+            }
+          }
+        },
+        "xrd_ungated": {
+          "steps": 672,
+          "recipe_active": 361,
+          "structure_active": 672,
+          "brier": {
+            "recipe_brier": {
+              "count": 672,
+              "mean": 0.18797035709791637
+            },
+            "structure_brier": {
+              "count": 672,
+              "mean": 0.18043294549440775
+            },
+            "baseline_brier": {
+              "count": 672,
+              "mean": 0.20057356498084933
+            }
+          }
+        }
+      }
+    },
+    "synthetic_d": {
+      "spec": {
+        "sites": 177,
+        "starts": 32,
+        "unit": "fraction of target range",
+        "margin": null,
+        "role": "exploratory archived comparator, eight libraries with four starts each"
+      },
+      "arms": {
+        "composition": {
+          "early": 0.3918652839247162,
+          "terminal": 0.059397274755506366,
+          "optimum_by_20": 5,
+          "optimum_by_40": 25
+        },
+        "composition_context": {
+          "early": 0.3918652839247162,
+          "terminal": 0.059397274755506366,
+          "optimum_by_20": 5,
+          "optimum_by_40": 25
+        },
+        "recipe_tail": {
+          "early": 0.39187506822066737,
+          "terminal": 0.059397274755506366,
+          "optimum_by_20": 5,
+          "optimum_by_40": 25
+        },
+        "xrd_tail": {
+          "early": 0.39187506822066737,
+          "terminal": 0.059397274755506366,
+          "optimum_by_20": 5,
+          "optimum_by_40": 25
+        },
+        "xrd_rotated": {
+          "early": 0.39187506822066737,
+          "terminal": 0.059397274755506366,
+          "optimum_by_20": 5,
+          "optimum_by_40": 25
+        },
+        "xrd_ungated": {
+          "early": 0.3859606887915823,
+          "terminal": 0.0430292678589527,
+          "optimum_by_20": 6,
+          "optimum_by_40": 25
+        }
+      },
+      "contrasts": {
+        "early": {
+          "composition": {
+            "gain": -9.784295951165145e-06,
+            "simultaneous_ci": [
+              -4.8921479755825725e-05,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              30,
+              2
+            ]
+          },
+          "composition_context": {
+            "gain": -9.784295951165145e-06,
+            "simultaneous_ci": [
+              -4.8921479755825725e-05,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              30,
+              2
+            ]
+          },
+          "recipe_tail": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              32,
+              0
+            ]
+          },
+          "xrd_rotated": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              32,
+              0
+            ]
+          },
+          "xrd_ungated": {
+            "gain": -0.005914379429085088,
+            "simultaneous_ci": [
+              -0.01954772062541743,
+              0.0005181528036654649
+            ],
+            "wins_ties_losses": [
+              2,
+              23,
+              7
+            ]
+          }
+        },
+        "terminal": {
+          "composition": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              32,
+              0
+            ]
+          },
+          "composition_context": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              32,
+              0
+            ]
+          },
+          "recipe_tail": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              32,
+              0
+            ]
+          },
+          "xrd_rotated": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              32,
+              0
+            ]
+          },
+          "xrd_ungated": {
+            "gain": -0.016368006896553672,
+            "simultaneous_ci": [
+              -0.064001834091616,
+              0.01702364379604986
+            ],
+            "wins_ties_losses": [
+              2,
+              28,
+              2
+            ]
+          }
+        }
+      },
+      "qualification": {
+        "early": null,
+        "terminal": null
+      },
+      "criteria": {
+        "early": null,
+        "terminal": null
+      },
+      "controls": {
+        "adequate": null,
+        "qualifying_starts": 18,
+        "affected_steps": 303,
+        "adaptive_decisions": 896,
+        "mean_moved_fraction": 0.9861237033157221,
+        "mean_probability_shift": 0.017164568251806487,
+        "same_history_choice_changes": 2,
+        "same_history_changed_fraction": 0.002232142857142857
+      },
+      "telemetry": {
+        "composition": {
+          "steps": 0,
+          "recipe_active": 0,
+          "structure_active": 0,
+          "brier": {
+            "recipe_brier": {
+              "count": 0,
+              "mean": null
+            },
+            "structure_brier": {
+              "count": 0,
+              "mean": null
+            },
+            "baseline_brier": {
+              "count": 0,
+              "mean": null
+            }
+          }
+        },
+        "composition_context": {
+          "steps": 0,
+          "recipe_active": 0,
+          "structure_active": 0,
+          "brier": {
+            "recipe_brier": {
+              "count": 0,
+              "mean": null
+            },
+            "structure_brier": {
+              "count": 0,
+              "mean": null
+            },
+            "baseline_brier": {
+              "count": 0,
+              "mean": null
+            }
+          }
+        },
+        "recipe_tail": {
+          "steps": 896,
+          "recipe_active": 341,
+          "structure_active": 0,
+          "brier": {
+            "recipe_brier": {
+              "count": 896,
+              "mean": 0.20078441542329478
+            },
+            "structure_brier": {
+              "count": 896,
+              "mean": 0.20078441542329478
+            },
+            "baseline_brier": {
+              "count": 896,
+              "mean": 0.2087423372487039
+            }
+          }
+        },
+        "xrd_tail": {
+          "steps": 896,
+          "recipe_active": 341,
+          "structure_active": 8,
+          "brier": {
+            "recipe_brier": {
+              "count": 896,
+              "mean": 0.20078441542329478
+            },
+            "structure_brier": {
+              "count": 896,
+              "mean": 0.20344440094252844
+            },
+            "baseline_brier": {
+              "count": 896,
+              "mean": 0.2087423372487039
+            }
+          }
+        },
+        "xrd_rotated": {
+          "steps": 896,
+          "recipe_active": 344,
+          "structure_active": 10,
+          "brier": {
+            "recipe_brier": {
+              "count": 896,
+              "mean": 0.20089036431263646
+            },
+            "structure_brier": {
+              "count": 896,
+              "mean": 0.19982461478301486
+            },
+            "baseline_brier": {
+              "count": 896,
+              "mean": 0.20887135016408034
+            }
+          }
+        },
+        "xrd_ungated": {
+          "steps": 896,
+          "recipe_active": 361,
+          "structure_active": 896,
+          "brier": {
+            "recipe_brier": {
+              "count": 896,
+              "mean": 0.2018053633539229
+            },
+            "structure_brier": {
+              "count": 896,
+              "mean": 0.2044264878395111
+            },
+            "baseline_brier": {
+              "count": 896,
+              "mean": 0.20999251052844534
+            }
+          }
+        }
+      }
+    }
+  }
+}

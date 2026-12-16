@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+Experiment 126 completed 480 offline campaigns testing whether a paid-only XRD classifier for high-property recipes improves acquisition while retaining the contextual composition GP. No measured endpoint met the registered criterion. At 40, gated XRD and contextual composition had 0.064 and 0.072 eV mean regret on Cr–Mn–O and identical 0.048 eV regret on Ba–Cu–S. The matched recipe-only tilt reached 0.057 eV on Cr–Mn–O. Both measured pairing controls passed, and rotation changed under 4% of same-history selections. Synthetic D's structural gate activated at 8/896 decisions. This experiment tests the bounded upper-tail tilt on reused archives.
+
+- [Numbered report](experiments/0126-p5-xrd-upper-tail-ei.md)
+
 Experiment 125 completed 480 matched-policy campaign trajectories on two measured composition libraries and eight archived Synthetic D libraries. It froze a two-dimensional, property-free PIMA-style encoder after 12 starting composition–XRD pairs, then ran a property GP on only the latent coordinates through 40 counted assays. Neither measured library met the registered improvement criterion. Cr–Mn–O averaged 0.105 eV terminal regret with PIMA, 0.144 eV with plain composition, and 0.072 eV with wafer-context composition. Ba–Cu–S averaged 0.121, 0.092, and 0.048 eV, respectively. Synthetic D benefited from correctly paired spectra compared with rotated pairing, and PCA had the lowest mean regret there. The evidence covers finite-bank search with the frozen encoder and the registered acquisition policy.
 
 - [Numbered report](experiments/0125-p5-frozen-property-free-pima.md)

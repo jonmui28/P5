@@ -1,0 +1,19 @@
+{
+  "experiment": 126,
+  "question": "Can a hidden-scan-validated XRD classifier for high-property recipes improve composition expected improvement?",
+  "input_sha256": "7634b66b95bd2de55bd5a6d876b01e5eaead1354a97ed374a06ba4d00adc832d",
+  "source": "Reuse the E125 offline archives and exact starting sets, with no new data.",
+  "cases": {
+    "crmno_a_700": {"sites": 132, "starts": 24, "unit": "eV", "margin": 0.05, "role": "primary measured development archive"},
+    "bacus_a_300": {"sites": 132, "starts": 24, "unit": "eV", "margin": 0.05, "role": "secondary measured development archive with early headroom"},
+    "synthetic_d": {"sites": 177, "starts": 32, "unit": "fraction of target range", "margin": null, "role": "exploratory archived comparator, eight libraries with four starts each"}
+  },
+  "counts": {"start": 12, "total": 40, "early": [13, 20]},
+  "arms": ["composition", "composition_context", "recipe_tail", "xrd_tail", "xrd_rotated", "xrd_ungated"],
+  "property_gp": "Use the E125 property GP and expected improvement. Two isotropic Matérn 5/2 kernels use 0.5 and 1.5 times nonzero median recipe distances, paid target standardization and 0.10 nugget. All arms except plain composition multiply covariance by 0.5 across wafers. The property GP only receives paid property and recipe coordinates.",
+  "upper_tail": "Refit the regularized logistic recipe head and a matching head using recipe plus two forecast XRD PCA scores at each step. A high-property assay strictly exceeds the linear 75th percentile of training assays. Train on analytic leave-one-site-out ridge forecast scores in the common training-set PCA basis. For gate validation each geometry block is sealed before threshold, PCA, mapper and head fitting. Duplicate recipe coordinates share a block.",
+  "rule": "Multiply contextual EI by exp(clip(4*(p-0.25), -log(2), log(2))). Use the recipe-head multiplier when mean held-block Brier is at least 0.01 below the training-prevalence model. Use the XRD-head multiplier when mean Brier is at least 0.01 below the recipe head and XRD wins on at least three of four blocks. With an inactive XRD gate follow the recipe-only rule, which reverts to contextual EI if its gate is inactive. Degenerate validation closes both gates. xrd_ungated applies the XRD multiplier every step. Break acquisition ties by canonical index.",
+  "pairing": "On intact same histories, rotate paid scans within each wafer by half the records sorted along the largest paid compositional range. Refit and rescore the rotated policy. A start is materially perturbed when at least 9 of 28 same-history decisions move at least one third of paid spectra by 0.15 of centered paid spectral RMS and shift intact-versus-rotated probabilities by mean absolute 0.02 over eligible recipes. Require at least 18/24 materially perturbed starts per measured archive.",
+  "inference": "Use confirmed simple regret averaged over measurements 13–20 and at 40. Gain is comparator regret minus intact gated XRD regret. Use 30,000 matched bootstrap draws with seed 12620261216 and simultaneous 95% Bonferroni percentile intervals across three sources, two endpoints and five comparisons. Resample matched starts for each measured archive and matched library means for Synthetic D. Divide synthetic regret by its objective range in evaluation only.",
+  "decision": "At a measured endpoint require mean gain at least 0.05 eV against contextual composition, positive adjusted lower bounds versus contextual composition, recipe-only tilt and rotated policy, and adequate rotation. Also require the contextual-composition lower bound at the companion endpoint above -0.05 eV. Classifier scores, activation and next choices are diagnostics. Confirmed regret determines campaign benefit."
+}

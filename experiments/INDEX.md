@@ -127,3 +127,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 123 | [Acquired XRD as a near-tied expected-improvement reranker](0123-p5-xrd-acquisition-reranking.md) | science_complete |
 | 124 | [Can a shared-private XRD latent improve property transfer?](0124-p5-shared-private-xrd-latent.md) | science_complete |
 | 125 | [Frozen property-free PIMA latent optimization](0125-p5-frozen-property-free-pima.md) | science_complete |
+| 126 | [XRD-assisted upper-tail classification for recipe selection](0126-p5-xrd-upper-tail-ei.md) | science_complete |

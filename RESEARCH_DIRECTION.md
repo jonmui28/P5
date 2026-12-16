@@ -1,5 +1,13 @@
 # P5 current research direction
 
+## Current priority — Latent structure for single-property optimization
+
+Keep P5's original goal of improving the measured property by choosing compositions under fixed processing. The next design focuses on PIMA and alternative latent representations. Structural data may enter the model after the material has been selected and counted.
+
+Experiment 114's fixed-template PIMA model had weak spectral agreement in its counted starts. Its audit found that the authors' own-scan phase refinements lowered held-out conductivity MAE from 1.059 to 0.918 log10(S/cm), while a recipe-based phase forecast yielded 1.076. This separates a representation issue from a transfer issue. E112 already tested an additional PCA direction, E113 already tested residual XRD coupling and P4 already compared point-latent and uncertainty-integrated acquisition. The next proposal should isolate a new source of information rather than repeat those comparisons. [E114 counted-start audit](studies/p5-phase-informed-pima-campaign/counted-start-audit/AUDIT.md) · [Experiment 112](experiments/0112-p5-pca-component-dimension-corrected-replay.md) · [Experiment 113](experiments/0113-p5-measured-uncertain-coupling.md)
+
+Start with a low-rank comparison of shared and scan-specific spectral factors. Both variants can reconstruct the same acquired spectra. In one model, only the composition-predictable shared factor informs the property at unmade recipes. In the matched comparison, all factors may contribute. Check transfer on eligible archived holdouts with their XRD hidden, document the role of own-scan prediction and use a strong composition-only baseline. A complete sequential replay evaluates confirmed regret over observations 13–20 and at 40 with 12 common counted starting samples.
+
 ## Current data rule — Public precomputed datasets
 
 Every future P5 experiment uses existing publicly accessible calculated data and runs as an offline analysis or replay. Screen public computational, simulation, or precomputed synthetic releases for the structural inputs, target outcomes, provenance, and independent groups that the question requires. Use historical experimental studies to interpret relevance. The prospective Li–Zn–Zr–Cl physical repeat-lot pilot is closed without execution. [Standing agent requirements](agent_instructions.md#required-data-for-every-future-experiment)

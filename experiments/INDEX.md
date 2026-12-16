@@ -126,3 +126,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 122 | [Measured W–Re–Os phase boundary and known-map hardness optimization](0122-p5-wreos-known-phase-boundary.md) | science_complete |
 | 123 | [Acquired XRD as a near-tied expected-improvement reranker](0123-p5-xrd-acquisition-reranking.md) | science_complete |
 | 124 | [Can a shared-private XRD latent improve property transfer?](0124-p5-shared-private-xrd-latent.md) | science_complete |
+| 125 | [Frozen property-free PIMA latent optimization](0125-p5-frozen-property-free-pima.md) | science_complete |

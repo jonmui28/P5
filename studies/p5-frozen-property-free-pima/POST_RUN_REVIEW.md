@@ -1,0 +1,7 @@
+# Experiment 125 independent post-run review
+
+The independent results reviewer cleared Experiment 125 for publication. They verified all 12 shard checksums and reconstructed 480 trajectories and all 13,440 adaptive selections using independent dense GP and expected improvement calculations. They also reconstructed 2,240 rotated-control choices from the same intact-PIMA histories. The review verified the initial IDs, archived target values for every assay, paid-scan reassignments, the change in covariance from reassignment, rank and collision diagnostics, independent paid PCA distances, and all 30 registered contrasts and intervals.
+
+The reviewer confirmed that both measured libraries failed the registered improvement criterion. Cr–Mn–O had enough terminal baseline regret to allow the 0.05 eV gain, yet the wafer-context and PCA arms had lower mean terminal regret than PIMA. Ba–Cu–S had 0.0483 eV mean terminal regret with wafer context, just below the decision threshold. PIMA's higher regret relative to the same reference was detectable early and at 40.
+
+Synthetic references were resampled as eight libraries. One library's four trials included two with the same unordered set of 12 initial sites. Intact PIMA had lower regret than rotated PIMA in seven of eight libraries early and in all eight at 40. PCA had lower early regret than intact PIMA in six of eight libraries and lower terminal regret in three, with terminal ties in the other five. These comparisons concern the represented recipe bank and the fitted two-dimensional geometry.

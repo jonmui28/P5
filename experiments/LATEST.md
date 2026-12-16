@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 124: Can a shared-private XRD latent improve property transfer?](0124-p5-shared-private-xrd-latent.md)
+[Experiment 125: Frozen property-free PIMA latent optimization](0125-p5-frozen-property-free-pima.md)
 
 Recorded status: `science_complete`.
 

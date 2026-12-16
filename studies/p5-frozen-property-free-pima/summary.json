@@ -1,0 +1,627 @@
+{
+  "experiment": 125,
+  "trajectories": 480,
+  "cases": {
+    "crmno_a_700": {
+      "spec": {
+        "sites": 132,
+        "starts": 24,
+        "unit": "eV",
+        "margin": 0.05,
+        "role": "primary measured"
+      },
+      "arms": {
+        "composition": {
+          "early": 0.19057291666666676,
+          "terminal": 0.1435833333333334,
+          "optimum_by_20": 4,
+          "optimum_by_40": 7
+        },
+        "composition_context": {
+          "early": 0.19328125000000007,
+          "terminal": 0.07220833333333342,
+          "optimum_by_20": 4,
+          "optimum_by_40": 14
+        },
+        "recipe_autoencoder": {
+          "early": 0.19706770833333342,
+          "terminal": 0.1580833333333334,
+          "optimum_by_20": 3,
+          "optimum_by_40": 5
+        },
+        "pca": {
+          "early": 0.19125000000000006,
+          "terminal": 0.06195833333333337,
+          "optimum_by_20": 5,
+          "optimum_by_40": 16
+        },
+        "pima": {
+          "early": 0.18583333333333343,
+          "terminal": 0.10537500000000005,
+          "optimum_by_20": 5,
+          "optimum_by_40": 11
+        },
+        "pima_rotated": {
+          "early": 0.19257291666666676,
+          "terminal": 0.12400000000000007,
+          "optimum_by_20": 5,
+          "optimum_by_40": 9
+        }
+      },
+      "contrasts": {
+        "early": {
+          "composition": {
+            "gain": 0.004739583333333339,
+            "simultaneous_ci": [
+              -0.01537501736111109,
+              0.03361477430555516
+            ],
+            "wins_ties_losses": [
+              7,
+              12,
+              5
+            ]
+          },
+          "composition_context": {
+            "gain": 0.007447916666666656,
+            "simultaneous_ci": [
+              -0.02226046006944445,
+              0.03901590277777723
+            ],
+            "wins_ties_losses": [
+              8,
+              10,
+              6
+            ]
+          },
+          "recipe_autoencoder": {
+            "gain": 0.01123437500000001,
+            "simultaneous_ci": [
+              -0.008052148437499955,
+              0.040958407118055415
+            ],
+            "wins_ties_losses": [
+              8,
+              13,
+              3
+            ]
+          },
+          "pca": {
+            "gain": 0.005416666666666667,
+            "simultaneous_ci": [
+              -0.02882816840277776,
+              0.0545938758680553
+            ],
+            "wins_ties_losses": [
+              5,
+              12,
+              7
+            ]
+          },
+          "pima_rotated": {
+            "gain": 0.0067395833333333405,
+            "simultaneous_ci": [
+              -0.022145989583333324,
+              0.04169805121527751
+            ],
+            "wins_ties_losses": [
+              9,
+              9,
+              6
+            ]
+          }
+        },
+        "terminal": {
+          "composition": {
+            "gain": 0.038208333333333344,
+            "simultaneous_ci": [
+              -0.033958715277777815,
+              0.11458340277777768
+            ],
+            "wins_ties_losses": [
+              8,
+              12,
+              4
+            ]
+          },
+          "composition_context": {
+            "gain": -0.03316666666666664,
+            "simultaneous_ci": [
+              -0.10362506944444451,
+              0.038333541666666325
+            ],
+            "wins_ties_losses": [
+              4,
+              10,
+              10
+            ]
+          },
+          "recipe_autoencoder": {
+            "gain": 0.05270833333333336,
+            "simultaneous_ci": [
+              0.008333194444444452,
+              0.10870843749999987
+            ],
+            "wins_ties_losses": [
+              9,
+              13,
+              2
+            ]
+          },
+          "pca": {
+            "gain": -0.04341666666666668,
+            "simultaneous_ci": [
+              -0.11520840277777782,
+              0.026458437499999782
+            ],
+            "wins_ties_losses": [
+              3,
+              13,
+              8
+            ]
+          },
+          "pima_rotated": {
+            "gain": 0.01862500000000002,
+            "simultaneous_ci": [
+              -0.05295864583333335,
+              0.09483340277777773
+            ],
+            "wins_ties_losses": [
+              6,
+              14,
+              4
+            ]
+          }
+        }
+      },
+      "qualification": {
+        "early": false,
+        "terminal": false
+      },
+      "controls": {
+        "adequate": true,
+        "qualifying_starts": 24,
+        "mean_kernel_rms": 0.13331711047349404,
+        "mean_spectra_moved": 1.0,
+        "same_history_choice_changes": 498,
+        "same_history_decisions": 672
+      },
+      "latent_collapse": {
+        "recipe_autoencoder": {
+          "rank0": 0,
+          "rank1": 0,
+          "mean_pool_collision_fraction": 0.06060606060606061
+        },
+        "pca": {
+          "rank0": 0,
+          "rank1": 0,
+          "mean_pool_collision_fraction": 0.06060606060606061
+        },
+        "pima": {
+          "rank0": 0,
+          "rank1": 0,
+          "mean_pool_collision_fraction": 0.06060606060606061
+        },
+        "pima_rotated": {
+          "rank0": 0,
+          "rank1": 0,
+          "mean_pool_collision_fraction": 0.06060606060606061
+        }
+      }
+    },
+    "bacus_a_300": {
+      "spec": {
+        "sites": 132,
+        "starts": 24,
+        "unit": "eV",
+        "margin": 0.05,
+        "role": "secondary measured"
+      },
+      "arms": {
+        "composition": {
+          "early": 0.2700364583333333,
+          "terminal": 0.09183333333333342,
+          "optimum_by_20": 2,
+          "optimum_by_40": 5
+        },
+        "composition_context": {
+          "early": 0.22675520833333337,
+          "terminal": 0.048333333333333374,
+          "optimum_by_20": 2,
+          "optimum_by_40": 14
+        },
+        "recipe_autoencoder": {
+          "early": 0.31723958333333335,
+          "terminal": 0.10191666666666672,
+          "optimum_by_20": 0,
+          "optimum_by_40": 4
+        },
+        "pca": {
+          "early": 0.2734270833333334,
+          "terminal": 0.1118750000000001,
+          "optimum_by_20": 1,
+          "optimum_by_40": 2
+        },
+        "pima": {
+          "early": 0.36695312499999994,
+          "terminal": 0.12141666666666669,
+          "optimum_by_20": 1,
+          "optimum_by_40": 5
+        },
+        "pima_rotated": {
+          "early": 0.32134895833333327,
+          "terminal": 0.11183333333333335,
+          "optimum_by_20": 3,
+          "optimum_by_40": 5
+        }
+      },
+      "contrasts": {
+        "early": {
+          "composition": {
+            "gain": -0.09691666666666664,
+            "simultaneous_ci": [
+              -0.18378143663194446,
+              -0.029509917534723182
+            ],
+            "wins_ties_losses": [
+              2,
+              7,
+              15
+            ]
+          },
+          "composition_context": {
+            "gain": -0.14019791666666662,
+            "simultaneous_ci": [
+              -0.22802100260416658,
+              -0.061906124131944636
+            ],
+            "wins_ties_losses": [
+              2,
+              3,
+              19
+            ]
+          },
+          "recipe_autoencoder": {
+            "gain": -0.04971354166666663,
+            "simultaneous_ci": [
+              -0.13622421440972218,
+              0.041729279513888703
+            ],
+            "wins_ties_losses": [
+              5,
+              5,
+              14
+            ]
+          },
+          "pca": {
+            "gain": -0.09352604166666657,
+            "simultaneous_ci": [
+              -0.18783876736111102,
+              -0.002328055555555619
+            ],
+            "wins_ties_losses": [
+              1,
+              6,
+              17
+            ]
+          },
+          "pima_rotated": {
+            "gain": -0.04560416666666667,
+            "simultaneous_ci": [
+              -0.1400317534722222,
+              0.005968858506944239
+            ],
+            "wins_ties_losses": [
+              3,
+              13,
+              8
+            ]
+          }
+        },
+        "terminal": {
+          "composition": {
+            "gain": -0.029583333333333277,
+            "simultaneous_ci": [
+              -0.07349999999999995,
+              0.016291736111111028
+            ],
+            "wins_ties_losses": [
+              2,
+              13,
+              9
+            ]
+          },
+          "composition_context": {
+            "gain": -0.07308333333333332,
+            "simultaneous_ci": [
+              -0.12149999999999996,
+              -0.02458333333333333
+            ],
+            "wins_ties_losses": [
+              1,
+              8,
+              15
+            ]
+          },
+          "recipe_autoencoder": {
+            "gain": -0.019499999999999962,
+            "simultaneous_ci": [
+              -0.06620861111111102,
+              0.022958854166665606
+            ],
+            "wins_ties_losses": [
+              3,
+              14,
+              7
+            ]
+          },
+          "pca": {
+            "gain": -0.009541666666666596,
+            "simultaneous_ci": [
+              -0.06595854166666662,
+              0.04675003472222224
+            ],
+            "wins_ties_losses": [
+              6,
+              9,
+              9
+            ]
+          },
+          "pima_rotated": {
+            "gain": -0.009583333333333333,
+            "simultaneous_ci": [
+              -0.05170857638888886,
+              0.03391666666666663
+            ],
+            "wins_ties_losses": [
+              5,
+              11,
+              8
+            ]
+          }
+        }
+      },
+      "qualification": {
+        "early": false,
+        "terminal": false
+      },
+      "controls": {
+        "adequate": true,
+        "qualifying_starts": 20,
+        "mean_kernel_rms": 0.07702903519448184,
+        "mean_spectra_moved": 0.8819444444444443,
+        "same_history_choice_changes": 502,
+        "same_history_decisions": 672
+      },
+      "latent_collapse": {
+        "recipe_autoencoder": {
+          "rank0": 0,
+          "rank1": 0,
+          "mean_pool_collision_fraction": 0.0
+        },
+        "pca": {
+          "rank0": 0,
+          "rank1": 0,
+          "mean_pool_collision_fraction": 0.0
+        },
+        "pima": {
+          "rank0": 0,
+          "rank1": 0,
+          "mean_pool_collision_fraction": 0.0
+        },
+        "pima_rotated": {
+          "rank0": 0,
+          "rank1": 0,
+          "mean_pool_collision_fraction": 0.0
+        }
+      }
+    },
+    "synthetic_d": {
+      "spec": {
+        "sites": 177,
+        "starts": 32,
+        "unit": "fraction of target range",
+        "margin": 0.02,
+        "role": "archived synthetic comparison, eight libraries with four starts each"
+      },
+      "arms": {
+        "composition": {
+          "early": 0.3918652839247162,
+          "terminal": 0.059397274755506366,
+          "optimum_by_20": 5,
+          "optimum_by_40": 25
+        },
+        "composition_context": {
+          "early": 0.3918652839247162,
+          "terminal": 0.059397274755506366,
+          "optimum_by_20": 5,
+          "optimum_by_40": 25
+        },
+        "recipe_autoencoder": {
+          "early": 0.3840701667032399,
+          "terminal": 0.05435350735783359,
+          "optimum_by_20": 6,
+          "optimum_by_40": 26
+        },
+        "pca": {
+          "early": 0.2647267423835627,
+          "terminal": 0.004385493501867904,
+          "optimum_by_20": 15,
+          "optimum_by_40": 31
+        },
+        "pima": {
+          "early": 0.31398003462229707,
+          "terminal": 0.0322806191494487,
+          "optimum_by_20": 13,
+          "optimum_by_40": 28
+        },
+        "pima_rotated": {
+          "early": 0.4327842309219291,
+          "terminal": 0.18366265084724062,
+          "optimum_by_20": 3,
+          "optimum_by_40": 13
+        }
+      },
+      "contrasts": {
+        "early": {
+          "composition": {
+            "gain": 0.07788524930241911,
+            "simultaneous_ci": [
+              -0.026980997492376254,
+              0.18144409877205053
+            ],
+            "wins_ties_losses": [
+              20,
+              2,
+              10
+            ]
+          },
+          "composition_context": {
+            "gain": 0.07788524930241911,
+            "simultaneous_ci": [
+              -0.026980997492376254,
+              0.18144409877205053
+            ],
+            "wins_ties_losses": [
+              20,
+              2,
+              10
+            ]
+          },
+          "recipe_autoencoder": {
+            "gain": 0.07009013208094278,
+            "simultaneous_ci": [
+              -0.005671333879013597,
+              0.15325965926135676
+            ],
+            "wins_ties_losses": [
+              19,
+              2,
+              11
+            ]
+          },
+          "pca": {
+            "gain": -0.049253292238734404,
+            "simultaneous_ci": [
+              -0.11431067688709125,
+              0.018202345802755357
+            ],
+            "wins_ties_losses": [
+              9,
+              2,
+              21
+            ]
+          },
+          "pima_rotated": {
+            "gain": 0.11880419629963199,
+            "simultaneous_ci": [
+              0.03755249275028935,
+              0.1959104957669586
+            ],
+            "wins_ties_losses": [
+              25,
+              2,
+              5
+            ]
+          }
+        },
+        "terminal": {
+          "composition": {
+            "gain": 0.027116655606057673,
+            "simultaneous_ci": [
+              -0.03286392947354017,
+              0.09926224610453971
+            ],
+            "wins_ties_losses": [
+              6,
+              23,
+              3
+            ]
+          },
+          "composition_context": {
+            "gain": 0.027116655606057673,
+            "simultaneous_ci": [
+              -0.03286392947354017,
+              0.09926224610453971
+            ],
+            "wins_ties_losses": [
+              6,
+              23,
+              3
+            ]
+          },
+          "recipe_autoencoder": {
+            "gain": 0.022072888208384895,
+            "simultaneous_ci": [
+              -0.030735973999033942,
+              0.07087633962768024
+            ],
+            "wins_ties_losses": [
+              5,
+              23,
+              4
+            ]
+          },
+          "pca": {
+            "gain": -0.027895125647580794,
+            "simultaneous_ci": [
+              -0.1123433508759199,
+              0.0
+            ],
+            "wins_ties_losses": [
+              1,
+              27,
+              4
+            ]
+          },
+          "pima_rotated": {
+            "gain": 0.15138203169779194,
+            "simultaneous_ci": [
+              0.06268812401657146,
+              0.2539452043361957
+            ],
+            "wins_ties_losses": [
+              19,
+              13,
+              0
+            ]
+          }
+        }
+      },
+      "qualification": {
+        "early": null,
+        "terminal": null
+      },
+      "controls": {
+        "adequate": null,
+        "qualifying_starts": 32,
+        "mean_kernel_rms": 0.21090194736107679,
+        "mean_spectra_moved": 0.9635416666666667,
+        "same_history_choice_changes": 856,
+        "same_history_decisions": 896
+      },
+      "latent_collapse": {
+        "recipe_autoencoder": {
+          "rank0": 0,
+          "rank1": 0,
+          "mean_pool_collision_fraction": 0.0
+        },
+        "pca": {
+          "rank0": 0,
+          "rank1": 0,
+          "mean_pool_collision_fraction": 0.0
+        },
+        "pima": {
+          "rank0": 0,
+          "rank1": 0,
+          "mean_pool_collision_fraction": 0.0
+        },
+        "pima_rotated": {
+          "rank0": 0,
+          "rank1": 0,
+          "mean_pool_collision_fraction": 0.0
+        }
+      }
+    }
+  }
+}

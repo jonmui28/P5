@@ -1,0 +1,5 @@
+# P5 current state after Experiment 125
+
+Experiment 125 completed 480 matched-policy campaign trajectories on two measured composition libraries and eight archived Synthetic D libraries. It froze a two-dimensional, property-free PIMA-style encoder after 12 starting composition–XRD pairs, then ran a property GP on only the latent coordinates through 40 counted assays. Neither measured library met the registered improvement criterion. Cr–Mn–O averaged 0.105 eV terminal regret with PIMA, 0.144 eV with plain composition, and 0.072 eV with wafer-context composition. Ba–Cu–S averaged 0.121, 0.092, and 0.048 eV, respectively. Synthetic D benefited from correctly paired spectra compared with rotated pairing, and PCA had the lowest mean regret there. The evidence covers finite-bank search with the frozen encoder and the registered acquisition policy.
+
+[Numbered report](../experiments/0125-p5-frozen-property-free-pima.md) · [Independent review](../studies/p5-frozen-property-free-pima/POST_RUN_REVIEW.md)

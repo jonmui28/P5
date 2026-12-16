@@ -1,0 +1,84 @@
+{
+  "assembled_sha256": "7634b66b95bd2de55bd5a6d876b01e5eaead1354a97ed374a06ba4d00adc832d",
+  "source_pins": {
+    "starts": {
+      "path": "p5-e124-latent/inputs.npz",
+      "sha256": "0dac15c2eebd6fc2bdaf0b948db88ac8065e09c46af064f4a4f9693a7620ec2b"
+    },
+    "ba": {
+      "path": "p5-adaptive-80-86/e83/private/bacus_7wafer_canonical.npz",
+      "sha256": "5a302cc035c55801f79518e8bd5ec1dbac49e0a107e0f16f5ee6125a60977b86"
+    },
+    "cr": {
+      "path": "p5-e123-xrd-rerank/crmno.npz",
+      "sha256": "98315a642dfdc794efaed232a99bd4239ea6f611f25608e484875cd20236b551"
+    },
+    "synthetic": {
+      "path": "p4-synthetic-d-pima-pairing/runs/input/validation.npz",
+      "sha256": "dc8227bd7d4ab725854f8ae4620de30085bb939e9362f8b16a126be25c033f24"
+    }
+  },
+  "synthetic_initialization": "P4 originally counted the first ten geometry-only entries. Positions 11\u201312 of the archived adaptive tapes are outside the initialization. E125 derives both additions from composition maximin.",
+  "schemas": {
+    "crmno_a_700_x": [
+      132,
+      3
+    ],
+    "crmno_a_700_y": [
+      132
+    ],
+    "crmno_a_700_ids": [
+      132
+    ],
+    "crmno_a_700_g": [
+      132
+    ],
+    "crmno_a_700_starts": [
+      24,
+      12
+    ],
+    "crmno_a_700_spectra": [
+      132,
+      661
+    ],
+    "bacus_a_300_x": [
+      132,
+      3
+    ],
+    "bacus_a_300_y": [
+      132
+    ],
+    "bacus_a_300_ids": [
+      132
+    ],
+    "bacus_a_300_g": [
+      132
+    ],
+    "bacus_a_300_starts": [
+      24,
+      12
+    ],
+    "bacus_a_300_spectra": [
+      132,
+      661
+    ],
+    "synthetic_d_x": [
+      177,
+      3
+    ],
+    "synthetic_d_y": [
+      8,
+      177
+    ],
+    "synthetic_d_spectra": [
+      8,
+      177,
+      281
+    ],
+    "synthetic_d_starts": [
+      8,
+      4,
+      12
+    ]
+  }
+}

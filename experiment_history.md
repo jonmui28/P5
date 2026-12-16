@@ -548,3 +548,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 130 completed the Homm archive qualification screen.** Composition-only expected improvement reached the best archived recipe by assay 14 on all 24 starts. Confirmed simple regret averaged 0.0058 meV per atom over assays 13–20 and zero at assay 40. Both values fell below the registered 1 meV per atom threshold for running the paired physics-prior and acquired-lattice comparison. Homm had exact composition, lattice and property linkage. The result leaves the method’s efficacy unmeasured.
 
 [Numbered report](experiments/0130-p5-homm-physics-prior.md)
+
+
+## Experiment 131 closed
+
+**Experiment 131 completed the Yang lattice-prior replay and a separate public precomputed Homm mechanism check.** Over assays 13–20, the combination gained 0.076 SLME percentage points over composition alone (simultaneous 95% interval −0.043 to +0.323), below the 2-point target despite 3.747 points of composition-only regret. Every policy found the archive optimum by assay 40. The pairing rotation changed 505 of 672 same-history choices. In 325 matched Homm recipe pairs, the radius prior improved cell-length forecasts, while lattice deviations showed near-zero association with same-recipe energy differences. P5 has evidence that the prior improves lattice prediction and that acquired lattice shifts selections in this replay. A practical campaign gain and a transferable condition for experimental XRD remain open.
+
+[Numbered report](experiments/0131-p5-yang-lattice-prior.md)

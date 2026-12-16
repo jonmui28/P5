@@ -1,0 +1,40 @@
+{
+  "experiment": 131,
+  "status": "science_complete",
+  "backend": "Local Windows, isolated runtime",
+  "locust_ssh": "Connection reset before login during key exchange; no cluster job submitted",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "yang_counted_assays": 4800,
+  "yang_prepared_bank_reproduced_byte_for_byte": true,
+  "yang_registration_sha256": "b321ac3c969182eb7e0eb565dafaa058228ccad16767abe06607258bd601de20",
+  "yang_development_sha256": "6f230dc2fe8a94e1f5c503781f4ff80582562369fc88bc19c27aca525f2a3e99",
+  "yang_result_sha256": "508490ba0af80f454e5e3212481869557bc21623dff9d629789aaf84e32c209c",
+  "yang_summary_sha256": "5b9662f28829cad9f07ada24b74a1cab122bb2d48626590d412e6ecb42ba4cf4",
+  "yang_campaign_mtime_utc": "2026-12-16T21:34:27.2351452Z",
+  "homm_design_sha256": "61685757037b37ee95972ac74f34f8c36c52f64e87d1e7fa10433563dfc317a3",
+  "homm_worker_sha256": "9d43f6a684a3d3596bb05412860a616488a235db84e72e44da72b31bf6f54e45",
+  "homm_precomputed_sources": {
+    "sp_test_set.json": "9a9fa78650d28a54ab15985ba547571aaa6bd9c18ab600cc30592704c59dee40",
+    "sp_test_set.xyz": "1b35909700e706664b21c336860e1303b1d5ef219fb006afddb805c9a1c2f9bd"
+  },
+  "homm_summary_sha256": "266e33ea6d6bf04ba873e5851a224b465f7b7368895fbaed57907683593fa19b",
+  "homm_summary_mtime_utc": "2026-12-16T21:30:02.6804937Z",
+  "newly_generated_benchmark_outcomes": false,
+  "yang_campaign_reproduced_byte_for_byte": true,
+  "initial_yang_replay": {
+    "registration_sha256": "745f3297c1e641342dd216b3ebafd1830795f1d3f1029963c228854c87783962",
+    "result_sha256": "f3cd234cd26b9a5c3af449efb888d63e6bcb1cbad22678c22366a0805a3158a9",
+    "summary_sha256": "beed2335e5b500be020f702eae934bcf1526020cd7b8ae6455157f389da697c4",
+    "same_history_choices_changed": 504
+  },
+  "canonical_rotation": {
+    "rank_rounding_decimal_places": 12,
+    "different_rotated_paths": 7,
+    "same_history_choices_changed": 505,
+    "identical_registered_results": true
+  }
+}

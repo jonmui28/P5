@@ -1,0 +1,22 @@
+# Independent post-run review for Experiment 131
+
+I cleared the amended Yang campaign for publication. I verified the input, registration and campaign hashes, checked all 4,800 counted assays, and reconstructed all 3,360 adaptive choices with an independent dense GP and expected-improvement calculation. Recomputed same-history rotations reproduced all 672 logged controls, with a maximum covariance RMS discrepancy of 5.5 × 10⁻¹⁶ in both versions. I also reproduced the eight simultaneous bootstrap intervals by resampling whole starts and independently computing the registered percentile bounds. The 24 new unordered initial sets excluded the 21 distinct E129 sets. All five policies shared the same initial histories. The replay used the public 76-recipe pure-Cs bank, which was already screened in E129. [Registration](registration.json) · [Campaign evidence archive](../../artifacts/p5-experiment-0131-p5-yang-lattice-prior.zip) · [Summary](summary.json) · [Yang data paper](https://doi.org/10.1039/D3DD00015J)
+
+## Findings checked
+
+Early mean confirmed regret was 3.7473 SLME percentage points for recipe only, 3.5583 for prior only, 3.7596 for acquired lattice only, 3.6717 for the combined policy and 3.6913 for its rotated control. Both main comparators left room for the 2-point improvement. The combined policy gained 0.0756 points over recipe only, with simultaneous interval [−0.0435, 0.3230], and −0.1134 over prior only, with interval [−0.4575, 0.2329]. Its gain over the rotated policy was 0.0195, with interval [−0.2106, 0.2753]. The combined method failed the early superiority rule. All 120 paths reached the archive optimum by assay 40, satisfying the terminal noninferiority check. The observed regret and uncertainty describe this reused, calculated surface and the registered startup process. [Summary](summary.json)
+
+## Post-run numerical amendment
+
+The first implementation ranked acquired residuals for rotation using raw floating-point prior values. Equivalent arithmetic in the independent reviewer split the physical 6.52 Å tie between sites 10 and 52 in opposite orders, with a maximum difference of 8.9 × 10⁻¹⁶ Å between nominal prior implementations. The amended rule rounds prior values to 12 decimal places for the rotation ranking and then breaks ties by canonical site ID. It retains raw prior values for all GP forecasts and residual computations. This was a post-run reproducibility correction. I reproduced the complete first and amended replays with their respective rank rules. The archive contains both workers and raw records. [Campaign evidence archive](../../artifacts/p5-experiment-0131-p5-yang-lattice-prior.zip)
+
+Seven rotated trajectories changed selections. The rotated mean regret curve changed only at assays 27–35. Same-history rotation changed 504 of 672 choices before the amendment and 505 after it. All 24 starts had 28 adequate rotation steps in both versions. The four nonrotated trajectories per start, both registered endpoint summaries, all eight contrast gains and intervals, and the scientific decision were identical. [Amended summary](summary.json)
+
+| Record | Registration SHA-256 | Campaign SHA-256 |
+| --- | --- | --- |
+| First | `745f3297c1e641342dd216b3ebafd1830795f1d3f1029963c228854c87783962` | `f3cd234cd26b9a5c3af449efb888d63e6bcb1cbad22678c22366a0805a3158a9` |
+| Amended | `b321ac3c969182eb7e0eb565dafaa058228ccad16767abe06607258bd601de20` | `508490ba0af80f454e5e3212481869557bc21623dff9d629789aaf84e32c209c` |
+
+## Public precomputed companion
+
+I independently reviewed and approved the Homm design and worker before they ran. Both configurations of each held-out nominal composition were excluded from each lattice fit, and the null held lattice values fixed while permuting energy labels within each pair. The companion result was independently verified by the results agent. In its 325 nominal pairs, lattice MAE fell from 0.00549 to 0.00257 Å with the updated prior. Both preregistered within-composition lattice–energy associations remained unresolved. These were archived single-point DFT energies for generated geometries with simultaneous perturbations of volume, shape, coordinates and ordering. The result supports transfer of the lattice forecast on the companion and leaves the proposed link from that lattice scalar to the target unestablished. [Companion design](SYNTHETIC_DESIGN.md) · [Companion summary](synthetic_summary.json) · [Homm archive](https://doi.org/10.5281/zenodo.14056015)

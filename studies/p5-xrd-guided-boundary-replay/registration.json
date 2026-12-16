@@ -1,0 +1,25 @@
+{
+  "experiment": 121,
+  "question": "Does acquired XRD improve the location of a useful composition boundary in a property GP?",
+  "budget": 40,
+  "initial_count": 12,
+  "early_window": [13, 20],
+  "measured_starts": 24,
+  "measured_seed": 12120261215,
+  "arms": ["stationary", "property_boundary", "intact_boundary", "control_boundary"],
+  "bank": "Each elemental fraction at pool quantiles 0.35, 0.50, 0.65, binary splits deduplicated up to orientation, plus no boundary. Prior 0.5 no boundary and 0.5 spread equally across splits. Two equally weighted Matérn-5/2 length multipliers 0.5 and 1.5 times the median nonzero distance in closed composition fractions. Off-side covariance multiplier 0.25. Nugget 0.1 in standardized units. Same banks, priors and observation models for every boundary arm.",
+  "structural_evidence": "Structure enters only through posterior boundary weights. Mean-center each indicator and the measured marker on the paid tape. Whiten by a shared smooth composition covariance, including the same public context factor as the hardness or gap GP. Compare a signed side-indicator random effect to a constant marker after whitening, unit coefficient variance, relative log evidence clipped to [-4,4]. The stationary case has log evidence 0. Expected improvement is averaged over posterior kernel weights.",
+  "marker": "Ba–Cu–S first principal score from own acquired per-scan square-root area-normalized XRD, refit on every paid tape. Nb–Mo–Ta–W E120 fixed (110) log-FWHM. E117 seeds 117133–117164 use existing archived decoded binary marker, with s0_t1 and s1_t1 sharing identical property tapes and original starts; matched independent decoded stream as control. E117 is an off-model stress test with no planted true axis-aligned property boundary.",
+  "sources": {
+    "bacus_a_300": {"wafer_libraries":[10037,10038,10044],"n":132,"units":"eV","margin":0.05},
+    "bacus_b_300": {"wafer_libraries":[10049,10056],"n":88,"units":"eV","margin":0.05},
+    "nbmotaw": {"n":342,"units":"GPa","margin":0.05},
+    "e117_s0_t1": {"n":496,"families":32,"units":"target SD","margin":0.05},
+    "e117_s1_t1": {"n":496,"families":32,"units":"target SD","margin":0.05}
+  },
+  "known_process": "Ba–Cu–S uses only documented 300 °C wafers from prior disjoint groups. Wafer IDs frozen as mapped context, not varied synthesis process, with a common 0.5 cross-wafer covariance multiplier in every arm. Compositions in both measured materials are pre-mapped XRF or EDX. No historical labels are passed to policies.",
+  "control": "Measured: context-local swaps of paid markers using greedily matched disjoint nearest pairs within that context's geometry-only 90th-percentile sixth-neighbor radius, unmatched intact. Measure marker changes and posterior mixture change on public within-context nearest-neighbor edges, comparing mapped and observed marker weights on the same control tape. Synthetic: independent E117 stream with matched marginal generator and paired targets.",
+  "swap_adequacy": "At least 18 of 24 starts pass at counted measurement 12 and on at least 75% of its decision positions. A decision passes with at least 1/3 of paid marker rows moved by >=0.15 intact paid marker SD, RMS change >=0.35 SD, and RMS change >=0.01 in posterior expected covariance multiplier across fixed nearest-neighbor edges. Preserve all starts. Failed control prevents a positive pairing attribution.",
+  "outcomes": "Full confirmed simple regret. Primary terminal count 40; secondary mean of 13–20. Both contrasts are comparator regret minus intact regret, first for the identical property-only boundary arm and second for the control. Stationary diagnoses added boundary flexibility. Paired percentile bootstrap, 30000 draws using seed 121123, with each two-sided interval using 0.00125 tails across 20 planned source-endpoint-contrast intervals. No cross-wafer inferential claim.",
+  "decision": "A practical terminal benefit requires intact's mean improvement at least the source margin, simultaneous lower bounds >0 for both contrasts, and adequate pairing control where applicable. Report early bounds independently. Treat reused measured sources as development evidence and the planted-boundary software fixture as a verification, not a campaign benchmark."
+}

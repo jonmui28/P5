@@ -1,0 +1,439 @@
+{
+  "experiment": 121,
+  "preflight": {
+    "known_split_probability_property": 0.14450600468146838,
+    "known_split_probability_aligned": 0.9133292469776866,
+    "known_split_probability_unrelated": 0.08993826275525485,
+    "all_kernels_psd": true,
+    "zero_source_trajectory_parity": true,
+    "unselected_input_mutation_same_selection": true
+  },
+  "cases": {
+    "bacus_a_300": {
+      "case_units": "eV",
+      "n_candidates": 132,
+      "starts": 24,
+      "partitions": 9,
+      "arms": {
+        "stationary": {
+          "early": 0.22675520833333337,
+          "terminal": 0.048333333333333374,
+          "optimum_by_20": 2,
+          "optimum_by_40": 14,
+          "mean_boundary_weight_initial": 0.0
+        },
+        "property_boundary": {
+          "early": 0.21648437500000003,
+          "terminal": 0.024166666666666687,
+          "optimum_by_20": 3,
+          "optimum_by_40": 19,
+          "mean_boundary_weight_initial": 0.5855484117599961
+        },
+        "intact_boundary": {
+          "early": 0.22630208333333335,
+          "terminal": 0.024166666666666687,
+          "optimum_by_20": 3,
+          "optimum_by_40": 19,
+          "mean_boundary_weight_initial": 0.6115289051983788
+        },
+        "control_boundary": {
+          "early": 0.22259895833333335,
+          "terminal": 0.024166666666666687,
+          "optimum_by_20": 3,
+          "optimum_by_40": 19,
+          "mean_boundary_weight_initial": 0.6012100627893332
+        }
+      },
+      "contrasts": {
+        "early": {
+          "property_boundary": {
+            "gain": -0.00981770833333332,
+            "simultaneous_ci": [
+              -0.046424485677083294,
+              0.014437539062500067
+            ],
+            "win": 2,
+            "loss": 4
+          },
+          "control_boundary": {
+            "gain": -0.0037031249999999994,
+            "simultaneous_ci": [
+              -0.02014583333333333,
+              0.010020833333333331
+            ],
+            "win": 1,
+            "loss": 3
+          }
+        },
+        "terminal": {
+          "property_boundary": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              -0.024166666666666687,
+              0.01933333333333335
+            ],
+            "win": 1,
+            "loss": 1
+          },
+          "control_boundary": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "win": 0,
+            "loss": 0
+          }
+        }
+      },
+      "practical_terminal_benefit": false,
+      "swap_adequate_starts": 1,
+      "swap_pass": false,
+      "swap_medians": [
+        0.34285714285714286,
+        0.39671072414731035,
+        0.006705094214885635,
+        0.04632074394721137
+      ]
+    },
+    "bacus_b_300": {
+      "case_units": "eV",
+      "n_candidates": 88,
+      "starts": 24,
+      "partitions": 9,
+      "arms": {
+        "stationary": {
+          "early": 0.006729166666666594,
+          "terminal": 0.0,
+          "optimum_by_20": 15,
+          "optimum_by_40": 24,
+          "mean_boundary_weight_initial": 0.0
+        },
+        "property_boundary": {
+          "early": 0.006781249999999908,
+          "terminal": 0.0,
+          "optimum_by_20": 13,
+          "optimum_by_40": 24,
+          "mean_boundary_weight_initial": 0.40192507017936513
+        },
+        "intact_boundary": {
+          "early": 0.007078124999999907,
+          "terminal": 0.0,
+          "optimum_by_20": 14,
+          "optimum_by_40": 24,
+          "mean_boundary_weight_initial": 0.45499447056974796
+        },
+        "control_boundary": {
+          "early": 0.007078124999999907,
+          "terminal": 0.0,
+          "optimum_by_20": 14,
+          "optimum_by_40": 24,
+          "mean_boundary_weight_initial": 0.45367018770679207
+        }
+      },
+      "contrasts": {
+        "early": {
+          "property_boundary": {
+            "gain": -0.00029687499999999967,
+            "simultaneous_ci": [
+              -0.001593763020833329,
+              0.0005364583333333275
+            ],
+            "win": 3,
+            "loss": 4
+          },
+          "control_boundary": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "win": 0,
+            "loss": 0
+          }
+        },
+        "terminal": {
+          "property_boundary": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "win": 0,
+            "loss": 0
+          },
+          "control_boundary": {
+            "gain": 0.0,
+            "simultaneous_ci": [
+              0.0,
+              0.0
+            ],
+            "win": 0,
+            "loss": 0
+          }
+        }
+      },
+      "practical_terminal_benefit": false,
+      "swap_adequate_starts": 0,
+      "swap_pass": false,
+      "swap_medians": [
+        0.0,
+        0.031282728070686994,
+        0.00046337211905442656,
+        0.011997876400744215
+      ]
+    },
+    "nbmotaw": {
+      "case_units": "GPa",
+      "n_candidates": 342,
+      "starts": 24,
+      "partitions": 12,
+      "arms": {
+        "stationary": {
+          "early": 0.3169791666666677,
+          "terminal": 0.033333333333333805,
+          "optimum_by_20": 1,
+          "optimum_by_40": 16,
+          "mean_boundary_weight_initial": 0.0
+        },
+        "property_boundary": {
+          "early": 0.2742187500000009,
+          "terminal": 0.02083333333333363,
+          "optimum_by_20": 3,
+          "optimum_by_40": 19,
+          "mean_boundary_weight_initial": 0.5331188934801765
+        },
+        "intact_boundary": {
+          "early": 0.3172916666666676,
+          "terminal": 0.025000000000000355,
+          "optimum_by_20": 3,
+          "optimum_by_40": 18,
+          "mean_boundary_weight_initial": 0.49869125375711665
+        },
+        "control_boundary": {
+          "early": 0.31692708333333425,
+          "terminal": 0.02916666666666708,
+          "optimum_by_20": 3,
+          "optimum_by_40": 17,
+          "mean_boundary_weight_initial": 0.4999526136632982
+        }
+      },
+      "contrasts": {
+        "early": {
+          "property_boundary": {
+            "gain": -0.04307291666666672,
+            "simultaneous_ci": [
+              -0.22197916666666692,
+              0.04416679687500005
+            ],
+            "win": 4,
+            "loss": 3
+          },
+          "control_boundary": {
+            "gain": -0.0003645833333333533,
+            "simultaneous_ci": [
+              -0.04817708333333337,
+              0.03708333333333328
+            ],
+            "win": 1,
+            "loss": 1
+          }
+        },
+        "terminal": {
+          "property_boundary": {
+            "gain": -0.004166666666666726,
+            "simultaneous_ci": [
+              -0.033333333333333805,
+              0.025000000000000355
+            ],
+            "win": 2,
+            "loss": 3
+          },
+          "control_boundary": {
+            "gain": 0.004166666666666726,
+            "simultaneous_ci": [
+              0.0,
+              0.02083333333333363
+            ],
+            "win": 1,
+            "loss": 0
+          }
+        }
+      },
+      "practical_terminal_benefit": false,
+      "swap_adequate_starts": 1,
+      "swap_pass": false,
+      "swap_medians": [
+        0.3333333333333333,
+        0.23737773279118032,
+        0.0031178617328626356,
+        0.02983221577817133
+      ]
+    },
+    "e117_s0_t1": {
+      "case_units": "target SD",
+      "n_candidates": 496,
+      "starts": 32,
+      "partitions": 9,
+      "arms": {
+        "stationary": {
+          "early": 0.624227063365634,
+          "terminal": 0.0919016733313841,
+          "optimum_by_20": 7,
+          "optimum_by_40": 21,
+          "mean_boundary_weight_initial": 0.0
+        },
+        "property_boundary": {
+          "early": 0.5513956097868509,
+          "terminal": 0.09631151883520508,
+          "optimum_by_20": 7,
+          "optimum_by_40": 20,
+          "mean_boundary_weight_initial": 0.5232325418984358
+        },
+        "intact_boundary": {
+          "early": 0.6328897910987041,
+          "terminal": 0.11613669510792717,
+          "optimum_by_20": 7,
+          "optimum_by_40": 20,
+          "mean_boundary_weight_initial": 0.4609675994492759
+        },
+        "control_boundary": {
+          "early": 0.5756193731860276,
+          "terminal": 0.1246935978732126,
+          "optimum_by_20": 7,
+          "optimum_by_40": 15,
+          "mean_boundary_weight_initial": 0.4434533169248356
+        }
+      },
+      "contrasts": {
+        "early": {
+          "property_boundary": {
+            "gain": -0.08149418131185338,
+            "simultaneous_ci": [
+              -0.26935233717097373,
+              0.029129877865020828
+            ],
+            "win": 6,
+            "loss": 10
+          },
+          "control_boundary": {
+            "gain": -0.05727041791267657,
+            "simultaneous_ci": [
+              -0.14289275361697062,
+              0.01683658644448941
+            ],
+            "win": 6,
+            "loss": 11
+          }
+        },
+        "terminal": {
+          "property_boundary": {
+            "gain": -0.019825176272722088,
+            "simultaneous_ci": [
+              -0.10422233491408524,
+              0.05088941657804993
+            ],
+            "win": 4,
+            "loss": 3
+          },
+          "control_boundary": {
+            "gain": 0.00855690276528546,
+            "simultaneous_ci": [
+              -0.053031389920682875,
+              0.06744847314952032
+            ],
+            "win": 8,
+            "loss": 3
+          }
+        }
+      },
+      "practical_terminal_benefit": false,
+      "swap_adequate_starts": null,
+      "swap_pass": null,
+      "swap_medians": null
+    },
+    "e117_s1_t1": {
+      "case_units": "target SD",
+      "n_candidates": 496,
+      "starts": 32,
+      "partitions": 9,
+      "arms": {
+        "stationary": {
+          "early": 0.624227063365634,
+          "terminal": 0.0919016733313841,
+          "optimum_by_20": 7,
+          "optimum_by_40": 21,
+          "mean_boundary_weight_initial": 0.0
+        },
+        "property_boundary": {
+          "early": 0.5513956097868509,
+          "terminal": 0.09631151883520508,
+          "optimum_by_20": 7,
+          "optimum_by_40": 20,
+          "mean_boundary_weight_initial": 0.5232325418984358
+        },
+        "intact_boundary": {
+          "early": 0.5906435399380625,
+          "terminal": 0.0883335708716309,
+          "optimum_by_20": 7,
+          "optimum_by_40": 21,
+          "mean_boundary_weight_initial": 0.47868526104173276
+        },
+        "control_boundary": {
+          "early": 0.5756193731860276,
+          "terminal": 0.1246935978732126,
+          "optimum_by_20": 7,
+          "optimum_by_40": 15,
+          "mean_boundary_weight_initial": 0.4434533169248356
+        }
+      },
+      "contrasts": {
+        "early": {
+          "property_boundary": {
+            "gain": -0.03924793015121173,
+            "simultaneous_ci": [
+              -0.24212757288775041,
+              0.061827031051992436
+            ],
+            "win": 6,
+            "loss": 4
+          },
+          "control_boundary": {
+            "gain": -0.015024166752034912,
+            "simultaneous_ci": [
+              -0.07607843796724979,
+              0.035083606691749994
+            ],
+            "win": 5,
+            "loss": 6
+          }
+        },
+        "terminal": {
+          "property_boundary": {
+            "gain": 0.007977947963574154,
+            "simultaneous_ci": [
+              -0.0644449868942545,
+              0.0742271041429008
+            ],
+            "win": 6,
+            "loss": 2
+          },
+          "control_boundary": {
+            "gain": 0.036360027001581696,
+            "simultaneous_ci": [
+              -0.013656004416451265,
+              0.10684321235083738
+            ],
+            "win": 10,
+            "loss": 2
+          }
+        }
+      },
+      "practical_terminal_benefit": false,
+      "swap_adequate_starts": null,
+      "swap_pass": null,
+      "swap_medians": null
+    }
+  },
+  "trajectories": 544
+}

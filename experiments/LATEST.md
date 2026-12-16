@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 120: Acquired XRD peak width in Nb–Mo–Ta–W hardness optimization](0120-p5-nbmotaw-width-replay.md)
+[Experiment 121: XRD-guided composition boundaries for Bayesian optimization](0121-p5-xrd-guided-boundary-replay.md)
 
 Recorded status: `science_complete`.
 

@@ -131,3 +131,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 127 | [Soft XRD covariance attenuation under two acquisition rules](0127-p5-soft-xrd-covariance.md) | science_complete |
 | 128 | [Does XRD identify productive local composition neighborhoods?](0128-p5-xrd-local-search-screen.md) | science_complete |
 | 129 | [Physics-prior qualification for halide composition search](0129-p5-physics-prior-qualification.md) | science_complete |
+| 130 | [Physics prior and acquired lattice in Homm halide search](0130-p5-homm-physics-prior.md) | science_complete |

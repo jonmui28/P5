@@ -1,0 +1,24 @@
+{
+  "experiment": 130,
+  "registration_sha256": "9ab20d9869b0d5d4ac0aa7d0f74732a836c72e211d1b7895088bb0751270f4dc",
+  "inputs_sha256": "34b96abf51bed5f9934c493000ac13825e08b540114237d2d959dc19db736ae1",
+  "headroom_sha256": "b219d5424bf9672cc52d0e123bb7c4c30b5175df23d8aa712b8ac0e37e78da2a",
+  "headroom": {
+    "verified_paths": 24,
+    "endpoints": {
+      "early": {
+        "mean_regret": 0.005832669072939704,
+        "starts_at_or_above_margin": 0,
+        "zero_regret": 23
+      },
+      "final": {
+        "mean_regret": 0.0,
+        "starts_at_or_above_margin": 0,
+        "zero_regret": 24
+      }
+    },
+    "continues": false
+  },
+  "campaign": null,
+  "verified_distinct_starts": 24
+}

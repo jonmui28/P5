@@ -1,0 +1,449 @@
+{
+  "source_doi": "10.5281/zenodo.14056015",
+  "methods_doi": "10.1103/PhysRevMaterials.9.053802",
+  "source_namespace": "Homm, Laakso and Rinke, active-learning DFT structure frames",
+  "author_notebook_commit": "31a4584b459b13a79d752cded90c1f51c51f4077",
+  "sources": {
+    "al_data.json": {
+      "bytes": 456863,
+      "sha256": "5affb4128520fa4fd81d3a76aa5f144d165d9607237ba4cce6408ee3199b09f8"
+    },
+    "al_data.xyz": {
+      "bytes": 19051412,
+      "sha256": "6eca2e4ab5da5fe99acc673c7069d9ff319076bafc17d8d9463f534b066e30b3"
+    }
+  },
+  "source_frame_count": 4230,
+  "phase_label": "pnma",
+  "source_al_iteration_range": [
+    31,
+    79
+  ],
+  "saved_steps_per_trajectory": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "terminal_phase_frames": 98,
+  "nominal_phase_recipes": 81,
+  "eligible_recipes": 51,
+  "phase_scope": "Fixed Pnma starting phase and exactly five DFT steps from the author's second-stage ML-relaxed seeds.",
+  "canonical_order": "Three pure Cl, Br, I calibration rows, then eligible ternary recipes sorted by Cl, Br, I counts.",
+  "canonical_selection": "For each exact nominal count tuple take the terminal Pnma source frame with first (al_iteration, al_batch_index, frame index).",
+  "reference_frame_ids": [
+    3743,
+    2170,
+    2596
+  ],
+  "composition_order": [
+    "Cl",
+    "Br",
+    "I"
+  ],
+  "structure_units": "angstrom, lattice vectors stored as rows and positions Cartesian",
+  "source_energy_units": "eV per 40-atom supercell",
+  "objective_units": "meV per atom",
+  "objective": "maximize negative mixing enthalpy relative to the three counted same-phase pure references",
+  "information_boundary": "Only the evaluator reads y. The policy consumes properties and any structural readout only after counting their respective recipes. Endmembers calibrate and do not count as eligible incumbents.",
+  "verified": {
+    "all_source_xyz_compositions_match_json": true,
+    "chosen_xyz_energies_match_json": true,
+    "endmember_identity": true
+  },
+  "artifacts": {
+    "inputs.npz": {
+      "sha256": "34b96abf51bed5f9934c493000ac13825e08b540114237d2d959dc19db736ae1",
+      "arrays": {
+        "composition": [
+          54,
+          3
+        ],
+        "frame_ids": [
+          54
+        ],
+        "calibration": [
+          3
+        ],
+        "eligible": [
+          51
+        ],
+        "y": [
+          54
+        ]
+      }
+    },
+    "recipes.npz": {
+      "sha256": "58140219d6c50625f405ab3d157b28342dbc048fa37bd5aaab2ea478bf666025",
+      "arrays": {
+        "composition": [
+          54,
+          3
+        ],
+        "frame_ids": [
+          54
+        ],
+        "calibration": [
+          3
+        ],
+        "eligible": [
+          51
+        ]
+      }
+    },
+    "structures.npz": {
+      "sha256": "d957b7b50ec4668b7ea5891266981de8aff525fd9c092ea5fa6b6c92c60bfc58",
+      "arrays": {
+        "frame_ids": [
+          54
+        ],
+        "cell": [
+          54,
+          3,
+          3
+        ],
+        "positions": [
+          54,
+          40,
+          3
+        ],
+        "atomic_numbers": [
+          54,
+          40
+        ],
+        "pbc": [
+          54,
+          3
+        ]
+      }
+    }
+  },
+  "selected_source_rows": [
+    {
+      "frame_id": 3743,
+      "al_iteration": 69,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2170,
+      "al_iteration": 36,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2596,
+      "al_iteration": 45,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2794,
+      "al_iteration": 49,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2740,
+      "al_iteration": 48,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2650,
+      "al_iteration": 46,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3605,
+      "al_iteration": 66,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2836,
+      "al_iteration": 50,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3224,
+      "al_iteration": 58,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 4229,
+      "al_iteration": 79,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3647,
+      "al_iteration": 67,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2890,
+      "al_iteration": 51,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2980,
+      "al_iteration": 53,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2068,
+      "al_iteration": 34,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3272,
+      "al_iteration": 59,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2500,
+      "al_iteration": 43,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3368,
+      "al_iteration": 61,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2266,
+      "al_iteration": 38,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3797,
+      "al_iteration": 70,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2458,
+      "al_iteration": 42,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2554,
+      "al_iteration": 44,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2842,
+      "al_iteration": 50,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3749,
+      "al_iteration": 69,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3506,
+      "al_iteration": 64,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3695,
+      "al_iteration": 68,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2356,
+      "al_iteration": 40,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3512,
+      "al_iteration": 64,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2932,
+      "al_iteration": 52,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2698,
+      "al_iteration": 47,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3122,
+      "al_iteration": 56,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2548,
+      "al_iteration": 44,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2506,
+      "al_iteration": 43,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2938,
+      "al_iteration": 52,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2314,
+      "al_iteration": 39,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3080,
+      "al_iteration": 55,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2692,
+      "al_iteration": 47,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2026,
+      "al_iteration": 33,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 4079,
+      "al_iteration": 76,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2164,
+      "al_iteration": 36,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2212,
+      "al_iteration": 37,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 4133,
+      "al_iteration": 77,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3989,
+      "al_iteration": 74,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3839,
+      "al_iteration": 71,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3983,
+      "al_iteration": 74,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 4031,
+      "al_iteration": 75,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2116,
+      "al_iteration": 35,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2644,
+      "al_iteration": 46,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 1978,
+      "al_iteration": 32,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2308,
+      "al_iteration": 39,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 4085,
+      "al_iteration": 76,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3128,
+      "al_iteration": 56,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2260,
+      "al_iteration": 38,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 2020,
+      "al_iteration": 33,
+      "al_batch_index": 0,
+      "relaxation_iteration": 5
+    },
+    {
+      "frame_id": 3941,
+      "al_iteration": 73,
+      "al_batch_index": 1,
+      "relaxation_iteration": 5
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 129: Physics-prior qualification for halide composition search](0129-p5-physics-prior-qualification.md)
+[Experiment 130: Physics prior and acquired lattice in Homm halide search](0130-p5-homm-physics-prior.md)
 
 Recorded status: `science_complete`.
 

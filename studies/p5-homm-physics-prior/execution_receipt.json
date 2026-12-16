@@ -1,0 +1,29 @@
+{
+  "experiment": 130,
+  "result_status": "completed_qualification_gate_closed",
+  "result_file_mtime_utc": "2026-12-16T20:06:23.6314766Z",
+  "backend": "Local Windows, bundled Python with isolated NumPy/SciPy environment",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "scipy_wheel_sha256": "56edc65510d1331dae01ef9b658d428e33ed48b4f77b1d51caf479a0253f96dc",
+  "execution_threads": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1
+  },
+  "locust_ssh": "Connection reset before login during key exchange; no cluster job submitted",
+  "phases_completed": [
+    "synthetic_preflight",
+    "source_assembly",
+    "recipe_only_headroom",
+    "independent_audit"
+  ],
+  "campaign_executed": false,
+  "registration_sha256": "9ab20d9869b0d5d4ac0aa7d0f74732a836c72e211d1b7895088bb0751270f4dc",
+  "inputs_sha256": "34b96abf51bed5f9934c493000ac13825e08b540114237d2d959dc19db736ae1",
+  "headroom_sha256": "b219d5424bf9672cc52d0e123bb7c4c30b5175df23d8aa712b8ac0e37e78da2a",
+  "independent_summary_sha256": "c47cb220b02496726044bd80e42066aa95db3930a9100e5da13227f71c5bd241"
+}

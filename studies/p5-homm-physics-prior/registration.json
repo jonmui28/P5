@@ -1,0 +1,26 @@
+{
+  "experiment": 130,
+  "question": "Does an independent ionic-radius lattice prior improve a fixed-protocol ternary-halide search when updated with acquired cell observations?",
+  "source": {
+    "dataset": "10.5281/zenodo.14056015",
+    "paper": "10.1103/PhysRevMaterials.9.053802",
+    "al_json_sha256": "5affb4128520fa4fd81d3a76aa5f144d165d9607237ba4cce6408ee3199b09f8",
+    "al_xyz_sha256": "6eca2e4ab5da5fe99acc673c7069d9ff319076bafc17d8d9463f534b066e30b3",
+    "roster": "Stage two only: source AL iterations 31 through 79, Pnma starting constraint, each trajectory has saved steps zero to five and its terminal frame has relaxed=true. Only keep the first terminal frame per halide ratio by iteration, batch, then source frame index. Exactly 51 selectable ratios with all three halides present. Pure Cl/Br/I terminal references are source zero-based frames 3743/2170/2596."
+  },
+  "radii_angstrom": [1.81, 1.96, 2.20],
+  "radius_source": "Independent effective halide radii Cl/Br/I and Sn(II) gauge from https://juser.fz-juelich.de/record/890167/files/20210323-Post%20Print-AEM-Inorganic%20Halide%20Perovskite%20Solar%20Cells%20Progress%20and%20Challenges.pdf#page=61. Sn radius 1.18, Cs radius 1.88 angstrom. No data fitting.",
+  "seed": 13020261216,
+  "starts_per_stage": 24,
+  "counts": {"calibration": 3, "start": 12, "early": [13, 20], "total": 40},
+  "margin_mev_per_atom": 1.0,
+  "structure": {"marker": "pseudocubic lattice-equivalent volume, angstrom", "amplitude_angstrom": 0.20, "nugget_fraction": 0.0225, "length_angstrom": 0.20},
+  "target": "Maximize negative fixed-protocol mixing enthalpy in meV/atom. Subtract the same workflow's three pure energy references weighted by nominal halide fractions from the selected total DFT energy, then divide by 40 atoms and convert eV to meV. The three pure references consume the first three counted observations; they supply boundary values and no eligible incumbent. After 12 counted starts select only eligible ternary sites.",
+  "representation": "The structural readout is a=(abs(det(cell))/8)^(1/3) from the exact published 40-atom terminal Pnma calculation, one fixed indexed-cell proxy. Native diffraction patterns are outside this replay, and no diffraction intensities are generated. Treat cells as acquired only once a recipe was selected. The prior is a0=2*(1.18 + nominal composition-weighted halide radius).",
+  "baseline": "All policies receive the exact same public normalized halide fractions, radius mean and scatter, and Goldschmidt tolerance factor, using fixed scales in worker. Recipe EI uses two Matérn-5/2 lengths of 0.5 and 1.5 times median recipe distance, training nugget 0.10, paid property standardization, likelihood averaging and canonical ties. Geometry-only matching uses two random distinct ternary seeds and seven maximin fills plus the three pure refs. Generate 48 unique unordered starts in one fixed stream; first 24 baseline qualification, second 24 paired campaign if qualified.",
+  "arms": ["recipe", "prior", "structure", "prior_structure", "prior_rotated"],
+  "model": "Hold the property GP and EI fixed. In structural arms use recipe kernel times 0.5+0.5 expected RBF of the difference between two latent cell lengths, integrating joint posterior pair covariance. Prior uses frozen a0 and unconditional residual uncertainty. Structure uses a paid-only cell GP from zero mean plus paid intercept. Prior+structure centers the paid residual GP on the fixed a0, using the same source kernel, amplitude, noise, readout length and paid-only intercept. Prior+rotated uses the same a0, GP and exact history rules after reassigning acquired ternary innovations relative to a0; pure innovations remain at their original recipes.",
+  "control": "Rotate paid ternary innovations by half the equal-count roster after sorting on I fraction and canonical site. On identical intact histories use the alternate geometry to log candidate changes, centered innovation RMS moved fraction and RMS shift in the median-recipe-scale covariance over remaining off-diagonal pairs. Adequate structure control requires at least 18/24 starts with at least 9/28 steps at moved fraction >= 1/3 and RMS shift >= 0.01.",
+  "headroom": "Run the recipe policy only on the first 24 closed-loop starts. Continue to paired campaign only if mean confirmed regret is at least 1 meV/atom at measurements 13–20 or at measurement 40. That is a finite-archive triage margin; an endpoint with a smaller mean cannot award a one-point benefit against the baseline on those starts.",
+  "inference": "Use confirmed simple regret over total counts 13–20 and at 40. For both endpoints report four contrasts: comparator regret minus prior_structure regret for prior, recipe, structure, and prior_rotated. Use 30,000 paired bootstrap draws of complete starts and Bonferroni simultaneous 95% intervals over eight contrasts with fixed seed 13020261216. Campaign benefit requires mean gain over prior and recipe each >=1 meV/atom, positive adjusted lower bounds over all four control arms, adequate rotation, and an adjusted lower bound >-1 meV/atom against the same prior and recipe at the companion endpoint. Regret and uncertainty are conditional on this fixed archive."
+}

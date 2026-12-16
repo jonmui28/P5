@@ -1,0 +1,7 @@
+# Experiment 128 independent post-run review
+
+The independent reviewer checked the input and result hashes, six cross-wafer property thresholds, composition matching and non-reuse of peers, and counts of eligible starts. They reconstructed the geometry and intact spectral hit rates from the archived inputs, verified both sets of rotated-control rates and recomputed the advancement decision. The software fixture included an aligned example, a no-signal example with constant scans, threshold confinement, exact-recipe duplicate exclusions, rank-one bijections, and archived-start coverage.
+
+Cr–Mn–O's rank-one reflection has equally optimal bijections at exact duplicate recipe coordinates. The geometry-only donor receipt, generated with the staged code on the Locust login host, is checksum-verified and archived. The independent check verified the assignments and enumerated cost-tied swaps at the duplicate coordinates to reproduce the compute job's exact recorded control scores. The recipe comparisons and advancement decision are invariant to those ties.
+
+The reviewer confirmed no advancement in either archive. Cr–Mn–O lost 1.6146 percentage points versus recipe distance. Ba–Cu–S gained 6.9444 points versus recipe distance and 6.5006 points versus reassigned XRD. The registered recipe margin was 10 points. The two favorable Ba wafers and the nearly saturated third wafer remain in the evidence. None of the results are a measured effect on campaign simple regret.

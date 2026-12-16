@@ -129,3 +129,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 125 | [Frozen property-free PIMA latent optimization](0125-p5-frozen-property-free-pima.md) | science_complete |
 | 126 | [XRD-assisted upper-tail classification for recipe selection](0126-p5-xrd-upper-tail-ei.md) | science_complete |
 | 127 | [Soft XRD covariance attenuation under two acquisition rules](0127-p5-soft-xrd-covariance.md) | science_complete |
+| 128 | [Does XRD identify productive local composition neighborhoods?](0128-p5-xrd-local-search-screen.md) | science_complete |

@@ -1,0 +1,305 @@
+{
+  "experiment": 128,
+  "registration_sha256": "ac0d2c490b4fdd92dbff0ad097e25929e6aa013e304ba330eba07e88e01497c3",
+  "input_sha256": "7634b66b95bd2de55bd5a6d876b01e5eaead1354a97ed374a06ba4d00adc832d",
+  "donor_maps_sha256": "00f5d9b416087714260bd9d6e8aa08e03d575bd6de063839abf02a0ea776eabe",
+  "result_sha256": {
+    "crmno_a_700": "2f36472d7ce13ca70523ce95c130d68b615ac7cd2619d0643398be590a1d6e7f",
+    "bacus_a_300": "c2f61ba85b6f1c5d63f5ad86af19f006757dff8f2c0ff0ae63b502c5b3539175"
+  },
+  "cases": {
+    "crmno_a_700": {
+      "wafers": [
+        {
+          "label": 6837,
+          "threshold": 3.39375,
+          "anchors_high": 17,
+          "anchors_covered": 16,
+          "pair_count": 77,
+          "discordant_pairs": 44,
+          "rotation_donor_change": [
+            1.0,
+            1.0
+          ],
+          "rotation_methods": [
+            "half_cycle_rank_shift",
+            "pc1_reflection"
+          ],
+          "geometry_hit": 0.3229166666666667,
+          "intact_hit": 0.30104166666666665,
+          "opposite_hit": 0.36041666666666666,
+          "rotation_hits": [
+            0.34479166666666666,
+            0.3125
+          ],
+          "rotation_choice_change": [
+            0.5072916666666667,
+            0.5416666666666666
+          ],
+          "gain_vs_geometry": -0.021875000000000033,
+          "gain_vs_rotations": -0.027604166666666652,
+          "covered": true,
+          "mean_rotation_choice_change": 0.5244791666666666
+        },
+        {
+          "label": 6959,
+          "threshold": 3.526,
+          "anchors_high": 1,
+          "anchors_covered": 1,
+          "pair_count": 4,
+          "discordant_pairs": 0,
+          "rotation_donor_change": [
+            1.0,
+            1.0
+          ],
+          "rotation_methods": [
+            "half_cycle_rank_shift",
+            "pc1_reflection"
+          ],
+          "geometry_hit": 0.0,
+          "intact_hit": 0.0,
+          "opposite_hit": 0.0,
+          "rotation_hits": [
+            0.0,
+            0.0
+          ],
+          "rotation_choice_change": [
+            0.5,
+            0.0
+          ],
+          "gain_vs_geometry": 0.0,
+          "gain_vs_rotations": 0.0,
+          "covered": false,
+          "mean_rotation_choice_change": 0.25
+        },
+        {
+          "label": 7213,
+          "threshold": 3.38225,
+          "anchors_high": 20,
+          "anchors_covered": 16,
+          "pair_count": 65,
+          "discordant_pairs": 41,
+          "rotation_donor_change": [
+            1.0,
+            1.0
+          ],
+          "rotation_methods": [
+            "half_cycle_rank_shift",
+            "pc1_reflection"
+          ],
+          "geometry_hit": 0.5270833333333333,
+          "intact_hit": 0.5166666666666666,
+          "opposite_hit": 0.48854166666666665,
+          "rotation_hits": [
+            0.48854166666666665,
+            0.5249999999999999
+          ],
+          "rotation_choice_change": [
+            0.43125,
+            0.340625
+          ],
+          "gain_vs_geometry": -0.01041666666666674,
+          "gain_vs_rotations": 0.009895833333333326,
+          "covered": true,
+          "mean_rotation_choice_change": 0.38593750000000004
+        }
+      ],
+      "equal_wafer": {
+        "geometry_hit": 0.42500000000000004,
+        "intact_hit": 0.40885416666666663,
+        "opposite_hit": 0.42447916666666663,
+        "rotation_hits": [
+          0.41666666666666663,
+          0.41874999999999996
+        ],
+        "rotation_choice_change": [
+          0.46927083333333336,
+          0.44114583333333335
+        ],
+        "gain_vs_geometry": -0.016145833333333415,
+        "gain_vs_rotations": -0.008854166666666663,
+        "rotation_donor_change": [
+          1.0,
+          1.0
+        ]
+      },
+      "starts": {
+        "audited": 24,
+        "with_covered_high_anchor": 22,
+        "fraction_with_covered_high_anchor": 0.9166666666666666
+      },
+      "matched_wafers": 2,
+      "support_complete": false,
+      "rotation_degrees": [
+        90,
+        180
+      ],
+      "gate": {
+        "pass": false,
+        "recurring_wafer_ids": [],
+        "at_least_two_covered_wafers": true,
+        "at_least_two_recurring_wafers": false,
+        "geometry_mean_margin_met": false,
+        "rotation_mean_margin_met": false
+      },
+      "assignment_tie_audit": [
+        {
+          "wafer_id": 6837,
+          "method": "pc1_reflection",
+          "squared_distance_cost": 0.020622443636363633,
+          "independent_optimal_hit": 0.3354166666666667,
+          "worker_platform_hit": 0.3125,
+          "changed_donors": 2
+        },
+        {
+          "wafer_id": 7213,
+          "method": "pc1_reflection",
+          "squared_distance_cost": 0.011904683636363645,
+          "independent_optimal_hit": 0.5249999999999999,
+          "worker_platform_hit": 0.5249999999999999,
+          "changed_donors": 2
+        }
+      ]
+    },
+    "bacus_a_300": {
+      "wafers": [
+        {
+          "label": 10037,
+          "threshold": 2.93375,
+          "anchors_high": 3,
+          "anchors_covered": 3,
+          "pair_count": 15,
+          "discordant_pairs": 2,
+          "rotation_donor_change": [
+            0.9545454545454546,
+            1.0
+          ],
+          "rotation_methods": [
+            "pc_plane_90",
+            "pc_plane_180"
+          ],
+          "geometry_hit": 0.0,
+          "intact_hit": 0.06666666666666667,
+          "opposite_hit": 0.047619047619047616,
+          "rotation_hits": [
+            0.06666666666666667,
+            0.047619047619047616
+          ],
+          "rotation_choice_change": [
+            0.3142857142857143,
+            0.45396825396825397
+          ],
+          "gain_vs_geometry": 0.06666666666666667,
+          "gain_vs_rotations": 0.009523809523809525,
+          "covered": true,
+          "mean_rotation_choice_change": 0.3841269841269841
+        },
+        {
+          "label": 10038,
+          "threshold": 2.91925,
+          "anchors_high": 6,
+          "anchors_covered": 6,
+          "pair_count": 29,
+          "discordant_pairs": 15,
+          "rotation_donor_change": [
+            1.0,
+            1.0
+          ],
+          "rotation_methods": [
+            "pc_plane_90",
+            "pc_plane_180"
+          ],
+          "geometry_hit": 0.2904761904761905,
+          "intact_hit": 0.43214285714285716,
+          "opposite_hit": 0.07142857142857142,
+          "rotation_hits": [
+            0.23928571428571424,
+            0.2726190476190476
+          ],
+          "rotation_choice_change": [
+            0.38095238095238093,
+            0.4464285714285714
+          ],
+          "gain_vs_geometry": 0.14166666666666666,
+          "gain_vs_rotations": 0.17619047619047623,
+          "covered": true,
+          "mean_rotation_choice_change": 0.41369047619047616
+        },
+        {
+          "label": 10044,
+          "threshold": 2.7640000000000002,
+          "anchors_high": 43,
+          "anchors_covered": 43,
+          "pair_count": 212,
+          "discordant_pairs": 5,
+          "rotation_donor_change": [
+            1.0,
+            1.0
+          ],
+          "rotation_methods": [
+            "pc_plane_90",
+            "pc_plane_180"
+          ],
+          "geometry_hit": 0.9914728682170543,
+          "intact_hit": 0.9914728682170543,
+          "opposite_hit": 0.9864341085271319,
+          "rotation_hits": [
+            0.977906976744186,
+            0.9864341085271319
+          ],
+          "rotation_choice_change": [
+            0.5502768549280176,
+            0.3479512735326689
+          ],
+          "gain_vs_geometry": 0.0,
+          "gain_vs_rotations": 0.009302325581395321,
+          "covered": true,
+          "mean_rotation_choice_change": 0.4491140642303433
+        }
+      ],
+      "equal_wafer": {
+        "geometry_hit": 0.4273163528977482,
+        "intact_hit": 0.49676079734219264,
+        "opposite_hit": 0.3684939091915836,
+        "rotation_hits": [
+          0.427953119232189,
+          0.43555740125507575
+        ],
+        "rotation_choice_change": [
+          0.415171650055371,
+          0.4161160329764981
+        ],
+        "gain_vs_geometry": 0.06944444444444442,
+        "gain_vs_rotations": 0.06500553709856027,
+        "rotation_donor_change": [
+          0.9848484848484849,
+          1.0
+        ]
+      },
+      "starts": {
+        "audited": 24,
+        "with_covered_high_anchor": 24,
+        "fraction_with_covered_high_anchor": 1.0
+      },
+      "matched_wafers": 3,
+      "support_complete": true,
+      "rotation_degrees": [
+        90,
+        180
+      ],
+      "gate": {
+        "pass": false,
+        "recurring_wafer_ids": [
+          10037,
+          10038
+        ],
+        "at_least_two_covered_wafers": true,
+        "at_least_two_recurring_wafers": true,
+        "geometry_mean_margin_met": false,
+        "rotation_mean_margin_met": true
+      },
+      "assignment_tie_audit": []
+    }
+  },
+  "advance_to_policy_review": false
+}

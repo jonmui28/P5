@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 128 closed
+
+Experiment 128 tested whether actual XRD improves identification of high-property neighbors beyond matched composition distance and direction. Across covered wafers, the hit rate moved from 42.5% to 40.9% in Cr–Mn–O and from 42.7% to 49.7% in Ba–Cu–S. Ba gained 6.9 percentage points versus recipe distance and 6.5 points versus spatially reassigned spectra. Its recipe gain fell below the registered 10-point threshold. The evaluator had access to both neighbors' archived spectra. No optimizer replay ran. CAMEO provides related prior work on phase-map-guided search.
+
+[Numbered report](experiments/0128-p5-xrd-local-search-screen.md)
+
 ## Experiment 127 closed
 
 Experiment 127 compared paid-XRD covariance attenuation with matched recipe, zero-mean and rotated-spectrum models under both expected improvement and correlated Thompson sampling. Across 640 replays, no measured archive passed the registered improvement criterion and no adjusted contrast established an acquisition interaction. At measurement 40, XRD with EI reduced Cr–Mn–O mean regret from 0.0722 to 0.0549 eV. XRD with Thompson sampling reduced Ba–Cu–S regret from 0.0950 to 0.0677 eV versus its matched Thompson baseline, while recipe EI averaged 0.0483 eV. All measured rotation controls passed. Synthetic D reached its optimum on all 32 intact-XRD Thompson trajectories, with uncertainty versus the rotated and zero-mean controls.

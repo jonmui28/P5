@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 127: Soft XRD covariance attenuation under two acquisition rules](0127-p5-soft-xrd-covariance.md)
+[Experiment 128: Does XRD identify productive local composition neighborhoods?](0128-p5-xrd-local-search-screen.md)
 
 Recorded status: `science_complete`.
 

@@ -534,6 +534,12 @@
       "bytes": 302409,
       "sha256": "dc747fd1d8abc6f8d73b64c2cf9ce36abd19fffd771aa33ae270538a807f6655",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0122-p5-wreos-known-phase-boundary.zip",
+      "bytes": 64498,
+      "sha256": "6093df019f366cd1a5270be8325c82aa749254dae6e2d84d60dcf3b6189a33da",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -11521,6 +11527,111 @@
       "path": "studies/p5-xrd-guided-boundary-replay/preflight.json",
       "bytes": 275,
       "sha256": "dd3257cd203dea4b82fbb96fcaf63c305663340e7d790b1a88aea9746bcbd8d6"
+    },
+    {
+      "path": "experiments/0122-p5-wreos-known-phase-boundary.md",
+      "bytes": 3551,
+      "sha256": "bb73484a09293749c48ea111072b635ee4b16b466ff7aa16d594ff0a8368a1f0"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/FINDINGS.md",
+      "bytes": 3145,
+      "sha256": "a755cb58a4accb8c8a2a91cb3f7e675cb4041193a0a42378554c8f1a58e55c58"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/STATUS.md",
+      "bytes": 655,
+      "sha256": "ec9559b3b4293230800a66c51c96d2d344dd3b584478dbc8d2425f5355e424d5"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/MECHANISM.md",
+      "bytes": 2042,
+      "sha256": "43c7c6acb29d9a77527e03c726978710372735d7703dee2440e1e9bff0d1e68a"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/PLAN_REVIEW.md",
+      "bytes": 2098,
+      "sha256": "dba341ef2f65d25c05cb5d5075858d24a06ba83fe8d1d0053532dd35443e4a5e"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/POST_RUN_REVIEW.md",
+      "bytes": 1052,
+      "sha256": "dedd2b0ffd3267faff50ec7a01dfd47e0744160c4178346990f4f61d9d4c48e0"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/registration.json",
+      "bytes": 3916,
+      "sha256": "d86da703eab08aadf5469eae7ede3c53265db81f8836112f4db79a394b9fc2a1"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/oracle_protocol.json",
+      "bytes": 2190,
+      "sha256": "572aadfb01cd3afe048acc40facc9100773e2ac57198e0fcf8a73129843248cd"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/source_receipt.json",
+      "bytes": 2882,
+      "sha256": "2ac18a173a0a5087c421c7e7fa737f43427cea09bb57207b3390fea73531b7d5"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/geometry.json",
+      "bytes": 46519,
+      "sha256": "477e7d80bd4ec4eca33c137294e588e1a5d4dc5231cadbd071a5b77e9c7a18dc"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/diagnostic_result.json",
+      "bytes": 13703,
+      "sha256": "5725db34b013456174b009afae8ad90ed4a897981d057acfeafe433036d350ed"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/oracle_summary.json",
+      "bytes": 2656,
+      "sha256": "c49edaa215460de5a451138332c16c0cb305c02aa0d0d309deeb490fb737d76a"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/oracle_regret_curves.csv",
+      "bytes": 11666,
+      "sha256": "5ef36a9da657c977804eb6bcbed0397ac73ddfec961b414487bbacb6309f1877"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/scheduler.json",
+      "bytes": 429,
+      "sha256": "7c8ad8f68dfa1f7cdd6e1cafd7bf895b7e15d10ca9c966e9b94832b42e6975c7"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/slurm_completed.txt",
+      "bytes": 285,
+      "sha256": "c4545d5c846de6a611a477916e6afa5d6bb5b4edd3613502a0552c4bae77a6c0"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/oracle_scheduler.json",
+      "bytes": 349,
+      "sha256": "0c4f0d03dec3a531343ce45699c119c7c800331980137ea85380a5a7c5586574"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/oracle_slurm_completed.txt",
+      "bytes": 388,
+      "sha256": "1c741ef1d5f2c6e0ee526e4b25e61bd3c34500d50af11e87327a14466d945752"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/launch_sha256.txt",
+      "bytes": 576,
+      "sha256": "36bd1dc456969263630410d4e1c3cf4b351f9d710267c82ba213e48be7e0a45e"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/oracle_launch_sha256.txt",
+      "bytes": 942,
+      "sha256": "935b7553285808b1a9df788309a877f5c137d2795e858038709e16117e87738c"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/results_tar_sha256.txt",
+      "bytes": 81,
+      "sha256": "1505fee8409484d863af9c6b7c3a69a2df67d5a811f87955ba2271195a716bc6"
+    },
+    {
+      "path": "studies/p5-wreos-known-phase-boundary/oracle_results_tar_sha256.txt",
+      "bytes": 88,
+      "sha256": "a42e97c8b6fe0a9ef7b0f4db3af4c272ad766a0c144b8326251639a177233df1"
     }
   ],
   "archive_hash_algorithm": "sha256",

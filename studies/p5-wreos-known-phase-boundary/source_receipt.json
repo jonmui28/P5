@@ -1,0 +1,91 @@
+{
+  "scope": "Data qualification and local input preparation only.",
+  "paper": "https://doi.org/10.1038/s41467-025-67301-7",
+  "source_url": "https://static-content.springer.com/esm/art:10.1038%2Fs41467-025-67301-7/MediaObjects/41467_2025_67301_MOESM5_ESM.zip",
+  "source_zip_sha256": "eef7f7f97e75db445ee84343d06fda717e22d42a5ed97bedde408c0ad873be3a",
+  "source_zip_bytes": 7095494,
+  "source_workbook_member": "Data Source/Figures-Data Source.xlsx",
+  "source_workbook_sha256": "c8460a0aa3125cc2d1d54f719db4bcec0878aca386d21978643b9339208fa66c",
+  "source_zip_other_file_count": 13,
+  "source_zip_ebsd_cpr_count": 13,
+  "mirror_url": "https://raw.githubusercontent.com/COLA-Laboratory/GraphFLA/a9c75bd9428f95dc8ee665754ac69413e3bffc4c/tutorials/datasets/data/wreos.csv",
+  "mirror_sha256": "e303690c25fd07a72f523564e1b516fcc86e50aa4b9b997e18d54f62eaa4f40c",
+  "mirror_phase_and_target_rowwise_exact_match": true,
+  "join_recipe_key": [
+    "W_at_pct",
+    "Re_at_pct",
+    "Os_at_pct"
+  ],
+  "phase_sheet": "Figure 2a",
+  "target_sheet": "Figure 3a",
+  "target": {
+    "name": "Room-temperature Vickers hardness",
+    "temperature_c": 25,
+    "unit": "HV",
+    "load_kg": 10,
+    "dwell_s": 15,
+    "direction": "maximize"
+  },
+  "phase_rows": 496,
+  "target_rows": 499,
+  "joined_rows": 496,
+  "excluded_target_reference_recipes": [
+    [
+      0,
+      0,
+      100
+    ],
+    [
+      0,
+      100,
+      0
+    ],
+    [
+      100,
+      0,
+      0
+    ]
+  ],
+  "nominal_fraction_public_scale": "0..1",
+  "phase_code_order": [
+    "HCP",
+    "HCP+BCT",
+    "BCT",
+    "BCT+BCC",
+    "BCC"
+  ],
+  "phase_labels_pub_fig2a": [
+    "HCP solid solution",
+    "HCP + BCT-ReW",
+    "BCT-ReW intermetallic",
+    "BCT-ReW + BCC",
+    "BCC solid solution"
+  ],
+  "complete_xrd_spectra_in_publisher_release": false,
+  "assay_timing": "Same completed library patch. Replay reveals phase and hardness only after selection. Actual per-patch assay timestamps are unavailable.",
+  "physical_library_count": 1,
+  "independent_same_recipe_lot_repeats_verified": false,
+  "geometry": {
+    "one_hop_definition": "L1 nominal at.% distance of 6, exchanging 3 at.% between two elements",
+    "one_hop_undirected_edges": 1395,
+    "one_hop_degree_min_max": [
+      2,
+      6
+    ],
+    "one_hop_connected_vertices": 496,
+    "two_hop_degree_min_max": [
+      5,
+      18
+    ],
+    "six_pair_geometry_seed_checks": 256,
+    "smallest_pair_anchor_separation_across_seed_checks_hops": 9
+  },
+  "local_public_npz": {
+    "name": "public_nominal_recipes.npz",
+    "sha256": "1041a21820e0b5e58e3369336bbd41d9515e827ec193a16da58afaf0a9a9c8b4"
+  },
+  "local_evaluator_npz": {
+    "name": "sealed_phase_hardness25_evaluator.npz",
+    "sha256": "5eb7b34b4606c24847b3bd043adf8328c69187dcfc639909328ec68f31ac0f51"
+  }
+}

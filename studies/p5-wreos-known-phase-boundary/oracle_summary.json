@@ -1,0 +1,113 @@
+{
+  "experiment": 122,
+  "phase_map_knowledge": "privileged diagnostic",
+  "candidate_count": 404,
+  "archive_maximum_hv": 1529.0,
+  "trajectories": 48,
+  "wrong_map_checks": {
+    "eligible_one_hop_edges": 1127,
+    "true_cut_edges": 48,
+    "rotated_cut_edges": 84,
+    "true_cut_edges_removed": 43,
+    "rotated_cut_edges_added": 79,
+    "true_mixed_sites": 93,
+    "rotated_mixed_sites": 87,
+    "true_mixed_fraction": 0.2301980198019802,
+    "rotated_mixed_fraction": 0.21534653465346534,
+    "mixed_fraction_difference": 0.014851485148514865,
+    "changed_edge_masks": 122,
+    "changed_site_fraction": 0.3465346534653465,
+    "adequate": true,
+    "adequacy_rule": "Mixed fractions differ by at most 0.05 and at least 24 eligible one-hop edge masks change."
+  },
+  "arms": {
+    "stationary": {
+      "early_hv": 19.0,
+      "terminal_hv": 0.0,
+      "optimum_by_20": 12,
+      "optimum_by_40": 12
+    },
+    "property_boundary": {
+      "early_hv": 33.84375,
+      "terminal_hv": 0.0,
+      "optimum_by_20": 12,
+      "optimum_by_40": 12
+    },
+    "true_map": {
+      "early_hv": 50.302083333333336,
+      "terminal_hv": 0.0,
+      "optimum_by_20": 12,
+      "optimum_by_40": 12
+    },
+    "wrong_map": {
+      "early_hv": 34.885416666666664,
+      "terminal_hv": 0.0,
+      "optimum_by_20": 12,
+      "optimum_by_40": 12
+    }
+  },
+  "comparisons": {
+    "early": {
+      "property_boundary": {
+        "gain_hv": -16.458333333333332,
+        "simultaneous_interval_hv": [
+          -28.6927734375,
+          -6.0625
+        ],
+        "wins_ties_losses": [
+          0,
+          3,
+          9
+        ]
+      },
+      "wrong_map": {
+        "gain_hv": -15.416666666666666,
+        "simultaneous_interval_hv": [
+          -28.46875,
+          -3.78125
+        ],
+        "wins_ties_losses": [
+          1,
+          2,
+          9
+        ]
+      }
+    },
+    "terminal": {
+      "property_boundary": {
+        "gain_hv": 0.0,
+        "simultaneous_interval_hv": [
+          0.0,
+          0.0
+        ],
+        "wins_ties_losses": [
+          0,
+          12,
+          0
+        ]
+      },
+      "wrong_map": {
+        "gain_hv": 0.0,
+        "simultaneous_interval_hv": [
+          0.0,
+          0.0
+        ],
+        "wins_ties_losses": [
+          0,
+          12,
+          0
+        ]
+      }
+    }
+  },
+  "decision": {
+    "early": {
+      "baseline_headroom_at_least_margin": true,
+      "qualified": false
+    },
+    "terminal": {
+      "baseline_headroom_at_least_margin": false,
+      "qualified": false
+    }
+  }
+}

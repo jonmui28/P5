@@ -1,0 +1,22 @@
+{
+  "experiment": 122,
+  "archive": "https://doi.org/10.1038/s41467-025-67301-7",
+  "scope": "One fixed-process W-Re-Os library. HCP versus HCP+BCT only for the named mechanism. Full-bank privileged phase-map replay conditional on the diagnostic.",
+  "sha256": {
+    "public.npz": "1041a21820e0b5e58e3369336bbd41d9515e827ec193a16da58afaf0a9a9c8b4",
+    "evaluator.npz": "5eb7b34b4606c24847b3bd043adf8328c69187dcfc639909328ec68f31ac0f51",
+    "e116_registration.json": "c4111ac39114f108a9ee998e0f2c8a98d71093909bcbd94f4680e412c02162db"
+  },
+  "phase_codes": [0, 1],
+  "phase_names": ["HCP", "HCP+BCT"],
+  "holdout": "One-hop is a 3 at.% elemental exchange. Define six composition strips by midpoint quantiles along the first PC of the crossing-edge midpoints, with its sign canonicalized. Crossings spanning strips are excluded from the matched diagnostic. Test nodes belong to only one strip. Remove each held strip and its one-hop buffer from training.",
+  "matching": "For each crossing within a strip, find the nearest within-HCP and within-HCP+BCT edge in the same strip with the same exchange direction, midpoint distance no greater than two hop lengths; ties broken by canonical edge ID. One pair of within-phase controls per crossing, with repeat use within a strip reported.",
+  "models": "Common affine composition plus phase-intercept mean fit once on training sites. Common residual scale per phase, estimated inside each fold; report matched marginal scaling in both covariance fits. Matérn-5/2 GP with one shared length/nugget combination selected by maximum likelihood for the unattenuated GP from registered grids. Same fixed mean, phase scales, selected hyperparameters and diagonals in both models. Off-phase covariance multiplier 1 versus 0.25.",
+  "length_factors": [0.15, 0.35, 0.7, 1.4],
+  "nuggets": [0.05, 0.15, 0.4],
+  "cross_multiplier": 0.25,
+  "semivariance": "Crossing minus the average within-phase semivariance on training-fit phase-standardized residuals. Report paired differences by strip and equal-strip mean.",
+  "prediction": "Hold out exact endpoints of matched edges together. Primary audit metric is MAE for true held-out, matched-edge HCP-to-HCP+BCT hardness contrasts on the covariance-only GP comparison. Also report site MAE and proper Gaussian edge-contrast negative log predictive density. All point estimates are equal-strip averages.",
+  "diagnostic_gate": "Require ≥24 fully matched crossings overall and ≥3 in each strip. Require positive cross-minus-within residual semivariance in ≥4 of 6 strips and positive equal-strip mean after dropping any one strip. Require ≥5% lower equal-strip contrast MAE, positive improvement in ≥4 of 6 strips and after dropping any one strip, and positive equal-strip contrast log-score improvement. Thresholds are diagnostic conventions and strips from one library are not independent syntheses.",
+  "conditional_replay": "Only after diagnostic passes. Use the same 404 HCP or HCP+BCT recipe subset as the diagnostic, with 12 geometry-only dispersed start sets of 12 counted assays (seed 12220261215), 40 total per trajectory. Compare privileged full recorded binary phase partition against strong flexible property-only model and an outcome-blind cyclic permutation of the full ternary phase map restricted to the same candidates. Hardness visible only after selection. Report paired confirmed simple regret over counts 13–20 and count 40, baseline headroom and actual change to the eligible one-hop edge cut mask. A practical diagnostic gain requires ≥10 HV improvement versus strong property-only, with positive paired intervals versus that model and wrong map where baseline headroom exists. 10 HV is a prespecified benchmark reference, not established material repeatability or application value. A known-map arm tests this model under privileged information, not a prospective policy or bound on all policies."
+}

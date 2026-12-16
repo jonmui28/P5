@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 121: XRD-guided composition boundaries for Bayesian optimization](0121-p5-xrd-guided-boundary-replay.md)
+[Experiment 122: Measured W–Re–Os phase boundary and known-map hardness optimization](0122-p5-wreos-known-phase-boundary.md)
 
 Recorded status: `science_complete`.
 

@@ -1,0 +1,5 @@
+# Experiment 122 post-run review
+
+Locust jobs 192603 and 192604 returned exit code zero with verified geometry, protocol, inputs and results. The analyst independently reconstructed all diagnostic holdouts, training-only means and scale estimates, hyperparameter choices, predictions, matched controls and the four passing conditions. The exact strip counts were 8, 7, 7, 7, 7 and 7. The result is conditional on the fitted mean and variance treatment and within-library spatial holdouts.
+
+The analyst verified all 48 trajectories, 40-assay caps, 12 distinct common starts, archived hardness receipts and the rotated-map perturbation. Relative to the flexible property-only baseline, the true map had worse early regret on 9 starts, tied on 3 and improved on zero. The early difference remained adverse after dropping any one start. Every arm reached the 1,529 HV maximum by measurement 18. The sequential arm was given the true phase map directly. Its early disadvantage therefore concerns use of known phase information under this covariance policy.

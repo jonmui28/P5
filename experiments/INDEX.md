@@ -123,3 +123,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 119 | [Does fitted Li₃YCl₆ phase fraction explain or predict conductivity?](0119-p5-gpss-li3ycl6-mechanism.md) | science_complete |
 | 120 | [Acquired XRD peak width in Nb–Mo–Ta–W hardness optimization](0120-p5-nbmotaw-width-replay.md) | science_complete |
 | 121 | [XRD-guided composition boundaries for Bayesian optimization](0121-p5-xrd-guided-boundary-replay.md) | science_complete |
+| 122 | [Measured W–Re–Os phase boundary and known-map hardness optimization](0122-p5-wreos-known-phase-boundary.md) | science_complete |

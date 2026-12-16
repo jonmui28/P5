@@ -12,6 +12,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 122 closed
+
+Experiment 122 tested the HCP to HCP+BCT boundary on 404 measured W–Re–Os compositions. Reducing cross-phase covariance lowered held-out hardness-contrast MAE from 319.27 to 177.52 HV with shared fitted means and residual scales. The full-map replay completed 48 trajectories. The true phase map increased mean early regret by 16.46 HV versus the flexible property-only GP, with a simultaneous 95% interval of [6.06, 28.69] HV for that increase. Every policy reached the archive maximum by measurement 20 on all 12 starts. The rotated control passed its perturbation checks. The registered result closes this boundary-weighting branch on W–Re–Os.
+
+[Numbered report](experiments/0122-p5-wreos-known-phase-boundary.md)
+
 ## Experiment 121 closed
 
 Experiment 121 ran 544 trajectories on three reused measured pools and two structural conditions from the same 32 archived synthetic worlds. It compared XRD-guided composition boundaries with the identical boundary GP using property alone. Across the measured pools, the upper bounds on direct gains fell below the practical margins both early and at 40. Property-only boundaries improved mean regret over a stationary GP in Ba–Cu–S A and Nb–Mo–Ta–W. Local swaps passed on 1, 0 and 1 of 24 measured starts, leaving pairing attribution unresolved. The archived synthetic stress test remained inconclusive, and its generator had no true break of the modeled form.

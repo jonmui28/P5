@@ -1,0 +1,25 @@
+{
+  "experiment": 122,
+  "parent_gate_field": "advance_to_oracle",
+  "candidate_count": 404,
+  "candidate_codes": [0, 1],
+  "starts": 12,
+  "start_seed": 12220261215,
+  "initial_count": 12,
+  "total_count": 40,
+  "early_inclusive": [13, 20],
+  "early_matters_if_terminal_saturates": true,
+  "practical_gain_hv": 10,
+  "bootstrap_seed": 12220261216,
+  "bootstrap_draws": 30000,
+  "simultaneous_interval_tail": 0.00625,
+  "arms": {
+    "stationary": "Composition-only stationary E121 special case, descriptive.",
+    "property_boundary": "E121 property-only boundary mixture, strong direct comparator.",
+    "true_map": "Known HCP/HCP+BCT binary partition for all 404 recipes. Mix half prior mass on no boundary and half on this single recorded partition, which attenuates across-phase covariance to 0.25. Use the same two E121 Matérn length scales, nugget, target scaling and EI.",
+    "wrong_map": "Same privileged binary kernel using exact HCP+BCT membership after mapping every full-grid integer barycentric coordinate (W,Re,Os) to its (Re,Os,W) donor before restricting to the 404 true candidates. Integer barycentric coordinates subtract the atomic-percent offsets (3,3,4) then divide by 3. No hardness used for the map."
+  },
+  "wrong_map_gate": "Difference in mixed-phase share <=0.05 absolute, and at least 24 of the 1127 eligible one-hop edges change their across/same indicator. Report exact cut counts and prevalence. Rotation preserves the full lattice, with cut count allowed to differ after subset restriction.",
+  "metric": "Confirmed simple regret relative to the maximum archived hardness inside the same 404 recipes, in HV. Gain is comparator regret minus known-map regret. Per-source paired bootstrap adjusts two endpoints and two comparators. Report archive maximum attainment and unused room for improvement.",
+  "decision": "An endpoint qualifies if the property-only comparator has mean regret >=10 HV, actual mean gain versus that comparator is >=10 HV, paired simultaneous lower bounds are >0 against that comparator and the wrong map, and the wrong map gate passes. A gain supports sensitivity to a known map for this tested policy, conditional on one archive."
+}

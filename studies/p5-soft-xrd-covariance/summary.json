@@ -1,0 +1,955 @@
+{
+  "experiment": 127,
+  "trajectories": 640,
+  "family_contrasts": 42,
+  "cases": {
+    "crmno_a_700": {
+      "spec": {
+        "sites": 132,
+        "starts": 24,
+        "unit": "eV",
+        "margin": 0.05,
+        "role": "primary measured development archive"
+      },
+      "bootstrap_units": 24,
+      "arms": {
+        "ei_recipe": {
+          "early": 0.19328125000000007,
+          "terminal": 0.07220833333333342,
+          "optimum_by_20": 4,
+          "optimum_by_40": 14
+        },
+        "ei_xrd": {
+          "early": 0.19877604166666674,
+          "terminal": 0.054916666666666746,
+          "optimum_by_20": 3,
+          "optimum_by_40": 16
+        },
+        "ei_zero": {
+          "early": 0.19533854166666673,
+          "terminal": 0.06816666666666676,
+          "optimum_by_20": 4,
+          "optimum_by_40": 14
+        },
+        "ei_rotated": {
+          "early": 0.19968229166666673,
+          "terminal": 0.0772500000000001,
+          "optimum_by_20": 3,
+          "optimum_by_40": 13
+        },
+        "ts_recipe": {
+          "early": 0.18855729166666677,
+          "terminal": 0.0716666666666667,
+          "optimum_by_20": 5,
+          "optimum_by_40": 16
+        },
+        "ts_xrd": {
+          "early": 0.19758854166666673,
+          "terminal": 0.08225,
+          "optimum_by_20": 3,
+          "optimum_by_40": 15
+        },
+        "ts_zero": {
+          "early": 0.19415625000000006,
+          "terminal": 0.09808333333333334,
+          "optimum_by_20": 4,
+          "optimum_by_40": 13
+        },
+        "ts_rotated": {
+          "early": 0.19891666666666674,
+          "terminal": 0.10225000000000005,
+          "optimum_by_20": 3,
+          "optimum_by_40": 12
+        }
+      },
+      "contrasts": {
+        "early": {
+          "ei": {
+            "recipe": {
+              "gain": -0.005494791666666663,
+              "simultaneous_ci": [
+                -0.027739583333333307,
+                0.009839310515872973
+              ],
+              "wins_ties_losses": [
+                5,
+                13,
+                6
+              ]
+            },
+            "zero": {
+              "gain": -0.003437500000000001,
+              "simultaneous_ci": [
+                -0.013592342509920627,
+                0.003468749999999988
+              ],
+              "wins_ties_losses": [
+                1,
+                18,
+                5
+              ]
+            },
+            "rotated": {
+              "gain": 0.0009062499999999996,
+              "simultaneous_ci": [
+                -0.0038958333333333228,
+                0.007322916666666654
+              ],
+              "wins_ties_losses": [
+                2,
+                20,
+                2
+              ]
+            }
+          },
+          "ts": {
+            "recipe": {
+              "gain": -0.009031250000000006,
+              "simultaneous_ci": [
+                -0.02672099144345242,
+                0.0029018105158729536
+              ],
+              "wins_ties_losses": [
+                3,
+                16,
+                5
+              ]
+            },
+            "zero": {
+              "gain": -0.0034322916666666794,
+              "simultaneous_ci": [
+                -0.018895833333333358,
+                0.0055156249999999615
+              ],
+              "wins_ties_losses": [
+                1,
+                20,
+                3
+              ]
+            },
+            "rotated": {
+              "gain": 0.0013281249999999925,
+              "simultaneous_ci": [
+                0.0,
+                0.0066406249999999625
+              ],
+              "wins_ties_losses": [
+                1,
+                23,
+                0
+              ]
+            }
+          }
+        },
+        "terminal": {
+          "ei": {
+            "recipe": {
+              "gain": 0.017291666666666667,
+              "simultaneous_ci": [
+                -0.04689890873015878,
+                0.07813097718253972
+              ],
+              "wins_ties_losses": [
+                8,
+                13,
+                3
+              ]
+            },
+            "zero": {
+              "gain": 0.01325000000000002,
+              "simultaneous_ci": [
+                -0.04550000000000004,
+                0.07200000000000008
+              ],
+              "wins_ties_losses": [
+                4,
+                18,
+                2
+              ]
+            },
+            "rotated": {
+              "gain": 0.022333333333333354,
+              "simultaneous_ci": [
+                -0.03312500000000005,
+                0.08195833333333345
+              ],
+              "wins_ties_losses": [
+                5,
+                17,
+                2
+              ]
+            }
+          },
+          "ts": {
+            "recipe": {
+              "gain": -0.010583333333333314,
+              "simultaneous_ci": [
+                -0.08072626488095233,
+                0.055041666666666676
+              ],
+              "wins_ties_losses": [
+                3,
+                18,
+                3
+              ]
+            },
+            "zero": {
+              "gain": 0.015833333333333328,
+              "simultaneous_ci": [
+                -0.0557561507936508,
+                0.08474419642857114
+              ],
+              "wins_ties_losses": [
+                5,
+                16,
+                3
+              ]
+            },
+            "rotated": {
+              "gain": 0.020000000000000035,
+              "simultaneous_ci": [
+                0.0,
+                0.0597500000000001
+              ],
+              "wins_ties_losses": [
+                4,
+                20,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "ts_minus_ei_xrd_gain": {
+        "early": {
+          "gain": -0.003536458333333344,
+          "simultaneous_ci": [
+            -0.028997845362103196,
+            0.024456860739087236
+          ],
+          "wins_ties_losses": [
+            6,
+            10,
+            8
+          ]
+        },
+        "terminal": {
+          "gain": -0.027874999999999983,
+          "simultaneous_ci": [
+            -0.12301793154761909,
+            0.07423241567460268
+          ],
+          "wins_ties_losses": [
+            3,
+            12,
+            9
+          ]
+        }
+      },
+      "qualification": {
+        "early": {
+          "ei": false,
+          "ts": false
+        },
+        "terminal": {
+          "ei": false,
+          "ts": false
+        }
+      },
+      "acquisition_specific_qualification": {
+        "early": {
+          "ei": false,
+          "ts": false
+        },
+        "terminal": {
+          "ei": false,
+          "ts": false
+        }
+      },
+      "criteria": {
+        "early": {
+          "ei": {
+            "recipe_headroom": true,
+            "practical_gain_vs_recipe": false,
+            "positive_lower_bounds_vs_all_comparators": false,
+            "companion_recipe_lower_bound": true,
+            "adequate_pairing_control": true
+          },
+          "ts": {
+            "recipe_headroom": true,
+            "practical_gain_vs_recipe": false,
+            "positive_lower_bounds_vs_all_comparators": false,
+            "companion_recipe_lower_bound": false,
+            "adequate_pairing_control": true
+          }
+        },
+        "terminal": {
+          "ei": {
+            "recipe_headroom": true,
+            "practical_gain_vs_recipe": false,
+            "positive_lower_bounds_vs_all_comparators": false,
+            "companion_recipe_lower_bound": true,
+            "adequate_pairing_control": true
+          },
+          "ts": {
+            "recipe_headroom": true,
+            "practical_gain_vs_recipe": false,
+            "positive_lower_bounds_vs_all_comparators": false,
+            "companion_recipe_lower_bound": true,
+            "adequate_pairing_control": true
+          }
+        }
+      },
+      "controls": {
+        "ei": {
+          "adequate": true,
+          "qualifying_starts": 24,
+          "materially_shifted_steps": 671,
+          "adaptive_decisions": 672,
+          "mean_moved_fraction": 0.9995076676503933,
+          "mean_covariance_shift": 0.030182754296405902,
+          "same_history_choice_changes": 221,
+          "same_history_changed_fraction": 0.3288690476190476,
+          "zero_control_choice_checks": 672,
+          "zero_control_choice_changes": 185
+        },
+        "ts": {
+          "adequate": true,
+          "qualifying_starts": 24,
+          "materially_shifted_steps": 668,
+          "adaptive_decisions": 672,
+          "mean_moved_fraction": 0.9994084613011871,
+          "mean_covariance_shift": 0.02769393126155572,
+          "same_history_choice_changes": 63,
+          "same_history_changed_fraction": 0.09375,
+          "zero_control_choice_checks": 672,
+          "zero_control_choice_changes": 94
+        }
+      }
+    },
+    "bacus_a_300": {
+      "spec": {
+        "sites": 132,
+        "starts": 24,
+        "unit": "eV",
+        "margin": 0.05,
+        "role": "secondary measured development archive"
+      },
+      "bootstrap_units": 24,
+      "arms": {
+        "ei_recipe": {
+          "early": 0.22675520833333337,
+          "terminal": 0.048333333333333374,
+          "optimum_by_20": 2,
+          "optimum_by_40": 14
+        },
+        "ei_xrd": {
+          "early": 0.22581770833333334,
+          "terminal": 0.048333333333333374,
+          "optimum_by_20": 3,
+          "optimum_by_40": 14
+        },
+        "ei_zero": {
+          "early": 0.22946875,
+          "terminal": 0.053166666666666716,
+          "optimum_by_20": 3,
+          "optimum_by_40": 13
+        },
+        "ei_rotated": {
+          "early": 0.21680729166666668,
+          "terminal": 0.04350000000000004,
+          "optimum_by_20": 4,
+          "optimum_by_40": 15
+        },
+        "ts_recipe": {
+          "early": 0.29194791666666664,
+          "terminal": 0.0950416666666667,
+          "optimum_by_20": 3,
+          "optimum_by_40": 9
+        },
+        "ts_xrd": {
+          "early": 0.29069791666666667,
+          "terminal": 0.06766666666666672,
+          "optimum_by_20": 3,
+          "optimum_by_40": 10
+        },
+        "ts_zero": {
+          "early": 0.298234375,
+          "terminal": 0.07029166666666671,
+          "optimum_by_20": 3,
+          "optimum_by_40": 10
+        },
+        "ts_rotated": {
+          "early": 0.2915052083333333,
+          "terminal": 0.07250000000000006,
+          "optimum_by_20": 3,
+          "optimum_by_40": 9
+        }
+      },
+      "contrasts": {
+        "early": {
+          "ei": {
+            "recipe": {
+              "gain": 0.000937499999999987,
+              "simultaneous_ci": [
+                -0.07183928881448412,
+                0.07145024491567441
+              ],
+              "wins_ties_losses": [
+                9,
+                9,
+                6
+              ]
+            },
+            "zero": {
+              "gain": 0.003651041666666658,
+              "simultaneous_ci": [
+                -0.045733076016865076,
+                0.04861688988095221
+              ],
+              "wins_ties_losses": [
+                4,
+                16,
+                4
+              ]
+            },
+            "rotated": {
+              "gain": -0.009010416666666668,
+              "simultaneous_ci": [
+                -0.06132515811011907,
+                0.033731516617063244
+              ],
+              "wins_ties_losses": [
+                3,
+                16,
+                5
+              ]
+            }
+          },
+          "ts": {
+            "recipe": {
+              "gain": 0.0012499999999999942,
+              "simultaneous_ci": [
+                -0.03989141555059524,
+                0.0390893756200395
+              ],
+              "wins_ties_losses": [
+                4,
+                15,
+                5
+              ]
+            },
+            "zero": {
+              "gain": 0.007536458333333329,
+              "simultaneous_ci": [
+                -0.0016406249999999928,
+                0.03579166666666664
+              ],
+              "wins_ties_losses": [
+                2,
+                21,
+                1
+              ]
+            },
+            "rotated": {
+              "gain": 0.000807291666666668,
+              "simultaneous_ci": [
+                0.0,
+                0.0031875000000000098
+              ],
+              "wins_ties_losses": [
+                3,
+                21,
+                0
+              ]
+            }
+          }
+        },
+        "terminal": {
+          "ei": {
+            "recipe": {
+              "gain": 0.0,
+              "simultaneous_ci": [
+                -0.024166666666666687,
+                0.024166666666666687
+              ],
+              "wins_ties_losses": [
+                1,
+                22,
+                1
+              ]
+            },
+            "zero": {
+              "gain": 0.004833333333333338,
+              "simultaneous_ci": [
+                0.0,
+                0.024166666666666687
+              ],
+              "wins_ties_losses": [
+                1,
+                23,
+                0
+              ]
+            },
+            "rotated": {
+              "gain": -0.004833333333333338,
+              "simultaneous_ci": [
+                -0.03383333333333336,
+                0.024166666666666687
+              ],
+              "wins_ties_losses": [
+                1,
+                21,
+                2
+              ]
+            }
+          },
+          "ts": {
+            "recipe": {
+              "gain": 0.027374999999999983,
+              "simultaneous_ci": [
+                -0.03383333333333336,
+                0.1305416666666667
+              ],
+              "wins_ties_losses": [
+                5,
+                16,
+                3
+              ]
+            },
+            "zero": {
+              "gain": 0.0026249999999999885,
+              "simultaneous_ci": [
+                0.0,
+                0.013124999999999942
+              ],
+              "wins_ties_losses": [
+                1,
+                23,
+                0
+              ]
+            },
+            "rotated": {
+              "gain": 0.004833333333333338,
+              "simultaneous_ci": [
+                0.0,
+                0.024166666666666687
+              ],
+              "wins_ties_losses": [
+                1,
+                23,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "ts_minus_ei_xrd_gain": {
+        "early": {
+          "gain": 0.0003125000000000072,
+          "simultaneous_ci": [
+            -0.08211392299107143,
+            0.08671388888888822
+          ],
+          "wins_ties_losses": [
+            8,
+            7,
+            9
+          ]
+        },
+        "terminal": {
+          "gain": 0.027374999999999983,
+          "simultaneous_ci": [
+            -0.04087500000000005,
+            0.13538695436507928
+          ],
+          "wins_ties_losses": [
+            5,
+            15,
+            4
+          ]
+        }
+      },
+      "qualification": {
+        "early": {
+          "ei": false,
+          "ts": false
+        },
+        "terminal": {
+          "ei": false,
+          "ts": false
+        }
+      },
+      "acquisition_specific_qualification": {
+        "early": {
+          "ei": false,
+          "ts": false
+        },
+        "terminal": {
+          "ei": false,
+          "ts": false
+        }
+      },
+      "criteria": {
+        "early": {
+          "ei": {
+            "recipe_headroom": true,
+            "practical_gain_vs_recipe": false,
+            "positive_lower_bounds_vs_all_comparators": false,
+            "companion_recipe_lower_bound": true,
+            "adequate_pairing_control": true
+          },
+          "ts": {
+            "recipe_headroom": true,
+            "practical_gain_vs_recipe": false,
+            "positive_lower_bounds_vs_all_comparators": false,
+            "companion_recipe_lower_bound": true,
+            "adequate_pairing_control": true
+          }
+        },
+        "terminal": {
+          "ei": {
+            "recipe_headroom": false,
+            "practical_gain_vs_recipe": false,
+            "positive_lower_bounds_vs_all_comparators": false,
+            "companion_recipe_lower_bound": false,
+            "adequate_pairing_control": true
+          },
+          "ts": {
+            "recipe_headroom": true,
+            "practical_gain_vs_recipe": false,
+            "positive_lower_bounds_vs_all_comparators": false,
+            "companion_recipe_lower_bound": true,
+            "adequate_pairing_control": true
+          }
+        }
+      },
+      "controls": {
+        "ei": {
+          "adequate": true,
+          "qualifying_starts": 24,
+          "materially_shifted_steps": 672,
+          "adaptive_decisions": 672,
+          "mean_moved_fraction": 0.9306316514707489,
+          "mean_covariance_shift": 0.03481532734804625,
+          "same_history_choice_changes": 181,
+          "same_history_changed_fraction": 0.2693452380952381,
+          "zero_control_choice_checks": 672,
+          "zero_control_choice_changes": 153
+        },
+        "ts": {
+          "adequate": true,
+          "qualifying_starts": 24,
+          "materially_shifted_steps": 672,
+          "adaptive_decisions": 672,
+          "mean_moved_fraction": 0.9354780080395025,
+          "mean_covariance_shift": 0.03316760604600563,
+          "same_history_choice_changes": 57,
+          "same_history_changed_fraction": 0.08482142857142858,
+          "zero_control_choice_checks": 672,
+          "zero_control_choice_changes": 77
+        }
+      }
+    },
+    "synthetic_d": {
+      "spec": {
+        "sites": 177,
+        "starts": 32,
+        "unit": "fraction of target range",
+        "margin": null,
+        "role": "exploratory archived comparator, eight libraries with four starts each"
+      },
+      "bootstrap_units": 8,
+      "arms": {
+        "ei_recipe": {
+          "early": 0.3918652839247162,
+          "terminal": 0.059397274755506366,
+          "optimum_by_20": 5,
+          "optimum_by_40": 25
+        },
+        "ei_xrd": {
+          "early": 0.38154013668042286,
+          "terminal": 0.024596625649690212,
+          "optimum_by_20": 6,
+          "optimum_by_40": 29
+        },
+        "ei_zero": {
+          "early": 0.40005688233053527,
+          "terminal": 0.05407957276676325,
+          "optimum_by_20": 5,
+          "optimum_by_40": 25
+        },
+        "ei_rotated": {
+          "early": 0.3923093389153852,
+          "terminal": 0.05175847890142667,
+          "optimum_by_20": 6,
+          "optimum_by_40": 23
+        },
+        "ts_recipe": {
+          "early": 0.35673158567202723,
+          "terminal": 0.03972836183157126,
+          "optimum_by_20": 10,
+          "optimum_by_40": 28
+        },
+        "ts_xrd": {
+          "early": 0.35996161043507036,
+          "terminal": 0.0,
+          "optimum_by_20": 10,
+          "optimum_by_40": 32
+        },
+        "ts_zero": {
+          "early": 0.35390998294790815,
+          "terminal": 0.00924691864532427,
+          "optimum_by_20": 11,
+          "optimum_by_40": 31
+        },
+        "ts_rotated": {
+          "early": 0.357982598172349,
+          "terminal": 0.011091670974942111,
+          "optimum_by_20": 11,
+          "optimum_by_40": 31
+        }
+      },
+      "contrasts": {
+        "early": {
+          "ei": {
+            "recipe": {
+              "gain": 0.010325147244293372,
+              "simultaneous_ci": [
+                -0.03456750769185037,
+                0.07039303515409683
+              ],
+              "wins_ties_losses": [
+                9,
+                15,
+                8
+              ]
+            },
+            "zero": {
+              "gain": 0.018516745650112368,
+              "simultaneous_ci": [
+                -0.018649686418568415,
+                0.06208341429256045
+              ],
+              "wins_ties_losses": [
+                10,
+                14,
+                8
+              ]
+            },
+            "rotated": {
+              "gain": 0.010769202234962392,
+              "simultaneous_ci": [
+                -0.037538569145452894,
+                0.06723653642026871
+              ],
+              "wins_ties_losses": [
+                10,
+                15,
+                7
+              ]
+            }
+          },
+          "ts": {
+            "recipe": {
+              "gain": -0.0032300247630431527,
+              "simultaneous_ci": [
+                -0.04027467321051967,
+                0.019256515351759554
+              ],
+              "wins_ties_losses": [
+                8,
+                16,
+                8
+              ]
+            },
+            "zero": {
+              "gain": -0.006051627487162212,
+              "simultaneous_ci": [
+                -0.03806096623624927,
+                0.014733694822639651
+              ],
+              "wins_ties_losses": [
+                6,
+                18,
+                8
+              ]
+            },
+            "rotated": {
+              "gain": -0.001979012262721366,
+              "simultaneous_ci": [
+                -0.04487527558868182,
+                0.04673567493367507
+              ],
+              "wins_ties_losses": [
+                7,
+                17,
+                8
+              ]
+            }
+          }
+        },
+        "terminal": {
+          "ei": {
+            "recipe": {
+              "gain": 0.03480064910581616,
+              "simultaneous_ci": [
+                -0.007364120260582507,
+                0.10279574493130861
+              ],
+              "wins_ties_losses": [
+                6,
+                25,
+                1
+              ]
+            },
+            "zero": {
+              "gain": 0.02948294711707304,
+              "simultaneous_ci": [
+                -0.007746610292529924,
+                0.09787928393707514
+              ],
+              "wins_ties_losses": [
+                5,
+                26,
+                1
+              ]
+            },
+            "rotated": {
+              "gain": 0.027161853251736465,
+              "simultaneous_ci": [
+                0.0,
+                0.07876003365773798
+              ],
+              "wins_ties_losses": [
+                7,
+                24,
+                1
+              ]
+            }
+          },
+          "ts": {
+            "recipe": {
+              "gain": 0.03972836183157126,
+              "simultaneous_ci": [
+                0.0,
+                0.10898934944042801
+              ],
+              "wins_ties_losses": [
+                4,
+                28,
+                0
+              ]
+            },
+            "zero": {
+              "gain": 0.00924691864532427,
+              "simultaneous_ci": [
+                0.0,
+                0.04623459322662135
+              ],
+              "wins_ties_losses": [
+                1,
+                31,
+                0
+              ]
+            },
+            "rotated": {
+              "gain": 0.011091670974942111,
+              "simultaneous_ci": [
+                0.0,
+                0.055458354874710555
+              ],
+              "wins_ties_losses": [
+                1,
+                31,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "ts_minus_ei_xrd_gain": {
+        "early": {
+          "gain": -0.013555172007336528,
+          "simultaneous_ci": [
+            -0.08646383257260565,
+            0.04835065347446105
+          ],
+          "wins_ties_losses": [
+            10,
+            12,
+            10
+          ]
+        },
+        "terminal": {
+          "gain": 0.0049277127257551095,
+          "simultaneous_ci": [
+            -0.04760883035929689,
+            0.0998426117999826
+          ],
+          "wins_ties_losses": [
+            4,
+            22,
+            6
+          ]
+        }
+      },
+      "qualification": {
+        "early": {
+          "ei": null,
+          "ts": null
+        },
+        "terminal": {
+          "ei": null,
+          "ts": null
+        }
+      },
+      "acquisition_specific_qualification": {
+        "early": {
+          "ei": null,
+          "ts": null
+        },
+        "terminal": {
+          "ei": null,
+          "ts": null
+        }
+      },
+      "criteria": {
+        "early": {
+          "ei": null,
+          "ts": null
+        },
+        "terminal": {
+          "ei": null,
+          "ts": null
+        }
+      },
+      "controls": {
+        "ei": {
+          "adequate": null,
+          "qualifying_starts": 32,
+          "materially_shifted_steps": 896,
+          "adaptive_decisions": 896,
+          "mean_moved_fraction": 0.9879287955808749,
+          "mean_covariance_shift": 0.07648773514667652,
+          "same_history_choice_changes": 452,
+          "same_history_changed_fraction": 0.5044642857142857,
+          "zero_control_choice_checks": 896,
+          "zero_control_choice_changes": 415
+        },
+        "ts": {
+          "adequate": null,
+          "qualifying_starts": 32,
+          "materially_shifted_steps": 896,
+          "adaptive_decisions": 896,
+          "mean_moved_fraction": 0.9903915466236489,
+          "mean_covariance_shift": 0.07828445571068905,
+          "same_history_choice_changes": 243,
+          "same_history_changed_fraction": 0.27120535714285715,
+          "zero_control_choice_checks": 896,
+          "zero_control_choice_changes": 245
+        }
+      }
+    }
+  }
+}

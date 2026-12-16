@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 122: Measured W–Re–Os phase boundary and known-map hardness optimization](0122-p5-wreos-known-phase-boundary.md)
+[Experiment 123: Acquired XRD as a near-tied expected-improvement reranker](0123-p5-xrd-acquisition-reranking.md)
 
 Recorded status: `science_complete`.
 

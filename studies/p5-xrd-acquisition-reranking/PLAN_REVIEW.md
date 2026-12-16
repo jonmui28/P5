@@ -1,0 +1,9 @@
+# Experiment 123 plan review
+
+The designer and independent reviewer approved a composition-only Gaussian process with an acquisition-only role for XRD. Every policy uses the validated E121 stationary recipe-based property model. The rerankers may select only from the 12 best candidates with at least 90% of the highest current expected improvement. The XRD arm favors differences among spectra of nearby paid sites. The geometry arm uses the same neighbor weights and distances in recipe space. Each option retains its own counted assay history, and the same-tape comparisons compare decisions holding the prior observations fixed.
+
+The measured control deliberately rotates acquired spectra within the same deposition. It preserves the marginal marker distribution inside each deposition while disrupting its spatial assignment. This is a control for geographic pairing, including ordinary composition–structure trends. The two synthetic settings use archived paired property worlds and an independently decoded structural control. Their binary marker measures local phase mixing.
+
+The reviewer independently confirmed that the stationary EI choice matches E121, mutating unrevealed properties or XRD leaves the next choice unchanged, constant acquired markers yield the complete pure-EI selection sequence, and changing paid markers can change the fabricated near-tie selection. The safeguards limit per-choice differences in estimated EI. The fixed 12-to-40 search policies are evaluated by confirmed simple regret. All starts and all control failures stay in the analysis.
+
+E16 used scheduled ALC rounds and a structure-augmented property surrogate. E65 used a coarse-to-fine rollout over possible future trajectories. The present experiment isolates acquisition reranking on actual paid structural observations, while preserving a fixed property-only surrogate. Both measured cases are reused, fixed-temperature archives and have prior results with early headroom.

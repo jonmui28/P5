@@ -1,0 +1,7 @@
+# Experiment 123 post-run review
+
+All four tasks of Locust job 192605 exited zero. The independent analyst reconstructed all 12,544 adaptive decisions from the archived paid histories across 448 trajectories. The reconstruction verified the GP and guarded EI shortlist, context-prioritized neighbors, geometry and marker dispersion, rotations and synthetic independent controls. All logged fields agreed within numerical tolerance. The analyst also reproduced the 24 bootstrap comparisons and all assay counts.
+
+The XRD arm had 81 of 192 early multi-item shortlists on Ba–Cu–S and 134 of 192 on Cr–Mn–O. Its full-campaign decisions differed from the geometry reranker on 47 and 139 same-history calls. Both measured controls passed. Where intact XRD selected a different recipe from plain EI, mean estimated EI sacrifice was 5.38% and 4.86% on Ba–Cu–S and Cr–Mn–O, respectively. The 90% safeguard is a bound on the acquisition score at a single selection. The complete campaigns provide the evidence on regret.
+
+Both E117 cells used the same 32 archived property worlds and matched independent control tapes. All three non-intact arms had identical trajectories across the two conditions. Correct measured pairing and local structural spread did not yield an attributable practical improvement over geometric spread in the registered analysis. The matched stationary GP and rerankers define the comparator scope.

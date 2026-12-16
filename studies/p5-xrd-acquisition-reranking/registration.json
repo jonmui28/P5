@@ -1,0 +1,61 @@
+{
+  "experiment": 123,
+  "question": "Can acquired XRD improve optimization when it only reranks candidates with nearly tied composition-only expected improvement?",
+  "source_archive_sha256": "2433e205fe90a3a77ffaa147cb1a52046902293bca83fea07acd4d9c8156364b",
+  "crmno_archive_sha256": "98315a642dfdc794efaed232a99bd4239ea6f611f25608e484875cd20236b551",
+  "property_model_sha256": "9bb102d72be9be2657713973b6f454bb319524b6a727d4918618479c112bd504",
+  "counts": {
+    "initial": 12,
+    "total": 40,
+    "early_inclusive": [
+      13,
+      20
+    ]
+  },
+  "sources": {
+    "bacus_a_300": {
+      "units": "eV",
+      "margin": 0.05,
+      "candidates": 132,
+      "starts": 24,
+      "source": "E121 fixed-300 C group A, wafers 10037/10038/10044, E121 preserved starts and square-root area-normalized acquired XRD"
+    },
+    "crmno_a_700": {
+      "units": "eV",
+      "margin": 0.05,
+      "candidates": 132,
+      "starts": 24,
+      "source": "E113/E110 fixed-700 C Cr–Mn–O A, wafers 6837/6959/7213; 24 E121-style geometry-selected starts with 12 counted recipes per trajectory, seed 123700"
+    },
+    "e117_s0_t1": {
+      "units": "target SD",
+      "margin": 0.05,
+      "candidates": 496,
+      "starts": 32,
+      "source": "E117 held-out tapes, unrelated high-transfer decoded markers in paired shared objective worlds"
+    },
+    "e117_s1_t1": {
+      "units": "target SD",
+      "margin": 0.05,
+      "candidates": 496,
+      "starts": 32,
+      "source": "Same E117 held-out objectives and starts with residual-relevant high-transfer decoded marker"
+    }
+  },
+  "arms": [
+    "composition_ei",
+    "geometric_rerank",
+    "xrd_rerank",
+    "control_rerank"
+  ],
+  "common_surrogate": "Exact stationary E121 composition GP with shared feasibility, known process context, counted hardness/property tape, hyperparameter mixture, EI, ties by candidate index, and no XRD input. Candidate geometry is the archived measured nominal or pre-mapped composition as described in E121.",
+  "shortlist": "Every policy forms the identical shortlist on the same history: at most 12 unused candidates with standardized composition-only EI >= 0.90 of its maximum, sorted by descending EI and stable index. Fall back to best EI for best EI <= 1e-12, a singleton shortlist, or tied rerank score.",
+  "reranker": "For each shortlisted recipe get its four nearest paid recipes, prioritizing same wafer context (fill any shortage with nearest other-context sites). Weights are exp(-d/d_max), with d_max the farthest of those four distances, floored at 1e-12. Rank by the weighted sum over unordered pairs of squared distances between these four paid marker values divided by the sum of pair weights. Higher favors neighborhoods where already measured structures differ. Geometry control substitutes closed composition coordinates for markers with exactly the same neighbors, weights, shortlist and tie rule. Use the raw acquisition rank to resolve score ties.",
+  "structural_pairs": "Both measured sources use squared Euclidean distance on a per-scan sign-preserving square-root absolute-area-normalized XRD fingerprint (BaCuS is nonnegative and uses the identical archived preprocessed tensor). E117 uses squared difference in its binary decoded marker. No pending candidate spectra or assumed structure forecast.",
+  "control": "Measured control rotates paid marker rows by half the context subset after sorting their acquired compositions along the dimension of greatest range, with deterministic ties. It preserves each wafer's paid marker marginal and disrupts spatial assignment. The synthetic control uses the archived marginally matched independent decoded stream. On the intact trajectory compare rerank choices under actual and disrupted paid markers and under geometry on the same tape.",
+  "adequacy": "Measured pairing attribution requires, within the same histories, at least 12 of 24 starts with at least two informative same-tape choices, and at least 20% of all multi-item shortlists change choice under the rotation. An informative change requires a changed chosen candidate and >=1/3 of paid marker rows materially moved (distance >=0.15 times root-mean-square distance of marker from its paid mean). Preserve and analyze every start.",
+  "estimands": "Confirmed simple regret at 40, with mean regret over counts 13–20. Gains comparator minus intact. Compare against pure EI, geometry rerank and disrupted structure. 30,000 paired start bootstrap draws, seed 12320261215, Bonferroni coverage over 24 contrasts. Analyze each source separately and recognize 32 paired synthetic worlds used twice, not 64 independent worlds.",
+  "decision": "An endpoint supports practically useful, pairing-specific improvement when gain vs both EI and geometry rerank is at least the margin, simultaneous lower bounds are positive against all three comparators, and the measured pairing adequacy gate passes where applicable. Early-only gain also requires the final lower bound vs EI and geometry each above negative margin. Report opportunities, geometry fallback, EI sacrifices, and baseline headroom separately.",
+  "bacus_start_sha256": "3332debf6c3f41125535e752a36102433919ef30f0fbcec3fde24b11468a3f95",
+  "e121_start_constructor_sha256": "67cbbabaf432350cda5a53a8d125d2e63b3c3728b2f825853735ec3b17280041"
+}

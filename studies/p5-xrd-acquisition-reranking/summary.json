@@ -1,0 +1,672 @@
+{
+  "experiment": 123,
+  "preflight": {
+    "stationary_E121_choice_parity": true,
+    "hidden_mutation_same_choice": true,
+    "constant_marker_recovers_EI_trajectory": true,
+    "fabricated_marker_changes_rerank": true
+  },
+  "cases": {
+    "bacus_a_300": {
+      "source": {
+        "units": "eV",
+        "margin": 0.05,
+        "candidates": 132,
+        "starts": 24,
+        "source": "E121 fixed-300 C group A, wafers 10037/10038/10044, E121 preserved starts and square-root area-normalized acquired XRD"
+      },
+      "arms": {
+        "composition_ei": {
+          "early": 0.22675520833333337,
+          "terminal": 0.048333333333333374,
+          "optimum_by_20": 2,
+          "optimum_by_40": 14
+        },
+        "geometric_rerank": {
+          "early": 0.20644270833333334,
+          "terminal": 0.029000000000000026,
+          "optimum_by_20": 3,
+          "optimum_by_40": 18
+        },
+        "xrd_rerank": {
+          "early": 0.21239583333333334,
+          "terminal": 0.0386666666666667,
+          "optimum_by_20": 3,
+          "optimum_by_40": 16
+        },
+        "control_rerank": {
+          "early": 0.23780208333333333,
+          "terminal": 0.024166666666666687,
+          "optimum_by_20": 3,
+          "optimum_by_40": 19
+        }
+      },
+      "contrasts": {
+        "early": {
+          "composition_ei": {
+            "gain": 0.014359375000000002,
+            "simultaneous_ci": [
+              -0.013705761718749996,
+              0.06666163194444441
+            ],
+            "wins_ties_losses": [
+              8,
+              10,
+              6
+            ]
+          },
+          "geometric_rerank": {
+            "gain": -0.005953125000000008,
+            "simultaneous_ci": [
+              -0.030774766710069464,
+              0.012770855034722218
+            ],
+            "wins_ties_losses": [
+              3,
+              16,
+              5
+            ]
+          },
+          "control_rerank": {
+            "gain": 0.025406249999999995,
+            "simultaneous_ci": [
+              -0.01773703342013889,
+              0.08921903211805549
+            ],
+            "wins_ties_losses": [
+              6,
+              15,
+              3
+            ]
+          }
+        },
+        "terminal": {
+          "composition_ei": {
+            "gain": 0.009666666666666676,
+            "simultaneous_ci": [
+              -0.01933333333333335,
+              0.0386666666666667
+            ],
+            "wins_ties_losses": [
+              3,
+              20,
+              1
+            ]
+          },
+          "geometric_rerank": {
+            "gain": -0.009666666666666676,
+            "simultaneous_ci": [
+              -0.03383333333333336,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              22,
+              2
+            ]
+          },
+          "control_rerank": {
+            "gain": -0.014500000000000013,
+            "simultaneous_ci": [
+              -0.04350000000000004,
+              0.0
+            ],
+            "wins_ties_losses": [
+              0,
+              21,
+              3
+            ]
+          }
+        }
+      },
+      "actions": {
+        "composition_ei": {
+          "decision_calls": 672,
+          "multiple_candidates": 157,
+          "differs_from_pure_ei": 0,
+          "differs_from_geometry": 0,
+          "changed_under_control_same_tape": 0,
+          "same_tape_control_calls": 0,
+          "paired_informative_starts": 0,
+          "mean_relative_ei": 1.0,
+          "mean_other_context_neighbors_active": 0.0
+        },
+        "geometric_rerank": {
+          "decision_calls": 672,
+          "multiple_candidates": 141,
+          "differs_from_pure_ei": 80,
+          "differs_from_geometry": 0,
+          "changed_under_control_same_tape": 0,
+          "same_tape_control_calls": 0,
+          "paired_informative_starts": 0,
+          "mean_relative_ei": 0.993589592424848,
+          "mean_other_context_neighbors_active": 0.07801418439716312
+        },
+        "xrd_rerank": {
+          "decision_calls": 672,
+          "multiple_candidates": 141,
+          "differs_from_pure_ei": 84,
+          "differs_from_geometry": 47,
+          "changed_under_control_same_tape": 64,
+          "same_tape_control_calls": 141,
+          "paired_informative_starts": 17,
+          "mean_relative_ei": 0.9932800714184014,
+          "mean_other_context_neighbors_active": 0.08333333333333333
+        },
+        "control_rerank": {
+          "decision_calls": 672,
+          "multiple_candidates": 150,
+          "differs_from_pure_ei": 97,
+          "differs_from_geometry": 78,
+          "changed_under_control_same_tape": 75,
+          "same_tape_control_calls": 150,
+          "paired_informative_starts": 19,
+          "mean_relative_ei": 0.9920525253730721,
+          "mean_other_context_neighbors_active": 0.07
+        }
+      },
+      "measured_pairing_adequate": true,
+      "same_tape_pairing_choice_change_rate": 0.45390070921985815,
+      "qualification": {
+        "early": false,
+        "terminal": false
+      }
+    },
+    "crmno_a_700": {
+      "source": {
+        "units": "eV",
+        "margin": 0.05,
+        "candidates": 132,
+        "starts": 24,
+        "source": "E113/E110 fixed-700 C Cr\u2013Mn\u2013O A, wafers 6837/6959/7213; 24 E121-style geometry-selected starts with 12 counted recipes per trajectory, seed 123700"
+      },
+      "arms": {
+        "composition_ei": {
+          "early": 0.19328125000000007,
+          "terminal": 0.07220833333333342,
+          "optimum_by_20": 4,
+          "optimum_by_40": 14
+        },
+        "geometric_rerank": {
+          "early": 0.18195312500000005,
+          "terminal": 0.06904166666666672,
+          "optimum_by_20": 6,
+          "optimum_by_40": 15
+        },
+        "xrd_rerank": {
+          "early": 0.18538020833333338,
+          "terminal": 0.07670833333333343,
+          "optimum_by_20": 5,
+          "optimum_by_40": 13
+        },
+        "control_rerank": {
+          "early": 0.18838020833333338,
+          "terminal": 0.08404166666666674,
+          "optimum_by_20": 5,
+          "optimum_by_40": 13
+        }
+      },
+      "contrasts": {
+        "early": {
+          "composition_ei": {
+            "gain": 0.007901041666666678,
+            "simultaneous_ci": [
+              -0.02005227864583331,
+              0.038317773437500015
+            ],
+            "wins_ties_losses": [
+              9,
+              10,
+              5
+            ]
+          },
+          "geometric_rerank": {
+            "gain": -0.0034270833333333492,
+            "simultaneous_ci": [
+              -0.031884141710069494,
+              0.018320366753472216
+            ],
+            "wins_ties_losses": [
+              9,
+              10,
+              5
+            ]
+          },
+          "control_rerank": {
+            "gain": 0.0029999999999999957,
+            "simultaneous_ci": [
+              -0.013489626736111123,
+              0.017401085069444433
+            ],
+            "wins_ties_losses": [
+              7,
+              12,
+              5
+            ]
+          }
+        },
+        "terminal": {
+          "composition_ei": {
+            "gain": -0.004500000000000022,
+            "simultaneous_ci": [
+              -0.06154166666666675,
+              0.052166666666666715
+            ],
+            "wins_ties_losses": [
+              5,
+              13,
+              6
+            ]
+          },
+          "geometric_rerank": {
+            "gain": -0.0076666666666667105,
+            "simultaneous_ci": [
+              -0.0596049479166667,
+              0.04151054687499994
+            ],
+            "wins_ties_losses": [
+              4,
+              16,
+              4
+            ]
+          },
+          "control_rerank": {
+            "gain": 0.007333333333333303,
+            "simultaneous_ci": [
+              -0.03854218750000007,
+              0.05687500000000001
+            ],
+            "wins_ties_losses": [
+              5,
+              16,
+              3
+            ]
+          }
+        }
+      },
+      "actions": {
+        "composition_ei": {
+          "decision_calls": 672,
+          "multiple_candidates": 342,
+          "differs_from_pure_ei": 0,
+          "differs_from_geometry": 0,
+          "changed_under_control_same_tape": 0,
+          "same_tape_control_calls": 0,
+          "paired_informative_starts": 0,
+          "mean_relative_ei": 1.0,
+          "mean_other_context_neighbors_active": 0.0
+        },
+        "geometric_rerank": {
+          "decision_calls": 672,
+          "multiple_candidates": 345,
+          "differs_from_pure_ei": 208,
+          "differs_from_geometry": 0,
+          "changed_under_control_same_tape": 0,
+          "same_tape_control_calls": 0,
+          "paired_informative_starts": 0,
+          "mean_relative_ei": 0.9842861472627379,
+          "mean_other_context_neighbors_active": 0.04782608695652174
+        },
+        "xrd_rerank": {
+          "decision_calls": 672,
+          "multiple_candidates": 340,
+          "differs_from_pure_ei": 217,
+          "differs_from_geometry": 139,
+          "changed_under_control_same_tape": 146,
+          "same_tape_control_calls": 340,
+          "paired_informative_starts": 24,
+          "mean_relative_ei": 0.9843203316740604,
+          "mean_other_context_neighbors_active": 0.04632352941176471
+        },
+        "control_rerank": {
+          "decision_calls": 672,
+          "multiple_candidates": 337,
+          "differs_from_pure_ei": 214,
+          "differs_from_geometry": 169,
+          "changed_under_control_same_tape": 171,
+          "same_tape_control_calls": 337,
+          "paired_informative_starts": 24,
+          "mean_relative_ei": 0.9834605597485807,
+          "mean_other_context_neighbors_active": 0.04302670623145401
+        }
+      },
+      "measured_pairing_adequate": true,
+      "same_tape_pairing_choice_change_rate": 0.4294117647058823,
+      "qualification": {
+        "early": false,
+        "terminal": false
+      }
+    },
+    "e117_s0_t1": {
+      "source": {
+        "units": "target SD",
+        "margin": 0.05,
+        "candidates": 496,
+        "starts": 32,
+        "source": "E117 held-out tapes, unrelated high-transfer decoded markers in paired shared objective worlds"
+      },
+      "arms": {
+        "composition_ei": {
+          "early": 0.624227063365634,
+          "terminal": 0.0919016733313841,
+          "optimum_by_20": 7,
+          "optimum_by_40": 21
+        },
+        "geometric_rerank": {
+          "early": 0.6166781173513323,
+          "terminal": 0.09631712578704234,
+          "optimum_by_20": 9,
+          "optimum_by_40": 18
+        },
+        "xrd_rerank": {
+          "early": 0.5919435697670128,
+          "terminal": 0.09115414679818731,
+          "optimum_by_20": 9,
+          "optimum_by_40": 21
+        },
+        "control_rerank": {
+          "early": 0.5792227520246256,
+          "terminal": 0.11242410540770488,
+          "optimum_by_20": 10,
+          "optimum_by_40": 21
+        }
+      },
+      "contrasts": {
+        "early": {
+          "composition_ei": {
+            "gain": 0.032283493598621295,
+            "simultaneous_ci": [
+              -0.1250403807638003,
+              0.21262816009379934
+            ],
+            "wins_ties_losses": [
+              15,
+              6,
+              11
+            ]
+          },
+          "geometric_rerank": {
+            "gain": 0.02473454758431949,
+            "simultaneous_ci": [
+              -0.1473095142482074,
+              0.2136003378344639
+            ],
+            "wins_ties_losses": [
+              15,
+              4,
+              13
+            ]
+          },
+          "control_rerank": {
+            "gain": -0.012720817742387137,
+            "simultaneous_ci": [
+              -0.19411452514187294,
+              0.15681849234785758
+            ],
+            "wins_ties_losses": [
+              14,
+              6,
+              12
+            ]
+          }
+        },
+        "terminal": {
+          "composition_ei": {
+            "gain": 0.0007475265331967733,
+            "simultaneous_ci": [
+              -0.06849232015929323,
+              0.07587668500208948
+            ],
+            "wins_ties_losses": [
+              7,
+              18,
+              7
+            ]
+          },
+          "geometric_rerank": {
+            "gain": 0.005162978988855005,
+            "simultaneous_ci": [
+              -0.034012055799507106,
+              0.044848161347890214
+            ],
+            "wins_ties_losses": [
+              5,
+              24,
+              3
+            ]
+          },
+          "control_rerank": {
+            "gain": 0.021269958609517553,
+            "simultaneous_ci": [
+              -0.049958445987471255,
+              0.12138224039061854
+            ],
+            "wins_ties_losses": [
+              6,
+              20,
+              6
+            ]
+          }
+        }
+      },
+      "actions": {
+        "composition_ei": {
+          "decision_calls": 896,
+          "multiple_candidates": 590,
+          "differs_from_pure_ei": 0,
+          "differs_from_geometry": 0,
+          "changed_under_control_same_tape": 0,
+          "same_tape_control_calls": 0,
+          "paired_informative_starts": 0,
+          "mean_relative_ei": 1.0,
+          "mean_other_context_neighbors_active": 0.0
+        },
+        "geometric_rerank": {
+          "decision_calls": 896,
+          "multiple_candidates": 558,
+          "differs_from_pure_ei": 373,
+          "differs_from_geometry": 0,
+          "changed_under_control_same_tape": 0,
+          "same_tape_control_calls": 0,
+          "paired_informative_starts": 0,
+          "mean_relative_ei": 0.9762041201040808,
+          "mean_other_context_neighbors_active": 0.0
+        },
+        "xrd_rerank": {
+          "decision_calls": 896,
+          "multiple_candidates": 563,
+          "differs_from_pure_ei": 316,
+          "differs_from_geometry": 330,
+          "changed_under_control_same_tape": 336,
+          "same_tape_control_calls": 563,
+          "paired_informative_starts": 29,
+          "mean_relative_ei": 0.9783409650492884,
+          "mean_other_context_neighbors_active": 0.0
+        },
+        "control_rerank": {
+          "decision_calls": 896,
+          "multiple_candidates": 572,
+          "differs_from_pure_ei": 338,
+          "differs_from_geometry": 367,
+          "changed_under_control_same_tape": 363,
+          "same_tape_control_calls": 572,
+          "paired_informative_starts": 29,
+          "mean_relative_ei": 0.9777725059070416,
+          "mean_other_context_neighbors_active": 0.0
+        }
+      },
+      "measured_pairing_adequate": null,
+      "same_tape_pairing_choice_change_rate": 0.5968028419182948,
+      "qualification": {
+        "early": false,
+        "terminal": false
+      }
+    },
+    "e117_s1_t1": {
+      "source": {
+        "units": "target SD",
+        "margin": 0.05,
+        "candidates": 496,
+        "starts": 32,
+        "source": "Same E117 held-out objectives and starts with residual-relevant high-transfer decoded marker"
+      },
+      "arms": {
+        "composition_ei": {
+          "early": 0.624227063365634,
+          "terminal": 0.0919016733313841,
+          "optimum_by_20": 7,
+          "optimum_by_40": 21
+        },
+        "geometric_rerank": {
+          "early": 0.6166781173513323,
+          "terminal": 0.09631712578704234,
+          "optimum_by_20": 9,
+          "optimum_by_40": 18
+        },
+        "xrd_rerank": {
+          "early": 0.6153768437232779,
+          "terminal": 0.11820495069336076,
+          "optimum_by_20": 7,
+          "optimum_by_40": 18
+        },
+        "control_rerank": {
+          "early": 0.5792227520246256,
+          "terminal": 0.11242410540770488,
+          "optimum_by_20": 10,
+          "optimum_by_40": 21
+        }
+      },
+      "contrasts": {
+        "early": {
+          "composition_ei": {
+            "gain": 0.008850219642356187,
+            "simultaneous_ci": [
+              -0.17823762263162807,
+              0.20523199977100232
+            ],
+            "wins_ties_losses": [
+              13,
+              7,
+              12
+            ]
+          },
+          "geometric_rerank": {
+            "gain": 0.0013012736280543832,
+            "simultaneous_ci": [
+              -0.1558091006281046,
+              0.1548308636766978
+            ],
+            "wins_ties_losses": [
+              13,
+              6,
+              13
+            ]
+          },
+          "control_rerank": {
+            "gain": -0.036154091698652246,
+            "simultaneous_ci": [
+              -0.2052175917713083,
+              0.12478461206034068
+            ],
+            "wins_ties_losses": [
+              11,
+              9,
+              12
+            ]
+          }
+        },
+        "terminal": {
+          "composition_ei": {
+            "gain": -0.026303277361976678,
+            "simultaneous_ci": [
+              -0.11781414227699248,
+              0.07548704914295302
+            ],
+            "wins_ties_losses": [
+              4,
+              17,
+              11
+            ]
+          },
+          "geometric_rerank": {
+            "gain": -0.02188782490631844,
+            "simultaneous_ci": [
+              -0.10939926021066367,
+              0.06509967059447988
+            ],
+            "wins_ties_losses": [
+              6,
+              18,
+              8
+            ]
+          },
+          "control_rerank": {
+            "gain": -0.005780845285655891,
+            "simultaneous_ci": [
+              -0.08945917987437274,
+              0.08419279795779988
+            ],
+            "wins_ties_losses": [
+              7,
+              17,
+              8
+            ]
+          }
+        }
+      },
+      "actions": {
+        "composition_ei": {
+          "decision_calls": 896,
+          "multiple_candidates": 590,
+          "differs_from_pure_ei": 0,
+          "differs_from_geometry": 0,
+          "changed_under_control_same_tape": 0,
+          "same_tape_control_calls": 0,
+          "paired_informative_starts": 0,
+          "mean_relative_ei": 1.0,
+          "mean_other_context_neighbors_active": 0.0
+        },
+        "geometric_rerank": {
+          "decision_calls": 896,
+          "multiple_candidates": 558,
+          "differs_from_pure_ei": 373,
+          "differs_from_geometry": 0,
+          "changed_under_control_same_tape": 0,
+          "same_tape_control_calls": 0,
+          "paired_informative_starts": 0,
+          "mean_relative_ei": 0.9762041201040808,
+          "mean_other_context_neighbors_active": 0.0
+        },
+        "xrd_rerank": {
+          "decision_calls": 896,
+          "multiple_candidates": 578,
+          "differs_from_pure_ei": 299,
+          "differs_from_geometry": 343,
+          "changed_under_control_same_tape": 343,
+          "same_tape_control_calls": 578,
+          "paired_informative_starts": 30,
+          "mean_relative_ei": 0.9805006445139204,
+          "mean_other_context_neighbors_active": 0.0
+        },
+        "control_rerank": {
+          "decision_calls": 896,
+          "multiple_candidates": 572,
+          "differs_from_pure_ei": 338,
+          "differs_from_geometry": 367,
+          "changed_under_control_same_tape": 356,
+          "same_tape_control_calls": 572,
+          "paired_informative_starts": 31,
+          "mean_relative_ei": 0.9777725059070416,
+          "mean_other_context_neighbors_active": 0.0
+        }
+      },
+      "measured_pairing_adequate": null,
+      "same_tape_pairing_choice_change_rate": 0.5934256055363322,
+      "qualification": {
+        "early": false,
+        "terminal": false
+      }
+    }
+  },
+  "trajectories": 448
+}

@@ -492,3 +492,10 @@ Experiment 121 ran 544 trajectories on three reused measured pools and two struc
 Experiment 122 tested the HCP to HCP+BCT boundary on 404 measured W–Re–Os compositions. Reducing cross-phase covariance lowered held-out hardness-contrast MAE from 319.27 to 177.52 HV with shared fitted means and residual scales. The full-map replay completed 48 trajectories. The true phase map increased mean early regret by 16.46 HV versus the flexible property-only GP, with a simultaneous 95% interval of [6.06, 28.69] HV for that increase. Every policy reached the archive maximum by measurement 20 on all 12 starts. The rotated control passed its perturbation checks. The registered result closes this boundary-weighting branch on W–Re–Os.
 
 [Numbered report](experiments/0122-p5-wreos-known-phase-boundary.md)
+
+
+## Experiment 123 closed
+
+Experiment 123 tested acquired XRD as a near-tied expected-improvement reranker while keeping the property GP composition-only. It completed 448 trajectories across two fixed-temperature measured archives and two marker conditions from the same 32 synthetic worlds. Geometry-only reranking gave lower observed mean regret than intact XRD in both measured pools over counts 13–20 and at 40. The simultaneous upper bounds against geometry were below the registered 0.05 eV margin at both measured endpoints, and both measured pairing controls passed. No case met the registered practical benefit criterion.
+
+[Numbered report](experiments/0123-p5-xrd-acquisition-reranking.md)

@@ -1,0 +1,197 @@
+{
+  "experiment": 137,
+  "registration_sha256": "bdcc89221cbe63aac2f00378e54af6594cb26863e443090f1895e648d5ea931c",
+  "dataset_sha256": "c3c19ec5015ff1f2fc0c1001d27f4be5c943ff8fce4154ee6c358b5a45d47884",
+  "worker_sha256": "92df18134c267a2aa82389be33ea2771d62812b6f8fb6062904a90333c9124c5",
+  "headroom_sha256": "cca0948198188964b555377b21c7c51b9353084de01248cd217b0f081c15e8cf",
+  "continues": true,
+  "qualifying_endpoints": [
+    "early",
+    "final"
+  ],
+  "baseline_regret": {
+    "recipe_ei": {
+      "early": 146.56000489479163,
+      "final": 44.10593008333333
+    },
+    "property_direction": {
+      "early": 175.0844338520833,
+      "final": 47.75821112916666
+    }
+  },
+  "headroom_gate_sha256": "77f9c28e8231a2fcef626f0df21abaea8a93348a87502109e901f44e84ae807d",
+  "headroom_paths": 48,
+  "headroom_numerical_ties": [],
+  "headroom_reconstructed_choices": 1344,
+  "campaign_sha256": "659868e3fa4375c9ebd777a6f53526a7ec8dd04b44b587235813dfe918628629",
+  "campaign_paths": 96,
+  "campaign_numerical_ties": [],
+  "same_history_checks": 672,
+  "endpoint_regret": {
+    "recipe_ei": {
+      "early": 90.47579440937496,
+      "final": 17.37300323749999
+    },
+    "property_direction": {
+      "early": 90.53289184687492,
+      "final": 17.37300323749999
+    },
+    "structure_direction": {
+      "early": 90.83680613958329,
+      "final": 18.11369858333332
+    },
+    "rotated_direction": {
+      "early": 96.42172844270824,
+      "final": 18.11369858333332
+    }
+  },
+  "adjusted_paired_gains": {
+    "recipe_ei": {
+      "early": {
+        "mean_gain": -0.36101173020830873,
+        "lower": -41.59183710517357,
+        "upper": 52.21843656827911,
+        "wins": 5,
+        "ties": 13,
+        "losses": 6
+      },
+      "final": {
+        "mean_gain": -0.7406953458333305,
+        "lower": -4.444172074999983,
+        "upper": 2.2220860374999916,
+        "wins": 1,
+        "ties": 21,
+        "losses": 2
+      }
+    },
+    "property_direction": {
+      "early": {
+        "mean_gain": -0.3039142927083347,
+        "lower": -2.4383903312500053,
+        "upper": 1.2227331604166665,
+        "wins": 1,
+        "ties": 22,
+        "losses": 1
+      },
+      "final": {
+        "mean_gain": -0.7406953458333305,
+        "lower": -2.962781383333322,
+        "upper": 0.0,
+        "wins": 0,
+        "ties": 23,
+        "losses": 1
+      }
+    },
+    "rotated_direction": {
+      "early": {
+        "mean_gain": 5.584922303125,
+        "lower": 0.0,
+        "upper": 21.728322632291665,
+        "wins": 2,
+        "ties": 22,
+        "losses": 0
+      },
+      "final": {
+        "mean_gain": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "wins": 0,
+        "ties": 24,
+        "losses": 0
+      }
+    }
+  },
+  "rotation": {
+    "all": {
+      "opportunities": 672,
+      "qualifying_opportunities": 140,
+      "mean_eligible_candidates": 55.00297619047619,
+      "mean_eligible_in_recipe_top_eight": 0.6726190476190477,
+      "choices_eligible": 99,
+      "changes_vs_recipe": 77,
+      "changes_vs_property": 19,
+      "changes_vs_rotation": 18
+    },
+    "early": {
+      "opportunities": 192,
+      "qualifying_opportunities": 40,
+      "mean_eligible_candidates": 56.567708333333336,
+      "mean_eligible_in_recipe_top_eight": 1.3645833333333333,
+      "choices_eligible": 74,
+      "changes_vs_recipe": 50,
+      "changes_vs_property": 12,
+      "changes_vs_rotation": 15
+    },
+    "qualifying_steps_per_start": [
+      0,
+      0,
+      0,
+      0,
+      28,
+      0,
+      28,
+      0,
+      0,
+      0,
+      0,
+      28,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      28,
+      28
+    ],
+    "qualifying_starts": 5,
+    "adequate": false
+  },
+  "decision": {
+    "early": {
+      "practical_gain_against_both_recipe_arms": false,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": true,
+      "rotation_adequate": false,
+      "supports_practical_gain": false
+    },
+    "final": {
+      "practical_gain_against_both_recipe_arms": false,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": false,
+      "rotation_adequate": false,
+      "supports_practical_gain": false
+    }
+  },
+  "coverage_diagnostics": {
+    "scope": "Evaluator-only reach after candidate paths were frozen. No advancement or policy use.",
+    "early": {
+      "steps_with_eligible_recipe_top_eight": 83,
+      "choices_vs_property_with_eligible_top_eight": 1,
+      "choices_vs_swap_with_eligible_top_eight": 4,
+      "steps_with_two_moved_modifiers": 48,
+      "mean_absolute_offset_change": 0.017131362770221623
+    },
+    "all": {
+      "steps_with_eligible_recipe_top_eight": 164,
+      "choices_vs_property_with_eligible_top_eight": 5,
+      "choices_vs_swap_with_eligible_top_eight": 6,
+      "steps_with_two_moved_modifiers": 168,
+      "mean_absolute_offset_change": 0.015905929567896323
+    },
+    "number_of_archive_optima": 1,
+    "number_of_non_al_archive_optima": 1,
+    "starts_with_paid_al_family_of_non_al_archive_optimum": {
+      "12": 5,
+      "20": 5,
+      "39": 5
+    }
+  },
+  "starts_with_paid_sources": 24,
+  "mean_donor_modifier_span": 1.0450089887454976,
+  "max_clipped_al_modifiers": 0
+}

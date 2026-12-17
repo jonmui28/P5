@@ -624,6 +624,12 @@
       "bytes": 690921,
       "sha256": "214a01585bee0bd058387a52c9f616a3d6b9a3693dd1a6ed5a2cf93fe6a5883b",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0137-p5-max-a-direction.zip",
+      "bytes": 4290833,
+      "sha256": "a58818fa39609dc057f6989e4d03498303ec82468605507b7ac5a27487ae3d31",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -12811,6 +12817,116 @@
       "path": "studies/p5-mixed-se-topology-local/campaign-192973.log",
       "bytes": 1204,
       "sha256": "771155325c61eed104e4daabb726ed97bb74c4b7dad9c740e1afa64a272f9edc"
+    },
+    {
+      "path": "experiments/0137-p5-max-a-direction.md",
+      "bytes": 3932,
+      "sha256": "578d54f81033f73dc58a71f7a097146cd352f165705dc86672ad7f8c26fb8135"
+    },
+    {
+      "path": "studies/p5-max-a-direction/FINDINGS.md",
+      "bytes": 3441,
+      "sha256": "8e537d2bdd7b74a0217e179ffe2b08aaa407a2625864c297c1c53c6e8c96e5a4"
+    },
+    {
+      "path": "studies/p5-max-a-direction/STATUS.md",
+      "bytes": 675,
+      "sha256": "24fc37a6127d1e7e254249f3531fb6c32c01cba7f7779737683c99aadb46999f"
+    },
+    {
+      "path": "studies/p5-max-a-direction/SOURCE_QUALIFICATION.md",
+      "bytes": 3922,
+      "sha256": "8664008f120141b306d2e2277b877bc9557b30dec67efee6cdd54d5fba870785"
+    },
+    {
+      "path": "studies/p5-max-a-direction/PLAN_REVIEW.md",
+      "bytes": 5584,
+      "sha256": "77e39dce7e34f0c934a461d0f0a6ace075e694e379808a0ff2aabda77819b764"
+    },
+    {
+      "path": "studies/p5-max-a-direction/POST_RUN_REVIEW.md",
+      "bytes": 4327,
+      "sha256": "803ae79553261b2e6ef5b36a415d0cc9cdb7fd336832f598224a79d3f6b7b028"
+    },
+    {
+      "path": "studies/p5-max-a-direction/registration.json",
+      "bytes": 9006,
+      "sha256": "bdcc89221cbe63aac2f00378e54af6594cb26863e443090f1895e648d5ea931c"
+    },
+    {
+      "path": "studies/p5-max-a-direction/headroom_gate.json",
+      "bytes": 705,
+      "sha256": "77f9c28e8231a2fcef626f0df21abaea8a93348a87502109e901f44e84ae807d"
+    },
+    {
+      "path": "studies/p5-max-a-direction/summary.json",
+      "bytes": 4198,
+      "sha256": "c2d171d1bbb92dacbbd3c13bbe542a892e757ea3705f82e18aec014999c942b8"
+    },
+    {
+      "path": "studies/p5-max-a-direction/regret_curves.csv",
+      "bytes": 140181,
+      "sha256": "373c8676eeb430182c99ac796aa0820af2f0444b198ee0cfcb1ddadf79c6443f"
+    },
+    {
+      "path": "studies/p5-max-a-direction/headroom_curves.csv",
+      "bytes": 65834,
+      "sha256": "047c53f5373a8a2696226b16e99d2f4635e170aefecead96e9068b15072a63cf"
+    },
+    {
+      "path": "studies/p5-max-a-direction/execution_receipt.json",
+      "bytes": 1145,
+      "sha256": "cbfe2a3e20ee46ec0a5e534449e430f8f0e8d3de56f34e4de5331c3296012f38"
+    },
+    {
+      "path": "studies/p5-max-a-direction/independent_headroom_audit.json",
+      "bytes": 902,
+      "sha256": "1fe913774ceb9a634edcd87c8c071775bde50e5887f040cd764b57a998365344"
+    },
+    {
+      "path": "studies/p5-max-a-direction/independent_campaign_audit.json",
+      "bytes": 5508,
+      "sha256": "6da90a764d1425e55efa68e63e58179d1f2b982122f6819a7565d622a4c79e87"
+    },
+    {
+      "path": "studies/p5-max-a-direction/independent_nominal_audit.json",
+      "bytes": 2411,
+      "sha256": "5ae3618f16dad4655771697190ddf8182f3bc52f43da7c441d3a0668dafc4660"
+    },
+    {
+      "path": "studies/p5-max-a-direction/independent_audit.py",
+      "bytes": 25215,
+      "sha256": "4e6e1804aa51283cf1f36658d3c5ff87b8bb384fab31ee2ed3e3654b5007ee5c"
+    },
+    {
+      "path": "studies/p5-max-a-direction/nominal_support_receipt.json",
+      "bytes": 8460,
+      "sha256": "ec3d38e5d0e353781f528092bbbc386b41bff55c04a93b3bfc04bdde284c1e65"
+    },
+    {
+      "path": "studies/p5-max-a-direction/nominal_input_receipt.json",
+      "bytes": 28855,
+      "sha256": "544185ce634fc8761ad530bd299f8c01ac58d5c256601d399e79f77bb937d512"
+    },
+    {
+      "path": "studies/p5-max-a-direction/source_nominal_receipt.json",
+      "bytes": 1674,
+      "sha256": "cd5b3ad27a33777b16ac27b162fc32ecb3f084113da0dd76f9836c1b8a7fd58a"
+    },
+    {
+      "path": "studies/p5-max-a-direction/prepare.py",
+      "bytes": 11808,
+      "sha256": "c8f7c4ed2e12a9eff416772c586a82d4c3d1334bec3cfed4cb0b86e97a71faeb"
+    },
+    {
+      "path": "studies/p5-max-a-direction/headroom-192975.log",
+      "bytes": 1189,
+      "sha256": "33c2108889b0285948a7733efb7f53b7a76c4ee60ac97044930dc9917b26fb5c"
+    },
+    {
+      "path": "studies/p5-max-a-direction/campaign-192976.log",
+      "bytes": 1227,
+      "sha256": "9b3954a429224de11d87c8f15e08077070a12c21f3f1743505523497ba6413b3"
     }
   ],
   "archive_hash_algorithm": "sha256",

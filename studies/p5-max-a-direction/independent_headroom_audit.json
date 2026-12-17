@@ -1,0 +1,26 @@
+{
+  "experiment": 137,
+  "registration_sha256": "bdcc89221cbe63aac2f00378e54af6594cb26863e443090f1895e648d5ea931c",
+  "dataset_sha256": "c3c19ec5015ff1f2fc0c1001d27f4be5c943ff8fce4154ee6c358b5a45d47884",
+  "worker_sha256": "92df18134c267a2aa82389be33ea2771d62812b6f8fb6062904a90333c9124c5",
+  "headroom_sha256": "cca0948198188964b555377b21c7c51b9353084de01248cd217b0f081c15e8cf",
+  "continues": true,
+  "qualifying_endpoints": [
+    "early",
+    "final"
+  ],
+  "baseline_regret": {
+    "recipe_ei": {
+      "early": 146.56000489479163,
+      "final": 44.10593008333333
+    },
+    "property_direction": {
+      "early": 175.0844338520833,
+      "final": 47.75821112916666
+    }
+  },
+  "headroom_gate_sha256": "77f9c28e8231a2fcef626f0df21abaea8a93348a87502109e901f44e84ae807d",
+  "headroom_paths": 48,
+  "headroom_numerical_ties": [],
+  "headroom_reconstructed_choices": 1344
+}

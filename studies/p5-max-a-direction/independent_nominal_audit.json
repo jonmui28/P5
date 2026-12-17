@@ -1,0 +1,114 @@
+{
+  "experiment": 137,
+  "nominal_inputs_sha256": "d67af7a58c69b70b306ca63529f81036ae05309f8a0040f6be3ce98986d5fe8a",
+  "nominal_roster_file_sha256": "e8fc983eef436c6dcb8f42d0ee5124723e28344015c450e6676e43482c2c5a28",
+  "schedule_seed": 13720261217,
+  "geometry_schedule_sha256": "25dce2380f2dc16c8648e39575605b63f27517c64a965dd5ceedc9058632d6f1",
+  "total_recipes": 1298,
+  "nominal_feature_count": 37,
+  "Al_anchor_families": 107,
+  "Al_anchor_families_with_both_A_directions": 107,
+  "headroom": {
+    "starts": 24,
+    "nominal_swap_pairs": 72,
+    "shared_M1_pairs": 55,
+    "shared_M2_pairs": 17,
+    "swap_distance_range": [
+      1.4142135623730951,
+      1.4275183508366218
+    ],
+    "anchored_candidates_per_start": [
+      58,
+      58,
+      58,
+      59,
+      59,
+      59,
+      60,
+      60,
+      59,
+      60,
+      60,
+      58,
+      58,
+      59,
+      60,
+      58,
+      58,
+      59,
+      60,
+      58,
+      59,
+      59,
+      58,
+      60
+    ],
+    "anchored_candidate_range": [
+      58,
+      60
+    ],
+    "remaining_candidates_per_start": 1286,
+    "complete_initial_contrasts_per_start": 6,
+    "other_families_per_anchored_query": 5,
+    "contrasts_below_above_Al_per_start": [
+      3,
+      3
+    ],
+    "initial_radius_contrast_range_angstrom": [
+      -0.15999999999999992,
+      0.25
+    ]
+  },
+  "campaign": {
+    "starts": 24,
+    "nominal_swap_pairs": 72,
+    "shared_M1_pairs": 52,
+    "shared_M2_pairs": 20,
+    "swap_distance_range": [
+      1.4142135623730951,
+      1.4275183508366218
+    ],
+    "anchored_candidates_per_start": [
+      59,
+      57,
+      58,
+      58,
+      58,
+      59,
+      57,
+      59,
+      60,
+      58,
+      59,
+      57,
+      58,
+      58,
+      59,
+      59,
+      58,
+      59,
+      58,
+      58,
+      57,
+      59,
+      58,
+      57
+    ],
+    "anchored_candidate_range": [
+      57,
+      60
+    ],
+    "remaining_candidates_per_start": 1286,
+    "complete_initial_contrasts_per_start": 6,
+    "other_families_per_anchored_query": 5,
+    "contrasts_below_above_Al_per_start": [
+      3,
+      3
+    ],
+    "initial_radius_contrast_range_angstrom": [
+      -0.15999999999999992,
+      0.25
+    ]
+  },
+  "scope": "Nominal-only support and transport. Actual acquired-bond effects and regret remain unobserved."
+}

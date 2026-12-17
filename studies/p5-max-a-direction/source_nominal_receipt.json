@@ -1,0 +1,81 @@
+{
+  "source_doi": "10.5281/zenodo.8400682",
+  "source_sha256": "8b5b56c8b886918b8c40582ec35c3ab5b7bac4bc95c4a0e3baa323a20489dacb",
+  "source_rows": 8591,
+  "fixed_cohort": "n=2 out-of-plane ordered carbide M'2M''AC2 with distinct M' and M''",
+  "eligible_source_rows": 1302,
+  "duplicate_nominal_keys": 0,
+  "source_M1_is_majority_M_rows": 1302,
+  "role_catalogue": {
+    "M_major": [
+      "Cr",
+      "Hf",
+      "Mn",
+      "Mo",
+      "Nb",
+      "Sc",
+      "Ta",
+      "Ti",
+      "V",
+      "W",
+      "Zr"
+    ],
+    "M_minor": [
+      "Cr",
+      "Hf",
+      "Mn",
+      "Mo",
+      "Nb",
+      "Sc",
+      "Ta",
+      "Ti",
+      "V",
+      "W",
+      "Zr"
+    ],
+    "A": [
+      "Al",
+      "As",
+      "Cd",
+      "Ga",
+      "Ge",
+      "In",
+      "P",
+      "Pb",
+      "S",
+      "Si",
+      "Sn",
+      "Tl"
+    ]
+  },
+  "cell_counts": {
+    "12": 1302
+  },
+  "observed_protocols": {
+    "[[18, 18, 3], 500, \"PE\"]": 1298,
+    "[[18, 18, 4], 500, \"PE\"]": 4
+  },
+  "uniform_metadata_protocol": {
+    "KPOINTS": [
+      18,
+      18,
+      3
+    ],
+    "ENCUT_ev": 500,
+    "XC_functional": "PE"
+  },
+  "uniform_recipe_count": 1298,
+  "present_rows_per_outcome_column": {
+    "structure": 1298,
+    "formation_energy_per_atom": 1298,
+    "lattice_parameters": 1298,
+    "r_MA": 1298,
+    "r_MX": 1298,
+    "d_AA": 1298,
+    "d_MM": 1298,
+    "d_MX": 1298,
+    "d_XA": 1298
+  },
+  "source_rows_nominal_sha256": "cdff632d314b2308237e8677050bd9b94ae21b8a16bf27a0f270365f1d9d8397",
+  "nominal_roster_sha256": "ccfad0384983176ae59d027493006e8e1c1b8a609b135b5baace326e96235d90"
+}

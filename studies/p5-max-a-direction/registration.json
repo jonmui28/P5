@@ -1,0 +1,71 @@
+{
+  "experiment": 137,
+  "question": "Does the acquired Al-interface bond of an ordered MAX precursor help choose which A substitution to try within that metal pair, using residual property contrasts learned from other paid metal pairs?",
+  "source_doi": "10.1038/s41597-023-02755-2",
+  "source_data_doi": "10.5281/zenodo.8400682",
+  "source_sha256": "8b5b56c8b886918b8c40582ec35c3ab5b7bac4bc95c4a0e3baa323a20489dacb",
+  "nominal_metadata_sha256": "cd5b3ad27a33777b16ac27b162fc32ecb3f084113da0dd76f9836c1b8a7fd58a",
+  "nominal_roster_file_sha256": "e8fc983eef436c6dcb8f42d0ee5124723e28344015c450e6676e43482c2c5a28",
+  "nominal_recipe_count": 1298,
+  "nominal_feature_count": 37,
+  "nominal_inputs_sha256": "d67af7a58c69b70b306ca63529f81036ae05309f8a0040f6be3ce98986d5fe8a",
+  "nominal_input_receipt_sha256": "544185ce634fc8761ad530bd299f8c01ac58d5c256601d399e79f77bb937d512",
+  "nominal_support_receipt_sha256": "ec3d38e5d0e353781f528092bbbc386b41bff55c04a93b3bfc04bdde284c1e65",
+  "geometry_preflight_sha256": "5da462fc24c332b84cc76fbb01e9ae63cbb16121ee2b88eeaf6f96bed831f62a",
+  "panels_sha256": "25dce2380f2dc16c8648e39575605b63f27517c64a965dd5ceedc9058632d6f1",
+  "frozen_worker_sha256": "92df18134c267a2aa82389be33ea2771d62812b6f8fb6062904a90333c9124c5",
+  "source_scope": "Use all 1,298 unique nominal ordered M-prime2 M-double-prime A C2 recipes with recorded KPOINTS [18,18,3], ENCUT 500 eV and XC_functional PE in the official archive. Fix structure template, 312 stoichiometry and carbon. The archive and the article state different cutoff values. This replay uses the metadata-defined 500 eV cohort. Keep every qualified recipe eligible from global composition search, including the three ordered metal pairs without a public Al member. Define the roster before opening any relaxed or property values.",
+  "structure_scope": "When a selected recipe has A=Al, acquire the author-defined r_MA bond length between sites 3 and 6 in the archived 312 workflow. Reviewed preparation verifies the archived species and site ordering against the outer majority M1 and the Al layer, verifies a finite positive readout, and binds it to the exact source row before preparing formation energies. Every unselected bond and all non-Al structural values are absent from policy inputs. This is a relaxed calculated interfacial bond in one starting prototype family.",
+  "target": "Minimize the source formation energy relative to elemental reference states. Maximize negative published formation energy per atom in meV/atom, converting eV to meV once. Simple regret compares the best confirmed measured reward to the best eligible archive value. The endpoint is formation energy under the archived DFT workflow.",
+  "recipe_features": "All arms use the same 34 nominal one-hot role coordinates for M1, M2 and A and three common radius coordinates. The covalent radius features use fixed published Cordero radii and 0.5 times the roster range-scaled radius for each role. The exact external radius lookup and its provenance are in the frozen nominal receipt.",
+  "radius_doi": "10.1039/B801115J",
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "seed": 13720261217,
+  "starts": 24,
+  "arms": [
+    "recipe_ei",
+    "property_direction",
+    "structure_direction",
+    "rotated_direction"
+  ],
+  "initialization": "Construct 48 distinct, ordered, geometry-only start memberships. Each comprises three role-neighbor pairs of distinct metal families. Within each pair their corresponding M1 or M2 role must match. Sample the first lead by the fixed RNG and choose remaining leads by the farthest minimum Al-recipe feature distance to selected families. Choose each lead partner as the nearest unused eligible same-role family. Round distances to 12 decimals for ordering and use canonical IDs to break ties. Each of the six families provides its Al recipe and its farthest A-radius sibling in the assigned direction. Each initial family pair has one larger and one smaller substitution, with assignment from the RNG before any outcomes. All 12 assays count. The first 24 memberships are the baseline headroom panel and the final 24 are reserved. The nominal audit gives six paid donor contrasts, five after excluding any target family, three admissible anchor swaps, and between 57 and 60 initially unmeasured direction candidates in each start.",
+  "model": "Use the same nominal-recipe Matérn-5/2 property GP and expected improvement across arms, with two kernel scales at 0.5 and 1.5 median public distance, training nugget 0.10, and likelihood mixture weights. Standardize paid outcomes using their mean and standard deviation with a 1e-9 denominator floor. Directional policies keep those property fits and variances and add a bounded signed mean correction before the same mixture EI. Use global recipe EI for a candidate without paid Al, a nonzero nominal radius contrast, or at least four eligible donors outside the current ordered family. Every candidate stays eligible each time and the policies can pay for additional Al anchors naturally.",
+  "contrast": {
+    "radius_scale_angstrom": 0.25,
+    "bond_log_scale": 0.05,
+    "modifier_clip": 2.0,
+    "shift_clip": 0.5,
+    "min_donors": 4,
+    "ridge_penalties": [
+      2.0,
+      4.0
+    ]
+  },
+  "direction_rule": "Use one contrast per donor ordered metal family, measured Al versus the first counted non-Al sibling when both have been paid. For each donor exclude its entire family from both length-scale recipe fits when deriving its residual property contrast. For the structural modifier use log[r_MA/(R_cov(M1)+R_cov(Al))]/0.05, clipped to plus or minus 2. For the equally flexible property control use the paid Al reward minus its held-family-out recipe mean, divided by the current paid target standard deviation and clipped to the same range. Regress the standardized residual property contrast on the scaled signed radius shift d and d times this paid modifier. Apply fixed ridge penalties 2 and 4, respectively. Exclude the query family from the donor regression. Shift its recipe-model predicted mean by d times the transferred slope, clipped to plus or minus 0.5 paid property standard deviations. Align model inputs strictly to paid histories.",
+  "control_protocol": "Reassign the normalized clipped Al structural modifier within the three recorded same-metal-role pairs from each shared start. For later paid Al anchors, greedily form additional disjoint same-role pairs ordered by rounded public geometry distance then canonical IDs. Preserve the paid scalar multiset, all properties, site radius inputs and donor count. Apply the identical two-feature ridge and expected improvement. On the intact history report feasible swaps, realized shifts, actual candidate choices, count of direction-enabled candidates and whether they reach the recipe EI top eight.",
+  "headroom_margin": 20.0,
+  "headroom_rule": "Run the two actual nonstructural adaptive policies on the 24 development starts. Proceed only when both leave at least 20 meV/atom of mean confirmed regret at the same registered endpoint. Compute the mean over assays 13–20 and at assay 40. Static rank, reconstruction and prediction accuracy are outside the launch gate.",
+  "inference": {
+    "bootstrap_draws": 30000,
+    "bootstrap_seed": 13720261218,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20.0,
+    "companion_harm_margin_mev_atom": 20.0
+  },
+  "pairing_adequacy": {
+    "min_modifier_change": 0.1,
+    "min_mean_absolute_offset_change": 0.01,
+    "min_swaps": 2,
+    "min_active_steps_per_start": 5,
+    "min_active_starts": 18
+  },
+  "campaign_rule": "Report paired whole-start simultaneous 95% bootstrap intervals for all three contrasts at both endpoints. At a practical-benefit endpoint require a mean gain of at least 20 meV/atom and a positive simultaneous lower bound against both recipe policies, a positive lower bound versus the correctly matched swap control with adequate perturbation, and a companion lower bound above negative 20 meV/atom against both recipe policies. For swap adequacy require 18 starts with at least five same-history decisions each having at least two paid-anchor swaps that move the normalized modifier by 0.10 or more, together with a mean absolute offset change among eligible candidates of at least 0.01 or a different acquired candidate. Count activation and final choice changes independently. Intervals condition on this one calculated candidate bank.",
+  "novelty_scope": "The E134–E136 mechanism reallocated candidates in matched composition-distance pairs using a categorical network state. E129 and E131 used lattice priors and predicted absolute geometry. This experiment tests a paired A-substitution direction within an ordered metal family, with transfer from residual contrast pairs in other paid families and a structural modifier measured at only the paid Al reference."
+}

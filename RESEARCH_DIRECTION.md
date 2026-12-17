@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 137 closed
+
+**Experiment 137 completed both reviewed Locust stages on 1,298 calculated layered carbide recipes.** Intact structure averaged 90.84 meV/atom regret over assays 13–20 and 18.11 at assay 40, compared with 90.53 and 17.37 for the matched property-only direction. Only five of 24 starts met the structural pairing criterion. The directional intervention reached 0.67 of the eight highest composition-EI candidates per decision on average, and intact structure changed just 19 of 672 same-history decisions versus the matched property policy. The measured Al bond did not establish a practical gain. Broader transfer without a paid target-family Al reference is an open test.
+
+[Numbered report](experiments/0137-p5-max-a-direction.md)
+
 ## Experiment 136 closed
 
 **Experiment 136 completed two reviewed Locust stages on 3,526 mixed-cation Se(IV) oxides.** The baselines qualified both regret windows, and topology changed 198 of 336 same-history decisions versus matched composition-only selection. The pairing control passed on all 24 starts. At assay 40 the intact topology policy averaged 104.10 meV/atom confirmed regret versus 84.90 for the matched composition-only local policy. The adjusted paired gain was −19.19 meV/atom [−41.36, −1.35]. The larger cohort and active control resolve the prior test limitations for this allocator, with no practical benefit on the registered endpoints. The next design can change the mechanism and use an independent calculated archive.

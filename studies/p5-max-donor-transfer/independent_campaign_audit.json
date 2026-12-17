@@ -1,0 +1,229 @@
+{
+  "experiment": 138,
+  "registration_sha256": "a40d4d027b542f7a1678ae808387a6bb13642fa870706e8746e791a3e219bbeb",
+  "dataset_sha256": "a73b7cf138a1cf3ad0429dce371f67e566d5e55265065dd47537a03f48994008",
+  "worker_sha256": "88adbf9a7dee171ec64d8d7b4dec80f0f437cbe5f78e427e11fe9daefdb16cd5",
+  "headroom_sha256": "4fdd80b0ed23931408e60ea73f65b6e00a7cc212e715436bf361f4a07ea8811f",
+  "continues": true,
+  "qualifying_endpoints": [
+    "early"
+  ],
+  "baseline_regret": {
+    "recipe_ei": {
+      "early": 146.56000489479163,
+      "final": 44.10593008333333
+    },
+    "property_transfer": {
+      "early": 134.57468279114576,
+      "final": 37.16815744583332
+    }
+  },
+  "headroom_gate_sha256": "fa8d3c371a383297423b303cc4c96083af0b4ebbe41ea222413f8d6a11d805d0",
+  "headroom_paths": 48,
+  "headroom_numerical_ties": [],
+  "median_nominal_metal_distance": 2.018911361704558,
+  "campaign_sha256": "fd2c3e240511749bfa33eb4be0c3b6a1b90430e2105f43a103f732891553dbc5",
+  "campaign_paths": 96,
+  "campaign_numerical_ties": [],
+  "same_history_checks": 672,
+  "endpoint_regret": {
+    "recipe_ei": {
+      "early": 90.47579440937496,
+      "final": 17.37300323749999
+    },
+    "property_transfer": {
+      "early": 68.25469265156245,
+      "final": 15.160693374999985
+    },
+    "structure_transfer": {
+      "early": 71.9660772838541,
+      "final": 14.419998029166655
+    },
+    "rotated_transfer": {
+      "early": 67.16282601927078,
+      "final": 13.679302683333324
+    }
+  },
+  "adjusted_paired_gains": {
+    "recipe_ei": {
+      "early": {
+        "mean_gain": 18.509717125520854,
+        "lower": -0.4246473843749949,
+        "upper": 60.08211051219593,
+        "wins": 5,
+        "ties": 18,
+        "losses": 1
+      },
+      "final": {
+        "mean_gain": 2.9530052083333374,
+        "lower": -2.2220860374999916,
+        "upper": 13.283635350000026,
+        "wins": 2,
+        "ties": 21,
+        "losses": 1
+      }
+    },
+    "property_transfer": {
+      "early": {
+        "mean_gain": -3.7113846322916673,
+        "lower": -13.973969058333337,
+        "upper": 0.0,
+        "wins": 0,
+        "ties": 22,
+        "losses": 2
+      },
+      "final": {
+        "mean_gain": 0.7406953458333305,
+        "lower": 0.0,
+        "upper": 2.962781383333322,
+        "wins": 1,
+        "ties": 23,
+        "losses": 0
+      }
+    },
+    "rotated_transfer": {
+      "early": {
+        "mean_gain": -4.803251264583334,
+        "lower": -18.341435587500005,
+        "upper": 0.0,
+        "wins": 0,
+        "ties": 22,
+        "losses": 2
+      },
+      "final": {
+        "mean_gain": -0.7406953458333305,
+        "lower": -2.962781383333322,
+        "upper": 0.0,
+        "wins": 0,
+        "ties": 23,
+        "losses": 1
+      }
+    }
+  },
+  "rotation": {
+    "all": {
+      "opportunities": 672,
+      "qualifying_opportunities": 428,
+      "mean_eligible_candidates": 1171.5,
+      "mean_eligible_in_recipe_top_eight": 8.0,
+      "choices_eligible": 672,
+      "mean_eligible_without_paid_al": 1115.0059523809523,
+      "choices_without_paid_al": 607,
+      "eligible_choices_without_paid_al": 607,
+      "mean_donor_reliability_span": 0.6428927581986358,
+      "reliability_by_direction": {
+        "smaller": {
+          "donor_observations": 2016,
+          "mean_reliability": 0.49019476157114655
+        },
+        "larger": {
+          "donor_observations": 2016,
+          "mean_reliability": 0.8883197312676048
+        }
+      },
+      "mean_top_eight_offset_change": 0.01790531561616551,
+      "mean_all_eligible_offset_change": 0.015252879878677897,
+      "changes_vs_recipe": 129,
+      "changes_vs_property": 60,
+      "changes_vs_rotation": 63
+    },
+    "early": {
+      "opportunities": 192,
+      "qualifying_opportunities": 140,
+      "mean_eligible_candidates": 1181.5,
+      "mean_eligible_in_recipe_top_eight": 8.0,
+      "choices_eligible": 192,
+      "mean_eligible_without_paid_al": 1124.1354166666667,
+      "choices_without_paid_al": 157,
+      "eligible_choices_without_paid_al": 157,
+      "mean_donor_reliability_span": 0.6428927581986358,
+      "reliability_by_direction": {
+        "smaller": {
+          "donor_observations": 576,
+          "mean_reliability": 0.4901947615711466
+        },
+        "larger": {
+          "donor_observations": 576,
+          "mean_reliability": 0.8883197312676048
+        }
+      },
+      "mean_top_eight_offset_change": 0.022872270813083517,
+      "mean_all_eligible_offset_change": 0.01753384617183325,
+      "changes_vs_recipe": 23,
+      "changes_vs_property": 10,
+      "changes_vs_rotation": 13
+    },
+    "qualifying_steps_per_start": [
+      13,
+      3,
+      11,
+      26,
+      21,
+      5,
+      25,
+      4,
+      28,
+      27,
+      11,
+      16,
+      24,
+      10,
+      27,
+      22,
+      27,
+      19,
+      28,
+      27,
+      17,
+      17,
+      6,
+      14
+    ],
+    "qualifying_starts": 22,
+    "adequate": true
+  },
+  "decision": {
+    "early": {
+      "registered_practical_gain_endpoint": true,
+      "practical_gain_against_both_recipe_arms": false,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": true,
+      "rotation_adequate": true,
+      "supports_practical_gain": false
+    },
+    "final": {
+      "registered_practical_gain_endpoint": false,
+      "practical_gain_against_both_recipe_arms": false,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": true,
+      "rotation_adequate": true,
+      "supports_practical_gain": false
+    }
+  },
+  "realized_response": {
+    "early": {
+      "mean_top_eight_offset_difference": 0.022872270813083517,
+      "means_of_reliabilities_by_direction": {
+        "smaller": 0.4901947615711466,
+        "larger": 0.8883197312676047
+      },
+      "donor_count_range": [
+        6,
+        6
+      ],
+      "choices_changed_vs_neutral_without_paid_Al_at_chosen_family": 6
+    },
+    "all": {
+      "mean_top_eight_offset_difference": 0.01790531561616551,
+      "means_of_reliabilities_by_direction": {
+        "smaller": 0.4901947615711465,
+        "larger": 0.8883197312676047
+      },
+      "donor_count_range": [
+        6,
+        6
+      ],
+      "choices_changed_vs_neutral_without_paid_Al_at_chosen_family": 43
+    }
+  }
+}

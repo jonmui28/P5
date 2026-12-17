@@ -630,6 +630,12 @@
       "bytes": 4290845,
       "sha256": "054c0b1d464d7991f5202103a9defa3962e48323c072bc2119decc8ba79e6653",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0138-p5-max-donor-transfer.zip",
+      "bytes": 220555,
+      "sha256": "a14f5797c895bbee4acc5b53d687e4114f8cae45d5f78916aef317ac1508eeb6",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -12927,6 +12933,111 @@
       "path": "studies/p5-max-a-direction/campaign-192976.log",
       "bytes": 1227,
       "sha256": "9b3954a429224de11d87c8f15e08077070a12c21f3f1743505523497ba6413b3"
+    },
+    {
+      "path": "experiments/0138-p5-max-donor-transfer.md",
+      "bytes": 4293,
+      "sha256": "dc29bc6cecb88a768180f702bb5c68935dded500a5a6d65acdf650170eae41ac"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/FINDINGS.md",
+      "bytes": 3778,
+      "sha256": "c8b9b8bd0960de7964fe3f445d404f211fe6d925731f3f02735b452e2d1fdb87"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/STATUS.md",
+      "bytes": 644,
+      "sha256": "0a3f570d8156e3c84fe4068eae7517b79453031abda4a0b333c4e85c0e909b51"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/SOURCE_QUALIFICATION.md",
+      "bytes": 3642,
+      "sha256": "0e7730a3847861d43ccab4af15a462df5951db64bc07533fb604cb4cc36891a4"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/PLAN_REVIEW.md",
+      "bytes": 5787,
+      "sha256": "d387487c7d3edacbad0b401d4d2304fd5099dfadf6191acac51abf27b3b41b9b"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/POST_RUN_REVIEW.md",
+      "bytes": 4700,
+      "sha256": "cbc537ba526a88b16a69296a758a7ae319adc48cff590d6e687d228acb7b5dcc"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/registration.json",
+      "bytes": 10602,
+      "sha256": "a40d4d027b542f7a1678ae808387a6bb13642fa870706e8746e791a3e219bbeb"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/headroom_gate.json",
+      "bytes": 691,
+      "sha256": "fa8d3c371a383297423b303cc4c96083af0b4ebbe41ea222413f8d6a11d805d0"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/summary.json",
+      "bytes": 5506,
+      "sha256": "5db07ff2f6d5a27257d795e7abb789ee52c98202dfecc6712b328a0f0b815e80"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/regret_curves.csv",
+      "bytes": 136865,
+      "sha256": "5496103dd31fc571a12a0b233754913c4a0e4089446f23e2844bef3ebfcf6a1f"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/headroom_curves.csv",
+      "bytes": 64622,
+      "sha256": "9255c25b0b4eca2addaeec81d6d9ec5a27c8b79c442c4771c4866dda2c934bfe"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/execution_receipt.json",
+      "bytes": 1259,
+      "sha256": "5a9b65c1f38cea10fe4273f4062f7af102161edefcb0d56afcc748650dd2b330"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/independent_headroom_audit.json",
+      "bytes": 900,
+      "sha256": "b01c01d9bfe9449dc54ded09d5ae29c671f299e6a565b49ff24ba9f1274f6ec9"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/independent_campaign_audit.json",
+      "bytes": 6543,
+      "sha256": "4d65414be51a4ef05fddc539f47aead67e8aebd812abc2def6b631f9c45e43db"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/independent_audit.py",
+      "bytes": 24564,
+      "sha256": "ef699d7ad4b9efa12e28a72b189a4a87abd0b29b7ffcaba4e4a6f4441c1fa353"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/nominal_support_receipt.json",
+      "bytes": 4987,
+      "sha256": "3b7fc1be2bf6de268bfcb3bd889244548abebec696781b7c9c83f61787a853c5"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/nominal_input_receipt.json",
+      "bytes": 28855,
+      "sha256": "544185ce634fc8761ad530bd299f8c01ac58d5c256601d399e79f77bb937d512"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/source_nominal_receipt.json",
+      "bytes": 1674,
+      "sha256": "cd5b3ad27a33777b16ac27b162fc32ecb3f084113da0dd76f9836c1b8a7fd58a"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/prepare.py",
+      "bytes": 7721,
+      "sha256": "1de7d5ae36335d8f0e6962a95762ac50cf6ca186ca6fada840bad1eaede5b37a"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/headroom-192977.log",
+      "bytes": 1184,
+      "sha256": "19ab4e6a659465e4325c2c825d2c11cbe0dd18403fda19c4079cff2ead143938"
+    },
+    {
+      "path": "studies/p5-max-donor-transfer/campaign-192978.log",
+      "bytes": 1227,
+      "sha256": "8852be4551a6f72068b5560c806cb4183431871e11cbe7120790ca0bd3876731"
     }
   ],
   "archive_hash_algorithm": "sha256",

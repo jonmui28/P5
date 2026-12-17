@@ -1,0 +1,39 @@
+{
+  "experiment": 138,
+  "host": "locust-login.seas.upenn.edu",
+  "scheduler": "Slurm",
+  "partition": "ntrask",
+  "account": "ntrask",
+  "qos": "normal",
+  "cpus_per_job": 1,
+  "memory_mb_per_job": 2048,
+  "minutes_per_job": 20,
+  "jobs": [
+    {
+      "job_id": "192977",
+      "stage": "headroom",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 4,
+      "max_rss_kib": 68704,
+      "raw_result": "headroom.json",
+      "raw_result_sha256": "4fdd80b0ed23931408e60ea73f65b6e00a7cc212e715436bf361f4a07ea8811f",
+      "log": "headroom-192977.log",
+      "log_sha256": "19ab4e6a659465e4325c2c825d2c11cbe0dd18403fda19c4079cff2ead143938",
+      "scheduler_receipt": "headroom-192977-sacct.txt"
+    },
+    {
+      "job_id": "192978",
+      "stage": "campaign",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 8,
+      "max_rss_kib": 71612,
+      "raw_result": "campaign.json",
+      "raw_result_sha256": "fd2c3e240511749bfa33eb4be0c3b6a1b90430e2105f43a103f732891553dbc5",
+      "log": "campaign-192978.log",
+      "log_sha256": "8852be4551a6f72068b5560c806cb4183431871e11cbe7120790ca0bd3876731",
+      "scheduler_receipt": "campaign-192978-sacct.txt"
+    }
+  ]
+}

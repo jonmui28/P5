@@ -1,0 +1,1304 @@
+{
+  "experiment": 137,
+  "source_sha256": "8b5b56c8b886918b8c40582ec35c3ab5b7bac4bc95c4a0e3baa323a20489dacb",
+  "n_rows": 1298,
+  "nominal_feature_count": 37,
+  "nominal_metadata_sha256": "cd5b3ad27a33777b16ac27b162fc32ecb3f084113da0dd76f9836c1b8a7fd58a",
+  "nominal_roster_file_sha256": "e8fc983eef436c6dcb8f42d0ee5124723e28344015c450e6676e43482c2c5a28",
+  "nominal_inputs_sha256": "d67af7a58c69b70b306ca63529f81036ae05309f8a0040f6be3ce98986d5fe8a",
+  "radius_doi": "10.1039/B801115J",
+  "radius_table_ase": "https://gitlab.com/ase/ase/-/blob/6cb8784ac1056b7b897822ff7b763a323d92a543/ase/data/__init__.py",
+  "radii_angstrom": {
+    "Al": 1.21,
+    "As": 1.19,
+    "C": 0.76,
+    "Cd": 1.44,
+    "Cr": 1.39,
+    "Ga": 1.22,
+    "Ge": 1.2,
+    "Hf": 1.75,
+    "In": 1.42,
+    "Mn": 1.39,
+    "Mo": 1.54,
+    "Nb": 1.64,
+    "P": 1.07,
+    "Pb": 1.46,
+    "S": 1.05,
+    "Sc": 1.7,
+    "Si": 1.11,
+    "Sn": 1.39,
+    "Ta": 1.7,
+    "Ti": 1.6,
+    "Tl": 1.45,
+    "V": 1.53,
+    "W": 1.62,
+    "Zr": 1.75
+  },
+  "radius_minima": [
+    1.39,
+    1.39,
+    1.05
+  ],
+  "radius_spans": [
+    0.3600000000000001,
+    0.3600000000000001,
+    0.4099999999999999
+  ],
+  "role_catalogue": [
+    [
+      "Cr",
+      "Hf",
+      "Mn",
+      "Mo",
+      "Nb",
+      "Sc",
+      "Ta",
+      "Ti",
+      "V",
+      "W",
+      "Zr"
+    ],
+    [
+      "Cr",
+      "Hf",
+      "Mn",
+      "Mo",
+      "Nb",
+      "Sc",
+      "Ta",
+      "Ti",
+      "V",
+      "W",
+      "Zr"
+    ],
+    [
+      "Al",
+      "As",
+      "Cd",
+      "Ga",
+      "Ge",
+      "In",
+      "P",
+      "Pb",
+      "S",
+      "Si",
+      "Sn",
+      "Tl"
+    ]
+  ],
+  "anchor_families": 107,
+  "unanchored_families": 3,
+  "eligible_anchor_family_rows": 1266,
+  "families": {
+    "0": {
+      "ordered_metals": [
+        "Cr",
+        "Hf"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "1": {
+      "ordered_metals": [
+        "Cr",
+        "Mn"
+      ],
+      "count": 11,
+      "has_al": false,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "2": {
+      "ordered_metals": [
+        "Cr",
+        "Mo"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 16
+    },
+    "3": {
+      "ordered_metals": [
+        "Cr",
+        "Nb"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "4": {
+      "ordered_metals": [
+        "Cr",
+        "Sc"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 5,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 16
+    },
+    "5": {
+      "ordered_metals": [
+        "Cr",
+        "Ta"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "6": {
+      "ordered_metals": [
+        "Cr",
+        "Ti"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "7": {
+      "ordered_metals": [
+        "Cr",
+        "V"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "8": {
+      "ordered_metals": [
+        "Cr",
+        "W"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 5,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "9": {
+      "ordered_metals": [
+        "Cr",
+        "Zr"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 4,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "10": {
+      "ordered_metals": [
+        "Hf",
+        "Cr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "11": {
+      "ordered_metals": [
+        "Hf",
+        "Mn"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 4,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "12": {
+      "ordered_metals": [
+        "Hf",
+        "Mo"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "13": {
+      "ordered_metals": [
+        "Hf",
+        "Nb"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "14": {
+      "ordered_metals": [
+        "Hf",
+        "Sc"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "15": {
+      "ordered_metals": [
+        "Hf",
+        "Ta"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "16": {
+      "ordered_metals": [
+        "Hf",
+        "Ti"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "17": {
+      "ordered_metals": [
+        "Hf",
+        "V"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "18": {
+      "ordered_metals": [
+        "Hf",
+        "W"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 5,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "19": {
+      "ordered_metals": [
+        "Hf",
+        "Zr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "20": {
+      "ordered_metals": [
+        "Mn",
+        "Cr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "21": {
+      "ordered_metals": [
+        "Mn",
+        "Hf"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 4,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "22": {
+      "ordered_metals": [
+        "Mn",
+        "Mo"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "23": {
+      "ordered_metals": [
+        "Mn",
+        "Nb"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "24": {
+      "ordered_metals": [
+        "Mn",
+        "Sc"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "25": {
+      "ordered_metals": [
+        "Mn",
+        "Ta"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "26": {
+      "ordered_metals": [
+        "Mn",
+        "Ti"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "27": {
+      "ordered_metals": [
+        "Mn",
+        "V"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "28": {
+      "ordered_metals": [
+        "Mn",
+        "W"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "29": {
+      "ordered_metals": [
+        "Mn",
+        "Zr"
+      ],
+      "count": 10,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 3,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "30": {
+      "ordered_metals": [
+        "Mo",
+        "Cr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "31": {
+      "ordered_metals": [
+        "Mo",
+        "Hf"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "32": {
+      "ordered_metals": [
+        "Mo",
+        "Mn"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "33": {
+      "ordered_metals": [
+        "Mo",
+        "Nb"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "34": {
+      "ordered_metals": [
+        "Mo",
+        "Sc"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "35": {
+      "ordered_metals": [
+        "Mo",
+        "Ta"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 4,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "36": {
+      "ordered_metals": [
+        "Mo",
+        "Ti"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "37": {
+      "ordered_metals": [
+        "Mo",
+        "V"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "38": {
+      "ordered_metals": [
+        "Mo",
+        "W"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "39": {
+      "ordered_metals": [
+        "Mo",
+        "Zr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "40": {
+      "ordered_metals": [
+        "Nb",
+        "Cr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "41": {
+      "ordered_metals": [
+        "Nb",
+        "Hf"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "42": {
+      "ordered_metals": [
+        "Nb",
+        "Mn"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 4,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "43": {
+      "ordered_metals": [
+        "Nb",
+        "Mo"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "44": {
+      "ordered_metals": [
+        "Nb",
+        "Sc"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "45": {
+      "ordered_metals": [
+        "Nb",
+        "Ta"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "46": {
+      "ordered_metals": [
+        "Nb",
+        "Ti"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "47": {
+      "ordered_metals": [
+        "Nb",
+        "V"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "48": {
+      "ordered_metals": [
+        "Nb",
+        "W"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "49": {
+      "ordered_metals": [
+        "Nb",
+        "Zr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "50": {
+      "ordered_metals": [
+        "Sc",
+        "Cr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "51": {
+      "ordered_metals": [
+        "Sc",
+        "Hf"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "52": {
+      "ordered_metals": [
+        "Sc",
+        "Mn"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "53": {
+      "ordered_metals": [
+        "Sc",
+        "Mo"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "54": {
+      "ordered_metals": [
+        "Sc",
+        "Nb"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "55": {
+      "ordered_metals": [
+        "Sc",
+        "Ta"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "56": {
+      "ordered_metals": [
+        "Sc",
+        "Ti"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "57": {
+      "ordered_metals": [
+        "Sc",
+        "V"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "58": {
+      "ordered_metals": [
+        "Sc",
+        "W"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 5,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "59": {
+      "ordered_metals": [
+        "Sc",
+        "Zr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "60": {
+      "ordered_metals": [
+        "Ta",
+        "Cr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "61": {
+      "ordered_metals": [
+        "Ta",
+        "Hf"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "62": {
+      "ordered_metals": [
+        "Ta",
+        "Mn"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 16
+    },
+    "63": {
+      "ordered_metals": [
+        "Ta",
+        "Mo"
+      ],
+      "count": 11,
+      "has_al": false,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "64": {
+      "ordered_metals": [
+        "Ta",
+        "Nb"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "65": {
+      "ordered_metals": [
+        "Ta",
+        "Sc"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 16
+    },
+    "66": {
+      "ordered_metals": [
+        "Ta",
+        "Ti"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "67": {
+      "ordered_metals": [
+        "Ta",
+        "V"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "68": {
+      "ordered_metals": [
+        "Ta",
+        "W"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "69": {
+      "ordered_metals": [
+        "Ta",
+        "Zr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "70": {
+      "ordered_metals": [
+        "Ti",
+        "Cr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "71": {
+      "ordered_metals": [
+        "Ti",
+        "Hf"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "72": {
+      "ordered_metals": [
+        "Ti",
+        "Mn"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 16
+    },
+    "73": {
+      "ordered_metals": [
+        "Ti",
+        "Mo"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 16
+    },
+    "74": {
+      "ordered_metals": [
+        "Ti",
+        "Nb"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "75": {
+      "ordered_metals": [
+        "Ti",
+        "Sc"
+      ],
+      "count": 10,
+      "has_al": false,
+      "nonal_above_al_radius": 5,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "76": {
+      "ordered_metals": [
+        "Ti",
+        "Ta"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "77": {
+      "ordered_metals": [
+        "Ti",
+        "V"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "78": {
+      "ordered_metals": [
+        "Ti",
+        "W"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "79": {
+      "ordered_metals": [
+        "Ti",
+        "Zr"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 5,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "80": {
+      "ordered_metals": [
+        "V",
+        "Cr"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 5,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "81": {
+      "ordered_metals": [
+        "V",
+        "Hf"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "82": {
+      "ordered_metals": [
+        "V",
+        "Mn"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "83": {
+      "ordered_metals": [
+        "V",
+        "Mo"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 5,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "84": {
+      "ordered_metals": [
+        "V",
+        "Nb"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "85": {
+      "ordered_metals": [
+        "V",
+        "Sc"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "86": {
+      "ordered_metals": [
+        "V",
+        "Ta"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "87": {
+      "ordered_metals": [
+        "V",
+        "Ti"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "88": {
+      "ordered_metals": [
+        "V",
+        "W"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "89": {
+      "ordered_metals": [
+        "V",
+        "Zr"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 4,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "90": {
+      "ordered_metals": [
+        "W",
+        "Cr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "91": {
+      "ordered_metals": [
+        "W",
+        "Hf"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "92": {
+      "ordered_metals": [
+        "W",
+        "Mn"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "93": {
+      "ordered_metals": [
+        "W",
+        "Mo"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "94": {
+      "ordered_metals": [
+        "W",
+        "Nb"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "95": {
+      "ordered_metals": [
+        "W",
+        "Sc"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "96": {
+      "ordered_metals": [
+        "W",
+        "Ta"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "97": {
+      "ordered_metals": [
+        "W",
+        "Ti"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "98": {
+      "ordered_metals": [
+        "W",
+        "V"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 4,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "99": {
+      "ordered_metals": [
+        "W",
+        "Zr"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 4,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "100": {
+      "ordered_metals": [
+        "Zr",
+        "Cr"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "101": {
+      "ordered_metals": [
+        "Zr",
+        "Hf"
+      ],
+      "count": 11,
+      "has_al": true,
+      "nonal_above_al_radius": 5,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "102": {
+      "ordered_metals": [
+        "Zr",
+        "Mn"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "103": {
+      "ordered_metals": [
+        "Zr",
+        "Mo"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "104": {
+      "ordered_metals": [
+        "Zr",
+        "Nb"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "105": {
+      "ordered_metals": [
+        "Zr",
+        "Sc"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 17
+    },
+    "106": {
+      "ordered_metals": [
+        "Zr",
+        "Ta"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "107": {
+      "ordered_metals": [
+        "Zr",
+        "Ti"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "108": {
+      "ordered_metals": [
+        "Zr",
+        "V"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    },
+    "109": {
+      "ordered_metals": [
+        "Zr",
+        "W"
+      ],
+      "count": 12,
+      "has_al": true,
+      "nonal_above_al_radius": 6,
+      "nonal_below_al_radius": 5,
+      "eligible_same_role_donor_anchors": 18
+    }
+  }
+}

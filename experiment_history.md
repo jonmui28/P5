@@ -597,3 +597,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 137 completed both reviewed Locust stages on 1,298 calculated layered carbide recipes.** Intact structure averaged 90.84 meV/atom regret over assays 13–20 and 18.11 at assay 40, compared with 90.53 and 17.37 for the matched property-only direction. Only five of 24 starts met the structural pairing criterion. The directional intervention reached 0.67 of the eight highest composition-EI candidates per decision on average, and intact structure changed just 19 of 672 same-history decisions versus the matched property policy. The measured Al bond did not establish a practical gain. Broader transfer without a paid target-family Al reference is an open test.
 
 [Numbered report](experiments/0137-p5-max-a-direction.md)
+
+
+## Experiment 138 closed
+
+**Experiment 138 completed both reviewed Locust stages on 1,298 calculated layered carbides.** The donor weighting applied to every top-eight composition-EI candidate, and the pairing control passed on 22 of 24 starts. Intact bond weighting averaged 71.97 meV/atom regret across assays 13–20, versus 68.25 for property-only transfer and 67.16 for reassigned bond weights. The adjusted intact gain versus property transfer was −3.71 meV/atom [−13.97, 0.00]. At assay 40 the same three policies averaged 14.42, 15.16 and 13.68 meV/atom. Broader reach and an active control did not establish a practical gain from the acquired bond weights.
+
+[Numbered report](experiments/0138-p5-max-donor-transfer.md)

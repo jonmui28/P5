@@ -1,0 +1,171 @@
+{
+  "experiment": 138,
+  "n_rows": 1298,
+  "nominal_roster_file_sha256": "e8fc983eef436c6dcb8f42d0ee5124723e28344015c450e6676e43482c2c5a28",
+  "nominal_metadata_sha256": "cd5b3ad27a33777b16ac27b162fc32ecb3f084113da0dd76f9836c1b8a7fd58a",
+  "nominal_inputs_sha256": "d67af7a58c69b70b306ca63529f81036ae05309f8a0040f6be3ce98986d5fe8a",
+  "nominal_input_receipt_sha256": "544185ce634fc8761ad530bd299f8c01ac58d5c256601d399e79f77bb937d512",
+  "e137_nominal_support_receipt_sha256": "ec3d38e5d0e353781f528092bbbc386b41bff55c04a93b3bfc04bdde284c1e65",
+  "geometry_schedule_sha256": "25dce2380f2dc16c8648e39575605b63f27517c64a965dd5ceedc9058632d6f1",
+  "paired_families_per_start": 6,
+  "same_role_control_pairs_per_start": 3,
+  "panels": {
+    "all": {
+      "unpaid_recipes": {
+        "min": 1286,
+        "median": 1286.0,
+        "max": 1286
+      },
+      "unpaid_zero_al_radius_difference": {
+        "min": 101,
+        "median": 101.0,
+        "max": 101
+      },
+      "unpaid_nonzero_radius_difference": {
+        "min": 1185,
+        "median": 1185.0,
+        "max": 1185
+      },
+      "outside_donors_min_for_nonzero_candidates": {
+        "min": 5,
+        "median": 5.0,
+        "max": 5
+      },
+      "nonzero_candidates_with_five_external_donors": {
+        "min": 57,
+        "median": 58.5,
+        "max": 60
+      },
+      "nonzero_candidates_with_six_external_donors": {
+        "min": 1125,
+        "median": 1126.5,
+        "max": 1128
+      },
+      "nonzero_candidates_with_at_least_1_shared_role_external_donors": {
+        "min": 696,
+        "median": 717.5,
+        "max": 795
+      },
+      "nonzero_candidates_with_at_least_2_shared_role_external_donors": {
+        "min": 260,
+        "median": 344.0,
+        "max": 397
+      },
+      "nonzero_candidates_with_at_least_3_shared_role_external_donors": {
+        "min": 43,
+        "median": 73.0,
+        "max": 119
+      },
+      "nonzero_candidates_with_at_least_4_shared_role_external_donors": {
+        "min": 0,
+        "median": 11.0,
+        "max": 33
+      }
+    },
+    "headroom": {
+      "unpaid_recipes": {
+        "min": 1286,
+        "median": 1286.0,
+        "max": 1286
+      },
+      "unpaid_zero_al_radius_difference": {
+        "min": 101,
+        "median": 101.0,
+        "max": 101
+      },
+      "unpaid_nonzero_radius_difference": {
+        "min": 1185,
+        "median": 1185.0,
+        "max": 1185
+      },
+      "outside_donors_min_for_nonzero_candidates": {
+        "min": 5,
+        "median": 5.0,
+        "max": 5
+      },
+      "nonzero_candidates_with_five_external_donors": {
+        "min": 58,
+        "median": 59.0,
+        "max": 60
+      },
+      "nonzero_candidates_with_six_external_donors": {
+        "min": 1125,
+        "median": 1126.0,
+        "max": 1127
+      },
+      "nonzero_candidates_with_at_least_1_shared_role_external_donors": {
+        "min": 697,
+        "median": 718.5,
+        "max": 792
+      },
+      "nonzero_candidates_with_at_least_2_shared_role_external_donors": {
+        "min": 260,
+        "median": 345.5,
+        "max": 397
+      },
+      "nonzero_candidates_with_at_least_3_shared_role_external_donors": {
+        "min": 43,
+        "median": 64.0,
+        "max": 118
+      },
+      "nonzero_candidates_with_at_least_4_shared_role_external_donors": {
+        "min": 0,
+        "median": 11.0,
+        "max": 33
+      }
+    },
+    "reserved": {
+      "unpaid_recipes": {
+        "min": 1286,
+        "median": 1286.0,
+        "max": 1286
+      },
+      "unpaid_zero_al_radius_difference": {
+        "min": 101,
+        "median": 101.0,
+        "max": 101
+      },
+      "unpaid_nonzero_radius_difference": {
+        "min": 1185,
+        "median": 1185.0,
+        "max": 1185
+      },
+      "outside_donors_min_for_nonzero_candidates": {
+        "min": 5,
+        "median": 5.0,
+        "max": 5
+      },
+      "nonzero_candidates_with_five_external_donors": {
+        "min": 57,
+        "median": 58.0,
+        "max": 60
+      },
+      "nonzero_candidates_with_six_external_donors": {
+        "min": 1125,
+        "median": 1127.0,
+        "max": 1128
+      },
+      "nonzero_candidates_with_at_least_1_shared_role_external_donors": {
+        "min": 696,
+        "median": 716.0,
+        "max": 795
+      },
+      "nonzero_candidates_with_at_least_2_shared_role_external_donors": {
+        "min": 309,
+        "median": 343.5,
+        "max": 397
+      },
+      "nonzero_candidates_with_at_least_3_shared_role_external_donors": {
+        "min": 43,
+        "median": 73.0,
+        "max": 119
+      },
+      "nonzero_candidates_with_at_least_4_shared_role_external_donors": {
+        "min": 0,
+        "median": 11.0,
+        "max": 33
+      }
+    }
+  },
+  "scope": "Nominal nonzero correction and donor availability at the inherited starts. No measured values accessed."
+}

@@ -19,7 +19,7 @@
   ],
   "endpoint": "Confirmed simple regret at assay 40, with paired trajectories and prespecified early-budget summaries. Nominal composition is the control variable. Scientific archive inputs are public previously calculated data.",
   "status": "planning",
-  "next_experiment": 138,
+  "next_experiment": 139,
   "experiments": [
     {
       "number": 136,
@@ -66,6 +66,29 @@
       "report": "experiments/0137-p5-max-a-direction.md",
       "post_run_audit_sha256": "839251624c28a9972f20230d41477d5cb11370e6b41c0237fc11c81e3e0d9755",
       "closed_at": "2026-12-17T14:46:34+00:00"
+    },
+    {
+      "number": 138,
+      "status": "science_complete",
+      "reserved_at": "2026-12-17T14:54:04+00:00",
+      "review_passes": 2,
+      "plan_review_sha256": "d387487c7d3edacbad0b401d4d2304fd5099dfadf6191acac51abf27b3b41b9b",
+      "registration_sha256": "a40d4d027b542f7a1678ae808387a6bb13642fa870706e8746e791a3e219bbeb",
+      "jobs": [
+        {
+          "id": "192977",
+          "stage": "headroom",
+          "submitted_at": "2026-12-17T14:54:05+00:00"
+        },
+        {
+          "id": "192978",
+          "stage": "campaign",
+          "submitted_at": "2026-12-17T14:55:59+00:00"
+        }
+      ],
+      "report": "experiments/0138-p5-max-donor-transfer.md",
+      "post_run_audit_sha256": "cbc537ba526a88b16a69296a758a7ae319adc48cff590d6e687d228acb7b5dcc",
+      "closed_at": "2026-12-17T15:00:52+00:00"
     }
   ]
 }

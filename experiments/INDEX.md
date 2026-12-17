@@ -149,3 +149,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 145 | [Does censoring the unobserved phase improve composition search?](0145-p5-phase-censor-mechanism.md) | science_complete |
 | 146 | [Does a pilot structure-coverage rule transfer to AFLOW binary alloys?](0146-p5-aflow-pilot-selector.md) | science_complete |
 | 147 | [Can a shared phase Gaussian process improve composition search?](0147-p5-shared-phase-mixture.md) | science_complete |
+| 148 | [Can choosing assays for phase information improve composition optimization?](0148-p5-structural-information.md) | science_complete |

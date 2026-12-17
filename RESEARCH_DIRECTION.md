@@ -20,7 +20,13 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
-## Experiment 146 closed
+## Experiment 148 closed
+
+**Experiment 148 completed the bounded structural-information acquisition test.** Terminal estimates versus composition EI were +10.72 meV/atom on Li64, −3.24 on Li27, and +13.12 on AFLOW. The prespecified practical criterion was unmet on all rosters, and mean early regret was higher on every roster.
+
+[Numbered report](experiments/0148-p5-structural-information.md)
+
+## Experiment 147 closed
 
 **Experiment 147 completed the shared phase GP test on three archived rosters.** The measured-label approach missed the practical gain threshold on every roster. On AFLOW, an active phase-label reassignment achieved lower terminal regret than the measured labels.
 

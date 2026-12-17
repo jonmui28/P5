@@ -154,3 +154,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 150 | [Can prospective forecast feedback control when phase information influences optimization?](0150-p5-online-phase-trust.md) | science_complete |
 | 151 | [Can measured geometry identify the elemental substitutions that matter for optimization?](0151-p5-geometry-chemistry-metric.md) | science_complete |
 | 152 | [Does sampling paired phase and reward landscapes improve structural optimization?](0152-p5-joint-phase-thompson.md) | science_complete |
+| 153 | [Does acquired volume add value to an elemental metric already learned from property?](0153-p5-geometry-supplemented-metric.md) | science_complete |

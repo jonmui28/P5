@@ -1,0 +1,9 @@
+# Experiment 153 independent result review
+
+Locust job 193072 completed with exit 0:0. I verified the scheduler record, matching Locust output checksum, locked registration and plan, model files, and source tapes before reading the trajectories. I reproduced the paid observations and regret for 480 paths with 40 distinct assays each, all 96 exact recipe EI reference paths, and 2,688 same-history comparisons. An independent dense solver reproduced 135 proposals. I also reproduced the 24 multiplicity-adjusted paired intervals. Positive gains below mean lower regret for the geometry-supplemented method. [Execution receipt](execution_receipt.json) · [Registration](registration.json) · [Independent audit](independent_audit.json)
+
+At assay 40 on AFLOW, adding the geometry supplement to the property chemistry metric gave a point difference of −7.13 meV/atom against the matched property-only variant, with adjusted interval [−108.80, 89.82]. The full policy gained +160.30 [36.40, 334.80] against recipe EI and +57.60 [−92.84, 213.42] against the nominal control. Against property alone the average gain over assays 13–20 was +12.82 [−24.09, 57.82]. The benchmark difference therefore supports the combined policy over recipe EI on this AFLOW endpoint, with the source of that gain unresolved. [Paired assessment](assessment.json)
+
+Li64 gained +0.85 [0.005, 2.41] early against property alone, below the registered practical threshold of 20 meV/atom, and ended at −0.26 [−23.35, 28.08]. All 24 Li27 starts tied all controls at assay 40. No bank passed either registered full-policy efficacy decision. [Paired assessment](assessment.json)
+
+The matched reassignment was sufficiently active within 6/24 Li64, 2/24 Li27, and 26/48 AFLOW starts. All three fall below the registered 75% requirement for interpreting a null specificity comparison. [Independent audit](independent_audit.json)

@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 153 closed
+
+**Experiment 153 completed the geometry supplement to the property chemistry metric.** AFLOW terminal gain versus composition EI was 160.30 [36.40, 334.80] meV/atom. The geometry supplement showed no AFLOW gain over the same metric learned from property alone.
+
+[Numbered report](experiments/0153-p5-geometry-supplemented-metric.md)
+
 ## Experiment 152 closed
 
 **Experiment 152 completed the joint phase-and-reward Thompson sampling comparison.** AFLOW and Li64 had positive terminal estimates against composition EI, but matched recipe-only sampling explained the AFLOW point gain and nearly matched Li64. No registered practical gain was established.

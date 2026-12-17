@@ -1,0 +1,31 @@
+{
+  "experiment": 133,
+  "status": "completed_headroom_and_reserved_campaign",
+  "backend": "Local Windows, isolated Python environment",
+  "locust_ssh": "Connection reset before login during key exchange; no cluster job submitted",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "execution_threads": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1
+  },
+  "registration_sha256": "b6750db39ab18d8c3b816fd355fdb3ad874cc2c05c8db674ab8c641396b7ae09",
+  "e132_registration_sha256": "a90f8d0133a77c1a6d71edfd31f93505b8366fba758a7a566c9344dbf60d881b",
+  "dataset_sha256": "23bab82ae3960ca71ee8c1e8c0135aa669d6ac694eeecfc4331374f5bfe80106",
+  "frozen_worker_sha256": "61b772bc29c47e5724649574604ffd78a19b5c107aa15012e1a266826b248509",
+  "replay_driver_sha256": "08e4fef4a541490af01fd50580e5efe11b2efa4e3d7f40658d385b489106a824",
+  "independent_analyzer_sha256": "d24a39c0e61d1ab88c0ffde8fb6c65be600d74b3ba98e046ec840cd8675cb7aa",
+  "headroom_sha256": "df569649dff99a5c450d7e64064ff3fc873d481a6b700720d235a89db71b760c",
+  "headroom_gate_sha256": "149a69f7e205f5e9623980ac8a8547eca4058cb1427c0ec5207bcf6eaea7e556",
+  "campaign_sha256": "2b1412af96c8c7b82490c25ce9e54cf005939b47dcef002b67f3e7c8e44cb37a",
+  "summary_sha256": "4f88777a0331b835cf3c87b83e1dc8c77d9fffc800de04593eff59369cde5888",
+  "campaign_reproduced_byte_for_byte": true,
+  "qualification_exact_ei_decisions": 1344,
+  "campaign_exact_ei_decisions": 2688,
+  "campaign_counted_assays": 3840,
+  "campaign_file_mtime_utc": "2026-12-17T05:28:58.7268455Z"
+}

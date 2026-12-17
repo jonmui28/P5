@@ -134,3 +134,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 130 | [Physics prior and acquired lattice in Homm halide search](0130-p5-homm-physics-prior.md) | science_complete |
 | 131 | [Physics prior and acquired lattice in Yang composition search](0131-p5-yang-lattice-prior.md) | science_complete |
 | 132 | [Can predicted cell-shape regions prioritize high-performing recipes?](0132-p5-predicted-structure-regions.md) | science_complete |
+| 133 | [Do acquired cell-shape regions improve adaptive Yang search?](0133-p5-yang-adaptive-regions.md) | science_complete |

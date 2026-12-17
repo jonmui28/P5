@@ -1,0 +1,141 @@
+{
+  "experiment": 132,
+  "registration_sha256": "a90f8d0133a77c1a6d71edfd31f93505b8366fba758a7a566c9344dbf60d881b",
+  "source_doi": "10.1039/D3DD00015J",
+  "publisher_commit": "b84ed4decff4dda40f7e8eea46988824a62cd67a",
+  "workbook_sha256": "5ee941331477bb6038696c98e570846c3411b2e4b7216df5a4e6da0fabf7f862",
+  "parent_development_sha256": "6f230dc2fe8a94e1f5c503781f4ff80582562369fc88bc19c27aca525f2a3e99",
+  "development_sha256": "23bab82ae3960ca71ee8c1e8c0135aa669d6ac694eeecfc4331374f5bfe80106",
+  "source_worksheet": "PBE",
+  "observed_dc_excel_columns": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+  ],
+  "observed_dc_columns": [
+    "b",
+    "c",
+    "alpha",
+    "beta",
+    "gamma"
+  ],
+  "observed_dc_headers": [
+    "Deviation of Cubicity b axis",
+    "Deviation of Cubicity c axis",
+    "Deviation of Cubicity at alpha",
+    "Deviation of Cubicity at beta",
+    "Deviation of Cubicity at gamma"
+  ],
+  "observed_dc_units": "dimensionless fractional absolute relative deviations",
+  "equation_8": "Arithmetic mean of the five dimensionless components. The worker derives this per paid recipe.",
+  "source_unit_witness": {
+    "formula": "FAGeBr2.25Cl0.75",
+    "paper_deviation_percent_rounded": 16.4,
+    "workbook_b_axis_fraction": 0.1641328161536469
+  },
+  "development_rows": 76,
+  "canonical_workbook_row_indices": [
+    19,
+    339,
+    347,
+    18,
+    341,
+    17,
+    271,
+    16,
+    379,
+    393,
+    338,
+    15,
+    348,
+    473,
+    346,
+    14,
+    306,
+    305,
+    304,
+    13,
+    12,
+    342,
+    397,
+    11,
+    186,
+    270,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    273,
+    47,
+    48,
+    465,
+    464,
+    468,
+    345,
+    467,
+    466,
+    49,
+    302,
+    301,
+    272,
+    300,
+    209,
+    297,
+    211,
+    298,
+    50,
+    340,
+    381,
+    343,
+    51,
+    349,
+    52,
+    213,
+    208,
+    215,
+    212,
+    214,
+    207,
+    299,
+    216,
+    210,
+    303,
+    53,
+    337,
+    54,
+    472,
+    469,
+    470,
+    344,
+    471,
+    55
+  ],
+  "source_join": "Exact formula strings and normalized 14-component keys in frozen E129 order, with exact target parity.",
+  "archive_fields": {
+    "x": [
+      76,
+      14
+    ],
+    "formulas": [
+      76
+    ],
+    "y": [
+      76
+    ],
+    "observed_a": [
+      76
+    ],
+    "prior_a": [
+      76
+    ],
+    "observed_dc": [
+      76,
+      5
+    ]
+  },
+  "policy_scope": "Only nominal recipe inputs, paid cubicity and paid SLME enter E132 policy decisions."
+}

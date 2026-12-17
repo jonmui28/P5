@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 132: Can predicted cell-shape regions prioritize high-performing recipes?](0132-p5-predicted-structure-regions.md)
+[Experiment 133: Do acquired cell-shape regions improve adaptive Yang search?](0133-p5-yang-adaptive-regions.md)
 
 Recorded status: `science_complete`.
 

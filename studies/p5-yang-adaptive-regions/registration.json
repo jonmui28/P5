@@ -1,0 +1,88 @@
+{
+  "experiment": 133,
+  "question": "Can updating the frozen E132 deformation-region model after every counted assay improve confirmed adaptive regret on Yang?",
+  "source_experiment": 132,
+  "source_registration_sha256": "a90f8d0133a77c1a6d71edfd31f93505b8366fba758a7a566c9344dbf60d881b",
+  "frozen_worker_sha256": "61b772bc29c47e5724649574604ffd78a19b5c107aa15012e1a266826b248509",
+  "dataset_sha256": "23bab82ae3960ca71ee8c1e8c0135aa669d6ac694eeecfc4331374f5bfe80106",
+  "source_doi": "10.1039/D3DD00015J",
+  "publisher_commit": "b84ed4decff4dda40f7e8eea46988824a62cd67a",
+  "publisher_workbook_sha256": "5ee941331477bb6038696c98e570846c3411b2e4b7216df5a4e6da0fabf7f862",
+  "e129_development_sha256": "6f230dc2fe8a94e1f5c503781f4ff80582562369fc88bc19c27aca525f2a3e99",
+  "source_scope": "Same archived 76 public PBE pure-Cs compositions as E129/E131, exact ordered formula and recipe-ratio join. Maximize published spectroscopic limited maximum efficiency at 5 micrometers in absolute efficiency percentage points. The other 412 recipes are excluded.",
+  "structure_scope": "The paid structural readout is the author-defined average deviation from cubicity in Eq. 8, the arithmetic mean of five dimensionless absolute relative deviations of b, c, alpha, beta, gamma. Use the archived PBE workbook geometry columns E:I without filtering the roster. The measure describes calculated cell shape. It does not identify crystal phases or reconstruct diffraction. Optical, electronic and energetic columns are outside the policy inputs.",
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "seed": 13220261216,
+  "starts": 24,
+  "screen_starts": 24,
+  "campaign_starts": 24,
+  "qualification": {
+    "seed": 12920261216,
+    "starts": 24,
+    "distinct_starts": 21
+  },
+  "prior_experiment": {
+    "seed": 13120261216,
+    "starts": 24
+  },
+  "ionic_radius_angstrom": {
+    "Ca": 1.0,
+    "Sr": 1.18,
+    "Ba": 1.35,
+    "Ge": 0.73,
+    "Sn": 1.15,
+    "Pb": 1.19,
+    "Cl": 1.81,
+    "Br": 1.96,
+    "I": 2.2
+  },
+  "arms": [
+    "recipe",
+    "property_regions",
+    "structure_regions",
+    "rotated_structure_regions"
+  ],
+  "graph": {
+    "neighbors": 8,
+    "discount": 0.85,
+    "neutral_mass": 0.05,
+    "region_variance": 0.25
+  },
+  "model": "From E131's radius-augmented public feature distances make an undirected union of the eight nearest neighbors of each site, with Gaussian weights and scale equal to the median eighth-neighbor distance. Row normalize to P and compute S=(1−0.85)P(I−0.85P)^−1. A paid-only median divides readings into two regions, with labels 0 and 1 and ties 0.5. Propagate to probability p using (0.025 + sum S*labels)/(0.05 + sum S), with sums over paid sites. Build features for each paid recipe without its own label, recomputing the median without it; use all paid observations for predictions at candidates. The recipe baseline uses E131 radius-aware inputs, fixed Matérn lengths and training settings. Mapped arms add identical rank-one covariance 0.25 z z' with z=2p−1 and use shared recipe-only likelihood mixture weights for a given history. Property regions label paid SLME directly; structural regions label paid geometric deviation. The resulting GP scores are empirical predictions conditional on the protocol. Sort descending posterior mean for the screen. For conditional campaigns, apply mixture expected improvement using each augmented kernel's candidate diagonal.",
+  "pairing": "The rotated arm reassigns only paid cell-shape readings by half a cycle in canonical recipe-prior rank order while preserving the paid multiset. Sort by the E131 ionic lattice prior rounded to 12 decimals, then canonical site ID. Resolve graph-neighbor distance ties by the same precision and canonical site ID, with raw distances for weights. Its comparisons use the same paid sites and recorded properties. Check label movement and absolute predicted membership change on the unmeasured roster. No held-out label can enter a policy.",
+  "campaign_inference": {
+    "seed": 13220261218,
+    "draws": 30000,
+    "familywise_alpha": 0.05,
+    "early_practical_gain_pp": 2.0,
+    "terminal_harm_margin_pp": 2.0
+  },
+  "inherit": "Use byte-identical E132 policy functions and graph, constants, features, EI, scope and start RNG. In this separately registered study the legacy model string's screen sentence documents E132. Reopening or amending its screen is outside E133. Do not consult static ranking, map accuracy or E132's failed gate to release the new comparison.",
+  "initialization": "Reconstruct the exact 48 distinct E132 ordered starting sets without using property or cell shape. The first 24, previously used in the static screen, are the development panel for baseline-only adaptive headroom. The latter 24, previously reserved and never adaptively evaluated, are the efficacy panel. All new sets excluded the original 21 distinct E129 and 24 E131 memberships. Use the same ordered 12 counted recipe starts across four arms within each selected panel.",
+  "headroom_margin_pp": 2.0,
+  "headroom_inference": {
+    "early_margin_pp": 2.0,
+    "arms": [
+      "recipe",
+      "property_regions"
+    ],
+    "starts": 24
+  },
+  "headroom_rule": "Use E132's unchanged sequential EI on the two non-structural controls only, on the 24 development starts. Estimate per-arm mean confirmed simple regret over assays 13–20 and at assay 40. Open the four-policy reserved replay only if both controls have at least 2 SLME percentage points of mean early regret. This is an objective-ceiling feasibility screen, not a predictive ranking test. It uses the property tape and public recipes only. Report realized headroom on the efficacy panel separately, regardless of the scientific result.",
+  "pairing_adequacy": {
+    "min_starts": 18,
+    "min_steps": 9,
+    "min_label_moved_fraction": 0.3333333333333333,
+    "min_probability_shift": 0.05
+  },
+  "pairing_case": "On each intact structure trajectory, re-evaluate intact and rotated EI after the same paid history of each of 28 decisions and record change in choice, fraction of paid class labels changed, mean absolute difference in hidden membership probability. Count active decisions using move and probability thresholds. The active perturbation is an interpretation check for attributing a regret effect to correct pairing, never a launch condition. Independent rotated trajectories remain present.",
+  "campaign_rule": "The primary endpoint is confirmed simple regret averaged over counts 13–20. Report full confirmed trajectories and terminal regret at count 40. Predeclared improvement requires gain at least 2 SLME percentage points over both non-structural policies, simultaneous paired lower bounds above zero over each of all three comparators, adequate same-history pairing activity, and terminal adjusted lower bounds above −2 points against the two non-structural policies. Use 30,000 whole-start paired-bootstrap draws and Bonferroni simultaneous 95% intervals over three contrasts at two endpoints. Report failed criteria individually. Scope is a new adaptive comparison on one reused calculated bank, separate from E132's frozen static screen.",
+  "outcome_scope": "Calculated nominal-composition and cell-shape evidence only. Phase identity, raw XRD and independent material preparations are outside this benchmark."
+}

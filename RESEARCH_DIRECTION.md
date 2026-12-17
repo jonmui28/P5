@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 133 closed
+
+**Experiment 133 completed the reserved adaptive Yang replay.** With 24 matched starts and 40 assays, acquired cell-shape regions improved mean confirmed regret over assays 13–20 by 0.00779 SLME points versus radius-aware composition and 0.04518 versus the matched property-region policy. Both adjusted upper bounds were below the 2-point practical gain despite more than 4.5 points of baseline early regret. All 96 trajectories reached the archive optimum by assay 40. The active rotation changed 130 of 672 same-history choices. This closes the tested Yang scalar cell-shape branch and leaves the case for identifiable phase regions open.
+
+[Numbered report](experiments/0133-p5-yang-adaptive-regions.md)
+
 ## Experiment 132 closed
 
 **Experiment 132 completed a CAMEO-inspired held-out region screen on Yang.** After 12 counted observations, predicted cell-shape regions improved average precision by 0.00313 over radius-aware composition and 0.00287 over an equally flexible property-region model. The adjusted upper bounds were below the registered 0.05 gain. All four policies had 70.31% precision in their eight-recipe shortlists. The shape pairing control was active on 23 of 24 starts, but the learned deformation map had higher Brier error than a constant probability forecast on hidden labels. The 40-assay campaign did not advance. The result applies to predicted cell-shape regions in the reused calculated bank and leaves the benefit of identifiable phase regions open.

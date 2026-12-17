@@ -1,0 +1,267 @@
+{
+  "experiment": 144,
+  "registration_sha256": "cd1c1b4525cfdcb584916d3f867299a5feb6a1013b0e739e31506e3abc0ae466",
+  "dataset_sha256": "b8a13a98e0fde528672792d74b8c73418f81192cf400cb03bfaaf6acc2bf51fd",
+  "worker_sha256": "b705e0890bcd70282e76ae7a7ad50bcc3f95fc5ed302c5251301fb9bbd0edf90",
+  "headroom_sha256": "b0b3458cc86e0164973ff872cd6c1de7d7da8b1cd0a1aa5c7d4cbc960e91584a",
+  "baseline_regret": {
+    "recipe_ei": {
+      "early": 157.38799692252493,
+      "final": 9.446057191357857
+    },
+    "nominal_phase": {
+      "early": 160.48118629832325,
+      "final": 2.129940239197469
+    }
+  },
+  "qualifying_endpoints": [
+    "early"
+  ],
+  "continues": true,
+  "campaign_sha256": "1b84b1dd67a3556ed0f96bb92472f5c829b0597e959c6fac295a314bb05b3019",
+  "regret": {
+    "recipe_ei": {
+      "early": 155.08232091059176,
+      "final": 0.0,
+      "final_exact": 24,
+      "final_within20": 24,
+      "final_worst": 0.0
+    },
+    "nominal_phase": {
+      "early": 165.2588697384506,
+      "final": 3.2434267669752352,
+      "final_exact": 23,
+      "final_within20": 23,
+      "final_worst": 77.84224240740565
+    },
+    "masked_vec": {
+      "early": 154.7689076861812,
+      "final": 9.730280300925706,
+      "final_exact": 21,
+      "final_within20": 21,
+      "final_worst": 77.84224240740565
+    },
+    "measured_phase": {
+      "early": 154.901511717817,
+      "final": 9.730280300925706,
+      "final_exact": 21,
+      "final_within20": 21,
+      "final_worst": 77.84224240740565
+    },
+    "active_swap_phase": {
+      "early": 154.48884978105536,
+      "final": 9.730280300925706,
+      "final_exact": 21,
+      "final_within20": 21,
+      "final_worst": 77.84224240740565
+    }
+  },
+  "paired_gains": {
+    "measured_phase_vs_recipe_ei": {
+      "early": {
+        "mean": 0.18080919277475674,
+        "adjusted_interval": [
+          -7.759211234092295,
+          8.281110228151414
+        ]
+      },
+      "final": {
+        "mean": -9.730280300925706,
+        "adjusted_interval": [
+          -25.947414135801882,
+          0.0
+        ]
+      }
+    },
+    "measured_phase_vs_nominal_phase": {
+      "early": {
+        "mean": 10.3573580206336,
+        "adjusted_interval": [
+          -3.8962145738086194,
+          26.580864161726517
+        ]
+      },
+      "final": {
+        "mean": -6.4868535339504705,
+        "adjusted_interval": [
+          -25.947414135801882,
+          9.730280300925706
+        ]
+      }
+    },
+    "masked_vec_vs_recipe_ei": {
+      "early": {
+        "mean": 0.3134132244105749,
+        "adjusted_interval": [
+          -7.63364912589824,
+          8.432755675790272
+        ]
+      },
+      "final": {
+        "mean": -9.730280300925706,
+        "adjusted_interval": [
+          -25.947414135801882,
+          0.0
+        ]
+      }
+    },
+    "masked_vec_vs_nominal_phase": {
+      "early": {
+        "mean": 10.489962052269417,
+        "adjusted_interval": [
+          -3.7690010722680776,
+          26.732368435560392
+        ]
+      },
+      "final": {
+        "mean": -6.4868535339504705,
+        "adjusted_interval": [
+          -25.947414135801882,
+          9.730280300925706
+        ]
+      }
+    },
+    "measured_phase_vs_masked_vec": {
+      "early": {
+        "mean": -0.13260403163581813,
+        "adjusted_interval": [
+          -0.6630201581790907,
+          0.0
+        ]
+      },
+      "final": {
+        "mean": 0.0,
+        "adjusted_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "measured_phase_vs_active_swap_phase": {
+      "early": {
+        "mean": -0.41266193676162644,
+        "adjusted_interval": [
+          -2.063309683808132,
+          0.0
+        ]
+      },
+      "final": {
+        "mean": 0.0,
+        "adjusted_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "adequacy": {
+    "active": {
+      "per_start": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "adequate_steps": 0,
+      "adequate_starts": 0,
+      "adequate": false
+    },
+    "active_under_legacy_criterion": {
+      "per_start": [
+        0,
+        0,
+        0,
+        22,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "adequate_steps": 25,
+      "adequate_starts": 1
+    },
+    "prior_under_legacy_criterion": {
+      "per_start": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "adequate_steps": 0,
+      "adequate_starts": 0
+    },
+    "active_choice_changes": 22,
+    "masked_choice_changes": 18,
+    "active_edges": 581,
+    "active_edges_outside_prior_locality": 385,
+    "mean_active_edge_distance": 0.6866693178092338
+  },
+  "decision": {
+    "final": {
+      "measured_phase": false,
+      "masked_vec": false,
+      "specific_phase_identity": false
+    },
+    "early": {
+      "measured_phase": false,
+      "masked_vec": false,
+      "specific_phase_identity": false
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "experiment": 144,
+  "registration_sha256": "cd1c1b4525cfdcb584916d3f867299a5feb6a1013b0e739e31506e3abc0ae466",
+  "plan_review_sha256": "5a1d0c984569c0170db3f48a5b867c25c47ecd5f9a1a946ddce8729b0c43b4e7",
+  "geometry_tape_sha256": "5556d96cdc5db493c6ba43ff38198ee64e6b0633d7f9bfa246372c6cadc69504",
+  "geometry_classification_receipt_sha256": "aac8459f0869174f3edb45d6ed221ba03d549f28f8ea968e34f71ca767e3805a",
+  "source_records": 1936,
+  "initial_classified_as_nominal": {
+    "bcc": 968,
+    "fcc": 968
+  },
+  "relaxed_pair_calls": {
+    "bcc / bcc": 26,
+    "bcc / fcc": 222,
+    "unknown / fcc": 354,
+    "unknown / unknown": 288,
+    "bcc / unknown": 13,
+    "fcc / fcc": 63,
+    "unknown / bcc": 1,
+    "fcc / unknown": 1
+  },
+  "distinct_pair_recipes": 222,
+  "potential_initial_support": {
+    "headroom": {
+      "recognized_count_histogram": {
+        "1": 1,
+        "2": 5,
+        "3": 6,
+        "4": 1,
+        "5": 7,
+        "6": 4
+      },
+      "at_least_eight_resolved_recipes": 0
+    },
+    "campaign": {
+      "recognized_count_histogram": {
+        "2": 1,
+        "3": 6,
+        "4": 8,
+        "5": 6,
+        "6": 3
+      },
+      "at_least_eight_resolved_recipes": 0
+    }
+  },
+  "formation_energy_values_accessed": false
+}

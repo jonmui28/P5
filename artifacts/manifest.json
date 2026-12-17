@@ -666,6 +666,12 @@
       "bytes": 1975094,
       "sha256": "d91cbdf544d9d6666afaa578f2a86b8cc537878b2633b3ad566453f356947aeb",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0144-p5-alloy-phase-replication.zip",
+      "bytes": 4223709,
+      "sha256": "56a7a7decc4fab569ef656618fe11af37351e701c06f066c45d7cb501dabfa51",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -13628,6 +13634,151 @@
       "path": "studies/p5-tmd-phase-replication/sealed_source_receipt.json",
       "bytes": 1430,
       "sha256": "3c4621d09bc5b8e6ebd57edd5c28a97eb0da4d03284149c3671d228b4d80192f"
+    },
+    {
+      "path": "experiments/0144-p5-alloy-phase-replication.md",
+      "bytes": 4886,
+      "sha256": "3498f95b4142dd26ac4d800d5ae2e7913a5f9202ef76bb399f7d6a576fda4fd4"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/FINDINGS.md",
+      "bytes": 4094,
+      "sha256": "5be983790062bb4ab0e421f2a2f963a5144c8d0d041c055e9a9df771b9d1b3ba"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/STATUS.md",
+      "bytes": 451,
+      "sha256": "0d6095eace2b300b07bd47778da86cf20871678df5c11ce5d54cc85c43d490a8"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/POST_RUN_REVIEW.md",
+      "bytes": 3710,
+      "sha256": "58682a4097902904e6b383d0e4cff1f427a7ecd60d09cfc6c6779a18c33b1f2e"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/PLAN_REVIEW.md",
+      "bytes": 5988,
+      "sha256": "5a1d0c984569c0170db3f48a5b867c25c47ecd5f9a1a946ddce8729b0c43b4e7"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/GEOMETRY_STAGE_REVIEW.md",
+      "bytes": 2226,
+      "sha256": "3bb971221a7823694e0eb88e45263127db2a21832f40877df0d8873735fc8124"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/SOURCE_QUALIFICATION.md",
+      "bytes": 4139,
+      "sha256": "860db32bb10dfa1ebc8854aa391382271796171e83cbad5f34f4bee610d7e967"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/execution_receipt.json",
+      "bytes": 1477,
+      "sha256": "10e0bb3e11b88db8da6543dcb92e60729e89ee3d0c6f2e64c442c7c33c4fed9c"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/assessment.json",
+      "bytes": 5706,
+      "sha256": "e13c45e3c42910cc27285be975e73e31bf3c68dcd74218396589a98b3532170b"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/analyze.py",
+      "bytes": 8006,
+      "sha256": "7869c9acf0128ef04eed14a8a7047812518a340b109fdd2f95682cd03a952253"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/audit_geometry_stage.py",
+      "bytes": 3471,
+      "sha256": "7d6723b4ba69ca3a26c219dc73972542f98a778d0ff68f2f488c3c00c59c304c"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/cohort_overlap_receipt.json",
+      "bytes": 810,
+      "sha256": "740d62a65861a790d8ebfb4d6f992bf3c92bb3bd0395610f0a1a922d042f27fe"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/geometry_classification_receipt.json",
+      "bytes": 1909,
+      "sha256": "aac8459f0869174f3edb45d6ed221ba03d549f28f8ea968e34f71ca767e3805a"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/geometry_clearance.json",
+      "bytes": 561,
+      "sha256": "d910a434db7ecf3ac962f77639d2186c7fc05e5ba30ae60595202ca9a11ae9b1"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/geometry_preflight.json",
+      "bytes": 2703,
+      "sha256": "da091dd97777db43bf82258f11587472a9be09f958eec9baeed6bd01ef44f002"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/headroom_gate.json",
+      "bytes": 687,
+      "sha256": "69aed861955349fafe1059b3172afce1acc7d10998c0ec7cca67b3907367d8c0"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/independent_audit.py",
+      "bytes": 18459,
+      "sha256": "deddd8451ff942c6b408afd36053dfad40f9ad9b532cf6944b3600f9cbb78202"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/independent_campaign_audit.json",
+      "bytes": 6001,
+      "sha256": "69fd612540c491602f4dbc16342c5a13435603a3cac6c8ec90d4faa8faf58899"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/independent_geometry_audit.json",
+      "bytes": 1302,
+      "sha256": "7dc8449a826a295469e5c80e34a54b00f96c24ab0397cc9d67fc1633de9d1bc5"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/independent_headroom_audit.json",
+      "bytes": 916,
+      "sha256": "185e518c25f2b2d61184b076b83c88633980a2cc9c521ca7264e304bc5239326"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/independent_nominal_audit.json",
+      "bytes": 870,
+      "sha256": "1d761ef18257f4e0c2bd4f2b61d154e07d02997fdfabc35d2c6bbe16127e5cf1"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/nominal_input_receipt.json",
+      "bytes": 1102,
+      "sha256": "d260ccea019c862d30cd0fb44e087f24d01395db525386e8c26412ba699b554b"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/nominal_roster.json",
+      "bytes": 493769,
+      "sha256": "27955bd47b4206b2a8018b442ae75473e7f773b28282b11c7eff546ff287631b"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/phase_geometry.py",
+      "bytes": 6689,
+      "sha256": "587cbc504407723be7e7ae4cacb8304b1cfcbda2eea05cb05fe8d1b4d1eeef9d"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/phase_support_audit.json",
+      "bytes": 1635,
+      "sha256": "bada3605c573caf30f2030335ddd9b49baa97052804f38db0c93cc2abae82a1d"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/prepare.py",
+      "bytes": 15399,
+      "sha256": "f5ca60d63e1e0a8bcf81125397d599cb5605fee4baa11fc9182633e0b62ae20f"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/registration.json",
+      "bytes": 5690,
+      "sha256": "cd1c1b4525cfdcb584916d3f867299a5feb6a1013b0e739e31506e3abc0ae466"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/source_pair_qualification.json",
+      "bytes": 3286,
+      "sha256": "01bb00a99521021409ad51d63cc0c950312abd11bdeda09395f60c3f965f8320"
+    },
+    {
+      "path": "studies/p5-alloy-phase-replication/selected_source_pairs_receipt.json",
+      "bytes": 1699,
+      "sha256": "c9e7d5b0391134490be5d390ca772ef4b6540ca2675f842c7355b3b4e132d9b5"
     }
   ],
   "archive_hash_algorithm": "sha256",

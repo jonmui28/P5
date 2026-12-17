@@ -1,0 +1,65 @@
+{
+  "bank_counts": {
+    "-1": 746,
+    "0": 113,
+    "1": 109
+  },
+  "paid_prefixes": {
+    "initial": {
+      "prefixes": 24,
+      "min_known": 2,
+      "max_known": 6,
+      "median_known": 4.0,
+      "both_classes": 18,
+      "at_least_two_per_class": 8,
+      "at_least_eight_known": 0,
+      "effective_four": 0,
+      "at_least_two_swaps": 0,
+      "ei_shift_floor": 0,
+      "active_choice_changes": 0,
+      "matched_choice_changes": 0
+    },
+    "early_decisions": {
+      "prefixes": 192,
+      "min_known": 2,
+      "max_known": 7,
+      "median_known": 4.0,
+      "both_classes": 144,
+      "at_least_two_per_class": 64,
+      "at_least_eight_known": 0,
+      "effective_four": 0,
+      "at_least_two_swaps": 8,
+      "ei_shift_floor": 0,
+      "active_choice_changes": 3,
+      "matched_choice_changes": 2
+    },
+    "all": {
+      "prefixes": 672,
+      "min_known": 2,
+      "max_known": 7,
+      "median_known": 4.0,
+      "both_classes": 533,
+      "at_least_two_per_class": 235,
+      "at_least_eight_known": 0,
+      "effective_four": 0,
+      "at_least_two_swaps": 48,
+      "ei_shift_floor": 0,
+      "active_choice_changes": 22,
+      "matched_choice_changes": 18
+    },
+    "last_decision": {
+      "prefixes": 24,
+      "min_known": 3,
+      "max_known": 7,
+      "median_known": 4.0,
+      "both_classes": 21,
+      "at_least_two_per_class": 9,
+      "at_least_eight_known": 0,
+      "effective_four": 0,
+      "at_least_two_swaps": 2,
+      "ei_shift_floor": 0,
+      "active_choice_changes": 3,
+      "matched_choice_changes": 2
+    }
+  }
+}

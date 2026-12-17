@@ -62,6 +62,12 @@ The campaign audit found isolated measured wins with no confirmed practical recu
 
 Experiment 124 tested shared and scan-specific spectral factors and evaluated hidden-scan transfer. Experiment 125 tested a frozen property-free PIMA encoder. PIMA remains a candidate when a proposal identifies a distinct mechanism or validation question. [Experiment 124](experiments/0124-p5-shared-private-xrd-latent.md) · [Experiment 125](experiments/0125-p5-frozen-property-free-pima.md)
 
+## Experiment 144 closed
+
+**Experiment 144 completed the early-window transfer test on 968 paired alloy compositions.** Intact phase and geometry-availability coding gained 0.18 and 0.31 meV/atom over composition EI, respectively. Their adjusted upper bounds were 8.28 and 8.43, below the registered practical gain of 20. The terminal endpoint lacked headroom in the development runs. No paid history had enough recognized labels to make the exact-phase reassignment adequate.
+
+[Numbered report](experiments/0144-p5-alloy-phase-replication.md)
+
 ## Experiment 143 closed
 
 **Experiment 143 completed its independently reviewed qualification on 126 dichalcogenide recipes.** Both composition baselines averaged 5.06 meV/atom confirmed regret across assays 13–20 and reached the exact optimum by assay 40 in all 24 starting panels. The predeclared 20 meV/atom minimum headroom condition did not pass, so this archive did not test the reserved structural policies.

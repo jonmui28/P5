@@ -145,3 +145,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 141 | [Can measured phase identity improve search across competing alloy structures?](0141-p5-censored-phase-ei.md) | science_complete |
 | 142 | [Does phase identity explain the terminal search improvement?](0142-p5-phase-attribution.md) | science_complete |
 | 143 | [Does availability-aware phase optimization transfer to dichalcogenides?](0143-p5-tmd-phase-replication.md) | science_complete |
+| 144 | [Does availability-aware phase optimization transfer to a larger paired alloy roster?](0144-p5-alloy-phase-replication.md) | science_complete |

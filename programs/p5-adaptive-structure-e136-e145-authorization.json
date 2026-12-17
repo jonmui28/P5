@@ -19,7 +19,7 @@
   ],
   "endpoint": "Confirmed simple regret at assay 40, with paired trajectories and prespecified early-budget summaries. Nominal composition is the control variable. Scientific archive inputs are public previously calculated data.",
   "status": "planning",
-  "next_experiment": 144,
+  "next_experiment": 145,
   "experiments": [
     {
       "number": 136,
@@ -194,6 +194,29 @@
       "report": "experiments/0143-p5-tmd-phase-replication.md",
       "post_run_audit_sha256": "99ba126a1ae4d6c94b5b263a5ae2ddf5efe5821f6f3ce9d2e4d32787379dffaf",
       "closed_at": "2026-12-17T16:23:30+00:00"
+    },
+    {
+      "number": 144,
+      "status": "science_complete",
+      "reserved_at": "2026-12-17T16:29:33+00:00",
+      "review_passes": 2,
+      "plan_review_sha256": "5a1d0c984569c0170db3f48a5b867c25c47ecd5f9a1a946ddce8729b0c43b4e7",
+      "registration_sha256": "cd1c1b4525cfdcb584916d3f867299a5feb6a1013b0e739e31506e3abc0ae466",
+      "jobs": [
+        {
+          "id": "192995",
+          "stage": "headroom",
+          "submitted_at": "2026-12-17T16:29:34+00:00"
+        },
+        {
+          "id": "192996",
+          "stage": "campaign",
+          "submitted_at": "2026-12-17T16:31:05+00:00"
+        }
+      ],
+      "report": "experiments/0144-p5-alloy-phase-replication.md",
+      "post_run_audit_sha256": "58682a4097902904e6b383d0e4cff1f427a7ecd60d09cfc6c6779a18c33b1f2e",
+      "closed_at": "2026-12-17T16:34:47+00:00"
     }
   ]
 }

@@ -1,0 +1,70 @@
+{
+  "experiment": 144,
+  "n_rows": 968,
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "nominal_roster_file_sha256": "27955bd47b4206b2a8018b442ae75473e7f773b28282b11c7eff546ff287631b",
+  "source_pair_qualification_sha256": "01bb00a99521021409ad51d63cc0c950312abd11bdeda09395f60c3f965f8320",
+  "radii_receipt_sha256": "1ad29ae71b4638ff83b9fac13cf00adf61fd87f6316b8e138f51b0372ffd79ce",
+  "nominal_inputs_sha256": "67757d4d0cce4d593ebde83706375cf05b53d24d29af9ab78c64233af947018f",
+  "prepare_sha256": "f5ca60d63e1e0a8bcf81125397d599cb5605fee4baa11fc9182633e0b62ae20f",
+  "phase_geometry_sha256": "587cbc504407723be7e7ae4cacb8304b1cfcbda2eea05cb05fe8d1b4d1eeef9d",
+  "nominal_input_receipt_sha256": "d260ccea019c862d30cd0fb44e087f24d01395db525386e8c26412ba699b554b",
+  "worker_sha256": "b705e0890bcd70282e76ae7a7ad50bcc3f95fc5ed302c5251301fb9bbd0edf90",
+  "frozen_worker_sha256": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+  "attribution_worker_sha256": "c49b127df9894ad9cf5c0a84447d49413ce2055d73da0e103a82e3258b9381fe",
+  "geometry_preflight_sha256": "da091dd97777db43bf82258f11587472a9be09f958eec9baeed6bd01ef44f002",
+  "preflight_sha256": "f4a16b9228470332e4854c03cddbd29f5ab61391cea570262e4f3f148f8ede36",
+  "analyzer_sha256": "7869c9acf0128ef04eed14a8a7047812518a340b109fdd2f95682cd03a952253",
+  "attribution_analysis_sha256": "16e2b80bf8b202738fb42d56536edf30172c24754a56f60c352dd80d017bc157",
+  "cohort_overlap_receipt_sha256": "740d62a65861a790d8ebfb4d6f992bf3c92bb3bd0395610f0a1a922d042f27fe",
+  "nominal_recipe_count": 968,
+  "panels_sha256": "c67c47545f73623b25ee2a4b4867b24095a253e7c72a7d6c3a4356c3c8c91279",
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "seed": 14420261217,
+  "starts": 24,
+  "phase": {
+    "blend_count": 6
+  },
+  "arms": [
+    "recipe_ei",
+    "nominal_phase",
+    "masked_vec",
+    "measured_phase",
+    "active_swap_phase"
+  ],
+  "headroom_margin": 20.0,
+  "headroom_endpoints": [
+    "early",
+    "final"
+  ],
+  "inference": {
+    "bootstrap_draws": 30000,
+    "bootstrap_seed": 14420261218,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20.0,
+    "companion_harm_margin_mev_atom": 20.0
+  },
+  "pairing": {
+    "min_swaps": 2,
+    "min_effective_labels": 4,
+    "min_effective_fraction": 0.2,
+    "min_mean_ei_shift": 0.01,
+    "min_active_steps": 5,
+    "min_active_starts": 18
+  },
+  "source_doi": "10.1039/D4TA00982G",
+  "data_doi": "10.5281/zenodo.10854500",
+  "source_scope": "Enroll all 968 exact matched ternary compositions across 35 chemical systems from the public Li and Hattrick-Simpers FCC/BCC SQS archive at 27 ions and recorded 4 × 4 × 4 k mesh. Freeze one archived record for each nominal composition and starting parent using the lowest lexical publisher FID before geometry or energy decoding. Retain every frozen composition regardless of target or coordination.",
+  "archive_overlap": "This is a same-source transfer to a larger recipe roster. E141 used 64 ions and recorded 3 × 3 × 3 k mesh. E144 and E141 share 10 element systems but have zero exact nominal fraction or source FID overlap. All 968 exact E144 nominal recipes and selected FCC FIDs overlap E140. Each corresponding BCC FID is additional to E140. E144 evaluates the two-start lower formation-energy envelope, whereas E140 evaluated the selected FCC record alone. The observations come from one study and overlapping alloy element systems, so laboratory and materials-family generalization remains open.",
+  "target": "Maximize negative 1,000 times the lower signed published formation energy in each fixed BCC/FCC pair, in meV/atom. Each counted composition uses two archived relaxations. Every policy gets the identical form of scalar reward. Structural policies see only the winner's geometric coordination when the two corresponding relaxed geometries are confidently distinct and the archived energies are unequal. Neither source winning parent nor losing energy or structure is available to the policy.",
+  "geometry": "Use byte-identical parent-blind E141 local coordination code and the same fixed radial, angular and 80 percent site consensus rules. Audit all frozen geometry pairs and their support before energies are decoded. The initial parent identity is a QA comparison only. Preserve ambiguous, same-coordination and tied rows as unknown after their counted assay. They remain eligible in every arm.",
+  "mechanism": "Transfer only the frozen E141 likelihood and E142 controls. The availability-matched arm uses the same usable paid rows with public VEC labels. The phase reassignment preserves usable rows and class balance and maximizes effective label changes after global phase-name inversion with minimum nominal distance at that cardinality. No true class or structural availability of unpaid recipes is visible.",
+  "inference_scope": "Freeze the 24 headroom and 24 reserved starts. Both actual recipe-only policy baselines must demonstrate at least 20 meV/atom mean regret at the same registered endpoint before the reserved campaign runs. Primary terminal regret is at assay 40; early companion averages assays 13–20. Six matched paired comparisons at the two endpoints are adjusted jointly by Bonferroni. Practical gain requires mean at least 20 and positive adjusted lower bounds against both baselines, and both companion lower bounds at least −20. Phase identity additionally requires positive adjusted lower bounds over the availability-matched and active-reassignment controls and active adequacy. A weak control leaves specificity unresolved and does not invalidate the locked baseline contrasts."
+}

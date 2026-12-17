@@ -1,0 +1,50 @@
+{
+  "experiment": 144,
+  "n_rows": 968,
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "nominal_roster_file_sha256": "27955bd47b4206b2a8018b442ae75473e7f773b28282b11c7eff546ff287631b",
+  "source_pair_qualification_sha256": "01bb00a99521021409ad51d63cc0c950312abd11bdeda09395f60c3f965f8320",
+  "radii_receipt_sha256": "1ad29ae71b4638ff83b9fac13cf00adf61fd87f6316b8e138f51b0372ffd79ce",
+  "nominal_inputs_sha256": "67757d4d0cce4d593ebde83706375cf05b53d24d29af9ab78c64233af947018f",
+  "phase_geometry_sha256": "587cbc504407723be7e7ae4cacb8304b1cfcbda2eea05cb05fe8d1b4d1eeef9d",
+  "prepare_sha256": "f5ca60d63e1e0a8bcf81125397d599cb5605fee4baa11fc9182633e0b62ae20f",
+  "nominal_input_receipt_sha256": "d260ccea019c862d30cd0fb44e087f24d01395db525386e8c26412ba699b554b",
+  "registration_sha256": "cd1c1b4525cfdcb584916d3f867299a5feb6a1013b0e739e31506e3abc0ae466",
+  "plan_review_sha256": "5a1d0c984569c0170db3f48a5b867c25c47ecd5f9a1a946ddce8729b0c43b4e7",
+  "archive_parent_order": [
+    "bcc",
+    "fcc"
+  ],
+  "classifier_thresholds": {
+    "bcc_g8_min": 0.075,
+    "bcc_g12_max": 0.06,
+    "fcc_g12_min": 0.15,
+    "fcc_g8_max": 0.06,
+    "antipodal_cosine_max": -0.95,
+    "bcc_opposing_bonds_min": 6,
+    "fcc_opposing_bonds_min": 10,
+    "atom_consensus_min": 0.8
+  },
+  "geometry_tape_sha256": "5556d96cdc5db493c6ba43ff38198ee64e6b0633d7f9bfa246372c6cadc69504",
+  "n_pairs_with_two_distinct_classified_geometries": 222,
+  "initial_agreement_counts": {
+    "bcc": 968,
+    "fcc": 968
+  },
+  "relaxed_pair_geometry_counts_bcc_start_first": {
+    "bcc / bcc": 26,
+    "bcc / fcc": 222,
+    "bcc / unknown": 13,
+    "fcc / fcc": 63,
+    "fcc / unknown": 1,
+    "unknown / bcc": 1,
+    "unknown / fcc": 354,
+    "unknown / unknown": 288
+  },
+  "phase_label_values": {
+    "-1": "unknown",
+    "0": "bcc",
+    "1": "fcc"
+  },
+  "formation_energy_values_accessed": false
+}

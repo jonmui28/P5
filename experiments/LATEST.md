@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 143: Does availability-aware phase optimization transfer to dichalcogenides?](0143-p5-tmd-phase-replication.md)
+[Experiment 144: Does availability-aware phase optimization transfer to a larger paired alloy roster?](0144-p5-alloy-phase-replication.md)
 
 Recorded status: `science_complete`.
 

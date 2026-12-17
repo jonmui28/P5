@@ -1,0 +1,153 @@
+{
+  "source": "https://zenodo.org/api/records/10854500/files/hea.2023-04-06.csv/content",
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "source_header": [
+    "fid",
+    "reduced_formula",
+    "chemical_system",
+    "lattice",
+    "nelements",
+    "NIONS",
+    "space_group_number",
+    "volume_per_atom",
+    "pressure",
+    "stress",
+    "e_per_atom",
+    "Ef_per_atom",
+    "e_above_hull",
+    "magmom",
+    "charge",
+    "structure_ini_as_dict",
+    "structure_as_dict",
+    "kpt"
+  ],
+  "deduplication": "lowest lexical fid within parent, fixed site count, mesh and exact nominal composition",
+  "selection_fields": [
+    "fid",
+    "reduced_formula",
+    "chemical_system",
+    "lattice",
+    "nelements",
+    "NIONS",
+    "kpt"
+  ],
+  "presence_only_fields": [
+    "structure_ini_as_dict",
+    "structure_as_dict",
+    "Ef_per_atom"
+  ],
+  "outcome_values_decoded": false,
+  "cohorts": [
+    {
+      "n_sites": 27,
+      "kmesh": [
+        4,
+        4,
+        4
+      ],
+      "n_compositions": 968,
+      "n_chemical_systems": 35,
+      "pair_multiplicity": {
+        "1 FCC / 1 BCC": 689,
+        "1 FCC / 2 BCC": 2,
+        "2 FCC / 1 BCC": 5,
+        "2 FCC / 2 BCC": 272
+      },
+      "matched_source_rows_missing_fields": {
+        "fcc": 0,
+        "bcc": 0
+      },
+      "nominal_roster": "paired_27_nominal_roster.json",
+      "nominal_roster_sha256": "27955bd47b4206b2a8018b442ae75473e7f773b28282b11c7eff546ff287631b",
+      "ordered_pair_ids_sha256": "0cdf1a614a29468fcfba65e22d380278f89ae67a145643603ab39c37d62722a9"
+    },
+    {
+      "n_sites": 64,
+      "kmesh": [
+        3,
+        3,
+        3
+      ],
+      "n_compositions": 281,
+      "n_chemical_systems": 31,
+      "pair_multiplicity": {
+        "1 FCC / 1 BCC": 281
+      },
+      "matched_source_rows_missing_fields": {
+        "fcc": 0,
+        "bcc": 0
+      },
+      "nominal_roster": "paired_64_nominal_roster.json",
+      "nominal_roster_sha256": "03a300601809d0d3be183d315615e8d9dbf9f1f870879ebfe62ea1b2436e7a56",
+      "ordered_pair_ids_sha256": "f2ec0521fbe4d7424f064a87fc596cfd5de47f5e285b27aa56682d4c5fd7944c"
+    }
+  ],
+  "candidate_mesh_groups": [
+    {
+      "parent": "bcc",
+      "n_sites": 27,
+      "kmesh": [
+        3,
+        4,
+        4
+      ],
+      "nominal_source_rows": 3,
+      "nominal_compositions": 3
+    },
+    {
+      "parent": "bcc",
+      "n_sites": 27,
+      "kmesh": [
+        4,
+        3,
+        4
+      ],
+      "nominal_source_rows": 2,
+      "nominal_compositions": 2
+    },
+    {
+      "parent": "bcc",
+      "n_sites": 27,
+      "kmesh": [
+        4,
+        4,
+        4
+      ],
+      "nominal_source_rows": 1247,
+      "nominal_compositions": 973
+    },
+    {
+      "parent": "bcc",
+      "n_sites": 64,
+      "kmesh": [
+        3,
+        3,
+        3
+      ],
+      "nominal_source_rows": 387,
+      "nominal_compositions": 387
+    },
+    {
+      "parent": "fcc",
+      "n_sites": 27,
+      "kmesh": [
+        4,
+        4,
+        4
+      ],
+      "nominal_source_rows": 1253,
+      "nominal_compositions": 975
+    },
+    {
+      "parent": "fcc",
+      "n_sites": 64,
+      "kmesh": [
+        3,
+        3,
+        3
+      ],
+      "nominal_source_rows": 410,
+      "nominal_compositions": 410
+    }
+  ]
+}

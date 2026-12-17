@@ -1,0 +1,33 @@
+{
+  "experiment": 144,
+  "n_rows": 968,
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "nominal_roster_file_sha256": "27955bd47b4206b2a8018b442ae75473e7f773b28282b11c7eff546ff287631b",
+  "source_pair_qualification_sha256": "01bb00a99521021409ad51d63cc0c950312abd11bdeda09395f60c3f965f8320",
+  "radii_receipt_sha256": "1ad29ae71b4638ff83b9fac13cf00adf61fd87f6316b8e138f51b0372ffd79ce",
+  "nominal_inputs_sha256": "67757d4d0cce4d593ebde83706375cf05b53d24d29af9ab78c64233af947018f",
+  "phase_geometry_sha256": "587cbc504407723be7e7ae4cacb8304b1cfcbda2eea05cb05fe8d1b4d1eeef9d",
+  "prepare_sha256": "f5ca60d63e1e0a8bcf81125397d599cb5605fee4baa11fc9182633e0b62ae20f",
+  "nominal_input_receipt_sha256": "d260ccea019c862d30cd0fb44e087f24d01395db525386e8c26412ba699b554b",
+  "registration_sha256": "cd1c1b4525cfdcb584916d3f867299a5feb6a1013b0e739e31506e3abc0ae466",
+  "plan_review_sha256": "5a1d0c984569c0170db3f48a5b867c25c47ecd5f9a1a946ddce8729b0c43b4e7",
+  "source": "https://zenodo.org/api/records/10854500/files/hea.2023-04-06.csv/content",
+  "rows": 1936,
+  "source_projection_sha256": "827b6a7d4e8dc00c66c42951f9edd08a53975f7447160a9491ef8994f163bdfc",
+  "source_fields": [
+    "fid",
+    "lattice",
+    "reduced_formula",
+    "chemical_system",
+    "nelements",
+    "NIONS",
+    "kpt",
+    "structure_ini_as_dict",
+    "structure_as_dict",
+    "Ef_per_atom"
+  ],
+  "order": "nominal roster ascending, BCC start then FCC start for each pair",
+  "source_index": "zero-based original CSV data-record index excluding header",
+  "exact_decoded_csv_string_match": true,
+  "development_sha256": "b8a13a98e0fde528672792d74b8c73418f81192cf400cb03bfaaf6acc2bf51fd"
+}

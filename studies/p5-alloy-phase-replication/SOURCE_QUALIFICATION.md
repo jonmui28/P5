@@ -1,0 +1,20 @@
+# Experiment 144 source qualification
+
+Li and Hattrick-Simpers archived initial and relaxed structures and signed formation energies for ATAT special quasirandom structures. Both FCC- and BCC-start calculations use the study’s spin-polarized VASP/PBE workflow. Formation energies refer to the stable unary phases. The recorded lattice label identifies the starting calculation. Relaxed local coordination is classified independently from the geometry. [Paper](https://doi.org/10.1039/D4TA00982G) · [Methods](https://arxiv.org/html/2403.15579v1#S2) · [Archive](https://doi.org/10.5281/zenodo.10854500)
+
+The verified 452,858,376-byte CSV has publisher MD5 4754d35ac163bb8804ef2f24ace659f7 and SHA256 42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe. The frozen join includes 968 exact ternary compositions across 35 element systems at 27 ions and the recorded 4 × 4 × 4 mesh. It selects the first publisher FID in lexical order per composition and nominal starting parent. The 1,936 selected rows all have the initial geometry, relaxed geometry, and signed formation-energy fields present. The census checked presence without decoding values. [Source CSV](https://zenodo.org/api/records/10854500/files/hea.2023-04-06.csv/content) · [Nominal roster](nominal_roster.json) · [Paired source census](source_pair_qualification.json)
+
+| Released eligible rows per recipe | Matched recipes |
+| --- | ---: |
+| 1 FCC and 1 BCC | 689 |
+| 1 FCC and 2 BCC | 2 |
+| 2 FCC and 1 BCC | 5 |
+| 2 FCC and 2 BCC | 272 |
+
+E141 drew 281 different exact compositions from the same study, at 64 ions and the recorded 3 × 3 × 3 mesh. E144 shares 10 ternary element systems with E141 and has zero exact composition or parent FID overlap. All 968 E144 nominal recipes and selected FCC FIDs occur in E140. Each of the 968 BCC FIDs adds a calculation to that FCC-only replay. The paired objective changes from the selected FCC energy to the lower archived energy of the two fixed starts. Evidence from this comparison spans two recipe rosters from one source and some shared alloy systems. [Nominal overlap audit](cohort_overlap_receipt.json)
+
+Every arm uses nominal fractions in Al, Co, Cr, Cu, Fe, Mn, Ni, Si order, with Cu absent from this roster, and the Cordero radius coefficient of variation and weighted valence electron concentration scaled to [0, 0.5]. VEC uses integer atom counts times fixed elemental valences divided by 27, preserving equal composition-derived values across exact ties. All 48 geometry-only starts use six paid same-chemistry pairs. The first 24 distinct starts are for headroom and the other 24 are for efficacy. The start sets may share recipes. [Cordero radius reference](https://doi.org/10.1039/B801115J) · [Valence-electron reference](https://doi.org/10.1063/1.3587228) · [Nominal input receipt](nominal_input_receipt.json) · [Panel audit](geometry_preflight.json)
+
+The geometry stage uses E141’s exact parent-blind periodic neighbor classifier. It checks both geometries before energies are decoded. A geometric winner can be revealed only for a paid recipe whose two relaxed geometries resolve into one FCC-like and one BCC-like call and whose energies differ. Each counted composition returns the negative of the lower signed formation energy in meV per atom. The 40-composition budget represents 80 archived calculations. Ambiguous geometry, agreement between the two coordination calls, and exact energy ties remain eligible and yield unknown structural labels. The worker gets neither source parent identity nor the losing energy or geometry. [Classifier](phase_geometry.py) · [Source preparation](prepare.py)
+
+The campaign retains both composition-only headroom controls, the paid availability-matched VEC control, intact phase, and reassignment of known phase labels. Both composition-only controls must have 20 meV/atom of mean headroom at the same endpoint on the development panel. The five-policy replay uses the reserved panel only after that gate. It reports terminal and early confirmed simple regret with the frozen comparison and attribution criteria. [Registration](registration.json)

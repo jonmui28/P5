@@ -1,0 +1,13 @@
+{
+  "experiment": 134,
+  "source_query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__A1__exact=Sr&data__elements__A2__exact=Sr&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.tolerance%2Cdata.perovskite%2Cdata.dH.decomposition&_limit=500&_page=1",
+  "source_sha256": "6b8253fb5027d97e10f678fea43d2eaf8b89eb60b709478acfb77eb5a59b9527",
+  "nominal_metadata_sha256": "f5001cd31c0cae68617ef419aca4ef2a7936a439e34f97a19d2aff1ff4d1e6a1",
+  "nominal_receipt_sha256": "0f9f78ca88f69768659d54e5394ad823532130905406308fbed2c52815f292a0",
+  "development_sha256": "1209b4834bf9910ff0be8815164f1bd44c4645e9e8a974d4d13ad99eb4b847a1",
+  "n_rows": 255,
+  "n_recipe_features": 38,
+  "source_enthalpy_unit": "eV/atom",
+  "policy_reward": "negative decomposition enthalpy in meV/atom",
+  "network_state": "publisher Yes=1 or No=0 after DFT relaxation"
+}

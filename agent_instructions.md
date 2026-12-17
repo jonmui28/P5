@@ -52,6 +52,12 @@ The campaign audit found isolated measured wins with no confirmed practical recu
 
 Experiment 124 tested shared and scan-specific spectral factors and evaluated hidden-scan transfer. Experiment 125 tested a frozen property-free PIMA encoder. PIMA remains a candidate when a proposal identifies a distinct mechanism or validation question. [Experiment 124](experiments/0124-p5-shared-private-xrd-latent.md) · [Experiment 125](experiments/0125-p5-frozen-property-free-pima.md)
 
+## Experiment 134 closed
+
+**Experiment 134 completed the structure-guided local-search replay on 255 Sr-based oxides.** There were 254 retained networks and one lost network. The policy required two paid nonincumbent examples per class, so it fell back to composition on all 336 local slots. Intact, rotated and recipe-local trajectories were identical, with 25.57 meV/atom of early regret and 6.91 at assay 40. Both nonstructural baselines had qualified on early adaptive regret. This establishes a state-coverage limit for this policy on this cohort. The value of the allocator when it can use both states remains open.
+
+[Numbered report](experiments/0134-p5-phase-local-allocation.md)
+
 ## Experiment 133 closed
 
 **Experiment 133 completed the reserved adaptive Yang replay.** With 24 matched starts and 40 assays, acquired cell-shape regions improved mean confirmed regret over assays 13–20 by 0.00779 SLME points versus radius-aware composition and 0.04518 versus the matched property-region policy. Both adjusted upper bounds were below the 2-point practical gain despite more than 4.5 points of baseline early regret. All 96 trajectories reached the archive optimum by assay 40. The active rotation changed 130 of 672 same-history choices. This closes the tested Yang scalar cell-shape branch and leaves the case for identifiable phase regions open.

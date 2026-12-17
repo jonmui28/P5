@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 133: Do acquired cell-shape regions improve adaptive Yang search?](0133-p5-yang-adaptive-regions.md)
+[Experiment 134: Structure-guided allocation of local composition search](0134-p5-phase-local-allocation.md)
 
 Recorded status: `science_complete`.
 

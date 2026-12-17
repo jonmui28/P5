@@ -1,0 +1,3920 @@
+{
+  "experiment": 134,
+  "nominal_query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__A1__exact=Sr&data__elements__A2__exact=Sr&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.tolerance&_limit=500&_page=1",
+  "nominal_source_sha256": "f5001cd31c0cae68617ef419aca4ef2a7936a439e34f97a19d2aff1ff4d1e6a1",
+  "nominal_count": 255,
+  "element_catalog": [
+    "Al",
+    "Bi",
+    "Ca",
+    "Ce",
+    "Co",
+    "Cr",
+    "Cu",
+    "Dy",
+    "Eu",
+    "Fe",
+    "Ga",
+    "Gd",
+    "Ge",
+    "Hf",
+    "In",
+    "La",
+    "Li",
+    "Mg",
+    "Mn",
+    "Na",
+    "Nb",
+    "Nd",
+    "Ni",
+    "Pr",
+    "Sb",
+    "Se",
+    "Si",
+    "Sm",
+    "Sn",
+    "Tb",
+    "Ti",
+    "V",
+    "W",
+    "Y",
+    "Zn",
+    "Zr"
+  ],
+  "feature_columns": [
+    "Al",
+    "Bi",
+    "Ca",
+    "Ce",
+    "Co",
+    "Cr",
+    "Cu",
+    "Dy",
+    "Eu",
+    "Fe",
+    "Ga",
+    "Gd",
+    "Ge",
+    "Hf",
+    "In",
+    "La",
+    "Li",
+    "Mg",
+    "Mn",
+    "Na",
+    "Nb",
+    "Nd",
+    "Ni",
+    "Pr",
+    "Sb",
+    "Se",
+    "Si",
+    "Sm",
+    "Sn",
+    "Tb",
+    "Ti",
+    "V",
+    "W",
+    "Y",
+    "Zn",
+    "Zr",
+    "goldschmidt_t_scaled",
+    "bartel_tau_scaled"
+  ],
+  "population_tolerance_center": [
+    0.9689095333333329,
+    3.8553673333333296
+  ],
+  "population_tolerance_std": [
+    0.04745568311186338,
+    0.1678778963925943
+  ],
+  "tolerance_scale": 0.5,
+  "ordered_records": [
+    {
+      "id": "63470302103349a28b1b52c2",
+      "identifier": "Sr2AlBiO6",
+      "formula": "Sr2AlBiO6",
+      "source_b_order": [
+        "Al",
+        "Bi"
+      ],
+      "b_pair": [
+        "Al",
+        "Bi"
+      ],
+      "t": 0.980798,
+      "tau": 3.72702
+    },
+    {
+      "id": "6347032d660f1387211b5458",
+      "identifier": "Sr2AlCrO6",
+      "formula": "Sr2AlCrO6",
+      "source_b_order": [
+        "Al",
+        "Cr"
+      ],
+      "b_pair": [
+        "Al",
+        "Cr"
+      ],
+      "t": 1.05003,
+      "tau": 4.17119
+    },
+    {
+      "id": "634707b6660f1387211b75c5",
+      "identifier": "Sr2AlNbO6",
+      "formula": "Sr2AlNbO6",
+      "source_b_order": [
+        "Al",
+        "Nb"
+      ],
+      "b_pair": [
+        "Al",
+        "Nb"
+      ],
+      "t": 1.01041,
+      "tau": 3.85092
+    },
+    {
+      "id": "63470e78660f1387211ba456",
+      "identifier": "Sr2AlSbO6",
+      "formula": "Sr2AlSbO6",
+      "source_b_order": [
+        "Al",
+        "Sb"
+      ],
+      "b_pair": [
+        "Al",
+        "Sb"
+      ],
+      "t": 1.02068,
+      "tau": 3.91705
+    },
+    {
+      "id": "634d93a449b0ce94eb0d74db",
+      "identifier": "Sr2AlV_O6",
+      "formula": "Sr2AlVO6",
+      "source_b_order": [
+        "Al",
+        "V"
+      ],
+      "b_pair": [
+        "Al",
+        "V"
+      ],
+      "t": 1.03648,
+      "tau": 4.04179
+    },
+    {
+      "id": "634d8fef49b0ce94eb0d54d8",
+      "identifier": "Sr2AlW_O6",
+      "formula": "Sr2AlWO6",
+      "source_b_order": [
+        "Al",
+        "W"
+      ],
+      "b_pair": [
+        "Al",
+        "W"
+      ],
+      "t": 1.01552,
+      "tau": 3.88234
+    },
+    {
+      "id": "634d8e7b49b0ce94eb0d464a",
+      "identifier": "Sr2BiCeO6",
+      "formula": "Sr2BiCeO6",
+      "source_b_order": [
+        "Bi",
+        "Ce"
+      ],
+      "b_pair": [
+        "Bi",
+        "Ce"
+      ],
+      "t": 0.878855,
+      "tau": 4.26673
+    },
+    {
+      "id": "6347142f103349a28b1bd9ae",
+      "identifier": "Sr2BiCoO6",
+      "formula": "Sr2BiCoO6",
+      "source_b_order": [
+        "Bi",
+        "Co"
+      ],
+      "b_pair": [
+        "Bi",
+        "Co"
+      ],
+      "t": 0.963157,
+      "tau": 3.7026
+    },
+    {
+      "id": "634708be660f1387211b7cdc",
+      "identifier": "Sr2BiCrO6",
+      "formula": "Sr2BiCrO6",
+      "source_b_order": [
+        "Bi",
+        "Cr"
+      ],
+      "b_pair": [
+        "Bi",
+        "Cr"
+      ],
+      "t": 0.929714,
+      "tau": 3.77168
+    },
+    {
+      "id": "634d931149b0ce94eb0d6ed8",
+      "identifier": "Sr2BiCuO6",
+      "formula": "Sr2BiCuO6",
+      "source_b_order": [
+        "Bi",
+        "Cu"
+      ],
+      "b_pair": [
+        "Bi",
+        "Cu"
+      ],
+      "t": 0.979602,
+      "tau": 3.72416
+    },
+    {
+      "id": "6347040c103349a28b1b5ac9",
+      "identifier": "Sr2BiDyO6",
+      "formula": "Sr2BiDyO6",
+      "source_b_order": [
+        "Bi",
+        "Dy"
+      ],
+      "b_pair": [
+        "Bi",
+        "Dy"
+      ],
+      "t": 0.898114,
+      "tau": 4.01
+    },
+    {
+      "id": "634d92c649b0ce94eb0d6bbc",
+      "identifier": "Sr2BiEuO6",
+      "formula": "Sr2BiEuO6",
+      "source_b_order": [
+        "Bi",
+        "Eu"
+      ],
+      "b_pair": [
+        "Bi",
+        "Eu"
+      ],
+      "t": 0.89114,
+      "tau": 4.09155
+    },
+    {
+      "id": "634d96a549b0ce94eb0d91ee",
+      "identifier": "Sr2BiFeO6",
+      "formula": "Sr2BiFeO6",
+      "source_b_order": [
+        "Bi",
+        "Fe"
+      ],
+      "b_pair": [
+        "Bi",
+        "Fe"
+      ],
+      "t": 0.955141,
+      "tau": 3.70466
+    },
+    {
+      "id": "634d980449b0ce94eb0d9ee0",
+      "identifier": "Sr2BiGaO6",
+      "formula": "Sr2BiGaO6",
+      "source_b_order": [
+        "Bi",
+        "Ga"
+      ],
+      "b_pair": [
+        "Bi",
+        "Ga"
+      ],
+      "t": 0.960853,
+      "tau": 3.70232
+    },
+    {
+      "id": "63470458103349a28b1b5d36",
+      "identifier": "Sr2BiGdO6",
+      "formula": "Sr2BiGdO6",
+      "source_b_order": [
+        "Bi",
+        "Gd"
+      ],
+      "b_pair": [
+        "Bi",
+        "Gd"
+      ],
+      "t": 0.892923,
+      "tau": 4.06954
+    },
+    {
+      "id": "6347026f103349a28b1b4e3b",
+      "identifier": "Sr2BiInO6",
+      "formula": "Sr2BiInO6",
+      "source_b_order": [
+        "Bi",
+        "In"
+      ],
+      "b_pair": [
+        "Bi",
+        "In"
+      ],
+      "t": 0.921185,
+      "tau": 3.81719
+    },
+    {
+      "id": "634d921849b0ce94eb0d6748",
+      "identifier": "Sr2BiLaO6",
+      "formula": "Sr2BiLaO6",
+      "source_b_order": [
+        "Bi",
+        "La"
+      ],
+      "b_pair": [
+        "Bi",
+        "La"
+      ],
+      "t": 0.874644,
+      "tau": 4.33715
+    },
+    {
+      "id": "6347157e660f1387211bd00e",
+      "identifier": "Sr2BiNbO6",
+      "formula": "Sr2BiNbO6",
+      "source_b_order": [
+        "Bi",
+        "Nb"
+      ],
+      "b_pair": [
+        "Bi",
+        "Nb"
+      ],
+      "t": 0.898516,
+      "tau": 4.00566
+    },
+    {
+      "id": "634d88fbd6d16c71eb0d334d",
+      "identifier": "Sr2BiNdO6",
+      "formula": "Sr2BiNdO6",
+      "source_b_order": [
+        "Bi",
+        "Nd"
+      ],
+      "b_pair": [
+        "Bi",
+        "Nd"
+      ],
+      "t": 0.884078,
+      "tau": 4.187
+    },
+    {
+      "id": "634707dd103349a28b1b77d4",
+      "identifier": "Sr2BiNiO6",
+      "formula": "Sr2BiNiO6",
+      "source_b_order": [
+        "Bi",
+        "Ni"
+      ],
+      "b_pair": [
+        "Bi",
+        "Ni"
+      ],
+      "t": 0.965473,
+      "tau": 3.70358
+    },
+    {
+      "id": "634d8e48d6d16c71eb0d4039",
+      "identifier": "Sr2BiPrO6",
+      "formula": "Sr2BiPrO6",
+      "source_b_order": [
+        "Bi",
+        "Pr"
+      ],
+      "b_pair": [
+        "Bi",
+        "Pr"
+      ],
+      "t": 0.882718,
+      "tau": 4.20698
+    },
+    {
+      "id": "634711d6103349a28b1bc641",
+      "identifier": "Sr2BiSbO6",
+      "formula": "Sr2BiSbO6",
+      "source_b_order": [
+        "Bi",
+        "Sb"
+      ],
+      "b_pair": [
+        "Bi",
+        "Sb"
+      ],
+      "t": 0.929714,
+      "tau": 3.77168
+    },
+    {
+      "id": "634d933949b0ce94eb0d7085",
+      "identifier": "Sr2BiSmO6",
+      "formula": "Sr2BiSmO6",
+      "source_b_order": [
+        "Bi",
+        "Sm"
+      ],
+      "b_pair": [
+        "Bi",
+        "Sm"
+      ],
+      "t": 0.88897,
+      "tau": 4.11944
+    },
+    {
+      "id": "63470206103349a28b1b4b1b",
+      "identifier": "Sr2BiTbO6",
+      "formula": "Sr2BiTbO6",
+      "source_b_order": [
+        "Bi",
+        "Tb"
+      ],
+      "b_pair": [
+        "Bi",
+        "Tb"
+      ],
+      "t": 0.89591,
+      "tau": 4.03447
+    },
+    {
+      "id": "63470ab6660f1387211b897a",
+      "identifier": "Sr2BiTiO6",
+      "formula": "Sr2BiTiO6",
+      "source_b_order": [
+        "Bi",
+        "Ti"
+      ],
+      "b_pair": [
+        "Bi",
+        "Ti"
+      ],
+      "t": 0.949496,
+      "tau": 3.71134
+    },
+    {
+      "id": "6347076a103349a28b1b7448",
+      "identifier": "Sr2BiV_O6",
+      "formula": "Sr2BiVO6",
+      "source_b_order": [
+        "Bi",
+        "V"
+      ],
+      "b_pair": [
+        "Bi",
+        "V"
+      ],
+      "t": 0.919077,
+      "tau": 3.83042
+    },
+    {
+      "id": "634d8fa849b0ce94eb0d528e",
+      "identifier": "Sr2BiW_O6",
+      "formula": "Sr2BiWO6",
+      "source_b_order": [
+        "Bi",
+        "W"
+      ],
+      "b_pair": [
+        "Bi",
+        "W"
+      ],
+      "t": 0.902554,
+      "tau": 3.96414
+    },
+    {
+      "id": "6347020c660f1387211b4b8b",
+      "identifier": "Sr2BiY_O6",
+      "formula": "Sr2BiYO6",
+      "source_b_order": [
+        "Bi",
+        "Y"
+      ],
+      "b_pair": [
+        "Bi",
+        "Y"
+      ],
+      "t": 0.900531,
+      "tau": 3.98448
+    },
+    {
+      "id": "63471231660f1387211bbb2b",
+      "identifier": "Sr2CaCrO6",
+      "formula": "Sr2CaCrO6",
+      "source_b_order": [
+        "Ca",
+        "Cr"
+      ],
+      "b_pair": [
+        "Ca",
+        "Cr"
+      ],
+      "t": 0.947256,
+      "tau": 3.71522
+    },
+    {
+      "id": "634d982849b0ce94eb0d9ff4",
+      "identifier": "Sr2CaFeO6",
+      "formula": "Sr2CaFeO6",
+      "source_b_order": [
+        "Ca",
+        "Fe"
+      ],
+      "b_pair": [
+        "Ca",
+        "Fe"
+      ],
+      "t": 0.991695,
+      "tau": 3.7609
+    },
+    {
+      "id": "63471688660f1387211bd84a",
+      "identifier": "Sr2CaMnO6",
+      "formula": "Sr2CaMnO6",
+      "source_b_order": [
+        "Ca",
+        "Mn"
+      ],
+      "b_pair": [
+        "Ca",
+        "Mn"
+      ],
+      "t": 0.990473,
+      "tau": 3.75641
+    },
+    {
+      "id": "634d9002d6d16c71eb0d4a5f",
+      "identifier": "Sr2CaSeO6",
+      "formula": "Sr2CaSeO6",
+      "source_b_order": [
+        "Ca",
+        "Se"
+      ],
+      "b_pair": [
+        "Ca",
+        "Se"
+      ],
+      "t": 0.951746,
+      "tau": 3.70814
+    },
+    {
+      "id": "634d924e49b0ce94eb0d685f",
+      "identifier": "Sr2CaW_O6",
+      "formula": "Sr2CaWO6",
+      "source_b_order": [
+        "Ca",
+        "W"
+      ],
+      "b_pair": [
+        "Ca",
+        "W"
+      ],
+      "t": 0.912811,
+      "tau": 3.87467
+    },
+    {
+      "id": "63470513660f1387211b6316",
+      "identifier": "Sr2CeCoO6",
+      "formula": "Sr2CeCoO6",
+      "source_b_order": [
+        "Ce",
+        "Co"
+      ],
+      "b_pair": [
+        "Ce",
+        "Co"
+      ],
+      "t": 0.956278,
+      "tau": 3.70384
+    },
+    {
+      "id": "634d938749b0ce94eb0d73b2",
+      "identifier": "Sr2CeCrO6",
+      "formula": "Sr2CeCrO6",
+      "source_b_order": [
+        "Ce",
+        "Cr"
+      ],
+      "b_pair": [
+        "Ce",
+        "Cr"
+      ],
+      "t": 0.934039,
+      "tau": 3.7533
+    },
+    {
+      "id": "634d92ba49b0ce94eb0d6b3e",
+      "identifier": "Sr2CeFeO6",
+      "formula": "Sr2CeFeO6",
+      "source_b_order": [
+        "Ce",
+        "Fe"
+      ],
+      "b_pair": [
+        "Ce",
+        "Fe"
+      ],
+      "t": 0.943917,
+      "tau": 3.72237
+    },
+    {
+      "id": "634716c0103349a28b1bed47",
+      "identifier": "Sr2CeGeO6",
+      "formula": "Sr2CeGeO6",
+      "source_b_order": [
+        "Ce",
+        "Ge"
+      ],
+      "b_pair": [
+        "Ce",
+        "Ge"
+      ],
+      "t": 0.956278,
+      "tau": 3.70384
+    },
+    {
+      "id": "634702f1103349a28b1b5239",
+      "identifier": "Sr2CeHfO6",
+      "formula": "Sr2CeHfO6",
+      "source_b_order": [
+        "Ce",
+        "Hf"
+      ],
+      "b_pair": [
+        "Ce",
+        "Hf"
+      ],
+      "t": 0.916979,
+      "tau": 3.8444
+    },
+    {
+      "id": "634d8fded6d16c71eb0d4957",
+      "identifier": "Sr2CeNbO6",
+      "formula": "Sr2CeNbO6",
+      "source_b_order": [
+        "Ce",
+        "Nb"
+      ],
+      "b_pair": [
+        "Ce",
+        "Nb"
+      ],
+      "t": 0.902554,
+      "tau": 3.96414
+    },
+    {
+      "id": "634da199d6d16c71eb0d841c",
+      "identifier": "Sr2CeNiO6",
+      "formula": "Sr2CeNiO6",
+      "source_b_order": [
+        "Ce",
+        "Ni"
+      ],
+      "b_pair": [
+        "Ce",
+        "Ni"
+      ],
+      "t": 0.967799,
+      "tau": 3.70526
+    },
+    {
+      "id": "63470b21660f1387211b8c8d",
+      "identifier": "Sr2CePrO6",
+      "formula": "Sr2CePrO6",
+      "source_b_order": [
+        "Ce",
+        "Pr"
+      ],
+      "b_pair": [
+        "Ce",
+        "Pr"
+      ],
+      "t": 0.888577,
+      "tau": 4.12462
+    },
+    {
+      "id": "63470ef4103349a28b1bae51",
+      "identifier": "Sr2CeSbO6",
+      "formula": "Sr2CeSbO6",
+      "source_b_order": [
+        "Ce",
+        "Sb"
+      ],
+      "b_pair": [
+        "Ce",
+        "Sb"
+      ],
+      "t": 0.910741,
+      "tau": 3.89097
+    },
+    {
+      "id": "634d8d5dd6d16c71eb0d3ba3",
+      "identifier": "Sr2CeSeO6",
+      "formula": "Sr2CeSeO6",
+      "source_b_order": [
+        "Ce",
+        "Se"
+      ],
+      "b_pair": [
+        "Ce",
+        "Se"
+      ],
+      "t": 0.963157,
+      "tau": 3.7026
+    },
+    {
+      "id": "63470a35103349a28b1b8a1e",
+      "identifier": "Sr2CeSiO6",
+      "formula": "Sr2CeSiO6",
+      "source_b_order": [
+        "Ce",
+        "Si"
+      ],
+      "b_pair": [
+        "Ce",
+        "Si"
+      ],
+      "t": 0.986822,
+      "tau": 3.74403
+    },
+    {
+      "id": "63471636660f1387211bd5b2",
+      "identifier": "Sr2CeSnO6",
+      "formula": "Sr2CeSnO6",
+      "source_b_order": [
+        "Ce",
+        "Sn"
+      ],
+      "b_pair": [
+        "Ce",
+        "Sn"
+      ],
+      "t": 0.921185,
+      "tau": 3.81719
+    },
+    {
+      "id": "634d89b549b0ce94eb0d3814",
+      "identifier": "Sr2CeTbO6",
+      "formula": "Sr2CeTbO6",
+      "source_b_order": [
+        "Ce",
+        "Tb"
+      ],
+      "b_pair": [
+        "Ce",
+        "Tb"
+      ],
+      "t": 0.906629,
+      "tau": 3.92594
+    },
+    {
+      "id": "63470896103349a28b1b7d6d",
+      "identifier": "Sr2CeTiO6",
+      "formula": "Sr2CeTiO6",
+      "source_b_order": [
+        "Ce",
+        "Ti"
+      ],
+      "b_pair": [
+        "Ce",
+        "Ti"
+      ],
+      "t": 0.939501,
+      "tau": 3.73435
+    },
+    {
+      "id": "634d947f49b0ce94eb0d7dd1",
+      "identifier": "Sr2CeV_O6",
+      "formula": "Sr2CeVO6",
+      "source_b_order": [
+        "Ce",
+        "V"
+      ],
+      "b_pair": [
+        "Ce",
+        "V"
+      ],
+      "t": 0.923303,
+      "tau": 3.8047
+    },
+    {
+      "id": "63470ab6660f1387211b897b",
+      "identifier": "Sr2CeW_O6",
+      "formula": "Sr2CeWO6",
+      "source_b_order": [
+        "Ce",
+        "W"
+      ],
+      "b_pair": [
+        "Ce",
+        "W"
+      ],
+      "t": 0.906629,
+      "tau": 3.92594
+    },
+    {
+      "id": "63470fca660f1387211bad7e",
+      "identifier": "Sr2CeZrO6",
+      "formula": "Sr2CeZrO6",
+      "source_b_order": [
+        "Ce",
+        "Zr"
+      ],
+      "b_pair": [
+        "Ce",
+        "Zr"
+      ],
+      "t": 0.91489,
+      "tau": 3.85915
+    },
+    {
+      "id": "63470794103349a28b1b756a",
+      "identifier": "Sr2CoCrO6",
+      "formula": "Sr2CoCrO6",
+      "source_b_order": [
+        "Co",
+        "Cr"
+      ],
+      "b_pair": [
+        "Co",
+        "Cr"
+      ],
+      "t": 1.00787,
+      "tau": 3.8364
+    },
+    {
+      "id": "634714cc103349a28b1bde9d",
+      "identifier": "Sr2CoFeO6",
+      "formula": "Sr2CoFeO6",
+      "source_b_order": [
+        "Co",
+        "Fe"
+      ],
+      "b_pair": [
+        "Co",
+        "Fe"
+      ],
+      "t": 1.02589,
+      "tau": 3.95512
+    },
+    {
+      "id": "634d964449b0ce94eb0d8e14",
+      "identifier": "Sr2CoGeO6",
+      "formula": "Sr2CoGeO6",
+      "source_b_order": [
+        "Co",
+        "Ge"
+      ],
+      "b_pair": [
+        "Co",
+        "Ge"
+      ],
+      "t": 1.04051,
+      "tau": 4.07807
+    },
+    {
+      "id": "634d92d349b0ce94eb0d6c4b",
+      "identifier": "Sr2CoHfO6",
+      "formula": "Sr2CoHfO6",
+      "source_b_order": [
+        "Co",
+        "Hf"
+      ],
+      "b_pair": [
+        "Co",
+        "Hf"
+      ],
+      "t": 0.99415,
+      "tau": 3.77044
+    },
+    {
+      "id": "634d9051d6d16c71eb0d4cf3",
+      "identifier": "Sr2CoMnO6",
+      "formula": "Sr2CoMnO6",
+      "source_b_order": [
+        "Co",
+        "Mn"
+      ],
+      "b_pair": [
+        "Co",
+        "Mn"
+      ],
+      "t": 1.05694,
+      "tau": 4.24531
+    },
+    {
+      "id": "63470f79660f1387211bab45",
+      "identifier": "Sr2CoNbO6",
+      "formula": "Sr2CoNbO6",
+      "source_b_order": [
+        "Co",
+        "Nb"
+      ],
+      "b_pair": [
+        "Co",
+        "Nb"
+      ],
+      "t": 0.991695,
+      "tau": 3.7609
+    },
+    {
+      "id": "63471345103349a28b1bd1d6",
+      "identifier": "Sr2CoNiO6",
+      "formula": "Sr2CoNiO6",
+      "source_b_order": [
+        "Co",
+        "Ni"
+      ],
+      "b_pair": [
+        "Co",
+        "Ni"
+      ],
+      "t": 1.05416,
+      "tau": 4.21487
+    },
+    {
+      "id": "634d8f0ad6d16c71eb0d433f",
+      "identifier": "Sr2CoPrO6",
+      "formula": "Sr2CoPrO6",
+      "source_b_order": [
+        "Co",
+        "Pr"
+      ],
+      "b_pair": [
+        "Co",
+        "Pr"
+      ],
+      "t": 0.960853,
+      "tau": 3.70232
+    },
+    {
+      "id": "634d8edb49b0ce94eb0d4a1e",
+      "identifier": "Sr2CoSbO6",
+      "formula": "Sr2CoSbO6",
+      "source_b_order": [
+        "Co",
+        "Sb"
+      ],
+      "b_pair": [
+        "Co",
+        "Sb"
+      ],
+      "t": 1.00159,
+      "tau": 3.80355
+    },
+    {
+      "id": "634704f9660f1387211b624a",
+      "identifier": "Sr2CoSeO6",
+      "formula": "Sr2CoSeO6",
+      "source_b_order": [
+        "Co",
+        "Se"
+      ],
+      "b_pair": [
+        "Co",
+        "Se"
+      ],
+      "t": 1.01295,
+      "tau": 3.86623
+    },
+    {
+      "id": "63470289660f1387211b4f4f",
+      "identifier": "Sr2CoSnO6",
+      "formula": "Sr2CoSnO6",
+      "source_b_order": [
+        "Co",
+        "Sn"
+      ],
+      "b_pair": [
+        "Co",
+        "Sn"
+      ],
+      "t": 0.999096,
+      "tau": 3.79176
+    },
+    {
+      "id": "634d94fa49b0ce94eb0d8300",
+      "identifier": "Sr2CoTbO6",
+      "formula": "Sr2CoTbO6",
+      "source_b_order": [
+        "Co",
+        "Tb"
+      ],
+      "b_pair": [
+        "Co",
+        "Tb"
+      ],
+      "t": 0.981997,
+      "tau": 3.73006
+    },
+    {
+      "id": "63470234103349a28b1b4c71",
+      "identifier": "Sr2CoTiO6",
+      "formula": "Sr2CoTiO6",
+      "source_b_order": [
+        "Co",
+        "Ti"
+      ],
+      "b_pair": [
+        "Co",
+        "Ti"
+      ],
+      "t": 1.02068,
+      "tau": 3.91705
+    },
+    {
+      "id": "634d97ac49b0ce94eb0d9c63",
+      "identifier": "Sr2CoV_O6",
+      "formula": "Sr2CoVO6",
+      "source_b_order": [
+        "Co",
+        "V"
+      ],
+      "b_pair": [
+        "Co",
+        "V"
+      ],
+      "t": 1.0168,
+      "tau": 3.89071
+    },
+    {
+      "id": "634d8d7049b0ce94eb0d3c29",
+      "identifier": "Sr2CoW_O6",
+      "formula": "Sr2CoWO6",
+      "source_b_order": [
+        "Co",
+        "W"
+      ],
+      "b_pair": [
+        "Co",
+        "W"
+      ],
+      "t": 0.968967,
+      "tau": 3.70636
+    },
+    {
+      "id": "6347084a660f1387211b79f1",
+      "identifier": "Sr2CoZrO6",
+      "formula": "Sr2CoZrO6",
+      "source_b_order": [
+        "Co",
+        "Zr"
+      ],
+      "b_pair": [
+        "Co",
+        "Zr"
+      ],
+      "t": 0.991695,
+      "tau": 3.7609
+    },
+    {
+      "id": "63470cc6660f1387211b97d6",
+      "identifier": "Sr2CrCuO6",
+      "formula": "Sr2CrCuO6",
+      "source_b_order": [
+        "Cr",
+        "Cu"
+      ],
+      "b_pair": [
+        "Cr",
+        "Cu"
+      ],
+      "t": 1.01168,
+      "tau": 3.85847
+    },
+    {
+      "id": "634d919949b0ce94eb0d62fe",
+      "identifier": "Sr2CrDyO6",
+      "formula": "Sr2CrDyO6",
+      "source_b_order": [
+        "Cr",
+        "Dy"
+      ],
+      "b_pair": [
+        "Cr",
+        "Dy"
+      ],
+      "t": 0.931872,
+      "tau": 3.76213
+    },
+    {
+      "id": "634da8d349b0ce94eb0da0ed",
+      "identifier": "Sr2CrEuO6",
+      "formula": "Sr2CrEuO6",
+      "source_b_order": [
+        "Cr",
+        "Eu"
+      ],
+      "b_pair": [
+        "Cr",
+        "Eu"
+      ],
+      "t": 0.910741,
+      "tau": 3.89097
+    },
+    {
+      "id": "634707bf660f1387211b75ff",
+      "identifier": "Sr2CrFeO6",
+      "formula": "Sr2CrFeO6",
+      "source_b_order": [
+        "Cr",
+        "Fe"
+      ],
+      "b_pair": [
+        "Cr",
+        "Fe"
+      ],
+      "t": 1.02068,
+      "tau": 3.91705
+    },
+    {
+      "id": "634d9623d6d16c71eb0d6f13",
+      "identifier": "Sr2CrGaO6",
+      "formula": "Sr2CrGaO6",
+      "source_b_order": [
+        "Cr",
+        "Ga"
+      ],
+      "b_pair": [
+        "Cr",
+        "Ga"
+      ],
+      "t": 1.0272,
+      "tau": 3.96517
+    },
+    {
+      "id": "634d8915d6d16c71eb0d341b",
+      "identifier": "Sr2CrGdO6",
+      "formula": "Sr2CrGdO6",
+      "source_b_order": [
+        "Cr",
+        "Gd"
+      ],
+      "b_pair": [
+        "Cr",
+        "Gd"
+      ],
+      "t": 0.949945,
+      "tau": 3.71064
+    },
+    {
+      "id": "634d945b49b0ce94eb0d7c3c",
+      "identifier": "Sr2CrHfO6",
+      "formula": "Sr2CrHfO6",
+      "source_b_order": [
+        "Cr",
+        "Hf"
+      ],
+      "b_pair": [
+        "Cr",
+        "Hf"
+      ],
+      "t": 0.989253,
+      "tau": 3.7521
+    },
+    {
+      "id": "634d9702d6d16c71eb0d7307",
+      "identifier": "Sr2CrInO6",
+      "formula": "Sr2CrInO6",
+      "source_b_order": [
+        "Cr",
+        "In"
+      ],
+      "b_pair": [
+        "Cr",
+        "In"
+      ],
+      "t": 0.981997,
+      "tau": 3.73006
+    },
+    {
+      "id": "63470e1a103349a28b1ba839",
+      "identifier": "Sr2CrLaO6",
+      "formula": "Sr2CrLaO6",
+      "source_b_order": [
+        "Cr",
+        "La"
+      ],
+      "b_pair": [
+        "Cr",
+        "La"
+      ],
+      "t": 0.929284,
+      "tau": 3.77368
+    },
+    {
+      "id": "63471434103349a28b1bd9d3",
+      "identifier": "Sr2CrMgO6",
+      "formula": "Sr2CrMgO6",
+      "source_b_order": [
+        "Cr",
+        "Mg"
+      ],
+      "b_pair": [
+        "Cr",
+        "Mg"
+      ],
+      "t": 1.01423,
+      "tau": 3.87418
+    },
+    {
+      "id": "634715be103349a28b1be5d1",
+      "identifier": "Sr2CrMnO6",
+      "formula": "Sr2CrMnO6",
+      "source_b_order": [
+        "Cr",
+        "Mn"
+      ],
+      "b_pair": [
+        "Cr",
+        "Mn"
+      ],
+      "t": 1.03515,
+      "tau": 4.03017
+    },
+    {
+      "id": "634715da660f1387211bd2e0",
+      "identifier": "Sr2CrNbO6",
+      "formula": "Sr2CrNbO6",
+      "source_b_order": [
+        "Cr",
+        "Nb"
+      ],
+      "b_pair": [
+        "Cr",
+        "Nb"
+      ],
+      "t": 0.996617,
+      "tau": 3.78072
+    },
+    {
+      "id": "63470b8a660f1387211b8f09",
+      "identifier": "Sr2CrNdO6",
+      "formula": "Sr2CrNdO6",
+      "source_b_order": [
+        "Cr",
+        "Nd"
+      ],
+      "b_pair": [
+        "Cr",
+        "Nd"
+      ],
+      "t": 0.886615,
+      "tau": 4.15113
+    },
+    {
+      "id": "634d8ddd49b0ce94eb0d3fbe",
+      "identifier": "Sr2CrNiO6",
+      "formula": "Sr2CrNiO6",
+      "source_b_order": [
+        "Cr",
+        "Ni"
+      ],
+      "b_pair": [
+        "Cr",
+        "Ni"
+      ],
+      "t": 1.02198,
+      "tau": 3.92625
+    },
+    {
+      "id": "63470220660f1387211b4c30",
+      "identifier": "Sr2CrPrO6",
+      "formula": "Sr2CrPrO6",
+      "source_b_order": [
+        "Cr",
+        "Pr"
+      ],
+      "b_pair": [
+        "Cr",
+        "Pr"
+      ],
+      "t": 0.938403,
+      "tau": 3.73778
+    },
+    {
+      "id": "634d977349b0ce94eb0d9a75",
+      "identifier": "Sr2CrSbO6",
+      "formula": "Sr2CrSbO6",
+      "source_b_order": [
+        "Cr",
+        "Sb"
+      ],
+      "b_pair": [
+        "Cr",
+        "Sb"
+      ],
+      "t": 0.991695,
+      "tau": 3.7609
+    },
+    {
+      "id": "634d8fce49b0ce94eb0d540a",
+      "identifier": "Sr2CrSeO6",
+      "formula": "Sr2CrSeO6",
+      "source_b_order": [
+        "Cr",
+        "Se"
+      ],
+      "b_pair": [
+        "Cr",
+        "Se"
+      ],
+      "t": 0.999096,
+      "tau": 3.79176
+    },
+    {
+      "id": "63470e98103349a28b1babba",
+      "identifier": "Sr2CrSiO6",
+      "formula": "Sr2CrSiO6",
+      "source_b_order": [
+        "Cr",
+        "Si"
+      ],
+      "b_pair": [
+        "Cr",
+        "Si"
+      ],
+      "t": 1.07103,
+      "tau": 4.41419
+    },
+    {
+      "id": "634d8f4249b0ce94eb0d4e32",
+      "identifier": "Sr2CrSmO6",
+      "formula": "Sr2CrSmO6",
+      "source_b_order": [
+        "Cr",
+        "Sm"
+      ],
+      "b_pair": [
+        "Cr",
+        "Sm"
+      ],
+      "t": 0.900531,
+      "tau": 3.98448
+    },
+    {
+      "id": "634d910449b0ce94eb0d5d19",
+      "identifier": "Sr2CrSnO6",
+      "formula": "Sr2CrSnO6",
+      "source_b_order": [
+        "Cr",
+        "Sn"
+      ],
+      "b_pair": [
+        "Cr",
+        "Sn"
+      ],
+      "t": 0.91489,
+      "tau": 3.85915
+    },
+    {
+      "id": "634712e1103349a28b1bceb3",
+      "identifier": "Sr2CrTbO6",
+      "formula": "Sr2CrTbO6",
+      "source_b_order": [
+        "Cr",
+        "Tb"
+      ],
+      "b_pair": [
+        "Cr",
+        "Tb"
+      ],
+      "t": 0.953327,
+      "tau": 3.70632
+    },
+    {
+      "id": "63470617660f1387211b6b01",
+      "identifier": "Sr2CrTiO6",
+      "formula": "Sr2CrTiO6",
+      "source_b_order": [
+        "Cr",
+        "Ti"
+      ],
+      "b_pair": [
+        "Cr",
+        "Ti"
+      ],
+      "t": 1.01552,
+      "tau": 3.88234
+    },
+    {
+      "id": "634d960849b0ce94eb0d8bee",
+      "identifier": "Sr2CrV_O6",
+      "formula": "Sr2CrVO6",
+      "source_b_order": [
+        "Cr",
+        "V"
+      ],
+      "b_pair": [
+        "Cr",
+        "V"
+      ],
+      "t": 1.02198,
+      "tau": 3.92625
+    },
+    {
+      "id": "634703c6660f1387211b5913",
+      "identifier": "Sr2CrW_O6",
+      "formula": "Sr2CrWO6",
+      "source_b_order": [
+        "Cr",
+        "W"
+      ],
+      "b_pair": [
+        "Cr",
+        "W"
+      ],
+      "t": 0.956278,
+      "tau": 3.70384
+    },
+    {
+      "id": "634709e8660f1387211b83d3",
+      "identifier": "Sr2CrY_O6",
+      "formula": "Sr2CrYO6",
+      "source_b_order": [
+        "Cr",
+        "Y"
+      ],
+      "b_pair": [
+        "Cr",
+        "Y"
+      ],
+      "t": 0.95856,
+      "tau": 3.70274
+    },
+    {
+      "id": "634d925cd6d16c71eb0d5ab1",
+      "identifier": "Sr2CrZnO6",
+      "formula": "Sr2CrZnO6",
+      "source_b_order": [
+        "Cr",
+        "Zn"
+      ],
+      "b_pair": [
+        "Cr",
+        "Zn"
+      ],
+      "t": 1.00914,
+      "tau": 3.84356
+    },
+    {
+      "id": "634d89b8d6d16c71eb0d39ab",
+      "identifier": "Sr2CrZrO6",
+      "formula": "Sr2CrZrO6",
+      "source_b_order": [
+        "Cr",
+        "Zr"
+      ],
+      "b_pair": [
+        "Cr",
+        "Zr"
+      ],
+      "t": 0.986822,
+      "tau": 3.74403
+    },
+    {
+      "id": "634715de660f1387211bd2f6",
+      "identifier": "Sr2CuFeO6",
+      "formula": "Sr2CuFeO6",
+      "source_b_order": [
+        "Cu",
+        "Fe"
+      ],
+      "b_pair": [
+        "Cu",
+        "Fe"
+      ],
+      "t": 1.06253,
+      "tau": 4.30945
+    },
+    {
+      "id": "634da159d6d16c71eb0d8110",
+      "identifier": "Sr2CuMnO6",
+      "formula": "Sr2CuMnO6",
+      "source_b_order": [
+        "Cu",
+        "Mn"
+      ],
+      "b_pair": [
+        "Cu",
+        "Mn"
+      ],
+      "t": 0.996617,
+      "tau": 3.78072
+    },
+    {
+      "id": "634da15cd6d16c71eb0d8135",
+      "identifier": "Sr2CuNbO6",
+      "formula": "Sr2CuNbO6",
+      "source_b_order": [
+        "Cu",
+        "Nb"
+      ],
+      "b_pair": [
+        "Cu",
+        "Nb"
+      ],
+      "t": 1.00914,
+      "tau": 3.84356
+    },
+    {
+      "id": "63470db8103349a28b1ba534",
+      "identifier": "Sr2CuSbO6",
+      "formula": "Sr2CuSbO6",
+      "source_b_order": [
+        "Cu",
+        "Sb"
+      ],
+      "b_pair": [
+        "Cu",
+        "Sb"
+      ],
+      "t": 1.01938,
+      "tau": 3.90806
+    },
+    {
+      "id": "634da135d6d16c71eb0d7f5a",
+      "identifier": "Sr2CuSeO6",
+      "formula": "Sr2CuSeO6",
+      "source_b_order": [
+        "Cu",
+        "Se"
+      ],
+      "b_pair": [
+        "Cu",
+        "Se"
+      ],
+      "t": 1.0168,
+      "tau": 3.89071
+    },
+    {
+      "id": "634d894b49b0ce94eb0d34c2",
+      "identifier": "Sr2CuV_O6",
+      "formula": "Sr2CuVO6",
+      "source_b_order": [
+        "Cu",
+        "V"
+      ],
+      "b_pair": [
+        "Cu",
+        "V"
+      ],
+      "t": 1.03515,
+      "tau": 4.03017
+    },
+    {
+      "id": "634d8f9fd6d16c71eb0d477b",
+      "identifier": "Sr2CuW_O6",
+      "formula": "Sr2CuWO6",
+      "source_b_order": [
+        "Cu",
+        "W"
+      ],
+      "b_pair": [
+        "Cu",
+        "W"
+      ],
+      "t": 0.972486,
+      "tau": 3.7107
+    },
+    {
+      "id": "63470fbd103349a28b1bb456",
+      "identifier": "Sr2DyFeO6",
+      "formula": "Sr2DyFeO6",
+      "source_b_order": [
+        "Dy",
+        "Fe"
+      ],
+      "b_pair": [
+        "Dy",
+        "Fe"
+      ],
+      "t": 0.974846,
+      "tau": 3.71448
+    },
+    {
+      "id": "634d8f9fd6d16c71eb0d4781",
+      "identifier": "Sr2DyMnO6",
+      "formula": "Sr2DyMnO6",
+      "source_b_order": [
+        "Dy",
+        "Mn"
+      ],
+      "b_pair": [
+        "Dy",
+        "Mn"
+      ],
+      "t": 0.973665,
+      "tau": 3.7125
+    },
+    {
+      "id": "634d955c49b0ce94eb0d8711",
+      "identifier": "Sr2DyNbO6",
+      "formula": "Sr2DyNbO6",
+      "source_b_order": [
+        "Dy",
+        "Nb"
+      ],
+      "b_pair": [
+        "Dy",
+        "Nb"
+      ],
+      "t": 0.922878,
+      "tau": 3.80714
+    },
+    {
+      "id": "63471517660f1387211bcce8",
+      "identifier": "Sr2DySbO6",
+      "formula": "Sr2DySbO6",
+      "source_b_order": [
+        "Dy",
+        "Sb"
+      ],
+      "b_pair": [
+        "Dy",
+        "Sb"
+      ],
+      "t": 0.931439,
+      "tau": 3.76398
+    },
+    {
+      "id": "634713f0103349a28b1bd80d",
+      "identifier": "Sr2DySeO6",
+      "formula": "Sr2DySeO6",
+      "source_b_order": [
+        "Dy",
+        "Se"
+      ],
+      "b_pair": [
+        "Dy",
+        "Se"
+      ],
+      "t": 0.936216,
+      "tau": 3.74519
+    },
+    {
+      "id": "634d94b149b0ce94eb0d7feb",
+      "identifier": "Sr2DyV_O6",
+      "formula": "Sr2DyVO6",
+      "source_b_order": [
+        "Dy",
+        "V"
+      ],
+      "b_pair": [
+        "Dy",
+        "V"
+      ],
+      "t": 0.944583,
+      "tau": 3.72081
+    },
+    {
+      "id": "634d934bd6d16c71eb0d621d",
+      "identifier": "Sr2DyW_O6",
+      "formula": "Sr2DyWO6",
+      "source_b_order": [
+        "Dy",
+        "W"
+      ],
+      "b_pair": [
+        "Dy",
+        "W"
+      ],
+      "t": 0.898516,
+      "tau": 4.00566
+    },
+    {
+      "id": "63470a70103349a28b1b8bf5",
+      "identifier": "Sr2EuNbO6",
+      "formula": "Sr2EuNbO6",
+      "source_b_order": [
+        "Eu",
+        "Nb"
+      ],
+      "b_pair": [
+        "Eu",
+        "Nb"
+      ],
+      "t": 0.915516,
+      "tau": 3.85465
+    },
+    {
+      "id": "63470b43660f1387211b8d4b",
+      "identifier": "Sr2EuSbO6",
+      "formula": "Sr2EuSbO6",
+      "source_b_order": [
+        "Eu",
+        "Sb"
+      ],
+      "b_pair": [
+        "Eu",
+        "Sb"
+      ],
+      "t": 0.92394,
+      "tau": 3.8011
+    },
+    {
+      "id": "634708fa103349a28b1b803f",
+      "identifier": "Sr2EuV_O6",
+      "formula": "Sr2EuVO6",
+      "source_b_order": [
+        "Eu",
+        "V"
+      ],
+      "b_pair": [
+        "Eu",
+        "V"
+      ],
+      "t": 0.936871,
+      "tau": 3.74289
+    },
+    {
+      "id": "634d97fdd6d16c71eb0d79eb",
+      "identifier": "Sr2EuW_O6",
+      "formula": "Sr2EuWO6",
+      "source_b_order": [
+        "Eu",
+        "W"
+      ],
+      "b_pair": [
+        "Eu",
+        "W"
+      ],
+      "t": 0.878855,
+      "tau": 4.26673
+    },
+    {
+      "id": "634d95f5d6d16c71eb0d6ddf",
+      "identifier": "Sr2FeGeO6",
+      "formula": "Sr2FeGeO6",
+      "source_b_order": [
+        "Fe",
+        "Ge"
+      ],
+      "b_pair": [
+        "Fe",
+        "Ge"
+      ],
+      "t": 1.02589,
+      "tau": 3.95512
+    },
+    {
+      "id": "63470963660f1387211b808b",
+      "identifier": "Sr2FeHfO6",
+      "formula": "Sr2FeHfO6",
+      "source_b_order": [
+        "Fe",
+        "Hf"
+      ],
+      "b_pair": [
+        "Fe",
+        "Hf"
+      ],
+      "t": 0.980798,
+      "tau": 3.72702
+    },
+    {
+      "id": "63470376660f1387211b569c",
+      "identifier": "Sr2FeMgO6",
+      "formula": "Sr2FeMgO6",
+      "source_b_order": [
+        "Fe",
+        "Mg"
+      ],
+      "b_pair": [
+        "Fe",
+        "Mg"
+      ],
+      "t": 1.06535,
+      "tau": 4.3432
+    },
+    {
+      "id": "634713f0103349a28b1bd80f",
+      "identifier": "Sr2FeMnO6",
+      "formula": "Sr2FeMnO6",
+      "source_b_order": [
+        "Fe",
+        "Mn"
+      ],
+      "b_pair": [
+        "Fe",
+        "Mn"
+      ],
+      "t": 1.04729,
+      "tau": 4.14334
+    },
+    {
+      "id": "6347048c660f1387211b5f00",
+      "identifier": "Sr2FeNbO6",
+      "formula": "Sr2FeNbO6",
+      "source_b_order": [
+        "Fe",
+        "Nb"
+      ],
+      "b_pair": [
+        "Fe",
+        "Nb"
+      ],
+      "t": 0.983199,
+      "tau": 3.73328
+    },
+    {
+      "id": "63471290660f1387211bbd81",
+      "identifier": "Sr2FeNdO6",
+      "formula": "Sr2FeNdO6",
+      "source_b_order": [
+        "Fe",
+        "Nd"
+      ],
+      "b_pair": [
+        "Fe",
+        "Nd"
+      ],
+      "t": 0.92543,
+      "tau": 3.79296
+    },
+    {
+      "id": "634d970b49b0ce94eb0d9603",
+      "identifier": "Sr2FeNiO6",
+      "formula": "Sr2FeNiO6",
+      "source_b_order": [
+        "Fe",
+        "Ni"
+      ],
+      "b_pair": [
+        "Fe",
+        "Ni"
+      ],
+      "t": 1.03916,
+      "tau": 4.06574
+    },
+    {
+      "id": "634712da103349a28b1bce7b",
+      "identifier": "Sr2FePrO6",
+      "formula": "Sr2FePrO6",
+      "source_b_order": [
+        "Fe",
+        "Pr"
+      ],
+      "b_pair": [
+        "Fe",
+        "Pr"
+      ],
+      "t": 0.948375,
+      "tau": 3.71319
+    },
+    {
+      "id": "634716c2103349a28b1bed5f",
+      "identifier": "Sr2FeSbO6",
+      "formula": "Sr2FeSbO6",
+      "source_b_order": [
+        "Fe",
+        "Sb"
+      ],
+      "b_pair": [
+        "Fe",
+        "Sb"
+      ],
+      "t": 0.992921,
+      "tau": 3.76558
+    },
+    {
+      "id": "634d926549b0ce94eb0d68f6",
+      "identifier": "Sr2FeSeO6",
+      "formula": "Sr2FeSeO6",
+      "source_b_order": [
+        "Fe",
+        "Se"
+      ],
+      "b_pair": [
+        "Fe",
+        "Se"
+      ],
+      "t": 1.00409,
+      "tau": 3.81611
+    },
+    {
+      "id": "63470846660f1387211b79d6",
+      "identifier": "Sr2FeSiO6",
+      "formula": "Sr2FeSiO6",
+      "source_b_order": [
+        "Fe",
+        "Si"
+      ],
+      "b_pair": [
+        "Fe",
+        "Si"
+      ],
+      "t": 1.06113,
+      "tau": 4.293
+    },
+    {
+      "id": "63470a28660f1387211b8579",
+      "identifier": "Sr2FeSmO6",
+      "formula": "Sr2FeSmO6",
+      "source_b_order": [
+        "Fe",
+        "Sm"
+      ],
+      "b_pair": [
+        "Fe",
+        "Sm"
+      ],
+      "t": 0.940601,
+      "tau": 3.73109
+    },
+    {
+      "id": "63470bd8660f1387211b915a",
+      "identifier": "Sr2FeSnO6",
+      "formula": "Sr2FeSnO6",
+      "source_b_order": [
+        "Fe",
+        "Sn"
+      ],
+      "b_pair": [
+        "Fe",
+        "Sn"
+      ],
+      "t": 0.985611,
+      "tau": 3.74026
+    },
+    {
+      "id": "6347129c103349a28b1bcc98",
+      "identifier": "Sr2FeTbO6",
+      "formula": "Sr2FeTbO6",
+      "source_b_order": [
+        "Fe",
+        "Tb"
+      ],
+      "b_pair": [
+        "Fe",
+        "Tb"
+      ],
+      "t": 0.968967,
+      "tau": 3.70636
+    },
+    {
+      "id": "634711f5103349a28b1bc724",
+      "identifier": "Sr2FeV_O6",
+      "formula": "Sr2FeVO6",
+      "source_b_order": [
+        "Fe",
+        "V"
+      ],
+      "b_pair": [
+        "Fe",
+        "V"
+      ],
+      "t": 1.04593,
+      "tau": 4.1298
+    },
+    {
+      "id": "634d8e3649b0ce94eb0d4374",
+      "identifier": "Sr2FeW_O6",
+      "formula": "Sr2FeWO6",
+      "source_b_order": [
+        "Fe",
+        "W"
+      ],
+      "b_pair": [
+        "Fe",
+        "W"
+      ],
+      "t": 0.960853,
+      "tau": 3.70232
+    },
+    {
+      "id": "634705e9103349a28b1b6951",
+      "identifier": "Sr2FeZnO6",
+      "formula": "Sr2FeZnO6",
+      "source_b_order": [
+        "Fe",
+        "Zn"
+      ],
+      "b_pair": [
+        "Fe",
+        "Zn"
+      ],
+      "t": 1.05973,
+      "tau": 4.27683
+    },
+    {
+      "id": "634702ff660f1387211b52ee",
+      "identifier": "Sr2FeZrO6",
+      "formula": "Sr2FeZrO6",
+      "source_b_order": [
+        "Fe",
+        "Zr"
+      ],
+      "b_pair": [
+        "Fe",
+        "Zr"
+      ],
+      "t": 0.978408,
+      "tau": 3.72147
+    },
+    {
+      "id": "6347046b660f1387211b5e01",
+      "identifier": "Sr2GaNbO6",
+      "formula": "Sr2GaNbO6",
+      "source_b_order": [
+        "Ga",
+        "Nb"
+      ],
+      "b_pair": [
+        "Ga",
+        "Nb"
+      ],
+      "t": 0.989253,
+      "tau": 3.7521
+    },
+    {
+      "id": "634d8e3e49b0ce94eb0d43d0",
+      "identifier": "Sr2GaSbO6",
+      "formula": "Sr2GaSbO6",
+      "source_b_order": [
+        "Ga",
+        "Sb"
+      ],
+      "b_pair": [
+        "Ga",
+        "Sb"
+      ],
+      "t": 0.999096,
+      "tau": 3.79176
+    },
+    {
+      "id": "634d924649b0ce94eb0d6838",
+      "identifier": "Sr2GaV_O6",
+      "formula": "Sr2GaVO6",
+      "source_b_order": [
+        "Ga",
+        "V"
+      ],
+      "b_pair": [
+        "Ga",
+        "V"
+      ],
+      "t": 1.01423,
+      "tau": 3.87418
+    },
+    {
+      "id": "634d90ac49b0ce94eb0d598e",
+      "identifier": "Sr2GaW_O6",
+      "formula": "Sr2GaWO6",
+      "source_b_order": [
+        "Ga",
+        "W"
+      ],
+      "b_pair": [
+        "Ga",
+        "W"
+      ],
+      "t": 0.99415,
+      "tau": 3.77044
+    },
+    {
+      "id": "63470b51103349a28b1b92a6",
+      "identifier": "Sr2GdNbO6",
+      "formula": "Sr2GdNbO6",
+      "source_b_order": [
+        "Gd",
+        "Nb"
+      ],
+      "b_pair": [
+        "Gd",
+        "Nb"
+      ],
+      "t": 0.917398,
+      "tau": 3.84154
+    },
+    {
+      "id": "634d88f049b0ce94eb0d32ef",
+      "identifier": "Sr2GdSbO6",
+      "formula": "Sr2GdSbO6",
+      "source_b_order": [
+        "Gd",
+        "Sb"
+      ],
+      "b_pair": [
+        "Gd",
+        "Sb"
+      ],
+      "t": 0.925857,
+      "tau": 3.7907
+    },
+    {
+      "id": "634d930fd6d16c71eb0d6039",
+      "identifier": "Sr2GdV_O6",
+      "formula": "Sr2GdVO6",
+      "source_b_order": [
+        "Gd",
+        "V"
+      ],
+      "b_pair": [
+        "Gd",
+        "V"
+      ],
+      "t": 0.938842,
+      "tau": 3.73639
+    },
+    {
+      "id": "634d8fb149b0ce94eb0d52e0",
+      "identifier": "Sr2GdW_O6",
+      "formula": "Sr2GdWO6",
+      "source_b_order": [
+        "Gd",
+        "W"
+      ],
+      "b_pair": [
+        "Gd",
+        "W"
+      ],
+      "t": 0.921608,
+      "tau": 3.81463
+    },
+    {
+      "id": "634da8d749b0ce94eb0da121",
+      "identifier": "Sr2GeHfO6",
+      "formula": "Sr2GeHfO6",
+      "source_b_order": [
+        "Ge",
+        "Hf"
+      ],
+      "b_pair": [
+        "Ge",
+        "Hf"
+      ],
+      "t": 0.99415,
+      "tau": 3.77044
+    },
+    {
+      "id": "634709c1103349a28b1b8657",
+      "identifier": "Sr2GeNbO6",
+      "formula": "Sr2GeNbO6",
+      "source_b_order": [
+        "Ge",
+        "Nb"
+      ],
+      "b_pair": [
+        "Ge",
+        "Nb"
+      ],
+      "t": 1.00159,
+      "tau": 3.80355
+    },
+    {
+      "id": "634711b2103349a28b1bc518",
+      "identifier": "Sr2GeNiO6",
+      "formula": "Sr2GeNiO6",
+      "source_b_order": [
+        "Ge",
+        "Ni"
+      ],
+      "b_pair": [
+        "Ge",
+        "Ni"
+      ],
+      "t": 1.05416,
+      "tau": 4.21487
+    },
+    {
+      "id": "634d897449b0ce94eb0d3593",
+      "identifier": "Sr2GePrO6",
+      "formula": "Sr2GePrO6",
+      "source_b_order": [
+        "Ge",
+        "Pr"
+      ],
+      "b_pair": [
+        "Ge",
+        "Pr"
+      ],
+      "t": 0.960853,
+      "tau": 3.70232
+    },
+    {
+      "id": "63470b2b660f1387211b8cc5",
+      "identifier": "Sr2GeSnO6",
+      "formula": "Sr2GeSnO6",
+      "source_b_order": [
+        "Ge",
+        "Sn"
+      ],
+      "b_pair": [
+        "Ge",
+        "Sn"
+      ],
+      "t": 0.999096,
+      "tau": 3.79176
+    },
+    {
+      "id": "634d8f5449b0ce94eb0d4f02",
+      "identifier": "Sr2GeTbO6",
+      "formula": "Sr2GeTbO6",
+      "source_b_order": [
+        "Ge",
+        "Tb"
+      ],
+      "b_pair": [
+        "Ge",
+        "Tb"
+      ],
+      "t": 0.981997,
+      "tau": 3.73006
+    },
+    {
+      "id": "63470bd0103349a28b1b965b",
+      "identifier": "Sr2GeTiO6",
+      "formula": "Sr2GeTiO6",
+      "source_b_order": [
+        "Ge",
+        "Ti"
+      ],
+      "b_pair": [
+        "Ge",
+        "Ti"
+      ],
+      "t": 1.02068,
+      "tau": 3.91705
+    },
+    {
+      "id": "6347135e103349a28b1bd2cd",
+      "identifier": "Sr2GeV_O6",
+      "formula": "Sr2GeVO6",
+      "source_b_order": [
+        "Ge",
+        "V"
+      ],
+      "b_pair": [
+        "Ge",
+        "V"
+      ],
+      "t": 1.0272,
+      "tau": 3.96517
+    },
+    {
+      "id": "634d8e5649b0ce94eb0d44c5",
+      "identifier": "Sr2GeZrO6",
+      "formula": "Sr2GeZrO6",
+      "source_b_order": [
+        "Ge",
+        "Zr"
+      ],
+      "b_pair": [
+        "Ge",
+        "Zr"
+      ],
+      "t": 0.991695,
+      "tau": 3.7609
+    },
+    {
+      "id": "6347022b660f1387211b4c82",
+      "identifier": "Sr2HfMnO6",
+      "formula": "Sr2HfMnO6",
+      "source_b_order": [
+        "Hf",
+        "Mn"
+      ],
+      "b_pair": [
+        "Hf",
+        "Mn"
+      ],
+      "t": 0.99415,
+      "tau": 3.77044
+    },
+    {
+      "id": "6347047d660f1387211b5e85",
+      "identifier": "Sr2HfNbO6",
+      "formula": "Sr2HfNbO6",
+      "source_b_order": [
+        "Hf",
+        "Nb"
+      ],
+      "b_pair": [
+        "Hf",
+        "Nb"
+      ],
+      "t": 0.95856,
+      "tau": 3.70274
+    },
+    {
+      "id": "634d8f4949b0ce94eb0d4e84",
+      "identifier": "Sr2HfNiO6",
+      "formula": "Sr2HfNiO6",
+      "source_b_order": [
+        "Hf",
+        "Ni"
+      ],
+      "b_pair": [
+        "Hf",
+        "Ni"
+      ],
+      "t": 1.00661,
+      "tau": 3.82944
+    },
+    {
+      "id": "634d8e6349b0ce94eb0d4541",
+      "identifier": "Sr2HfPrO6",
+      "formula": "Sr2HfPrO6",
+      "source_b_order": [
+        "Hf",
+        "Pr"
+      ],
+      "b_pair": [
+        "Hf",
+        "Pr"
+      ],
+      "t": 0.921185,
+      "tau": 3.81719
+    },
+    {
+      "id": "634d91a749b0ce94eb0d6385",
+      "identifier": "Sr2HfSeO6",
+      "formula": "Sr2HfSeO6",
+      "source_b_order": [
+        "Hf",
+        "Se"
+      ],
+      "b_pair": [
+        "Hf",
+        "Se"
+      ],
+      "t": 1.00159,
+      "tau": 3.80355
+    },
+    {
+      "id": "63470fad660f1387211baca3",
+      "identifier": "Sr2HfSiO6",
+      "formula": "Sr2HfSiO6",
+      "source_b_order": [
+        "Hf",
+        "Si"
+      ],
+      "b_pair": [
+        "Hf",
+        "Si"
+      ],
+      "t": 1.0272,
+      "tau": 3.96517
+    },
+    {
+      "id": "634d96d2d6d16c71eb0d71c1",
+      "identifier": "Sr2HfSnO6",
+      "formula": "Sr2HfSnO6",
+      "source_b_order": [
+        "Hf",
+        "Sn"
+      ],
+      "b_pair": [
+        "Hf",
+        "Sn"
+      ],
+      "t": 0.956278,
+      "tau": 3.70384
+    },
+    {
+      "id": "634d9201d6d16c71eb0d57b9",
+      "identifier": "Sr2HfTbO6",
+      "formula": "Sr2HfTbO6",
+      "source_b_order": [
+        "Hf",
+        "Tb"
+      ],
+      "b_pair": [
+        "Hf",
+        "Tb"
+      ],
+      "t": 0.940601,
+      "tau": 3.73109
+    },
+    {
+      "id": "634d897bd6d16c71eb0d37e7",
+      "identifier": "Sr2HfTiO6",
+      "formula": "Sr2HfTiO6",
+      "source_b_order": [
+        "Hf",
+        "Ti"
+      ],
+      "b_pair": [
+        "Hf",
+        "Ti"
+      ],
+      "t": 0.976031,
+      "tau": 3.71663
+    },
+    {
+      "id": "634d9040d6d16c71eb0d4c61",
+      "identifier": "Sr2HfV_O6",
+      "formula": "Sr2HfVO6",
+      "source_b_order": [
+        "Hf",
+        "V"
+      ],
+      "b_pair": [
+        "Hf",
+        "V"
+      ],
+      "t": 0.981997,
+      "tau": 3.73006
+    },
+    {
+      "id": "63471614103349a28b1be861",
+      "identifier": "Sr2HfW_O6",
+      "formula": "Sr2HfWO6",
+      "source_b_order": [
+        "Hf",
+        "W"
+      ],
+      "b_pair": [
+        "Hf",
+        "W"
+      ],
+      "t": 0.963157,
+      "tau": 3.7026
+    },
+    {
+      "id": "634707bd103349a28b1b76cb",
+      "identifier": "Sr2HfZrO6",
+      "formula": "Sr2HfZrO6",
+      "source_b_order": [
+        "Hf",
+        "Zr"
+      ],
+      "b_pair": [
+        "Hf",
+        "Zr"
+      ],
+      "t": 0.949496,
+      "tau": 3.71134
+    },
+    {
+      "id": "63470dcb103349a28b1ba5cf",
+      "identifier": "Sr2InNbO6",
+      "formula": "Sr2InNbO6",
+      "source_b_order": [
+        "In",
+        "Nb"
+      ],
+      "b_pair": [
+        "In",
+        "Nb"
+      ],
+      "t": 0.947256,
+      "tau": 3.71522
+    },
+    {
+      "id": "63471359103349a28b1bd293",
+      "identifier": "Sr2InSbO6",
+      "formula": "Sr2InSbO6",
+      "source_b_order": [
+        "In",
+        "Sb"
+      ],
+      "b_pair": [
+        "In",
+        "Sb"
+      ],
+      "t": 0.956278,
+      "tau": 3.70384
+    },
+    {
+      "id": "634d9575d6d16c71eb0d6aa5",
+      "identifier": "Sr2InV_O6",
+      "formula": "Sr2InVO6",
+      "source_b_order": [
+        "In",
+        "V"
+      ],
+      "b_pair": [
+        "In",
+        "V"
+      ],
+      "t": 0.970137,
+      "tau": 3.70763
+    },
+    {
+      "id": "6347109e660f1387211bb271",
+      "identifier": "Sr2InW_O6",
+      "formula": "Sr2InWO6",
+      "source_b_order": [
+        "In",
+        "W"
+      ],
+      "b_pair": [
+        "In",
+        "W"
+      ],
+      "t": 0.951746,
+      "tau": 3.70814
+    },
+    {
+      "id": "634708c2103349a28b1b7ea3",
+      "identifier": "Sr2LaNbO6",
+      "formula": "Sr2LaNbO6",
+      "source_b_order": [
+        "La",
+        "Nb"
+      ],
+      "b_pair": [
+        "La",
+        "Nb"
+      ],
+      "t": 0.898114,
+      "tau": 4.01
+    },
+    {
+      "id": "634d8e2f49b0ce94eb0d4329",
+      "identifier": "Sr2LaSbO6",
+      "formula": "Sr2LaSbO6",
+      "source_b_order": [
+        "La",
+        "Sb"
+      ],
+      "b_pair": [
+        "La",
+        "Sb"
+      ],
+      "t": 0.90622,
+      "tau": 3.92961
+    },
+    {
+      "id": "6347021c103349a28b1b4bc5",
+      "identifier": "Sr2LaV_O6",
+      "formula": "Sr2LaVO6",
+      "source_b_order": [
+        "La",
+        "V"
+      ],
+      "b_pair": [
+        "La",
+        "V"
+      ],
+      "t": 0.918657,
+      "tau": 3.83315
+    },
+    {
+      "id": "63470c01103349a28b1b97c0",
+      "identifier": "Sr2LaW_O6",
+      "formula": "Sr2LaWO6",
+      "source_b_order": [
+        "La",
+        "W"
+      ],
+      "b_pair": [
+        "La",
+        "W"
+      ],
+      "t": 0.902149,
+      "tau": 3.96814
+    },
+    {
+      "id": "63470fe7103349a28b1bb586",
+      "identifier": "Sr2LiMnO6",
+      "formula": "Sr2LiMnO6",
+      "source_b_order": [
+        "Li",
+        "Mn"
+      ],
+      "b_pair": [
+        "Li",
+        "Mn"
+      ],
+      "t": 0.999096,
+      "tau": 3.79176
+    },
+    {
+      "id": "6347068a660f1387211b6e5e",
+      "identifier": "Sr2MgMnO6",
+      "formula": "Sr2MgMnO6",
+      "source_b_order": [
+        "Mg",
+        "Mn"
+      ],
+      "b_pair": [
+        "Mg",
+        "Mn"
+      ],
+      "t": 1.06394,
+      "tau": 4.32618
+    },
+    {
+      "id": "634d8938d6d16c71eb0d356a",
+      "identifier": "Sr2MgSeO6",
+      "formula": "Sr2MgSeO6",
+      "source_b_order": [
+        "Mg",
+        "Se"
+      ],
+      "b_pair": [
+        "Mg",
+        "Se"
+      ],
+      "t": 1.01938,
+      "tau": 3.90806
+    },
+    {
+      "id": "6347085b103349a28b1b7b96",
+      "identifier": "Sr2MgW_O6",
+      "formula": "Sr2MgWO6",
+      "source_b_order": [
+        "Mg",
+        "W"
+      ],
+      "b_pair": [
+        "Mg",
+        "W"
+      ],
+      "t": 0.974846,
+      "tau": 3.71448
+    },
+    {
+      "id": "63470f33103349a28b1bafeb",
+      "identifier": "Sr2MnNaO6",
+      "formula": "Sr2MnNaO6",
+      "source_b_order": [
+        "Mn",
+        "Na"
+      ],
+      "b_pair": [
+        "Mn",
+        "Na"
+      ],
+      "t": 0.938403,
+      "tau": 3.73778
+    },
+    {
+      "id": "634d9666d6d16c71eb0d702d",
+      "identifier": "Sr2MnNbO6",
+      "formula": "Sr2MnNbO6",
+      "source_b_order": [
+        "Mn",
+        "Nb"
+      ],
+      "b_pair": [
+        "Mn",
+        "Nb"
+      ],
+      "t": 1.00159,
+      "tau": 3.80355
+    },
+    {
+      "id": "634d95b049b0ce94eb0d8998",
+      "identifier": "Sr2MnNdO6",
+      "formula": "Sr2MnNdO6",
+      "source_b_order": [
+        "Mn",
+        "Nd"
+      ],
+      "b_pair": [
+        "Mn",
+        "Nd"
+      ],
+      "t": 0.924365,
+      "tau": 3.79874
+    },
+    {
+      "id": "634d89d6d6d16c71eb0d3a87",
+      "identifier": "Sr2MnNiO6",
+      "formula": "Sr2MnNiO6",
+      "source_b_order": [
+        "Mn",
+        "Ni"
+      ],
+      "b_pair": [
+        "Mn",
+        "Ni"
+      ],
+      "t": 1.07246,
+      "tau": 4.43268
+    },
+    {
+      "id": "634d972149b0ce94eb0d96f8",
+      "identifier": "Sr2MnSeO6",
+      "formula": "Sr2MnSeO6",
+      "source_b_order": [
+        "Mn",
+        "Se"
+      ],
+      "b_pair": [
+        "Mn",
+        "Se"
+      ],
+      "t": 0.991695,
+      "tau": 3.7609
+    },
+    {
+      "id": "634d97f1d6d16c71eb0d799d",
+      "identifier": "Sr2MnSmO6",
+      "formula": "Sr2MnSmO6",
+      "source_b_order": [
+        "Mn",
+        "Sm"
+      ],
+      "b_pair": [
+        "Mn",
+        "Sm"
+      ],
+      "t": 0.939501,
+      "tau": 3.73435
+    },
+    {
+      "id": "63470d6e103349a28b1ba2da",
+      "identifier": "Sr2MnSnO6",
+      "formula": "Sr2MnSnO6",
+      "source_b_order": [
+        "Mn",
+        "Sn"
+      ],
+      "b_pair": [
+        "Mn",
+        "Sn"
+      ],
+      "t": 0.955141,
+      "tau": 3.70466
+    },
+    {
+      "id": "63470c2c660f1387211b939e",
+      "identifier": "Sr2MnTiO6",
+      "formula": "Sr2MnTiO6",
+      "source_b_order": [
+        "Mn",
+        "Ti"
+      ],
+      "b_pair": [
+        "Mn",
+        "Ti"
+      ],
+      "t": 1.02068,
+      "tau": 3.91705
+    },
+    {
+      "id": "634d906a49b0ce94eb0d5756",
+      "identifier": "Sr2MnV_O6",
+      "formula": "Sr2MnVO6",
+      "source_b_order": [
+        "Mn",
+        "V"
+      ],
+      "b_pair": [
+        "Mn",
+        "V"
+      ],
+      "t": 1.0272,
+      "tau": 3.96517
+    },
+    {
+      "id": "634705cf103349a28b1b689c",
+      "identifier": "Sr2MnW_O6",
+      "formula": "Sr2MnWO6",
+      "source_b_order": [
+        "Mn",
+        "W"
+      ],
+      "b_pair": [
+        "Mn",
+        "W"
+      ],
+      "t": 0.949496,
+      "tau": 3.71134
+    },
+    {
+      "id": "63470d71103349a28b1ba2ee",
+      "identifier": "Sr2MnZnO6",
+      "formula": "Sr2MnZnO6",
+      "source_b_order": [
+        "Mn",
+        "Zn"
+      ],
+      "b_pair": [
+        "Mn",
+        "Zn"
+      ],
+      "t": 1.05833,
+      "tau": 4.26094
+    },
+    {
+      "id": "634d963f49b0ce94eb0d8de5",
+      "identifier": "Sr2MnZrO6",
+      "formula": "Sr2MnZrO6",
+      "source_b_order": [
+        "Mn",
+        "Zr"
+      ],
+      "b_pair": [
+        "Mn",
+        "Zr"
+      ],
+      "t": 0.991695,
+      "tau": 3.7609
+    },
+    {
+      "id": "63470d3e103349a28b1ba167",
+      "identifier": "Sr2NbNdO6",
+      "formula": "Sr2NbNdO6",
+      "source_b_order": [
+        "Nb",
+        "Nd"
+      ],
+      "b_pair": [
+        "Nb",
+        "Nd"
+      ],
+      "t": 0.908064,
+      "tau": 3.91334
+    },
+    {
+      "id": "634d9599d6d16c71eb0d6b89",
+      "identifier": "Sr2NbNiO6",
+      "formula": "Sr2NbNiO6",
+      "source_b_order": [
+        "Nb",
+        "Ni"
+      ],
+      "b_pair": [
+        "Nb",
+        "Ni"
+      ],
+      "t": 0.99415,
+      "tau": 3.77044
+    },
+    {
+      "id": "634d93b9d6d16c71eb0d63d5",
+      "identifier": "Sr2NbPrO6",
+      "formula": "Sr2NbPrO6",
+      "source_b_order": [
+        "Nb",
+        "Pr"
+      ],
+      "b_pair": [
+        "Nb",
+        "Pr"
+      ],
+      "t": 0.906629,
+      "tau": 3.92594
+    },
+    {
+      "id": "634704fe103349a28b1b6255",
+      "identifier": "Sr2NbSbO6",
+      "formula": "Sr2NbSbO6",
+      "source_b_order": [
+        "Nb",
+        "Sb"
+      ],
+      "b_pair": [
+        "Nb",
+        "Sb"
+      ],
+      "t": 0.956278,
+      "tau": 3.70384
+    },
+    {
+      "id": "634713dc103349a28b1bd784",
+      "identifier": "Sr2NbSeO6",
+      "formula": "Sr2NbSeO6",
+      "source_b_order": [
+        "Nb",
+        "Se"
+      ],
+      "b_pair": [
+        "Nb",
+        "Se"
+      ],
+      "t": 1.00914,
+      "tau": 3.84356
+    },
+    {
+      "id": "634d96a449b0ce94eb0d91e8",
+      "identifier": "Sr2NbSiO6",
+      "formula": "Sr2NbSiO6",
+      "source_b_order": [
+        "Nb",
+        "Si"
+      ],
+      "b_pair": [
+        "Nb",
+        "Si"
+      ],
+      "t": 1.03515,
+      "tau": 4.03017
+    },
+    {
+      "id": "63470893660f1387211b7bd3",
+      "identifier": "Sr2NbSmO6",
+      "formula": "Sr2NbSmO6",
+      "source_b_order": [
+        "Nb",
+        "Sm"
+      ],
+      "b_pair": [
+        "Nb",
+        "Sm"
+      ],
+      "t": 0.913226,
+      "tau": 3.87151
+    },
+    {
+      "id": "634da116d6d16c71eb0d7dca",
+      "identifier": "Sr2NbSnO6",
+      "formula": "Sr2NbSnO6",
+      "source_b_order": [
+        "Nb",
+        "Sn"
+      ],
+      "b_pair": [
+        "Nb",
+        "Sn"
+      ],
+      "t": 0.963157,
+      "tau": 3.7026
+    },
+    {
+      "id": "634d8da849b0ce94eb0d3da7",
+      "identifier": "Sr2NbTbO6",
+      "formula": "Sr2NbTbO6",
+      "source_b_order": [
+        "Nb",
+        "Tb"
+      ],
+      "b_pair": [
+        "Nb",
+        "Tb"
+      ],
+      "t": 0.920552,
+      "tau": 3.82108
+    },
+    {
+      "id": "634da0d7d6d16c71eb0d7ab4",
+      "identifier": "Sr2NbTiO6",
+      "formula": "Sr2NbTiO6",
+      "source_b_order": [
+        "Nb",
+        "Ti"
+      ],
+      "b_pair": [
+        "Nb",
+        "Ti"
+      ],
+      "t": 0.983199,
+      "tau": 3.73328
+    },
+    {
+      "id": "634d8ef049b0ce94eb0d4b02",
+      "identifier": "Sr2NbV_O6",
+      "formula": "Sr2NbVO6",
+      "source_b_order": [
+        "Nb",
+        "V"
+      ],
+      "b_pair": [
+        "Nb",
+        "V"
+      ],
+      "t": 0.989253,
+      "tau": 3.7521
+    },
+    {
+      "id": "634da1bad6d16c71eb0d85ad",
+      "identifier": "Sr2NbW_O6",
+      "formula": "Sr2NbWO6",
+      "source_b_order": [
+        "Nb",
+        "W"
+      ],
+      "b_pair": [
+        "Nb",
+        "W"
+      ],
+      "t": 0.970137,
+      "tau": 3.70763
+    },
+    {
+      "id": "634713a1103349a28b1bd54c",
+      "identifier": "Sr2NbY_O6",
+      "formula": "Sr2NbYO6",
+      "source_b_order": [
+        "Nb",
+        "Y"
+      ],
+      "b_pair": [
+        "Nb",
+        "Y"
+      ],
+      "t": 0.92543,
+      "tau": 3.79296
+    },
+    {
+      "id": "63470b33660f1387211b8ce9",
+      "identifier": "Sr2NbZrO6",
+      "formula": "Sr2NbZrO6",
+      "source_b_order": [
+        "Nb",
+        "Zr"
+      ],
+      "b_pair": [
+        "Nb",
+        "Zr"
+      ],
+      "t": 0.956278,
+      "tau": 3.70384
+    },
+    {
+      "id": "634da0f9d6d16c71eb0d7c73",
+      "identifier": "Sr2NdSbO6",
+      "formula": "Sr2NdSbO6",
+      "source_b_order": [
+        "Nd",
+        "Sb"
+      ],
+      "b_pair": [
+        "Nd",
+        "Sb"
+      ],
+      "t": 0.916351,
+      "tau": 3.84875
+    },
+    {
+      "id": "634da0dfd6d16c71eb0d7b19",
+      "identifier": "Sr2NdSeO6",
+      "formula": "Sr2NdSeO6",
+      "source_b_order": [
+        "Nd",
+        "Se"
+      ],
+      "b_pair": [
+        "Nd",
+        "Se"
+      ],
+      "t": 0.890547,
+      "tau": 4.09904
+    },
+    {
+      "id": "634d92cf49b0ce94eb0d6c17",
+      "identifier": "Sr2NdV_O6",
+      "formula": "Sr2NdVO6",
+      "source_b_order": [
+        "Nd",
+        "V"
+      ],
+      "b_pair": [
+        "Nd",
+        "V"
+      ],
+      "t": 0.929069,
+      "tau": 3.77469
+    },
+    {
+      "id": "634d971c49b0ce94eb0d96bd",
+      "identifier": "Sr2NiPrO6",
+      "formula": "Sr2NiPrO6",
+      "source_b_order": [
+        "Ni",
+        "Pr"
+      ],
+      "b_pair": [
+        "Ni",
+        "Pr"
+      ],
+      "t": 0.972486,
+      "tau": 3.7107
+    },
+    {
+      "id": "63470f4a103349a28b1bb09e",
+      "identifier": "Sr2NiSbO6",
+      "formula": "Sr2NiSbO6",
+      "source_b_order": [
+        "Ni",
+        "Sb"
+      ],
+      "b_pair": [
+        "Ni",
+        "Sb"
+      ],
+      "t": 1.00409,
+      "tau": 3.81611
+    },
+    {
+      "id": "634705ab103349a28b1b6785",
+      "identifier": "Sr2NiSeO6",
+      "formula": "Sr2NiSeO6",
+      "source_b_order": [
+        "Ni",
+        "Se"
+      ],
+      "b_pair": [
+        "Ni",
+        "Se"
+      ],
+      "t": 1.0272,
+      "tau": 3.96517
+    },
+    {
+      "id": "63470f4b103349a28b1bb0aa",
+      "identifier": "Sr2NiSnO6",
+      "formula": "Sr2NiSnO6",
+      "source_b_order": [
+        "Ni",
+        "Sn"
+      ],
+      "b_pair": [
+        "Ni",
+        "Sn"
+      ],
+      "t": 1.01168,
+      "tau": 3.85847
+    },
+    {
+      "id": "6347164c103349a28b1be9fe",
+      "identifier": "Sr2NiTbO6",
+      "formula": "Sr2NiTbO6",
+      "source_b_order": [
+        "Ni",
+        "Tb"
+      ],
+      "b_pair": [
+        "Ni",
+        "Tb"
+      ],
+      "t": 0.99415,
+      "tau": 3.77044
+    },
+    {
+      "id": "634d8e3cd6d16c71eb0d4011",
+      "identifier": "Sr2NiTiO6",
+      "formula": "Sr2NiTiO6",
+      "source_b_order": [
+        "Ni",
+        "Ti"
+      ],
+      "b_pair": [
+        "Ni",
+        "Ti"
+      ],
+      "t": 1.03381,
+      "tau": 4.01877
+    },
+    {
+      "id": "63471573103349a28b1be39b",
+      "identifier": "Sr2NiV_O6",
+      "formula": "Sr2NiVO6",
+      "source_b_order": [
+        "Ni",
+        "V"
+      ],
+      "b_pair": [
+        "Ni",
+        "V"
+      ],
+      "t": 1.01938,
+      "tau": 3.90806
+    },
+    {
+      "id": "63470e66660f1387211ba3d7",
+      "identifier": "Sr2NiW_O6",
+      "formula": "Sr2NiWO6",
+      "source_b_order": [
+        "Ni",
+        "W"
+      ],
+      "b_pair": [
+        "Ni",
+        "W"
+      ],
+      "t": 0.981997,
+      "tau": 3.73006
+    },
+    {
+      "id": "634d94fc49b0ce94eb0d831e",
+      "identifier": "Sr2NiZrO6",
+      "formula": "Sr2NiZrO6",
+      "source_b_order": [
+        "Ni",
+        "Zr"
+      ],
+      "b_pair": [
+        "Ni",
+        "Zr"
+      ],
+      "t": 1.00409,
+      "tau": 3.81611
+    },
+    {
+      "id": "6347091e103349a28b1b8164",
+      "identifier": "Sr2PrSbO6",
+      "formula": "Sr2PrSbO6",
+      "source_b_order": [
+        "Pr",
+        "Sb"
+      ],
+      "b_pair": [
+        "Pr",
+        "Sb"
+      ],
+      "t": 0.91489,
+      "tau": 3.85915
+    },
+    {
+      "id": "634d890f49b0ce94eb0d338e",
+      "identifier": "Sr2PrSeO6",
+      "formula": "Sr2PrSeO6",
+      "source_b_order": [
+        "Pr",
+        "Se"
+      ],
+      "b_pair": [
+        "Pr",
+        "Se"
+      ],
+      "t": 0.967799,
+      "tau": 3.70526
+    },
+    {
+      "id": "63471514660f1387211bccd3",
+      "identifier": "Sr2PrSiO6",
+      "formula": "Sr2PrSiO6",
+      "source_b_order": [
+        "Pr",
+        "Si"
+      ],
+      "b_pair": [
+        "Pr",
+        "Si"
+      ],
+      "t": 0.991695,
+      "tau": 3.7609
+    },
+    {
+      "id": "63470780103349a28b1b74e0",
+      "identifier": "Sr2PrSnO6",
+      "formula": "Sr2PrSnO6",
+      "source_b_order": [
+        "Pr",
+        "Sn"
+      ],
+      "b_pair": [
+        "Pr",
+        "Sn"
+      ],
+      "t": 0.92543,
+      "tau": 3.79296
+    },
+    {
+      "id": "634d94c7d6d16c71eb0d67f7",
+      "identifier": "Sr2PrTbO6",
+      "formula": "Sr2PrTbO6",
+      "source_b_order": [
+        "Pr",
+        "Tb"
+      ],
+      "b_pair": [
+        "Pr",
+        "Tb"
+      ],
+      "t": 0.910741,
+      "tau": 3.89097
+    },
+    {
+      "id": "63470294660f1387211b4fae",
+      "identifier": "Sr2PrTiO6",
+      "formula": "Sr2PrTiO6",
+      "source_b_order": [
+        "Pr",
+        "Ti"
+      ],
+      "b_pair": [
+        "Pr",
+        "Ti"
+      ],
+      "t": 0.943917,
+      "tau": 3.72237
+    },
+    {
+      "id": "634d944b49b0ce94eb0d7ba2",
+      "identifier": "Sr2PrV_O6",
+      "formula": "Sr2PrVO6",
+      "source_b_order": [
+        "Pr",
+        "V"
+      ],
+      "b_pair": [
+        "Pr",
+        "V"
+      ],
+      "t": 0.927567,
+      "tau": 3.78196
+    },
+    {
+      "id": "634da104d6d16c71eb0d7ceb",
+      "identifier": "Sr2PrW_O6",
+      "formula": "Sr2PrWO6",
+      "source_b_order": [
+        "Pr",
+        "W"
+      ],
+      "b_pair": [
+        "Pr",
+        "W"
+      ],
+      "t": 0.910741,
+      "tau": 3.89097
+    },
+    {
+      "id": "634706ce103349a28b1b6ff5",
+      "identifier": "Sr2PrZrO6",
+      "formula": "Sr2PrZrO6",
+      "source_b_order": [
+        "Pr",
+        "Zr"
+      ],
+      "b_pair": [
+        "Pr",
+        "Zr"
+      ],
+      "t": 0.919077,
+      "tau": 3.83042
+    },
+    {
+      "id": "63470a89660f1387211b8820",
+      "identifier": "Sr2SbSmO6",
+      "formula": "Sr2SbSmO6",
+      "source_b_order": [
+        "Sb",
+        "Sm"
+      ],
+      "b_pair": [
+        "Sb",
+        "Sm"
+      ],
+      "t": 0.921608,
+      "tau": 3.81463
+    },
+    {
+      "id": "634715c4660f1387211bd22d",
+      "identifier": "Sr2SbTbO6",
+      "formula": "Sr2SbTbO6",
+      "source_b_order": [
+        "Sb",
+        "Tb"
+      ],
+      "b_pair": [
+        "Sb",
+        "Tb"
+      ],
+      "t": 0.929069,
+      "tau": 3.77469
+    },
+    {
+      "id": "634d8ef749b0ce94eb0d4b43",
+      "identifier": "Sr2SbTiO6",
+      "formula": "Sr2SbTiO6",
+      "source_b_order": [
+        "Sb",
+        "Ti"
+      ],
+      "b_pair": [
+        "Sb",
+        "Ti"
+      ],
+      "t": 0.986822,
+      "tau": 3.74403
+    },
+    {
+      "id": "634d8938d6d16c71eb0d3572",
+      "identifier": "Sr2SbV_O6",
+      "formula": "Sr2SbVO6",
+      "source_b_order": [
+        "Sb",
+        "V"
+      ],
+      "b_pair": [
+        "Sb",
+        "V"
+      ],
+      "t": 0.979602,
+      "tau": 3.72416
+    },
+    {
+      "id": "63471625660f1387211bd526",
+      "identifier": "Sr2SbW_O6",
+      "formula": "Sr2SbWO6",
+      "source_b_order": [
+        "Sb",
+        "W"
+      ],
+      "b_pair": [
+        "Sb",
+        "W"
+      ],
+      "t": 0.960853,
+      "tau": 3.70232
+    },
+    {
+      "id": "634d92b549b0ce94eb0d6b17",
+      "identifier": "Sr2SbY_O6",
+      "formula": "Sr2SbYO6",
+      "source_b_order": [
+        "Sb",
+        "Y"
+      ],
+      "b_pair": [
+        "Sb",
+        "Y"
+      ],
+      "t": 0.934039,
+      "tau": 3.7533
+    },
+    {
+      "id": "634707c7103349a28b1b7724",
+      "identifier": "Sr2SeSmO6",
+      "formula": "Sr2SeSmO6",
+      "source_b_order": [
+        "Se",
+        "Sm"
+      ],
+      "b_pair": [
+        "Se",
+        "Sm"
+      ],
+      "t": 0.904587,
+      "tau": 3.94463
+    },
+    {
+      "id": "63470a02103349a28b1b8878",
+      "identifier": "Sr2SeSnO6",
+      "formula": "Sr2SeSnO6",
+      "source_b_order": [
+        "Se",
+        "Sn"
+      ],
+      "b_pair": [
+        "Se",
+        "Sn"
+      ],
+      "t": 0.919077,
+      "tau": 3.83042
+    },
+    {
+      "id": "634d97f7d6d16c71eb0d79cb",
+      "identifier": "Sr2SeTbO6",
+      "formula": "Sr2SeTbO6",
+      "source_b_order": [
+        "Se",
+        "Tb"
+      ],
+      "b_pair": [
+        "Se",
+        "Tb"
+      ],
+      "t": 0.989253,
+      "tau": 3.7521
+    },
+    {
+      "id": "634d88efd6d16c71eb0d32e5",
+      "identifier": "Sr2SeV_O6",
+      "formula": "Sr2SeVO6",
+      "source_b_order": [
+        "Se",
+        "V"
+      ],
+      "b_pair": [
+        "Se",
+        "V"
+      ],
+      "t": 1.00159,
+      "tau": 3.80355
+    },
+    {
+      "id": "63471460103349a28b1bdb3e",
+      "identifier": "Sr2SeW_O6",
+      "formula": "Sr2SeWO6",
+      "source_b_order": [
+        "Se",
+        "W"
+      ],
+      "b_pair": [
+        "Se",
+        "W"
+      ],
+      "t": 1.01423,
+      "tau": 3.87418
+    },
+    {
+      "id": "634d96bfd6d16c71eb0d7173",
+      "identifier": "Sr2SeZnO6",
+      "formula": "Sr2SeZnO6",
+      "source_b_order": [
+        "Se",
+        "Zn"
+      ],
+      "b_pair": [
+        "Se",
+        "Zn"
+      ],
+      "t": 1.01423,
+      "tau": 3.87418
+    },
+    {
+      "id": "634d968d49b0ce94eb0d90fc",
+      "identifier": "Sr2SeZrO6",
+      "formula": "Sr2SeZrO6",
+      "source_b_order": [
+        "Se",
+        "Zr"
+      ],
+      "b_pair": [
+        "Se",
+        "Zr"
+      ],
+      "t": 0.999096,
+      "tau": 3.79176
+    },
+    {
+      "id": "634d9742d6d16c71eb0d74f7",
+      "identifier": "Sr2SiSnO6",
+      "formula": "Sr2SiSnO6",
+      "source_b_order": [
+        "Si",
+        "Sn"
+      ],
+      "b_pair": [
+        "Si",
+        "Sn"
+      ],
+      "t": 1.03248,
+      "tau": 4.0076
+    },
+    {
+      "id": "634d9145d6d16c71eb0d51c3",
+      "identifier": "Sr2SiTbO6",
+      "formula": "Sr2SiTbO6",
+      "source_b_order": [
+        "Si",
+        "Tb"
+      ],
+      "b_pair": [
+        "Si",
+        "Tb"
+      ],
+      "t": 1.01423,
+      "tau": 3.87418
+    },
+    {
+      "id": "634d967fd6d16c71eb0d7085",
+      "identifier": "Sr2SiTiO6",
+      "formula": "Sr2SiTiO6",
+      "source_b_order": [
+        "Si",
+        "Ti"
+      ],
+      "b_pair": [
+        "Si",
+        "Ti"
+      ],
+      "t": 1.05555,
+      "tau": 4.22996
+    },
+    {
+      "id": "634d973949b0ce94eb0d97f4",
+      "identifier": "Sr2SiV_O6",
+      "formula": "Sr2SiVO6",
+      "source_b_order": [
+        "Si",
+        "V"
+      ],
+      "b_pair": [
+        "Si",
+        "V"
+      ],
+      "t": 1.06253,
+      "tau": 4.30945
+    },
+    {
+      "id": "634d93ea49b0ce94eb0d77a2",
+      "identifier": "Sr2SiW_O6",
+      "formula": "Sr2SiWO6",
+      "source_b_order": [
+        "Si",
+        "W"
+      ],
+      "b_pair": [
+        "Si",
+        "W"
+      ],
+      "t": 1.04051,
+      "tau": 4.07807
+    },
+    {
+      "id": "6347138b103349a28b1bd493",
+      "identifier": "Sr2SiZrO6",
+      "formula": "Sr2SiZrO6",
+      "source_b_order": [
+        "Si",
+        "Zr"
+      ],
+      "b_pair": [
+        "Si",
+        "Zr"
+      ],
+      "t": 1.02458,
+      "tau": 3.94528
+    },
+    {
+      "id": "63470800660f1387211b77f5",
+      "identifier": "Sr2SmV_O6",
+      "formula": "Sr2SmVO6",
+      "source_b_order": [
+        "Sm",
+        "V"
+      ],
+      "b_pair": [
+        "Sm",
+        "V"
+      ],
+      "t": 0.934473,
+      "tau": 3.75162
+    },
+    {
+      "id": "634d926b49b0ce94eb0d6915",
+      "identifier": "Sr2SmW_O6",
+      "formula": "Sr2SmWO6",
+      "source_b_order": [
+        "Sm",
+        "W"
+      ],
+      "b_pair": [
+        "Sm",
+        "W"
+      ],
+      "t": 0.869343,
+      "tau": 4.43422
+    },
+    {
+      "id": "634714f6103349a28b1bdff3",
+      "identifier": "Sr2SnTbO6",
+      "formula": "Sr2SnTbO6",
+      "source_b_order": [
+        "Sn",
+        "Tb"
+      ],
+      "b_pair": [
+        "Sn",
+        "Tb"
+      ],
+      "t": 0.945027,
+      "tau": 3.71981
+    },
+    {
+      "id": "63470dbb103349a28b1ba54b",
+      "identifier": "Sr2SnTiO6",
+      "formula": "Sr2SnTiO6",
+      "source_b_order": [
+        "Sn",
+        "Ti"
+      ],
+      "b_pair": [
+        "Sn",
+        "Ti"
+      ],
+      "t": 0.980798,
+      "tau": 3.72702
+    },
+    {
+      "id": "634709a4660f1387211b8219",
+      "identifier": "Sr2SnV_O6",
+      "formula": "Sr2SnVO6",
+      "source_b_order": [
+        "Sn",
+        "V"
+      ],
+      "b_pair": [
+        "Sn",
+        "V"
+      ],
+      "t": 0.986822,
+      "tau": 3.74403
+    },
+    {
+      "id": "634711ea660f1387211bb947",
+      "identifier": "Sr2SnW_O6",
+      "formula": "Sr2SnWO6",
+      "source_b_order": [
+        "Sn",
+        "W"
+      ],
+      "b_pair": [
+        "Sn",
+        "W"
+      ],
+      "t": 0.882718,
+      "tau": 4.20698
+    },
+    {
+      "id": "634d91cb49b0ce94eb0d650b",
+      "identifier": "Sr2SnZrO6",
+      "formula": "Sr2SnZrO6",
+      "source_b_order": [
+        "Sn",
+        "Zr"
+      ],
+      "b_pair": [
+        "Sn",
+        "Zr"
+      ],
+      "t": 0.954006,
+      "tau": 3.70565
+    },
+    {
+      "id": "634d910c49b0ce94eb0d5d75",
+      "identifier": "Sr2TbTiO6",
+      "formula": "Sr2TbTiO6",
+      "source_b_order": [
+        "Tb",
+        "Ti"
+      ],
+      "b_pair": [
+        "Tb",
+        "Ti"
+      ],
+      "t": 0.964314,
+      "tau": 3.70301
+    },
+    {
+      "id": "634705bf103349a28b1b681c",
+      "identifier": "Sr2TbV_O6",
+      "formula": "Sr2TbVO6",
+      "source_b_order": [
+        "Tb",
+        "V"
+      ],
+      "b_pair": [
+        "Tb",
+        "V"
+      ],
+      "t": 0.942146,
+      "tau": 3.72682
+    },
+    {
+      "id": "634d934549b0ce94eb0d7103",
+      "identifier": "Sr2TbW_O6",
+      "formula": "Sr2TbWO6",
+      "source_b_order": [
+        "Tb",
+        "W"
+      ],
+      "b_pair": [
+        "Tb",
+        "W"
+      ],
+      "t": 0.924791,
+      "tau": 3.79641
+    },
+    {
+      "id": "63471295660f1387211bbd9b",
+      "identifier": "Sr2TbZrO6",
+      "formula": "Sr2TbZrO6",
+      "source_b_order": [
+        "Tb",
+        "Zr"
+      ],
+      "b_pair": [
+        "Tb",
+        "Zr"
+      ],
+      "t": 0.938403,
+      "tau": 3.73778
+    },
+    {
+      "id": "63470a88103349a28b1b8ca8",
+      "identifier": "Sr2TiV_O6",
+      "formula": "Sr2TiVO6",
+      "source_b_order": [
+        "Ti",
+        "V"
+      ],
+      "b_pair": [
+        "Ti",
+        "V"
+      ],
+      "t": 1.00787,
+      "tau": 3.8364
+    },
+    {
+      "id": "634da8e549b0ce94eb0da1e4",
+      "identifier": "Sr2TiZrO6",
+      "formula": "Sr2TiZrO6",
+      "source_b_order": [
+        "Ti",
+        "Zr"
+      ],
+      "b_pair": [
+        "Ti",
+        "Zr"
+      ],
+      "t": 0.973665,
+      "tau": 3.7125
+    },
+    {
+      "id": "63470ac7660f1387211b8a08",
+      "identifier": "Sr2V_W_O6",
+      "formula": "Sr2VWO6",
+      "source_b_order": [
+        "V",
+        "W"
+      ],
+      "b_pair": [
+        "V",
+        "W"
+      ],
+      "t": 0.95856,
+      "tau": 3.70274
+    },
+    {
+      "id": "63470df4103349a28b1ba6f5",
+      "identifier": "Sr2V_Y_O6",
+      "formula": "Sr2VYO6",
+      "source_b_order": [
+        "V",
+        "Y"
+      ],
+      "b_pair": [
+        "V",
+        "Y"
+      ],
+      "t": 0.947256,
+      "tau": 3.71522
+    },
+    {
+      "id": "634d9033d6d16c71eb0d4bf1",
+      "identifier": "Sr2ZrV_O6",
+      "formula": "Sr2ZrVO6",
+      "source_b_order": [
+        "V",
+        "Zr"
+      ],
+      "b_pair": [
+        "V",
+        "Zr"
+      ],
+      "t": 0.979602,
+      "tau": 3.72416
+    },
+    {
+      "id": "634710eb103349a28b1bbe22",
+      "identifier": "Sr2W_Y_O6",
+      "formula": "Sr2WYO6",
+      "source_b_order": [
+        "W",
+        "Y"
+      ],
+      "b_pair": [
+        "W",
+        "Y"
+      ],
+      "t": 0.929714,
+      "tau": 3.77168
+    },
+    {
+      "id": "634716f1103349a28b1beec9",
+      "identifier": "Sr2ZnW_O6",
+      "formula": "Sr2ZnWO6",
+      "source_b_order": [
+        "W",
+        "Zn"
+      ],
+      "b_pair": [
+        "W",
+        "Zn"
+      ],
+      "t": 0.970137,
+      "tau": 3.70763
+    },
+    {
+      "id": "63470637103349a28b1b6bab",
+      "identifier": "Sr2ZrW_O6",
+      "formula": "Sr2ZrWO6",
+      "source_b_order": [
+        "W",
+        "Zr"
+      ],
+      "b_pair": [
+        "W",
+        "Zr"
+      ],
+      "t": 0.960853,
+      "tau": 3.70232
+    }
+  ]
+}

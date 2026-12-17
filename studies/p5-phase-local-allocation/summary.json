@@ -1,0 +1,153 @@
+{
+  "experiment": 134,
+  "dataset_sha256": "1209b4834bf9910ff0be8815164f1bd44c4645e9e8a974d4d13ad99eb4b847a1",
+  "registration_sha256": "93a57535affd48a025362b3a137db1550a20686b699fdf026e3ff95c6ce31e0e",
+  "worker_sha256": "ef647cc75414b08b40e54a2fef4740129acbcc31ecf7d7b413486a344365d1f8",
+  "headroom_sha256": "a2de22b3a61f82147640e77b0e2a756d8113aadcd76d6e76348c3b9c18dac5c7",
+  "continues": true,
+  "qualifying_endpoints": [
+    "early"
+  ],
+  "baseline_regret": {
+    "global_ei": {
+      "early": 23.410019427083338,
+      "final": 4.487733333333335
+    },
+    "recipe_local": {
+      "early": 24.66468713541667,
+      "final": 7.047708333333335
+    }
+  },
+  "mode": "campaign",
+  "development_rows": 255,
+  "headroom_trajectories": 48,
+  "campaign_sha256": "26b9c01dc93cd22b897d05e1a3e1cb7be6b7e4b97d37ea442834590fe75c7b54",
+  "campaign_trajectories": 96,
+  "campaign_endpoint_regret": {
+    "global_ei": {
+      "early": 27.170239843750007,
+      "final": 8.653137500000003
+    },
+    "recipe_local": {
+      "early": 25.566615468750005,
+      "final": 6.91279166666667
+    },
+    "structure_local": {
+      "early": 25.566615468750005,
+      "final": 6.91279166666667
+    },
+    "rotated_local": {
+      "early": 25.566615468750005,
+      "final": 6.91279166666667
+    }
+  },
+  "adjusted_paired_gains": {
+    "global_ei": {
+      "early": {
+        "mean_gain": 1.6036243749999997,
+        "lower": -2.9420197656249996,
+        "upper": 6.211716701388878,
+        "wins": 10,
+        "ties": 5,
+        "losses": 9
+      },
+      "final": {
+        "mean_gain": 1.7403458333333328,
+        "lower": -4.1548625,
+        "upper": 8.04588192708333,
+        "wins": 7,
+        "ties": 11,
+        "losses": 6
+      }
+    },
+    "recipe_local": {
+      "early": {
+        "mean_gain": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "wins": 0,
+        "ties": 24,
+        "losses": 0
+      },
+      "final": {
+        "mean_gain": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "wins": 0,
+        "ties": 24,
+        "losses": 0
+      }
+    },
+    "rotated_local": {
+      "early": {
+        "mean_gain": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "wins": 0,
+        "ties": 24,
+        "losses": 0
+      },
+      "final": {
+        "mean_gain": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "wins": 0,
+        "ties": 24,
+        "losses": 0
+      }
+    }
+  },
+  "rotation": {
+    "local_slots": 336,
+    "qualifying_slots": 0,
+    "qualifying_starts": 0,
+    "adequate": false,
+    "qualifying_slots_per_start": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "intact_active_slots": 0,
+    "rotated_active_slots": 0,
+    "intact_changes_vs_recipe": 0,
+    "intact_changes_vs_rotation": 0,
+    "intact_pair_choices_changed_vs_recipe": 0
+  },
+  "decision": {
+    "early": {
+      "practical_gain_against_both_recipe_arms": false,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": true,
+      "rotation_adequate": false,
+      "supports_practical_gain": false
+    },
+    "final": {
+      "practical_gain_against_both_recipe_arms": false,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": true,
+      "rotation_adequate": false,
+      "supports_practical_gain": false
+    }
+  }
+}

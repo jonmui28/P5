@@ -62,6 +62,12 @@ The campaign audit found isolated measured wins with no confirmed practical recu
 
 Experiment 124 tested shared and scan-specific spectral factors and evaluated hidden-scan transfer. Experiment 125 tested a frozen property-free PIMA encoder. PIMA remains a candidate when a proposal identifies a distinct mechanism or validation question. [Experiment 124](experiments/0124-p5-shared-private-xrd-latent.md) · [Experiment 125](experiments/0125-p5-frozen-property-free-pima.md)
 
+## Experiment 141 closed
+
+**Experiment 141 completed both reviewed Locust stages on 281 paired archived alloy compositions.** The intact two-surface policy averaged 1.43 meV/atom final regret, versus 47.04 for composition EI, 60.69 for nominal two-surface EI and 4.16 for reassigned phase labels. Its adjusted terminal gain over composition EI was 45.61 [10.64, 87.27]. The gain over the reassigned-label control was 2.72 [−0.03, 8.19], and pairing passed on only six of 24 starts. The terminal performance motivates a matched test of geometry eligibility and phase identity.
+
+[Numbered report](experiments/0141-p5-censored-phase-ei.md)
+
 ## Experiment 140 closed
 
 **Experiment 140 completed on Locust with 975 calculated ternary alloy recipes.** Measured-displacement leverage averaged 70.57 meV/atom regret over assays 13–20 versus 71.91 for global composition EI, a gain of 1.35 [−6.13, 7.16]. Both policies and the matched nominal-disorder policy reached the archive optimum on every reserved start by assay 40. The displacement reassignment passed on 15 of 24 starts. The analysis excludes a practical early gain for the tested leverage rule and leaves pairing-specific attribution limited.

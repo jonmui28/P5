@@ -1,0 +1,62 @@
+{
+  "experiment": 141,
+  "n_rows": 281,
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "nominal_roster_file_sha256": "03a300601809d0d3be183d315615e8d9dbf9f1f870879ebfe62ea1b2436e7a56",
+  "source_pair_qualification_sha256": "01bb00a99521021409ad51d63cc0c950312abd11bdeda09395f60c3f965f8320",
+  "radii_receipt_sha256": "1ad29ae71b4638ff83b9fac13cf00adf61fd87f6316b8e138f51b0372ffd79ce",
+  "nominal_inputs_sha256": "3c05938e0b499bbb8a26ee15d8cdae934248cfe65399b2020044a0558f7eef0b",
+  "phase_geometry_sha256": "587cbc504407723be7e7ae4cacb8304b1cfcbda2eea05cb05fe8d1b4d1eeef9d",
+  "prepare_sha256": "0cbf9ef6c802bc5db6653aef4dad2965728bcf02df3bd3e3c06bd6a54c61c268",
+  "nominal_recipe_count": 281,
+  "nominal_input_receipt_sha256": "dbf6e8756ccaefd6ab6ba013e98dd14110f1d5b81dedd6466bbf7a96f5dafb6a",
+  "frozen_worker_sha256": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+  "geometry_preflight_sha256": "ed07c10982bd4b3bc154e4d2088c249d2dc11e71bdf837d3215d4b048336d2f0",
+  "preflight_sha256": "d920995e8e2d52848dfb1bae46f5f415d8c945ffba203c247a1a7e0bfbd5591e",
+  "panels_sha256": "009f5a603c8f96465bcaab024a72d6d29b58c0f4230482cb91fa846db4fc1833",
+  "seed": 14120261217,
+  "starts": 24,
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "arms": [
+    "recipe_ei",
+    "nominal_phase",
+    "measured_phase",
+    "swapped_phase"
+  ],
+  "phase": {
+    "blend_count": 6
+  },
+  "headroom_endpoints": [
+    "early",
+    "final"
+  ],
+  "headroom_margin": 20.0,
+  "inference": {
+    "bootstrap_draws": 30000,
+    "bootstrap_seed": 14120261218,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20.0,
+    "companion_harm_margin_mev_atom": 20.0
+  },
+  "pairing_adequacy": {
+    "min_swaps": 2,
+    "min_mean_shift": 0.01,
+    "min_active_steps_per_start": 5,
+    "min_active_starts": 18
+  },
+  "question": "Does a paid geometric label of the winning relaxation support better composition optimization through two competing energy surfaces?",
+  "source_scope": "Freeze all 281 nominal ternary recipes with exactly one FCC-parent and one BCC-parent 64-site SQS record, both at the recorded 3×3×3 mesh, from the same Li et al. release. These are distinct exact compositions and source IDs from E140. Do not filter recipes by energies, relaxed geometry or winners.",
+  "target": "Maximize negative 1,000 times the lower of the two signed published formation energies in eV/atom. Count one query per composition, representing two fixed already-calculated relaxations applied identically for every policy. Neither the losing energy nor the identity of the winning initial parent is given to policies.",
+  "observable": "Classify both relaxed geometry records by the identical parent-blind periodic neighbor rule. Thresholds are locked by phase_geometry.py. Require opposite confidently recognized relaxed classes and unequal archived energies for the selected recipe to reveal the winning geometric label and infer an upper censoring bound on the alternate reward. Geometry-ambiguous, same-class, or tied records still reveal the paid scalar maximum and have no phase likelihood term.",
+  "source_geometry_rule": "Run and inspect the registered geometry-only aggregate before energy decoding. Reproduce the nominal support, preserve exact masks and recipes, and document how many fixed starts have two disjoint nominal legal edges between geometry-distinct eligible recipes. This measures possible geometry support without asserting actual opposing winners. Do not tune thresholds, membership or starts using measured branch or performance scores.",
+  "model": "Use a strong scalar composition-only Matern EI policy and the same nominal features for all arms. Fit two latent phase reward surfaces by damped Laplace inference with Gaussian equality for the paid winning phase and an upper probit censor on the alternate. Use quadrature EI of their maximum with true best paid reward and fixed n_known/(n_known+6) mixture with the scalar recipe EI. The scalar GP always uses all paid rewards. No minimum class count, no revealed phase at unmeasured recipes. Nominal comparator uses ordinary public VEC median pseudo-labels with the same surface model, and does not read the geometry availability mask.",
+  "pairing": "Keep unknown labels and the paid rewards unchanged. Maximize disjoint opposite-label swaps among paid recognized observations, prefer identical element sets, and then minimize the summed ranks of twelve-decimal nominal distances. Different systems require at least two shared elements and a distance at most the fixed nominal median. The common top-eight mean shift is measured in paid-target standard deviations. Assess pairing on actual paid histories after the reserved runs.",
+  "inference_scope": "The first 24 fixed starts qualify at least 20 meV/atom mean regret in both actual nonstructural trajectories at a common endpoint. Report paired confirmed simple regret on the other 24 start sets over assays 13–20 and at 40. Assess a 20 meV/atom practical gain against the strong recipe and matched nominal controls, structural pairing specificity and the other endpoint harm safeguard. Distinct starting sets can share recipes. Intervals summarize the start distribution within this one frozen archive."
+}

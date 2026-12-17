@@ -142,3 +142,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 138 | [Can structural changes in measured recipes guide unmeasured carbide families?](0138-p5-max-donor-transfer.md) | science_complete |
 | 139 | [Can a paid lattice measurement improve formation-energy optimization in cubic oxynitrides?](0139-p5-oxynitride-strain-observation.md) | science_complete |
 | 140 | [Can local atomic relaxation guide how Bayesian optimization weighs measured alloys?](0140-p5-sqs-observation-leverage.md) | science_complete |
+| 141 | [Can measured phase identity improve search across competing alloy structures?](0141-p5-censored-phase-ei.md) | science_complete |

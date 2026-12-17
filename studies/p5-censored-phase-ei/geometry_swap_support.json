@@ -1,0 +1,60 @@
+{
+  "experiment": 141,
+  "n_rows": 281,
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "nominal_roster_file_sha256": "03a300601809d0d3be183d315615e8d9dbf9f1f870879ebfe62ea1b2436e7a56",
+  "source_pair_qualification_sha256": "01bb00a99521021409ad51d63cc0c950312abd11bdeda09395f60c3f965f8320",
+  "radii_receipt_sha256": "1ad29ae71b4638ff83b9fac13cf00adf61fd87f6316b8e138f51b0372ffd79ce",
+  "nominal_inputs_sha256": "3c05938e0b499bbb8a26ee15d8cdae934248cfe65399b2020044a0558f7eef0b",
+  "phase_geometry_sha256": "587cbc504407723be7e7ae4cacb8304b1cfcbda2eea05cb05fe8d1b4d1eeef9d",
+  "prepare_sha256": "0cbf9ef6c802bc5db6653aef4dad2965728bcf02df3bd3e3c06bd6a54c61c268",
+  "nominal_input_receipt_sha256": "dbf6e8756ccaefd6ab6ba013e98dd14110f1d5b81dedd6466bbf7a96f5dafb6a",
+  "registration_sha256": "3daeb1a9a52ef0e7e41fab2325baec23eb269c7694fc1d4d795a93c754693a9a",
+  "plan_review_sha256": "be8e37b4bf897b2f9df720199b70f9d45ddb256e46933f5230307239ea8d869d",
+  "panels_sha256": "009f5a603c8f96465bcaab024a72d6d29b58c0f4230482cb91fa846db4fc1833",
+  "nominal_swap_cap": 0.6416635180124216,
+  "geometry_classification_receipt_sha256": "3e58422bd052f8daab4b7c73732ab5625a216171195eb028f993a85e1ab787f3",
+  "supported_recipes": 170,
+  "panel_summaries": {
+    "headroom": {
+      "starts": 24,
+      "starts_with_at_least_two_disjoint_legal_edges": 15,
+      "max_disjoint_edge_count_histogram": {
+        "0": 1,
+        "1": 8,
+        "2": 12,
+        "3": 1,
+        "4": 2
+      },
+      "distinct_geometry_recipe_count_histogram": {
+        "2": 2,
+        "3": 5,
+        "4": 4,
+        "5": 10,
+        "6": 1,
+        "8": 2
+      }
+    },
+    "campaign": {
+      "starts": 24,
+      "starts_with_at_least_two_disjoint_legal_edges": 17,
+      "max_disjoint_edge_count_histogram": {
+        "1": 7,
+        "2": 9,
+        "3": 7,
+        "4": 1
+      },
+      "distinct_geometry_recipe_count_histogram": {
+        "3": 5,
+        "4": 4,
+        "5": 7,
+        "6": 4,
+        "7": 3,
+        "8": 1
+      }
+    }
+  },
+  "interpretation": "maximum possible disjoint legal edges assuming each resolved recipe could realize either winning class",
+  "winning_geometry_labels_assigned": false,
+  "formation_energy_values_accessed": false
+}

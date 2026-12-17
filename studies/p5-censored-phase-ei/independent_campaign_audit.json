@@ -1,0 +1,175 @@
+{
+  "experiment": 141,
+  "registration_sha256": "3daeb1a9a52ef0e7e41fab2325baec23eb269c7694fc1d4d795a93c754693a9a",
+  "dataset_sha256": "45e08ee0272103b5dba44f03a475238d12685e474cec39d848d51b9c70eeee7f",
+  "worker_sha256": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+  "headroom_sha256": "746b544337bdb94f529c30e32de556ccfcd2ca2e00e4d83d0808c65bbbd47762",
+  "continues": true,
+  "baseline_regret": {
+    "recipe_ei": {
+      "early": 147.70777291835026,
+      "final": 37.70270044338182
+    },
+    "nominal_phase": {
+      "early": 148.31703124898965,
+      "final": 85.75263825633074
+    }
+  },
+  "qualifying_endpoints": [
+    "early",
+    "final"
+  ],
+  "headroom_gate_sha256": "7a3fd6a473db8ffae7ce2ed44f894ebd17edd8a53daf9905e2723cd2ea52c354",
+  "headroom_paths": 48,
+  "campaign_sha256": "8cdf43bf85f67a2ba5f3fa582f1b6057b1dd291e937597c72c53bbdba7038ff5",
+  "campaign_paths": 96,
+  "same_history_checks": 672,
+  "endpoint_regret": {
+    "recipe_ei": {
+      "early": 135.29667117563528,
+      "final": 47.04240051252699
+    },
+    "nominal_phase": {
+      "early": 136.92490673331417,
+      "final": 60.68948841280535
+    },
+    "measured_phase": {
+      "early": 129.35551679712742,
+      "final": 1.4347644791665293
+    },
+    "swapped_phase": {
+      "early": 128.60234672904866,
+      "final": 4.159420345051971
+    }
+  },
+  "adjusted_paired_gains": {
+    "recipe_ei": {
+      "early": {
+        "mean_gain": 5.941154378507854,
+        "lower": -9.042630807614131,
+        "upper": 21.94755816364505,
+        "wins": 8,
+        "ties": 6,
+        "losses": 10
+      },
+      "final": {
+        "mean_gain": 45.60763603336045,
+        "lower": 10.63809210724808,
+        "upper": 87.27388164601321,
+        "wins": 7,
+        "ties": 12,
+        "losses": 5
+      }
+    },
+    "nominal_phase": {
+      "early": {
+        "mean_gain": 7.569389936186731,
+        "lower": -5.7413036358340435,
+        "upper": 22.781413805333123,
+        "wins": 10,
+        "ties": 7,
+        "losses": 7
+      },
+      "final": {
+        "mean_gain": 59.25472393363881,
+        "lower": 22.004623976966755,
+        "upper": 100.17731791638057,
+        "wins": 11,
+        "ties": 9,
+        "losses": 4
+      }
+    },
+    "swapped_phase": {
+      "early": {
+        "mean_gain": -0.7531700680787621,
+        "lower": -7.325014661007844,
+        "upper": 4.504794801516467,
+        "wins": 1,
+        "ties": 18,
+        "losses": 5
+      },
+      "final": {
+        "mean_gain": 2.724655865885442,
+        "lower": -0.02556583984369709,
+        "upper": 8.191011490885456,
+        "wins": 3,
+        "ties": 20,
+        "losses": 1
+      }
+    }
+  },
+  "rotation": {
+    "all": {
+      "opportunities": 672,
+      "qualifying_opportunities": 73,
+      "mean_swaps": 1.0193452380952381,
+      "mean_recognized_count": 10.029761904761905,
+      "mean_bcc_count": 2.675595238095238,
+      "mean_fcc_count": 7.354166666666667,
+      "mean_phase_weight": 0.610099584757372,
+      "mean_absolute_mean_shift": 0.00473034565845261,
+      "mean_absolute_ei_shift": 0.0004771810063377885,
+      "changes_vs_recipe": 477,
+      "changes_vs_nominal": 482,
+      "changes_vs_rotation": 80
+    },
+    "early": {
+      "opportunities": 192,
+      "qualifying_opportunities": 27,
+      "mean_swaps": 0.765625,
+      "mean_recognized_count": 7.401041666666667,
+      "mean_bcc_count": 2.4375,
+      "mean_fcc_count": 4.963541666666667,
+      "mean_phase_weight": 0.5383476728702155,
+      "mean_absolute_mean_shift": 0.00497059055191781,
+      "mean_absolute_ei_shift": 0.0009499941049973654,
+      "changes_vs_recipe": 111,
+      "changes_vs_nominal": 108,
+      "changes_vs_rotation": 28
+    },
+    "qualifying_steps_per_start": [
+      20,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      13,
+      0,
+      0,
+      10,
+      0,
+      0,
+      11,
+      0,
+      0
+    ],
+    "qualifying_starts": 6,
+    "adequate": false
+  },
+  "decision": {
+    "early": {
+      "practical_gain_against_both_recipe_arms": false,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": true,
+      "rotation_adequate": false,
+      "supports_practical_gain": false
+    },
+    "final": {
+      "practical_gain_against_both_recipe_arms": true,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": true,
+      "rotation_adequate": false,
+      "supports_practical_gain": false
+    }
+  }
+}

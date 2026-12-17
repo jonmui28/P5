@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 140: Can local atomic relaxation guide how Bayesian optimization weighs measured alloys?](0140-p5-sqs-observation-leverage.md)
+[Experiment 141: Can measured phase identity improve search across competing alloy structures?](0141-p5-censored-phase-ei.md)
 
 Recorded status: `science_complete`.
 

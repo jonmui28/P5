@@ -648,6 +648,12 @@
       "bytes": 2248910,
       "sha256": "1886daf7665eb3ae491134b08fee58467a08e6454c8076cd86c94c78b11916d6",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0141-p5-censored-phase-ei.zip",
+      "bytes": 2845345,
+      "sha256": "eb0ab7ee0959afacb938d2e99abfedaa0c899d8db2891cdc7883ef4b662a9b53",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -13280,6 +13286,141 @@
       "path": "studies/p5-sqs-observation-leverage/campaign-192983.log",
       "bytes": 1303,
       "sha256": "daa32ede7e03e35acf745b32da54afcd22bc3cb85f72b33642e208f03d707df1"
+    },
+    {
+      "path": "experiments/0141-p5-censored-phase-ei.md",
+      "bytes": 3702,
+      "sha256": "06afbac1262e8bcab659aef0521638b018b690a18fec31249625a330558ea018"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/FINDINGS.md",
+      "bytes": 3197,
+      "sha256": "f3f89271079ee820dab021a9af5a40786f7b03a1b86ca10e0a525a8afe8cfec7"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/STATUS.md",
+      "bytes": 552,
+      "sha256": "8ae073f85bdda4f5e5bf772dd647e4643ee16da884b12ee8854f3a7dda4c7a06"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/SOURCE_QUALIFICATION.md",
+      "bytes": 5046,
+      "sha256": "1de58630ce2832ffee56ec7506746c0d8a1e1b4f8c75d8382524203d7e7328c1"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/PLAN_REVIEW.md",
+      "bytes": 7142,
+      "sha256": "be8e37b4bf897b2f9df720199b70f9d45ddb256e46933f5230307239ea8d869d"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/GEOMETRY_STAGE_REVIEW.md",
+      "bytes": 1960,
+      "sha256": "e520e0b475a6159b19828735081be585b6a3a9a2c7dd3b44e6c11b63e2b90bb1"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/POST_RUN_REVIEW.md",
+      "bytes": 4843,
+      "sha256": "166fdcffbee4bec94c013111ae4cdb12efe6563096b9cb9f88829aecf29efe5f"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/registration.json",
+      "bytes": 5330,
+      "sha256": "3daeb1a9a52ef0e7e41fab2325baec23eb269c7694fc1d4d795a93c754693a9a"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/headroom_gate.json",
+      "bytes": 701,
+      "sha256": "7a3fd6a473db8ffae7ce2ed44f894ebd17edd8a53daf9905e2723cd2ea52c354"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/summary.json",
+      "bytes": 4604,
+      "sha256": "71cf7239475c584b8e916e7b10af45b9ffd30c34a2a5fa49caf2a445f999fd79"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/regret_curves.csv",
+      "bytes": 133772,
+      "sha256": "a7eb5d183148009988dd52cc3e2e55c1ed2a2c315152d8b084340fd17362bed9"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/headroom_curves.csv",
+      "bytes": 68134,
+      "sha256": "94b9161da6fde98542d5a18a40ca63bd6f3239644da0851d01cab2239986ea96"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/execution_receipt.json",
+      "bytes": 1477,
+      "sha256": "99d4b2843961843402b48335da79a406ebabd4eb79ed4b5b1d847664d97fd755"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/independent_headroom_audit.json",
+      "bytes": 821,
+      "sha256": "73ac299ee9628b59abe6cc62c041b954fce05f7d3c00834f21b4564df6a99b3e"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/independent_campaign_audit.json",
+      "bytes": 4770,
+      "sha256": "40ed4484e67837ba49ba4d21070d4f05fc620beaa13e0c0962ea734c3085431c"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/independent_audit.py",
+      "bytes": 24356,
+      "sha256": "66d5795d94c009d5bf4c86350bcd209dd0f3770f5264da5eb8bc20c556e0b777"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/nominal_input_receipt.json",
+      "bytes": 1102,
+      "sha256": "dbf6e8756ccaefd6ab6ba013e98dd14110f1d5b81dedd6466bbf7a96f5dafb6a"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/source_pair_qualification.json",
+      "bytes": 3286,
+      "sha256": "01bb00a99521021409ad51d63cc0c950312abd11bdeda09395f60c3f965f8320"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/nominal_roster.json",
+      "bytes": 141765,
+      "sha256": "03a300601809d0d3be183d315615e8d9dbf9f1f870879ebfe62ea1b2436e7a56"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/phase_geometry.py",
+      "bytes": 6689,
+      "sha256": "587cbc504407723be7e7ae4cacb8304b1cfcbda2eea05cb05fe8d1b4d1eeef9d"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/prepare.py",
+      "bytes": 14556,
+      "sha256": "0cbf9ef6c802bc5db6653aef4dad2965728bcf02df3bd3e3c06bd6a54c61c268"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/geometry_classification_receipt.json",
+      "bytes": 1836,
+      "sha256": "3e58422bd052f8daab4b7c73732ab5625a216171195eb028f993a85e1ab787f3"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/geometry_swap_support.json",
+      "bytes": 2275,
+      "sha256": "893fc3d69ef10e30b73966bbfa4d0d36f61f81bb67adf691e8b968b6013816f4"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/selected_source_pairs_receipt.json",
+      "bytes": 1698,
+      "sha256": "3025df4da8854c128bce96311a461d7d19c1a43b8953fc9f814245f0a3db8e00"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/headroom-192985.log",
+      "bytes": 1286,
+      "sha256": "83a7fdc7b8b340c8ef3ca24f89a55eb09684e0638b074e42a92a4aed589cd297"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/campaign-192986.log",
+      "bytes": 1324,
+      "sha256": "5f78bef59ce417d17b2892b7705d958f09e132b80281b188648fa395930c77ff"
+    },
+    {
+      "path": "studies/p5-censored-phase-ei/campaign.json",
+      "bytes": 578623,
+      "sha256": "8cdf43bf85f67a2ba5f3fa582f1b6057b1dd291e937597c72c53bbdba7038ff5"
     }
   ],
   "archive_hash_algorithm": "sha256",

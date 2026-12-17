@@ -654,6 +654,12 @@
       "bytes": 2845345,
       "sha256": "eb0ab7ee0959afacb938d2e99abfedaa0c899d8db2891cdc7883ef4b662a9b53",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0142-p5-phase-attribution.zip",
+      "bytes": 249577,
+      "sha256": "4e2432090c37581ddf41a17ab1508f15d7819e289c22acdd355f00d691daf340",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -13421,6 +13427,71 @@
       "path": "studies/p5-censored-phase-ei/campaign.json",
       "bytes": 578623,
       "sha256": "8cdf43bf85f67a2ba5f3fa582f1b6057b1dd291e937597c72c53bbdba7038ff5"
+    },
+    {
+      "path": "experiments/0142-p5-phase-attribution.md",
+      "bytes": 3830,
+      "sha256": "911f4052b2f558f865d2472499622be240e862c2bc8d4e8a4653fdd6b1662df6"
+    },
+    {
+      "path": "studies/p5-phase-attribution/FINDINGS.md",
+      "bytes": 3331,
+      "sha256": "a9ff5a8b79c2db0f3f75d390c80b8883e212e6b8be0592566ba668d7d8e4a6e0"
+    },
+    {
+      "path": "studies/p5-phase-attribution/STATUS.md",
+      "bytes": 528,
+      "sha256": "6c360b1f9d038b05fca3d2b0dabc13ed53d77dea0449e27e9ad843d153d3d792"
+    },
+    {
+      "path": "studies/p5-phase-attribution/POST_RUN_REVIEW.md",
+      "bytes": 4545,
+      "sha256": "f32321738a942f0934422d22519c233cf0e8de827ebc95be90030c39a9508130"
+    },
+    {
+      "path": "studies/p5-phase-attribution/PARENT_INPUT_AUDIT.md",
+      "bytes": 2535,
+      "sha256": "115dd6616ca0208f4609bc73ee390c43a04f60a3acc6547cc6df78e59f6b0b0c"
+    },
+    {
+      "path": "studies/p5-phase-attribution/PLAN_REVIEW.md",
+      "bytes": 5133,
+      "sha256": "d440c64b442613b3f7640028c04a93a028c1ede2fa042a68a8243980f56bbafc"
+    },
+    {
+      "path": "studies/p5-phase-attribution/assessment.json",
+      "bytes": 5572,
+      "sha256": "80bedc466c9f99abfd1e3927619eff10b989ad4b5a459d987ee19ff104da18b3"
+    },
+    {
+      "path": "studies/p5-phase-attribution/independent_campaign_audit.json",
+      "bytes": 5755,
+      "sha256": "07127872a16c7291797b4dd3fe2b6f8a21b724df55f50fc86e2be690a4f35b36"
+    },
+    {
+      "path": "studies/p5-phase-attribution/campaign.json",
+      "bytes": 1138860,
+      "sha256": "4820900f11150eba5357a40e6490d7f0fd1cf0c1acdfad1ae045a0fcb1eb8e7c"
+    },
+    {
+      "path": "studies/p5-phase-attribution/campaign-192989.log",
+      "bytes": 1228,
+      "sha256": "78c0e168bfd717e82be56f9985c5cdd9857c73f73879d582369ff53e63d07307"
+    },
+    {
+      "path": "studies/p5-phase-attribution/execution_receipt.json",
+      "bytes": 868,
+      "sha256": "8d93926def515c86c45588202bb3b76a2da6e44f0cc322aa714f3d662b77b923"
+    },
+    {
+      "path": "studies/p5-phase-attribution/independent_audit.py",
+      "bytes": 18634,
+      "sha256": "93eb5e7b1780fef9f17c8bdca5a4a9db3242f10de3498c024a33d397687b1cf8"
+    },
+    {
+      "path": "studies/p5-phase-attribution/frozen_independent_audit.py",
+      "bytes": 24356,
+      "sha256": "66d5795d94c009d5bf4c86350bcd209dd0f3770f5264da5eb8bc20c556e0b777"
     }
   ],
   "archive_hash_algorithm": "sha256",

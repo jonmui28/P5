@@ -1,0 +1,22 @@
+# P5 Experiment 142 independent post-run review
+
+On the reused E141 panels, the two-surface model retained most of its assay-40 improvement when it used public valence-electron concentration (VEC) pseudo-labels only on paid recipes with recognizable structure. It also retained most of the improvement after a stronger reassignment preserved the paid availability mask and label counts. The replay supports using the paid availability mask in this model on this archive. It did not establish that assigning each measured FCC-like or BCC-like label to its actual recipe improved search. [Registered assessment](assessment.json)
+
+| Policy | Mean regret, assays 13–20 | Mean regret at assay 40 | Within 20 meV/atom at 40 |
+| --- | ---: | ---: | ---: |
+| Recipe EI | 135.297 | 47.042 | 17/24 |
+| Full VEC | 136.925 | 60.689 | 13/24 |
+| Paid availability plus VEC | 128.176 | 4.001 | 22/24 |
+| Intact acquired phase identity | 129.356 | 1.435 | 23/24 |
+| Prior local reassignment | 128.602 | 4.159 | 21/24 |
+| Stronger reassignment | 124.347 | 6.859 | 19/24 |
+
+Regret is in meV/atom. The intact assay-40 gain over recipe EI was 45.608, with a simultaneous 95% interval of 7.908 to 87.330. Its gain over full VEC was 59.255, with an interval of 19.203 to 104.220. The same intact endpoint gain was 2.566 over masked VEC, with an interval of −0.026 to 12.745, and 5.424 over stronger reassignment, with an interval of −0.034 to 13.581. Neither identity contrast met the zero lower-bound criterion. The strengthened reassignment had 5.008 meV/atom lower early regret than intact, with a simultaneous interval of 0.035 to 13.457 for that gain. [Registered assessment](assessment.json)
+
+The stronger control changed 128 of 672 same-history choices, and the availability-matched VEC control changed 71. At early assays the corresponding counts were 52 and 28 of 192. Strong reassignment moved a median 42.9% of known paid labels after accounting for a global phase-name swap, and 830 of its 1,428 edges lay outside the older locality rule. The new control passed the registered activation requirement on 11 of 24 starts, short of 18. Under the previous criterion the stronger control passed 16 of 24, while the original control passed 6. More label movement made the test more sensitive without establishing sufficient decision perturbation on every targeted start. [Registered assessment](assessment.json) · [Independent campaign audit](independent_campaign_audit.json)
+
+As a post hoc descriptive comparison, the masked VEC policy reduced assay-40 regret by 43.042 relative to recipe EI and by 56.689 relative to full VEC. The 95% Bonferroni-adjusted intervals in this separate four-comparison family (two baselines at two endpoints) were 10.607 to 80.843 and 21.698 to 95.316. All three availability-matched policies and the older local reassignment avoided regrets greater than 100 meV/atom, compared with seven such misses for recipe EI and eight for full VEC. These results narrow the explanation toward how recognizable paid recipes enter the two-surface model, with its corresponding blend weight. A composition-only rule predicting the paid availability indicator was not tested. The shared archive and starts also limit how far to generalize the improvement. [Registered assessment](assessment.json) · [Parent input audit](PARENT_INPUT_AUDIT.md)
+
+The audit independently reconstructed both new policies on 24 starts each using the verified E141 whitened GP numerical routines. It compared all 96 original paths against the historical paths, checked 672 same-history comparisons, reconstructed the inherited baseline gate, and matched the transport, regret, ten adjusted contrasts and registered attribution decisions. Locust job 192989 completed in 22 seconds with its exact output hash. [Plan review](PLAN_REVIEW.md) · [Published campaign](campaign.json) · [Independent campaign audit](independent_campaign_audit.json) · [Audit code](independent_audit.py) · [Inherited independent GP audit routines](frozen_independent_audit.py) · [Locust log](campaign-192989.log)
+
+A useful next test is an independent paired archive with actual baseline headroom and a prescribed workflow that yields enough recognizable and unresolved recipes to test the availability effect. A nominal prediction of the availability mask and a paid availability control would distinguish what can be forecast from composition from what the structural readout adds at the point of acquisition. The E142 result alone does not establish a general dataset condition.

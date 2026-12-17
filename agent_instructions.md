@@ -62,6 +62,12 @@ The campaign audit found isolated measured wins with no confirmed practical recu
 
 Experiment 124 tested shared and scan-specific spectral factors and evaluated hidden-scan transfer. Experiment 125 tested a frozen property-free PIMA encoder. PIMA remains a candidate when a proposal identifies a distinct mechanism or validation question. [Experiment 124](experiments/0124-p5-shared-private-xrd-latent.md) · [Experiment 125](experiments/0125-p5-frozen-property-free-pima.md)
 
+## Experiment 142 closed
+
+**Experiment 142 completed its reviewed Locust replay, exactly reproducing all 96 Experiment 141 paths.** Mean confirmed regret at assay 40 was 47.04 meV/atom for composition EI, 1.43 for measured phase labels, 4.00 for availability-matched nominal labels and 6.86 for stronger reassignment. All availability-aware variants removed the large terminal misses seen with composition EI. The measured-label advantage against either new control remains unresolved, and stronger reassignment was adequately active in 11 of 24 starts.
+
+[Numbered report](experiments/0142-p5-phase-attribution.md)
+
 ## Experiment 141 closed
 
 **Experiment 141 completed both reviewed Locust stages on 281 paired archived alloy compositions.** The intact two-surface policy averaged 1.43 meV/atom final regret, versus 47.04 for composition EI, 60.69 for nominal two-surface EI and 4.16 for reassigned phase labels. Its adjusted terminal gain over composition EI was 45.61 [10.64, 87.27]. The gain over the reassigned-label control was 2.72 [−0.03, 8.19], and pairing passed on only six of 24 starts. The terminal performance motivates a matched test of geometry eligibility and phase identity.

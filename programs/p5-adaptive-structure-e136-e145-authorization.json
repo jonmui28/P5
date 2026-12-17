@@ -19,7 +19,7 @@
   ],
   "endpoint": "Confirmed simple regret at assay 40, with paired trajectories and prespecified early-budget summaries. Nominal composition is the control variable. Scientific archive inputs are public previously calculated data.",
   "status": "planning",
-  "next_experiment": 142,
+  "next_experiment": 143,
   "experiments": [
     {
       "number": 136,
@@ -158,6 +158,24 @@
       "report": "experiments/0141-p5-censored-phase-ei.md",
       "post_run_audit_sha256": "166fdcffbee4bec94c013111ae4cdb12efe6563096b9cb9f88829aecf29efe5f",
       "closed_at": "2026-12-17T15:58:01+00:00"
+    },
+    {
+      "number": 142,
+      "status": "science_complete",
+      "reserved_at": "2026-12-17T16:05:47+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "d440c64b442613b3f7640028c04a93a028c1ede2fa042a68a8243980f56bbafc",
+      "registration_sha256": "5620da438df240cd5ec2b9dca8ca552bd0f2e1b376535f3b9757e9d60a9f1741",
+      "jobs": [
+        {
+          "id": "192989",
+          "stage": "campaign",
+          "submitted_at": "2026-12-17T16:05:47+00:00"
+        }
+      ],
+      "report": "experiments/0142-p5-phase-attribution.md",
+      "post_run_audit_sha256": "f32321738a942f0934422d22519c233cf0e8de827ebc95be90030c39a9508130",
+      "closed_at": "2026-12-17T16:09:04+00:00"
     }
   ]
 }

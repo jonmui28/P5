@@ -12,6 +12,16 @@ Run offline replays, deterministic preprocessing and feature extraction, model f
 
 The prospective Li–Zn–Zr–Cl 12-lot pilot is closed without execution. This data rule applies to every future design, review, execution, and follow-up. Earlier experiments remain historical evidence.
 
+## Verify the dataset can supply the required structural observations
+
+For each proposed use of structure, state the minimum observations the policy requires and when it needs them. Check the requirements against the exact eligible candidate cohort and counted assay budget before approving a campaign. Check corpus availability first, then realistic availability in the planned starting design or before the relevant decisions. Include class counts, repeat observations, or distinct preparations when the method needs them. A minimum that excludes the current incumbent must be checked with that exclusion.
+
+A reviewer or sealed evaluator can verify availability using aggregate counts or a fixed, outcome-blind sampling audit. Keep unselected recipe-level structure and properties outside the policy, and choose candidate rosters and starting sets without access to their unrevealed outcomes. Report which activation requirements were verified and any uncertainty about adaptive coverage. Keep ranking, reconstruction and map prediction scores as mechanism diagnostics. Assess optimization gains by confirmed campaign regret.
+
+If the inputs cannot meet the method's minimum or make activation implausible within the planned budget, choose a representation or policy that works with the available observations, or qualify another dataset. Match the comparison and review any revised design before execution. For E134, the fixed-Sr cohort contained only one lost-network observation, while the allocator required at least two outside the incumbent. A type of structure that exists elsewhere in an archive can still be missing from the actual search domain. [E134 audit](studies/p5-phase-local-allocation/POST_RUN_REVIEW.md)
+
+When a suitable archive is unavailable, a synthetic design can isolate the mechanism. Control how often informative structural states are observable and how they relate to the target at other recipes. Use the standing public precomputed data rule for benchmark inputs. Establish experimental applicability with an eligible experimental archive and compatible observation timing. Treat synthetic evidence as evidence about the mechanism under the simulated conditions.
+
 ## Check the full experiment record before proposing a test
 
 Before suggesting a next experiment, screen the complete P5 record, including the numbered reports under `experiments/`, the project history, and relevant study designs and code. The numbered index helps navigation. Include reports outside that index and earlier unnumbered work. Consider successful, null, inconclusive, and stopped studies, and identify comparable designs by how they work even when their names differ. Distinguish a scientific result from an implementation, data-access, or execution stop.

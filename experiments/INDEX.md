@@ -136,3 +136,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 132 | [Can predicted cell-shape regions prioritize high-performing recipes?](0132-p5-predicted-structure-regions.md) | science_complete |
 | 133 | [Do acquired cell-shape regions improve adaptive Yang search?](0133-p5-yang-adaptive-regions.md) | science_complete |
 | 134 | [Structure-guided allocation of local composition search](0134-p5-phase-local-allocation.md) | science_complete |
+| 135 | [Does topology help local search on selenium oxides?](0135-p5-se-topology-local.md) | science_complete |

@@ -576,3 +576,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 134 completed the structure-guided local-search replay on 255 Sr-based oxides.** There were 254 retained networks and one lost network. The policy required two paid nonincumbent examples per class, so it fell back to composition on all 336 local slots. Intact, rotated and recipe-local trajectories were identical, with 25.57 meV/atom of early regret and 6.91 at assay 40. Both nonstructural baselines had qualified on early adaptive regret. This establishes a state-coverage limit for this policy on this cohort. The value of the allocator when it can use both states remains open.
 
 [Numbered report](experiments/0134-p5-phase-local-allocation.md)
+
+
+## Experiment 135 closed
+
+**Experiment 135 completed Se⁴⁺ topology qualification and a separately reviewed descriptive replay.** The composition baselines left 2.15 and 2.63 meV/atom of early regret, below the registered 20 meV/atom practical margin. The original confirmatory gate stayed closed. On the unchanged 24 reserved starts the topology allocator activated in 229 of 336 local decisions and changed 142 versus matched recipe-only selection on identical histories. Early regret was 3.615 meV/atom with topology, 3.374 with global composition, 4.799 with local composition, and 3.637 with rotated topology. Paid-state coverage enabled the policy to act. The weak attribution control and small regret differences leave a practical topology-specific benefit unresolved.
+
+[Numbered report](experiments/0135-p5-se-topology-local.md)

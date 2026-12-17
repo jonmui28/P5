@@ -1,0 +1,88 @@
+{
+  "nominal_rows": 136,
+  "A_elements": 18,
+  "B_elements": 25,
+  "seed": 13420261217,
+  "start_count": 48,
+  "eligible_source_rows_by_query": {
+    "B1": 42,
+    "B2": 94
+  },
+  "nominal_columns": "id,identifier,formula,data.elements,data.oxidation,data.tolerance",
+  "nominal_source_pages": [
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B1__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=1",
+      "sha256": "84b2d3f4c5205314e7a46b7dc973b3616d96310ecbdeb61776713b4591b3df55",
+      "bytes": 268634,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B1__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=2",
+      "sha256": "8159115cc9c3d3a699a6af6b7e0f36c15c18377874d701e169e580081b860879",
+      "bytes": 268519,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B1__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=3",
+      "sha256": "aee8aa14e7e1a55e8589ac1eaec7f85f58537b7a87068475c732eb07dfd9ab82",
+      "bytes": 210026,
+      "rows": 391
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=1",
+      "sha256": "e8ca7ed63225c24171bc4882322a8e20effa57531516646a370965462caa5baf",
+      "bytes": 269085,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=2",
+      "sha256": "d0beebebf406e604dcd2bf43f9ff12084eb35ef82def916855c61e82d356138e",
+      "bytes": 269069,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=3",
+      "sha256": "efa84f6d2b9e773fa5a902a41f1b96a8c057340e6fc7d6085cb8ae8fab89d8b7",
+      "bytes": 269024,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=4",
+      "sha256": "4f433661389ee916c8ffca9b0fe3aa42ffc90af68fcfed5a2096439e25e51d9c",
+      "bytes": 269026,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=5",
+      "sha256": "05b736b486d59607f3685aaf2f3d32eccb69d4d7bb6c10ed051a11c1d6c2eaaa",
+      "bytes": 269055,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=6",
+      "sha256": "398e7370743fdc2b06a713ca7346becdab059be89f169a58ff03dcc9a21fe25a",
+      "bytes": 269051,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=7",
+      "sha256": "aba73e18777fdba437a8a7e301f90dac9d058e3a2c9d54806b8b5a9be220ecd6",
+      "bytes": 269020,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=8",
+      "sha256": "29f6192ea36d8a0ffffeeeda3ace9b277ec8084bd8e2c12c2e14c543a7e18d32",
+      "bytes": 269064,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=9",
+      "sha256": "af281e79ecd864973ba9585e1df998036bc1bca8325edf7b1d0fe3ae930d391b",
+      "bytes": 186716,
+      "rows": 347
+    }
+  ],
+  "nominal_roster_sha256": "4b162e8bc4e12dc3001743db16ebe41a7d4289a6b8284108e0369b29aadc6355",
+  "geometry_schedule_sha256": "285c95dca47f9cae54261e8f4a813a35864bade86fc697fee3dfaf8c645170b4"
+}

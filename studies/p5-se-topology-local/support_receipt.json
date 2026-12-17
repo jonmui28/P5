@@ -1,0 +1,291 @@
+{
+  "nominal_rows": 136,
+  "A_elements": 18,
+  "B_elements": 25,
+  "seed": 13420261217,
+  "start_count": 48,
+  "eligible_source_rows_by_query": {
+    "B1": 42,
+    "B2": 94
+  },
+  "nominal_columns": "id,identifier,formula,data.elements,data.oxidation,data.tolerance",
+  "nominal_source_pages": [
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B1__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=1",
+      "sha256": "84b2d3f4c5205314e7a46b7dc973b3616d96310ecbdeb61776713b4591b3df55",
+      "bytes": 268634,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B1__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=2",
+      "sha256": "8159115cc9c3d3a699a6af6b7e0f36c15c18377874d701e169e580081b860879",
+      "bytes": 268519,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B1__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=3",
+      "sha256": "aee8aa14e7e1a55e8589ac1eaec7f85f58537b7a87068475c732eb07dfd9ab82",
+      "bytes": 210026,
+      "rows": 391
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=1",
+      "sha256": "e8ca7ed63225c24171bc4882322a8e20effa57531516646a370965462caa5baf",
+      "bytes": 269085,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=2",
+      "sha256": "d0beebebf406e604dcd2bf43f9ff12084eb35ef82def916855c61e82d356138e",
+      "bytes": 269069,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=3",
+      "sha256": "efa84f6d2b9e773fa5a902a41f1b96a8c057340e6fc7d6085cb8ae8fab89d8b7",
+      "bytes": 269024,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=4",
+      "sha256": "4f433661389ee916c8ffca9b0fe3aa42ffc90af68fcfed5a2096439e25e51d9c",
+      "bytes": 269026,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=5",
+      "sha256": "05b736b486d59607f3685aaf2f3d32eccb69d4d7bb6c10ed051a11c1d6c2eaaa",
+      "bytes": 269055,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=6",
+      "sha256": "398e7370743fdc2b06a713ca7346becdab059be89f169a58ff03dcc9a21fe25a",
+      "bytes": 269051,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=7",
+      "sha256": "aba73e18777fdba437a8a7e301f90dac9d058e3a2c9d54806b8b5a9be220ecd6",
+      "bytes": 269020,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=8",
+      "sha256": "29f6192ea36d8a0ffffeeeda3ace9b277ec8084bd8e2c12c2e14c543a7e18d32",
+      "bytes": 269064,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance&_limit=500&_sort=id&page=9",
+      "sha256": "af281e79ecd864973ba9585e1df998036bc1bca8325edf7b1d0fe3ae930d391b",
+      "bytes": 186716,
+      "rows": 347
+    }
+  ],
+  "nominal_roster_sha256": "4b162e8bc4e12dc3001743db16ebe41a7d4289a6b8284108e0369b29aadc6355",
+  "geometry_schedule_sha256": "285c95dca47f9cae54261e8f4a813a35864bade86fc697fee3dfaf8c645170b4",
+  "support_source_pages": [
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B1__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance%2Cdata.perovskite&_limit=500&_sort=id&page=1",
+      "sha256": "fbbab0aa861ffe5859ace2f5a61c492c7b235dc6cec10f4c985ce34dc1d7434e",
+      "bytes": 277956,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B1__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance%2Cdata.perovskite&_limit=500&_sort=id&page=2",
+      "sha256": "4dfbbcf9545349c4a9dea9a88e9fda83e49078415a4cb10ded5d7a7a26afad94",
+      "bytes": 277823,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B1__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance%2Cdata.perovskite&_limit=500&_sort=id&page=3",
+      "sha256": "5423c48f50c5d747e7f016e9a8b3ba4636b3801fa0ae60662bd8de8aa3f0a486",
+      "bytes": 217307,
+      "rows": 391
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance%2Cdata.perovskite&_limit=500&_sort=id&page=1",
+      "sha256": "490c07a6bb65729d4ceb8c0ac68ff6a35eca4b517168077079e9577f71ec091c",
+      "bytes": 278376,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance%2Cdata.perovskite&_limit=500&_sort=id&page=2",
+      "sha256": "bf7e159785be46fe265c947c8362f46248a20cdf84f819fc9230c2abdbb481ba",
+      "bytes": 278384,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance%2Cdata.perovskite&_limit=500&_sort=id&page=3",
+      "sha256": "0987f812ef52c8fac9dfa8743608fc921f676afa08f7bf8439a7b1047dfa664e",
+      "bytes": 278324,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance%2Cdata.perovskite&_limit=500&_sort=id&page=4",
+      "sha256": "a2adf49b6202abe19beaaff14d46e6a737c0a925ce28436d49eaf9577d5a35c0",
+      "bytes": 278331,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance%2Cdata.perovskite&_limit=500&_sort=id&page=5",
+      "sha256": "0bf20d183410001e190364ece8803db7bc40cc039e4b755714a3d96c35a26f51",
+      "bytes": 278381,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance%2Cdata.perovskite&_limit=500&_sort=id&page=6",
+      "sha256": "93bf712300b0a4d6af2e21ee6962d15a90c1d677c073fe22618494df3e6679c6",
+      "bytes": 278363,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance%2Cdata.perovskite&_limit=500&_sort=id&page=7",
+      "sha256": "da05547103cb8fa0cb45d1b7e59394dd65a543f7eadadc576cb73cb60e52123b",
+      "bytes": 278326,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance%2Cdata.perovskite&_limit=500&_sort=id&page=8",
+      "sha256": "86cc447a23a3c6d25e17c06d06d260f62b2cf3a83027e210564bebcb7894580f",
+      "bytes": 278387,
+      "rows": 500
+    },
+    {
+      "query": "https://contribs-api.materialsproject.org/contributions/?project=Multinary_Oxides&data__elements__B2__exact=Se&_fields=id%2Cidentifier%2Cformula%2Cdata.elements%2Cdata.oxidation%2Cdata.tolerance%2Cdata.perovskite&_limit=500&_sort=id&page=9",
+      "sha256": "b17ae8f8b2f56c814f886b4722c2614ffc1f7d01e677d69fb7474cccda5fb8d4",
+      "bytes": 193181,
+      "rows": 347
+    }
+  ],
+  "source_classes": {
+    "retained": 116,
+    "lost": 20
+  },
+  "support_by_panel": {
+    "pooled": {
+      "12": {
+        "started": 48,
+        "supports_some_incumbent": 28,
+        "supports_every_incumbent": 8,
+        "min_of_smaller_class_count": 0,
+        "median_of_smaller_class_count": 2.0,
+        "max_of_smaller_class_count": 4,
+        "median_distinct_nominal_A": 11.0
+      },
+      "13": {
+        "started": 48,
+        "supports_some_incumbent": 31,
+        "supports_every_incumbent": 11,
+        "min_of_smaller_class_count": 1,
+        "median_of_smaller_class_count": 2.0,
+        "max_of_smaller_class_count": 4,
+        "median_distinct_nominal_A": 12.0
+      },
+      "20": {
+        "started": 48,
+        "supports_some_incumbent": 48,
+        "supports_every_incumbent": 48,
+        "min_of_smaller_class_count": 3,
+        "median_of_smaller_class_count": 4.0,
+        "max_of_smaller_class_count": 7,
+        "median_distinct_nominal_A": 18.0
+      },
+      "40": {
+        "started": 48,
+        "supports_some_incumbent": 48,
+        "supports_every_incumbent": 48,
+        "min_of_smaller_class_count": 7,
+        "median_of_smaller_class_count": 9.0,
+        "max_of_smaller_class_count": 12,
+        "median_distinct_nominal_A": 18.0
+      }
+    },
+    "first_half": {
+      "12": {
+        "started": 24,
+        "supports_some_incumbent": 12,
+        "supports_every_incumbent": 4,
+        "min_of_smaller_class_count": 0,
+        "median_of_smaller_class_count": 1.5,
+        "max_of_smaller_class_count": 4,
+        "median_distinct_nominal_A": 11.0
+      },
+      "13": {
+        "started": 24,
+        "supports_some_incumbent": 14,
+        "supports_every_incumbent": 6,
+        "min_of_smaller_class_count": 1,
+        "median_of_smaller_class_count": 2.0,
+        "max_of_smaller_class_count": 4,
+        "median_distinct_nominal_A": 12.0
+      },
+      "20": {
+        "started": 24,
+        "supports_some_incumbent": 24,
+        "supports_every_incumbent": 24,
+        "min_of_smaller_class_count": 3,
+        "median_of_smaller_class_count": 4.0,
+        "max_of_smaller_class_count": 7,
+        "median_distinct_nominal_A": 18.0
+      },
+      "40": {
+        "started": 24,
+        "supports_some_incumbent": 24,
+        "supports_every_incumbent": 24,
+        "min_of_smaller_class_count": 8,
+        "median_of_smaller_class_count": 9.0,
+        "max_of_smaller_class_count": 12,
+        "median_distinct_nominal_A": 18.0
+      }
+    },
+    "second_half": {
+      "12": {
+        "started": 24,
+        "supports_some_incumbent": 16,
+        "supports_every_incumbent": 4,
+        "min_of_smaller_class_count": 0,
+        "median_of_smaller_class_count": 2.0,
+        "max_of_smaller_class_count": 3,
+        "median_distinct_nominal_A": 11.5
+      },
+      "13": {
+        "started": 24,
+        "supports_some_incumbent": 17,
+        "supports_every_incumbent": 5,
+        "min_of_smaller_class_count": 1,
+        "median_of_smaller_class_count": 2.0,
+        "max_of_smaller_class_count": 4,
+        "median_distinct_nominal_A": 12.0
+      },
+      "20": {
+        "started": 24,
+        "supports_some_incumbent": 24,
+        "supports_every_incumbent": 24,
+        "min_of_smaller_class_count": 3,
+        "median_of_smaller_class_count": 4.0,
+        "max_of_smaller_class_count": 5,
+        "median_distinct_nominal_A": 18.0
+      },
+      "40": {
+        "started": 24,
+        "supports_some_incumbent": 24,
+        "supports_every_incumbent": 24,
+        "min_of_smaller_class_count": 7,
+        "median_of_smaller_class_count": 9.0,
+        "max_of_smaller_class_count": 11,
+        "median_distinct_nominal_A": 18.0
+      }
+    }
+  },
+  "forecast_and_rotation_support": {
+    "local_slots": 672,
+    "local_slots_where_forecast_can_activate": 646,
+    "local_slots_where_forecast_activates_for_every_anchor": 150,
+    "starts_with_5_rotations_if_some_anchors_qualify": 48,
+    "starts_with_5_rotations_for_every_anchor": 0,
+    "first_local_slot_starts_where_forecast_can_activate": 31,
+    "first_local_slot_starts_where_forecast_activates_for_every_anchor": 0
+  }
+}

@@ -612,6 +612,12 @@
       "bytes": 124062,
       "sha256": "b2b0a973a4ce5039692d5d3ca822ef942984bdfb6685b3fb17441f2aba1a8698",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0135-p5-se-topology-local.zip",
+      "bytes": 146651,
+      "sha256": "0549f311bfcf4ad1554602a4022b3987e5ed99f0ca2f27268ef0ada85884b142",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -12569,6 +12575,141 @@
       "path": "studies/p5-phase-local-allocation/analyze.py",
       "bytes": 12173,
       "sha256": "373f4d8eebd339a4eb78c100495f378ed26c2d426a48e0bb6c445ca0f5a72144"
+    },
+    {
+      "path": "experiments/0135-p5-se-topology-local.md",
+      "bytes": 6351,
+      "sha256": "4cc09e88d7e7250ab877dccc8f7967d98f0807c861fdfe66a999f873f3265671"
+    },
+    {
+      "path": "studies/p5-se-topology-local/FINDINGS.md",
+      "bytes": 5968,
+      "sha256": "a3a5d6f2be19b1c7aab1cdc88a3c5ee97f1f31ff99ff5c782fe88dfa72ac2b3f"
+    },
+    {
+      "path": "studies/p5-se-topology-local/STATUS.md",
+      "bytes": 753,
+      "sha256": "28eb906d22ebb54486b762b6ccc5b25701a3ce873dd3695f94c79bf5f9c1a3e1"
+    },
+    {
+      "path": "studies/p5-se-topology-local/PLAN_REVIEW.md",
+      "bytes": 5061,
+      "sha256": "7d98daaf282f95a8f33983bd03b83561e9c0c67cb1856e456f0410d982f75cb4"
+    },
+    {
+      "path": "studies/p5-se-topology-local/ACTIVATION_PLAN_REVIEW.md",
+      "bytes": 1927,
+      "sha256": "61c98d42d53eb091757e13a74745b0a6bc1950c21b7e1816b5a792cb786b31ec"
+    },
+    {
+      "path": "studies/p5-se-topology-local/SOURCE_QUALIFICATION.md",
+      "bytes": 3401,
+      "sha256": "989b72d2d3a458b4a1925c9dbded0a058dd27d486548d1040188dc7fce2e70a3"
+    },
+    {
+      "path": "studies/p5-se-topology-local/SUPPORT_CENSUS.md",
+      "bytes": 4853,
+      "sha256": "164d23d8d18fde45eabe72ca62b8c142be1b45f8024576b91f0de40063b1c2d3"
+    },
+    {
+      "path": "studies/p5-se-topology-local/POST_RUN_REVIEW.md",
+      "bytes": 4228,
+      "sha256": "d9b2a74edf7c512a4bd0cb79b858755dbe765cda1490507f159867bdda2c5eb3"
+    },
+    {
+      "path": "studies/p5-se-topology-local/registration.json",
+      "bytes": 9081,
+      "sha256": "40c6582315c2c2c348867074a25dffc054319c6563f249762016b6c7e8039710"
+    },
+    {
+      "path": "studies/p5-se-topology-local/e134_registration.json",
+      "bytes": 7918,
+      "sha256": "93a57535affd48a025362b3a137db1550a20686b699fdf026e3ff95c6ce31e0e"
+    },
+    {
+      "path": "studies/p5-se-topology-local/activation_registration.json",
+      "bytes": 2099,
+      "sha256": "8886afadf1ca1467cb85aab4fc0e5cd1e065cbae75b979314976b9b7ff1624f3"
+    },
+    {
+      "path": "studies/p5-se-topology-local/headroom_gate.json",
+      "bytes": 671,
+      "sha256": "8d07d0d65da6968be9d6a00715d88794f92286ded8ad54902d953b280d8a8bb5"
+    },
+    {
+      "path": "studies/p5-se-topology-local/summary.json",
+      "bytes": 754,
+      "sha256": "52040560d5e3ce224cc5f859b208cdbb4aecb88a956b181ba109973eb5a5c5d6"
+    },
+    {
+      "path": "studies/p5-se-topology-local/activation_summary.json",
+      "bytes": 13927,
+      "sha256": "6b6589087ea6f14b66f5f04f6e4c2c461a0ae5ee98f5f24ed183bf4c309dda36"
+    },
+    {
+      "path": "studies/p5-se-topology-local/execution_receipt.json",
+      "bytes": 1290,
+      "sha256": "3924f62ba26bb4428ce4a23f5085b8518ca0225a482668fb932e6e0dce4138b6"
+    },
+    {
+      "path": "studies/p5-se-topology-local/preflight.json",
+      "bytes": 275,
+      "sha256": "7479b26682f811323646e40cff1e96384eb5d5f9446e289bf5861213d527150b"
+    },
+    {
+      "path": "studies/p5-se-topology-local/launch_sha256.txt",
+      "bytes": 928,
+      "sha256": "082c6fd06f53b102f589ef83948ee5c963f7601fbdc592cda98714ddbd63c064"
+    },
+    {
+      "path": "studies/p5-se-topology-local/nominal_receipt.json",
+      "bytes": 5118,
+      "sha256": "1da1ecc2da02336a2758aa1c2561b46060d4fbe6f3d3098d0ab37b30339b476a"
+    },
+    {
+      "path": "studies/p5-se-topology-local/nominal_roster.json",
+      "bytes": 151093,
+      "sha256": "7574eb393a87ce0bee62d3efbb399fa92a8a1232cbce8ce8eaea71bb97957036"
+    },
+    {
+      "path": "studies/p5-se-topology-local/source_outcome_receipt.json",
+      "bytes": 5424,
+      "sha256": "2d33b7ff97fad86ab597cae27c0f974e6021b070d3edbe363d2cc22752127bac"
+    },
+    {
+      "path": "studies/p5-se-topology-local/support_receipt.json",
+      "bytes": 14241,
+      "sha256": "7abd6be090303bb104dfab50e3fefd8a655250d206a966deae1c7f8984ffb7cd"
+    },
+    {
+      "path": "studies/p5-se-topology-local/input_receipt.json",
+      "bytes": 1241,
+      "sha256": "abc6d45f4d5738697932d47e3b44eabe234b031821c82b21c736860848f6d3e0"
+    },
+    {
+      "path": "studies/p5-se-topology-local/prepare.py",
+      "bytes": 10562,
+      "sha256": "65e801791913e1d2a92995ee847bc86717e6b4ffa36647b6f348c20fc0678d2f"
+    },
+    {
+      "path": "studies/p5-se-topology-local/worker.py",
+      "bytes": 18261,
+      "sha256": "ef647cc75414b08b40e54a2fef4740129acbcc31ecf7d7b413486a344365d1f8"
+    },
+    {
+      "path": "studies/p5-se-topology-local/analyze.py",
+      "bytes": 16974,
+      "sha256": "342600e08fc66528625cfec4179902b185a4a1bef40ce4f4d4e70fc2d000d78f"
+    },
+    {
+      "path": "studies/p5-se-topology-local/activation_replay.py",
+      "bytes": 5499,
+      "sha256": "8a8b523b96423d50c60f1e4facf69a29bab446f5da482fe588a31dc07e857d1c"
+    },
+    {
+      "path": "studies/p5-se-topology-local/census.py",
+      "bytes": 11008,
+      "sha256": "f2cf4230355e469872253e5133769f4eb56616a360427b96fa3a061c97f4856a"
     }
   ],
   "archive_hash_algorithm": "sha256",

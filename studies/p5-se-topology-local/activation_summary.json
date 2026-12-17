@@ -1,0 +1,367 @@
+{
+  "experiment": 135,
+  "mode": "descriptive_activation_replay",
+  "interpretation": "Exploratory finite-bank activation audit.",
+  "original_confirmatory_status": "Closed by the original baseline headroom rule.",
+  "activation_registration_sha256": "8886afadf1ca1467cb85aab4fc0e5cd1e065cbae75b979314976b9b7ff1624f3",
+  "parent_registration_sha256": "40c6582315c2c2c348867074a25dffc054319c6563f249762016b6c7e8039710",
+  "parent_headroom_sha256": "e38ca7b99a60eb0bdb0c00073c2c26bafdc4095a8c394ff143b480942f0a2f2f",
+  "parent_headroom_gate_sha256": "8d07d0d65da6968be9d6a00715d88794f92286ded8ad54902d953b280d8a8bb5",
+  "input_receipt_sha256": "abc6d45f4d5738697932d47e3b44eabe234b031821c82b21c736860848f6d3e0",
+  "dataset_sha256": "4256f337d5b1ac9459337f873bee71db70585cae50f182ad90de87dce579a512",
+  "frozen_worker_sha256": "ef647cc75414b08b40e54a2fef4740129acbcc31ecf7d7b413486a344365d1f8",
+  "analyzer_sha256": "342600e08fc66528625cfec4179902b185a4a1bef40ce4f4d4e70fc2d000d78f",
+  "nominal_metadata_sha256": "1da1ecc2da02336a2758aa1c2561b46060d4fbe6f3d3098d0ab37b30339b476a",
+  "support_receipt_sha256": "7abd6be090303bb104dfab50e3fefd8a655250d206a966deae1c7f8984ffb7cd",
+  "geometry_schedule_sha256": "285c95dca47f9cae54261e8f4a813a35864bade86fc697fee3dfaf8c645170b4",
+  "source_sha256": "0286a71f6dc44287b371448d9cc58aac7a98222c419fa180c2cea763651bd1c0",
+  "original_headroom_regret": {
+    "global_ei": {
+      "early": 2.149072916666664,
+      "final": 0.7231666666666676
+    },
+    "recipe_local": {
+      "early": 2.6311562499999965,
+      "final": 0.8220000000000004
+    }
+  },
+  "reserved_starts": 24,
+  "replay_trajectories": 96,
+  "activation": {
+    "state_coding": {
+      "0": "network lost",
+      "1": "network retained"
+    },
+    "roster_counts": {
+      "lost": 20,
+      "retained": 116
+    },
+    "early": {
+      "local_slots": 96,
+      "count_supported_slots": 67,
+      "median_paid_nonincumbent_lost": 2.0,
+      "median_paid_nonincumbent_retained": 13.0,
+      "intact_active_slots": 57,
+      "count_fallback_slots": 29,
+      "spread_fallback_slots": 10,
+      "starts_with_count_support": 17,
+      "starts_with_activation": 16,
+      "intact_choices_differ_from_recipe": 30,
+      "intact_choices_differ_from_rotation": 32
+    },
+    "all": {
+      "local_slots": 336,
+      "count_supported_slots": 259,
+      "median_paid_nonincumbent_lost": 2.0,
+      "median_paid_nonincumbent_retained": 23.0,
+      "intact_active_slots": 229,
+      "count_fallback_slots": 77,
+      "spread_fallback_slots": 30,
+      "starts_with_count_support": 21,
+      "starts_with_activation": 20,
+      "intact_choices_differ_from_recipe": 142,
+      "intact_choices_differ_from_rotation": 151
+    },
+    "by_assay": {
+      "14": {
+        "local_slots": 24,
+        "count_supported_slots": 16,
+        "median_paid_nonincumbent_lost": 2.0,
+        "median_paid_nonincumbent_retained": 10.0,
+        "intact_active_slots": 13,
+        "count_fallback_slots": 8,
+        "spread_fallback_slots": 3,
+        "starts_with_count_support": 16,
+        "starts_with_activation": 13,
+        "intact_choices_differ_from_recipe": 3,
+        "intact_choices_differ_from_rotation": 4
+      },
+      "16": {
+        "local_slots": 24,
+        "count_supported_slots": 17,
+        "median_paid_nonincumbent_lost": 2.0,
+        "median_paid_nonincumbent_retained": 12.0,
+        "intact_active_slots": 14,
+        "count_fallback_slots": 7,
+        "spread_fallback_slots": 3,
+        "starts_with_count_support": 17,
+        "starts_with_activation": 14,
+        "intact_choices_differ_from_recipe": 8,
+        "intact_choices_differ_from_rotation": 9
+      },
+      "18": {
+        "local_slots": 24,
+        "count_supported_slots": 17,
+        "median_paid_nonincumbent_lost": 2.0,
+        "median_paid_nonincumbent_retained": 14.0,
+        "intact_active_slots": 16,
+        "count_fallback_slots": 7,
+        "spread_fallback_slots": 1,
+        "starts_with_count_support": 17,
+        "starts_with_activation": 16,
+        "intact_choices_differ_from_recipe": 11,
+        "intact_choices_differ_from_rotation": 12
+      },
+      "20": {
+        "local_slots": 24,
+        "count_supported_slots": 17,
+        "median_paid_nonincumbent_lost": 2.0,
+        "median_paid_nonincumbent_retained": 16.0,
+        "intact_active_slots": 14,
+        "count_fallback_slots": 7,
+        "spread_fallback_slots": 3,
+        "starts_with_count_support": 17,
+        "starts_with_activation": 14,
+        "intact_choices_differ_from_recipe": 8,
+        "intact_choices_differ_from_rotation": 7
+      },
+      "22": {
+        "local_slots": 24,
+        "count_supported_slots": 17,
+        "median_paid_nonincumbent_lost": 2.0,
+        "median_paid_nonincumbent_retained": 18.0,
+        "intact_active_slots": 16,
+        "count_fallback_slots": 7,
+        "spread_fallback_slots": 1,
+        "starts_with_count_support": 17,
+        "starts_with_activation": 16,
+        "intact_choices_differ_from_recipe": 8,
+        "intact_choices_differ_from_rotation": 13
+      },
+      "24": {
+        "local_slots": 24,
+        "count_supported_slots": 18,
+        "median_paid_nonincumbent_lost": 2.0,
+        "median_paid_nonincumbent_retained": 20.0,
+        "intact_active_slots": 17,
+        "count_fallback_slots": 6,
+        "spread_fallback_slots": 1,
+        "starts_with_count_support": 18,
+        "starts_with_activation": 17,
+        "intact_choices_differ_from_recipe": 12,
+        "intact_choices_differ_from_rotation": 13
+      },
+      "26": {
+        "local_slots": 24,
+        "count_supported_slots": 18,
+        "median_paid_nonincumbent_lost": 2.0,
+        "median_paid_nonincumbent_retained": 22.0,
+        "intact_active_slots": 14,
+        "count_fallback_slots": 6,
+        "spread_fallback_slots": 4,
+        "starts_with_count_support": 18,
+        "starts_with_activation": 14,
+        "intact_choices_differ_from_recipe": 11,
+        "intact_choices_differ_from_rotation": 11
+      },
+      "28": {
+        "local_slots": 24,
+        "count_supported_slots": 18,
+        "median_paid_nonincumbent_lost": 3.0,
+        "median_paid_nonincumbent_retained": 23.0,
+        "intact_active_slots": 17,
+        "count_fallback_slots": 6,
+        "spread_fallback_slots": 1,
+        "starts_with_count_support": 18,
+        "starts_with_activation": 17,
+        "intact_choices_differ_from_recipe": 10,
+        "intact_choices_differ_from_rotation": 12
+      },
+      "30": {
+        "local_slots": 24,
+        "count_supported_slots": 18,
+        "median_paid_nonincumbent_lost": 3.0,
+        "median_paid_nonincumbent_retained": 25.0,
+        "intact_active_slots": 17,
+        "count_fallback_slots": 6,
+        "spread_fallback_slots": 1,
+        "starts_with_count_support": 18,
+        "starts_with_activation": 17,
+        "intact_choices_differ_from_recipe": 14,
+        "intact_choices_differ_from_rotation": 9
+      },
+      "32": {
+        "local_slots": 24,
+        "count_supported_slots": 20,
+        "median_paid_nonincumbent_lost": 3.0,
+        "median_paid_nonincumbent_retained": 27.0,
+        "intact_active_slots": 15,
+        "count_fallback_slots": 4,
+        "spread_fallback_slots": 5,
+        "starts_with_count_support": 20,
+        "starts_with_activation": 15,
+        "intact_choices_differ_from_recipe": 10,
+        "intact_choices_differ_from_rotation": 10
+      },
+      "34": {
+        "local_slots": 24,
+        "count_supported_slots": 20,
+        "median_paid_nonincumbent_lost": 3.0,
+        "median_paid_nonincumbent_retained": 29.0,
+        "intact_active_slots": 19,
+        "count_fallback_slots": 4,
+        "spread_fallback_slots": 1,
+        "starts_with_count_support": 20,
+        "starts_with_activation": 19,
+        "intact_choices_differ_from_recipe": 11,
+        "intact_choices_differ_from_rotation": 13
+      },
+      "36": {
+        "local_slots": 24,
+        "count_supported_slots": 21,
+        "median_paid_nonincumbent_lost": 3.0,
+        "median_paid_nonincumbent_retained": 31.0,
+        "intact_active_slots": 19,
+        "count_fallback_slots": 3,
+        "spread_fallback_slots": 2,
+        "starts_with_count_support": 21,
+        "starts_with_activation": 19,
+        "intact_choices_differ_from_recipe": 10,
+        "intact_choices_differ_from_rotation": 11
+      },
+      "38": {
+        "local_slots": 24,
+        "count_supported_slots": 21,
+        "median_paid_nonincumbent_lost": 3.0,
+        "median_paid_nonincumbent_retained": 33.0,
+        "intact_active_slots": 18,
+        "count_fallback_slots": 3,
+        "spread_fallback_slots": 3,
+        "starts_with_count_support": 21,
+        "starts_with_activation": 18,
+        "intact_choices_differ_from_recipe": 11,
+        "intact_choices_differ_from_rotation": 12
+      },
+      "40": {
+        "local_slots": 24,
+        "count_supported_slots": 21,
+        "median_paid_nonincumbent_lost": 3.0,
+        "median_paid_nonincumbent_retained": 35.0,
+        "intact_active_slots": 20,
+        "count_fallback_slots": 3,
+        "spread_fallback_slots": 1,
+        "starts_with_count_support": 21,
+        "starts_with_activation": 20,
+        "intact_choices_differ_from_recipe": 15,
+        "intact_choices_differ_from_rotation": 15
+      }
+    }
+  },
+  "rotation": {
+    "local_slots": 336,
+    "qualifying_slots": 34,
+    "qualifying_starts": 1,
+    "qualifying_slots_per_start": [
+      0,
+      1,
+      1,
+      6,
+      0,
+      4,
+      2,
+      0,
+      3,
+      4,
+      0,
+      1,
+      4,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3,
+      1,
+      1,
+      0
+    ],
+    "intact_active_slots": 229,
+    "rotated_active_slots": 160,
+    "intact_changes_vs_recipe": 142,
+    "intact_changes_vs_rotation": 151,
+    "intact_pair_choices_changed_vs_recipe": 404
+  },
+  "descriptive_endpoint_regret": {
+    "global_ei": {
+      "early": 3.3741979166666654,
+      "final": 0.7430416666666648
+    },
+    "recipe_local": {
+      "early": 4.798838541666666,
+      "final": 0.8002916666666658
+    },
+    "structure_local": {
+      "early": 3.614624999999999,
+      "final": 0.722249999999999
+    },
+    "rotated_local": {
+      "early": 3.6368385416666658,
+      "final": 0.7430416666666648
+    }
+  },
+  "descriptive_paired_regret_gains": {
+    "global_ei": {
+      "early": {
+        "mean_gain": -0.24042708333333374,
+        "lower": -1.1252916666666672,
+        "upper": 0.38553124999999944,
+        "wins": 1,
+        "ties": 20,
+        "losses": 3
+      },
+      "final": {
+        "mean_gain": 0.020791666666665876,
+        "lower": -0.12137499999999986,
+        "upper": 0.16899999999999693,
+        "wins": 2,
+        "ties": 21,
+        "losses": 1
+      }
+    },
+    "recipe_local": {
+      "early": {
+        "mean_gain": 1.184213541666667,
+        "lower": -0.08885416666666608,
+        "upper": 4.825708333333335,
+        "wins": 1,
+        "ties": 22,
+        "losses": 1
+      },
+      "final": {
+        "mean_gain": 0.07804166666666686,
+        "lower": -0.14216666666666575,
+        "upper": 0.4543333333333332,
+        "wins": 1,
+        "ties": 22,
+        "losses": 1
+      }
+    },
+    "rotated_local": {
+      "early": {
+        "mean_gain": 0.02221354166666652,
+        "lower": 0.0,
+        "upper": 0.08885416666666608,
+        "wins": 1,
+        "ties": 23,
+        "losses": 0
+      },
+      "final": {
+        "mean_gain": 0.020791666666665876,
+        "lower": -0.05900000000000224,
+        "upper": 0.14216666666666575,
+        "wins": 1,
+        "ties": 22,
+        "losses": 1
+      }
+    }
+  },
+  "outcome_scope": {
+    "source_doi": "10.1038/s41597-023-02127-w",
+    "cohort": "Use the frozen public MPContribs Multinary_Oxides Se(IV) roster from the E134 structural-support census. A1=A2 within each recipe and A varies across recipes. B sites are equimolar distinct elements and one B site contains Se with source nominal oxidation +4 on that same site. Retain the full 136 ordered canonical (A, B, B-prime) keys and source contribution IDs, both connectivity states, and all finite published signed enthalpy outcomes. No eligibility threshold on enthalpy, classification, target rank or pure-perovskite retention. The subgroup was selected by nominal chemistry motivated by the authors' published aggregate, before accessing candidate-level outcome rows. This is a calculated composition cohort from the same release as E134, not an independent archive.",
+    "target": "Minimize the source's original signed decomposition enthalpy relative to Materials Project competing phases. Maximize its negative in the policy. Convert eV/atom to meV/atom exactly once. Confirmed regret is the best eligible archive reward minus the best observed reward. Use the same fixed target, including valid observations for recipes whose optimized networks were lost.",
+    "structure": "Reveal the author's same-record retained-versus-lost corner-sharing perovskite connectivity label only after selecting a recipe, along with its calculated target. Connectivity was assessed on the final relaxed structure using CrystalNN coordination and network rules. This is a structural state conditional on the archived start and relaxation. It neither establishes the experimental phase nor distinguishes all crystal phases or phase fractions. The thermochemistry uses the source's MP2020 structure-type anion corrections. Protect both outcome fields from all preselection inputs."
+  },
+  "activation_campaign_sha256": "ecbee86369b6f98d73f91e8bb782355be93cb88e66333517031dbcfa67ec0137"
+}

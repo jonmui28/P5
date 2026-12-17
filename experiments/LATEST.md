@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 150: Can prospective forecast feedback control when phase information influences optimization?](0150-p5-online-phase-trust.md)
+[Experiment 151: Can measured geometry identify the elemental substitutions that matter for optimization?](0151-p5-geometry-chemistry-metric.md)
 
 Recorded status: `science_complete`.
 

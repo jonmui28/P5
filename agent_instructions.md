@@ -62,6 +62,12 @@ The campaign audit found isolated measured wins with no confirmed practical recu
 
 Experiment 124 tested shared and scan-specific spectral factors and evaluated hidden-scan transfer. Experiment 125 tested a frozen property-free PIMA encoder. PIMA remains a candidate when a proposal identifies a distinct mechanism or validation question. [Experiment 124](experiments/0124-p5-shared-private-xrd-latent.md) · [Experiment 125](experiments/0125-p5-frozen-property-free-pima.md)
 
+## Experiment 151 closed
+
+**Experiment 151 completed the geometry-informed chemistry metric test.** On AFLOW the terminal point gain over composition EI was 82.70 meV/atom, with an interval spanning zero and a larger point gain for the property-only metric. Li64 had a smaller favorable early comparison against property-only. No roster passed the registered criterion.
+
+[Numbered report](experiments/0151-p5-geometry-chemistry-metric.md)
+
 ## Experiment 150 closed
 
 **Experiment 150 completed the online phase-trust test.** Feedback produced no registered practical gain. Terminal regret was exactly equal to the fixed-weight control on every AFLOW and Li27 start.

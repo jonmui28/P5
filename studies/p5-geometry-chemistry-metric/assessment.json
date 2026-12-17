@@ -1,0 +1,402 @@
+{
+  "experiment": 151,
+  "raw_sha256": "f7cb24253f26595a34cbb8905e4d9d787c0aef436b55d03becf0ec490969c2cf",
+  "banks": {
+    "li64": {
+      "regret": {
+        "recipe_ei": {
+          "early": 135.29667117563528,
+          "final": 47.04240051252699,
+          "final_exact": 17,
+          "final_over100": 7
+        },
+        "measured": {
+          "early": 125.45943814958235,
+          "final": 33.58588983140268,
+          "final_exact": 19,
+          "final_over100": 5
+        },
+        "nominal": {
+          "early": 130.42782249466813,
+          "final": 29.465425207435334,
+          "final_exact": 17,
+          "final_over100": 4
+        },
+        "swapped": {
+          "early": 128.58598260719728,
+          "final": 28.235300771372152,
+          "final_exact": 19,
+          "final_over100": 4
+        },
+        "ablation": {
+          "early": 132.74684161924154,
+          "final": 45.039352753681754,
+          "final_exact": 15,
+          "final_over100": 6
+        }
+      },
+      "gains": {
+        "recipe_ei": {
+          "early": {
+            "mean": 9.83723302605294,
+            "interval": [
+              -1.0411789338919983,
+              32.23353070962159
+            ],
+            "positive": 9,
+            "ties": 11
+          },
+          "final": {
+            "mean": 13.456510681124302,
+            "interval": [
+              0.0,
+              47.04240051252699
+            ],
+            "positive": 3,
+            "ties": 21
+          }
+        },
+        "nominal": {
+          "early": {
+            "mean": 4.968384345085778,
+            "interval": [
+              -10.842924021888551,
+              29.35367315821722
+            ],
+            "positive": 9,
+            "ties": 11
+          },
+          "final": {
+            "mean": -4.120464623967348,
+            "interval": [
+              -36.722597959403764,
+              26.946556460353325
+            ],
+            "positive": 3,
+            "ties": 19
+          }
+        },
+        "swapped": {
+          "early": {
+            "mean": 3.1265444576149313,
+            "interval": [
+              -5.810957935307933,
+              20.588306118133726
+            ],
+            "positive": 8,
+            "ties": 12
+          },
+          "final": {
+            "mean": -5.350589060030533,
+            "interval": [
+              -33.58588983140268,
+              5.466355625000015
+            ],
+            "positive": 1,
+            "ties": 22
+          }
+        },
+        "ablation": {
+          "early": {
+            "mean": 7.287403469659179,
+            "interval": [
+              0.7321832352536023,
+              23.324888171837202
+            ],
+            "positive": 14,
+            "ties": 10
+          },
+          "final": {
+            "mean": 11.453462922279078,
+            "interval": [
+              -17.097013023976334,
+              47.440210244477115
+            ],
+            "positive": 4,
+            "ties": 19
+          }
+        }
+      },
+      "decisions": {
+        "final": false,
+        "early": false
+      },
+      "activity": {
+        "opportunities": 672,
+        "changed_vs_measured": {
+          "recipe_ei": 322,
+          "nominal": 369,
+          "swapped": 196,
+          "ablation": 372
+        },
+        "active_swap_steps": 196,
+        "active_swap_starts": 20,
+        "specificity_control_adequate": true
+      }
+    },
+    "li27": {
+      "regret": {
+        "recipe_ei": {
+          "early": 155.08232091059176,
+          "final": 0.0,
+          "final_exact": 24,
+          "final_over100": 0
+        },
+        "measured": {
+          "early": 158.38100227217518,
+          "final": 5.435233456790011,
+          "final_exact": 22,
+          "final_over100": 0
+        },
+        "nominal": {
+          "early": 151.95638021807642,
+          "final": 7.966455362654163,
+          "final_exact": 22,
+          "final_over100": 1
+        },
+        "swapped": {
+          "early": 162.78299998815802,
+          "final": 4.723028595678929,
+          "final_exact": 23,
+          "final_over100": 1
+        },
+        "ablation": {
+          "early": 156.8742842116973,
+          "final": 0.0,
+          "final_exact": 24,
+          "final_over100": 0
+        }
+      },
+      "gains": {
+        "recipe_ei": {
+          "early": {
+            "mean": -3.298681361583414,
+            "interval": [
+              -10.743376350927843,
+              3.4315493995519404
+            ],
+            "positive": 10,
+            "ties": 3
+          },
+          "final": {
+            "mean": -5.435233456790011,
+            "interval": [
+              -19.610993587962575,
+              0.0
+            ],
+            "positive": 0,
+            "ties": 22
+          }
+        },
+        "nominal": {
+          "early": {
+            "mean": -6.424622054098738,
+            "interval": [
+              -22.10162955288691,
+              14.029017014564365
+            ],
+            "positive": 8,
+            "ties": 1
+          },
+          "final": {
+            "mean": 2.5312219058641525,
+            "interval": [
+              -17.05855477976268,
+              26.858569745369877
+            ],
+            "positive": 2,
+            "ties": 20
+          }
+        },
+        "swapped": {
+          "early": {
+            "mean": 4.401997715982836,
+            "interval": [
+              -11.452100991594088,
+              22.786448378663128
+            ],
+            "positive": 11,
+            "ties": 4
+          },
+          "final": {
+            "mean": -0.7122048611110827,
+            "interval": [
+              -18.435640609567503,
+              20.50696624988397
+            ],
+            "positive": 1,
+            "ties": 21
+          }
+        },
+        "ablation": {
+          "early": {
+            "mean": -1.5067180604778596,
+            "interval": [
+              -21.277410395194583,
+              14.820169803497373
+            ],
+            "positive": 12,
+            "ties": 0
+          },
+          "final": {
+            "mean": -5.435233456790011,
+            "interval": [
+              -19.610993587962575,
+              0.0
+            ],
+            "positive": 0,
+            "ties": 22
+          }
+        }
+      },
+      "decisions": {
+        "final": false,
+        "early": false
+      },
+      "activity": {
+        "opportunities": 672,
+        "changed_vs_measured": {
+          "recipe_ei": 300,
+          "nominal": 366,
+          "swapped": 179,
+          "ablation": 396
+        },
+        "active_swap_steps": 179,
+        "active_swap_starts": 21,
+        "specificity_control_adequate": true
+      }
+    },
+    "aflow": {
+      "regret": {
+        "recipe_ei": {
+          "early": 1001.1629270833331,
+          "final": 690.9738124999998,
+          "final_exact": 2,
+          "final_over100": 46
+        },
+        "measured": {
+          "early": 968.9697656249999,
+          "final": 608.2768124999997,
+          "final_exact": 2,
+          "final_over100": 46
+        },
+        "nominal": {
+          "early": 1017.0150625,
+          "final": 702.1441874999997,
+          "final_exact": 5,
+          "final_over100": 43
+        },
+        "swapped": {
+          "early": 1000.1211093749998,
+          "final": 636.0552291666664,
+          "final_exact": 3,
+          "final_over100": 45
+        },
+        "ablation": {
+          "early": 963.0466874999997,
+          "final": 523.5510833333332,
+          "final_exact": 3,
+          "final_over100": 45
+        }
+      },
+      "gains": {
+        "recipe_ei": {
+          "early": {
+            "mean": 32.19316145833334,
+            "interval": [
+              -24.96012358669705,
+              142.34453897840694
+            ],
+            "positive": 10,
+            "ties": 27
+          },
+          "final": {
+            "mean": 82.697,
+            "interval": [
+              -19.879919314236137,
+              214.75103292100627
+            ],
+            "positive": 13,
+            "ties": 29
+          }
+        },
+        "nominal": {
+          "early": {
+            "mean": 48.045296874999984,
+            "interval": [
+              -9.513840245225712,
+              158.22747580023693
+            ],
+            "positive": 12,
+            "ties": 27
+          },
+          "final": {
+            "mean": 93.86737500000002,
+            "interval": [
+              -93.99037235243053,
+              306.1668274305554
+            ],
+            "positive": 14,
+            "ties": 23
+          }
+        },
+        "swapped": {
+          "early": {
+            "mean": 31.151343750000006,
+            "interval": [
+              -26.50931595594618,
+              135.74409129502857
+            ],
+            "positive": 14,
+            "ties": 26
+          },
+          "final": {
+            "mean": 27.77841666666669,
+            "interval": [
+              -104.69466547309027,
+              161.68534919704254
+            ],
+            "positive": 10,
+            "ties": 28
+          }
+        },
+        "ablation": {
+          "early": {
+            "mean": -5.923078125000006,
+            "interval": [
+              -83.37775401475695,
+              94.31390136718315
+            ],
+            "positive": 11,
+            "ties": 23
+          },
+          "final": {
+            "mean": -84.72572916666667,
+            "interval": [
+              -241.73989924045136,
+              37.2684933159706
+            ],
+            "positive": 8,
+            "ties": 24
+          }
+        }
+      },
+      "decisions": {
+        "final": false,
+        "early": false
+      },
+      "activity": {
+        "opportunities": 1344,
+        "changed_vs_measured": {
+          "recipe_ei": 717,
+          "nominal": 892,
+          "swapped": 764,
+          "ablation": 965
+        },
+        "active_swap_steps": 764,
+        "active_swap_starts": 48,
+        "specificity_control_adequate": true
+      }
+    }
+  }
+}

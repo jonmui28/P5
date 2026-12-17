@@ -19,7 +19,7 @@
   ],
   "endpoint": "Confirmed simple regret at assay 40 and mean regret across assays 13–20, with 12 counted initial compositions and an ordered matched pilot.",
   "status": "planning",
-  "next_experiment": 151,
+  "next_experiment": 152,
   "experiments": [
     {
       "number": 147,
@@ -92,6 +92,24 @@
       "report": "experiments/0150-p5-online-phase-trust.md",
       "post_run_audit_sha256": "5758b9d5e27a2ab83e1d9a1bd7a866340583c7adab4fc620bd3d2e234b25d8eb",
       "closed_at": "2026-12-17T22:37:47+00:00"
+    },
+    {
+      "number": 151,
+      "status": "science_complete",
+      "reserved_at": "2026-12-17T22:39:20+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "784839f0de88128bd9d2abb55a119c65a294fcd243947789698f5a037ecd9705",
+      "registration_sha256": "56afee1d1cf98ba9d9c9e9e4cadc039362708d0ca11f4e720494d5154c507790",
+      "jobs": [
+        {
+          "id": "193068",
+          "stage": "campaign",
+          "submitted_at": "2026-12-17T22:39:21+00:00"
+        }
+      ],
+      "report": "experiments/0151-p5-geometry-chemistry-metric.md",
+      "post_run_audit_sha256": "caffc18547120a751723d45cf3b9663775714562fcef75d9d3d527581622b129",
+      "closed_at": "2026-12-17T22:41:49+00:00"
     }
   ]
 }

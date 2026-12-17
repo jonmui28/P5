@@ -1,0 +1,27 @@
+{
+  "experiment": 154,
+  "host": "locust-login.seas.upenn.edu",
+  "scheduler": "Slurm",
+  "partition": "ntrask",
+  "account": "ntrask",
+  "qos": "normal",
+  "cpus_per_job": 1,
+  "memory_mb_per_job": 2048,
+  "minutes_per_job": 20,
+  "jobs": [
+    {
+      "job_id": "193073",
+      "stage": "campaign",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:11",
+      "batch_max_rss": "59056K",
+      "raw_result": "campaign.json",
+      "raw_result_sha256": "4ca79abb7e2a1ec41a64e6605929c72ad2cd06bb15576891e62eafc403561798",
+      "log": "campaign-193073.log",
+      "log_sha256": "965cff872ca98be7e7a5c58af3485a42c05d49e1d602f9bc447988ce6b3a94bb",
+      "scheduler_receipt": "campaign-193073-sacct.txt",
+      "scheduler_receipt_sha256": "959c7b16264e2e1b97636fc8cf500394e9a3d2963a99a505dd7c70f889c1c15f"
+    }
+  ]
+}

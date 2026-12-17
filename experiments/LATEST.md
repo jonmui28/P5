@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 153: Does acquired volume add value to an elemental metric already learned from property?](0153-p5-geometry-supplemented-metric.md)
+[Experiment 154: Does the geometry supplement add value within narrower AFLOW chemistry groups?](0154-p5-aflow-chemistry-strata.md)
 
 Recorded status: `science_complete`.
 

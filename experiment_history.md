@@ -709,3 +709,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 153 completed the geometry supplement to the property chemistry metric.** AFLOW terminal gain versus composition EI was 160.30 [36.40, 334.80] meV/atom. The geometry supplement showed no AFLOW gain over the same metric learned from property alone.
 
 [Numbered report](experiments/0153-p5-geometry-supplemented-metric.md)
+
+
+## Experiment 154 closed
+
+**Experiment 154 completed. The geometry supplement did not improve campaign regret in either AFLOW chemistry group.**
+
+[Numbered report](experiments/0154-p5-aflow-chemistry-strata.md)

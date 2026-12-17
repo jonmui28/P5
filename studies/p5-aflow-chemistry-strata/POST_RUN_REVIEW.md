@@ -1,0 +1,7 @@
+# Experiment 154 independent result review
+
+Locust job 193073 completed with exit 0:0 and matched the registered inputs and reviewed strategy. I independently reproduced all 48 ordered nominal maximin starts and all 1,344 recipe EI choices after initialization. I also reproduced the paid observations and regret for 240 paths, 1,344 same-history diagnostics, 90 sampled proposals across the five arms, and all 16 adjusted intervals. [Execution receipt](execution_receipt.json) · [Registration](registration.json) · [Independent audit](independent_audit.json)
+
+The 25% geometry supplement failed the registered improvement criterion in both AFLOW chemistry strata at assays 13–20 and assay 40. At assay 40, the measured method’s gains against the property-only arm were −4.06 meV/atom [−51.78, 50.91] for the two d-block components and −16.19 [−35.62, 0.00] for the d-block plus main-group compositions. Against recipe EI the corresponding gains were −0.71 [−105.76, 102.34] and −9.15 [−61.36, 39.16]. Every interval uses the registered paired adjustment. [Paired assessment](assessment.json)
+
+The reassignment met the registered within-start activity threshold for 14/24 and 1/24 starts, respectively, short of the 18/24 bank-level requirement in both strata. The efficacy analysis concerns these two fixed subsets of a single calculated AFLOW archive. [Independent audit](independent_audit.json) · [Nominal census](aflow_nominal_strata.json)

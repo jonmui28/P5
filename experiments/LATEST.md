@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 131: Physics prior and acquired lattice in Yang composition search](0131-p5-yang-lattice-prior.md)
+[Experiment 132: Can predicted cell-shape regions prioritize high-performing recipes?](0132-p5-predicted-structure-regions.md)
 
 Recorded status: `science_complete`.
 

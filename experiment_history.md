@@ -555,3 +555,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 131 completed the Yang lattice-prior replay and a separate public precomputed Homm mechanism check.** Over assays 13–20, the combination gained 0.076 SLME percentage points over composition alone (simultaneous 95% interval −0.043 to +0.323), below the 2-point target despite 3.747 points of composition-only regret. Every policy found the archive optimum by assay 40. The pairing rotation changed 505 of 672 same-history choices. In 325 matched Homm recipe pairs, the radius prior improved cell-length forecasts, while lattice deviations showed near-zero association with same-recipe energy differences. P5 has evidence that the prior improves lattice prediction and that acquired lattice shifts selections in this replay. A practical campaign gain and a transferable condition for experimental XRD remain open.
 
 [Numbered report](experiments/0131-p5-yang-lattice-prior.md)
+
+
+## Experiment 132 closed
+
+**Experiment 132 completed a CAMEO-inspired held-out region screen on Yang.** After 12 counted observations, predicted cell-shape regions improved average precision by 0.00313 over radius-aware composition and 0.00287 over an equally flexible property-region model. The adjusted upper bounds were below the registered 0.05 gain. All four policies had 70.31% precision in their eight-recipe shortlists. The shape pairing control was active on 23 of 24 starts, but the learned deformation map had higher Brier error than a constant probability forecast on hidden labels. The 40-assay campaign did not advance. The result applies to predicted cell-shape regions in the reused calculated bank and leaves the benefit of identifiable phase regions open.
+
+[Numbered report](experiments/0132-p5-predicted-structure-regions.md)

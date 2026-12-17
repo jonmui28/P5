@@ -133,3 +133,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 129 | [Physics-prior qualification for halide composition search](0129-p5-physics-prior-qualification.md) | science_complete |
 | 130 | [Physics prior and acquired lattice in Homm halide search](0130-p5-homm-physics-prior.md) | science_complete |
 | 131 | [Physics prior and acquired lattice in Yang composition search](0131-p5-yang-lattice-prior.md) | science_complete |
+| 132 | [Can predicted cell-shape regions prioritize high-performing recipes?](0132-p5-predicted-structure-regions.md) | science_complete |

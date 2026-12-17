@@ -1,0 +1,23 @@
+{
+  "experiment": 132,
+  "status": "completed_screen_gate_closed",
+  "backend": "Local Windows, isolated Python environment",
+  "locust_ssh": "Connection reset before login during key exchange; no cluster job submitted",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "execution_threads": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1
+  },
+  "registration_sha256": "a90f8d0133a77c1a6d71edfd31f93505b8366fba758a7a566c9344dbf60d881b",
+  "dataset_sha256": "23bab82ae3960ca71ee8c1e8c0135aa669d6ac694eeecfc4331374f5bfe80106",
+  "screen_sha256": "1cfb464ab5c514b3528265622f4853fa2a25ed33863d938ba4d7c45a7826ea22",
+  "gate_sha256": "fb2d5f55ab2ad1e829ee249bb8736a2e7cac381923d3220b907abd8152290db0",
+  "screen_reproduced_byte_for_byte": true,
+  "screen_file_mtime_utc": "2026-12-17T03:58:01.6042926Z",
+  "campaign_executed": false
+}

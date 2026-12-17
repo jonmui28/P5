@@ -1,0 +1,76 @@
+{
+  "experiment": 132,
+  "registration_sha256": "a90f8d0133a77c1a6d71edfd31f93505b8366fba758a7a566c9344dbf60d881b",
+  "dataset_sha256": "23bab82ae3960ca71ee8c1e8c0135aa669d6ac694eeecfc4331374f5bfe80106",
+  "screen_sha256": "1cfb464ab5c514b3528265622f4853fa2a25ed33863d938ba4d7c45a7826ea22",
+  "continues": false,
+  "decision_components": {
+    "practical_vs_recipe": false,
+    "practical_vs_property_regions": false,
+    "positive_adjusted_vs_all": false,
+    "active_pairing": true
+  },
+  "verified_starts": 24,
+  "verified_rankings": 96,
+  "policy_means": {
+    "recipe": {
+      "average_precision": 0.6854503185320366,
+      "precision_at_8": 0.703125,
+      "best_at_8_pp": 20.023105529103137,
+      "hidden_pool_regret_at_8_pp": 4.741124024973963
+    },
+    "property_regions": {
+      "average_precision": 0.6857052716731982,
+      "precision_at_8": 0.703125,
+      "best_at_8_pp": 20.023105529103137,
+      "hidden_pool_regret_at_8_pp": 4.741124024973963
+    },
+    "structure_regions": {
+      "average_precision": 0.6885772979118356,
+      "precision_at_8": 0.703125,
+      "best_at_8_pp": 19.898460403394512,
+      "hidden_pool_regret_at_8_pp": 4.8657691506825875
+    },
+    "rotated_structure_regions": {
+      "average_precision": 0.6809044650900956,
+      "precision_at_8": 0.703125,
+      "best_at_8_pp": 20.193677821979705,
+      "hidden_pool_regret_at_8_pp": 4.570551732097396
+    }
+  },
+  "contrasts": {
+    "recipe": {
+      "gain": 0.0031269793797989395,
+      "simultaneous_interval": [
+        -0.0021326051722397386,
+        0.008585126804692695
+      ]
+    },
+    "property_regions": {
+      "gain": 0.0028720262386373666,
+      "simultaneous_interval": [
+        -0.0028840308899010497,
+        0.008408056637614368
+      ]
+    },
+    "rotated_structure_regions": {
+      "gain": 0.007672832821740074,
+      "simultaneous_interval": [
+        0.0019456116622768116,
+        0.014292856464818154
+      ]
+    }
+  },
+  "deformation_brier": {
+    "intact": 0.25918866256797457,
+    "rotated": 0.26268949841368716,
+    "neutral": 0.25
+  },
+  "rotation": {
+    "active_starts": 23,
+    "mean_paid_label_fraction_changed": 0.5277777777777778,
+    "mean_probability_shift": 0.1361844079358727,
+    "shortlist_candidates_changed": 6,
+    "shortlist_candidates_total": 192
+  }
+}

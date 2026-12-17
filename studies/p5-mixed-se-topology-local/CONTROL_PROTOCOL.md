@@ -1,0 +1,9 @@
+# Experiment 136 pairing control
+
+The global recipe, recipe-local and intact topology policies preserve the Experiment 134 rules. The reference control keeps each paid history's incumbent and label counts, then reassigns opposite connectivity states in disjoint pairs. Every valid pair shares an element on one nominal sublattice whose occupancy varies across the frozen cohort. This excludes the Se occupancy shared by the entire cohort. The distance cap is **1.7900318050905597** in the common recipe coordinates. It is the linear 90th percentile of raw distances over distinct undirected pairs meeting the shared-element rule. The cap admits **1,052,126** undirected public pairs.
+
+On a paid history, order each nonincumbent state group by candidate ID. Match the largest possible number of opposite-label pairs within the public mask and minimize their total distance rounded to 12 decimal places. Preserve the incumbent's observed state, then apply the intact allocator to these reassigned paid labels. The replay records matched IDs, distances, the fraction of the unrestricted matching maximum, posterior probability changes, shortlist choices and the final expected-improvement choice on the identical intact history.
+
+The geometry-only census found zero opposite-state pairs on all evaluated schedules under the earlier cap based on the sixth-neighbor distance. The revised cap and identical schedules were sealed before target access. The gain comparison continues to depend on realized adaptive regret headroom from both recipe controls. Control adequacy is evaluated on actual paid histories after the reserved replay.
+
+The worker supports `python -B worker.py BASE preflight OUTPUT`, `python -B worker.py BASE headroom OUTPUT` and `python -B worker.py BASE campaign OUTPUT`. Headroom reads public features and the target. Campaign loads topology only after verifying the original worker's two-control gate and sealed input receipts.

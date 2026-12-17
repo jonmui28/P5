@@ -1,0 +1,419 @@
+{
+  "experiment": 136,
+  "dataset_sha256": "07c27fe27595b8ba1c049afe6c17f68ef15072f97e76264b9d5b41822e4503ce",
+  "registration_sha256": "19d22fba62e72732460da98accbfa2bcd4ac1c3c3639e82ff35786910789eb4f",
+  "worker_sha256": "e53af0e0ec1dc8a410bfec32a1459c1d6d50923ae0ad032c5fb47d892629ee53",
+  "headroom_sha256": "dbe5369bdd6b189591b19adec95507be9f208eb517ff8885a7e807f01758f3c7",
+  "continues": true,
+  "qualifying_endpoints": [
+    "early",
+    "final"
+  ],
+  "baseline_regret": {
+    "global_ei": {
+      "early": 141.05825208333337,
+      "final": 82.5255083333333
+    },
+    "recipe_local": {
+      "early": 133.01575572916667,
+      "final": 86.25383749999996
+    }
+  },
+  "mode": "campaign",
+  "development_rows": 3526,
+  "headroom_trajectories": 48,
+  "campaign_sha256": "be8f68cca7499a53f5b866a8666859576a02a1d1c397d18d5426cdb60c23e082",
+  "campaign_trajectories": 96,
+  "campaign_endpoint_regret": {
+    "global_ei": {
+      "early": 146.3226859375,
+      "final": 109.71671249999997
+    },
+    "recipe_local": {
+      "early": 138.9621578125,
+      "final": 84.90216624999998
+    },
+    "structure_local": {
+      "early": 139.92043848958335,
+      "final": 104.09597874999999
+    },
+    "rotated_local": {
+      "early": 143.01180885416667,
+      "final": 103.82568708333328
+    }
+  },
+  "adjusted_paired_gains": {
+    "global_ei": {
+      "early": {
+        "mean_gain": 6.402247447916669,
+        "lower": -3.1273097677951354,
+        "upper": 18.322066021050347,
+        "wins": 10,
+        "ties": 5,
+        "losses": 9
+      },
+      "final": {
+        "mean_gain": 5.620733749999999,
+        "lower": -0.8108750000000029,
+        "upper": 18.270292499999996,
+        "wins": 3,
+        "ties": 20,
+        "losses": 1
+      }
+    },
+    "recipe_local": {
+      "early": {
+        "mean_gain": -0.9582806770833342,
+        "lower": -13.485268997178823,
+        "upper": 11.442224389973948,
+        "wins": 6,
+        "ties": 12,
+        "losses": 6
+      },
+      "final": {
+        "mean_gain": -19.193812500000003,
+        "lower": -41.36145416666667,
+        "upper": -1.351458333333338,
+        "wins": 0,
+        "ties": 17,
+        "losses": 7
+      }
+    },
+    "rotated_local": {
+      "early": {
+        "mean_gain": 3.091370364583334,
+        "lower": -9.927111647569442,
+        "upper": 16.81093950520833,
+        "wins": 9,
+        "ties": 10,
+        "losses": 5
+      },
+      "final": {
+        "mean_gain": -0.27029166666666765,
+        "lower": -19.193812500000003,
+        "upper": 18.653229166666666,
+        "wins": 2,
+        "ties": 20,
+        "losses": 2
+      }
+    }
+  },
+  "rotation": {
+    "local_slots": 336,
+    "qualifying_slots": 295,
+    "slots_with_a_legal_swap": 334,
+    "matched_opposite_pairs": 2717,
+    "maximum_donor_distance": 1.7870031014322123,
+    "mean_probability_shift": 0.24915675440528862,
+    "intact_active_slots": 330,
+    "rotated_active_slots": 329,
+    "intact_changes_vs_recipe": 198,
+    "intact_changes_vs_rotation": 267,
+    "intact_pair_choices_changed_vs_recipe": 613,
+    "intact_pair_choices_changed_vs_rotation": 1002,
+    "first_local": {
+      "local_slots": 24,
+      "qualifying_slots": 8,
+      "slots_with_a_legal_swap": 23,
+      "matched_opposite_pairs": 49,
+      "maximum_donor_distance": 1.7870031014322123,
+      "mean_probability_shift": 0.09334581061057506,
+      "intact_active_slots": 22,
+      "rotated_active_slots": 20,
+      "intact_changes_vs_recipe": 8,
+      "intact_changes_vs_rotation": 12,
+      "intact_pair_choices_changed_vs_recipe": 31,
+      "intact_pair_choices_changed_vs_rotation": 42
+    },
+    "early": {
+      "local_slots": 96,
+      "qualifying_slots": 58,
+      "slots_with_a_legal_swap": 94,
+      "matched_opposite_pairs": 316,
+      "maximum_donor_distance": 1.7870031014322123,
+      "mean_probability_shift": 0.15276952252292844,
+      "intact_active_slots": 90,
+      "rotated_active_slots": 89,
+      "intact_changes_vs_recipe": 50,
+      "intact_changes_vs_rotation": 63,
+      "intact_pair_choices_changed_vs_recipe": 161,
+      "intact_pair_choices_changed_vs_rotation": 229
+    },
+    "qualifying_starts": 24,
+    "adequate": true,
+    "qualifying_slots_per_start": [
+      11,
+      10,
+      14,
+      13,
+      13,
+      14,
+      14,
+      14,
+      13,
+      10,
+      13,
+      13,
+      11,
+      13,
+      9,
+      10,
+      13,
+      13,
+      13,
+      8,
+      14,
+      13,
+      14,
+      12
+    ]
+  },
+  "control_geometry": {
+    "distance_cap": 1.7900318050905597,
+    "shared_pairs": 1169029,
+    "admissible_pairs": 1052126,
+    "variable_nominal_dimensions": 72
+  },
+  "activation": {
+    "state_coding": {
+      "0": "network lost",
+      "1": "network retained"
+    },
+    "roster_counts": {
+      "lost": 1904,
+      "retained": 1622
+    },
+    "early": {
+      "local_slots": 96,
+      "count_supported_slots": 95,
+      "median_paid_nonincumbent_lost": 7.0,
+      "median_paid_nonincumbent_retained": 8.0,
+      "intact_active_slots": 90,
+      "count_fallback_slots": 1,
+      "spread_fallback_slots": 5,
+      "starts_with_count_support": 24,
+      "starts_with_activation": 24,
+      "intact_choices_differ_from_recipe": 50,
+      "intact_choices_differ_from_rotation": 63
+    },
+    "all": {
+      "local_slots": 336,
+      "count_supported_slots": 335,
+      "median_paid_nonincumbent_lost": 12.0,
+      "median_paid_nonincumbent_retained": 13.0,
+      "intact_active_slots": 330,
+      "count_fallback_slots": 1,
+      "spread_fallback_slots": 5,
+      "starts_with_count_support": 24,
+      "starts_with_activation": 24,
+      "intact_choices_differ_from_recipe": 198,
+      "intact_choices_differ_from_rotation": 267
+    },
+    "by_assay": {
+      "14": {
+        "local_slots": 24,
+        "count_supported_slots": 23,
+        "median_paid_nonincumbent_lost": 5.0,
+        "median_paid_nonincumbent_retained": 7.0,
+        "intact_active_slots": 22,
+        "count_fallback_slots": 1,
+        "spread_fallback_slots": 1,
+        "starts_with_count_support": 23,
+        "starts_with_activation": 22,
+        "intact_choices_differ_from_recipe": 8,
+        "intact_choices_differ_from_rotation": 12
+      },
+      "16": {
+        "local_slots": 24,
+        "count_supported_slots": 24,
+        "median_paid_nonincumbent_lost": 6.0,
+        "median_paid_nonincumbent_retained": 8.0,
+        "intact_active_slots": 21,
+        "count_fallback_slots": 0,
+        "spread_fallback_slots": 3,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 21,
+        "intact_choices_differ_from_recipe": 12,
+        "intact_choices_differ_from_rotation": 18
+      },
+      "18": {
+        "local_slots": 24,
+        "count_supported_slots": 24,
+        "median_paid_nonincumbent_lost": 7.0,
+        "median_paid_nonincumbent_retained": 9.0,
+        "intact_active_slots": 23,
+        "count_fallback_slots": 0,
+        "spread_fallback_slots": 1,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 23,
+        "intact_choices_differ_from_recipe": 15,
+        "intact_choices_differ_from_rotation": 18
+      },
+      "20": {
+        "local_slots": 24,
+        "count_supported_slots": 24,
+        "median_paid_nonincumbent_lost": 9.0,
+        "median_paid_nonincumbent_retained": 9.0,
+        "intact_active_slots": 24,
+        "count_fallback_slots": 0,
+        "spread_fallback_slots": 0,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 24,
+        "intact_choices_differ_from_recipe": 15,
+        "intact_choices_differ_from_rotation": 15
+      },
+      "22": {
+        "local_slots": 24,
+        "count_supported_slots": 24,
+        "median_paid_nonincumbent_lost": 9.5,
+        "median_paid_nonincumbent_retained": 10.5,
+        "intact_active_slots": 24,
+        "count_fallback_slots": 0,
+        "spread_fallback_slots": 0,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 24,
+        "intact_choices_differ_from_recipe": 19,
+        "intact_choices_differ_from_rotation": 20
+      },
+      "24": {
+        "local_slots": 24,
+        "count_supported_slots": 24,
+        "median_paid_nonincumbent_lost": 10.5,
+        "median_paid_nonincumbent_retained": 11.5,
+        "intact_active_slots": 24,
+        "count_fallback_slots": 0,
+        "spread_fallback_slots": 0,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 24,
+        "intact_choices_differ_from_recipe": 13,
+        "intact_choices_differ_from_rotation": 18
+      },
+      "26": {
+        "local_slots": 24,
+        "count_supported_slots": 24,
+        "median_paid_nonincumbent_lost": 11.0,
+        "median_paid_nonincumbent_retained": 13.0,
+        "intact_active_slots": 24,
+        "count_fallback_slots": 0,
+        "spread_fallback_slots": 0,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 24,
+        "intact_choices_differ_from_recipe": 16,
+        "intact_choices_differ_from_rotation": 20
+      },
+      "28": {
+        "local_slots": 24,
+        "count_supported_slots": 24,
+        "median_paid_nonincumbent_lost": 12.0,
+        "median_paid_nonincumbent_retained": 14.0,
+        "intact_active_slots": 24,
+        "count_fallback_slots": 0,
+        "spread_fallback_slots": 0,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 24,
+        "intact_choices_differ_from_recipe": 14,
+        "intact_choices_differ_from_rotation": 24
+      },
+      "30": {
+        "local_slots": 24,
+        "count_supported_slots": 24,
+        "median_paid_nonincumbent_lost": 13.0,
+        "median_paid_nonincumbent_retained": 15.0,
+        "intact_active_slots": 24,
+        "count_fallback_slots": 0,
+        "spread_fallback_slots": 0,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 24,
+        "intact_choices_differ_from_recipe": 16,
+        "intact_choices_differ_from_rotation": 20
+      },
+      "32": {
+        "local_slots": 24,
+        "count_supported_slots": 24,
+        "median_paid_nonincumbent_lost": 13.5,
+        "median_paid_nonincumbent_retained": 16.5,
+        "intact_active_slots": 24,
+        "count_fallback_slots": 0,
+        "spread_fallback_slots": 0,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 24,
+        "intact_choices_differ_from_recipe": 14,
+        "intact_choices_differ_from_rotation": 21
+      },
+      "34": {
+        "local_slots": 24,
+        "count_supported_slots": 24,
+        "median_paid_nonincumbent_lost": 14.0,
+        "median_paid_nonincumbent_retained": 18.0,
+        "intact_active_slots": 24,
+        "count_fallback_slots": 0,
+        "spread_fallback_slots": 0,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 24,
+        "intact_choices_differ_from_recipe": 12,
+        "intact_choices_differ_from_rotation": 22
+      },
+      "36": {
+        "local_slots": 24,
+        "count_supported_slots": 24,
+        "median_paid_nonincumbent_lost": 14.5,
+        "median_paid_nonincumbent_retained": 19.5,
+        "intact_active_slots": 24,
+        "count_fallback_slots": 0,
+        "spread_fallback_slots": 0,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 24,
+        "intact_choices_differ_from_recipe": 11,
+        "intact_choices_differ_from_rotation": 17
+      },
+      "38": {
+        "local_slots": 24,
+        "count_supported_slots": 24,
+        "median_paid_nonincumbent_lost": 15.5,
+        "median_paid_nonincumbent_retained": 20.5,
+        "intact_active_slots": 24,
+        "count_fallback_slots": 0,
+        "spread_fallback_slots": 0,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 24,
+        "intact_choices_differ_from_recipe": 18,
+        "intact_choices_differ_from_rotation": 22
+      },
+      "40": {
+        "local_slots": 24,
+        "count_supported_slots": 24,
+        "median_paid_nonincumbent_lost": 16.0,
+        "median_paid_nonincumbent_retained": 22.0,
+        "intact_active_slots": 24,
+        "count_fallback_slots": 0,
+        "spread_fallback_slots": 0,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 24,
+        "intact_choices_differ_from_recipe": 15,
+        "intact_choices_differ_from_rotation": 20
+      }
+    }
+  },
+  "outcome_scope": {
+    "source_doi": "10.1038/s41597-023-02127-w",
+    "cohort": "Use the full frozen Bare\u2013Morelock\u2013Musgrave mixed A and mixed B cohort of 3,526 nominal Se(IV)-bearing oxides. All four nominal cations are distinct, and one of the B-site elements carries nominal Se +4. Keep all verified canonical recipes and finite same-record targets under the source relaxation protocol. The cohort is disjoint from the pure-A Se(IV) set used in E135 and belongs to the same public calculated source. Define the roster using published nominal chemistry, before opening candidate targets. The sealed source receipt binds the exact target and topology projection after independent plan approval.",
+    "target": "Minimize the source's original signed decomposition enthalpy relative to Materials Project competing phases. Maximize its negative in the policy. Convert eV/atom to meV/atom exactly once. Confirmed regret is the best eligible archive reward minus the best observed reward. Use the same fixed target, including valid observations for recipes whose optimized networks were lost.",
+    "structure": "Reveal the author's same-record retained-versus-lost corner-sharing perovskite connectivity label only after selecting a recipe, along with its calculated target. Connectivity was assessed on the final relaxed structure using CrystalNN coordination and network rules. This is a structural state conditional on the archived start and relaxation. It neither establishes the experimental phase nor distinguishes all crystal phases or phase fractions. The thermochemistry uses the source's MP2020 structure-type anion corrections. Protect both outcome fields from all preselection inputs."
+  },
+  "decision": {
+    "early": {
+      "practical_gain_against_both_recipe_arms": false,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": false,
+      "rotation_adequate": true,
+      "supports_practical_gain": false
+    },
+    "final": {
+      "practical_gain_against_both_recipe_arms": false,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": true,
+      "rotation_adequate": true,
+      "supports_practical_gain": false
+    }
+  }
+}

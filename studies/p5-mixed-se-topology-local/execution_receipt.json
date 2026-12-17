@@ -1,0 +1,38 @@
+{
+  "experiment": 136,
+  "host": "locust-login.seas.upenn.edu",
+  "scheduler": "Slurm",
+  "partition": "ntrask",
+  "account": "ntrask",
+  "qos": "normal",
+  "cpus_per_job": 1,
+  "memory_mb_per_job": 2048,
+  "minutes_per_job": 20,
+  "initial_submission": "The scheduler declined the account default standby QoS before assigning a job ID. The same staged scripts submitted successfully with the normal QoS.",
+  "jobs": [
+    {
+      "job_id": "192972",
+      "stage": "headroom",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 8,
+      "max_rss_kib": 256952,
+      "raw_result": "headroom.json",
+      "raw_result_sha256": "dbe5369bdd6b189591b19adec95507be9f208eb517ff8885a7e807f01758f3c7",
+      "log": "headroom-192972.log",
+      "log_sha256": "8ad07d115957ed2b5d127461d930ef882563c9ec62e9d99dff1577561250533e"
+    },
+    {
+      "job_id": "192973",
+      "stage": "campaign",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 8,
+      "max_rss_kib": 197644,
+      "raw_result": "campaign.json",
+      "raw_result_sha256": "be8f68cca7499a53f5b866a8666859576a02a1d1c397d18d5426cdb60c23e082",
+      "log": "campaign-192973.log",
+      "log_sha256": "771155325c61eed104e4daabb726ed97bb74c4b7dad9c740e1afa64a272f9edc"
+    }
+  ]
+}

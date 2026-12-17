@@ -583,3 +583,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 135 completed Se⁴⁺ topology qualification and a separately reviewed descriptive replay.** The composition baselines left 2.15 and 2.63 meV/atom of early regret, below the registered 20 meV/atom practical margin. The original confirmatory gate stayed closed. On the unchanged 24 reserved starts the topology allocator activated in 229 of 336 local decisions and changed 142 versus matched recipe-only selection on identical histories. Early regret was 3.615 meV/atom with topology, 3.374 with global composition, 4.799 with local composition, and 3.637 with rotated topology. Paid-state coverage enabled the policy to act. The weak attribution control and small regret differences leave a practical topology-specific benefit unresolved.
 
 [Numbered report](experiments/0135-p5-se-topology-local.md)
+
+
+## Experiment 136 closed
+
+**Experiment 136 completed two reviewed Locust stages on 3,526 mixed-cation Se(IV) oxides.** The baselines qualified both regret windows, and topology changed 198 of 336 same-history decisions versus matched composition-only selection. The pairing control passed on all 24 starts. At assay 40 the intact topology policy averaged 104.10 meV/atom confirmed regret versus 84.90 for the matched composition-only local policy. The adjusted paired gain was −19.19 meV/atom [−41.36, −1.35]. The larger cohort and active control resolve the prior test limitations for this allocator, with no practical benefit on the registered endpoints. The next design can change the mechanism and use an independent calculated archive.
+
+[Numbered report](experiments/0136-p5-mixed-se-topology-local.md)

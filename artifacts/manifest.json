@@ -618,6 +618,12 @@
       "bytes": 146651,
       "sha256": "0549f311bfcf4ad1554602a4022b3987e5ed99f0ca2f27268ef0ada85884b142",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0136-p5-mixed-se-topology-local.zip",
+      "bytes": 690921,
+      "sha256": "214a01585bee0bd058387a52c9f616a3d6b9a3693dd1a6ed5a2cf93fe6a5883b",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -12710,6 +12716,101 @@
       "path": "studies/p5-se-topology-local/census.py",
       "bytes": 11008,
       "sha256": "f2cf4230355e469872253e5133769f4eb56616a360427b96fa3a061c97f4856a"
+    },
+    {
+      "path": "experiments/0136-p5-mixed-se-topology-local.md",
+      "bytes": 4094,
+      "sha256": "a8780b35bd411e42903e19e1be2cf2bf80938143818f889525b4bf5e1dd617bf"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/FINDINGS.md",
+      "bytes": 3499,
+      "sha256": "a032778f9356ea41e8cc7ad94135b1a51a513815bf8afe4b849e09b1cb986df3"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/STATUS.md",
+      "bytes": 721,
+      "sha256": "d277f308406333492dcc1e65f8b2afebfff537e9055013f58f3bb2993a8bf380"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/SOURCE_QUALIFICATION.md",
+      "bytes": 2737,
+      "sha256": "6dddb164157db0b258da7f83a68dcc719f18b85f348ca337da3f506845c6ae49"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/CONTROL_PROTOCOL.md",
+      "bytes": 1946,
+      "sha256": "210e3823e57c26f5ac5300b5498c5d5a665ca04fb5faf44995939c05f43e35f7"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/PLAN_REVIEW.md",
+      "bytes": 5302,
+      "sha256": "faece0ce08a3abee780084d7f9b8d97620ad804d96cc6407a45dd059208453d8"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/POST_RUN_REVIEW.md",
+      "bytes": 4584,
+      "sha256": "0ba0a84bea36c6f4899b0abf44fdf3ee461aa2e3a6535f71680971f4371cae4f"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/registration.json",
+      "bytes": 9106,
+      "sha256": "19d22fba62e72732460da98accbfa2bcd4ac1c3c3639e82ff35786910789eb4f"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/headroom_gate.json",
+      "bytes": 699,
+      "sha256": "a6f1429825d529ec711e798d18bc8d52ff58f16796b08db04dda25730dc749a5"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/summary.json",
+      "bytes": 14987,
+      "sha256": "744777b6f4cfb1bbcef3c687f89d62ebcff3dbefaf804e5e6fc2b7f2b8cff665"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/regret_curves.csv",
+      "bytes": 111560,
+      "sha256": "d515bb3429810f00749de8a052ac2472c308d28d2e6406e4420a6accddf6343c"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/headroom_curves.csv",
+      "bytes": 51594,
+      "sha256": "69dd6c2de6010f16448bedc6076f892076b58211d186f08ac3cdee5afb7f0c20"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/support_receipt.json",
+      "bytes": 43595,
+      "sha256": "6c36b7d898d8bebd0231ce3af9441e1120dd503ad801dc50d276dd889a482a24"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/execution_receipt.json",
+      "bytes": 1325,
+      "sha256": "b6eb7250ebfb05ab3631d7bdde565e69fdf197b9ec654329fb3b674ea9b62d1c"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/independent_headroom_audit.json",
+      "bytes": 1051,
+      "sha256": "75c8ad110ba3d0f208b69ab119cea539053636d8009bece7022ead312bf98cfd"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/independent_campaign_audit.json",
+      "bytes": 6660,
+      "sha256": "b581bfb53e039929773f67a1b785790103b297e9899a2a9661aacaf4435f6888"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/independent_audit.py",
+      "bytes": 30158,
+      "sha256": "dbbb0647a67828c2333065183d3b50cad5537dddf1fb368e2e12feeb19a3c146"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/headroom-192972.log",
+      "bytes": 1170,
+      "sha256": "8ad07d115957ed2b5d127461d930ef882563c9ec62e9d99dff1577561250533e"
+    },
+    {
+      "path": "studies/p5-mixed-se-topology-local/campaign-192973.log",
+      "bytes": 1204,
+      "sha256": "771155325c61eed104e4daabb726ed97bb74c4b7dad9c740e1afa64a272f9edc"
     }
   ],
   "archive_hash_algorithm": "sha256",

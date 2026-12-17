@@ -1,0 +1,74 @@
+{
+  "experiment": 136,
+  "question": "Does an acquired perovskite topology improve distance-matched search on a topology-diverse nominal cohort with enough baseline headroom?",
+  "source_doi": "10.1038/s41597-023-02127-w",
+  "source_project": "Multinary_Oxides",
+  "nominal_metadata_sha256": "1da1ecc2da02336a2758aa1c2561b46060d4fbe6f3d3098d0ab37b30339b476a",
+  "nominal_roster_file_sha256": "b7278a132a63382dfee2f35e33548c7b0a6edcd7ee374b73bd4c4cd02bd5abcf",
+  "nominal_recipe_count": 3526,
+  "source_scope": "Use the full frozen Bare–Morelock–Musgrave mixed A and mixed B cohort of 3,526 nominal Se(IV)-bearing oxides. All four nominal cations are distinct, and one of the B-site elements carries nominal Se +4. Keep all verified canonical recipes and finite same-record targets under the source relaxation protocol. The cohort is disjoint from the pure-A Se(IV) set used in E135 and belongs to the same public calculated source. Define the roster using published nominal chemistry, before opening candidate targets. The sealed source receipt binds the exact target and topology projection after independent plan approval.",
+  "target": "Minimize the source's original signed decomposition enthalpy relative to Materials Project competing phases. Maximize its negative in the policy. Convert eV/atom to meV/atom exactly once. Confirmed regret is the best eligible archive reward minus the best observed reward. Use the same fixed target, including valid observations for recipes whose optimized networks were lost.",
+  "structure_scope": "Reveal the author's same-record retained-versus-lost corner-sharing perovskite connectivity label only after selecting a recipe, along with its calculated target. Connectivity was assessed on the final relaxed structure using CrystalNN coordination and network rules. This is a structural state conditional on the archived start and relaxation. It neither establishes the experimental phase nor distinguishes all crystal phases or phase fractions. The thermochemistry uses the source's MP2020 structure-type anion corrections. Protect both outcome fields from all preselection inputs.",
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "seed": 13420261217,
+  "starts": 24,
+  "arms": [
+    "global_ei",
+    "recipe_local",
+    "structure_local",
+    "rotated_local"
+  ],
+  "initialization": "Use the 48 distinct geometry-only 12-assay starts frozen in the nominal and topology-support census, with the original seed 13420261217 and canonical start order. The first 24 starts are the separate headroom panel for global and recipe-local EI. The remaining 24 starts are reserved for paired four-policy inference after actual baseline headroom qualification. Maximin continuations beyond the first 12 only characterize feasible paid support.",
+  "recipe_features": "Use 37 lexicographic nominal A occupancies and 36 lexicographic nominal B occupancies, with 0.5 at each of the two occupied sites in each sublattice. Append the published nominal t and tau coordinates, population centered and scaled within the frozen roster and multiplied by 0.5. All arms use these identical public features. Canonical row order is the ordered pair of A elements followed by the ordered pair of B elements.",
+  "model": "All arms at the same history use the same composition-only property GP and exact expected improvement. Condition on counted property only. Use the frozen two-scale Matérn 5/2 kernel, paid-only standardization, 0.10 nugget, and likelihood mixture. At global slots, all policies use the same global acquisition rule. The three local-allocation arms spend every other post-start assay in a common recipe-defined neighborhood around the best paid recipe, and differ only in how they select the shortlist from matched composition-distance pairs. Held-out structural labels are evaluator-only.",
+  "allocation": {
+    "strata": 3,
+    "pairs_per_stratum": 4,
+    "neighbors": 4,
+    "bandwidth_multiplier": 0.5,
+    "prevalence_pseudocount": 0.5,
+    "min_count": 2,
+    "min_probability_spread": 0.05
+  },
+  "local_allocation": "Use the exact E134 and E135 intact local allocator and recipe controls. On even assay counts from 14 through 40, use four adjacent nominal-distance pairs in the scheduled eight-recipe stratum among the 24 nearest unmeasured candidates to the best paid recipe. For each pair, the baseline shortlists the nearer recipe. Intact ranks the candidates by the paid-only forecast of sharing the incumbent topology, with the original support and 0.05 probability-spread fallback. Select among the four shortlisted candidates using the unchanged common recipe EI. Alternate these local decisions with unrestricted recipe EI. The control uses the same allocator after reassigning opposite paid states within the frozen public transport graph.",
+  "comparisons": "Compare intact topology against the matched nominal local allocator, global recipe EI and the paid opposite-state swap control. Actual two-baseline headroom is the sole efficacy launch screen. State support and feasible control capacity are checked without targets and measured again on paid histories. Report all issued choices and identify finite-bank associations.",
+  "headroom_margin": 20.0,
+  "inference": {
+    "bootstrap_draws": 30000,
+    "bootstrap_seed": 13620261218,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20.0,
+    "companion_harm_margin_mev_atom": 20.0
+  },
+  "pairing_adequacy": {
+    "min_active_starts": 18,
+    "min_active_steps_per_start": 5,
+    "min_matched_pairs": 2,
+    "min_attainable_fraction": 0.5,
+    "min_probability_shift": 0.05
+  },
+  "headroom_rule": "Run only the actual global-recipe and recipe-local policies on the first 24 starting sets. Continue if at least one common registered endpoint, mean simple regret over counts 13–20 or at 40, leaves at least 20 meV/atom under both baselines. This deterministic screen is based on actual available regret. Evaluate both endpoints and log realized headroom on the reserved panel.",
+  "campaign_rule": "Use whole-start paired-bootstrap simultaneous 95% intervals across three comparators and both regret endpoints. A practical gain requires at least 20 meV/atom mean gain and a positive adjusted lower bound versus both recipe arms, a positive adjusted lower bound versus the matched paid-state control, and companion lower bounds above negative 20 meV/atom versus both recipe arms. For control adequacy, require 18 of 24 starts with at least five local slots each having two or more swaps, at least half the unrestricted opposite-label pair count, and mean absolute candidate probability change of 0.05 or more on the same history. Report realized shortlist and final-choice changes. These finite-bank intervals condition on the frozen source.",
+  "novelty_scope": "E134 exposed a one-state activation limitation. E135 demonstrated active topology allocation but had a near-optimal recipe ceiling and weak half-cycle control. E136 keeps the same intact and recipe arms on a distinct nominal cohort and replaces the control with maximum supported close opposite-state reassignment.",
+  "source_experiment": 134,
+  "frozen_worker_sha256": "e53af0e0ec1dc8a410bfec32a1459c1d6d50923ae0ad032c5fb47d892629ee53",
+  "support_receipt_sha256": "6c36b7d898d8bebd0231ce3af9441e1120dd503ad801dc50d276dd889a482a24",
+  "nominal_roster_sha256": "69b3cc63fbafe92e82586fedc1aebc0de2d022389c74f4a938ccdd3ab9a38e37",
+  "geometry_schedule_sha256": "a73b1a745a1f02a1dac6d86040b8a06588ea55f1615b473bac3e0dad052e5e7b",
+  "structural_availability": "The separate target-blind census found 1,622 retained and 1,904 lost networks. It tested matching capacity under fixed geometry-only continuations and relative to all possible paid incumbents. The initially considered sixth-neighbor cap supplied zero state-opposite pairs on all such local slots. The frozen broader shared-coordinate cap has supported opportunities without changing the candidate roster or start tapes.",
+  "nominal_recipe_feature_count": 75,
+  "original_worker_sha256": "ef647cc75414b08b40e54a2fef4740129acbcc31ecf7d7b413486a344365d1f8",
+  "control": {
+    "nominal_dimensions": 73,
+    "cap_quantile": 0.9,
+    "distance_cap": 1.7900318050905597
+  },
+  "control_protocol": "Require at least one shared variable nominal element coordinate on the same sublattice, excluding invariant Se occupancy. The public cap is the linear 90th percentile of raw distances over distinct undirected shared-coordinate candidates. For each paid history, hold the incumbent label fixed and order nonincumbent 0 and 1 rows by canonical ID. Solve a maximum-cardinality then minimum-total-distance opposite-state assignment under the cap using 12-place rounded costs and the same SciPy assignment convention. Swap the two paid labels of each matched pair. This preserves class counts and uses the same property fit and local allocator. Evaluate transports and their map, shortlist and final selection effects on the intact histories."
+}

@@ -137,3 +137,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 133 | [Do acquired cell-shape regions improve adaptive Yang search?](0133-p5-yang-adaptive-regions.md) | science_complete |
 | 134 | [Structure-guided allocation of local composition search](0134-p5-phase-local-allocation.md) | science_complete |
 | 135 | [Does topology help local search on selenium oxides?](0135-p5-se-topology-local.md) | science_complete |
+| 136 | [Does acquired topology improve optimization in mixed-cation selenium oxides?](0136-p5-mixed-se-topology-local.md) | science_complete |

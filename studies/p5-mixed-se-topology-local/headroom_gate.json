@@ -1,0 +1,22 @@
+{
+  "experiment": 136,
+  "dataset_sha256": "07c27fe27595b8ba1c049afe6c17f68ef15072f97e76264b9d5b41822e4503ce",
+  "registration_sha256": "19d22fba62e72732460da98accbfa2bcd4ac1c3c3639e82ff35786910789eb4f",
+  "worker_sha256": "e53af0e0ec1dc8a410bfec32a1459c1d6d50923ae0ad032c5fb47d892629ee53",
+  "headroom_sha256": "dbe5369bdd6b189591b19adec95507be9f208eb517ff8885a7e807f01758f3c7",
+  "continues": true,
+  "qualifying_endpoints": [
+    "early",
+    "final"
+  ],
+  "baseline_regret": {
+    "global_ei": {
+      "early": 141.05825208333337,
+      "final": 82.5255083333333
+    },
+    "recipe_local": {
+      "early": 133.01575572916667,
+      "final": 86.25383749999996
+    }
+  }
+}

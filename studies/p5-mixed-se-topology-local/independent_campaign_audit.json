@@ -1,0 +1,231 @@
+{
+  "experiment": 136,
+  "dataset_sha256": "07c27fe27595b8ba1c049afe6c17f68ef15072f97e76264b9d5b41822e4503ce",
+  "registration_sha256": "19d22fba62e72732460da98accbfa2bcd4ac1c3c3639e82ff35786910789eb4f",
+  "worker_sha256": "e53af0e0ec1dc8a410bfec32a1459c1d6d50923ae0ad032c5fb47d892629ee53",
+  "headroom_sha256": "dbe5369bdd6b189591b19adec95507be9f208eb517ff8885a7e807f01758f3c7",
+  "baseline_regret": {
+    "global_ei": {
+      "early": 141.05825208333337,
+      "final": 82.5255083333333
+    },
+    "recipe_local": {
+      "early": 133.01575572916667,
+      "final": 86.25383749999996
+    }
+  },
+  "continues": true,
+  "qualifying_endpoints": [
+    "early",
+    "final"
+  ],
+  "headroom_gate_sha256": "a6f1429825d529ec711e798d18bc8d52ff58f16796b08db04dda25730dc749a5",
+  "stage": "campaign",
+  "headroom_paths": 48,
+  "headroom_numerical_ties": [],
+  "baseline_optimum_counts": {
+    "global_ei": {
+      "initial": 0,
+      "final": 0
+    },
+    "recipe_local": {
+      "initial": 0,
+      "final": 0
+    }
+  },
+  "campaign_sha256": "be8f68cca7499a53f5b866a8666859576a02a1d1c397d18d5426cdb60c23e082",
+  "campaign_paths": 96,
+  "campaign_numerical_ties": [],
+  "endpoint_regret": {
+    "global_ei": {
+      "early": 146.3226859375,
+      "final": 109.71671249999997
+    },
+    "recipe_local": {
+      "early": 138.9621578125,
+      "final": 84.90216624999998
+    },
+    "structure_local": {
+      "early": 139.92043848958335,
+      "final": 104.09597874999999
+    },
+    "rotated_local": {
+      "early": 143.01180885416667,
+      "final": 103.82568708333328
+    }
+  },
+  "paired_gains": {
+    "global_ei": {
+      "early": {
+        "mean_gain": 6.402247447916669,
+        "lower": -3.1273097677951354,
+        "upper": 18.322066021050347,
+        "wins": 10,
+        "ties": 5,
+        "losses": 9
+      },
+      "final": {
+        "mean_gain": 5.620733749999999,
+        "lower": -0.8108750000000029,
+        "upper": 18.270292499999996,
+        "wins": 3,
+        "ties": 20,
+        "losses": 1
+      }
+    },
+    "recipe_local": {
+      "early": {
+        "mean_gain": -0.9582806770833342,
+        "lower": -13.485268997178823,
+        "upper": 11.442224389973948,
+        "wins": 6,
+        "ties": 12,
+        "losses": 6
+      },
+      "final": {
+        "mean_gain": -19.193812500000003,
+        "lower": -41.36145416666667,
+        "upper": -1.351458333333338,
+        "wins": 0,
+        "ties": 17,
+        "losses": 7
+      }
+    },
+    "rotated_local": {
+      "early": {
+        "mean_gain": 3.091370364583334,
+        "lower": -9.927111647569442,
+        "upper": 16.81093950520833,
+        "wins": 9,
+        "ties": 10,
+        "losses": 5
+      },
+      "final": {
+        "mean_gain": -0.27029166666666765,
+        "lower": -19.193812500000003,
+        "upper": 18.653229166666666,
+        "wins": 2,
+        "ties": 20,
+        "losses": 2
+      }
+    }
+  },
+  "rotation": {
+    "first_local": {
+      "local_slots": 24,
+      "qualifying_slots": 8,
+      "intact_active_slots": 22,
+      "rotated_active_slots": 20,
+      "intact_active_starts": 22,
+      "slots_with_a_legal_swap": 23,
+      "matched_opposite_pairs": 49,
+      "intact_changes_vs_recipe": 8,
+      "intact_changes_vs_rotation": 12,
+      "mean_probability_shift": 0.09334581061057506,
+      "maximum_donor_distance": 1.7870031014322123,
+      "intact_pair_choices_changed_vs_recipe": 31,
+      "intact_pair_choices_changed_vs_rotation": 42
+    },
+    "early": {
+      "local_slots": 96,
+      "qualifying_slots": 58,
+      "intact_active_slots": 90,
+      "rotated_active_slots": 89,
+      "intact_active_starts": 24,
+      "slots_with_a_legal_swap": 94,
+      "matched_opposite_pairs": 316,
+      "intact_changes_vs_recipe": 50,
+      "intact_changes_vs_rotation": 63,
+      "mean_probability_shift": 0.15276952252292844,
+      "maximum_donor_distance": 1.7870031014322123,
+      "intact_pair_choices_changed_vs_recipe": 161,
+      "intact_pair_choices_changed_vs_rotation": 229,
+      "activation": {
+        "local_slots": 96,
+        "count_supported_slots": 95,
+        "median_paid_nonincumbent_lost": 7.0,
+        "median_paid_nonincumbent_retained": 8.0,
+        "intact_active_slots": 90,
+        "count_fallback_slots": 1,
+        "spread_fallback_slots": 5,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 24,
+        "intact_choices_differ_from_recipe": 50,
+        "intact_choices_differ_from_rotation": 63
+      }
+    },
+    "all": {
+      "local_slots": 336,
+      "qualifying_slots": 295,
+      "intact_active_slots": 330,
+      "rotated_active_slots": 329,
+      "intact_active_starts": 24,
+      "slots_with_a_legal_swap": 334,
+      "matched_opposite_pairs": 2717,
+      "intact_changes_vs_recipe": 198,
+      "intact_changes_vs_rotation": 267,
+      "mean_probability_shift": 0.24915675440528862,
+      "maximum_donor_distance": 1.7870031014322123,
+      "intact_pair_choices_changed_vs_recipe": 613,
+      "intact_pair_choices_changed_vs_rotation": 1002,
+      "activation": {
+        "local_slots": 336,
+        "count_supported_slots": 335,
+        "median_paid_nonincumbent_lost": 12.0,
+        "median_paid_nonincumbent_retained": 13.0,
+        "intact_active_slots": 330,
+        "count_fallback_slots": 1,
+        "spread_fallback_slots": 5,
+        "starts_with_count_support": 24,
+        "starts_with_activation": 24,
+        "intact_choices_differ_from_recipe": 198,
+        "intact_choices_differ_from_rotation": 267
+      }
+    },
+    "qualifying_slots": 295,
+    "qualifying_starts": 24,
+    "adequate": true,
+    "qualifying_slots_per_start": [
+      11,
+      10,
+      14,
+      13,
+      13,
+      14,
+      14,
+      14,
+      13,
+      10,
+      13,
+      13,
+      11,
+      13,
+      9,
+      10,
+      13,
+      13,
+      13,
+      8,
+      14,
+      13,
+      14,
+      12
+    ]
+  },
+  "decisions": {
+    "early": {
+      "practical_gain_against_both_recipe_arms": false,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": false,
+      "rotation_adequate": true,
+      "supports_practical_gain": false
+    },
+    "final": {
+      "practical_gain_against_both_recipe_arms": false,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": true,
+      "rotation_adequate": true,
+      "supports_practical_gain": false
+    }
+  }
+}

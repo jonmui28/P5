@@ -1,0 +1,7 @@
+# P5 Experiment 149 independent post-run review
+
+**The continuous volume-gradient policy failed the registered campaign criteria in all three banks.** I independently verified the completed Locust job, exact 480 paid trajectories and 96 archived fixed recipe EI paths. The audit reproduced 24 adjusted paired effects, checked 2,688 matched-history diagnostics, and recomputed 135 sampled action choices using separate dense covariance calculations. [Execution receipt](execution_receipt.json) · [Independent audit](independent_audit.json) · [Paired assessment](assessment.json)
+
+AFLOW's terminal gain over composition EI was +25.88 meV/atom [−34.12, 101.51], and its gain over nominal VEC was +24.02 [−47.29, 111.56]. The sign and practical magnitude remain uncertain. The AFLOW measured-minus-swapped contrast was −4.76 [−115.14, 97.27]; relative to global shortening it was +25.30 [−30.03, 99.04]. These intervals leave the specific value of measured volume pairing and the placement of shortened widths unresolved.
+
+Terminal gain over recipe EI was +6.72 meV/atom on Li64 and −3.24 on Li27, with the adjusted intervals spanning or touching zero. Active-reassignment steps numbered 72, 73 and 119 on Li64, Li27 and AFLOW, respectively. The criterion passed on 5 of 24, 4 of 24 and 8 of 48 starts, below the per-bank adequacy threshold in every case. Continuous structure was linked by exact ordered source IDs. Evidence still comes from two archival source families. [Registration](registration.json) · [Independent audit](independent_audit.json)

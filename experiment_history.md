@@ -674,3 +674,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 148 completed the bounded structural-information acquisition test.** Terminal estimates versus composition EI were +10.72 meV/atom on Li64, −3.24 on Li27, and +13.12 on AFLOW. The prespecified practical criterion was unmet on all rosters, and mean early regret was higher on every roster.
 
 [Numbered report](experiments/0148-p5-structural-information.md)
+
+
+## Experiment 149 closed
+
+**Experiment 149 completed the paid volume-gradient kernel test.** AFLOW had a +25.88 meV/atom terminal point gain over recipe EI, with an adjusted interval from −34.12 to 101.51. Reassigned contrasts and the activity check left structure-specific attribution unresolved, and no roster met the registered criterion.
+
+[Numbered report](experiments/0149-p5-volume-gradient-kernel.md)

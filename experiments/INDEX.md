@@ -150,3 +150,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 146 | [Does a pilot structure-coverage rule transfer to AFLOW binary alloys?](0146-p5-aflow-pilot-selector.md) | science_complete |
 | 147 | [Can a shared phase Gaussian process improve composition search?](0147-p5-shared-phase-mixture.md) | science_complete |
 | 148 | [Can choosing assays for phase information improve composition optimization?](0148-p5-structural-information.md) | science_complete |
+| 149 | [Can paid volume gradients identify where composition should generalize less?](0149-p5-volume-gradient-kernel.md) | science_complete |

@@ -1,0 +1,1 @@
+**Experiment 149 completed the paid volume-gradient kernel test.** AFLOW had a +25.88 meV/atom terminal point gain over recipe EI, with an adjusted interval from −34.12 to 101.51. Reassigned contrasts and the activity check left structure-specific attribution unresolved, and no roster met the registered criterion.

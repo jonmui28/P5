@@ -1,0 +1,427 @@
+{
+  "experiment": 145,
+  "registration_sha256": "477eeb3fd97b2971001f08183e67031d1da8ad64a316b2618f042c6c438e0f01",
+  "plan_review_sha256": "a11e4ebd8214859c0ae5dca103e06e81ef6939445cb4a000624349452a82608c",
+  "worker_sha256": "7a6a4ee1af8b322e1c55e54c896427a68a38ac0d8f9ca4eaa9a870c7ca0083b8",
+  "raw_campaign_sha256": "f3a00dd748ece26f5117297c955658fefa18bf3e7cf69ef5a338e4c6d4507dfc",
+  "banks": {
+    "e142": {
+      "rows": 281,
+      "starts": 24,
+      "regret": {
+        "recipe_ei": {
+          "early": 135.29667117563528,
+          "final": 47.04240051252699,
+          "exact": 17,
+          "over100": 7
+        },
+        "nominal_phase": {
+          "early": 136.92490673331417,
+          "final": 60.68948841280534,
+          "exact": 13,
+          "over100": 8
+        },
+        "masked_censored": {
+          "early": 128.1760760416104,
+          "final": 4.000801126301924,
+          "exact": 13,
+          "over100": 0
+        },
+        "masked_equality": {
+          "early": 132.8925743162939,
+          "final": 15.584801464843721,
+          "exact": 12,
+          "over100": 0
+        },
+        "measured_censored": {
+          "early": 129.35551679712742,
+          "final": 1.4347644791665293,
+          "exact": 15,
+          "over100": 0
+        },
+        "measured_equality": {
+          "early": 130.7011927014861,
+          "final": 2.82691922526023,
+          "exact": 11,
+          "over100": 0
+        }
+      },
+      "gains": {
+        "masked_censored_vs_masked_equality": {
+          "early": {
+            "mean": 4.716498274683478,
+            "interval": [
+              -7.5390426854272174,
+              21.63785737408884
+            ]
+          },
+          "final": {
+            "mean": 11.584000338541799,
+            "interval": [
+              0.9855714192709932,
+              25.736599178735496
+            ]
+          }
+        },
+        "measured_censored_vs_measured_equality": {
+          "early": {
+            "mean": 1.345675904358654,
+            "interval": [
+              -8.95578999079392,
+              17.964931122608256
+            ]
+          },
+          "final": {
+            "mean": 1.392154746093701,
+            "interval": [
+              -0.019179706099406918,
+              6.8329445312500185
+            ]
+          }
+        },
+        "masked_censored_vs_recipe_ei": {
+          "early": {
+            "mean": 7.120595134024879,
+            "interval": [
+              -12.730044556292055,
+              26.450163699064614
+            ]
+          },
+          "final": {
+            "mean": 43.041599386225066,
+            "interval": [
+              1.3732179607020305,
+              93.02250798329563
+            ]
+          }
+        },
+        "masked_censored_vs_nominal_phase": {
+          "early": {
+            "mean": 8.748830691703755,
+            "interval": [
+              -8.482058556999975,
+              27.35871599641157
+            ]
+          },
+          "final": {
+            "mean": 56.688687286503416,
+            "interval": [
+              11.752118934392698,
+              105.45009107777747
+            ]
+          }
+        },
+        "masked_equality_vs_recipe_ei": {
+          "early": {
+            "mean": 2.4040968593414016,
+            "interval": [
+              -14.387336909390019,
+              17.22806423034857
+            ]
+          },
+          "final": {
+            "mean": 31.45759904768326,
+            "interval": [
+              -9.811942612425913,
+              79.45998634744578
+            ]
+          }
+        },
+        "masked_equality_vs_nominal_phase": {
+          "early": {
+            "mean": 4.032332417020278,
+            "interval": [
+              -10.205027924185584,
+              17.991941381198473
+            ]
+          },
+          "final": {
+            "mean": 45.104686947961625,
+            "interval": [
+              4.672376920638868,
+              88.49142103942606
+            ]
+          }
+        },
+        "measured_censored_vs_recipe_ei": {
+          "early": {
+            "mean": 5.941154378507854,
+            "interval": [
+              -12.161231279171385,
+              25.539749385588348
+            ]
+          },
+          "final": {
+            "mean": 45.60763603336045,
+            "interval": [
+              2.574801514457697,
+              99.35017061893885
+            ]
+          }
+        },
+        "measured_censored_vs_nominal_phase": {
+          "early": {
+            "mean": 7.569389936186731,
+            "interval": [
+              -8.372599468767108,
+              26.372548383132848
+            ]
+          },
+          "final": {
+            "mean": 59.25472393363881,
+            "interval": [
+              13.01928843430183,
+              109.43404613914416
+            ]
+          }
+        },
+        "measured_equality_vs_recipe_ei": {
+          "early": {
+            "mean": 4.5954784741492025,
+            "interval": [
+              -7.528706870185998,
+              20.291170194909633
+            ]
+          },
+          "final": {
+            "mean": 44.215481287266755,
+            "interval": [
+              2.5321917813848684,
+              96.59569859233572
+            ]
+          }
+        },
+        "measured_equality_vs_nominal_phase": {
+          "early": {
+            "mean": 6.223714031828078,
+            "interval": [
+              -4.162980968747491,
+              20.970769428480168
+            ]
+          },
+          "final": {
+            "mean": 57.86256918754511,
+            "interval": [
+              12.808558422089686,
+              107.42438178825873
+            ]
+          }
+        }
+      },
+      "changed_same_history_choices": {
+        "masked_censored": 333,
+        "measured_censored": 341
+      },
+      "opportunities": 672
+    },
+    "e144": {
+      "rows": 968,
+      "starts": 24,
+      "regret": {
+        "recipe_ei": {
+          "early": 155.08232091059176,
+          "final": 0.0,
+          "exact": 24,
+          "over100": 0
+        },
+        "nominal_phase": {
+          "early": 165.2588697384506,
+          "final": 3.2434267669752352,
+          "exact": 23,
+          "over100": 0
+        },
+        "masked_censored": {
+          "early": 154.7689076861812,
+          "final": 9.730280300925706,
+          "exact": 21,
+          "over100": 0
+        },
+        "masked_equality": {
+          "early": 156.0469548725836,
+          "final": 7.5033072453701735,
+          "exact": 21,
+          "over100": 0
+        },
+        "measured_censored": {
+          "early": 154.901511717817,
+          "final": 9.730280300925706,
+          "exact": 21,
+          "over100": 0
+        },
+        "measured_equality": {
+          "early": 157.9000288722909,
+          "final": 6.389820717592407,
+          "exact": 21,
+          "over100": 0
+        }
+      },
+      "gains": {
+        "masked_censored_vs_masked_equality": {
+          "early": {
+            "mean": 1.2780471864024097,
+            "interval": [
+              -5.642585614401449,
+              9.527518233572124
+            ]
+          },
+          "final": {
+            "mean": -2.2269730555555327,
+            "interval": [
+              -7.7944056944443645,
+              0.0
+            ]
+          }
+        },
+        "measured_censored_vs_measured_equality": {
+          "early": {
+            "mean": 2.9985171544739146,
+            "interval": [
+              -1.8170870342187306,
+              11.03585908480729
+            ]
+          },
+          "final": {
+            "mean": -3.340459583333299,
+            "interval": [
+              -10.021378749999897,
+              0.0
+            ]
+          }
+        },
+        "masked_censored_vs_recipe_ei": {
+          "early": {
+            "mean": 0.3134132244105749,
+            "interval": [
+              -8.83486625335058,
+              9.681113069627628
+            ]
+          },
+          "final": {
+            "mean": -9.730280300925706,
+            "interval": [
+              -29.190840902777115,
+              0.0
+            ]
+          }
+        },
+        "masked_censored_vs_nominal_phase": {
+          "early": {
+            "mean": 10.489962052269417,
+            "interval": [
+              -5.2508552784841696,
+              29.289189519305438
+            ]
+          },
+          "final": {
+            "mean": -6.4868535339504705,
+            "interval": [
+              -29.190840902777115,
+              12.973707067900941
+            ]
+          }
+        },
+        "masked_equality_vs_recipe_ei": {
+          "early": {
+            "mean": -0.9646339619918347,
+            "interval": [
+              -7.236461973771589,
+              2.7378508080222073
+            ]
+          },
+          "final": {
+            "mean": -7.5033072453701735,
+            "interval": [
+              -23.62340826388829,
+              0.0
+            ]
+          }
+        },
+        "masked_equality_vs_nominal_phase": {
+          "early": {
+            "mean": 9.211914865867008,
+            "interval": [
+              -6.6779013943480825,
+              31.513394212143787
+            ]
+          },
+          "final": {
+            "mean": -4.259880478394938,
+            "interval": [
+              -22.509921736110517,
+              14.087193595678707
+            ]
+          }
+        },
+        "measured_censored_vs_recipe_ei": {
+          "early": {
+            "mean": 0.18080919277475674,
+            "interval": [
+              -8.899078014387277,
+              9.56422762141802
+            ]
+          },
+          "final": {
+            "mean": -9.730280300925706,
+            "interval": [
+              -29.190840902777115,
+              0.0
+            ]
+          }
+        },
+        "measured_censored_vs_nominal_phase": {
+          "early": {
+            "mean": 10.3573580206336,
+            "interval": [
+              -5.383459310119988,
+              29.245203284520695
+            ]
+          },
+          "final": {
+            "mean": -6.4868535339504705,
+            "interval": [
+              -29.190840902777115,
+              12.973707067900941
+            ]
+          }
+        },
+        "measured_equality_vs_recipe_ei": {
+          "early": {
+            "mean": -2.817707961699158,
+            "interval": [
+              -11.384290069266605,
+              1.9893110661784366
+            ]
+          },
+          "final": {
+            "mean": -6.389820717592407,
+            "interval": [
+              -19.16946215277722,
+              0.0
+            ]
+          }
+        },
+        "measured_equality_vs_nominal_phase": {
+          "early": {
+            "mean": 7.358840866159685,
+            "interval": [
+              -8.651383435643815,
+              25.73956980795214
+            ]
+          },
+          "final": {
+            "mean": -3.146393950617172,
+            "interval": [
+              -19.16946215277722,
+              14.087193595678707
+            ]
+          }
+        }
+      },
+      "changed_same_history_choices": {
+        "masked_censored": 249,
+        "measured_censored": 244
+      },
+      "opportunities": 672
+    }
+  }
+}

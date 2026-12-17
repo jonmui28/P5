@@ -1,0 +1,47 @@
+{
+  "experiment": 144,
+  "commit": "9489170b736dff06579d619f173f04f626e52d2d",
+  "archive": "artifacts/p5-experiment-0144-p5-alloy-phase-replication.zip",
+  "archive_sha256": "56a7a7decc4fab569ef656618fe11af37351e701c06f066c45d7cb501dabfa51",
+  "headroom_experiment": 144,
+  "qualifying_endpoints": [
+    "early"
+  ],
+  "headroom_margin_mev_atom": 20.0,
+  "confirmed_headroom": {
+    "recipe_ei": {
+      "early": 157.38799692252493,
+      "final": 9.446057191357857
+    },
+    "nominal_phase": {
+      "early": 160.48118629832325,
+      "final": 2.129940239197469
+    }
+  },
+  "reserved_campaign_job_id": "192996",
+  "reserved_starts": 24,
+  "rows": 968,
+  "parent_panels_sha256": "c67c47545f73623b25ee2a4b4867b24095a253e7c72a7d6c3a4356c3c8c91279",
+  "files": {
+    "nominal": {
+      "file": "e144_nominal.npz",
+      "sha256": "67757d4d0cce4d593ebde83706375cf05b53d24d29af9ab78c64233af947018f"
+    },
+    "evaluation": {
+      "file": "e144_evaluation.npz",
+      "sha256": "b8a13a98e0fde528672792d74b8c73418f81192cf400cb03bfaaf6acc2bf51fd"
+    },
+    "settings": {
+      "file": "e144_settings.json",
+      "sha256": "cd1c1b4525cfdcb584916d3f867299a5feb6a1013b0e739e31506e3abc0ae466"
+    },
+    "campaign": {
+      "file": "e144_campaign.json",
+      "sha256": "1b84b1dd67a3556ed0f96bb92472f5c829b0597e959c6fac295a314bb05b3019"
+    },
+    "gate": {
+      "file": "e144_gate.json",
+      "sha256": "69aed861955349fafe1059b3172afce1acc7d10998c0ec7cca67b3907367d8c0"
+    }
+  }
+}

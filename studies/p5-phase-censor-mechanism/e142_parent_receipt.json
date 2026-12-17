@@ -1,0 +1,48 @@
+{
+  "experiment": 142,
+  "commit": "6068e2eb195ce9339d8e8d194f44c1a49286e075",
+  "archive": "artifacts/p5-experiment-0142-p5-phase-attribution.zip",
+  "archive_sha256": "4e2432090c37581ddf41a17ab1508f15d7819e289c22acdd355f00d691daf340",
+  "headroom_experiment": 141,
+  "qualifying_endpoints": [
+    "early",
+    "final"
+  ],
+  "headroom_margin_mev_atom": 20.0,
+  "confirmed_headroom": {
+    "recipe_ei": {
+      "early": 147.70777291835026,
+      "final": 37.70270044338182
+    },
+    "nominal_phase": {
+      "early": 148.31703124898965,
+      "final": 85.75263825633074
+    }
+  },
+  "reserved_campaign_job_id": "192989",
+  "reserved_starts": 24,
+  "rows": 281,
+  "parent_panels_sha256": "009f5a603c8f96465bcaab024a72d6d29b58c0f4230482cb91fa846db4fc1833",
+  "files": {
+    "nominal": {
+      "file": "e142_nominal.npz",
+      "sha256": "3c05938e0b499bbb8a26ee15d8cdae934248cfe65399b2020044a0558f7eef0b"
+    },
+    "evaluation": {
+      "file": "e142_evaluation.npz",
+      "sha256": "45e08ee0272103b5dba44f03a475238d12685e474cec39d848d51b9c70eeee7f"
+    },
+    "settings": {
+      "file": "e142_settings.json",
+      "sha256": "5620da438df240cd5ec2b9dca8ca552bd0f2e1b376535f3b9757e9d60a9f1741"
+    },
+    "campaign": {
+      "file": "e142_campaign.json",
+      "sha256": "4820900f11150eba5357a40e6490d7f0fd1cf0c1acdfad1ae045a0fcb1eb8e7c"
+    },
+    "gate": {
+      "file": "e142_gate.json",
+      "sha256": "7a3fd6a473db8ffae7ce2ed44f894ebd17edd8a53daf9905e2723cd2ea52c354"
+    }
+  }
+}

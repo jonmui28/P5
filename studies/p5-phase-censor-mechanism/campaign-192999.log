@@ -1,0 +1,45 @@
+cpu-bind=MASK - node11, task  0  0 [1791669]: mask 0x100000000000000000000000100 set
+worker.py: OK
+frozen_worker.py: OK
+attribution_worker.py: OK
+registration.json: OK
+PLAN_REVIEW.md: OK
+launch_receipt.json: OK
+e141_headroom_gate.json: OK
+e142_nominal.npz: OK
+e142_evaluation.npz: OK
+e142_settings.json: OK
+e142_campaign.json: OK
+e142_gate.json: OK
+e142_parent_receipt.json: OK
+e144_nominal.npz: OK
+e144_evaluation.npz: OK
+e144_settings.json: OK
+e144_campaign.json: OK
+e144_gate.json: OK
+e144_parent_receipt.json: OK
+campaign.sbatch: OK
+	Command being timed: "/home/jonmui28/miniconda3/bin/python -B worker.py . campaign campaign-192999.part"
+	User time (seconds): 28.45
+	System time (seconds): 0.07
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 133164
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 20714
+	Voluntary context switches: 2362
+	Involuntary context switches: 49
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1216
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+f3a00dd748ece26f5117297c955658fefa18bf3e7cf69ef5a338e4c6d4507dfc  campaign.json

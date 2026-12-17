@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 154: Does the geometry supplement add value within narrower AFLOW chemistry groups?](0154-p5-aflow-chemistry-strata.md)
+[Experiment 155: Can an acquired topology field improve reward optimization through a shared GP component?](0155-p5-joint-topology-gp.md)
 
 Recorded status: `science_complete`.
 

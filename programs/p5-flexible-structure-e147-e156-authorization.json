@@ -19,7 +19,7 @@
   ],
   "endpoint": "Confirmed simple regret at assay 40 and mean regret across assays 13–20, with 12 counted initial compositions and an ordered matched pilot.",
   "status": "planning",
-  "next_experiment": 155,
+  "next_experiment": 156,
   "experiments": [
     {
       "number": 147,
@@ -164,6 +164,24 @@
       "report": "experiments/0154-p5-aflow-chemistry-strata.md",
       "post_run_audit_sha256": "9e9eea533b0e6b5c1a5a9e639599f30e17f0ac48decb92d1c0cd0b88df05345d",
       "closed_at": "2026-12-17T22:57:06+00:00"
+    },
+    {
+      "number": 155,
+      "status": "science_complete",
+      "reserved_at": "2026-12-17T22:59:15+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "e3f12623918c8f224243f31b3a2b975dadbe67047ba0e2a00c39c8e58a3cf78b",
+      "registration_sha256": "a8997afaa3135b76731e6136d65f72350d7cae3341b189857048fefb1979f866",
+      "jobs": [
+        {
+          "id": "193074",
+          "stage": "campaign",
+          "submitted_at": "2026-12-17T22:59:16+00:00"
+        }
+      ],
+      "report": "experiments/0155-p5-joint-topology-gp.md",
+      "post_run_audit_sha256": "9b0507e27ecaf54fffba7d0e6b29abaf89ebe1def371644d72c95ae05cd8c15a",
+      "closed_at": "2026-12-17T23:02:25+00:00"
     }
   ]
 }

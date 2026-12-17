@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 155 closed
+
+**Experiment 155 completed. The joint topology GP did not meet the improvement criterion on any of three calculated archives.**
+
+[Numbered report](experiments/0155-p5-joint-topology-gp.md)
+
 ## Experiment 154 closed
 
 **Experiment 154 completed. The geometry supplement did not improve campaign regret in either AFLOW chemistry group.**

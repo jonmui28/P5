@@ -716,3 +716,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 154 completed. The geometry supplement did not improve campaign regret in either AFLOW chemistry group.**
 
 [Numbered report](experiments/0154-p5-aflow-chemistry-strata.md)
+
+
+## Experiment 155 closed
+
+**Experiment 155 completed. The joint topology GP did not meet the improvement criterion on any of three calculated archives.**
+
+[Numbered report](experiments/0155-p5-joint-topology-gp.md)

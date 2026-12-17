@@ -38,7 +38,7 @@ P5 combines two related objectives without treating latent reconstruction as the
 1. **Primary:** maximize the target property with fewer or equal measurements.
 2. **Secondary:** determine whether the selected paired measurements improve representation utility, such as held-out cross-modal prediction and stable neighborhoods, and whether that improvement explains any optimization gain.
 
-The optimization-relevant value of latent information should be counted when it changes the predicted property ranking or the final recommendation. A latent that reconstructs spectra well but does not improve decisions is not a P5 success.
+Judge the optimization value of latent information by confirmed simple regret across matched sequential campaigns. A latent can influence candidate scores, uncertainty, or the information gained from an assay. Held-out ranking and spectral reconstruction help explain these mechanisms. Use them as diagnostics alongside regret in a campaign comparison.
 
 ## Falsifiable hypothesis
 

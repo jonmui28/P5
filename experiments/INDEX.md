@@ -148,3 +148,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 144 | [Does availability-aware phase optimization transfer to a larger paired alloy roster?](0144-p5-alloy-phase-replication.md) | science_complete |
 | 145 | [Does censoring the unobserved phase improve composition search?](0145-p5-phase-censor-mechanism.md) | science_complete |
 | 146 | [Does a pilot structure-coverage rule transfer to AFLOW binary alloys?](0146-p5-aflow-pilot-selector.md) | science_complete |
+| 147 | [Can a shared phase Gaussian process improve composition search?](0147-p5-shared-phase-mixture.md) | science_complete |

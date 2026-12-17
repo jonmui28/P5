@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-flexible-structure-e147-e156",
+  "authorization": "Researcher in the P5 Codex chat: “with a budget of 10 experiments, have the agents continue to experiment with different adjustments with lots of flexibility, with the loose constraint of using structure for optimization”",
+  "authorized_date": "2026-12-17",
+  "previous_experiments": 146,
+  "max_starts": 10,
+  "first_experiment": 147,
+  "last_experiment": 156,
+  "max_plan_review_passes": 3,
+  "coordinator": "P5 Codex chat",
+  "workflow": [
+    "Design from earlier evidence",
+    "Independent plan review",
+    "Run on Locust",
+    "Independent analysis",
+    "Publish numbered results to P5 and verify GitHub",
+    "Use the result to design the next experiment"
+  ],
+  "endpoint": "Confirmed simple regret at assay 40 and mean regret across assays 13–20, with 12 counted initial compositions and an ordered matched pilot.",
+  "status": "planning",
+  "next_experiment": 148,
+  "experiments": [
+    {
+      "number": 147,
+      "status": "science_complete",
+      "reserved_at": "2026-12-17T22:17:45+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "069bd27900c371fde85084494fa096744a93db81b4cff6de8e76fd82e50ed18e",
+      "registration_sha256": "964981967b48d13836cf96a10e85e5e6551ebfe4e1ec0743f154a0859f34648a",
+      "jobs": [
+        {
+          "id": "193058",
+          "stage": "campaign",
+          "submitted_at": "2026-12-17T22:17:46+00:00"
+        }
+      ],
+      "report": "experiments/0147-p5-shared-phase-mixture.md",
+      "post_run_audit_sha256": "b4b9d6a2191f66b0f0db40893909f9cf1c4c875c5543add49d96cb83553abe77",
+      "closed_at": "2026-12-17T22:20:29+00:00"
+    }
+  ]
+}

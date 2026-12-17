@@ -1,0 +1,1 @@
+**Experiment 147 completed the shared phase GP test on three archived rosters.** The measured-label approach missed the practical gain threshold on every roster. On AFLOW, an active phase-label reassignment achieved lower terminal regret than the measured labels.

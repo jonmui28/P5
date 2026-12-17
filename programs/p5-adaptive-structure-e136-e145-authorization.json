@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-adaptive-structure-e136-e145",
+  "authorization": "Researcher in the P5 Codex chat on 2026-12-17: \"with an experiment budget of 10, let the agents continue experiments\"",
+  "authorized_date": "2026-12-17",
+  "previous_experiments": 135,
+  "max_starts": 10,
+  "first_experiment": 136,
+  "last_experiment": 145,
+  "max_plan_review_passes": 3,
+  "coordinator": "P5 Codex chat",
+  "workflow": [
+    "Design from prior evidence",
+    "Independent plan review",
+    "Run on Locust",
+    "Independently analyze the recorded results",
+    "Publish the numbered report and verify GitHub",
+    "Use the findings to design the next experiment"
+  ],
+  "endpoint": "Confirmed simple regret at assay 40, with paired trajectories and prespecified early-budget summaries. Nominal composition is the control variable. Scientific archive inputs are public previously calculated data.",
+  "status": "planning",
+  "next_experiment": 136,
+  "experiments": []
+}

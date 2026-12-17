@@ -1,0 +1,60 @@
+{
+  "cholesky_jitter": 1e-10,
+  "draw_stream_order": [
+    "P",
+    "T",
+    "U",
+    "readout noise"
+  ],
+  "experiment": 156,
+  "fixed_panels_sha256": "b99452227a1a7daa09edd6bae2423783fe74fea15ee61d58db6b88b14ceed57d",
+  "generation_review_sha256": "f07cb34b31ad13b8c8b40f9f78e65e51ca7ee11735d8fab8abbd54f578e06c42",
+  "generator_sha256": "4884121b57ef0a73e781713942be1a29037e0320e08aa54acd4f5adfdfc701aa",
+  "latent_hash_encoding": "C-order little-endian float64 bytes",
+  "long_covariance_sha256": "845ad487fbcc9f40df36fcbc010a484a96dd57c319071ce0fcd4f42780f6caaa",
+  "manifest_file": "synthetic_topology_banks.json",
+  "manifest_sha256": "c6b7cf667df84c6c906e55e6df9d08144c305828e4f01b171932f4dbe52c2019",
+  "maps": {
+    "synthetic_01": {
+      "latent_sha256": {
+        "P": "f934a59b2fc29ea257a877d22220992c0c0dcd7c267003447ca5939327f56b8f",
+        "T": "273e54f99d8f1dfa1e614585bc0c535f015221f23cacf2400cc97810780e50d1",
+        "U": "b78f517a69985e320c0e6a448b7fdd01a0049cca358ec34a2b3d918b4eb4ac06",
+        "noise": "c515b1149bcdd18d9a7688afb4047581fc749b05340a0c0598a81a5af3e523fd"
+      },
+      "seed": 15620261221
+    },
+    "synthetic_02": {
+      "latent_sha256": {
+        "P": "4df0f22a2a64dd5b1bf5bea2641ee96eb72d40e59306cca11843796883adc24b",
+        "T": "f20717af7bef260572d6a912cd148f3b285bac536f4cd7c859325d2154befad8",
+        "U": "133228cf08b14d38ab81057870021c00893be380ad9fcaebabb3e07b7408e59b",
+        "noise": "9c90e95d0e8f67019ed427b52f4a69b1eafc762479e1068db737712a3cfbf742"
+      },
+      "seed": 15620261222
+    },
+    "synthetic_03": {
+      "latent_sha256": {
+        "P": "825520a44aa0a609623fb9c379f64985584adc0f1ae264455bde398badc7b3be",
+        "T": "bd82a07b19d2b7642a7c5d8567e55a0d762aae39e5b6e9ba1313da4a3d1bdee3",
+        "U": "3480441617090ad7b94f8b6fbcb7b87eb64e602bc64db0e6391e310b96c530ea",
+        "noise": "2735c0fd1975abdd62dc7ce6294072fccfb9e3dcdb57b532011ae79f18f0f45c"
+      },
+      "seed": 15620261223
+    }
+  },
+  "nominal_median_distance": 1.0053047992306445,
+  "numerical_archived_fields_read": [],
+  "public_nominal_sha256": "4d91a664ac1d18ec2e822fdd82ed8278e490c820f2084287ea196b288eea9b29",
+  "public_parent_file_sha256": "2cddffbbcb5a927d31b5e5786fd3d3f34846b60c8fa6d55ed1be2af94238ba5d",
+  "readout": "1[T + iid Normal(0, .25) >= 0]",
+  "readout_noise_sd": 0.5,
+  "reward": "100 * (sqrt(.75)*P + .5*(rho*T + sqrt(1-rho^2)*U))",
+  "reward_marginal": "10000 * (.75 K_short + .25 K_long)",
+  "rho": {
+    "null": 0,
+    "shared": 1
+  },
+  "scope": "AFLOW nominal d-block pairs; entirely synthetic results",
+  "short_covariance_sha256": "67e3876b946ddb4d3d0a091e893cce35e8dbdde8eea9a5dcea193f8707d7f153"
+}

@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 156 completed the ten-experiment run. Known synthetic topology–reward coupling did not produce consistent regret gains for the joint GP.**
+
+- [Numbered report](experiments/0156-p5-synthetic-topology-coupling.md)
+
 **Experiment 155 completed. The joint topology GP did not meet the improvement criterion on any of three calculated archives.**
 
 - [Numbered report](experiments/0155-p5-joint-topology-gp.md)

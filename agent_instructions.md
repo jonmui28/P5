@@ -62,6 +62,12 @@ The campaign audit found isolated measured wins with no confirmed practical recu
 
 Experiment 124 tested shared and scan-specific spectral factors and evaluated hidden-scan transfer. Experiment 125 tested a frozen property-free PIMA encoder. PIMA remains a candidate when a proposal identifies a distinct mechanism or validation question. [Experiment 124](experiments/0124-p5-shared-private-xrd-latent.md) · [Experiment 125](experiments/0125-p5-frozen-property-free-pima.md)
 
+## Experiment 156 closed
+
+**Experiment 156 completed the ten-experiment run. Known synthetic topology–reward coupling did not produce consistent regret gains for the joint GP.**
+
+[Numbered report](experiments/0156-p5-synthetic-topology-coupling.md)
+
 ## Experiment 155 closed
 
 **Experiment 155 completed. The joint topology GP did not meet the improvement criterion on any of three calculated archives.**

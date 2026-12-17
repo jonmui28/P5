@@ -18,8 +18,8 @@
     "Use the result to design the next experiment"
   ],
   "endpoint": "Confirmed simple regret at assay 40 and mean regret across assays 13–20, with 12 counted initial compositions and an ordered matched pilot.",
-  "status": "planning",
-  "next_experiment": 156,
+  "status": "complete",
+  "next_experiment": null,
   "experiments": [
     {
       "number": 147,
@@ -182,6 +182,24 @@
       "report": "experiments/0155-p5-joint-topology-gp.md",
       "post_run_audit_sha256": "9b0507e27ecaf54fffba7d0e6b29abaf89ebe1def371644d72c95ae05cd8c15a",
       "closed_at": "2026-12-17T23:02:25+00:00"
+    },
+    {
+      "number": 156,
+      "status": "science_complete",
+      "reserved_at": "2026-12-17T23:03:49+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "f79b5a064ea16035ce07fd60414f301f7e5fb76b52b01d763ee82645428f2054",
+      "registration_sha256": "90a56a16e749e84745b46d95ab362f48de82d7964cf6bba16fd7c739c088a71b",
+      "jobs": [
+        {
+          "id": "193075",
+          "stage": "campaign",
+          "submitted_at": "2026-12-17T23:03:50+00:00"
+        }
+      ],
+      "report": "experiments/0156-p5-synthetic-topology-coupling.md",
+      "post_run_audit_sha256": "f6525f340ef1bb9e964e1655b98d074eb4000707aeae7db5cf6c67d63b7d20bd",
+      "closed_at": "2026-12-17T23:05:50+00:00"
     }
   ]
 }

@@ -157,3 +157,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 153 | [Does acquired volume add value to an elemental metric already learned from property?](0153-p5-geometry-supplemented-metric.md) | science_complete |
 | 154 | [Does the geometry supplement add value within narrower AFLOW chemistry groups?](0154-p5-aflow-chemistry-strata.md) | science_complete |
 | 155 | [Can an acquired topology field improve reward optimization through a shared GP component?](0155-p5-joint-topology-gp.md) | science_complete |
+| 156 | [Does known reward–topology coupling make acquired structure useful to the joint GP?](0156-p5-synthetic-topology-coupling.md) | science_complete |

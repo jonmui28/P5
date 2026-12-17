@@ -1,0 +1,169 @@
+{
+  "experiment": 156,
+  "slug": "synthetic-topology-coupling",
+  "title": "Does known reward–topology coupling make acquired structure useful to the joint GP?",
+  "strategy": "strategy_g",
+  "method": "joint_topology_gp",
+  "ablation_method": "joint_topology_gp_uncoupled",
+  "parameters": {
+    "topology_shared_fraction": 0.25,
+    "topology_noise": 0.5
+  },
+  "banks": {
+    "synthetic_01_null": {
+      "evaluation_file": "synthetic_01_null_evaluation.npz",
+      "evaluation_sha256": "a0d146cfb2ad20de86b556a391bea8cc91af7be53863bb55442e4ffcf4849942",
+      "evaluator_condition": "null",
+      "family": "synthetic_01",
+      "label_key": "phase",
+      "new_scope": true,
+      "nominal_file": "aflow_dd_nominal.npz",
+      "nominal_sha256": "4d91a664ac1d18ec2e822fdd82ed8278e490c820f2084287ea196b288eea9b29",
+      "paired_seed": 15620261221,
+      "parent_file": "synthetic_topology_panels.json",
+      "parent_sha256": "b99452227a1a7daa09edd6bae2423783fe74fea15ee61d58db6b88b14ceed57d",
+      "rows": 351,
+      "starts": 8,
+      "synthetic": true
+    },
+    "synthetic_01_shared": {
+      "evaluation_file": "synthetic_01_shared_evaluation.npz",
+      "evaluation_sha256": "94d05de26f704968cf2e960cfd6740105a034a6f6e39251c3f819bb51ba698b2",
+      "evaluator_condition": "shared",
+      "family": "synthetic_01",
+      "label_key": "phase",
+      "new_scope": true,
+      "nominal_file": "aflow_dd_nominal.npz",
+      "nominal_sha256": "4d91a664ac1d18ec2e822fdd82ed8278e490c820f2084287ea196b288eea9b29",
+      "paired_seed": 15620261221,
+      "parent_file": "synthetic_topology_panels.json",
+      "parent_sha256": "b99452227a1a7daa09edd6bae2423783fe74fea15ee61d58db6b88b14ceed57d",
+      "rows": 351,
+      "starts": 8,
+      "synthetic": true
+    },
+    "synthetic_02_null": {
+      "evaluation_file": "synthetic_02_null_evaluation.npz",
+      "evaluation_sha256": "5461f822a562850f55b6c2bdf3f673eb80ca8e329797c9b16c05ee66599f1253",
+      "evaluator_condition": "null",
+      "family": "synthetic_02",
+      "label_key": "phase",
+      "new_scope": true,
+      "nominal_file": "aflow_dd_nominal.npz",
+      "nominal_sha256": "4d91a664ac1d18ec2e822fdd82ed8278e490c820f2084287ea196b288eea9b29",
+      "paired_seed": 15620261222,
+      "parent_file": "synthetic_topology_panels.json",
+      "parent_sha256": "b99452227a1a7daa09edd6bae2423783fe74fea15ee61d58db6b88b14ceed57d",
+      "rows": 351,
+      "starts": 8,
+      "synthetic": true
+    },
+    "synthetic_02_shared": {
+      "evaluation_file": "synthetic_02_shared_evaluation.npz",
+      "evaluation_sha256": "09a4808ec68d02b550e902d5aeba40823d8ddc85d8c69a3fe84b9228babd7286",
+      "evaluator_condition": "shared",
+      "family": "synthetic_02",
+      "label_key": "phase",
+      "new_scope": true,
+      "nominal_file": "aflow_dd_nominal.npz",
+      "nominal_sha256": "4d91a664ac1d18ec2e822fdd82ed8278e490c820f2084287ea196b288eea9b29",
+      "paired_seed": 15620261222,
+      "parent_file": "synthetic_topology_panels.json",
+      "parent_sha256": "b99452227a1a7daa09edd6bae2423783fe74fea15ee61d58db6b88b14ceed57d",
+      "rows": 351,
+      "starts": 8,
+      "synthetic": true
+    },
+    "synthetic_03_null": {
+      "evaluation_file": "synthetic_03_null_evaluation.npz",
+      "evaluation_sha256": "7f267a0a90af5baaa033bd21f63676ee92bc906b8bedbc967a0a193f246f2e6e",
+      "evaluator_condition": "null",
+      "family": "synthetic_03",
+      "label_key": "phase",
+      "new_scope": true,
+      "nominal_file": "aflow_dd_nominal.npz",
+      "nominal_sha256": "4d91a664ac1d18ec2e822fdd82ed8278e490c820f2084287ea196b288eea9b29",
+      "paired_seed": 15620261223,
+      "parent_file": "synthetic_topology_panels.json",
+      "parent_sha256": "b99452227a1a7daa09edd6bae2423783fe74fea15ee61d58db6b88b14ceed57d",
+      "rows": 351,
+      "starts": 8,
+      "synthetic": true
+    },
+    "synthetic_03_shared": {
+      "evaluation_file": "synthetic_03_shared_evaluation.npz",
+      "evaluation_sha256": "fbc19f22cc0709ab0066d3f35e64a7e574a34ae2ec200ed771edb3625cba06fe",
+      "evaluator_condition": "shared",
+      "family": "synthetic_03",
+      "label_key": "phase",
+      "new_scope": true,
+      "nominal_file": "aflow_dd_nominal.npz",
+      "nominal_sha256": "4d91a664ac1d18ec2e822fdd82ed8278e490c820f2084287ea196b288eea9b29",
+      "paired_seed": 15620261223,
+      "parent_file": "synthetic_topology_panels.json",
+      "parent_sha256": "b99452227a1a7daa09edd6bae2423783fe74fea15ee61d58db6b88b14ceed57d",
+      "rows": 351,
+      "starts": 8,
+      "synthetic": true
+    }
+  },
+  "bank_set": "synthetic_topology_banks.json",
+  "source_scripts": [
+    "stage_synthetic_topology.py",
+    "GENERATION_REVIEW.md",
+    "synthetic_topology_receipt.json",
+    "synthetic_topology_banks.json",
+    "aflow_dd_parent.json"
+  ],
+  "primary": [
+    "recipe_ei",
+    "ablation"
+  ],
+  "fixture": "e155_method_fixture.py",
+  "hypothesis": "Paid topology can lower campaign regret when its latent field contributes to the reward, compared with a matched case whose reward has the same marginal covariance but an independent long-range field.",
+  "difference": "Experiment 155 held the model fixed across three calculated archives whose true coupling is unknown. Here each of three independent simulated map pairs shares the 351-recipe AFLOW d-block composition grid, eight fixed 12-assay starts, one noisy binary topology map and the short-range reward field. Only the identity of the long-range reward field changes between conditions. For each map pair and each regret window the planned interaction is the measured-versus-uncoupled gain in the shared condition minus that gain in the null condition, using the same start in both. The three maps are the landscape replicates. The 20-unit practical threshold is in synthetic reward units.",
+  "arms": [
+    "recipe_ei",
+    "measured",
+    "nominal",
+    "swapped",
+    "ablation"
+  ],
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "contrasts": [
+    [
+      "measured",
+      "recipe_ei"
+    ],
+    [
+      "measured",
+      "nominal"
+    ],
+    [
+      "measured",
+      "swapped"
+    ],
+    [
+      "measured",
+      "ablation"
+    ]
+  ],
+  "inference": {
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 15620261,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20,
+    "harm_margin_mev_atom": 20
+  },
+  "runner_sha256": "34ccae30aefff0e4f6c1b10bcc80d4fac7aade0df2b0a640adb15d3f56b3c5a5",
+  "strategy_sha256": "b057f7052dc261c81416dce5265d10f9fad1c35d0e8de5d87b19348cdf30d7cf",
+  "frozen_worker_sha256": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+  "control_sha256": "c49b127df9894ad9cf5c0a84447d49413ce2055d73da0e103a82e3258b9381fe"
+}

@@ -1,0 +1,85 @@
+{
+  "source": "https://zenodo.org/api/records/10854500/files/hea.2023-04-06.csv/content",
+  "doi": "10.5281/zenodo.10854500",
+  "publication": "10.1039/D4TA00982G",
+  "source_bytes": 452858376,
+  "source_md5": "4754d35ac163bb8804ef2f24ace659f7",
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "release_rows": 84024,
+  "rule": "nominal fcc, NIONS 27, three alloy elements, largest exact k-mesh by unique composition",
+  "initial_lattice": "fcc",
+  "NIONS": 27,
+  "nelements": 3,
+  "kmesh": [
+    4,
+    4,
+    4
+  ],
+  "all_nominal_fcc27_ternary_rows": 1253,
+  "unique_compositions_by_kmesh": {
+    "4 4 4": 975
+  },
+  "rows_by_kmesh": {
+    "4 4 4": 1253
+  },
+  "selected_nominal_rows_before_id_rule": 1253,
+  "nominal_count": 975,
+  "multiplicity_handling": "use lexicographically first public fid for repeated nominal atom-count keys within mesh",
+  "nominal_multiplicity_histogram": {
+    "1": 697,
+    "2": 278
+  },
+  "nominal_compositions_with_at_least_m_rows": {
+    "2": 278,
+    "4": 0,
+    "8": 0,
+    "20": 0
+  },
+  "source_id_token_shapes": {
+    "<11>": 1253
+  },
+  "all_selected_fields_present": [
+    "structure_ini_as_dict",
+    "structure_as_dict",
+    "Ef_per_atom"
+  ],
+  "chemical_system_n": 35,
+  "composition_recipes_by_chemical_system": {
+    "Al-Co-Cr": 28,
+    "Al-Co-Fe": 28,
+    "Al-Co-Mn": 27,
+    "Al-Co-Ni": 28,
+    "Al-Co-Si": 28,
+    "Al-Cr-Fe": 28,
+    "Al-Cr-Mn": 28,
+    "Al-Cr-Ni": 27,
+    "Al-Cr-Si": 28,
+    "Al-Fe-Mn": 28,
+    "Al-Fe-Ni": 28,
+    "Al-Fe-Si": 28,
+    "Al-Mn-Ni": 28,
+    "Al-Mn-Si": 28,
+    "Al-Ni-Si": 28,
+    "Co-Cr-Fe": 28,
+    "Co-Cr-Mn": 28,
+    "Co-Cr-Ni": 28,
+    "Co-Cr-Si": 28,
+    "Co-Fe-Mn": 28,
+    "Co-Fe-Ni": 28,
+    "Co-Fe-Si": 28,
+    "Co-Mn-Ni": 28,
+    "Co-Mn-Si": 28,
+    "Co-Ni-Si": 28,
+    "Cr-Fe-Mn": 28,
+    "Cr-Fe-Ni": 28,
+    "Cr-Fe-Si": 28,
+    "Cr-Mn-Ni": 28,
+    "Cr-Mn-Si": 26,
+    "Cr-Ni-Si": 27,
+    "Fe-Mn-Ni": 28,
+    "Fe-Mn-Si": 28,
+    "Fe-Ni-Si": 28,
+    "Mn-Ni-Si": 28
+  },
+  "nominal_roster_sha256": "338556c75ad7136315dadb5a2a364842ba12d156742c813ba93b70621db2d9f7"
+}

@@ -1,0 +1,19 @@
+# P5 Experiment 140 independent post-run review
+
+The calculated structural readout did not improve the FCC27 composition campaign by the registered practical margin. Mean simple regret over assays 13–20 was 70.566 meV/atom with paid displacement leverage, 71.913 with recipe EI, 71.952 with equal-flexibility nominal radius leverage and 71.069 with reassigned displacement. At assay 40, the intact and both composition methods found the archived optimum on all 24 reserved starts. The reassigned method found it on 23. [Canonical summary](summary.json)
+
+| Early comparator | Mean intact gain (meV/atom) | Simultaneous 95% interval |
+| --- | ---: | ---: |
+| Recipe EI | 1.348 | −6.132 to 7.159 |
+| Nominal radius leverage | 1.386 | −2.208 to 6.167 |
+| Reassigned displacement leverage | 0.504 | −1.151 to 2.803 |
+
+Both early upper bounds against composition strategies were below the predeclared 20 meV/atom practical margin. At 40 both composition methods had no remaining regret, so the intact method had no opportunity to improve the terminal endpoint on this bank.
+
+The baseline panel reproduced 72.109 and 76.500 meV/atom mean early regret for recipe EI and nominal radius leverage, with terminal values 0 and 3.397. It qualified the reserved campaign at the early endpoint. All campaigns used 12 common counted starts and 40 assays. Paired start intervals describe variation conditional on this single fixed bank and its start generator. [Independent baseline audit](independent_headroom_audit.json) · [Baseline gate](headroom_gate.json)
+
+The intact fit did change decisions. On 672 identical paid histories, its choice changed 111 times compared with recipe EI, 171 compared with nominal radius leverage and 53 compared with reassigned displacement. Within the 192 decisions leading to assays 13–20, intact versus reassigned changed 12 choices. The swaps preserved the paid rank distribution and element set of paired rows. Fifteen starts passed the specified within-start perturbation criterion, below the required 18. The close comparison with the reassigned policy therefore offers limited evidence about whether assigning each displacement to its correct recipe mattered. The posterior mean coefficient was 0.838, with mean probability 0.409 of a positive coefficient across the 672 histories. These describe the fitted weighting rule. [Canonical summary](summary.json)
+
+The independent audit used a dense GP linear solve, independently reconstructed paid ranks and all chemistry-local swaps, and checked the counted sequences, choices, same-history diagnostics, regret, and three paired comparisons at both endpoints. The audit independently checked the publisher FID join and signed eV/atom conversion. It verified the paid structural field by re-running the approved source snapshot and periodic-displacement parser. Both Slurm logs recorded input validation and output checksums, and jobs 192982 and 192983 exited normally. [Independent campaign audit](independent_campaign_audit.json) · [Audit code](independent_audit.py) · [Baseline Slurm log](headroom-192982.log) · [Campaign Slurm log](campaign-192983.log) · [Selected source-row receipt](selected_source_rows_receipt.json)
+
+The archive preserves one selected calculated configuration per formula and provides only initial and final serialized structures. This test addresses whether downweighting energies using those endpoint displacement ranks improves search. Identifying a repeat-assay mechanism would require independently documented replicated configurations, consistent calculation conditions and enough within-formula variation to test whether a structural marker predicts deviations from that formula’s target. The closely competing composition controls and late ceiling make tuning the coefficient on these same 975 recipes a low-information follow-up. [Plan review](PLAN_REVIEW.md) · [Publisher archive](https://zenodo.org/records/10854500)

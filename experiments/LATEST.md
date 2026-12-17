@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 139: Can a paid lattice measurement improve formation-energy optimization in cubic oxynitrides?](0139-p5-oxynitride-strain-observation.md)
+[Experiment 140: Can local atomic relaxation guide how Bayesian optimization weighs measured alloys?](0140-p5-sqs-observation-leverage.md)
 
 Recorded status: `science_complete`.
 

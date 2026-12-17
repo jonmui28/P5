@@ -1,0 +1,23 @@
+{
+  "experiment": 140,
+  "registration_sha256": "040b5d5d1da5614effea64241b3f654f62d7affbf7c79c0f70c607b92060d333",
+  "dataset_sha256": "bc0b06c71dfd8546bdd09648e3a94f6c149d3e42e6e2248e3cd926f56078552a",
+  "worker_sha256": "22cbc59c5e03802f3b74db0b7ab753cfc9791a4076267a5a4652f3d85d893874",
+  "headroom_sha256": "54ae89d87d33e9a7d553aa2601eb9f5886df6ffec2a438a003ed1f64a61e37bb",
+  "continues": true,
+  "qualifying_endpoints": [
+    "early"
+  ],
+  "baseline_regret": {
+    "recipe_ei": {
+      "early": 72.10940699140556,
+      "final": 0.0
+    },
+    "nominal_leverage": {
+      "early": 76.49956857386087,
+      "final": 3.397283981481427
+    }
+  },
+  "headroom_gate_sha256": "e9531d0940ad00b48c3b2d48a47db2372873b483488912b6ec6b52ab46570da7",
+  "audited_headroom_paths": 48
+}

@@ -1,0 +1,79 @@
+{
+  "experiment": 140,
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "nominal_recipe_count": 975,
+  "radii_receipt_sha256": "1ad29ae71b4638ff83b9fac13cf00adf61fd87f6316b8e138f51b0372ffd79ce",
+  "nominal_roster_file_sha256": "412183284c4de839c8e1252db561d533a7875c7ce9cff298e5f01030f15ab7b8",
+  "source_nominal_qualification_sha256": "75011b865c272489c063145048401534033bb235286e5a7c13b30c253ed9a887",
+  "nominal_inputs_sha256": "5f1d391d55c8f93a927edcf43ba46844f30d93e00f38c09a69365417f3e9dd3a",
+  "question": "Does a paid nonaffine SQS relaxation descriptor improve composition search by changing how much the model learns from an acquired energy?",
+  "source_doi": "10.1039/D4TA00982G",
+  "source_data_doi": "10.5281/zenodo.10854500",
+  "radius_doi": "10.1039/B801115J",
+  "nominal_input_receipt_sha256": "56bd10b6068d0047ad840edcc81677cf87cfd03b42ac15d8317d0be1b45a066b",
+  "geometry_preflight_sha256": "901969bbd87c4e268c71959d2f93808dfe6a72bd611c67b511dbecf80cfbb36b",
+  "panels_sha256": "cb380299a6b31adbe4401b8811118c622d0fe4b190f924f5d2667bc47d26986e",
+  "preflight_sha256": "026e72ee8a8ea7067243908a1460586bf3626283e6e36246c4e823fb70f8e204",
+  "frozen_worker_sha256": "22cbc59c5e03802f3b74db0b7ab753cfc9791a4076267a5a4652f3d85d893874",
+  "displacement_sha256": "b9282495ac383fbaa1ad0414731909cb3fbe0c134f124780c386f32ce56bb7b0",
+  "source_scope": "Use the 975 frozen nominal ternary formulas from the exact Li–Hattrick-Simpers FCC27 SQS cohort with published 4×4×4 mesh. The type, number of atoms, k-mesh, and formula metadata identified 1,253 eligible archive rows. Choose the smallest fid in each formula before opening energy or coordinate fields. Retain the 975 chosen source records irrespective of their unknown energy and relaxation. Multiple eligible fids at a formula were not established as independent restart or configuration draws. This design uses one source calculation per recipe.",
+  "target": "Maximize negative signed published formation energy per atom in meV/atom, converting the archive eV/atom value once. Confirmed simple regret compares the best paid reward to the best eligible archived reward. The optimum is specific to the selected FCC27 source records.",
+  "structure_scope": "Observe only after selecting a recipe. Read source-ordered initial and relaxed FCC27 endpoint coordinates in one lattice basis and their exact species sequence. Use source-index correspondence conditional on the author’s serialized atom ordering. Verify finite positive-volume periodic frames and exact matching ordered species on all frozen rows, and fail on inconsistent inputs. This is a calculated geometry descriptor conditional on source ordering, without a claim about measured trajectories, repeat noise or diffraction.",
+  "displacement_rule": "For each source-ordered site, compute the initial-to-relaxed fractional coordinate difference, which removes affine cell changes. For each distinct atom pair subtract those two fractional shifts to eliminate a common translation, and take the exact Cartesian minimum image in the relaxed lattice metric. Sum squared pair distances over i<j, divide by N^2 and take the square root. Normalize by (4·V_initial/N)^(1/3)/sqrt(2), the initial volume-equivalent FCC first-neighbor length. Without periodic image wrapping this is the translation-centered nonaffine RMS divided by that nominal length. The minimum-image search uses reciprocal metric column bounds and exact Cartesian lengths, including skew cells.",
+  "recipe_features": "All policies receive the same eight public nominal atom fractions in the order Al, Co, Cr, Cu, Fe, Mn, Ni, Si plus 0.5 times min–max scaled public Cordero covalent-radius coefficient of variation. The nominal leverage control ranks the same raw public radius dispersion, with no fitted before-selection structural feature.",
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "seed": 14020261217,
+  "starts": 24,
+  "arms": [
+    "recipe_ei",
+    "nominal_leverage",
+    "measured_leverage",
+    "rotated_leverage"
+  ],
+  "initialization": "Use 48 distinct geometry-only starts. Each has six dispersed nominal leads, each with the nearest unused partner having the exact same set of nominal elements. Choose the first lead with the fixed RNG; later leads maximize minimum nominal distance to paid starts. Use 12-decimal public distance ordering and canonical candidate-ID ties. All 12 count. The first 24 membership sets supply actual baseline headroom and the remaining 24 supply the paired campaign when qualified. Memberships are distinct sets with possible common recipes. The nominal census verified six legitimate same-system swap pairs per start.",
+  "leverage": {
+    "gamma": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "gamma_prior": [
+      0.5,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666
+    ]
+  },
+  "model": "Share the exact nominal Matérn-5/2 kernel, using two lengths, each 0.5 or 1.5 times the median positive nominal distance. Standardize the current confirmed paid y with the common 1e-9 floor. From the marker on the currently paid recipes form centered midranks q=(rank−0.5)/n−0.5. The paid likelihood covariance is K plus 0.10·diag(exp(γq)). Recipe EI uses γ=0. Nominal leverage uses the public radius-disorder ranks at the paid rows, measured leverage uses the acquired displacement ranks and reassigned leverage swaps those acquired ranks. All leverage arms share the same four nonnegative γ values and prior, use the same paid likelihood weighting and have the same latent recipe covariance and candidate model. Query variance is latent without an added displacement-based nugget. Expected improvement uses the true best observed standardized property. Order standardized EI scores rounded to 12 decimal places by canonical candidate ID in exact ties, consistently across every acquisition and recipe-top-eight diagnostic.",
+  "control_protocol": "Exchange finalized centered displacement ranks only within the six preregistered same-species-set start pairs and later disjoint paid pairs with exact nominal chemistry support. Later pairs are chosen by nearest public feature distance and canonical site order. Preserve the empirical paid rank multiset and compare intact and reassigned choices on the identical intact paid history. Record rank movement, posterior γ mixture, mean and acquisition changes over the common recipe top eight, and the actual candidate choice.",
+  "headroom_margin": 20.0,
+  "headroom_endpoints": [
+    "early",
+    "final"
+  ],
+  "headroom_rule": "Both actual nonstructural policies must have at least 20 meV/atom of mean confirmed regret at the same registered endpoint on the 24 development starts before the reserved campaign. The endpoints are mean assays 13–20 confirmed regret and confirmed regret at assay 40. No static rank or predictive-accuracy threshold applies.",
+  "pairing_adequacy": {
+    "min_rank_change": 0.1,
+    "min_mean_shift": 0.01,
+    "min_swaps": 2,
+    "min_active_steps_per_start": 5,
+    "min_active_starts": 18
+  },
+  "inference": {
+    "bootstrap_draws": 30000,
+    "bootstrap_seed": 14020261218,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20.0,
+    "companion_harm_margin_mev_atom": 20.0
+  },
+  "campaign_rule": "Use paired whole-start bootstrap simultaneous 95% intervals across the three matched comparisons at both regret endpoints. Evidence of practical gain requires 20 meV/atom mean improvement and a positive lower bound against both nonstructural policies, a positive lower bound against the reassigned control with adequate control, and companion lower bounds above negative 20 meV/atom against both nonstructural policies. Adequate control requires at least 18 starts with five same-history decisions each showing two swaps moving rank by at least 0.10 and either mean posterior shift of at least 0.01 standardized units across recipe EI top eight or another final choice. Report these diagnostics alongside actual regret.",
+  "scope": "This independent FCC SQS replay tests structure as observation leverage. Local rearrangement changes the weight assigned to a paid energy in the likelihood diagonal while the latent query covariance stays composition-only. The single-case-per-recipe source cannot identify a within-composition noise variance. E139 used a cubic-reference strain correction to the mean of paid energies, a separate mechanism. Repeated-configuration ORNL remains a separate candidate source subject to direct data access."
+}

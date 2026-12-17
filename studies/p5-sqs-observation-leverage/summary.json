@@ -1,0 +1,166 @@
+{
+  "experiment": 140,
+  "registration_sha256": "040b5d5d1da5614effea64241b3f654f62d7affbf7c79c0f70c607b92060d333",
+  "dataset_sha256": "bc0b06c71dfd8546bdd09648e3a94f6c149d3e42e6e2248e3cd926f56078552a",
+  "worker_sha256": "22cbc59c5e03802f3b74db0b7ab753cfc9791a4076267a5a4652f3d85d893874",
+  "headroom_sha256": "54ae89d87d33e9a7d553aa2601eb9f5886df6ffec2a438a003ed1f64a61e37bb",
+  "continues": true,
+  "qualifying_endpoints": [
+    "early"
+  ],
+  "baseline_regret": {
+    "recipe_ei": {
+      "early": 72.10940699140556,
+      "final": 0.0
+    },
+    "nominal_leverage": {
+      "early": 76.49956857386087,
+      "final": 3.397283981481427
+    }
+  },
+  "campaign_sha256": "016e33f5b06894419a323434e10433caf5b782d9dbdaf768ae361d018fa242d5",
+  "campaign_endpoint_regret": {
+    "recipe_ei": {
+      "early": 71.91336336865389,
+      "final": 0.0
+    },
+    "nominal_leverage": {
+      "early": 71.95162067196117,
+      "final": 0.0
+    },
+    "measured_leverage": {
+      "early": 70.56560179644232,
+      "final": 0.0
+    },
+    "rotated_leverage": {
+      "early": 71.06926627081971,
+      "final": 3.397283981481427
+    }
+  },
+  "adjusted_paired_gains": {
+    "recipe_ei": {
+      "early": {
+        "mean_gain": 1.3477615722115892,
+        "lower": -6.131556381027359,
+        "upper": 7.158672172670907,
+        "wins": 7,
+        "ties": 15,
+        "losses": 2
+      },
+      "final": {
+        "mean_gain": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "wins": 0,
+        "ties": 24,
+        "losses": 0
+      }
+    },
+    "nominal_leverage": {
+      "early": {
+        "mean_gain": 1.3860188755188452,
+        "lower": -2.2076680632778634,
+        "upper": 6.1668917079875865,
+        "wins": 4,
+        "ties": 14,
+        "losses": 6
+      },
+      "final": {
+        "mean_gain": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "wins": 0,
+        "ties": 24,
+        "losses": 0
+      }
+    },
+    "rotated_leverage": {
+      "early": {
+        "mean_gain": 0.5036644743773815,
+        "lower": -1.1513793063870452,
+        "upper": 2.8033834558256063,
+        "wins": 3,
+        "ties": 20,
+        "losses": 1
+      },
+      "final": {
+        "mean_gain": 3.397283981481427,
+        "lower": 0.0,
+        "upper": 13.589135925925708,
+        "wins": 1,
+        "ties": 23,
+        "losses": 0
+      }
+    }
+  },
+  "rotation": {
+    "all": {
+      "opportunities": 672,
+      "qualifying_opportunities": 208,
+      "mean_swaps": 10.738095238095237,
+      "mean_absolute_mean_shift": 0.01078719079390301,
+      "mean_absolute_ei_shift": 0.0011288476061727,
+      "mean_gamma": 0.8377515868238387,
+      "mean_nonzero_gamma_probability": 0.40867272818043954,
+      "changes_vs_recipe": 111,
+      "changes_vs_nominal": 171,
+      "changes_vs_rotation": 53
+    },
+    "early": {
+      "opportunities": 192,
+      "qualifying_opportunities": 70,
+      "mean_swaps": 6.921875,
+      "mean_absolute_mean_shift": 0.017369516811974715,
+      "mean_absolute_ei_shift": 0.002624027102110926,
+      "mean_gamma": 1.2832552915538684,
+      "mean_nonzero_gamma_probability": 0.532318970687069,
+      "changes_vs_recipe": 29,
+      "changes_vs_nominal": 31,
+      "changes_vs_rotation": 12
+    },
+    "qualifying_steps_per_start": [
+      14,
+      7,
+      25,
+      2,
+      14,
+      12,
+      7,
+      3,
+      12,
+      1,
+      1,
+      5,
+      2,
+      20,
+      8,
+      17,
+      7,
+      6,
+      4,
+      14,
+      4,
+      4,
+      1,
+      18
+    ],
+    "qualifying_starts": 15,
+    "adequate": false
+  },
+  "decision": {
+    "early": {
+      "practical_gain_against_both_recipe_arms": false,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": true,
+      "rotation_adequate": false,
+      "supports_practical_gain": false
+    },
+    "final": {
+      "practical_gain_against_both_recipe_arms": false,
+      "positive_adjusted_bounds_against_all_comparators": false,
+      "companion_noninferiority_against_both_recipe_arms": true,
+      "rotation_adequate": false,
+      "supports_practical_gain": false
+    }
+  }
+}

@@ -642,6 +642,12 @@
       "bytes": 5196153,
       "sha256": "be81ae5942e59ae7c11a34eb91bc8992dbf1c87c75295ac9f10abd5c2bf50ed4",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0140-p5-sqs-observation-leverage.zip",
+      "bytes": 2248910,
+      "sha256": "1886daf7665eb3ae491134b08fee58467a08e6454c8076cd86c94c78b11916d6",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -13154,6 +13160,126 @@
       "path": "studies/p5-oxynitride-strain-observation/campaign-192981.log",
       "bytes": 1246,
       "sha256": "a3dfd2a418b2e245a73042e2d1e28876d5598d249f383dbb9872cab082296e6e"
+    },
+    {
+      "path": "experiments/0140-p5-sqs-observation-leverage.md",
+      "bytes": 3737,
+      "sha256": "e1ecc535f60db4a1910a62df1c6e27edbb3358b4793e0e3a1af8c32ca2a4e67e"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/FINDINGS.md",
+      "bytes": 3177,
+      "sha256": "b666ebe16a3658a4322a10bca955e63ea988c97636ac44b2c549d5cf66991d86"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/STATUS.md",
+      "bytes": 535,
+      "sha256": "99d3c1e4b715496a5d5ac0cbcfd6fb5d980c3775f0fc64f45addc3206b2497a8"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/SOURCE_QUALIFICATION.md",
+      "bytes": 5251,
+      "sha256": "46d229df81a81bf3142a6112ae4f69c5f6466ec6b8874c598ed484bd7427a20d"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/PLAN_REVIEW.md",
+      "bytes": 5896,
+      "sha256": "8d0e226eb114ccd1d8ea68ee8ec01518a6c71e5cacfb6a1f915bd879cb9fc8a2"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/POST_RUN_REVIEW.md",
+      "bytes": 3939,
+      "sha256": "85f474adbb7d8f0b21cb9d0e5485a7eac58570b0a8953a6e24d2673c9b1b9416"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/registration.json",
+      "bytes": 8683,
+      "sha256": "040b5d5d1da5614effea64241b3f654f62d7affbf7c79c0f70c607b92060d333"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/headroom_gate.json",
+      "bytes": 674,
+      "sha256": "e9531d0940ad00b48c3b2d48a47db2372873b483488912b6ec6b52ab46570da7"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/summary.json",
+      "bytes": 4288,
+      "sha256": "3994486b26b261a50b84728556921fd3fb02fbddb47ed768363427224e7f6e8f"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/regret_curves.csv",
+      "bytes": 128835,
+      "sha256": "eb67700fca02669f46872305d1db9e07b2ec333474a6aa996c80f174e4ddebd7"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/headroom_curves.csv",
+      "bytes": 61039,
+      "sha256": "fac64b014f21663778d9e5e2a8ac1ff86dd7516dae26fc6ae645b20defa60422"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/execution_receipt.json",
+      "bytes": 1477,
+      "sha256": "37f189f7d4ae7e499f70ac92786597410eefedda435ee57a979dae6a2936ca5f"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/independent_headroom_audit.json",
+      "bytes": 802,
+      "sha256": "e16f312436f51bb3db57e7fdcab4bcd897fbcdac1ef7c169e4ffacba4c26d4e0"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/independent_campaign_audit.json",
+      "bytes": 4475,
+      "sha256": "f0b7b3dbc371f24e361dfd29d4e97ca7c661c64b30095ab662302070da587f9a"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/independent_audit.py",
+      "bytes": 20772,
+      "sha256": "ff088eb954ec673397999b2905b8a67c995854c9168e9644e0299d1a8924a30a"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/selected_source_rows_receipt.json",
+      "bytes": 1470,
+      "sha256": "8bf9f6f0e5c0d1e829562f9712c3cc92287665aaed0d6759a9f938f55b58ff97"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/nominal_input_receipt.json",
+      "bytes": 843,
+      "sha256": "56bd10b6068d0047ad840edcc81677cf87cfd03b42ac15d8317d0be1b45a066b"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/source_nominal_qualification.json",
+      "bytes": 2188,
+      "sha256": "75011b865c272489c063145048401534033bb235286e5a7c13b30c253ed9a887"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/nominal_roster.json",
+      "bytes": 377889,
+      "sha256": "412183284c4de839c8e1252db561d533a7875c7ce9cff298e5f01030f15ab7b8"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/displacement.py",
+      "bytes": 4658,
+      "sha256": "b9282495ac383fbaa1ad0414731909cb3fbe0c134f124780c386f32ce56bb7b0"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/qualify_nominal.py",
+      "bytes": 7865,
+      "sha256": "13870566e5b97d158944544737c9349d02dacd2bed33876bcd85465314035bf8"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/prepare.py",
+      "bytes": 9390,
+      "sha256": "1f9004eca3f70f09d38593ace5a7b7d3909c36678a11be8eaca987923c7457f6"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/headroom-192982.log",
+      "bytes": 1266,
+      "sha256": "cc109210c10fbfaca19a1127363b197ea87f904b5bb3c9ae85e9caa4f6634da3"
+    },
+    {
+      "path": "studies/p5-sqs-observation-leverage/campaign-192983.log",
+      "bytes": 1303,
+      "sha256": "daa32ede7e03e35acf745b32da54afcd22bc3cb85f72b33642e208f03d707df1"
     }
   ],
   "archive_hash_algorithm": "sha256",

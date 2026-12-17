@@ -1,0 +1,80 @@
+{
+  "experiment": 139,
+  "question": "Does a paid cubic-reference dilation proxy improve composition optimization of published formation heat in oxynitrides?",
+  "source_doi": "10.1039/C2EE22341D",
+  "source_data_doi": "10.6084/m9.figshare.7215323.v1",
+  "source_sha256": "fc8b44d7213515f9bc2ef3a5a5d3e4b946b321c1311f14c8be31f857b61b10d7",
+  "nominal_recipe_count": 1378,
+  "nominal_feature_count": 107,
+  "nominal_roster_file_sha256": "ab46969b6a9a1a8161b3657e56b6586f90e9716d9cd6fc96d54412d54822628f",
+  "nominal_inputs_sha256": "d8285f557860bbc75bc847302a0f566883cadedf59efb322b43e10e27d316c63",
+  "radii_receipt_sha256": "1ad29ae71b4638ff83b9fac13cf00adf61fd87f6316b8e138f51b0372ffd79ce",
+  "nominal_input_receipt_sha256": "72392ba77c151ae81b02e403dca9f76d21ffd2887412b29949c3285e444361a1",
+  "geometry_preflight_sha256": "5e48eae88fdf8a849c4440bdc9b04131ae7bb38f7d9ec9ca9b9ae70959675811",
+  "preflight_sha256": "90e39785d8d855f41b05cec5bae2d4916cfeac276d19e8abaafd743e5e76fa79",
+  "panels_sha256": "cc77420d130d9ef3290217c614e9bdc5b7fa6c11583dcc1e6224a911e4b1e52f",
+  "frozen_worker_sha256": "ba923ffa76e18f7254e59998f88725e8dbf535e5117838992b6eb09f8813fa04",
+  "radius_doi": "10.1039/B801115J",
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "seed": 13920261217,
+  "starts": 24,
+  "arms": [
+    "recipe_ei",
+    "nominal_strain",
+    "measured_strain",
+    "rotated_strain"
+  ],
+  "strain": {
+    "lambda_ev_atom_angstrom2": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "lambda_prior": [
+      0.5,
+      0.125,
+      0.125,
+      0.125,
+      0.125
+    ]
+  },
+  "headroom_endpoints": [
+    "early",
+    "final"
+  ],
+  "headroom_margin": 20.0,
+  "inference": {
+    "bootstrap_draws": 30000,
+    "bootstrap_seed": 13920261218,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20.0,
+    "companion_harm_margin_mev_atom": 20.0
+  },
+  "pairing_adequacy": {
+    "min_excess_change": 0.0025,
+    "min_mean_shift": 0.01,
+    "min_swaps": 2,
+    "min_active_steps_per_start": 5,
+    "min_active_starts": 18
+  },
+  "source_scope": "Use all 1,378 exact nominal O2N formulas from the frozen five-atom cubic Castelli cohort. There are 1,326 distinct-cation unordered pairs and 52 same-cation A=B recipes. Each cell has two O and one N. Keep one canonical released record per formula based on nominal metadata, with no energy or lattice filtering. Reviewed preparation verifies finite same-row published formation heats and conventional cubic lattice parameters on this exact roster.",
+  "target": "Maximize negative published RPBE heat of formation in meV/atom. Compute reward as −1000 times archive e_form divided by five exactly once. The Dunn Matbench release describes e_form in eV per entire five-atom perovskite cell, and its conversion to Matbench drops columns only. The archive uses the oxygen chemical potential from water vapor, so results concern the archive-defined formation heat.",
+  "structure_scope": "Reveal the released conventional cubic lattice parameter a in Å only after the recipe is selected and counted. It contributes a cubic-reference shell mismatch. The approximation does not infer site-resolved bond lengths or independent elastic energy.",
+  "recipe_features": "All policy arms use identical 107 public input features from the frozen chemistry tape. Assign nominal A to the higher Cordero covalent-radius cation with lexicographic symbol ties and B to the other. Include role-specific elemental identities, both public covalent radii and public nominal mismatch Q0. The A/B assignments are nominal proxies for the reference geometry.",
+  "initialization": "Use the common 48 distinct ordered twelve-assay starting memberships with seed 13920261217. Select six dispersed geometry-only leads and a closest unused same-A member for each. Round distances to 12 decimal places for ranking, then resolve ties by canonical site ID. Count all 12 assays per campaign. Freeze the first 24 memberships for nonstructural headroom and the other 24 for the paired campaign. Nominal geometry verification found six legal same-A pair swaps in every start. Distinct memberships can share individual recipes and recurring pairs. The public census found a median of two shared recipes between memberships. Bootstrap intervals describe variation across these starts within the same finite calculated roster.",
+  "physical_proxy": "Set b=(RA+RO,RA+RN,RB+RO,RB+RN), c=(1/sqrt(2),1/sqrt(2),1/2,1/2) and w=(8,4,4,2)/18 from the cubic reference shells and O:N counts. Q(a)=sum_j w_j(c_j a-b_j)^2 in Å². Public a0=sum(w c b)/sum(w c^2) minimizes the proxy and Q0=Q(a0). The paid mismatch equals Qobs=Q0+(5/12)(a−a0)^2. Its excess is nonnegative and can indicate an additional positive size-mismatch cost. The common finite λ prior includes zero to allow the proxy to be disregarded.",
+  "observation_model": "All arms use the same two Matérn-5/2 lengths, 0.5 and 1.5 times median nominal distance, nugget 0.10 and observed paid target standard deviation floored at 1e-9. For λ in eV per atom per Å², fit the common-strain target y_std+1000λ(Qpaid−mean Qpaid)/sd_y and subtract 1000λ(Q0(query)−mean Qpaid)/sd_y from the query mean. Preserve identical conditional GP variances, use the true paid maximizer as the expected-improvement incumbent, and combine the length and penalty models with their paid likelihood weights and the declared λ prior. Recipe EI uses λ=0; nominal strain uses paid Q0; measured strain uses paid Qobs; rotated strain uses reassigned excess plus the recipient Q0. Every unmeasured candidate receives only public Q0.",
+  "control_protocol": "Swap acquired excess Qobs−Q0 within the six public same-A initial pairs and later greedily matched nearest same-A paid pairs. This preserves the nonnegative paid excess multiset and the recipient public nominal mismatch. Same-A means nominal role agreement, while B and other public coordinates can vary. Reevaluate intact and swapped score on exactly the same paid history. Report swaps, absolute excess differences, public geometric and a0 distances, posterior λ mean and positive mass, and actual acquisition changes. Mean and EI perturbations are computed on the recipe EI top eight in standardized target units.",
+  "headroom_rule": "Run the actual two nonstructural policies on the 24 development starts. Continue only if a common early or final registered endpoint leaves at least 20 meV per atom of mean confirmed regret under both. Use no rank, retrospective predictive accuracy or structure-based efficacy gate.",
+  "campaign_rule": "Use whole-start paired bootstrap simultaneous 95% intervals across three comparisons and both endpoints. At a practical endpoint require a mean improvement of 20 meV per atom and positive adjusted lower bounds against both nonstructural arms, plus a positive lower bound against an adequately perturbed rotated strain control. The companion result must have adjusted lower bounds above −20 meV per atom against both nonstructural arms. Adequacy requires 18 starts with at least five same-history decisions each showing at least two swaps that move excess by 0.0025 Å² and either normalized top-eight posterior mean shift of at least 0.01 or a changed choice. Report all paired results and control activity.",
+  "scope": "Independent computed oxide family after the MAX donor-contrast studies. This design uses structure to interpret acquired target observations, with only public composition at query time. It tests a physical mean correction rather than lattice forecasting, structural donor weighting or locality allocation."
+}

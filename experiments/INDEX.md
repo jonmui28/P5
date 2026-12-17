@@ -140,3 +140,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 136 | [Does acquired topology improve optimization in mixed-cation selenium oxides?](0136-p5-mixed-se-topology-local.md) | science_complete |
 | 137 | [Can acquired bond geometry guide composition substitutions in layered carbides?](0137-p5-max-a-direction.md) | science_complete |
 | 138 | [Can structural changes in measured recipes guide unmeasured carbide families?](0138-p5-max-donor-transfer.md) | science_complete |
+| 139 | [Can a paid lattice measurement improve formation-energy optimization in cubic oxynitrides?](0139-p5-oxynitride-strain-observation.md) | science_complete |

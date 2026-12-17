@@ -1,0 +1,100 @@
+{
+  "scope": "Numerical tie sensitivity only: local recalculation of three affected nonstructural histories. The registered Locust archive remains canonical.",
+  "worker_sha256": "ba923ffa76e18f7254e59998f88725e8dbf535e5117838992b6eb09f8813fa04",
+  "campaign_sha256": "c71e46ade9c276458d526abbdc7e13b1fe2c30750ca517594b4d21fd58cdfc4e",
+  "same_history_tie_checks": [
+    {
+      "arm": "recipe_ei",
+      "start": 1,
+      "assay": 35,
+      "gap": 1.3877787807814457e-17,
+      "locust_recipe_id": 1053,
+      "local_worker_recipe_id": 1084
+    },
+    {
+      "arm": "nominal_strain",
+      "start": 1,
+      "assay": 26,
+      "gap": 6.938893903907228e-17,
+      "locust_recipe_id": 73,
+      "local_worker_recipe_id": 106
+    },
+    {
+      "arm": "recipe_ei",
+      "start": 18,
+      "assay": 40,
+      "gap": 6.938893903907228e-18,
+      "locust_recipe_id": 380,
+      "local_worker_recipe_id": 380
+    }
+  ],
+  "changed_paths": [
+    {
+      "arm": "recipe_ei",
+      "start": 1,
+      "assays_with_different_sites": [
+        35,
+        36
+      ],
+      "locust_regret_early_final": [
+        140.0,
+        40.0
+      ],
+      "local_regret_early_final": [
+        140.0,
+        40.0
+      ]
+    },
+    {
+      "arm": "nominal_strain",
+      "start": 1,
+      "assays_with_different_sites": [
+        26,
+        27,
+        30,
+        31
+      ],
+      "locust_regret_early_final": [
+        140.0,
+        40.0
+      ],
+      "local_regret_early_final": [
+        140.0,
+        40.0
+      ]
+    },
+    {
+      "arm": "recipe_ei",
+      "start": 18,
+      "assays_with_different_sites": [],
+      "locust_regret_early_final": [
+        14.0,
+        0.0
+      ],
+      "local_regret_early_final": [
+        14.0,
+        0.0
+      ]
+    }
+  ],
+  "local_endpoint_means": {
+    "recipe_ei": {
+      "early": 57.041666666666664,
+      "final": 26.5
+    },
+    "nominal_strain": {
+      "early": 64.5,
+      "final": 32.166666666666664
+    },
+    "measured_strain": {
+      "early": 67.58333333333333,
+      "final": 38.5
+    },
+    "rotated_strain": {
+      "early": 62.0,
+      "final": 30.333333333333332
+    }
+  },
+  "registered_decision_unchanged": true,
+  "primary_endpoint_intervals_changed": false
+}

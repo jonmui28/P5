@@ -1,0 +1,1 @@
+**Experiment 152 completed the joint phase-and-reward Thompson sampling comparison.** AFLOW and Li64 had positive terminal estimates against composition EI, but matched recipe-only sampling explained the AFLOW point gain and nearly matched Li64. No registered practical gain was established.

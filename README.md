@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 152 completed the joint phase-and-reward Thompson sampling comparison.** AFLOW and Li64 had positive terminal estimates against composition EI, but matched recipe-only sampling explained the AFLOW point gain and nearly matched Li64. No registered practical gain was established.
+
+- [Numbered report](experiments/0152-p5-joint-phase-thompson.md)
+
 **Experiment 151 completed the geometry-informed chemistry metric test.** On AFLOW the terminal point gain over composition EI was 82.70 meV/atom, with an interval spanning zero and a larger point gain for the property-only metric. Li64 had a smaller favorable early comparison against property-only. No roster passed the registered criterion.
 
 - [Numbered report](experiments/0151-p5-geometry-chemistry-metric.md)

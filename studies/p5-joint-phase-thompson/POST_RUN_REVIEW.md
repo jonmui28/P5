@@ -1,0 +1,7 @@
+# P5 Experiment 152 independent post-run review
+
+**The joint phase and reward sampler failed the registered campaign criteria in all three banks.** The independent audit verified the exact completed Locust output, 480 paid trajectories, 96 frozen recipe EI paths, 2,688 same-history records and all 24 adjusted effects. Independent dense conditional sampling reproduced 135 sampled choices using the registered paid-site randomization. [Execution receipt](execution_receipt.json) · [Independent audit](independent_audit.json) · [Paired assessment](assessment.json)
+
+AFLOW terminal gain over recipe EI was +74.12 meV/atom [−99.88, 260.80]. Gain versus the matched recipe Thompson sampler was −79.38 [−257.49, 86.09]. On Li64 the corresponding gains were +30.01 [−12.10, 80.53] and +0.52 [−20.06, 31.48]. These results leave phase-specific value unresolved and make the matched acquisition control essential for interpreting the positive point estimates against deterministic recipe EI. Li27's terminal gain over recipe EI was −21.89 [−45.36, −4.26].
+
+The active reassignment qualified on 16 of 24 Li64 starts, zero of 24 Li27 starts and 32 of 48 AFLOW starts. These fell below the registered adequacy thresholds. Same-history controls shared the registered draws on equal paid sets. Once independent histories diverged their seeds could change. The result concerns this frozen stochastic policy and two archival source families. [Registration](registration.json) · [Independent audit](independent_audit.json)

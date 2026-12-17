@@ -1,0 +1,115 @@
+{
+  "experiment": 152,
+  "slug": "joint-phase-thompson",
+  "title": "Does sampling paired phase and reward landscapes improve structural optimization?",
+  "strategy": "strategy_f",
+  "method": "joint_phase_thompson",
+  "ablation_method": "recipe_thompson",
+  "parameters": {
+    "ts_seed": 66152,
+    "ts_ei_count": 32,
+    "ts_novel_count": 16,
+    "ts_label_noise": 0.5
+  },
+  "banks": {
+    "li64": {
+      "label_key": "structure",
+      "rows": 281,
+      "starts": 24,
+      "family": "li",
+      "publication_commit": "35627cd857fc5a9b0eb93c90626312925a8efd58",
+      "publication_number": 145,
+      "publication_zip_sha256": "406e8b0931d4612fe831752ae3ff38c8fcf47f31f386d77cfea464e0d48210f5",
+      "publication_zip": "artifacts/p5-experiment-0145-p5-phase-censor-mechanism.zip",
+      "nominal_file": "li64_nominal.npz",
+      "nominal_sha256": "3c05938e0b499bbb8a26ee15d8cdae934248cfe65399b2020044a0558f7eef0b",
+      "evaluation_file": "li64_evaluation.npz",
+      "evaluation_sha256": "45e08ee0272103b5dba44f03a475238d12685e474cec39d848d51b9c70eeee7f",
+      "parent_file": "li64_parent.json",
+      "parent_sha256": "4820900f11150eba5357a40e6490d7f0fd1cf0c1acdfad1ae045a0fcb1eb8e7c"
+    },
+    "li27": {
+      "label_key": "structure",
+      "rows": 968,
+      "starts": 24,
+      "family": "li",
+      "publication_commit": "35627cd857fc5a9b0eb93c90626312925a8efd58",
+      "publication_number": 145,
+      "publication_zip_sha256": "406e8b0931d4612fe831752ae3ff38c8fcf47f31f386d77cfea464e0d48210f5",
+      "publication_zip": "artifacts/p5-experiment-0145-p5-phase-censor-mechanism.zip",
+      "nominal_file": "li27_nominal.npz",
+      "nominal_sha256": "67757d4d0cce4d593ebde83706375cf05b53d24d29af9ab78c64233af947018f",
+      "evaluation_file": "li27_evaluation.npz",
+      "evaluation_sha256": "b8a13a98e0fde528672792d74b8c73418f81192cf400cb03bfaaf6acc2bf51fd",
+      "parent_file": "li27_parent.json",
+      "parent_sha256": "1b84b1dd67a3556ed0f96bb92472f5c829b0597e959c6fac295a314bb05b3019"
+    },
+    "aflow": {
+      "label_key": "phase",
+      "rows": 1036,
+      "starts": 48,
+      "family": "aflow",
+      "publication_commit": "4127979b92c8ccb66a74afe088254423e3275370",
+      "publication_number": 146,
+      "publication_zip_sha256": "2204802f3fdef6f18d863bd05d5d48a24c0c86c029b2f4563df7e767df858d47",
+      "publication_zip": "artifacts/p5-experiment-0146-p5-aflow-pilot-selector.zip",
+      "nominal_file": "aflow_nominal.npz",
+      "nominal_sha256": "deb0e7a8200b3b2f119cc8a01da4b37cbc25c725bc1f48d9f7140a84a2ef5c59",
+      "evaluation_file": "aflow_evaluation.npz",
+      "evaluation_sha256": "348e425fa941473b612557e32bc849e0b8da0c87b23717d83982edee5fa2473d",
+      "parent_file": "aflow_parent.json",
+      "parent_sha256": "cd8fcf0eb73684c414016b42ef0244c5f4e28b82641d424a5fa95c053e8f56b2"
+    }
+  },
+  "fixture": "e152_method_fixture.py",
+  "hypothesis": "A coherent sampled phase map may reveal useful exploratory choices that the mean or fixed-weight structural models missed.",
+  "difference": "At the same 48-candidate public shortlist, sample one conditional phase map from paid labels and then a joint reward surface conditional on the map. Scalar recipe Thompson sampling uses the same shortlist and common deterministic noise without phase. This alters how structure informs exploratory draws, beyond the fixed covariance adjustment used by E127.",
+  "arms": [
+    "recipe_ei",
+    "measured",
+    "nominal",
+    "swapped",
+    "ablation"
+  ],
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "primary": [
+    "recipe_ei",
+    "nominal"
+  ],
+  "contrasts": [
+    [
+      "measured",
+      "recipe_ei"
+    ],
+    [
+      "measured",
+      "nominal"
+    ],
+    [
+      "measured",
+      "swapped"
+    ],
+    [
+      "measured",
+      "ablation"
+    ]
+  ],
+  "inference": {
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 15220261,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20,
+    "harm_margin_mev_atom": 20
+  },
+  "runner_sha256": "c10761d6d29520ffe5e77feef32724eed6342bef364b85d3ed70ceda8b5f77ca",
+  "strategy_sha256": "cda8e7a723c38e6974c6d318f7ea9f12d8129af90e3acce4e380a8c86f74acfb",
+  "frozen_worker_sha256": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+  "control_sha256": "c49b127df9894ad9cf5c0a84447d49413ce2055d73da0e103a82e3258b9381fe"
+}

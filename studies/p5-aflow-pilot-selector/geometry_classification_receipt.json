@@ -1,0 +1,40 @@
+{
+  "experiment": 146,
+  "nominal_recipe_count": 1036,
+  "nominal_inputs_sha256": "deb0e7a8200b3b2f119cc8a01da4b37cbc25c725bc1f48d9f7140a84a2ef5c59",
+  "nominal_input_receipt_sha256": "d22d56cebe5ce9fdca1f560c662cf42d089aea88141a763af81535dbf66c1227",
+  "nominal_roster_sha256": "59687f9204a708668f7493b961c58cfd9ef7cdcaaa40dd4f18a1ec1721bbc20e",
+  "source_pair_qualification_sha256": "7f88d24527cbc194a9b4c78671be4d3de99ed44d4c798de46076359da422c149",
+  "technical_completeness_receipt_sha256": "59824771861102661780b5347fd2a44f2eda897ceab2ba20b726307ab94cc682",
+  "technical_completeness_code_sha256": "704c66cce0259cab7a3bc9906d887d1cef85ae0ce0338e3df81555b47d88bbb9",
+  "panels_sha256": "9842924bffb76512d7632de6cc3a896ee668e06ec869810770565f95d25ec81d",
+  "registration_sha256": "97f743594a2226511521e325f7efba39b0ad0955871696e5a9100137d1cc4a2e",
+  "plan_review_sha256": "28a2a12b7b826c000e66edd5a8a8078e28af6ca707af950200b1e5d9f6995c19",
+  "n_rows": 1036,
+  "original_geometry_classification_receipt_sha256": "39bdd44b7aedae488fa0bdac23d6140d1c6d05f60dd4dcdbca48e0b7f60fac41",
+  "original_geometry_approval_sha256": "f02af6b51a10b0304eee3f435e6f0b627cf1331ce3580b09ebd218d31f2a8a74",
+  "original_geometry_tape_sha256": "ec748d091bb57681b986fd07039f3a43bd90510d86fc84546d1d472e06f62e3d",
+  "aflow_geometry_responses_sha256": "004e22880e3ece1b93c0c764f8b522958bef0f6dc80050c5b21ed1bc5e6d294f",
+  "geometry_tape_sha256": "fb9a9f3f05c69ad3234f3d254367d80bfd68ed9d46fed9675247cb7a2977c107",
+  "branch_label_order": [
+    "initial_B1",
+    "initial_B2"
+  ],
+  "label_codes": {
+    "-1": "unknown",
+    "0": "B1",
+    "1": "B2"
+  },
+  "thresholds": {
+    "maximum_shell_distance_ratio": 1.15,
+    "minimum_next_distance_ratio": 1.15,
+    "maximum_angular_cosine_rms": 0.14
+  },
+  "paired_geometry_counts": {
+    "B1 / B2": 1035,
+    "unknown / B2": 1
+  },
+  "distinguishable_pair_count": 1035,
+  "uses_original_energy_blind_geometry_for_all_retained_rows": true,
+  "source_availability_review_used_only_missing_flags": true
+}

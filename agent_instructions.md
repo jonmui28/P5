@@ -62,6 +62,12 @@ The campaign audit found isolated measured wins with no confirmed practical recu
 
 Experiment 124 tested shared and scan-specific spectral factors and evaluated hidden-scan transfer. Experiment 125 tested a frozen property-free PIMA encoder. PIMA remains a candidate when a proposal identifies a distinct mechanism or validation question. [Experiment 124](experiments/0124-p5-shared-private-xrd-latent.md) · [Experiment 125](experiments/0125-p5-frozen-property-free-pima.md)
 
+## Experiment 146 closed
+
+**Experiment 146 completed the external pilot-selector test on AFLOW and the frozen rule failed its registered criteria.** Every pilot had 12 readable observations. Both cutoffs therefore selected phase on all 48 starts. The resulting policy increased early regret by 24.19 [3.65, 53.07] meV/atom over composition EI. At assay 40, phase averaged 731.86 meV/atom regret and composition EI averaged 690.97. A hindsight selector could have gained 69.59 meV/atom over composition EI on those same terminal paths.
+
+[Numbered report](experiments/0146-p5-aflow-pilot-selector.md)
+
 ## Experiment 145 closed
 
 **Experiment 145 completed the two-cohort upper-bound ablation and closed the ten-experiment budget.** On the favorable E142 cohort, retaining the bound improved terminal regret by 11.58 [0.99, 25.74] meV/atom with availability-matched nominal labels. The original gain mostly survived without the bound when phase labels were measured. The larger E144 cohort gave smaller early effects for both label sources, with adjusted intervals spanning zero and upper limits below the 20 meV/atom practical scale.

@@ -1,0 +1,50 @@
+{
+  "experiment": 146,
+  "question": "Does the provisional pilot coverage selector reduce confirmed regret on AFLOW?",
+  "nominal_recipe_count": 1036,
+  "starts": 48,
+  "seed": 14620261217,
+  "panels_sha256": "9842924bffb76512d7632de6cc3a896ee668e06ec869810770565f95d25ec81d",
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "phase": {
+    "blend_count": 6
+  },
+  "thresholds": {
+    "weighted_coverage": 0.2576911027528043,
+    "readable_fraction": 0.375
+  },
+  "inference": {
+    "bootstrap_seed": 14620261218,
+    "bootstrap_draws": 30000,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20.0,
+    "early_harm_margin_mev_atom": 20.0
+  },
+  "selection_scope": "A single decision after 12 counted initial recipes: coverage and readout fraction use their fixed pooled Li pilot medians, selecting measured phase at or above each threshold.",
+  "enrollment": "All 1036 original AFLOW pairs with complete published target values, excluding only Ce–Mg. Preserve all 48 exact initial compositions and their order by public ID remapping. Evaluate ceiling and inactive-selector cases.",
+  "source_reward": "Negative 1000 times the smaller of the matched published signed formation enthalpies per atom. Distinct recognized relaxed phases and a unique lower enthalpy are necessary to expose the paid winning phase; previously calculated cases only.",
+  "success": "At final, both weighted-coverage gains over the fixed policies are at least 20 meV/atom with positive adjusted lower bounds. The adjusted early lower bound against each fixed policy is at least minus 20. The two endpoints and five registered contrasts share one Bonferroni family. Same-adoption random, hypothetical availability and hindsight oracle are descriptive.",
+  "nominal_inputs_sha256": "deb0e7a8200b3b2f119cc8a01da4b37cbc25c725bc1f48d9f7140a84a2ef5c59",
+  "nominal_input_receipt_sha256": "d22d56cebe5ce9fdca1f560c662cf42d089aea88141a763af81535dbf66c1227",
+  "nominal_roster_sha256": "59687f9204a708668f7493b961c58cfd9ef7cdcaaa40dd4f18a1ec1721bbc20e",
+  "source_pair_qualification_sha256": "7f88d24527cbc194a9b4c78671be4d3de99ed44d4c798de46076359da422c149",
+  "technical_completeness_receipt_sha256": "59824771861102661780b5347fd2a44f2eda897ceab2ba20b726307ab94cc682",
+  "technical_completeness_code_sha256": "704c66cce0259cab7a3bc9906d887d1cef85ae0ce0338e3df81555b47d88bbb9",
+  "worker_sha256": "9c2a8d5b149b1e011061b809353a83e445e59f3e05cc2712d8281aa9f882a83d",
+  "frozen_worker_sha256": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+  "pilot_selector_sha256": "e12016486be1306fbc76ebb69c77e07300e038527b2bcf9ddc43263d9788e8c0",
+  "cutoff_receipt_sha256": "6ec2421bb828b0bcfac9fc2303a8313d70dc949ecfc9d8f1536d30d2f4945029",
+  "cutoff_constructor_sha256": "cf9f98a529383a65ba76572f0d34e184daf3c948fdaaed9ae4c7f6784f7ba6fc",
+  "independent_cutoff_audit_sha256": "b6b28a9ae483a86a62768bc9a3c3a17e5cca0d6676ec8e61bc0b68092aa9938f",
+  "panels_file_sha256": "76ff899756bb670883985679c42b80417777d6b88cce1b6dca710c836eab8fdd",
+  "preflight_sha256": "17360cd688a799db77282c21944abe720572243c3dd74380490e55a9757fb8f7",
+  "analyzer_sha256": "932dae604469b86f9c3ec01b65319c13bb60f0d1c62fa95898e986f3b2fc9dca",
+  "test_protocol_sha256": "a5afd4654d882cae16eb60743ccdefb9e95e1bcec9d7348ed60bbf36d5570bad"
+}

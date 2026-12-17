@@ -147,3 +147,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 143 | [Does availability-aware phase optimization transfer to dichalcogenides?](0143-p5-tmd-phase-replication.md) | science_complete |
 | 144 | [Does availability-aware phase optimization transfer to a larger paired alloy roster?](0144-p5-alloy-phase-replication.md) | science_complete |
 | 145 | [Does censoring the unobserved phase improve composition search?](0145-p5-phase-censor-mechanism.md) | science_complete |
+| 146 | [Does a pilot structure-coverage rule transfer to AFLOW binary alloys?](0146-p5-aflow-pilot-selector.md) | science_complete |

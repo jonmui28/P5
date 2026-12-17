@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-aflow-selector-e146",
+  "authorization": "Researcher in the P5 Codex chat: “have the agents test this then”",
+  "authorized_date": "2026-12-17",
+  "previous_experiments": 145,
+  "max_starts": 1,
+  "first_experiment": 146,
+  "last_experiment": 146,
+  "max_plan_review_passes": 3,
+  "coordinator": "P5 Codex chat",
+  "workflow": [
+    "Freeze a provisional outcome-free pilot selector and external nominal roster",
+    "Independent plan review",
+    "Build audited paired AFLOW evaluation tape",
+    "Run both fixed campaigns and the frozen choices on Locust",
+    "Independent analysis",
+    "Publish numbered result to P5 and verify GitHub"
+  ],
+  "endpoint": "Confirmed simple regret at assay 40, with mean across 13–20 a companion. Nominal equimolar binary composition is the only design variable. Use existing public calculated records.",
+  "status": "complete",
+  "next_experiment": null,
+  "experiments": [
+    {
+      "number": 146,
+      "status": "science_complete",
+      "reserved_at": "2026-12-17T21:53:12+00:00",
+      "review_passes": 2,
+      "plan_review_sha256": "28a2a12b7b826c000e66edd5a8a8078e28af6ca707af950200b1e5d9f6995c19",
+      "registration_sha256": "97f743594a2226511521e325f7efba39b0ad0955871696e5a9100137d1cc4a2e",
+      "jobs": [
+        {
+          "id": "193044",
+          "stage": "campaign",
+          "submitted_at": "2026-12-17T21:53:13+00:00"
+        }
+      ],
+      "report": "experiments/0146-p5-aflow-pilot-selector.md",
+      "post_run_audit_sha256": "8158b7c23574a5cc4ab708ba6f6b1265d4c0aa83fec2087c76e70cdf3a2c34db",
+      "closed_at": "2026-12-17T21:56:33+00:00"
+    }
+  ]
+}

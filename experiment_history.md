@@ -653,3 +653,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 145 completed the two-cohort upper-bound ablation and closed the ten-experiment budget.** On the favorable E142 cohort, retaining the bound improved terminal regret by 11.58 [0.99, 25.74] meV/atom with availability-matched nominal labels. The original gain mostly survived without the bound when phase labels were measured. The larger E144 cohort gave smaller early effects for both label sources, with adjusted intervals spanning zero and upper limits below the 20 meV/atom practical scale.
 
 [Numbered report](experiments/0145-p5-phase-censor-mechanism.md)
+
+
+## Experiment 146 closed
+
+**Experiment 146 completed the external pilot-selector test on AFLOW and the frozen rule failed its registered criteria.** Every pilot had 12 readable observations. Both cutoffs therefore selected phase on all 48 starts. The resulting policy increased early regret by 24.19 [3.65, 53.07] meV/atom over composition EI. At assay 40, phase averaged 731.86 meV/atom regret and composition EI averaged 690.97. A hindsight selector could have gained 69.59 meV/atom over composition EI on those same terminal paths.
+
+[Numbered report](experiments/0146-p5-aflow-pilot-selector.md)

@@ -19,7 +19,7 @@
   ],
   "endpoint": "Confirmed simple regret at assay 40 and mean regret across assays 13–20, with 12 counted initial compositions and an ordered matched pilot.",
   "status": "planning",
-  "next_experiment": 150,
+  "next_experiment": 151,
   "experiments": [
     {
       "number": 147,
@@ -74,6 +74,24 @@
       "report": "experiments/0149-p5-volume-gradient-kernel.md",
       "post_run_audit_sha256": "d1cc59df99b40f50ae232394bdc9d0c75b88e9055ff26624b2a65e7dc130f697",
       "closed_at": "2026-12-17T22:32:29+00:00"
+    },
+    {
+      "number": 150,
+      "status": "science_complete",
+      "reserved_at": "2026-12-17T22:34:28+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "e0cb596c608d58baab84722ee32e4fc35be1acd0929c2e393522e7e3fba7edb4",
+      "registration_sha256": "ebb2342a423b7c32178ac0a3902e68b7ff58faa68ba85715028c976269a178db",
+      "jobs": [
+        {
+          "id": "193066",
+          "stage": "campaign",
+          "submitted_at": "2026-12-17T22:34:28+00:00"
+        }
+      ],
+      "report": "experiments/0150-p5-online-phase-trust.md",
+      "post_run_audit_sha256": "5758b9d5e27a2ab83e1d9a1bd7a866340583c7adab4fc620bd3d2e234b25d8eb",
+      "closed_at": "2026-12-17T22:37:47+00:00"
     }
   ]
 }

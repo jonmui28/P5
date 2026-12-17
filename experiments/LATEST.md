@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 149: Can paid volume gradients identify where composition should generalize less?](0149-p5-volume-gradient-kernel.md)
+[Experiment 150: Can prospective forecast feedback control when phase information influences optimization?](0150-p5-online-phase-trust.md)
 
 Recorded status: `science_complete`.
 

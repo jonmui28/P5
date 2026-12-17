@@ -151,3 +151,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 147 | [Can a shared phase Gaussian process improve composition search?](0147-p5-shared-phase-mixture.md) | science_complete |
 | 148 | [Can choosing assays for phase information improve composition optimization?](0148-p5-structural-information.md) | science_complete |
 | 149 | [Can paid volume gradients identify where composition should generalize less?](0149-p5-volume-gradient-kernel.md) | science_complete |
+| 150 | [Can prospective forecast feedback control when phase information influences optimization?](0150-p5-online-phase-trust.md) | science_complete |

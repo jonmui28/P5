@@ -1,0 +1,65 @@
+{
+  "experiment": 143,
+  "n_rows": 126,
+  "source_sha256": "3c4621d09bc5b8e6ebd57edd5c28a97eb0da4d03284149c3671d228b4d80192f",
+  "nominal_roster_file_sha256": "a58499745376b21bdbac2c6e3b620b461f5426713f1ee68f8e1020895db1ca94",
+  "radii_receipt_sha256": "4f9598129d9a9c758174db4e5be4f371803f69118da61794509222510c002895",
+  "nominal_inputs_sha256": "798d12205e8d35fff6e5e54171cfd9cfe006eab34e6bff1d5e8c4938446ad17f",
+  "prepare_sha256": "a05f638e797aa6c10e9bc0c100e2557d64f334160baa86c156e64817172ac46d",
+  "phase_geometry_sha256": "cef50065dbbc5a8c3f517a03609d14ba5c71b3200b75a1baf7d16a3a7334eab1",
+  "nominal_input_receipt_sha256": "a2c66c988e45ba7d6a4dc0f39b68a76fac75cc1bbeb0f2bd4513b1e79afbe4c3",
+  "worker_sha256": "6a216a1edacad7e9431dcb03f884259e0f9c0a71544519cb72b77cbf528d9a47",
+  "frozen_worker_sha256": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+  "attribution_worker_sha256": "c49b127df9894ad9cf5c0a84447d49413ce2055d73da0e103a82e3258b9381fe",
+  "geometry_preflight_sha256": "e99ff0db2b41d1c4a7dc365cb1c78c90696144075f25fe8b132fa253180f275b",
+  "preflight_sha256": "6c561fb46c83810d93a8436855803f4ebc676ebf1a0e08ec1f685c107a7e48b4",
+  "analyzer_sha256": "7869c9acf0128ef04eed14a8a7047812518a340b109fdd2f95682cd03a952253",
+  "attribution_analysis_sha256": "16e2b80bf8b202738fb42d56536edf30172c24754a56f60c352dd80d017bc157",
+  "nominal_recipe_count": 126,
+  "panels_sha256": "c4cebb365a199fb4c835e8dea57afd00c99bbf81ec5bc694b6eae72f4600172a",
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "seed": 14320261217,
+  "starts": 24,
+  "phase": {
+    "blend_count": 6
+  },
+  "arms": [
+    "recipe_ei",
+    "nominal_phase",
+    "masked_vec",
+    "measured_phase",
+    "active_swap_phase"
+  ],
+  "headroom_margin": 20.0,
+  "headroom_endpoints": [
+    "early",
+    "final"
+  ],
+  "inference": {
+    "bootstrap_draws": 30000,
+    "bootstrap_seed": 14320261218,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20.0,
+    "companion_harm_margin_mev_atom": 20.0
+  },
+  "pairing": {
+    "min_swaps": 2,
+    "min_effective_labels": 4,
+    "min_effective_fraction": 0.2,
+    "min_mean_ei_shift": 0.01,
+    "min_active_steps": 5,
+    "min_active_starts": 18
+  },
+  "source_scope": "Enroll all 126 public matched 1T/2H 48-atom structural-relaxation pairs on the fixed six-level ternary grid, excluding the equimolar cell with multiple configured branches and the two binary endpoints. Freeze roster, input and all 48 starts before accessing relaxed structure or energies. Use structural-relaxation Eform in eV/atom only.",
+  "target": "Maximize negative 1,000 times the lower signed published formation energy in each fixed paired calculation. A paid composition counts toward the total of 40 and always represents two archived relaxations. Every arm receives all confirmed scalar rewards. Structural policies receive the winning coordination when the two paid geometries are confidently distinct and energies are unequal. They cannot access either source parent identifier or the losing energy.",
+  "geometry": "Verify two fixed relaxations per composition and classify both relaxed structures from periodic metal–chalcogen coordination without supplying parent identities. Independently inspect geometry eligibility and paired support before decoding the target. Keep every eligible nominal recipe, including awkward, ambiguous and same-coordination pairs. Thresholds are fixed in phase_geometry.py.",
+  "mechanism": "Transfer only the frozen E141 likelihood and E142 controls. The availability-matched arm uses the same usable paid rows with public VEC labels. The phase reassignment preserves usable rows and class balance and maximizes effective label changes after global phase-name inversion with minimum nominal distance at that cardinality. No true class or structural availability of unpaid recipes is visible.",
+  "inference_scope": "Keep the 24 development and 24 audit starts fixed. Run the reserved comparison only after both actual composition-policy baselines demonstrate at least 20 meV/atom mean regret at a common endpoint. Primary terminal regret at assay 40; early companion mean assays 13–20. Separate locked cross-archive tests for intact and availability-matched policy gains versus both recipe-only arms, with six paired contrasts and two fixed endpoints adjusted jointly by Bonferroni. Practical gain requires mean at least 20 with positive adjusted lower bound against both baselines, and both companion lower bounds at least −20. Identity additionally requires positive adjusted lower bounds over both matched controls and active adequacy. Stronger reassignment does not need to pass in order to evaluate gains over recipe-only policies, but a weak control leaves specificity unresolved."
+}

@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 142: Does phase identity explain the terminal search improvement?](0142-p5-phase-attribution.md)
+[Experiment 143: Does availability-aware phase optimization transfer to dichalcogenides?](0143-p5-tmd-phase-replication.md)
 
 Recorded status: `science_complete`.
 

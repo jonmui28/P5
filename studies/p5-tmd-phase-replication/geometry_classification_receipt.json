@@ -1,0 +1,47 @@
+{
+  "experiment": 143,
+  "n_rows": 126,
+  "source_sha256": "3c4621d09bc5b8e6ebd57edd5c28a97eb0da4d03284149c3671d228b4d80192f",
+  "nominal_roster_file_sha256": "a58499745376b21bdbac2c6e3b620b461f5426713f1ee68f8e1020895db1ca94",
+  "radii_receipt_sha256": "4f9598129d9a9c758174db4e5be4f371803f69118da61794509222510c002895",
+  "nominal_inputs_sha256": "798d12205e8d35fff6e5e54171cfd9cfe006eab34e6bff1d5e8c4938446ad17f",
+  "prepare_sha256": "d3aebf9f61571bbfc17f4f6c30e9f6c1659f1ab771273015262f9cbd2fb6d81a",
+  "phase_geometry_sha256": "cef50065dbbc5a8c3f517a03609d14ba5c71b3200b75a1baf7d16a3a7334eab1",
+  "nominal_input_receipt_sha256": "8d4054f2fcd6ac6fdc76b2d86eea0655554aa459c712e416d812a14c9cf7be66",
+  "registration_sha256": "fc168b98f86872301cbcbac0ae797bc9a88c4c485b60cb0a4669aae9c83d8ef3",
+  "plan_review_sha256": "3fac39d0ca3f08bf7d68354a2aff0aa235e08aa3e253fc921f37e94454a0f332",
+  "classifier_thresholds": {
+    "shell_gap_min": 0.05,
+    "triple_cosine_min": -0.78,
+    "triple_cosine_max": -0.18,
+    "top_or_bottom_normal_cosine_min": 0.15,
+    "twist_similarity_min": 0.94,
+    "twist_contrast_min": 0.2,
+    "metal_site_consensus_min": 0.8
+  },
+  "archive_parent_order": [
+    "1T",
+    "2H"
+  ],
+  "geometry_phase_tape_sha256": "56086137a15b61559fad77cc2491c7ca5538ed55c23514cdbd6723b06c6cec10",
+  "n_pairs_with_two_distinct_classified_geometries": 84,
+  "relaxed_pair_geometry_counts_1T_start_first": {
+    "T-like / H-like": 84,
+    "unknown / H-like": 42
+  },
+  "compact_catalog_adjustment_only_preexcluded": {
+    "1T": {
+      "index_rows": 462,
+      "compact_rows": 490,
+      "excluded_binary_sulfide_excess": 7,
+      "excluded_equimolar_ternary_excess": 21
+    },
+    "2H": {
+      "index_rows": 210,
+      "compact_rows": 238,
+      "excluded_binary_sulfide_excess": 7,
+      "excluded_equimolar_ternary_excess": 21
+    }
+  },
+  "formation_energy_values_accessed": false
+}

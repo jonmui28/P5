@@ -144,3 +144,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 140 | [Can local atomic relaxation guide how Bayesian optimization weighs measured alloys?](0140-p5-sqs-observation-leverage.md) | science_complete |
 | 141 | [Can measured phase identity improve search across competing alloy structures?](0141-p5-censored-phase-ei.md) | science_complete |
 | 142 | [Does phase identity explain the terminal search improvement?](0142-p5-phase-attribution.md) | science_complete |
+| 143 | [Does availability-aware phase optimization transfer to dichalcogenides?](0143-p5-tmd-phase-replication.md) | science_complete |

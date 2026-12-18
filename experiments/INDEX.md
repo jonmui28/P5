@@ -173,3 +173,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 169 | [How sensitive is AFLOW hindsight opportunity to individual starting histories?](0169-p5-switch-opportunity-influence.md) | science_complete |
 | 170 | [Which matched controls constrain the apparent hindsight opportunity?](0170-p5-switch-opportunity-control-constraints.md) | science_complete |
 | 171 | [How sensitive is benchmark opportunity to the practical gain and companion harm margins?](0171-p5-switch-opportunity-margin-sensitivity.md) | science_complete |
+| 172 | [Could the archived opportunity be captured if structure were used only on a small fraction of starts?](0172-p5-switch-opportunity-activation-quota.md) | science_complete |

@@ -9,7 +9,7 @@
   "max_starts": 10,
   "max_plan_review_passes": 3,
   "status": "planning",
-  "next_experiment": 172,
+  "next_experiment": 173,
   "experiments": [
     {
       "number": 169,
@@ -64,6 +64,24 @@
       "report": "experiments/0171-p5-switch-opportunity-margin-sensitivity.md",
       "post_run_audit_sha256": "7535fbd9d63c5d679a1418552daff99e0fea61ef0b5daca0bc7ae63450b3bff8",
       "closed_at": "2026-12-18T17:28:52+00:00"
+    },
+    {
+      "number": 172,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T17:29:59+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "8599da63deb228ba339e14eb0e9b46b2666b3ee14265487bab8863de65bed1da",
+      "registration_sha256": "4473577ee7fa2269df68d04ebaac932d84753c462265f58e3fe254ef2a0e5108",
+      "jobs": [
+        {
+          "id": "193234",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T17:29:59+00:00"
+        }
+      ],
+      "report": "experiments/0172-p5-switch-opportunity-activation-quota.md",
+      "post_run_audit_sha256": "d25dfdd128b7e51820e98fb8d2571f6329171920a9a54285efea2ba7fd3010b9",
+      "closed_at": "2026-12-18T17:31:17+00:00"
     }
   ]
 }

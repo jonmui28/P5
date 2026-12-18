@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 171: How sensitive is benchmark opportunity to the practical gain and companion harm margins?](0171-p5-switch-opportunity-margin-sensitivity.md)
+[Experiment 172: Could the archived opportunity be captured if structure were used only on a small fraction of starts?](0172-p5-switch-opportunity-activation-quota.md)
 
 Recorded status: `science_complete`.
 

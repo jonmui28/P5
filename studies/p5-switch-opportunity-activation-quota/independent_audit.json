@@ -1,0 +1,179 @@
+{
+  "experiment": 172,
+  "locust_job": "193234",
+  "campaign_sha256": "ff34f455d500338fa8ebf4287dccdaf15d152ca94a730e425fde27e98da40451",
+  "scope_count": 42,
+  "verified_dual_and_binary_bounds": 588,
+  "classification_counts": {
+    "early_13_20:one": {
+      "relaxed_bound_below_practical_margin": 42
+    },
+    "early_13_20:ten_percent": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 4
+    },
+    "early_13_20:quarter": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 4
+    },
+    "early_13_20:half": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 4
+    },
+    "early_13_20:three_quarters": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 4
+    },
+    "early_13_20:all": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 4
+    },
+    "assay_40:one": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 3,
+      "bounds_leave_practical_opportunity_unresolved": 1
+    },
+    "assay_40:ten_percent": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    },
+    "assay_40:quarter": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    },
+    "assay_40:half": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    },
+    "assay_40:three_quarters": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    },
+    "assay_40:all": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    }
+  },
+  "restored_or_supported_cases": [
+    {
+      "case": "151:aflow",
+      "source": "aflow",
+      "endpoint": "early_13_20",
+      "minimum_cap_not_excluded": 2,
+      "smallest_feasible_witness_count": 5,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "151:aflow",
+      "source": "aflow",
+      "endpoint": "assay_40",
+      "minimum_cap_not_excluded": 2,
+      "smallest_feasible_witness_count": 5,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "152:aflow",
+      "source": "aflow",
+      "endpoint": "assay_40",
+      "minimum_cap_not_excluded": 2,
+      "smallest_feasible_witness_count": 5,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "153:aflow",
+      "source": "aflow",
+      "endpoint": "assay_40",
+      "minimum_cap_not_excluded": 2,
+      "smallest_feasible_witness_count": 4,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "155:aflow",
+      "source": "aflow",
+      "endpoint": "assay_40",
+      "minimum_cap_not_excluded": 1,
+      "smallest_feasible_witness_count": 1,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "158:aflow",
+      "source": "aflow",
+      "endpoint": "assay_40",
+      "minimum_cap_not_excluded": 2,
+      "smallest_feasible_witness_count": 5,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "159:aflow",
+      "source": "aflow",
+      "endpoint": "early_13_20",
+      "minimum_cap_not_excluded": 2,
+      "smallest_feasible_witness_count": 5,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "159:aflow",
+      "source": "aflow",
+      "endpoint": "assay_40",
+      "minimum_cap_not_excluded": 2,
+      "smallest_feasible_witness_count": 5,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "162:aflow",
+      "source": "aflow",
+      "endpoint": "early_13_20",
+      "minimum_cap_not_excluded": 2,
+      "smallest_feasible_witness_count": 5,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "162:aflow",
+      "source": "aflow",
+      "endpoint": "assay_40",
+      "minimum_cap_not_excluded": 2,
+      "smallest_feasible_witness_count": 5,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "164:aflow_full_holdout",
+      "source": "aflow",
+      "endpoint": "early_13_20",
+      "minimum_cap_not_excluded": 2,
+      "smallest_feasible_witness_count": 3,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "164:aflow_full_holdout",
+      "source": "aflow",
+      "endpoint": "assay_40",
+      "minimum_cap_not_excluded": 1,
+      "smallest_feasible_witness_count": 3,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "165:aflow_full_holdout",
+      "source": "aflow",
+      "endpoint": "assay_40",
+      "minimum_cap_not_excluded": 1,
+      "smallest_feasible_witness_count": 1,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "165:aflow_dd",
+      "source": "aflow",
+      "endpoint": "assay_40",
+      "minimum_cap_not_excluded": 2,
+      "smallest_feasible_witness_count": 3,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    },
+    {
+      "case": "166:aflow_full_holdout",
+      "source": "aflow",
+      "endpoint": "assay_40",
+      "minimum_cap_not_excluded": 1,
+      "smallest_feasible_witness_count": 1,
+      "unrestricted_bound_rules_out_practical_opportunity": false
+    }
+  ]
+}

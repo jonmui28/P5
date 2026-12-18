@@ -1,0 +1,458 @@
+{
+  "experiment": 164,
+  "campaign_sha256": "54ab9ebc88271e4a52ef316828eabac5194f3b752d1d88546de004b283f0973b",
+  "locust_job": "193196",
+  "simultaneous_contrasts": 24,
+  "banks": {
+    "aflow_full_holdout": {
+      "rows": 1036,
+      "starts": 24,
+      "source_family": "aflow",
+      "exact_parent_recipe_paths": 0,
+      "paid_pilot_readable_range": [
+        12,
+        12
+      ],
+      "same_history_changed_choices_vs_measured": {
+        "recipe_ei": 656,
+        "nominal": 493,
+        "swapped": 432,
+        "ablation": 396
+      },
+      "same_history_nontrivial_swaps": 672,
+      "same_history_swaps_changing_choice": 432,
+      "active_swap_steps": 432,
+      "active_swap_starts": 24,
+      "specificity_control_adequate": true,
+      "independent_sampled_policy_proposals": 45,
+      "independent_recomputed_recipe_choices": 672,
+      "independent_recomputed_maximin_starts": 24,
+      "mean_regret": {
+        "recipe_ei": {
+          "early": 1030.7717968749998,
+          "final": 720.2836666666666,
+          "exact_final": 1,
+          "over_100_final": 23
+        },
+        "measured": {
+          "early": 1061.2987968749997,
+          "final": 494.19908333333314,
+          "exact_final": 2,
+          "over_100_final": 22
+        },
+        "nominal": {
+          "early": 1036.602708333333,
+          "final": 513.1021249999998,
+          "exact_final": 2,
+          "over_100_final": 22
+        },
+        "swapped": {
+          "early": 979.7644999999999,
+          "final": 463.38137499999976,
+          "exact_final": 2,
+          "over_100_final": 22
+        },
+        "ablation": {
+          "early": 1057.1483124999997,
+          "final": 479.45333333333315,
+          "exact_final": 3,
+          "over_100_final": 21
+        }
+      },
+      "paired_comparisons": {
+        "measured_vs_recipe_ei": {
+          "early": {
+            "mean_gain": -30.52699999999997,
+            "adjusted_interval": [
+              -197.77542393120655,
+              120.33816558702246
+            ],
+            "wins": 9,
+            "ties": 7,
+            "losses": 8
+          },
+          "final": {
+            "mean_gain": 226.08458333333337,
+            "adjusted_interval": [
+              -31.310858940972206,
+              467.0411809027777
+            ],
+            "wins": 15,
+            "ties": 4,
+            "losses": 5
+          }
+        },
+        "measured_vs_nominal": {
+          "early": {
+            "mean_gain": -24.696088541666672,
+            "adjusted_interval": [
+              -150.81563619249135,
+              106.76678090277744
+            ],
+            "wins": 7,
+            "ties": 7,
+            "losses": 10
+          },
+          "final": {
+            "mean_gain": 18.903041666666667,
+            "adjusted_interval": [
+              -155.67515928819444,
+              196.52950221354033
+            ],
+            "wins": 7,
+            "ties": 12,
+            "losses": 5
+          }
+        },
+        "measured_vs_swapped": {
+          "early": {
+            "mean_gain": -81.53429687500004,
+            "adjusted_interval": [
+              -270.8608826877171,
+              61.54623819986955
+            ],
+            "wins": 4,
+            "ties": 6,
+            "losses": 14
+          },
+          "final": {
+            "mean_gain": -30.817708333333343,
+            "adjusted_interval": [
+              -239.51571753472223,
+              187.5984683159716
+            ],
+            "wins": 7,
+            "ties": 8,
+            "losses": 9
+          }
+        },
+        "measured_vs_ablation": {
+          "early": {
+            "mean_gain": -4.150484374999991,
+            "adjusted_interval": [
+              -139.51400991210934,
+              130.1962838053342
+            ],
+            "wins": 6,
+            "ties": 10,
+            "losses": 8
+          },
+          "final": {
+            "mean_gain": -14.745749999999987,
+            "adjusted_interval": [
+              -281.73794618055547,
+              322.13492552081254
+            ],
+            "wins": 6,
+            "ties": 9,
+            "losses": 9
+          }
+        }
+      },
+      "decisions": {
+        "final": false,
+        "early": false
+      }
+    },
+    "max_carbide": {
+      "rows": 1298,
+      "starts": 24,
+      "source_family": "nykiel_strachan_max",
+      "exact_parent_recipe_paths": 0,
+      "paid_pilot_readable_range": [
+        12,
+        12
+      ],
+      "same_history_changed_choices_vs_measured": {
+        "recipe_ei": 564,
+        "nominal": 289,
+        "swapped": 347,
+        "ablation": 378
+      },
+      "same_history_nontrivial_swaps": 672,
+      "same_history_swaps_changing_choice": 347,
+      "active_swap_steps": 347,
+      "active_swap_starts": 24,
+      "specificity_control_adequate": true,
+      "independent_sampled_policy_proposals": 45,
+      "independent_recomputed_recipe_choices": 672,
+      "verified_reserved_paid_starts": 24,
+      "mean_regret": {
+        "recipe_ei": {
+          "early": 90.47579440937496,
+          "final": 17.37300323749999,
+          "exact_final": 17,
+          "over_100_final": 1
+        },
+        "measured": {
+          "early": 122.17406914947908,
+          "final": 9.573818741666647,
+          "exact_final": 18,
+          "over_100_final": 0
+        },
+        "nominal": {
+          "early": 141.5928277744791,
+          "final": 5.19952996249999,
+          "exact_final": 22,
+          "over_100_final": 0
+        },
+        "swapped": {
+          "early": 129.88642673541656,
+          "final": 14.09192327499999,
+          "exact_final": 19,
+          "over_100_final": 1
+        },
+        "ablation": {
+          "early": 128.4266519187499,
+          "final": 7.834236591666648,
+          "exact_final": 20,
+          "over_100_final": 0
+        }
+      },
+      "paired_comparisons": {
+        "measured_vs_recipe_ei": {
+          "early": {
+            "mean_gain": -31.698274740104114,
+            "adjusted_interval": [
+              -108.33259607120273,
+              34.01854008851176
+            ],
+            "wins": 8,
+            "ties": 2,
+            "losses": 14
+          },
+          "final": {
+            "mean_gain": 7.7991844958333445,
+            "adjusted_interval": [
+              -18.351721383333313,
+              39.16510310134543
+            ],
+            "wins": 5,
+            "ties": 16,
+            "losses": 3
+          }
+        },
+        "measured_vs_nominal": {
+          "early": {
+            "mean_gain": 19.41875862500001,
+            "adjusted_interval": [
+              -3.9015146554524494,
+              62.664001388901205
+            ],
+            "wins": 13,
+            "ties": 6,
+            "losses": 5
+          },
+          "final": {
+            "mean_gain": -4.374288779166657,
+            "adjusted_interval": [
+              -18.00898408749997,
+              3.872568404166657
+            ],
+            "wins": 1,
+            "ties": 19,
+            "losses": 4
+          }
+        },
+        "measured_vs_swapped": {
+          "early": {
+            "mean_gain": 7.712357585937505,
+            "adjusted_interval": [
+              -31.298556078047966,
+              54.53422064943982
+            ],
+            "wins": 11,
+            "ties": 5,
+            "losses": 8
+          },
+          "final": {
+            "mean_gain": 4.518104533333343,
+            "adjusted_interval": [
+              -16.373164262499984,
+              34.36363220833335
+            ],
+            "wins": 3,
+            "ties": 17,
+            "losses": 4
+          }
+        },
+        "measured_vs_ablation": {
+          "early": {
+            "mean_gain": 6.25258276927084,
+            "adjusted_interval": [
+              -47.95698127294651,
+              56.692874809157814
+            ],
+            "wins": 10,
+            "ties": 8,
+            "losses": 6
+          },
+          "final": {
+            "mean_gain": -1.7395821499999993,
+            "adjusted_interval": [
+              -22.086778960585907,
+              16.95193399857184
+            ],
+            "wins": 4,
+            "ties": 15,
+            "losses": 5
+          }
+        }
+      },
+      "decisions": {
+        "final": false,
+        "early": false
+      }
+    },
+    "oxynitride": {
+      "rows": 1378,
+      "starts": 24,
+      "source_family": "castelli_oxynitride",
+      "exact_parent_recipe_paths": 0,
+      "paid_pilot_readable_range": [
+        12,
+        12
+      ],
+      "same_history_changed_choices_vs_measured": {
+        "recipe_ei": 610,
+        "nominal": 352,
+        "swapped": 315,
+        "ablation": 366
+      },
+      "same_history_nontrivial_swaps": 672,
+      "same_history_swaps_changing_choice": 315,
+      "active_swap_steps": 315,
+      "active_swap_starts": 24,
+      "specificity_control_adequate": true,
+      "independent_sampled_policy_proposals": 45,
+      "independent_recomputed_recipe_choices": 672,
+      "verified_reserved_paid_starts": 24,
+      "mean_regret": {
+        "recipe_ei": {
+          "early": 57.041666666666664,
+          "final": 26.5,
+          "exact_final": 7,
+          "over_100_final": 0
+        },
+        "measured": {
+          "early": 56.125,
+          "final": 17.5,
+          "exact_final": 11,
+          "over_100_final": 0
+        },
+        "nominal": {
+          "early": 52.333333333333336,
+          "final": 16.166666666666668,
+          "exact_final": 11,
+          "over_100_final": 0
+        },
+        "swapped": {
+          "early": 51.4375,
+          "final": 17.5,
+          "exact_final": 11,
+          "over_100_final": 0
+        },
+        "ablation": {
+          "early": 54.333333333333336,
+          "final": 13.833333333333334,
+          "exact_final": 12,
+          "over_100_final": 0
+        }
+      },
+      "paired_comparisons": {
+        "measured_vs_recipe_ei": {
+          "early": {
+            "mean_gain": 0.9166666666666666,
+            "adjusted_interval": [
+              -19.53830295138889,
+              17.96182725694439
+            ],
+            "wins": 10,
+            "ties": 5,
+            "losses": 9
+          },
+          "final": {
+            "mean_gain": 9.0,
+            "adjusted_interval": [
+              -0.8612847222222223,
+              20.666666666666668
+            ],
+            "wins": 11,
+            "ties": 10,
+            "losses": 3
+          }
+        },
+        "measured_vs_nominal": {
+          "early": {
+            "mean_gain": -3.7916666666666665,
+            "adjusted_interval": [
+              -14.041666666666666,
+              5.086827256944389
+            ],
+            "wins": 6,
+            "ties": 10,
+            "losses": 8
+          },
+          "final": {
+            "mean_gain": -1.3333333333333333,
+            "adjusted_interval": [
+              -10.5,
+              6.833333333333333
+            ],
+            "wins": 5,
+            "ties": 14,
+            "losses": 5
+          }
+        },
+        "measured_vs_swapped": {
+          "early": {
+            "mean_gain": -4.6875,
+            "adjusted_interval": [
+              -14.090321180555556,
+              3.3958333333333335
+            ],
+            "wins": 6,
+            "ties": 9,
+            "losses": 9
+          },
+          "final": {
+            "mean_gain": 0.0,
+            "adjusted_interval": [
+              -9.5,
+              9.0
+            ],
+            "wins": 6,
+            "ties": 12,
+            "losses": 6
+          }
+        },
+        "measured_vs_ablation": {
+          "early": {
+            "mean_gain": -1.7916666666666667,
+            "adjusted_interval": [
+              -12.041796875000001,
+              7.9896484374998336
+            ],
+            "wins": 9,
+            "ties": 7,
+            "losses": 8
+          },
+          "final": {
+            "mean_gain": -3.6666666666666665,
+            "adjusted_interval": [
+              -14.194618055555555,
+              5.0
+            ],
+            "wins": 4,
+            "ties": 14,
+            "losses": 6
+          }
+        }
+      },
+      "decisions": {
+        "final": false,
+        "early": false
+      }
+    }
+  }
+}

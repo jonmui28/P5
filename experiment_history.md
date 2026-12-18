@@ -779,3 +779,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 163 completed. The structure-compatibility bonus did not establish a practical benefit for composition interpolation.**
 
 [Numbered report](experiments/0163-p5-structure-compatible-interpolation.md)
+
+
+## Experiment 164 closed
+
+**Experiment 164 completed. A fresh-start AFLOW forest comparison left the incremental structural gain unresolved.**
+
+[Numbered report](experiments/0164-p5-forest-fresh-start-transfer.md)

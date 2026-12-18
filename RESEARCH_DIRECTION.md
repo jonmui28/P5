@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 164 closed
+
+**Experiment 164 completed. A fresh-start AFLOW forest comparison left the incremental structural gain unresolved.**
+
+[Numbered report](experiments/0164-p5-forest-fresh-start-transfer.md)
+
 ## Experiment 163 closed
 
 **Experiment 163 completed. The structure-compatibility bonus did not establish a practical benefit for composition interpolation.**

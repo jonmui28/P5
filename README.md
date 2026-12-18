@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 164 completed. A fresh-start AFLOW forest comparison left the incremental structural gain unresolved.**
+
+- [Numbered report](experiments/0164-p5-forest-fresh-start-transfer.md)
+
 **Experiment 163 completed. The structure-compatibility bonus did not establish a practical benefit for composition interpolation.**
 
 - [Numbered report](experiments/0163-p5-structure-compatible-interpolation.md)

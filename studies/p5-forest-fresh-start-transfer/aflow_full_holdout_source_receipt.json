@@ -1,0 +1,36 @@
+{
+  "scope": "aflow_full_holdout",
+  "source_experiment": 146,
+  "full_denominator_rows": 1036,
+  "publication_zip": "artifacts/p5-experiment-0146-p5-aflow-pilot-selector.zip",
+  "publication_zip_sha256": "2204802f3fdef6f18d863bd05d5d48a24c0c86c029b2f4563df7e767df858d47",
+  "new_panel_count": 24,
+  "paid_start_size": 12,
+  "fixed_seed_token": 16420261218,
+  "first_anchor_order": "ascending SHA-256 of aflow_full_holdout|16420261218|<nominal row ordinal>, then ordinal",
+  "following_anchors": "maximize minimum Euclidean distance in frozen nominal descriptor x; round distance to 12 decimals, tie by lowest ordinal",
+  "exclusion": "reject original E146 unordered memberships and repeated new unordered memberships",
+  "original_panel_members": {
+    "panels.json": "76ff899756bb670883985679c42b80417777d6b88cce1b6dca710c836eab8fdd",
+    "round1/panels.json": "a81bb2c7305f0ee78c7857978cb1a829bb267aec101ff5b809d4a66b8bdf1fe5"
+  },
+  "original_amended_panels_sha256": "9842924bffb76512d7632de6cc3a896ee668e06ec869810770565f95d25ec81d",
+  "original_panels_mapped_from_round1_by_exact_source_ids": 48,
+  "original_memberships_skipped": 4,
+  "fresh_duplicate_memberships_skipped": 0,
+  "ordered_new_starts_sha256": "118df09db0c953e48ecbc5baf70136f3179f87d5af88405e7dda41bf427d2c0b",
+  "parent_panel_sha256": "780d436a84b560d65574d9feec128a33d29a2f5be8ea643f4bb07f1279e4c97a",
+  "nominal_sha256": "deb0e7a8200b3b2f119cc8a01da4b37cbc25c725bc1f48d9f7140a84a2ef5c59",
+  "evaluation_sha256": "348e425fa941473b612557e32bc849e0b8da0c87b23717d83982edee5fa2473d",
+  "volume_geometry_sha256": "8ff37eac1e903c9f246a292709660ff17c353425f48595a7e25c2470985d4664",
+  "paid_marker": "volume_log_ratio of relaxed B2 over B1 volumes per atom, paid-only",
+  "selection_inputs": [
+    "nominal x",
+    "nominal row order",
+    "original nominal E146 start membership"
+  ],
+  "evaluator_fields_decoded": [],
+  "acquired_geometry_fields_decoded": [
+    "source_ids"
+  ]
+}

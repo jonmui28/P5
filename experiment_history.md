@@ -842,3 +842,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 172 completed. A rounded-up 10% cap retained all four early and eleven terminal practical hindsight opportunities on AFLOW.**
 
 [Numbered report](experiments/0172-p5-switch-opportunity-activation-quota.md)
+
+
+## Experiment 173 closed
+
+**Experiment 173 completed. A frozen structural pilot did not establish lower campaign regret than its matched property-input pilot on disjoint AFLOW starting memberships.**
+
+[Numbered report](experiments/0173-p5-paid-pilot-held-out-starts.md)

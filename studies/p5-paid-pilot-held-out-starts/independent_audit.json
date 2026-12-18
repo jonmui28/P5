@@ -1,0 +1,42 @@
+{
+  "input_manifest_sha256": "15012597117009989512da5f2fcca8f3193a3dbeaed8ab6182f46c66385993c2",
+  "evaluator_sha256": "348e425fa941473b612557e32bc849e0b8da0c87b23717d83982edee5fa2473d",
+  "fresh_unique_memberships": 24,
+  "paid_readouts_per_start_range": [
+    12,
+    12
+  ],
+  "source_family": "aflow",
+  "independent_source_families": 1,
+  "experiment": 173,
+  "locust_job": "193235",
+  "campaign_sha256": "47267357d364e5a6c7568680f05bbaef0b7ca4a4e9f5a27eb6d88eff24baa3b9",
+  "matching_paid_commitment_sha256": "6ca059d2902cb6da4fb573c79e51d9a37dadece520ed0b8dae897ef7bb2272b5",
+  "unique_held_memberships": 24,
+  "families": {
+    "repeat_avoidance": {
+      "training_pilots": 48,
+      "held_pilots": 24,
+      "matched_route_counts": {
+        "measured_pilot": 15,
+        "property_pilot": 13,
+        "nominal_pilot": 15,
+        "reassigned_pilot": 14
+      },
+      "verified_intervals": 16
+    },
+    "supervised_forest": {
+      "training_pilots": 48,
+      "held_pilots": 24,
+      "matched_route_counts": {
+        "measured_pilot": 16,
+        "property_pilot": 17,
+        "nominal_pilot": 11,
+        "reassigned_pilot": 17
+      },
+      "verified_intervals": 16
+    }
+  },
+  "unique_cross_checked_source_ids": 915,
+  "cross_checked_recorded_paths": 720
+}

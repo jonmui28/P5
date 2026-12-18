@@ -9,7 +9,7 @@
   "max_starts": 10,
   "max_plan_review_passes": 3,
   "status": "planning",
-  "next_experiment": 173,
+  "next_experiment": 174,
   "experiments": [
     {
       "number": 169,
@@ -82,6 +82,24 @@
       "report": "experiments/0172-p5-switch-opportunity-activation-quota.md",
       "post_run_audit_sha256": "d25dfdd128b7e51820e98fb8d2571f6329171920a9a54285efea2ba7fd3010b9",
       "closed_at": "2026-12-18T17:31:17+00:00"
+    },
+    {
+      "number": 173,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T17:32:42+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "d3202927b0fc458380af0204bc0c4b573c6736657447044a3fcfcd68d934be90",
+      "registration_sha256": "58b1da18de3698d656302b8c025d463baacf692404a4d1c5105428ad3575153c",
+      "jobs": [
+        {
+          "id": "193235",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T17:32:42+00:00"
+        }
+      ],
+      "report": "experiments/0173-p5-paid-pilot-held-out-starts.md",
+      "post_run_audit_sha256": "af6bcbc77469a1811de40ed4a2f0c8f8be78b264925f8887f443ba76d59822d0",
+      "closed_at": "2026-12-18T17:34:22+00:00"
     }
   ]
 }

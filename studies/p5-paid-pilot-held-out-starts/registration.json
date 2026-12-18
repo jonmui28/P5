@@ -1,0 +1,35 @@
+{
+  "experiment": 173,
+  "slug": "paid-pilot-held-out-starts",
+  "title": "Can twelve paid observations identify which saved AFLOW campaigns should use structure?",
+  "worker": "pilot_transfer.py",
+  "fixture": "pilot_transfer_fixture.py",
+  "analysis_input": "pilot_inputs.json",
+  "support_files": [
+    "pilot_inputs.json",
+    "aflow_nominal.npz",
+    "aflow_geometry_features.npz",
+    "aflow_full_holdout_parent.json",
+    "fresh_pilots.json",
+    "stage_paid_pilot.py"
+  ],
+  "output_directory": "work-output",
+  "additional_outputs": [
+    "campaign_pilot_commitment.json"
+  ],
+  "scope": "Existing same-source AFLOW paths for the repeat-avoidance policy (E159 training/E165 fresh starts) and supervised forest (E162 training/E164 fresh starts). Each pair has 48 original and 24 disjoint, ordered 12-assay starting memberships. The fresh cohorts share the same 24 memberships and original public AFLOW bank. No optimizer replays or new data.",
+  "design": "One frozen equal-capacity six-feature ridge model per policy and pilot-source version trains on original-start realized balanced early-and-40 matched gains. Commit a single routing decision on each fresh start after exactly the recorded pilot observations and before opening continuation outcomes. Route to the existing measured-structure or same-capacity property-only path using fixed ridge 4 and positive fitted gain. Compare the structural, property-residual, nominal, and reassigned pilot features, fixed continuation policies, and the ideal-path upper bound. Score both registered regret windows with paired adjusted intervals. Treat this as retrospective validation on different starting memberships within the same archive, with no approval gate, data-set search, or claim of independent material transfer.",
+  "files": {
+    "STEERING.md": "4538bea3c4e1354cd62c1392f405eba4536474f6c56960264a2ac2b7b676e384",
+    "input_tapes.zip": "2d61d6cd6f8fb0578668d9d7fb51318587781d801e513a7a08ffcd178d704740",
+    "pilot_transfer.py": "313792f3046998220a6c260ada02d3d19bab65b26d9f92595cbffd0eed705d02",
+    "pilot_inputs.json": "15012597117009989512da5f2fcca8f3193a3dbeaed8ab6182f46c66385993c2",
+    "aflow_nominal.npz": "deb0e7a8200b3b2f119cc8a01da4b37cbc25c725bc1f48d9f7140a84a2ef5c59",
+    "aflow_geometry_features.npz": "8ff37eac1e903c9f246a292709660ff17c353425f48595a7e25c2470985d4664",
+    "aflow_full_holdout_parent.json": "780d436a84b560d65574d9feec128a33d29a2f5be8ea643f4bb07f1279e4c97a",
+    "fresh_pilots.json": "3889428973f38fb724baedb8354e90389355476b00522c87931fd5e56a6302b5",
+    "stage_paid_pilot.py": "109ef16a76184cac75954bc00c0cb902ca991a91078bb8ad03b2ce3d582532db",
+    "campaign.sbatch": "38a1ff1561ebe599fb54022bf59a99a6b58d007c494973beaee27e86d13f8bb9",
+    "pilot_transfer_fixture.py": "0a73bae5bce4494bad468e7eaf95a95f2a84f5b47ba9010be762b024545827e7"
+  }
+}

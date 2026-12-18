@@ -1,0 +1,164 @@
+{
+  "source": {
+    "source_sha256": "dc8227bd7d4ab725854f8ae4620de30085bb939e9362f8b16a126be25c033f24",
+    "source_manifest_sha256": "37adf8bc2e5dfae887011672ccee184cb04ef947ef2a505cc46a18e71d814922",
+    "prepared_sha256": "4d1748e3ccdad988ba5f3b2c14de3073d8e6b01b8b68ac6ad81bf93947c43857",
+    "commands": 80,
+    "calibration_specimens": 97,
+    "disjoint_swaps": 40,
+    "common_target_extrema": true,
+    "unchanged_compositions_targets_and_spectra": true,
+    "worlds": 8,
+    "starts_per_world": 4,
+    "counted_initial_commands": 12,
+    "nominal_start_paths_recreated": 32,
+    "calibration_recreated_with_held_out_trials": true,
+    "maximum_absolute_calibration_differences": {
+      "achieved_features": 1.5265566588595902e-16,
+      "nominal_features": 3.0531133177191805e-16,
+      "feature_gradient_e": 3.885780586188048e-16,
+      "feature_residual_covariance": 1.0842021724855044e-18
+    }
+  },
+  "result": {
+    "paths_sha256": "d62a3de2dae6a892f5c032f476f6c65b2cfd99a8acf1a8fd5a1513e9e145ac1d",
+    "assessment_sha256": "61124bddf7d94d732fdb8b042fd8935453294bc5496b8c596b5ffa4caac8db45",
+    "trajectories": 384,
+    "confirmed_assays_recomputed": 15360,
+    "world_bootstrap_draws": 50000,
+    "contrasts": {
+      "swap_vs_recipe": {
+        "early": {
+          "gain": 0.020930564375546874,
+          "adjusted_interval": [
+            0.000141322883944639,
+            0.05747685368610973
+          ]
+        },
+        "terminal": {
+          "gain": 0.017015040562405985,
+          "adjusted_interval": [
+            0.0,
+            0.06132251686336039
+          ]
+        }
+      },
+      "swap_vs_uncertain": {
+        "early": {
+          "gain": 0.01413258977014036,
+          "adjusted_interval": [
+            -0.003336742151902043,
+            0.052086587812972596
+          ]
+        },
+        "terminal": {
+          "gain": 0.0026849547714990923,
+          "adjusted_interval": [
+            0.0,
+            0.01073981908599637
+          ]
+        }
+      },
+      "swap_minus_identity_vs_uncertain": {
+        "early": {
+          "gain": 0.02595870778986318,
+          "adjusted_interval": [
+            0.0017355813839378988,
+            0.0686252836923596
+          ]
+        },
+        "terminal": {
+          "gain": -0.0014634845377887958,
+          "adjusted_interval": [
+            -0.016593757237151553,
+            0.01073981908599637
+          ]
+        }
+      },
+      "swap_vs_shuffle": {
+        "early": {
+          "gain": 0.024988374393286227,
+          "adjusted_interval": [
+            -0.006708999085730322,
+            0.07916287889332044
+          ]
+        },
+        "terminal": {
+          "gain": 0.006214205179713704,
+          "adjusted_interval": [
+            0.0,
+            0.018642615539141115
+          ]
+        }
+      },
+      "swap_vs_direct": {
+        "early": {
+          "gain": 0.0372182849838776,
+          "adjusted_interval": [
+            -0.0008811359817925656,
+            0.09886904607009728
+          ]
+        },
+        "terminal": {
+          "gain": 0.049321032548268626,
+          "adjusted_interval": [
+            0.009595851304627503,
+            0.09131681365320612
+          ]
+        }
+      },
+      "swap_minus_identity_vs_direct": {
+        "early": {
+          "gain": 0.030309869224281853,
+          "adjusted_interval": [
+            -0.014855729559620879,
+            0.09510070683118332
+          ]
+        },
+        "terminal": {
+          "gain": 0.042487638467481645,
+          "adjusted_interval": [
+            0.001298972686051726,
+            0.08417212402424294
+          ]
+        }
+      }
+    },
+    "same_history_reassignment": {
+      "identity": {
+        "prefix_checks": 896,
+        "changed_choices": 189,
+        "min_effective": 12,
+        "max_effective": 38,
+        "starts_with_changed_choice": 32,
+        "readouts_moved_sum": 22400
+      },
+      "swap": {
+        "prefix_checks": 896,
+        "changed_choices": 281,
+        "min_effective": 12,
+        "max_effective": 38,
+        "starts_with_changed_choice": 32,
+        "readouts_moved_sum": 22400
+      }
+    },
+    "quadrature_sensitivity": {
+      "total": 32,
+      "same_choice": 32,
+      "maximum_ei_change": 0.0017826365046633846
+    },
+    "calibration_independently_recomputed": true,
+    "mechanism_criteria": {
+      "early": {
+        "all_incremental_contrasts_pass": false,
+        "interaction_pass": true,
+        "statistical_criterion_met_pending_activity": false
+      },
+      "terminal": {
+        "all_incremental_contrasts_pass": false,
+        "interaction_pass": false,
+        "statistical_criterion_met_pending_activity": false
+      }
+    }
+  }
+}

@@ -884,3 +884,7 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 178 completed the ten-report program. The reproducible manuscript evidence package separates gains from changing the optimizer, hindsight structural opportunity, and the held-out paid-pilot results.**
 
 [Numbered report](experiments/0178-p5-benchmark-manuscript-evidence.md)
+
+## Experiment 179 closed
+
+Under controlled Synthetic D composition swaps, XRD correction reduced early regret by 0.014 of the target range versus the matched property-only optimizer. The adjusted interval included zero, and the experiment did not meet the 0.05 practical-gain criterion. [Experiment 179](experiments/0179-p5-synthetic-xrd-composition-correction.md)

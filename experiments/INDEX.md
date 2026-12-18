@@ -180,3 +180,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 176 | [How much does repeated source use shape the headline benchmark comparison?](0176-p5-archived-source-lineage-sensitivity.md) | science_complete |
 | 177 | [Did weak structural reassignment controls explain the unresolved benchmark comparisons?](0177-p5-archived-pairing-control-activity.md) | science_complete |
 | 178 | [Which claims are supported by the archived materials-optimization benchmark?](0178-p5-benchmark-manuscript-evidence.md) | science_complete |
+| 179 | [Does acquired XRD improve optimization under synthetic composition errors?](0179-p5-synthetic-xrd-composition-correction.md) | science_complete |

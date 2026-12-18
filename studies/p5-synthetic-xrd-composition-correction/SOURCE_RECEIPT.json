@@ -1,0 +1,826 @@
+{
+  "source_file": "p4-synthetic-d-pima-pairing/runs/input/validation.npz",
+  "source_sha256": "dc8227bd7d4ab725854f8ae4620de30085bb939e9362f8b16a126be25c033f24",
+  "source_manifest_sha256": "37adf8bc2e5dfae887011672ccee184cb04ef947ef2a505cc46a18e71d814922",
+  "published_source_pin": "https://github.com/jonmui28/P5/blob/main/studies/p5-frozen-property-free-pima/input_receipt.json",
+  "prepared_sha256": "4d1748e3ccdad988ba5f3b2c14de3073d8e6b01b8b68ac6ad81bf93947c43857",
+  "array_shapes": {
+    "command_x": [
+      80,
+      3
+    ],
+    "command_source_ids": [
+      80
+    ],
+    "calibration_source_ids": [
+      97
+    ],
+    "achieved_for_command": [
+      2,
+      80
+    ],
+    "achieved_y": [
+      8,
+      80
+    ],
+    "achieved_spectra": [
+      8,
+      80,
+      281
+    ],
+    "contrast_direction": [
+      3
+    ],
+    "starts": [
+      8,
+      4,
+      12
+    ],
+    "world_ids": [
+      8
+    ],
+    "achieved_features": [
+      8,
+      80,
+      2
+    ],
+    "nominal_features": [
+      8,
+      80,
+      2
+    ],
+    "feature_gradient_e": [
+      8,
+      2
+    ],
+    "feature_residual_covariance": [
+      8,
+      2,
+      2
+    ]
+  },
+  "worlds": [
+    {
+      "attempt": 0,
+      "id": "tuned-d-01",
+      "phase_seed": "10039555851483996670",
+      "property_seed": "7969323592026742308",
+      "start_seed": 325591779,
+      "start_seed_retries": 1
+    },
+    {
+      "attempt": 0,
+      "id": "tuned-d-02",
+      "phase_seed": "1553458697627591386",
+      "property_seed": "5854238420849710941",
+      "start_seed": 325591772,
+      "start_seed_retries": 0
+    },
+    {
+      "attempt": 0,
+      "id": "tuned-d-03",
+      "phase_seed": "12398877892670747101",
+      "property_seed": "6947416482868065",
+      "start_seed": 325591773,
+      "start_seed_retries": 0
+    },
+    {
+      "attempt": 0,
+      "id": "tuned-d-04",
+      "phase_seed": "9536423939857769690",
+      "property_seed": "7468001040323470417",
+      "start_seed": 325591782,
+      "start_seed_retries": 1
+    },
+    {
+      "attempt": 0,
+      "id": "tuned-d-05",
+      "phase_seed": "10724160862472384314",
+      "property_seed": "13654453808863985461",
+      "start_seed": 325591775,
+      "start_seed_retries": 0
+    },
+    {
+      "attempt": 0,
+      "id": "tuned-d-06",
+      "phase_seed": "13765404931277519397",
+      "property_seed": "430615616579676634",
+      "start_seed": 325591776,
+      "start_seed_retries": 0
+    },
+    {
+      "attempt": 0,
+      "id": "tuned-d-07",
+      "phase_seed": "14253703967239275835",
+      "property_seed": "4630193397155686003",
+      "start_seed": 325591777,
+      "start_seed_retries": 0
+    },
+    {
+      "attempt": 0,
+      "id": "tuned-d-08",
+      "phase_seed": "12461485264430128529",
+      "property_seed": "14584532722676250629",
+      "start_seed": 325591778,
+      "start_seed_retries": 0
+    }
+  ],
+  "conditions": [
+    "identity",
+    "swap"
+  ],
+  "selectable_original_rows": [
+    4,
+    5,
+    8,
+    11,
+    13,
+    14,
+    16,
+    19,
+    20,
+    22,
+    25,
+    35,
+    36,
+    38,
+    40,
+    41,
+    43,
+    44,
+    48,
+    50,
+    53,
+    55,
+    56,
+    59,
+    61,
+    67,
+    70,
+    71,
+    75,
+    88,
+    94,
+    95,
+    96,
+    97,
+    100,
+    101,
+    103,
+    104,
+    105,
+    106,
+    107,
+    109,
+    110,
+    111,
+    112,
+    113,
+    115,
+    116,
+    117,
+    119,
+    120,
+    121,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    136,
+    137,
+    138,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    150,
+    151,
+    152,
+    155,
+    163,
+    167,
+    168,
+    171
+  ],
+  "calibration_original_rows": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    9,
+    10,
+    12,
+    15,
+    17,
+    18,
+    21,
+    23,
+    24,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    37,
+    39,
+    42,
+    45,
+    46,
+    47,
+    49,
+    51,
+    52,
+    54,
+    57,
+    58,
+    60,
+    62,
+    63,
+    64,
+    65,
+    66,
+    68,
+    69,
+    72,
+    73,
+    74,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    89,
+    90,
+    91,
+    92,
+    93,
+    98,
+    99,
+    102,
+    108,
+    114,
+    118,
+    122,
+    132,
+    133,
+    134,
+    135,
+    139,
+    140,
+    149,
+    153,
+    154,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    164,
+    165,
+    166,
+    169,
+    170,
+    172,
+    173,
+    174,
+    175,
+    176
+  ],
+  "unordered_source_pairs": [
+    [
+      112,
+      131
+    ],
+    [
+      36,
+      113
+    ],
+    [
+      11,
+      151
+    ],
+    [
+      109,
+      41
+    ],
+    [
+      105,
+      44
+    ],
+    [
+      141,
+      119
+    ],
+    [
+      120,
+      121
+    ],
+    [
+      136,
+      115
+    ],
+    [
+      129,
+      150
+    ],
+    [
+      43,
+      110
+    ],
+    [
+      38,
+      100
+    ],
+    [
+      142,
+      59
+    ],
+    [
+      14,
+      101
+    ],
+    [
+      25,
+      155
+    ],
+    [
+      40,
+      128
+    ],
+    [
+      88,
+      143
+    ],
+    [
+      137,
+      138
+    ],
+    [
+      144,
+      75
+    ],
+    [
+      22,
+      116
+    ],
+    [
+      71,
+      171
+    ],
+    [
+      167,
+      145
+    ],
+    [
+      55,
+      111
+    ],
+    [
+      5,
+      146
+    ],
+    [
+      35,
+      103
+    ],
+    [
+      70,
+      106
+    ],
+    [
+      48,
+      123
+    ],
+    [
+      61,
+      163
+    ],
+    [
+      13,
+      148
+    ],
+    [
+      67,
+      95
+    ],
+    [
+      147,
+      124
+    ],
+    [
+      53,
+      96
+    ],
+    [
+      168,
+      20
+    ],
+    [
+      16,
+      125
+    ],
+    [
+      107,
+      126
+    ],
+    [
+      8,
+      127
+    ],
+    [
+      152,
+      94
+    ],
+    [
+      130,
+      19
+    ],
+    [
+      104,
+      50
+    ],
+    [
+      117,
+      4
+    ],
+    [
+      97,
+      56
+    ]
+  ],
+  "nominal_geometry_rule": "Split lattice graph into runs along (2,-2,0) on the integer /40 grid. Pair adjacent rows starting at each run's lowest first fraction.",
+  "starts": {
+    "algorithm": "PCG64 first-site permutation then Euclidean maximin, distance rounded to 12 decimals and lowest ordinal ties, reject repeated memberships",
+    "seed_entropy_per_world": [
+      [
+        17920261218,
+        0
+      ],
+      [
+        17920261218,
+        1
+      ],
+      [
+        17920261218,
+        2
+      ],
+      [
+        17920261218,
+        3
+      ],
+      [
+        17920261218,
+        4
+      ],
+      [
+        17920261218,
+        5
+      ],
+      [
+        17920261218,
+        6
+      ],
+      [
+        17920261218,
+        7
+      ]
+    ],
+    "starts_per_world": 4,
+    "counted_per_start": 12,
+    "ordered_starts_sha256": "175a0186fbc1b98b4706d31010e77236985362f907bc79c5236b87dd3ed7d53f"
+  },
+  "offset_distribution_at_pct": {
+    "identity": {
+      "0": 80
+    },
+    "swap": {
+      "-5": 40,
+      "+5": 40
+    }
+  },
+  "maximum_assays": 40,
+  "regret_endpoints": {
+    "early": [
+      13,
+      20
+    ],
+    "terminal": 40
+  },
+  "calibration": {
+    "available_reference_rows_per_world": 97,
+    "property_values_used": false,
+    "paid_structure": "two scores from centered raw diffraction PCA, fit separately within a world on the 97 disjoint references",
+    "forward_regression": "affine score regression on ((x0-x1)/2, x2); its first slope is the response to the directional offset",
+    "covariance": "0.75 empirical residual covariance + 0.25 same-trace isotropic shrinkage; isotropic variance floor 1e-12",
+    "assumption": "External property-blind known-composition diffraction calibration for each simulated world.",
+    "held_out_diagnostics": [
+      {
+        "world_id": "tuned-d-01",
+        "affine_coefficients": [
+          [
+            0.031023471617095164,
+            0.07868655690769483
+          ],
+          [
+            -0.3094010486225661,
+            0.09863179018042756
+          ],
+          [
+            -0.09303887067377906,
+            -0.20255436523767018
+          ]
+        ],
+        "pca_reference_singular_values": [
+          0.7740497757406571,
+          0.6357113673832128
+        ],
+        "implied_offset_sd_fraction": 0.12103285470035044,
+        "identity": {
+          "mae_at_pct": 8.802857441490456,
+          "rmse_at_pct": 10.980828068636251,
+          "bias_at_pct": -0.6490379877202147,
+          "nominal_only_mae_at_pct": 0.0
+        },
+        "swap": {
+          "mae_at_pct": 8.802857441490458,
+          "rmse_at_pct": 10.980828068636251,
+          "bias_at_pct": -0.6490379877202151,
+          "nominal_only_mae_at_pct": 5.0,
+          "estimated_sign_matches_swap_fraction": 0.6625
+        }
+      },
+      {
+        "world_id": "tuned-d-02",
+        "affine_coefficients": [
+          [
+            -0.08967851744515648,
+            0.035737410753848016
+          ],
+          [
+            0.13391062874512494,
+            0.22761111128368816
+          ],
+          [
+            0.2401700289844149,
+            -0.08507765641421867
+          ]
+        ],
+        "pca_reference_singular_values": [
+          0.7566221791518545,
+          0.551365370957726
+        ],
+        "implied_offset_sd_fraction": 0.1062143272410581,
+        "identity": {
+          "mae_at_pct": 8.826719160217053,
+          "rmse_at_pct": 11.156074226524607,
+          "bias_at_pct": -0.053252574081840906,
+          "nominal_only_mae_at_pct": 0.0
+        },
+        "swap": {
+          "mae_at_pct": 8.826719160217054,
+          "rmse_at_pct": 11.156074226524607,
+          "bias_at_pct": -0.053252574081841315,
+          "nominal_only_mae_at_pct": 5.0,
+          "estimated_sign_matches_swap_fraction": 0.675
+        }
+      },
+      {
+        "world_id": "tuned-d-03",
+        "affine_coefficients": [
+          [
+            0.07106674194336263,
+            0.06167839163340403
+          ],
+          [
+            -0.1882897241001131,
+            0.2191113923407627
+          ],
+          [
+            -0.19343458330395494,
+            -0.15340670376116536
+          ]
+        ],
+        "pca_reference_singular_values": [
+          0.6951320049642812,
+          0.6577117437752619
+        ],
+        "implied_offset_sd_fraction": 0.11924330589234285,
+        "identity": {
+          "mae_at_pct": 10.529295931490342,
+          "rmse_at_pct": 12.49522186261807,
+          "bias_at_pct": 2.0718008281735507,
+          "nominal_only_mae_at_pct": 0.0
+        },
+        "swap": {
+          "mae_at_pct": 10.529295931490342,
+          "rmse_at_pct": 12.49522186261807,
+          "bias_at_pct": 2.071800828173551,
+          "nominal_only_mae_at_pct": 5.0,
+          "estimated_sign_matches_swap_fraction": 0.5875
+        }
+      },
+      {
+        "world_id": "tuned-d-04",
+        "affine_coefficients": [
+          [
+            -0.10485417094061732,
+            0.02481756015501468
+          ],
+          [
+            0.05530968700922961,
+            0.2269223871709643
+          ],
+          [
+            0.2769807606230486,
+            -0.056475999810731675
+          ]
+        ],
+        "pca_reference_singular_values": [
+          0.8268751209014548,
+          0.5658782408379811
+        ],
+        "implied_offset_sd_fraction": 0.15259375412792942,
+        "identity": {
+          "mae_at_pct": 10.690619102098724,
+          "rmse_at_pct": 13.175788520315304,
+          "bias_at_pct": 0.28692710125269294,
+          "nominal_only_mae_at_pct": 0.0
+        },
+        "swap": {
+          "mae_at_pct": 10.690619102098726,
+          "rmse_at_pct": 13.175788520315304,
+          "bias_at_pct": 0.28692710125269294,
+          "nominal_only_mae_at_pct": 5.0,
+          "estimated_sign_matches_swap_fraction": 0.6125
+        }
+      },
+      {
+        "world_id": "tuned-d-05",
+        "affine_coefficients": [
+          [
+            -0.07538003757872085,
+            0.04800452299072445
+          ],
+          [
+            0.21655987278726554,
+            0.1862121510406735
+          ],
+          [
+            0.20581209370373224,
+            -0.11880383023360337
+          ]
+        ],
+        "pca_reference_singular_values": [
+          0.7883164512575735,
+          0.5414348743523497
+        ],
+        "implied_offset_sd_fraction": 0.11369503795122494,
+        "identity": {
+          "mae_at_pct": 9.143328969425513,
+          "rmse_at_pct": 11.315433316961517,
+          "bias_at_pct": 2.8703610190329845,
+          "nominal_only_mae_at_pct": 0.0
+        },
+        "swap": {
+          "mae_at_pct": 9.143328969425514,
+          "rmse_at_pct": 11.315433316961517,
+          "bias_at_pct": 2.8703610190329845,
+          "nominal_only_mae_at_pct": 5.0,
+          "estimated_sign_matches_swap_fraction": 0.675
+        }
+      },
+      {
+        "world_id": "tuned-d-06",
+        "affine_coefficients": [
+          [
+            -0.07441412192627321,
+            0.05705279662929413
+          ],
+          [
+            0.22828298302192412,
+            0.21257148346125035
+          ],
+          [
+            0.20372340548862686,
+            -0.1415275998971831
+          ]
+        ],
+        "pca_reference_singular_values": [
+          0.8014143929972629,
+          0.5999779611279203
+        ],
+        "implied_offset_sd_fraction": 0.10057860988849444,
+        "identity": {
+          "mae_at_pct": 8.0606720250579,
+          "rmse_at_pct": 9.487502106909183,
+          "bias_at_pct": 0.3177937173264472,
+          "nominal_only_mae_at_pct": 0.0
+        },
+        "swap": {
+          "mae_at_pct": 8.0606720250579,
+          "rmse_at_pct": 9.487502106909183,
+          "bias_at_pct": 0.3177937173264471,
+          "nominal_only_mae_at_pct": 5.0,
+          "estimated_sign_matches_swap_fraction": 0.65
+        }
+      },
+      {
+        "world_id": "tuned-d-07",
+        "affine_coefficients": [
+          [
+            -0.08947832216357487,
+            0.03905781966675296
+          ],
+          [
+            0.12191462503558001,
+            0.20308263491027223
+          ],
+          [
+            0.2391912898626101,
+            -0.09471061672434192
+          ]
+        ],
+        "pca_reference_singular_values": [
+          0.7657031899173565,
+          0.5565034752268501
+        ],
+        "implied_offset_sd_fraction": 0.1576593182514403,
+        "identity": {
+          "mae_at_pct": 10.410830307450688,
+          "rmse_at_pct": 12.98739669961283,
+          "bias_at_pct": -1.788021821954497,
+          "nominal_only_mae_at_pct": 0.0
+        },
+        "swap": {
+          "mae_at_pct": 10.410830307450688,
+          "rmse_at_pct": 12.98739669961283,
+          "bias_at_pct": -1.788021821954497,
+          "nominal_only_mae_at_pct": 5.0,
+          "estimated_sign_matches_swap_fraction": 0.6125
+        }
+      },
+      {
+        "world_id": "tuned-d-08",
+        "affine_coefficients": [
+          [
+            -0.08930547167644282,
+            0.02621626048536369
+          ],
+          [
+            -0.12750265334802593,
+            -0.23345151452148466
+          ],
+          [
+            0.229300730754803,
+            -0.07756241587595558
+          ]
+        ],
+        "pca_reference_singular_values": [
+          0.6788481347999388,
+          0.5698314386652218
+        ],
+        "implied_offset_sd_fraction": 0.10174976339600689,
+        "identity": {
+          "mae_at_pct": 7.9360255038093435,
+          "rmse_at_pct": 9.898182221773974,
+          "bias_at_pct": 0.027238266187885433,
+          "nominal_only_mae_at_pct": 0.0
+        },
+        "swap": {
+          "mae_at_pct": 7.936025503809343,
+          "rmse_at_pct": 9.898182221773974,
+          "bias_at_pct": 0.027238266187885884,
+          "nominal_only_mae_at_pct": 5.0,
+          "estimated_sign_matches_swap_fraction": 0.625
+        }
+      }
+    ],
+    "diagnostic_only": "Calibration diagnostics never select a world, start, hyperparameter, or campaign arm."
+  },
+  "observation_boundary": "Choose nominal command; reveal the paired raw spectrum/derived feature and archived reward of that condition's realized row. Keep the mapping and all unselected tuples in the evaluator.",
+  "reference_note": "The offset is a synthetic permutation of the exact 80 archived tuples. Achievable compositions, spectra, rewards and optimum are identical between conditions."
+}

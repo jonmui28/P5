@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 178: Which claims are supported by the archived materials-optimization benchmark?](0178-p5-benchmark-manuscript-evidence.md)
+[Experiment 179: Does acquired XRD improve optimization under synthetic composition errors?](0179-p5-synthetic-xrd-composition-correction.md)
 
 Recorded status: `science_complete`.
 

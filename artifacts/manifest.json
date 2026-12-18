@@ -3,6 +3,14 @@
   "client_date": "2026-12-05",
   "archives": [
     {
+      "path": "artifacts/p5-experiment-0179-p5-synthetic-xrd-composition-correction.zip",
+      "bytes": 4612440,
+      "sha256": "30565a4ba5dbd9ff9ca9b9e3e53259dd545fea4776a38eeff664f53d918c67da",
+      "source_path": "studies/p5-synthetic-xrd-composition-correction",
+      "zip_crc_verified": true,
+      "publication_receipt": "runs/_publication/fd8d2e97e0cbf50bd5abb39b9c231c3a600f4b441b75e70bcf4a16d1414f0c7b.json"
+    },
+    {
       "path": "artifacts/p5-experiment-0064-planning-locust-1024-part-01.zip",
       "bytes": 16959808,
       "sha256": "125b149539f23959fdaa35bcd8797f2bfe96f5d88bdaf79c2e508511bc8e458d",
@@ -16278,5 +16286,5 @@
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 75,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "75/75 archives verified against GitHub Git objects."
+  "status": "Legacy backup verification covers previously recorded archives. Experiment 179 uses its separately verified publication receipt."
 }

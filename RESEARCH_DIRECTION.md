@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 161 closed
+
+**Experiment 161 completed. Structural weighting of paid property contrasts changed selections without establishing practical regret gains.**
+
+[Numbered report](experiments/0161-p5-structure-weighted-property-contrasts.md)
+
 ## Experiment 160 closed
 
 **Experiment 160 completed. Paid structural calibration of exploration uncertainty did not establish a practical regret gain.**

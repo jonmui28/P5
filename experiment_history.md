@@ -758,3 +758,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 160 completed. Paid structural calibration of exploration uncertainty did not establish a practical regret gain.**
 
 [Numbered report](experiments/0160-p5-structural-confidence-calibration.md)
+
+
+## Experiment 161 closed
+
+**Experiment 161 completed. Structural weighting of paid property contrasts changed selections without establishing practical regret gains.**
+
+[Numbered report](experiments/0161-p5-structure-weighted-property-contrasts.md)

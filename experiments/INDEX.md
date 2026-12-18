@@ -162,3 +162,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 158 | [Can measured lattice direction guide composition steps around a promising recipe?](0158-p5-structure-tangent-steps.md) | science_complete |
 | 159 | [Can paid structural readouts help direct exploration away from repetitive neighborhoods?](0159-p5-structural-repeat-avoidance.md) | science_complete |
 | 160 | [Can structural surprise improve uncertainty-aware composition search?](0160-p5-structural-confidence-calibration.md) | science_complete |
+| 161 | [Can similar paid structures identify a transferable trend in property differences?](0161-p5-structure-weighted-property-contrasts.md) | science_complete |

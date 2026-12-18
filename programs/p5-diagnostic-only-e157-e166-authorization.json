@@ -19,7 +19,7 @@
   ],
   "endpoint": "Confirmed simple regret at assay 40 and mean regret across assays 13–20, with 12 counted initial compositions and a matched ordered pilot.",
   "status": "planning",
-  "next_experiment": 161,
+  "next_experiment": 162,
   "experiments": [
     {
       "number": 157,
@@ -92,6 +92,24 @@
       "report": "experiments/0160-p5-structural-confidence-calibration.md",
       "post_run_audit_sha256": "1298796a812c057652d3a9a9758e17fc974a646ff67c8d29b64e35431b198003",
       "closed_at": "2026-12-18T09:57:04+00:00"
+    },
+    {
+      "number": 161,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T09:58:34+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "fd7d5ca6fbed9e3bc6043814322be049af208e6e56c446b30458e9fc4e1870ba",
+      "registration_sha256": "dd633bebf52394dff9e2b088645f66d0ec27c2ff6293e436cd03cb5690d83f7d",
+      "jobs": [
+        {
+          "id": "193188",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T09:58:34+00:00"
+        }
+      ],
+      "report": "experiments/0161-p5-structure-weighted-property-contrasts.md",
+      "post_run_audit_sha256": "aa871978a98d443e6467304df60e06a0173ba07d0fafb7d5779f2f100f6a5f2d",
+      "closed_at": "2026-12-18T10:00:28+00:00"
     }
   ]
 }

@@ -1,0 +1,7 @@
+# Experiment 161 independent result review
+
+Locust job 193188 completed with exit 0:0 and matched the locked plan, steering, and source tapes. I reproduced the observations and confirmed regret in 480 paths, 1,344 fresh recipe EI choices, 48 inherited AFLOW reference paths, 2,688 same-history trace rows, 135 independent model proposals, and all 24 adjusted intervals. [Execution receipt](execution_receipt.json) · [Registration](registration.json) · [Independent audit](independent_audit.json)
+
+Neither regret window met the registered efficacy criterion in any archive. Against the matched property-only trend, the terminal gains were +5.93 meV/atom [0.00, 21.28] on MAX carbides, −3.83 [−13.33, 3.33] on Castelli, and −11.24 [−58.66, 29.88] on AFLOW. In AFLOW, the terminal gain over ordinary recipe EI was +47.47 [−71.05, 198.53], with an adverse early point estimate of −13.10 [−57.01, 26.91]. Positive gains mean lower regret for the structurally weighted trend. [Paired assessment](assessment.json)
+
+The structurally weighted trend changed 238/672, 164/672, and 669/1,344 choices relative to recipe EI on matched histories, respectively. The paired structural reassignments accounted for fewer differences, with 33, 24, and 98 qualifying changes. These exceeded the five-step within-start criterion on 0/24 MAX, 0/24 Castelli, and 2/48 AFLOW starts. The intervention altered many choices after changing the mean, while the evidence for benefit specific to the measured structural weighting remained unresolved. [Independent audit](independent_audit.json)

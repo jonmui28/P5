@@ -66,6 +66,12 @@ Experiment 124 tested shared and scan-specific spectral factors and evaluated hi
 
 Judge feasible plans by their archive, paid information, matched controls, and room for a practical regret gain. A pilot score, coverage diagnostic that the policy can safely handle, forecast score, or next-assay metric cannot veto a feasible campaign. The six-sample rule in E99 missed a measured pool where always using XRD improved regret. Audit false negatives before proposing any diagnostic as a decision rule. Confirmed campaign regret remains the efficacy measure. [Researcher guidance](studies/p5-paid-anchor-portfolio/STEERING.md)
 
+## Experiment 161 closed
+
+**Experiment 161 completed. Structural weighting of paid property contrasts changed selections without establishing practical regret gains.**
+
+[Numbered report](experiments/0161-p5-structure-weighted-property-contrasts.md)
+
 ## Experiment 160 closed
 
 **Experiment 160 completed. Paid structural calibration of exploration uncertainty did not establish a practical regret gain.**

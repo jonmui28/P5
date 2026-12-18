@@ -167,3 +167,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 163 | [Can compatible paid structures identify worthwhile composition interpolants?](0163-p5-structure-compatible-interpolation.md) | science_complete |
 | 164 | [Does the structure-supervised forest gain survive fresh AFLOW starts and other archives?](0164-p5-forest-fresh-start-transfer.md) | science_complete |
 | 165 | [Does the repeat-avoidance policy improve regret with fresh starts and across calculated sources?](0165-p5-repeat-avoidance-fresh-transfer.md) | science_complete |
+| 166 | [Can completed assay blocks guide the allocation of structure-aware exploration?](0166-p5-paid-block-exploration-allocation.md) | science_complete |

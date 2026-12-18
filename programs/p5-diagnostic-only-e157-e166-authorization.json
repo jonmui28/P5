@@ -18,8 +18,8 @@
     "Use the result to design the next experiment"
   ],
   "endpoint": "Confirmed simple regret at assay 40 and mean regret across assays 13–20, with 12 counted initial compositions and a matched ordered pilot.",
-  "status": "planning",
-  "next_experiment": 166,
+  "status": "complete",
+  "next_experiment": null,
   "experiments": [
     {
       "number": 157,
@@ -182,6 +182,24 @@
       "report": "experiments/0165-p5-repeat-avoidance-fresh-transfer.md",
       "post_run_audit_sha256": "de02b117de54692b0662f74b3317ac0a0a95b6dd177e0c33c0a3bc3cb5d80883",
       "closed_at": "2026-12-18T10:19:53+00:00"
+    },
+    {
+      "number": 166,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T10:21:26+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "507848681061c84ebf8bf0f9d3816a258b1e2b7b2cf47cdd9aec8efd25c71fd4",
+      "registration_sha256": "a530e102bf2c8c33abee90e0a0e8d77d0a1fb93267fefe5c3d63adf403812bb3",
+      "jobs": [
+        {
+          "id": "193198",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T10:21:27+00:00"
+        }
+      ],
+      "report": "experiments/0166-p5-paid-block-exploration-allocation.md",
+      "post_run_audit_sha256": "023b6a0d6dd71bdd1920dcd37a5622d640dd05133d7c59c015cee5ba62303812",
+      "closed_at": "2026-12-18T10:24:23+00:00"
     }
   ]
 }

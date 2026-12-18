@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 166 closed
+
+**Experiment 166 completed the ten-experiment run. Adaptation from completed assay blocks did not establish a practical structural regret gain.**
+
+[Numbered report](experiments/0166-p5-paid-block-exploration-allocation.md)
+
 ## Experiment 165 closed
 
 **Experiment 165 completed. Repeat avoidance left the fresh-start AFLOW gain unresolved and increased regret in the d-block and main-group chemistry stratum.**

@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 166 completed the ten-experiment run. Adaptation from completed assay blocks did not establish a practical structural regret gain.**
+
+- [Numbered report](experiments/0166-p5-paid-block-exploration-allocation.md)
+
 **Experiment 165 completed. Repeat avoidance left the fresh-start AFLOW gain unresolved and increased regret in the d-block and main-group chemistry stratum.**
 
 - [Numbered report](experiments/0165-p5-repeat-avoidance-fresh-transfer.md)

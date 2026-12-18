@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 165: Does the repeat-avoidance policy improve regret with fresh starts and across calculated sources?](0165-p5-repeat-avoidance-fresh-transfer.md)
+[Experiment 166: Can completed assay blocks guide the allocation of structure-aware exploration?](0166-p5-paid-block-exploration-allocation.md)
 
 Recorded status: `science_complete`.
 

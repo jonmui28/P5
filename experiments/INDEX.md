@@ -166,3 +166,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 162 | [Can acquired structure guide composition partitions in a reward regression forest?](0162-p5-structure-supervised-forest.md) | science_complete |
 | 163 | [Can compatible paid structures identify worthwhile composition interpolants?](0163-p5-structure-compatible-interpolation.md) | science_complete |
 | 164 | [Does the structure-supervised forest gain survive fresh AFLOW starts and other archives?](0164-p5-forest-fresh-start-transfer.md) | science_complete |
+| 165 | [Does the repeat-avoidance policy improve regret with fresh starts and across calculated sources?](0165-p5-repeat-avoidance-fresh-transfer.md) | science_complete |

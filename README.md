@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 165 completed. Repeat avoidance left the fresh-start AFLOW gain unresolved and increased regret in the d-block and main-group chemistry stratum.**
+
+- [Numbered report](experiments/0165-p5-repeat-avoidance-fresh-transfer.md)
+
 **Experiment 164 completed. A fresh-start AFLOW forest comparison left the incremental structural gain unresolved.**
 
 - [Numbered report](experiments/0164-p5-forest-fresh-start-transfer.md)

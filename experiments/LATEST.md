@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 164: Does the structure-supervised forest gain survive fresh AFLOW starts and other archives?](0164-p5-forest-fresh-start-transfer.md)
+[Experiment 165: Does the repeat-avoidance policy improve regret with fresh starts and across calculated sources?](0165-p5-repeat-avoidance-fresh-transfer.md)
 
 Recorded status: `science_complete`.
 

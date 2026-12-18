@@ -1,0 +1,53 @@
+{
+  "publication_number": 140,
+  "archives": {
+    "artifacts/p5-experiment-0140-p5-sqs-observation-leverage.zip": "1886daf7665eb3ae491134b08fee58467a08e6454c8076cd86c94c78b11916d6"
+  },
+  "primary_paper_doi": "10.1039/D4TA00982G",
+  "raw_source_doi": "10.5281/zenodo.10854500",
+  "raw_source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "publisher_source_md5": "4754d35ac163bb8804ef2f24ace659f7",
+  "raw_projection": "published, receipt-bound exact selected source strings rather than full archive download",
+  "published_member_sha256": {
+    "registration.json": "040b5d5d1da5614effea64241b3f654f62d7affbf7c79c0f70c607b92060d333",
+    "input_receipt.json": "a2a4653d080e755eceff843d8b3ff1b25705230341725102bd34c8d4478d5216",
+    "nominal_input_receipt.json": "56bd10b6068d0047ad840edcc81677cf87cfd03b42ac15d8317d0be1b45a066b",
+    "nominal_roster.json": "412183284c4de839c8e1252db561d533a7875c7ce9cff298e5f01030f15ab7b8",
+    "source_nominal_qualification.json": "75011b865c272489c063145048401534033bb235286e5a7c13b30c253ed9a887",
+    "geometry_preflight.json": "901969bbd87c4e268c71959d2f93808dfe6a72bd611c67b511dbecf80cfbb36b",
+    "headroom.json": "54ae89d87d33e9a7d553aa2601eb9f5886df6ffec2a438a003ed1f64a61e37bb",
+    "campaign.json": "016e33f5b06894419a323434e10433caf5b782d9dbdaf768ae361d018fa242d5",
+    "selected_source_rows_receipt.json": "8bf9f6f0e5c0d1e829562f9712c3cc92287665aaed0d6759a9f938f55b58ff97",
+    "nominal.npz": "5f1d391d55c8f93a927edcf43ba46844f30d93e00f38c09a69365417f3e9dd3a",
+    "development.npz": "bc0b06c71dfd8546bdd09648e3a94f6c149d3e42e6e2248e3cd926f56078552a",
+    "radii_receipt.json": "1ad29ae71b4638ff83b9fac13cf00adf61fd87f6316b8e138f51b0372ffd79ce",
+    "selected_source_rows.csv.gz": "c1fa3e3e2e41f87e8424f7225d40971936ae92a03d227e626678ca7a0aa4bbc4",
+    "PLAN_REVIEW.md": "8d0e226eb114ccd1d8ea68ee8ec01518a6c71e5cacfb6a1f915bd879cb9fc8a2",
+    "displacement.py": "b9282495ac383fbaa1ad0414731909cb3fbe0c134f124780c386f32ce56bb7b0",
+    "worker.py": "22cbc59c5e03802f3b74db0b7ab753cfc9791a4076267a5a4652f3d85d893874"
+  },
+  "rows": 975,
+  "reserved_starts": 24,
+  "counted_start_size": 12,
+  "registered_full_panel_sha256": "cb380299a6b31adbe4401b8811118c622d0fe4b190f924f5d2667bc47d26986e",
+  "reserved_parent_sha256": "3e90e42b425f940a0a1da20f580dfe953e513e334034c6949158fc02ad90f928",
+  "nominal_sha256": "ff77f0326d9ae67e60b2bb10783ff70a840a9c2776f104937556b49b72c9f239",
+  "evaluation_sha256": "7144725c6969e82dec89381ae1617b3af0ee8a74ce90d5ec76d07adc2642a598",
+  "geometry_file": "sqs_displacement_geometry_features.npz",
+  "geometry_sha256": "8621884d1eafb1261ab308c57f9109aa2d6ed94ed9f51f700aeac496119084bc",
+  "elemental_composition_order": [
+    "Al",
+    "Co",
+    "Cr",
+    "Cu",
+    "Fe",
+    "Mn",
+    "Ni",
+    "Si"
+  ],
+  "nominal_proxy": "covalent-radius CV from exact nominal atom fractions and archived Cordero radii",
+  "property": "published signed Ef_per_atom in eV/atom times -1000, maximized in meV/atom",
+  "nonaffine_displacement": "initial-to-relaxed source-ordered fractional shifts, translation-free periodic pair RMS normalized by initial FCC nearest-neighbor distance",
+  "phase": "-1 means no separate paid categorical phase label is supplied",
+  "scope": "One calculated FCC-start 27-atom, 4x4x4 ternary result per recipe, from the Li\u2013Hattrick-Simpers source family"
+}

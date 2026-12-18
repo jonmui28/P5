@@ -19,7 +19,7 @@
   ],
   "endpoint": "Confirmed simple regret at assay 40 and mean regret across assays 13–20, with 12 counted initial compositions and a matched ordered pilot.",
   "status": "planning",
-  "next_experiment": 165,
+  "next_experiment": 166,
   "experiments": [
     {
       "number": 157,
@@ -164,6 +164,24 @@
       "report": "experiments/0164-p5-forest-fresh-start-transfer.md",
       "post_run_audit_sha256": "180342b9aa7259e71010b6af5ec791920ff8e9146b70d68eb7c4c07ce8c71c65",
       "closed_at": "2026-12-18T10:17:06+00:00"
+    },
+    {
+      "number": 165,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T10:18:31+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "4c123840020aecb887a27fa1d25ae316cc7951e80ba3e4ad8e8ca3fc03c43403",
+      "registration_sha256": "58898f023f55710bfc2ffcb4e7a776072b4c61e3527ba87d8c21180c7e58639a",
+      "jobs": [
+        {
+          "id": "193197",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T10:18:31+00:00"
+        }
+      ],
+      "report": "experiments/0165-p5-repeat-avoidance-fresh-transfer.md",
+      "post_run_audit_sha256": "de02b117de54692b0662f74b3317ac0a0a95b6dd177e0c33c0a3bc3cb5d80883",
+      "closed_at": "2026-12-18T10:19:53+00:00"
     }
   ]
 }

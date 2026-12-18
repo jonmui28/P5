@@ -16,6 +16,10 @@ Every future P5 experiment uses existing publicly accessible calculated data and
 
 Use eligible held-out groups to evaluate whether early structural information predicts a campaign advantage over composition-only selection. Treat static ranking, shortlist enrichment and structural-map accuracy as mechanism diagnostics. Qualify adaptive replays on data eligibility, structural observations that the policy can obtain within the assay budget, the information boundary, matched budgets and controls, and room for a practical gain at a registered regret endpoint. Adapt the policy or qualify a different archive when the exact candidate cohort cannot supply the required structural observations. [Dataset-fit instructions](agent_instructions.md#verify-the-dataset-can-supply-the-required-structural-observations) Judge the comparison by complete confirmed regret curves including observations 13–20 and 40. When eligible public archives lack the coverage or variation required to test a condition, document the evidence gap.
 
+## XRD-guided repeat-assay preflight
+
+The repeat-versus-explore optimizer and counted-assay evaluator passed eleven software checks. The fixed-temperature GPSS raw-data audit found one impedance sweep in every one of 167 already-used lots. The current public calculated sources lack independent same-specimen repeats. The campaign awaits a source that qualifies or an explicitly approved synthetic repeat-noise intervention. [Preflight and source audit](studies/p5-xrd-repeat-assay-preflight/FINDINGS.md) · [Independent plan review](studies/p5-xrd-repeat-assay-preflight/PLAN_REVIEW.md)
+
 ## Experiment 180 completed
 
 Knowing every candidate’s exact achieved composition improved early regret by 0.004 of the target range over exact paid composition alone. The adjusted upper bound of 0.044 was below the 0.05 practical margin on this optimizer and Synthetic D map. [Experiment 180](experiments/0180-p5-full-map-composition-diagnostic.md)

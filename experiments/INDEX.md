@@ -169,3 +169,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 165 | [Does the repeat-avoidance policy improve regret with fresh starts and across calculated sources?](0165-p5-repeat-avoidance-fresh-transfer.md) | science_complete |
 | 166 | [Can completed assay blocks guide the allocation of structure-aware exploration?](0166-p5-paid-block-exploration-allocation.md) | science_complete |
 | 167 | [How much of the archived regret gain survives a matched structure-free control?](0167-p5-archived-structure-attribution.md) | science_complete |
+| 168 | [How much regret could an ideal post-pilot switch have saved against matched controls?](0168-p5-archived-pilot-switch-ceiling.md) | science_complete |

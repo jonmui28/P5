@@ -8,8 +8,8 @@
   "last_experiment": 168,
   "max_starts": 2,
   "max_plan_review_passes": 3,
-  "status": "planning",
-  "next_experiment": 168,
+  "status": "complete",
+  "next_experiment": null,
   "experiments": [
     {
       "number": 167,
@@ -28,6 +28,24 @@
       "report": "experiments/0167-p5-archived-structure-attribution.md",
       "post_run_audit_sha256": "3ac878cf9bd80c079710fc4e199e663f4fff0f232bb46417990b8ec75cde0d35",
       "closed_at": "2026-12-18T16:58:45+00:00"
+    },
+    {
+      "number": 168,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T17:00:35+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "bd0f4525f9f8127c69e4981d676d1133cb48eccad82f8b4cfcffe8409dd5f69a",
+      "registration_sha256": "ba6e3cad33a0620174540590464b2770cd92897a55b88bc1d1afeb9fe276c6bd",
+      "jobs": [
+        {
+          "id": "193223",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T17:00:36+00:00"
+        }
+      ],
+      "report": "experiments/0168-p5-archived-pilot-switch-ceiling.md",
+      "post_run_audit_sha256": "e65cfe84a1a61bc56778cb9a7ffd5a8bc3cce2167fde86996e90ef7665c68c04",
+      "closed_at": "2026-12-18T17:02:45+00:00"
     }
   ]
 }

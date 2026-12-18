@@ -1,0 +1,44 @@
+{
+  "experiment": 168,
+  "job_id": "193223",
+  "campaign_sha256": "5317c40a46999f3217c0a73a843946751d635874e37cf51064631ed97a904f0a",
+  "manifest_sha256": "df6c688e6ffab04c64830cc0d271651ac73b41b7680050ec20c68afba4bfc767",
+  "cells": 42,
+  "checks": {
+    "bounds_checked": 252,
+    "integer_witnesses_checked": 252,
+    "maximum_primal_dual_discrepancy": 2.842170943040401e-14,
+    "scope_classifier": {
+      "main": {
+        "early_13_20": {
+          "relaxed_bound_below_practical_margin": 35,
+          "feasible_hindsight_pattern_reaches_practical_margin": 7
+        },
+        "assay_40": {
+          "relaxed_bound_below_practical_margin": 29,
+          "feasible_hindsight_pattern_reaches_practical_margin": 13
+        }
+      },
+      "controlled_common": {
+        "early_13_20": {
+          "relaxed_bound_below_practical_margin": 38,
+          "feasible_hindsight_pattern_reaches_practical_margin": 4
+        },
+        "assay_40": {
+          "relaxed_bound_below_practical_margin": 31,
+          "feasible_hindsight_pattern_reaches_practical_margin": 11
+        }
+      },
+      "with_adequate_reassignment": {
+        "early_13_20": {
+          "relaxed_bound_below_practical_margin": 38,
+          "feasible_hindsight_pattern_reaches_practical_margin": 4
+        },
+        "assay_40": {
+          "relaxed_bound_below_practical_margin": 33,
+          "feasible_hindsight_pattern_reaches_practical_margin": 9
+        }
+      }
+    }
+  }
+}

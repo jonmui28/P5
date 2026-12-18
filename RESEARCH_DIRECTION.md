@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 168 closed
+
+**Experiment 168 completed. Hindsight switching against four controls had practical early and terminal opportunities only in the AFLOW archive family. The archived benchmark program is complete.**
+
+[Numbered report](experiments/0168-p5-archived-pilot-switch-ceiling.md)
+
 ## Experiment 167 closed
 
 **Experiment 167 completed. The archive audit found three practical terminal gains against standard EI and zero against the matched property-only optimizer. All three gains against standard EI reused the full AFLOW recipe archive.**

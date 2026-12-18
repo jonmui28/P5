@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 159: Can paid structural readouts help direct exploration away from repetitive neighborhoods?](0159-p5-structural-repeat-avoidance.md)
+[Experiment 160: Can structural surprise improve uncertainty-aware composition search?](0160-p5-structural-confidence-calibration.md)
 
 Recorded status: `science_complete`.
 

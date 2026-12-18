@@ -1,0 +1,147 @@
+{
+  "experiment": 160,
+  "slug": "structural-confidence-calibration",
+  "title": "Can structural surprise improve uncertainty-aware composition search?",
+  "strategy": "strategy_k",
+  "method": "structure_calibration",
+  "ablation_method": "composition_calibration",
+  "parameters": {
+    "ridge": 12.0,
+    "projection_shrinkage": 2.0,
+    "log_variance_limit": 0.35
+  },
+  "banks": {
+    "max_carbide": {
+      "label_key": "phase",
+      "rows": 1298,
+      "starts": 24,
+      "family": "nykiel_strachan_max",
+      "new_scope": true,
+      "single_record": true,
+      "nominal_label_proxy": "majority-metal plus A covalent radii in Å",
+      "publication_number": 138,
+      "publication_zip_sha256": "a14f5797c895bbee4acc5b53d687e4114f8cae45d5f78916aef317ac1508eeb6",
+      "publication_zip": "artifacts/p5-experiment-0138-p5-max-donor-transfer.zip",
+      "nominal_file": "max_carbide_nominal.npz",
+      "evaluation_file": "max_carbide_evaluation.npz",
+      "parent_file": "max_carbide_parent.json",
+      "source_receipt_file": "max_carbide_source_receipt.json",
+      "nominal_sha256": "30d7e9a2117080d4274282916fd5c051705c69f8fd191c93522aa1d7172a3736",
+      "evaluation_sha256": "851f885d89bd77a5c807cea82f5bfca5a074fa9a9dfabbda65920adb7da49f08",
+      "parent_sha256": "51b76fe5358f98f535b676f7d76ac381560ac982ab0f359916ca72c7e6f4b7a2",
+      "source_receipt_sha256": "0cdd8e45d6402e91a6827891d15fe28eeb729372573ad245f5a4678e6c1b9fab",
+      "structure_file": "max_carbide_geometry_features.npz",
+      "structure_sha256": "971c4bf6ace183b53a7bdf43a39ee884793e1ad439da84c0038face381616131",
+      "structure_key": "majority_metal_a_bond_angstrom"
+    },
+    "oxynitride": {
+      "label_key": "phase",
+      "rows": 1378,
+      "starts": 24,
+      "family": "castelli_oxynitride",
+      "new_scope": true,
+      "single_record": true,
+      "nominal_label_proxy": "nominal reference cubic lattice in Å",
+      "publication_number": 139,
+      "publication_zip_sha256": "be81ae5942e59ae7c11a34eb91bc8992dbf1c87c75295ac9f10abd5c2bf50ed4",
+      "publication_zip": "artifacts/p5-experiment-0139-p5-oxynitride-strain-observation.zip",
+      "nominal_file": "oxynitride_nominal.npz",
+      "evaluation_file": "oxynitride_evaluation.npz",
+      "parent_file": "oxynitride_parent.json",
+      "source_receipt_file": "oxynitride_source_receipt.json",
+      "nominal_sha256": "db90bc23a25b7fa95a4906b85e493617dd0aeeef72fd56d99da2bef88a8169a9",
+      "evaluation_sha256": "6cd21de1fb915d059ed104ab7a46a913a647467189e12767d0e071f63d0f6542",
+      "parent_sha256": "6346076576cd48c654aa972c3a4ffcfa8465868e53ce5fc4fd7514ee87ff91dc",
+      "source_receipt_sha256": "758d37ffa37eb5386d884cb6a84e16ffb903c2623b8e27aa1e81e29074b60f94",
+      "structure_file": "oxynitride_geometry_features.npz",
+      "structure_sha256": "5b36f14901012797b5f1d6e70f10f2241df7d3f4d49b806b3904f7c8570af0fc",
+      "structure_key": "cubic_lattice_angstrom"
+    },
+    "aflow": {
+      "label_key": "phase",
+      "rows": 1036,
+      "starts": 48,
+      "family": "aflow",
+      "publication_commit": "4127979b92c8ccb66a74afe088254423e3275370",
+      "publication_number": 146,
+      "publication_zip_sha256": "2204802f3fdef6f18d863bd05d5d48a24c0c86c029b2f4563df7e767df858d47",
+      "publication_zip": "artifacts/p5-experiment-0146-p5-aflow-pilot-selector.zip",
+      "nominal_file": "aflow_nominal.npz",
+      "nominal_sha256": "deb0e7a8200b3b2f119cc8a01da4b37cbc25c725bc1f48d9f7140a84a2ef5c59",
+      "evaluation_file": "aflow_evaluation.npz",
+      "evaluation_sha256": "348e425fa941473b612557e32bc849e0b8da0c87b23717d83982edee5fa2473d",
+      "parent_file": "aflow_parent.json",
+      "parent_sha256": "cd8fcf0eb73684c414016b42ef0244c5f4e28b82641d424a5fa95c053e8f56b2",
+      "structure_file": "aflow_geometry_features.npz",
+      "structure_sha256": "8ff37eac1e903c9f246a292709660ff17c353425f48595a7e25c2470985d4664",
+      "structure_key": "volume_log_ratio"
+    }
+  },
+  "bank_set": [
+    "max_carbide_bank.json",
+    "oxynitride_bank.json"
+  ],
+  "continuous_readout": {
+    "max_carbide": "majority_metal_a_bond_angstrom",
+    "oxynitride": "cubic_lattice_angstrom",
+    "aflow": "volume_log_ratio"
+  },
+  "source_scripts": [
+    "stage_max_carbide.py",
+    "stage_oxynitride.py"
+  ],
+  "primary": [
+    "recipe_ei",
+    "ablation"
+  ],
+  "fixture": "k_calibration_fixture.py",
+  "hypothesis": "Unexpected paid structures may identify regions where the composition GP is systematically more or less uncertain about the property than its stationary covariance implies.",
+  "difference": "Experiment 159 showed an AFLOW advantage over standard EI from altered exploration, with an uncertain incremental effect over matched property-only diversity. This test changes the confidence used by EI at each step while holding reward means, kernels and mixture weights fixed. It relates paid leave-one-out structural surprise to the magnitude of paid reward prediction errors, projects a bounded variance correction using public composition similarities, and compares an equal-capacity composition-only calibration. Forecast quantities are inputs to the policy or diagnostics and do not act as campaign approval or efficacy gates.",
+  "arms": [
+    "recipe_ei",
+    "measured",
+    "nominal",
+    "swapped",
+    "ablation"
+  ],
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "contrasts": [
+    [
+      "measured",
+      "recipe_ei"
+    ],
+    [
+      "measured",
+      "nominal"
+    ],
+    [
+      "measured",
+      "swapped"
+    ],
+    [
+      "measured",
+      "ablation"
+    ]
+  ],
+  "inference": {
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 16020261,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20,
+    "harm_margin_mev_atom": 20
+  },
+  "runner_sha256": "d59bdeeaf34cbb5709d574c1b436976152982d9b91493331f23f4906f335f1e9",
+  "strategy_sha256": "69431bc4e7185a5bd08435873a57cc9e72955875b2ad6ee4bafab64df797f24d",
+  "frozen_worker_sha256": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+  "control_sha256": "c49b127df9894ad9cf5c0a84447d49413ce2055d73da0e103a82e3258b9381fe",
+  "steering_sha256": "b27aae3102cb3b3fb6b1cf872ff0f6bd843a0bc660e957711ba5e18e8747801e",
+  "geometry_receipt": "geometry_features_receipt.json",
+  "structure_receipt_sha256": "06e8214c97b475cddae3995e83f842fdc2306496484255adb0af8822cb32fed4"
+}

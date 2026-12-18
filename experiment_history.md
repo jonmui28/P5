@@ -751,3 +751,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 159 completed. Structural repeat avoidance improved AFLOW regret against standard EI, with incremental structural benefit unresolved.**
 
 [Numbered report](experiments/0159-p5-structural-repeat-avoidance.md)
+
+
+## Experiment 160 closed
+
+**Experiment 160 completed. Paid structural calibration of exploration uncertainty did not establish a practical regret gain.**
+
+[Numbered report](experiments/0160-p5-structural-confidence-calibration.md)

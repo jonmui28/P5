@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 160 closed
+
+**Experiment 160 completed. Paid structural calibration of exploration uncertainty did not establish a practical regret gain.**
+
+[Numbered report](experiments/0160-p5-structural-confidence-calibration.md)
+
 ## Experiment 159 closed
 
 **Experiment 159 completed. Structural repeat avoidance improved AFLOW regret against standard EI, with incremental structural benefit unresolved.**

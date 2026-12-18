@@ -161,3 +161,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 157 | [Can structural diversity across paid search anchors improve composition optimization?](0157-p5-paid-anchor-portfolio.md) | science_complete |
 | 158 | [Can measured lattice direction guide composition steps around a promising recipe?](0158-p5-structure-tangent-steps.md) | science_complete |
 | 159 | [Can paid structural readouts help direct exploration away from repetitive neighborhoods?](0159-p5-structural-repeat-avoidance.md) | science_complete |
+| 160 | [Can structural surprise improve uncertainty-aware composition search?](0160-p5-structural-confidence-calibration.md) | science_complete |

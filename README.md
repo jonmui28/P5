@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 160 completed. Paid structural calibration of exploration uncertainty did not establish a practical regret gain.**
+
+- [Numbered report](experiments/0160-p5-structural-confidence-calibration.md)
+
 **Experiment 159 completed. Structural repeat avoidance improved AFLOW regret against standard EI, with incremental structural benefit unresolved.**
 
 - [Numbered report](experiments/0159-p5-structural-repeat-avoidance.md)

@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 177: Did weak structural reassignment controls explain the unresolved benchmark comparisons?](0177-p5-archived-pairing-control-activity.md)
+[Experiment 178: Which claims are supported by the archived materials-optimization benchmark?](0178-p5-benchmark-manuscript-evidence.md)
 
 Recorded status: `science_complete`.
 

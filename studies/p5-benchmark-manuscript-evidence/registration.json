@@ -1,0 +1,25 @@
+{
+  "experiment": 178,
+  "slug": "benchmark-manuscript-evidence",
+  "title": "Which claims are supported by the archived materials-optimization benchmark?",
+  "worker": "paper_evidence.py",
+  "fixture": "e178_evidence_fixture.py",
+  "input_bundle": "paper_evidence_inputs.zip",
+  "analysis_input": "inputs/paper_evidence_manifest.json",
+  "support_files": [
+    "stage_manuscript.py"
+  ],
+  "report_files": [
+    "MANUSCRIPT_OUTLINE.md"
+  ],
+  "scope": "Eleven already-published P5 benchmark studies E167–177. Every input carries its exact publication archive checksum, successful Locust receipt, and Git publication commit. No new datasets, optimizer replays or scientific outcomes.",
+  "design": "Build a traceable paper evidence package from the archived controlled effects, retrospective opportunity bounds and sensitivity reports, held-out-start pilot validation, timing, headroom, source lineage, and reassignment analysis. Preserve reached effects as observed or hindsight-limited, with the correct independent-source scope. Verify all machine-derived numbers and explicitly delimit which publication claims need stronger evidence. The separate manuscript outline references the exact results.",
+  "files": {
+    "STEERING.md": "4538bea3c4e1354cd62c1392f405eba4536474f6c56960264a2ac2b7b676e384",
+    "paper_evidence_inputs.zip": "cdb0ff5b2fbff3ff5749b1a13c43a278a6328ac4a5d3730a6d1febadcfe0c18d",
+    "paper_evidence.py": "14c78761f82ac14498a9cacc1ab8a93034d59239b4f8e8f25c737aa4e9ee24d3",
+    "stage_manuscript.py": "ab2110a1311b4f8523c32de3dd1e0a3be7e9d9d90fe0f99f00e747d6c9dab50d",
+    "campaign.sbatch": "1937eaf42f8d724e21058830db87392d15ded37a8b327038b5ddab9ece5130af",
+    "e178_evidence_fixture.py": "149eae54236c1646f42ed6d3ddee231154069b6c3c2aa6da94ff323d4b79b600"
+  }
+}

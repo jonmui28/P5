@@ -1,0 +1,1 @@
+**Experiment 178 completed the ten-report program. The reproducible manuscript evidence package separates gains from changing the optimizer, hindsight structural opportunity, and the held-out paid-pilot results.**

@@ -8,8 +8,8 @@
   "last_experiment": 178,
   "max_starts": 10,
   "max_plan_review_passes": 3,
-  "status": "planning",
-  "next_experiment": 178,
+  "status": "complete",
+  "next_experiment": null,
   "experiments": [
     {
       "number": 169,
@@ -172,6 +172,24 @@
       "report": "experiments/0177-p5-archived-pairing-control-activity.md",
       "post_run_audit_sha256": "f83abad64e971d5281cf9e4c49b08082c1faa37180006999e71a152fef3ff2c9",
       "closed_at": "2026-12-18T17:46:14+00:00"
+    },
+    {
+      "number": 178,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T17:47:43+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "8391a9013dd5f94ecb36734c4ce5641e057601b2afb650b6764254d6bda88645",
+      "registration_sha256": "9cb348060f77a3c7212e0ea7245b564abd699c20a9195a6ccf1928c0e6085d25",
+      "jobs": [
+        {
+          "id": "193255",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T17:47:44+00:00"
+        }
+      ],
+      "report": "experiments/0178-p5-benchmark-manuscript-evidence.md",
+      "post_run_audit_sha256": "92c3a296473141647c7c476e97b48a040a058a870df56edfd57a94ce84473d04",
+      "closed_at": "2026-12-18T17:49:08+00:00"
     }
   ]
 }

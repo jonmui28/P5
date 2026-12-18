@@ -1,0 +1,5 @@
+# Researcher guidance for the ten archived benchmark reports
+
+Use only P5's existing source archives and recorded replays. Do not search for new datasets or generate new outcomes. Use Locust to compute results when useful. Budget ten numbered experiments or reports. Independently review the exact plan and result, publish each numbered record, then use that evidence when selecting the next analysis.
+
+The paper question is how much acquired structure contributes above an equally capable property-only optimizer. Use the same counted starts and confirmed campaign regret over assays 13–20 and at assay 40 where archived. Treat repeated starts as sensitivity within an archive and preserve overlap within source families. Distinguish what a prospective rule can observe after twelve counted points from a hindsight choice using future paths. A pilot score or forecast must never exclude a feasible campaign. Keep scope, unavailable controls, and practical uncertainty visible alongside all favorable and adverse effects.

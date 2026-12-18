@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 178 completed the ten-report program. The reproducible manuscript evidence package separates gains from changing the optimizer, hindsight structural opportunity, and the held-out paid-pilot results.**
+
+- [Numbered report](experiments/0178-p5-benchmark-manuscript-evidence.md)
+
 **Experiment 177 completed. Twelve comparisons passed structural reassignment activity, and none established a practical gain versus either matched property-only or reassigned structure.**
 
 - [Numbered report](experiments/0177-p5-archived-pairing-control-activity.md)

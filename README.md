@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 162 completed. The forest lowered AFLOW terminal regret against standard EI, with incremental structural value unresolved. It performed worse than recipe EI on FCC alloys.**
+
+- [Numbered report](experiments/0162-p5-structure-supervised-forest.md)
+
 **Experiment 161 completed. Structural weighting of paid property contrasts changed selections without establishing practical regret gains.**
 
 - [Numbered report](experiments/0161-p5-structure-weighted-property-contrasts.md)

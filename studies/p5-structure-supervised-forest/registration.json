@@ -1,0 +1,122 @@
+{
+  "experiment": 162,
+  "slug": "structure-supervised-forest",
+  "title": "Can acquired structure guide composition partitions in a reward regression forest?",
+  "strategy": "strategy_m",
+  "method": "structure_supervised_forest",
+  "ablation_method": "property_supervised_forest",
+  "parameters": {
+    "trees": 16,
+    "seed": 162,
+    "max_depth": 3,
+    "min_leaf": 2,
+    "auxiliary_weight": 0.35,
+    "leaf_prior": 2.0
+  },
+  "banks": {
+    "sqs_displacement": {
+      "label_key": "phase",
+      "rows": 975,
+      "starts": 24,
+      "family": "li",
+      "new_scope": true,
+      "single_record": true,
+      "publication_number": 140,
+      "publication_zip_sha256": "1886daf7665eb3ae491134b08fee58467a08e6454c8076cd86c94c78b11916d6",
+      "publication_zip": "artifacts/p5-experiment-0140-p5-sqs-observation-leverage.zip",
+      "nominal_label_proxy": "nominal Cordero covalent-radius coefficient of variation",
+      "nominal_file": "sqs_displacement_nominal.npz",
+      "evaluation_file": "sqs_displacement_evaluation.npz",
+      "parent_file": "sqs_displacement_parent.json",
+      "source_receipt_file": "sqs_displacement_source_receipt.json",
+      "nominal_sha256": "ff77f0326d9ae67e60b2bb10783ff70a840a9c2776f104937556b49b72c9f239",
+      "evaluation_sha256": "7144725c6969e82dec89381ae1617b3af0ee8a74ce90d5ec76d07adc2642a598",
+      "parent_sha256": "3e90e42b425f940a0a1da20f580dfe953e513e334034c6949158fc02ad90f928",
+      "source_receipt_sha256": "6e2254fbf54239705cb52118c5b5204486a983429c5faa19cce1a93f99e5f81b",
+      "structure_file": "sqs_displacement_geometry_features.npz",
+      "structure_sha256": "8621884d1eafb1261ab308c57f9109aa2d6ed94ed9f51f700aeac496119084bc",
+      "structure_key": "nonaffine_displacement"
+    },
+    "aflow": {
+      "label_key": "phase",
+      "rows": 1036,
+      "starts": 48,
+      "family": "aflow",
+      "publication_commit": "4127979b92c8ccb66a74afe088254423e3275370",
+      "publication_number": 146,
+      "publication_zip_sha256": "2204802f3fdef6f18d863bd05d5d48a24c0c86c029b2f4563df7e767df858d47",
+      "publication_zip": "artifacts/p5-experiment-0146-p5-aflow-pilot-selector.zip",
+      "nominal_file": "aflow_nominal.npz",
+      "nominal_sha256": "deb0e7a8200b3b2f119cc8a01da4b37cbc25c725bc1f48d9f7140a84a2ef5c59",
+      "evaluation_file": "aflow_evaluation.npz",
+      "evaluation_sha256": "348e425fa941473b612557e32bc849e0b8da0c87b23717d83982edee5fa2473d",
+      "parent_file": "aflow_parent.json",
+      "parent_sha256": "cd8fcf0eb73684c414016b42ef0244c5f4e28b82641d424a5fa95c053e8f56b2",
+      "structure_file": "aflow_geometry_features.npz",
+      "structure_sha256": "8ff37eac1e903c9f246a292709660ff17c353425f48595a7e25c2470985d4664",
+      "structure_key": "volume_log_ratio"
+    }
+  },
+  "bank_set": "sqs_displacement_bank.json",
+  "continuous_readout": {
+    "sqs_displacement": "nonaffine_displacement",
+    "aflow": "volume_log_ratio"
+  },
+  "source_scripts": [
+    "stage_sqs_displacement.py"
+  ],
+  "primary": [
+    "recipe_ei",
+    "ablation"
+  ],
+  "fixture": "m_forest_fixture.py",
+  "hypothesis": "A tree surrogate may use paid structure to learn useful composition partitions even when explicit mean and variance corrections to a GP rarely improve selections.",
+  "difference": "Experiments 160 and 161 separately changed the frozen recipe GP variance and mean with no established gain. This campaign fits a compact bagged regression forest with joint paid reward and auxiliary split loss. Only paid rewards set leaf predictions. The matched forest uses the same bootstrap, split capacities and acquisition with paid leave-one-out reward residuals as the auxiliary. Candidates supply public composition descriptors only. No diagnostic can stop the campaign. The archived FCC displacement readout was previously used as a leverage adjustment in Experiment 140 and shares original source records with Li27. AFLOW and FCC alloys are distinct sources within this comparison.",
+  "arms": [
+    "recipe_ei",
+    "measured",
+    "nominal",
+    "swapped",
+    "ablation"
+  ],
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "contrasts": [
+    [
+      "measured",
+      "recipe_ei"
+    ],
+    [
+      "measured",
+      "nominal"
+    ],
+    [
+      "measured",
+      "swapped"
+    ],
+    [
+      "measured",
+      "ablation"
+    ]
+  ],
+  "inference": {
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 16220261,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20,
+    "harm_margin_mev_atom": 20
+  },
+  "runner_sha256": "d59bdeeaf34cbb5709d574c1b436976152982d9b91493331f23f4906f335f1e9",
+  "strategy_sha256": "36e31356783107fb858921d23b015732dee966c19c6a1d672fbd5f2e37fa9f27",
+  "frozen_worker_sha256": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+  "control_sha256": "c49b127df9894ad9cf5c0a84447d49413ce2055d73da0e103a82e3258b9381fe",
+  "steering_sha256": "b27aae3102cb3b3fb6b1cf872ff0f6bd843a0bc660e957711ba5e18e8747801e",
+  "geometry_receipt": "geometry_features_receipt.json",
+  "structure_receipt_sha256": "06e8214c97b475cddae3995e83f842fdc2306496484255adb0af8822cb32fed4"
+}

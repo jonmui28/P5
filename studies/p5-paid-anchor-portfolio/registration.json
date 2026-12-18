@@ -1,0 +1,129 @@
+{
+  "experiment": 157,
+  "slug": "paid-anchor-portfolio",
+  "title": "Can structural diversity across paid search anchors improve composition optimization?",
+  "strategy": "strategy_h",
+  "method": "paid_state_portfolio",
+  "ablation_method": "paid_residual_portfolio",
+  "parameters": {
+    "local_assays": [
+      14,
+      16,
+      18,
+      20,
+      24,
+      28,
+      32,
+      36
+    ],
+    "neighbors_per_anchor": 24
+  },
+  "banks": {
+    "se": {
+      "label_key": "phase",
+      "rows": 3526,
+      "starts": 24,
+      "family": "bare_morelock_musgrave",
+      "new_scope": true,
+      "single_record": true,
+      "nominal_label_proxy": "negative absolute Goldschmidt t minus one",
+      "publication_commit": "7b69ea9f5ddb5b29ee8b4843ab129a182911a806",
+      "publication_number": 136,
+      "publication_zip_sha256": "214a01585bee0bd058387a52c9f616a3d6b9a3693dd1a6ed5a2cf93fe6a5883b",
+      "publication_zip": "artifacts/p5-experiment-0136-p5-mixed-se-topology-local.zip",
+      "nominal_file": "se_nominal.npz",
+      "nominal_sha256": "a68e32160b898f20e2ef12ef8659a475285142b5bf0deef907fb39f06345f03d",
+      "evaluation_file": "se_evaluation.npz",
+      "evaluation_sha256": "0bfdea60558fe40c9a3e92c9fdd27cc14992e6a7c0c7df4154aa0f5959f9298f",
+      "parent_file": "se_parent.json",
+      "parent_sha256": "bb8921ee8f73a64d3f076e631b51fc7b5eab2e2ae710bba412837ecf823a772a",
+      "source_receipt_file": "se_source_receipt.json",
+      "source_receipt_sha256": "b3b882023295a262b7a8e3f0c0ac91ecc7e876ed4ef5f7f12f948aae9c8dcbad"
+    },
+    "aflow": {
+      "label_key": "phase",
+      "rows": 1036,
+      "starts": 48,
+      "family": "aflow",
+      "publication_commit": "4127979b92c8ccb66a74afe088254423e3275370",
+      "publication_number": 146,
+      "publication_zip_sha256": "2204802f3fdef6f18d863bd05d5d48a24c0c86c029b2f4563df7e767df858d47",
+      "publication_zip": "artifacts/p5-experiment-0146-p5-aflow-pilot-selector.zip",
+      "nominal_file": "aflow_nominal.npz",
+      "nominal_sha256": "deb0e7a8200b3b2f119cc8a01da4b37cbc25c725bc1f48d9f7140a84a2ef5c59",
+      "evaluation_file": "aflow_evaluation.npz",
+      "evaluation_sha256": "348e425fa941473b612557e32bc849e0b8da0c87b23717d83982edee5fa2473d",
+      "parent_file": "aflow_parent.json",
+      "parent_sha256": "cd8fcf0eb73684c414016b42ef0244c5f4e28b82641d424a5fa95c053e8f56b2"
+    },
+    "li64": {
+      "label_key": "structure",
+      "rows": 281,
+      "starts": 24,
+      "family": "li",
+      "publication_commit": "35627cd857fc5a9b0eb93c90626312925a8efd58",
+      "publication_number": 145,
+      "publication_zip_sha256": "406e8b0931d4612fe831752ae3ff38c8fcf47f31f386d77cfea464e0d48210f5",
+      "publication_zip": "artifacts/p5-experiment-0145-p5-phase-censor-mechanism.zip",
+      "nominal_file": "li64_nominal.npz",
+      "nominal_sha256": "3c05938e0b499bbb8a26ee15d8cdae934248cfe65399b2020044a0558f7eef0b",
+      "evaluation_file": "li64_evaluation.npz",
+      "evaluation_sha256": "45e08ee0272103b5dba44f03a475238d12685e474cec39d848d51b9c70eeee7f",
+      "parent_file": "li64_parent.json",
+      "parent_sha256": "4820900f11150eba5357a40e6490d7f0fd1cf0c1acdfad1ae045a0fcb1eb8e7c"
+    }
+  },
+  "bank_set": "se_bank.json",
+  "primary": [
+    "recipe_ei",
+    "ablation"
+  ],
+  "fixture": "e157_method_fixture.py",
+  "hypothesis": "Reserving part of the assay budget for distinct states among already measured high-reward anchors may discover regions the composition GP would otherwise neglect.",
+  "difference": "On eight fixed assays the frozen composition EI seeks among the 24 nearest unmeasured recipes to a paid anchor. The remaining assays use unchanged global composition EI. Local slots alternate between the group containing the highest-reward readable paid recipe and its opposite group, each represented by its highest-reward paid recipe. Group membership comes from paid structural state or the corresponding nominal and reassignment controls. The matched property-only portfolio uses the same paid availability and splits those recipes at the median rank of leave-one-out residuals from a fixed equal-weight blend of the two composition kernels. No candidate structural state is predicted or used. One paid example suffices to represent a group, and an absent requested group uses global EI for that slot. Neither forecasts nor initial scores can veto a campaign. E134 through E136 changed the choice within matched neighborhoods of one incumbent, whereas the portfolio changes which paid anchor's neighborhood receives a scheduled assay. E148 changed scoring through future structural information and E150 changed blending through forecast feedback.",
+  "arms": [
+    "recipe_ei",
+    "measured",
+    "nominal",
+    "swapped",
+    "ablation"
+  ],
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "contrasts": [
+    [
+      "measured",
+      "recipe_ei"
+    ],
+    [
+      "measured",
+      "nominal"
+    ],
+    [
+      "measured",
+      "swapped"
+    ],
+    [
+      "measured",
+      "ablation"
+    ]
+  ],
+  "inference": {
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 15720261,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20,
+    "harm_margin_mev_atom": 20
+  },
+  "runner_sha256": "5b83bee8b16f51e0a204b05666b079a66c271bddc3f6e0da34ca6fdb1730c731",
+  "strategy_sha256": "c5a6d78d2bf1f3ffa8f8c44d1c37fde0727becac08cc031d84b6fcbb2796dc10",
+  "frozen_worker_sha256": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+  "control_sha256": "c49b127df9894ad9cf5c0a84447d49413ce2055d73da0e103a82e3258b9381fe",
+  "steering_sha256": "b27aae3102cb3b3fb6b1cf872ff0f6bd843a0bc660e957711ba5e18e8747801e"
+}

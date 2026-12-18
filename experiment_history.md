@@ -730,3 +730,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 156 completed the ten-experiment run. Known synthetic topology–reward coupling did not produce consistent regret gains for the joint GP.**
 
 [Numbered report](experiments/0156-p5-synthetic-topology-coupling.md)
+
+
+## Experiment 157 closed
+
+**Experiment 157 completed. Using paid structure to alternate local search anchors did not establish a practical regret gain.**
+
+[Numbered report](experiments/0157-p5-paid-anchor-portfolio.md)

@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 157 closed
+
+**Experiment 157 completed. Using paid structure to alternate local search anchors did not establish a practical regret gain.**
+
+[Numbered report](experiments/0157-p5-paid-anchor-portfolio.md)
+
 ## Experiment 156 closed
 
 **Experiment 156 completed the ten-experiment run. Known synthetic topology–reward coupling did not produce consistent regret gains for the joint GP.**

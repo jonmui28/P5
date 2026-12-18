@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 157 completed. Using paid structure to alternate local search anchors did not establish a practical regret gain.**
+
+- [Numbered report](experiments/0157-p5-paid-anchor-portfolio.md)
+
 **Experiment 156 completed the ten-experiment run. Known synthetic topology–reward coupling did not produce consistent regret gains for the joint GP.**
 
 - [Numbered report](experiments/0156-p5-synthetic-topology-coupling.md)

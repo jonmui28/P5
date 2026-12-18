@@ -1,0 +1,20 @@
+{
+  "source_publication": "7b69ea9f5ddb5b29ee8b4843ab129a182911a806",
+  "source_archive_sha256": "214a01585bee0bd058387a52c9f616a3d6b9a3693dd1a6ed5a2cf93fe6a5883b",
+  "source_member_sha256": {
+    "nominal_roster.json": "b7278a132a63382dfee2f35e33548c7b0a6edcd7ee374b73bd4c4cd02bd5abcf",
+    "input_receipt.json": "079b7d387eabe51fde6cc2f4714bf75eaa7ff1f555999d7fbe271563ac8f6556",
+    "registration.json": "19d22fba62e72732460da98accbfa2bcd4ac1c3c3639e82ff35786910789eb4f",
+    "development.npz": "07c27fe27595b8ba1c049afe6c17f68ef15072f97e76264b9d5b41822e4503ce",
+    "campaign.json": "be8f68cca7499a53f5b866a8666859576a02a1d1c397d18d5426cdb60c23e082"
+  },
+  "prepared_file_sha256": {
+    "se_nominal.npz": "a68e32160b898f20e2ef12ef8659a475285142b5bf0deef907fb39f06345f03d",
+    "se_evaluation.npz": "0bfdea60558fe40c9a3e92c9fdd27cc14992e6a7c0c7df4154aa0f5959f9298f",
+    "se_parent.json": "bb8921ee8f73a64d3f076e631b51fc7b5eab2e2ae710bba412837ecf823a772a"
+  },
+  "nominal_coordinates": "Exact published E136 x, one published contribution ID per row, four .25 site occupancies",
+  "nominal_label_control": "Median split of negative absolute nominal Goldschmidt t minus one; vec field is this source proxy rather than a valence electron count",
+  "target_and_topology": "Published y (-1000 times signed decomposition enthalpy eV/atom) and retained-network state arrays copied in original row order without rescaling",
+  "initialization": "24 exact ordered 12-recipe reserved starts from published Experiment 136; all old continuations, scores and efficacy summaries omitted from panel file"
+}

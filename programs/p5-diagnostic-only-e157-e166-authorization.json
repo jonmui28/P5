@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-diagnostic-only-e157-e166",
+  "authorization": "Researcher in the P5 Codex chat: tell the agents this and have them continue experimenting, with a budget of 10 experiments",
+  "authorized_date": "2026-12-18",
+  "previous_experiments": 156,
+  "max_starts": 10,
+  "first_experiment": 157,
+  "last_experiment": 166,
+  "max_plan_review_passes": 3,
+  "coordinator": "P5 Codex chat",
+  "workflow": [
+    "Ground design in earlier evidence",
+    "Independent plan review",
+    "Run on Locust",
+    "Independent result analysis",
+    "Publish numbered results to P5 and verify GitHub",
+    "Use the result to design the next experiment"
+  ],
+  "endpoint": "Confirmed simple regret at assay 40 and mean regret across assays 13–20, with 12 counted initial compositions and a matched ordered pilot.",
+  "status": "planning",
+  "next_experiment": 158,
+  "experiments": [
+    {
+      "number": 157,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T09:43:43+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "43cc0c6434f287ec71a2b255301b3d07308c7389b418a54005c6690497102f65",
+      "registration_sha256": "18ec81922f896f49cb373a67f3a860c649e1b7556e0810694020d27a7a70db2d",
+      "jobs": [
+        {
+          "id": "193162",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T09:43:43+00:00"
+        }
+      ],
+      "report": "experiments/0157-p5-paid-anchor-portfolio.md",
+      "post_run_audit_sha256": "e024efebbe3587fb6263c5866d442ec712de389acccd47ec85e1ec0d66d2963f",
+      "closed_at": "2026-12-18T09:45:38+00:00"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 156: Does known reward–topology coupling make acquired structure useful to the joint GP?](0156-p5-synthetic-topology-coupling.md)
+[Experiment 157: Can structural diversity across paid search anchors improve composition optimization?](0157-p5-paid-anchor-portfolio.md)
 
 Recorded status: `science_complete`.
 

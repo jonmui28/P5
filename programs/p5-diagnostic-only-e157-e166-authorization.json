@@ -19,7 +19,7 @@
   ],
   "endpoint": "Confirmed simple regret at assay 40 and mean regret across assays 13–20, with 12 counted initial compositions and a matched ordered pilot.",
   "status": "planning",
-  "next_experiment": 158,
+  "next_experiment": 159,
   "experiments": [
     {
       "number": 157,
@@ -38,6 +38,24 @@
       "report": "experiments/0157-p5-paid-anchor-portfolio.md",
       "post_run_audit_sha256": "e024efebbe3587fb6263c5866d442ec712de389acccd47ec85e1ec0d66d2963f",
       "closed_at": "2026-12-18T09:45:38+00:00"
+    },
+    {
+      "number": 158,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T09:48:19+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "aa5d3e6262d316af0691c105b4dd1221184da80e61512f2026e4191f83ad40f6",
+      "registration_sha256": "cae7704725e1af3b4bedec8af671ec9f47e80cd0096378606a12f7d392e9dd24",
+      "jobs": [
+        {
+          "id": "193164",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T09:48:20+00:00"
+        }
+      ],
+      "report": "experiments/0158-p5-structure-tangent-steps.md",
+      "post_run_audit_sha256": "6e3c60066d1957ce1d82762bd017eaf6972adc7dee80e51ea03619cf79c1af04",
+      "closed_at": "2026-12-18T09:50:37+00:00"
     }
   ]
 }

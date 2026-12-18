@@ -1,0 +1,131 @@
+{
+  "experiment": 158,
+  "slug": "structure-tangent-steps",
+  "title": "Can measured lattice direction guide composition steps around a promising recipe?",
+  "strategy": "strategy_i",
+  "method": "structure_tangent_steps",
+  "ablation_method": "property_tangent_steps",
+  "parameters": {
+    "tangent_assays": [
+      13,
+      15,
+      17,
+      19,
+      23,
+      27,
+      31,
+      35,
+      39
+    ],
+    "tangent_neighbors": 8,
+    "tangent_shortlist": 12,
+    "tangent_ridge": 1.0
+  },
+  "banks": {
+    "oxynitride": {
+      "label_key": "phase",
+      "rows": 1378,
+      "starts": 24,
+      "family": "castelli_oxynitride",
+      "new_scope": true,
+      "single_record": true,
+      "nominal_label_proxy": "nominal reference cubic lattice in Å",
+      "publication_number": 139,
+      "publication_zip_sha256": "be81ae5942e59ae7c11a34eb91bc8992dbf1c87c75295ac9f10abd5c2bf50ed4",
+      "publication_zip": "artifacts/p5-experiment-0139-p5-oxynitride-strain-observation.zip",
+      "nominal_file": "oxynitride_nominal.npz",
+      "evaluation_file": "oxynitride_evaluation.npz",
+      "parent_file": "oxynitride_parent.json",
+      "source_receipt_file": "oxynitride_source_receipt.json",
+      "nominal_sha256": "db90bc23a25b7fa95a4906b85e493617dd0aeeef72fd56d99da2bef88a8169a9",
+      "evaluation_sha256": "6cd21de1fb915d059ed104ab7a46a913a647467189e12767d0e071f63d0f6542",
+      "parent_sha256": "6346076576cd48c654aa972c3a4ffcfa8465868e53ce5fc4fd7514ee87ff91dc",
+      "source_receipt_sha256": "758d37ffa37eb5386d884cb6a84e16ffb903c2623b8e27aa1e81e29074b60f94",
+      "structure_file": "oxynitride_geometry_features.npz",
+      "structure_sha256": "5b36f14901012797b5f1d6e70f10f2241df7d3f4d49b806b3904f7c8570af0fc",
+      "structure_key": "cubic_lattice_angstrom"
+    },
+    "aflow": {
+      "label_key": "phase",
+      "rows": 1036,
+      "starts": 48,
+      "family": "aflow",
+      "publication_commit": "4127979b92c8ccb66a74afe088254423e3275370",
+      "publication_number": 146,
+      "publication_zip_sha256": "2204802f3fdef6f18d863bd05d5d48a24c0c86c029b2f4563df7e767df858d47",
+      "publication_zip": "artifacts/p5-experiment-0146-p5-aflow-pilot-selector.zip",
+      "nominal_file": "aflow_nominal.npz",
+      "nominal_sha256": "deb0e7a8200b3b2f119cc8a01da4b37cbc25c725bc1f48d9f7140a84a2ef5c59",
+      "evaluation_file": "aflow_evaluation.npz",
+      "evaluation_sha256": "348e425fa941473b612557e32bc849e0b8da0c87b23717d83982edee5fa2473d",
+      "parent_file": "aflow_parent.json",
+      "parent_sha256": "cd8fcf0eb73684c414016b42ef0244c5f4e28b82641d424a5fa95c053e8f56b2",
+      "structure_file": "aflow_geometry_features.npz",
+      "structure_sha256": "8ff37eac1e903c9f246a292709660ff17c353425f48595a7e25c2470985d4664",
+      "structure_key": "volume_log_ratio"
+    }
+  },
+  "bank_set": "oxynitride_bank.json",
+  "continuous_readout": {
+    "oxynitride": "cubic_lattice_angstrom",
+    "aflow": "volume_log_ratio"
+  },
+  "source_scripts": [
+    "stage_oxynitride.py",
+    "oxynitride_source_receipt.json"
+  ],
+  "primary": [
+    "recipe_ei",
+    "ablation"
+  ],
+  "fixture": "e158_tangent_fixture.py",
+  "hypothesis": "A paid structural readout may help identify directions that retain the local geometry of a promising material as nominal composition changes.",
+  "difference": "Experiment 157 used a binary state to choose the paid anchor. This design keeps the anchor and the property GP fixed and uses a paid local structural slope to screen the direction of a step. On nine fixed assays it chooses using ordinary composition EI among the flatter half of twelve shortlisted public substitutions. The matched property-only method uses exactly the same rule with leave-one-out paid property residuals. A weak or absent forecast never blocks the campaign. The study includes a recertified public oxynitride source previously used in Experiment 139, where the intervention was a lattice-mismatch reward penalty.",
+  "arms": [
+    "recipe_ei",
+    "measured",
+    "nominal",
+    "swapped",
+    "ablation"
+  ],
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "contrasts": [
+    [
+      "measured",
+      "recipe_ei"
+    ],
+    [
+      "measured",
+      "nominal"
+    ],
+    [
+      "measured",
+      "swapped"
+    ],
+    [
+      "measured",
+      "ablation"
+    ]
+  ],
+  "inference": {
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 15820261,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20,
+    "harm_margin_mev_atom": 20
+  },
+  "runner_sha256": "d59bdeeaf34cbb5709d574c1b436976152982d9b91493331f23f4906f335f1e9",
+  "strategy_sha256": "a2e5c75d2ea2a75af93d08f00d9b0b064c809ff85ad69e08a6d00c2e40cb22d8",
+  "frozen_worker_sha256": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+  "control_sha256": "c49b127df9894ad9cf5c0a84447d49413ce2055d73da0e103a82e3258b9381fe",
+  "steering_sha256": "b27aae3102cb3b3fb6b1cf872ff0f6bd843a0bc660e957711ba5e18e8747801e",
+  "geometry_receipt": "geometry_features_receipt.json",
+  "structure_receipt_sha256": "06e8214c97b475cddae3995e83f842fdc2306496484255adb0af8822cb32fed4"
+}

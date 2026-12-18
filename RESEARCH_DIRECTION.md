@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 158 closed
+
+**Experiment 158 completed. Using lattice gradients to favor geometrically stable composition directions did not improve regret.**
+
+[Numbered report](experiments/0158-p5-structure-tangent-steps.md)
+
 ## Experiment 157 closed
 
 **Experiment 157 completed. Using paid structure to alternate local search anchors did not establish a practical regret gain.**

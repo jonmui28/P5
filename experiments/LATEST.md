@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 157: Can structural diversity across paid search anchors improve composition optimization?](0157-p5-paid-anchor-portfolio.md)
+[Experiment 158: Can measured lattice direction guide composition steps around a promising recipe?](0158-p5-structure-tangent-steps.md)
 
 Recorded status: `science_complete`.
 

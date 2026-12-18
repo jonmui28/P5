@@ -159,3 +159,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 155 | [Can an acquired topology field improve reward optimization through a shared GP component?](0155-p5-joint-topology-gp.md) | science_complete |
 | 156 | [Does known reward–topology coupling make acquired structure useful to the joint GP?](0156-p5-synthetic-topology-coupling.md) | science_complete |
 | 157 | [Can structural diversity across paid search anchors improve composition optimization?](0157-p5-paid-anchor-portfolio.md) | science_complete |
+| 158 | [Can measured lattice direction guide composition steps around a promising recipe?](0158-p5-structure-tangent-steps.md) | science_complete |

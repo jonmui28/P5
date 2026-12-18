@@ -737,3 +737,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 157 completed. Using paid structure to alternate local search anchors did not establish a practical regret gain.**
 
 [Numbered report](experiments/0157-p5-paid-anchor-portfolio.md)
+
+
+## Experiment 158 closed
+
+**Experiment 158 completed. Using lattice gradients to favor geometrically stable composition directions did not improve regret.**
+
+[Numbered report](experiments/0158-p5-structure-tangent-steps.md)

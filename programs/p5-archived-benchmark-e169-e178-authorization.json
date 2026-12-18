@@ -9,7 +9,7 @@
   "max_starts": 10,
   "max_plan_review_passes": 3,
   "status": "planning",
-  "next_experiment": 174,
+  "next_experiment": 175,
   "experiments": [
     {
       "number": 169,
@@ -100,6 +100,24 @@
       "report": "experiments/0173-p5-paid-pilot-held-out-starts.md",
       "post_run_audit_sha256": "af6bcbc77469a1811de40ed4a2f0c8f8be78b264925f8887f443ba76d59822d0",
       "closed_at": "2026-12-18T17:34:22+00:00"
+    },
+    {
+      "number": 174,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T17:35:57+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "911d9683fe7a36a150cb4863661aa1b730277a56fe83f8952db12ba74ca06614",
+      "registration_sha256": "a0a0f778beeecfb3ec237070d5cfae055b7bf6552fcc5ed3ca372c6d809bd67a",
+      "jobs": [
+        {
+          "id": "193237",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T17:35:57+00:00"
+        }
+      ],
+      "report": "experiments/0174-p5-archived-regret-timing.md",
+      "post_run_audit_sha256": "a244f55bcd67f05810eaeeb08e91c23948405b44c9e717462c94339f4a8c3c86",
+      "closed_at": "2026-12-18T17:37:59+00:00"
     }
   ]
 }

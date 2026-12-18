@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 173: Can twelve paid observations identify which saved AFLOW campaigns should use structure?](0173-p5-paid-pilot-held-out-starts.md)
+[Experiment 174: When did apparent structural regret gains arise along the recorded campaigns?](0174-p5-archived-regret-timing.md)
 
 Recorded status: `science_complete`.
 

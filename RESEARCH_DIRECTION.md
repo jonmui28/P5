@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 174 closed
+
+**Experiment 174 completed. Late AFLOW gains over ordinary EI often grew without a corresponding gain over the matched property-only policy.**
+
+[Numbered report](experiments/0174-p5-archived-regret-timing.md)
+
 ## Experiment 173 closed
 
 **Experiment 173 completed. A frozen structural pilot did not establish lower campaign regret than its matched property-input pilot on disjoint AFLOW starting memberships.**

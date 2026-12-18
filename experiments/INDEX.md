@@ -175,3 +175,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 171 | [How sensitive is benchmark opportunity to the practical gain and companion harm margins?](0171-p5-switch-opportunity-margin-sensitivity.md) | science_complete |
 | 172 | [Could the archived opportunity be captured if structure were used only on a small fraction of starts?](0172-p5-switch-opportunity-activation-quota.md) | science_complete |
 | 173 | [Can twelve paid observations identify which saved AFLOW campaigns should use structure?](0173-p5-paid-pilot-held-out-starts.md) | science_complete |
+| 174 | [When did apparent structural regret gains arise along the recorded campaigns?](0174-p5-archived-regret-timing.md) | science_complete |

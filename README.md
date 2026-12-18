@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 174 completed. Late AFLOW gains over ordinary EI often grew without a corresponding gain over the matched property-only policy.**
+
+- [Numbered report](experiments/0174-p5-archived-regret-timing.md)
+
 **Experiment 173 completed. A frozen structural pilot did not establish lower campaign regret than its matched property-input pilot on disjoint AFLOW starting memberships.**
 
 - [Numbered report](experiments/0173-p5-paid-pilot-held-out-starts.md)

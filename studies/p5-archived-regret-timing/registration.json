@@ -1,0 +1,27 @@
+{
+  "experiment": 174,
+  "slug": "archived-regret-timing",
+  "title": "When did apparent structural regret gains arise along the recorded campaigns?",
+  "worker": "paper_metrics.py",
+  "worker_args": [
+    "timing"
+  ],
+  "support_files": [
+    "published_e167.json",
+    "published_e168.json",
+    "benchmark_attribution.py"
+  ],
+  "fixture": "paper_metrics_fixture.py",
+  "scope": "The exact same 42 benchmark cases and recorded paired 12–40 paths. No new acquisition policies or outcomes.",
+  "design": "Calculate descriptive paired block-mean regret gains over assays 13–20, 21–28, 29–36, and 37–40, plus confirmed regret at assay 40. Compare gains over standard EI with the matched property-only contrast and both structure controls. Count early-to-terminal sign changes across matched starts without treating starts as independent materials. This traces when effects appear and identifies which reported improvements only emerge late. Preserve the registered 13–20 and 40 efficacy windows; intermediate block summaries are mechanism diagnostics.",
+  "files": {
+    "STEERING.md": "4538bea3c4e1354cd62c1392f405eba4536474f6c56960264a2ac2b7b676e384",
+    "input_tapes.zip": "2d61d6cd6f8fb0578668d9d7fb51318587781d801e513a7a08ffcd178d704740",
+    "paper_metrics.py": "783db6f328f1d5ff09e251d5d936a2d5e62725b363074709ce87714e683411d0",
+    "published_e167.json": "9a1936d58fd4508c26d1ac28e998cea826d380c08654b901de2425f9a27bec74",
+    "published_e168.json": "5317c40a46999f3217c0a73a843946751d635874e37cf51064631ed97a904f0a",
+    "benchmark_attribution.py": "f1dabb4aa752aba6881271a199dec095a4ffbb9a8b86e4ba99638b1c8a764090",
+    "campaign.sbatch": "0873ca440ed6771685e183b0288c717ef650c48eeb25e87f28e5bc9dfa82e81a",
+    "paper_metrics_fixture.py": "924836a1399543a639d581de3947c0ceb55f9e83d4264f5c0fc2db0ea1c0cb3e"
+  }
+}

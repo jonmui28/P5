@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 176: How much does repeated source use shape the headline benchmark comparison?](0176-p5-archived-source-lineage-sensitivity.md)
+[Experiment 177: Did weak structural reassignment controls explain the unresolved benchmark comparisons?](0177-p5-archived-pairing-control-activity.md)
 
 Recorded status: `science_complete`.
 

@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 177 completed. Twelve comparisons passed structural reassignment activity, and none established a practical gain versus either matched property-only or reassigned structure.**
+
+- [Numbered report](experiments/0177-p5-archived-pairing-control-activity.md)
+
 **Experiment 176 completed. Excluding AFLOW reduced the descriptive assay-40 gain over ordinary EI from 33.92 to 0.71 meV/atom across the remaining archived cases.**
 
 - [Numbered report](experiments/0176-p5-archived-source-lineage-sensitivity.md)

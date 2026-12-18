@@ -1,0 +1,497 @@
+{
+  "experiment": 177,
+  "mode": "pairing",
+  "primary_cases": 42,
+  "reference_sha256": {
+    "167": "9a1936d58fd4508c26d1ac28e998cea826d380c08654b901de2425f9a27bec74",
+    "168": "5317c40a46999f3217c0a73a843946751d635874e37cf51064631ed97a904f0a"
+  },
+  "input_manifest_sha256": "df6c688e6ffab04c64830cc0d271651ac73b41b7680050ec20c68afba4bfc767",
+  "results": {
+    "threshold_groups": {
+      "adequate": {
+        "cases": 12,
+        "by_endpoint": {
+          "early": {
+            "matched_outcomes": {
+              "indeterminate_at_practical_margin": 8,
+              "within_practical_margin": 4
+            },
+            "swap_outcomes": {
+              "indeterminate_at_practical_margin": 10,
+              "within_practical_margin": 2
+            },
+            "matched_upper_limit_below_margin": 6,
+            "headroom_and_matched_upper_below_margin": 6
+          },
+          "final": {
+            "matched_outcomes": {
+              "indeterminate_at_practical_margin": 9,
+              "within_practical_margin": 2,
+              "practical_harm": 1
+            },
+            "swap_outcomes": {
+              "indeterminate_at_practical_margin": 9,
+              "within_practical_margin": 3
+            },
+            "matched_upper_limit_below_margin": 5,
+            "headroom_and_matched_upper_below_margin": 2
+          }
+        }
+      },
+      "limited": {
+        "cases": 30,
+        "by_endpoint": {
+          "early": {
+            "matched_outcomes": {
+              "indeterminate_at_practical_margin": 9,
+              "within_practical_margin": 20,
+              "practical_harm": 1
+            },
+            "swap_outcomes": {
+              "indeterminate_at_practical_margin": 10,
+              "within_practical_margin": 20
+            },
+            "matched_upper_limit_below_margin": 25,
+            "headroom_and_matched_upper_below_margin": 25
+          },
+          "final": {
+            "matched_outcomes": {
+              "indeterminate_at_practical_margin": 17,
+              "within_practical_margin": 12,
+              "practical_harm": 1
+            },
+            "swap_outcomes": {
+              "indeterminate_at_practical_margin": 15,
+              "within_practical_margin": 15
+            },
+            "matched_upper_limit_below_margin": 14,
+            "headroom_and_matched_upper_below_margin": 8
+          }
+        }
+      }
+    },
+    "cases": {
+      "151:aflow": {
+        "source_family": "aflow",
+        "original_activity_status": "adequate",
+        "qualifying_steps_early": 197,
+        "all_steps_early": 384,
+        "qualifying_steps_later": 567,
+        "all_steps_later": 960,
+        "adequate_starts": 48,
+        "starts": 48
+      },
+      "151:li27": {
+        "source_family": "li",
+        "original_activity_status": "adequate",
+        "qualifying_steps_early": 40,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 139,
+        "all_steps_later": 480,
+        "adequate_starts": 21,
+        "starts": 24
+      },
+      "151:li64": {
+        "source_family": "li",
+        "original_activity_status": "adequate",
+        "qualifying_steps_early": 53,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 143,
+        "all_steps_later": 480,
+        "adequate_starts": 20,
+        "starts": 24
+      },
+      "152:aflow": {
+        "source_family": "aflow",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 64,
+        "all_steps_early": 384,
+        "qualifying_steps_later": 216,
+        "all_steps_later": 960,
+        "adequate_starts": 32,
+        "starts": 48
+      },
+      "152:li27": {
+        "source_family": "li",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 3,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 1,
+        "all_steps_later": 480,
+        "adequate_starts": 0,
+        "starts": 24
+      },
+      "152:li64": {
+        "source_family": "li",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 22,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 119,
+        "all_steps_later": 480,
+        "adequate_starts": 16,
+        "starts": 24
+      },
+      "153:aflow": {
+        "source_family": "aflow",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 56,
+        "all_steps_early": 384,
+        "qualifying_steps_later": 202,
+        "all_steps_later": 960,
+        "adequate_starts": 26,
+        "starts": 48
+      },
+      "153:li27": {
+        "source_family": "li",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 9,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 31,
+        "all_steps_later": 480,
+        "adequate_starts": 2,
+        "starts": 24
+      },
+      "153:li64": {
+        "source_family": "li",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 16,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 53,
+        "all_steps_later": 480,
+        "adequate_starts": 6,
+        "starts": 24
+      },
+      "154:aflow_dd": {
+        "source_family": "aflow",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 29,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 109,
+        "all_steps_later": 480,
+        "adequate_starts": 14,
+        "starts": 24
+      },
+      "154:aflow_dm": {
+        "source_family": "aflow",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 7,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 24,
+        "all_steps_later": 480,
+        "adequate_starts": 1,
+        "starts": 24
+      },
+      "155:aflow": {
+        "source_family": "aflow",
+        "original_activity_status": "adequate",
+        "qualifying_steps_early": 200,
+        "all_steps_early": 384,
+        "qualifying_steps_later": 583,
+        "all_steps_later": 960,
+        "adequate_starts": 48,
+        "starts": 48
+      },
+      "155:li64": {
+        "source_family": "li",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 18,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 132,
+        "all_steps_later": 480,
+        "adequate_starts": 17,
+        "starts": 24
+      },
+      "155:se": {
+        "source_family": "bare_morelock_musgrave",
+        "original_activity_status": "adequate",
+        "qualifying_steps_early": 113,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 328,
+        "all_steps_later": 480,
+        "adequate_starts": 24,
+        "starts": 24
+      },
+      "157:aflow": {
+        "source_family": "aflow",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 26,
+        "all_steps_early": 384,
+        "qualifying_steps_later": 27,
+        "all_steps_later": 960,
+        "adequate_starts": 0,
+        "starts": 48
+      },
+      "157:li64": {
+        "source_family": "li",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 27,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 41,
+        "all_steps_later": 480,
+        "adequate_starts": 0,
+        "starts": 24
+      },
+      "157:se": {
+        "source_family": "bare_morelock_musgrave",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 12,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 19,
+        "all_steps_later": 480,
+        "adequate_starts": 0,
+        "starts": 24
+      },
+      "158:aflow": {
+        "source_family": "aflow",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 114,
+        "all_steps_early": 384,
+        "qualifying_steps_later": 120,
+        "all_steps_later": 960,
+        "adequate_starts": 29,
+        "starts": 48
+      },
+      "158:oxynitride": {
+        "source_family": "castelli_oxynitride",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 61,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 58,
+        "all_steps_later": 480,
+        "adequate_starts": 16,
+        "starts": 24
+      },
+      "159:aflow": {
+        "source_family": "aflow",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 84,
+        "all_steps_early": 384,
+        "qualifying_steps_later": 86,
+        "all_steps_later": 960,
+        "adequate_starts": 15,
+        "starts": 48
+      },
+      "159:max_carbide": {
+        "source_family": "nykiel_strachan_max",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 36,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 34,
+        "all_steps_later": 480,
+        "adequate_starts": 4,
+        "starts": 24
+      },
+      "159:oxynitride": {
+        "source_family": "castelli_oxynitride",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 54,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 48,
+        "all_steps_later": 480,
+        "adequate_starts": 11,
+        "starts": 24
+      },
+      "160:aflow": {
+        "source_family": "aflow",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 20,
+        "all_steps_early": 384,
+        "qualifying_steps_later": 62,
+        "all_steps_later": 960,
+        "adequate_starts": 2,
+        "starts": 48
+      },
+      "160:max_carbide": {
+        "source_family": "nykiel_strachan_max",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 1,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 13,
+        "all_steps_later": 480,
+        "adequate_starts": 0,
+        "starts": 24
+      },
+      "160:oxynitride": {
+        "source_family": "castelli_oxynitride",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 10,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 18,
+        "all_steps_later": 480,
+        "adequate_starts": 1,
+        "starts": 24
+      },
+      "161:aflow": {
+        "source_family": "aflow",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 27,
+        "all_steps_early": 384,
+        "qualifying_steps_later": 71,
+        "all_steps_later": 960,
+        "adequate_starts": 2,
+        "starts": 48
+      },
+      "161:max_carbide": {
+        "source_family": "nykiel_strachan_max",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 9,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 24,
+        "all_steps_later": 480,
+        "adequate_starts": 0,
+        "starts": 24
+      },
+      "161:oxynitride": {
+        "source_family": "castelli_oxynitride",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 7,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 17,
+        "all_steps_later": 480,
+        "adequate_starts": 0,
+        "starts": 24
+      },
+      "162:aflow": {
+        "source_family": "aflow",
+        "original_activity_status": "adequate",
+        "qualifying_steps_early": 236,
+        "all_steps_early": 384,
+        "qualifying_steps_later": 605,
+        "all_steps_later": 960,
+        "adequate_starts": 48,
+        "starts": 48
+      },
+      "162:sqs_displacement": {
+        "source_family": "li",
+        "original_activity_status": "adequate",
+        "qualifying_steps_early": 58,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 314,
+        "all_steps_later": 480,
+        "adequate_starts": 24,
+        "starts": 24
+      },
+      "163:oxynitride": {
+        "source_family": "castelli_oxynitride",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 0,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 0,
+        "all_steps_later": 480,
+        "adequate_starts": 0,
+        "starts": 24
+      },
+      "163:sqs_interpolation": {
+        "source_family": "li",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 0,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 6,
+        "all_steps_later": 480,
+        "adequate_starts": 0,
+        "starts": 24
+      },
+      "164:aflow_full_holdout": {
+        "source_family": "aflow",
+        "original_activity_status": "adequate",
+        "qualifying_steps_early": 122,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 310,
+        "all_steps_later": 480,
+        "adequate_starts": 24,
+        "starts": 24
+      },
+      "164:max_carbide": {
+        "source_family": "nykiel_strachan_max",
+        "original_activity_status": "adequate",
+        "qualifying_steps_early": 79,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 268,
+        "all_steps_later": 480,
+        "adequate_starts": 24,
+        "starts": 24
+      },
+      "164:oxynitride": {
+        "source_family": "castelli_oxynitride",
+        "original_activity_status": "adequate",
+        "qualifying_steps_early": 66,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 249,
+        "all_steps_later": 480,
+        "adequate_starts": 24,
+        "starts": 24
+      },
+      "165:aflow_dd": {
+        "source_family": "aflow",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 54,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 55,
+        "all_steps_later": 480,
+        "adequate_starts": 14,
+        "starts": 24
+      },
+      "165:aflow_dm": {
+        "source_family": "aflow",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 40,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 53,
+        "all_steps_later": 480,
+        "adequate_starts": 6,
+        "starts": 24
+      },
+      "165:aflow_full_holdout": {
+        "source_family": "aflow",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 43,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 41,
+        "all_steps_later": 480,
+        "adequate_starts": 7,
+        "starts": 24
+      },
+      "165:sqs_displacement": {
+        "source_family": "li",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 12,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 10,
+        "all_steps_later": 480,
+        "adequate_starts": 0,
+        "starts": 24
+      },
+      "166:aflow_dm": {
+        "source_family": "aflow",
+        "original_activity_status": "adequate",
+        "qualifying_steps_early": 58,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 111,
+        "all_steps_later": 480,
+        "adequate_starts": 18,
+        "starts": 24
+      },
+      "166:aflow_full_holdout": {
+        "source_family": "aflow",
+        "original_activity_status": "adequate",
+        "qualifying_steps_early": 55,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 111,
+        "all_steps_later": 480,
+        "adequate_starts": 18,
+        "starts": 24
+      },
+      "166:sqs_displacement": {
+        "source_family": "li",
+        "original_activity_status": "limited",
+        "qualifying_steps_early": 6,
+        "all_steps_early": 192,
+        "qualifying_steps_later": 4,
+        "all_steps_later": 480,
+        "adequate_starts": 0,
+        "starts": 24
+      }
+    }
+  }
+}

@@ -9,7 +9,7 @@
   "max_starts": 10,
   "max_plan_review_passes": 3,
   "status": "planning",
-  "next_experiment": 177,
+  "next_experiment": 178,
   "experiments": [
     {
       "number": 169,
@@ -154,6 +154,24 @@
       "report": "experiments/0176-p5-archived-source-lineage-sensitivity.md",
       "post_run_audit_sha256": "2848623a4d30246b240826b786d99e90c46f030d32acfd3b6fa1cb4e19154ab8",
       "closed_at": "2026-12-18T17:43:26+00:00"
+    },
+    {
+      "number": 177,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T17:44:40+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "d8250f39ea2ad2fafa98d8092de61cd3e7efe4d78b4d8ee4455ebdbdcadcf61e",
+      "registration_sha256": "db8c73d7be855c2a01b78481d10b4e0696c69a0983c14043430dcb84520dd755",
+      "jobs": [
+        {
+          "id": "193254",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T17:44:41+00:00"
+        }
+      ],
+      "report": "experiments/0177-p5-archived-pairing-control-activity.md",
+      "post_run_audit_sha256": "f83abad64e971d5281cf9e4c49b08082c1faa37180006999e71a152fef3ff2c9",
+      "closed_at": "2026-12-18T17:46:14+00:00"
     }
   ]
 }

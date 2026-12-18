@@ -8,6 +8,8 @@ Recent experiments identify distinct bottlenecks. The frozen PIMA latent in E125
 
 The campaign audit found isolated measured wins with no confirmed practical recurrence on independent preparations under a matched strong recipe comparison. It also found no eligible public calculated source for testing XRD-informed property-assay reliability. Check the audited source overlap and baseline headroom before choosing a new campaign. [Campaign and repeat-assay audit](reports/p5-campaign-and-repeat-assay-audit.md)
 
+**Frozen PIMA as a replacement for composition coordinates is closed on the available evidence.** The retrospective GPSS validation verified the single-component encoder and found out-of-sample diffraction signal. The frozen embedding increased early regret on the matched GPSS replay. The result is a separate case study in the benchmark write-up. [Validation report](reports/pima-validation/FINDINGS.md) · [Manuscript outline](studies/p5-benchmark-manuscript-evidence/MANUSCRIPT_OUTLINE.md)
+
 ## Current data rule — Public precomputed datasets
 
 Every future P5 experiment uses existing publicly accessible calculated data and runs as an offline analysis or replay. Screen public computational, simulation, or precomputed synthetic releases for the structural inputs, target outcomes, provenance, and independent groups that the question requires. Use historical experimental studies to interpret relevance. The prospective Li–Zn–Zr–Cl physical repeat-lot pilot is closed without execution. [Standing agent requirements](agent_instructions.md#required-data-for-every-future-experiment)

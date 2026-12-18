@@ -3,6 +3,14 @@
   "client_date": "2026-12-05",
   "archives": [
     {
+      "path": "artifacts/p5-experiment-0180-p5-full-map-composition-diagnostic.zip",
+      "bytes": 1563896,
+      "sha256": "326c3b991dda33de177164dd505dc53b633d5ea9d55d4ba2533d9d4ef329bf17",
+      "source_path": "studies/p5-full-map-composition-diagnostic",
+      "zip_crc_verified": true,
+      "publication_receipt": "runs/_publication/a1384c74027bf8b346ed3f2ebc1c763e1abbec392bab3b277e0b7a91d8c7e273.json"
+    },
+    {
       "path": "artifacts/p5-experiment-0179-p5-synthetic-xrd-composition-correction.zip",
       "bytes": 4612440,
       "sha256": "30565a4ba5dbd9ff9ca9b9e3e53259dd545fea4776a38eeff664f53d918c67da",
@@ -16286,5 +16294,5 @@
   "archive_hash_algorithm": "sha256",
   "verified_remote_archives": 75,
   "remote_verification_file": "github-backup-verification.json",
-  "status": "Legacy backup verification covers previously recorded archives. Experiment 179 uses its separately verified publication receipt."
+  "status": "Legacy backup verification covers previously recorded archives. Experiments 179 and 180 use separate verified publication receipts."
 }

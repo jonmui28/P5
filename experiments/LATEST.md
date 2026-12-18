@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 179: Does acquired XRD improve optimization under synthetic composition errors?](0179-p5-synthetic-xrd-composition-correction.md)
+[Experiment 180: Does knowing achieved composition before selection improve optimization?](0180-p5-full-map-composition-diagnostic.md)
 
 Recorded status: `science_complete`.
 

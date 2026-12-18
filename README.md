@@ -4,6 +4,8 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 180 completed.** Knowing every candidate’s exact achieved composition improved early regret by 0.004 of the target range over exact paid composition alone. The adjusted upper bound of 0.044 was below the 0.05 practical margin on this optimizer and Synthetic D map. [Experiment 180](experiments/0180-p5-full-map-composition-diagnostic.md)
+
 **Experiment 179 completed.** Under controlled Synthetic D composition swaps, XRD correction reduced early regret by 0.014 of the target range versus the matched property-only optimizer. The adjusted interval included zero, and the experiment did not meet the 0.05 practical-gain criterion. [Experiment 179](experiments/0179-p5-synthetic-xrd-composition-correction.md)
 
 **Experiment 178 completed the ten-report program. The reproducible manuscript evidence package separates gains from changing the optimizer, hindsight structural opportunity, and the held-out paid-pilot results.**

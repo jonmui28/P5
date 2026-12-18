@@ -1,0 +1,107 @@
+{
+  "new_paths_sha256": "da5a7f4ece8d0c4afbe76918781333753ccfaa62bcb5d9ccece27665639a0c0f",
+  "summary_sha256": "a47d5f11f6cfbd86463c804aca610198fc797d4d7984dc4358466d30de70c326",
+  "independently_recomputed_adaptive_choices": 1792,
+  "identity_trajectories_equal_to_recipe": 32,
+  "bootstraps": 50000,
+  "mean_regret_headroom": {
+    "identity": {
+      "recipe": {
+        "early": 0.16508710842032498,
+        "terminal": 0.015575194943176149
+      },
+      "uncertain": {
+        "early": 0.15654799136877723,
+        "terminal": 0.004148439309287888
+      },
+      "xrd": {
+        "early": 0.16837410938850006,
+        "terminal": 0.0
+      },
+      "oracle": {
+        "early": 0.16930777714535988,
+        "terminal": 0.009518348852286073
+      },
+      "full_map": {
+        "early": 0.16508710842032498,
+        "terminal": 0.015575194943176149
+      }
+    },
+    "swap": {
+      "recipe": {
+        "early": 0.1856212640974078,
+        "terminal": 0.03214531326176875
+      },
+      "uncertain": {
+        "early": 0.1788232894920013,
+        "terminal": 0.01781522747086185
+      },
+      "xrd": {
+        "early": 0.16469069972186093,
+        "terminal": 0.015130272699362757
+      },
+      "oracle": {
+        "early": 0.1727009233006805,
+        "terminal": 0.026948890191397113
+      },
+      "full_map": {
+        "early": 0.16875476838398218,
+        "terminal": 0.018048977711420965
+      }
+    }
+  },
+  "contrasts": {
+    "swap_vs_paid_only": {
+      "early": {
+        "gain": 0.003946154916698322,
+        "adjusted_interval": [
+          -0.03994017652968556,
+          0.04433060164764088
+        ]
+      },
+      "terminal": {
+        "gain": 0.008899912479976149,
+        "adjusted_interval": [
+          0.0,
+          0.03497604576620447
+        ]
+      }
+    },
+    "swap_vs_matched_property": {
+      "early": {
+        "gain": 0.010068521108019122,
+        "adjusted_interval": [
+          -0.017774602636144658,
+          0.046365200346758326
+        ]
+      },
+      "terminal": {
+        "gain": -0.00023375024055911366,
+        "adjusted_interval": [
+          -0.0050747009763965545,
+          0.0041397000141601
+        ]
+      }
+    },
+    "swap_minus_identity_vs_paid_only": {
+      "early": {
+        "gain": -0.0002745138083365937,
+        "adjusted_interval": [
+          -0.04114895063451891,
+          0.040025287812318046
+        ]
+      },
+      "terminal": {
+        "gain": 0.014956758570866226,
+        "adjusted_interval": [
+          0.0,
+          0.03429901064360036
+        ]
+      }
+    }
+  },
+  "criteria": {
+    "practical_early_evidence": false,
+    "practical_early_paid_only_gain_excluded": true
+  }
+}

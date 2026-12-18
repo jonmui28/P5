@@ -66,6 +66,12 @@ Experiment 124 tested shared and scan-specific spectral factors and evaluated hi
 
 Judge feasible plans by their archive, paid information, matched controls, and room for a practical regret gain. A pilot score, coverage diagnostic that the policy can safely handle, forecast score, or next-assay metric cannot veto a feasible campaign. The six-sample rule in E99 missed a measured pool where always using XRD improved regret. Audit false negatives before proposing any diagnostic as a decision rule. Confirmed campaign regret remains the efficacy measure. [Researcher guidance](studies/p5-paid-anchor-portfolio/STEERING.md)
 
+## Experiment 170 closed
+
+**Experiment 170 completed. Single-control removal restored three threshold-reaching hindsight opportunities, all on AFLOW.**
+
+[Numbered report](experiments/0170-p5-switch-opportunity-control-constraints.md)
+
 ## Experiment 169 closed
 
 **Experiment 169 completed. Eight of eleven terminal AFLOW hindsight opportunities survived every single-start deletion after reoptimization.**

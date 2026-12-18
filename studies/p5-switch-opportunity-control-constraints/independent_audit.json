@@ -1,0 +1,109 @@
+{
+  "experiment": 170,
+  "locust_job": "193228",
+  "campaign_sha256": "a5f18ca626163387539f07cf4eb703977160974d19fae34441d3bcda51d2f5f6",
+  "scope_count": 42,
+  "verified_dual_and_binary_bounds": 840,
+  "classification_counts": {
+    "early_13_20:full": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 4
+    },
+    "early_13_20:drop_all_companion_guards": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 4
+    },
+    "early_13_20:drop_target_ablation": {
+      "relaxed_bound_below_practical_margin": 37,
+      "feasible_binary_pattern_reaches_practical_margin": 5
+    },
+    "early_13_20:drop_companion_ablation": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 4
+    },
+    "early_13_20:drop_target_nominal": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 4
+    },
+    "early_13_20:drop_companion_nominal": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 4
+    },
+    "early_13_20:drop_target_recipe_ei": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 4
+    },
+    "early_13_20:drop_companion_recipe_ei": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 4
+    },
+    "early_13_20:drop_target_swapped": {
+      "relaxed_bound_below_practical_margin": 37,
+      "feasible_binary_pattern_reaches_practical_margin": 5
+    },
+    "early_13_20:drop_companion_swapped": {
+      "relaxed_bound_below_practical_margin": 38,
+      "feasible_binary_pattern_reaches_practical_margin": 4
+    },
+    "assay_40:full": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    },
+    "assay_40:drop_all_companion_guards": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    },
+    "assay_40:drop_target_ablation": {
+      "relaxed_bound_below_practical_margin": 30,
+      "feasible_binary_pattern_reaches_practical_margin": 12
+    },
+    "assay_40:drop_companion_ablation": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    },
+    "assay_40:drop_target_nominal": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    },
+    "assay_40:drop_companion_nominal": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    },
+    "assay_40:drop_target_recipe_ei": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    },
+    "assay_40:drop_companion_recipe_ei": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    },
+    "assay_40:drop_target_swapped": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    },
+    "assay_40:drop_companion_swapped": {
+      "relaxed_bound_below_practical_margin": 31,
+      "feasible_binary_pattern_reaches_practical_margin": 11
+    }
+  },
+  "restored_or_supported_cases": [
+    {
+      "case": "153:aflow",
+      "source": "aflow",
+      "endpoint": "early_13_20",
+      "omitted": "drop_target_swapped"
+    },
+    {
+      "case": "160:aflow",
+      "source": "aflow",
+      "endpoint": "assay_40",
+      "omitted": "drop_target_ablation"
+    },
+    {
+      "case": "165:aflow_full_holdout",
+      "source": "aflow",
+      "endpoint": "early_13_20",
+      "omitted": "drop_target_ablation"
+    }
+  ]
+}

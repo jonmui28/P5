@@ -1,0 +1,25 @@
+{
+  "experiment": 170,
+  "slug": "switch-opportunity-control-constraints",
+  "title": "Which matched controls constrain the apparent hindsight opportunity?",
+  "worker": "ceiling_extensions.py",
+  "worker_args": [
+    "constraints"
+  ],
+  "support_files": [
+    "benchmark_ceiling.py",
+    "benchmark_attribution.py"
+  ],
+  "fixture": "ceiling_extensions_fixture.py",
+  "scope": "All 42 E168 archive cases with 12 counted pilot observations, early regret over 13–20 and terminal regret at 40. Use exact saved outcomes and paths only.",
+  "design": "Hold fixed the same four comparators and possible post-pilot choices and remove individual target constraints and companion-window guard constraints in turn. Compare controlled feasible binary and relaxed LP opportunities at a practical improvement of 20 meV/atom. Report whether the changes occur on distinct source lineages or on repeated AFLOW cases. Constraint removal tests the interpretation of opportunity and does not change the controls required for efficacy.",
+  "files": {
+    "STEERING.md": "4538bea3c4e1354cd62c1392f405eba4536474f6c56960264a2ac2b7b676e384",
+    "input_tapes.zip": "2d61d6cd6f8fb0578668d9d7fb51318587781d801e513a7a08ffcd178d704740",
+    "ceiling_extensions.py": "2ac4340553329b9094d809872bd4c74b3ed059b8cc3bc8786730dcb3b285cbe7",
+    "benchmark_ceiling.py": "eb28133004f3d8a43a928b81d8b091c1d41afa37e1b19b1d97fc76deaf3ff5f5",
+    "benchmark_attribution.py": "f1dabb4aa752aba6881271a199dec095a4ffbb9a8b86e4ba99638b1c8a764090",
+    "campaign.sbatch": "50827725880e42a0f076a45a11c82338e466c5b44fdea059a3ce902fe8663574",
+    "ceiling_extensions_fixture.py": "890c64cc705151d6ce66b7ad54c7c17f73442d4f0f1376713f527e476b55195e"
+  }
+}

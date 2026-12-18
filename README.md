@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 170 completed. Single-control removal restored three threshold-reaching hindsight opportunities, all on AFLOW.**
+
+- [Numbered report](experiments/0170-p5-switch-opportunity-control-constraints.md)
+
 **Experiment 169 completed. Eight of eleven terminal AFLOW hindsight opportunities survived every single-start deletion after reoptimization.**
 
 - [Numbered report](experiments/0169-p5-switch-opportunity-influence.md)

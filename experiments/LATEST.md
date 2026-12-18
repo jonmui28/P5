@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 169: How sensitive is AFLOW hindsight opportunity to individual starting histories?](0169-p5-switch-opportunity-influence.md)
+[Experiment 170: Which matched controls constrain the apparent hindsight opportunity?](0170-p5-switch-opportunity-control-constraints.md)
 
 Recorded status: `science_complete`.
 

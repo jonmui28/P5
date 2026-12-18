@@ -9,7 +9,7 @@
   "max_starts": 10,
   "max_plan_review_passes": 3,
   "status": "planning",
-  "next_experiment": 170,
+  "next_experiment": 171,
   "experiments": [
     {
       "number": 169,
@@ -28,6 +28,24 @@
       "report": "experiments/0169-p5-switch-opportunity-influence.md",
       "post_run_audit_sha256": "d203e9913433a6ceeb5c06504d4b72e4a09dae9cb7b5f32aab330ae8fde50629",
       "closed_at": "2026-12-18T17:21:06+00:00"
+    },
+    {
+      "number": 170,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T17:23:01+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "8b0bdb0a2427d58bb88b552c69c95e00e85b752f6e1ba863ad174acea3f14e13",
+      "registration_sha256": "013faa1b31d1621eb96f81585b201188724c5d1acbb084120f4acabfbc8de839",
+      "jobs": [
+        {
+          "id": "193228",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T17:23:01+00:00"
+        }
+      ],
+      "report": "experiments/0170-p5-switch-opportunity-control-constraints.md",
+      "post_run_audit_sha256": "5573c996b0e9bfb354c10f2138bf82b3463d986e934e9d2415fc3cbb7c4415fc",
+      "closed_at": "2026-12-18T17:25:10+00:00"
     }
   ]
 }

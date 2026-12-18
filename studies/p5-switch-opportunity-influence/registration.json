@@ -1,0 +1,26 @@
+{
+  "experiment": 169,
+  "slug": "switch-opportunity-influence",
+  "title": "How sensitive is AFLOW hindsight opportunity to individual starting histories?",
+  "worker": "ceiling_extensions.py",
+  "worker_args": [
+    "influence"
+  ],
+  "support_files": [
+    "benchmark_ceiling.py",
+    "benchmark_attribution.py"
+  ],
+  "fixture": "ceiling_extensions_fixture.py",
+  "precedent": "E168, exact archived campaign result SHA-256 5317c40a46999f3217c0a73a843946751d635874e37cf51064631ed97a904f0a.",
+  "scope": "All 42 fixed E168 benchmark cases. Full influence calculations target the previously published four early and eleven terminal all-control opportunities. Reuse existing outcomes and registered paired starts only.",
+  "design": "Recompute the ideal common binary post-pilot activation against composition EI, matched property-only, nominal and reassigned structure. Remove each start once from that fixed comparison, use the remaining-start denominator, and resolve the constrained opportunity. Also report what the original fixed activation pattern would deliver after deletion and with a denied activation at the original denominator. Retain the 20 meV/atom practical and companion-harm margins and report source grouping. These are sensitivity calculations on fixed archive paths, not estimates of a live rule.",
+  "files": {
+    "STEERING.md": "4538bea3c4e1354cd62c1392f405eba4536474f6c56960264a2ac2b7b676e384",
+    "input_tapes.zip": "2d61d6cd6f8fb0578668d9d7fb51318587781d801e513a7a08ffcd178d704740",
+    "ceiling_extensions.py": "4124186b444041d1a192df35bfcbeb410a4885cdf91be84fe529b99819b25fcd",
+    "benchmark_ceiling.py": "eb28133004f3d8a43a928b81d8b091c1d41afa37e1b19b1d97fc76deaf3ff5f5",
+    "benchmark_attribution.py": "f1dabb4aa752aba6881271a199dec095a4ffbb9a8b86e4ba99638b1c8a764090",
+    "campaign.sbatch": "c58183a9d68666cc11d9c3d0528761050a8970fad3dcc04c745a9cc2e6af6b5e",
+    "ceiling_extensions_fixture.py": "e6c1c358129668296db904c23af3003100788ed59e0a2f7cc4887cc41f6ae16e"
+  }
+}

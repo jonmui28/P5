@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 168: How much regret could an ideal post-pilot switch have saved against matched controls?](0168-p5-archived-pilot-switch-ceiling.md)
+[Experiment 169: How sensitive is AFLOW hindsight opportunity to individual starting histories?](0169-p5-switch-opportunity-influence.md)
 
 Recorded status: `science_complete`.
 

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-archived-benchmark-e169-e178",
+  "authorization": "Researcher approved continuing the existing-archive benchmark line with a budget of ten experiments or reports.",
+  "authorized_date": "2026-12-18",
+  "previous_experiments": 168,
+  "first_experiment": 169,
+  "last_experiment": 178,
+  "max_starts": 10,
+  "max_plan_review_passes": 3,
+  "status": "planning",
+  "next_experiment": 170,
+  "experiments": [
+    {
+      "number": 169,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T17:19:33+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "7bb3755c0bb43c1ab11d32f3ac344cc83e8aa25e3c9ccd0dc2e808b090b02c97",
+      "registration_sha256": "5eeb8a5dd26dcbe48568a3c03a00881d94dae532eb00d7b7d1d5df13d013a76c",
+      "jobs": [
+        {
+          "id": "193226",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T17:19:33+00:00"
+        }
+      ],
+      "report": "experiments/0169-p5-switch-opportunity-influence.md",
+      "post_run_audit_sha256": "d203e9913433a6ceeb5c06504d4b72e4a09dae9cb7b5f32aab330ae8fde50629",
+      "closed_at": "2026-12-18T17:21:06+00:00"
+    }
+  ]
+}

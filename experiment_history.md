@@ -814,3 +814,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 168 completed. Hindsight switching against four controls had practical early and terminal opportunities only in the AFLOW archive family. The archived benchmark program is complete.**
 
 [Numbered report](experiments/0168-p5-archived-pilot-switch-ceiling.md)
+
+
+## Experiment 169 closed
+
+**Experiment 169 completed. Eight of eleven terminal AFLOW hindsight opportunities survived every single-start deletion after reoptimization.**
+
+[Numbered report](experiments/0169-p5-switch-opportunity-influence.md)

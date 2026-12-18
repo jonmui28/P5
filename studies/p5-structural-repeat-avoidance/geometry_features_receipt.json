@@ -1,0 +1,61 @@
+{
+  "available_only_after_recipe_payment": true,
+  "numerical_target_fields_decoded": [],
+  "geometry_features": {
+    "volume_log_ratio": "log(relaxed volume per atom of branch 1 / branch 0)",
+    "mean_log_contraction": "mean over branches of log(initial / relaxed volume per atom)"
+  },
+  "banks": {
+    "li64": {
+      "file": "li64_geometry_features.npz",
+      "sha256": "410e5a0e1510fa5f1b81c8d1f7ec8e24ed05ea744ba3062e56a471bcb1a23edc",
+      "recipes": 281,
+      "nominal_sha256": "3c05938e0b499bbb8a26ee15d8cdae934248cfe65399b2020044a0558f7eef0b",
+      "roster_sha256": "03a300601809d0d3be183d315615e8d9dbf9f1f870879ebfe62ea1b2436e7a56",
+      "publication_commit": "64ed6d2c569f53a00a78a2fc1981a63677296b59",
+      "publication_zip": "artifacts/p5-experiment-0141-p5-censored-phase-ei.zip",
+      "publication_zip_sha256": "eb0ab7ee0959afacb938d2e99abfedaa0c899d8db2891cdc7883ef4b662a9b53",
+      "geometry_member": "studies/p5-censored-phase-ei/selected_source_pairs.csv.gz",
+      "geometry_member_sha256": "c03a8a10cad91ec375825158086e9f33485ef972c6c8cef2688d85692769776c",
+      "geometry_receipt_sha256": "3025df4da8854c128bce96311a461d7d19c1a43b8953fc9f814245f0a3db8e00",
+      "branch_order": [
+        "BCC",
+        "FCC"
+      ]
+    },
+    "li27": {
+      "file": "li27_geometry_features.npz",
+      "sha256": "b20a0d0f7486659e935abd0c825e84b26bfa38c8edefbe54ffda29c50767f7b9",
+      "recipes": 968,
+      "nominal_sha256": "67757d4d0cce4d593ebde83706375cf05b53d24d29af9ab78c64233af947018f",
+      "roster_sha256": "27955bd47b4206b2a8018b442ae75473e7f773b28282b11c7eff546ff287631b",
+      "publication_commit": "9489170b736dff06579d619f173f04f626e52d2d",
+      "publication_zip": "artifacts/p5-experiment-0144-p5-alloy-phase-replication.zip",
+      "publication_zip_sha256": "56a7a7decc4fab569ef656618fe11af37351e701c06f066c45d7cb501dabfa51",
+      "geometry_member": "studies/p5-alloy-phase-replication/selected_source_pairs.csv.gz",
+      "geometry_member_sha256": "827b6a7d4e8dc00c66c42951f9edd08a53975f7447160a9491ef8994f163bdfc",
+      "geometry_receipt_sha256": "c9e7d5b0391134490be5d390ca772ef4b6540ca2675f842c7355b3b4e132d9b5",
+      "branch_order": [
+        "BCC",
+        "FCC"
+      ]
+    },
+    "aflow": {
+      "file": "aflow_geometry_features.npz",
+      "sha256": "8ff37eac1e903c9f246a292709660ff17c353425f48595a7e25c2470985d4664",
+      "recipes": 1036,
+      "nominal_sha256": "deb0e7a8200b3b2f119cc8a01da4b37cbc25c725bc1f48d9f7140a84a2ef5c59",
+      "roster_sha256": "59687f9204a708668f7493b961c58cfd9ef7cdcaaa40dd4f18a1ec1721bbc20e",
+      "publication_commit": "4127979b92c8ccb66a74afe088254423e3275370",
+      "publication_zip": "artifacts/p5-experiment-0146-p5-aflow-pilot-selector.zip",
+      "publication_zip_sha256": "2204802f3fdef6f18d863bd05d5d48a24c0c86c029b2f4563df7e767df858d47",
+      "geometry_member": "studies/p5-aflow-pilot-selector/round1/aflow-geometry-responses.zip",
+      "geometry_member_sha256": "004e22880e3ece1b93c0c764f8b522958bef0f6dc80050c5b21ed1bc5e6d294f",
+      "geometry_receipt_sha256": "969a58305a44d01755d1ebc20cdfb5d32624f1355ec9894d9287509d3908564a",
+      "branch_order": [
+        "B1",
+        "B2"
+      ]
+    }
+  }
+}

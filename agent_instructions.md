@@ -66,6 +66,12 @@ Experiment 124 tested shared and scan-specific spectral factors and evaluated hi
 
 Judge feasible plans by their archive, paid information, matched controls, and room for a practical regret gain. A pilot score, coverage diagnostic that the policy can safely handle, forecast score, or next-assay metric cannot veto a feasible campaign. The six-sample rule in E99 missed a measured pool where always using XRD improved regret. Audit false negatives before proposing any diagnostic as a decision rule. Confirmed campaign regret remains the efficacy measure. [Researcher guidance](studies/p5-paid-anchor-portfolio/STEERING.md)
 
+## Experiment 159 closed
+
+**Experiment 159 completed. Structural repeat avoidance improved AFLOW regret against standard EI, with incremental structural benefit unresolved.**
+
+[Numbered report](experiments/0159-p5-structural-repeat-avoidance.md)
+
 ## Experiment 158 closed
 
 **Experiment 158 completed. Using lattice gradients to favor geometrically stable composition directions did not improve regret.**

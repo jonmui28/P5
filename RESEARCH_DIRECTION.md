@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 159 closed
+
+**Experiment 159 completed. Structural repeat avoidance improved AFLOW regret against standard EI, with incremental structural benefit unresolved.**
+
+[Numbered report](experiments/0159-p5-structural-repeat-avoidance.md)
+
 ## Experiment 158 closed
 
 **Experiment 158 completed. Using lattice gradients to favor geometrically stable composition directions did not improve regret.**

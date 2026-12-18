@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 158: Can measured lattice direction guide composition steps around a promising recipe?](0158-p5-structure-tangent-steps.md)
+[Experiment 159: Can paid structural readouts help direct exploration away from repetitive neighborhoods?](0159-p5-structural-repeat-avoidance.md)
 
 Recorded status: `science_complete`.
 

@@ -744,3 +744,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 158 completed. Using lattice gradients to favor geometrically stable composition directions did not improve regret.**
 
 [Numbered report](experiments/0158-p5-structure-tangent-steps.md)
+
+
+## Experiment 159 closed
+
+**Experiment 159 completed. Structural repeat avoidance improved AFLOW regret against standard EI, with incremental structural benefit unresolved.**
+
+[Numbered report](experiments/0159-p5-structural-repeat-avoidance.md)

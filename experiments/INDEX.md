@@ -160,3 +160,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 156 | [Does known reward–topology coupling make acquired structure useful to the joint GP?](0156-p5-synthetic-topology-coupling.md) | science_complete |
 | 157 | [Can structural diversity across paid search anchors improve composition optimization?](0157-p5-paid-anchor-portfolio.md) | science_complete |
 | 158 | [Can measured lattice direction guide composition steps around a promising recipe?](0158-p5-structure-tangent-steps.md) | science_complete |
+| 159 | [Can paid structural readouts help direct exploration away from repetitive neighborhoods?](0159-p5-structural-repeat-avoidance.md) | science_complete |

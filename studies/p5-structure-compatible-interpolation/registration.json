@@ -1,0 +1,134 @@
+{
+  "experiment": 163,
+  "slug": "structure-compatible-interpolation",
+  "title": "Can compatible paid structures identify worthwhile composition interpolants?",
+  "strategy": "strategy_n",
+  "method": "structure_interpolation",
+  "ablation_method": "property_interpolation",
+  "parameters": {
+    "max_vertices": 8,
+    "pair_min_weight": 0.25,
+    "triangle_min_weight": 0.15,
+    "compatibility_width": 0.75,
+    "witness_bonus": 0.3
+  },
+  "banks": {
+    "sqs_interpolation": {
+      "label_key": "phase",
+      "rows": 975,
+      "starts": 24,
+      "family": "li",
+      "new_scope": true,
+      "single_record": true,
+      "publication_number": 140,
+      "publication_zip_sha256": "1886daf7665eb3ae491134b08fee58467a08e6454c8076cd86c94c78b11916d6",
+      "publication_zip": "artifacts/p5-experiment-0140-p5-sqs-observation-leverage.zip",
+      "nominal_label_proxy": "nominal Cordero covalent-radius coefficient of variation",
+      "nominal_file": "sqs_displacement_nominal.npz",
+      "evaluation_file": "sqs_displacement_evaluation.npz",
+      "parent_file": "sqs_interpolation_parent.json",
+      "source_receipt_file": "sqs_interpolation_source_receipt.json",
+      "nominal_sha256": "ff77f0326d9ae67e60b2bb10783ff70a840a9c2776f104937556b49b72c9f239",
+      "evaluation_sha256": "7144725c6969e82dec89381ae1617b3af0ee8a74ce90d5ec76d07adc2642a598",
+      "parent_sha256": "28dba266af8b7125d70556f2bcaccd7064914e44095572acec9db18fa533dcee",
+      "source_receipt_sha256": "23ee56f6c7413e4e79c3b54c7391be26408ce844ad20facdb8f6e217df5bae6d",
+      "structure_file": "sqs_interpolation_geometry_features.npz",
+      "structure_sha256": "8621884d1eafb1261ab308c57f9109aa2d6ed94ed9f51f700aeac496119084bc",
+      "structure_key": "nonaffine_displacement"
+    },
+    "oxynitride": {
+      "label_key": "phase",
+      "rows": 1378,
+      "starts": 24,
+      "family": "castelli_oxynitride",
+      "new_scope": true,
+      "single_record": true,
+      "nominal_label_proxy": "nominal reference cubic lattice in Å",
+      "publication_number": 139,
+      "publication_zip_sha256": "be81ae5942e59ae7c11a34eb91bc8992dbf1c87c75295ac9f10abd5c2bf50ed4",
+      "publication_zip": "artifacts/p5-experiment-0139-p5-oxynitride-strain-observation.zip",
+      "nominal_file": "oxynitride_nominal.npz",
+      "evaluation_file": "oxynitride_evaluation.npz",
+      "parent_file": "oxynitride_parent.json",
+      "source_receipt_file": "oxynitride_source_receipt.json",
+      "nominal_sha256": "db90bc23a25b7fa95a4906b85e493617dd0aeeef72fd56d99da2bef88a8169a9",
+      "evaluation_sha256": "6cd21de1fb915d059ed104ab7a46a913a647467189e12767d0e071f63d0f6542",
+      "parent_sha256": "6346076576cd48c654aa972c3a4ffcfa8465868e53ce5fc4fd7514ee87ff91dc",
+      "source_receipt_sha256": "758d37ffa37eb5386d884cb6a84e16ffb903c2623b8e27aa1e81e29074b60f94",
+      "structure_file": "oxynitride_geometry_features.npz",
+      "structure_sha256": "5b36f14901012797b5f1d6e70f10f2241df7d3f4d49b806b3904f7c8570af0fc",
+      "structure_key": "cubic_lattice_angstrom"
+    }
+  },
+  "bank_set": [
+    "sqs_interpolation_bank.json",
+    "oxynitride_bank.json"
+  ],
+  "continuous_readout": {
+    "sqs_interpolation": "nonaffine_displacement",
+    "oxynitride": "cubic_lattice_angstrom"
+  },
+  "source_scripts": [
+    "stage_sqs_interpolation.py",
+    "stage_sqs_displacement.py",
+    "sqs_displacement_bank.json",
+    "sqs_displacement_parent.json",
+    "sqs_displacement_source_receipt.json",
+    "sqs_displacement_geometry_features.npz",
+    "stage_oxynitride.py"
+  ],
+  "primary": [
+    "recipe_ei",
+    "ablation"
+  ],
+  "fixture": "n_interpolation_fixture.py",
+  "hypothesis": "The structure of paid endmembers may help decide which exact interior compositions to test without fitting a separate property surrogate.",
+  "difference": "Experiment 162's forest hurt early performance on FCC alloys. This design restores the frozen composition GP and adds a bounded bonus for exact public pair or triangle interpolants with compatible paid endmembers. The matched policy uses paid leave-one-out property residuals. The FCC starting panel uses public-only nominal endmembers to provide feasible actions on all 24 starts. All 12 starts count in all arms. Oxynitrides retain their original ordered starts and already support midpoint tests. The FCC roster and calculated outcomes are unchanged. No forecast score decides whether to run.",
+  "arms": [
+    "recipe_ei",
+    "measured",
+    "nominal",
+    "swapped",
+    "ablation"
+  ],
+  "counts": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "contrasts": [
+    [
+      "measured",
+      "recipe_ei"
+    ],
+    [
+      "measured",
+      "nominal"
+    ],
+    [
+      "measured",
+      "swapped"
+    ],
+    [
+      "measured",
+      "ablation"
+    ]
+  ],
+  "inference": {
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 16320261,
+    "familywise_alpha": 0.05,
+    "practical_gain_mev_atom": 20,
+    "harm_margin_mev_atom": 20
+  },
+  "runner_sha256": "cf1b848b4359fe279573b9498c57ea2571eccba71fbd9468519b677867a865b4",
+  "strategy_sha256": "dcaa4ec1b1c6fe57fef6d568c917e5b66d74c89a7ffd83cf67ab2b40f4f9d6cd",
+  "frozen_worker_sha256": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+  "control_sha256": "c49b127df9894ad9cf5c0a84447d49413ce2055d73da0e103a82e3258b9381fe",
+  "steering_sha256": "b27aae3102cb3b3fb6b1cf872ff0f6bd843a0bc660e957711ba5e18e8747801e",
+  "geometry_receipt": "geometry_features_receipt.json",
+  "structure_receipt_sha256": "06e8214c97b475cddae3995e83f842fdc2306496484255adb0af8822cb32fed4"
+}

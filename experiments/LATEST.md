@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 162: Can acquired structure guide composition partitions in a reward regression forest?](0162-p5-structure-supervised-forest.md)
+[Experiment 163: Can compatible paid structures identify worthwhile composition interpolants?](0163-p5-structure-compatible-interpolation.md)
 
 Recorded status: `science_complete`.
 

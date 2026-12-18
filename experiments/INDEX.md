@@ -164,3 +164,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 160 | [Can structural surprise improve uncertainty-aware composition search?](0160-p5-structural-confidence-calibration.md) | science_complete |
 | 161 | [Can similar paid structures identify a transferable trend in property differences?](0161-p5-structure-weighted-property-contrasts.md) | science_complete |
 | 162 | [Can acquired structure guide composition partitions in a reward regression forest?](0162-p5-structure-supervised-forest.md) | science_complete |
+| 163 | [Can compatible paid structures identify worthwhile composition interpolants?](0163-p5-structure-compatible-interpolation.md) | science_complete |

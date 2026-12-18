@@ -1,0 +1,27 @@
+{
+  "experiment": 176,
+  "slug": "archived-source-lineage-sensitivity",
+  "title": "How much does repeated source use shape the headline benchmark comparison?",
+  "worker": "paper_metrics.py",
+  "worker_args": [
+    "lineage"
+  ],
+  "support_files": [
+    "published_e167.json",
+    "published_e168.json",
+    "benchmark_attribution.py"
+  ],
+  "fixture": "paper_metrics_fixture.py",
+  "scope": "All exact E167 primary cells, with explicit grouping of AFLOW scopes and Li/SQS overlaps. No new data or model.",
+  "design": "At both horizons show descriptive mean gains against EI and against the matched property-only policy by original source family. Compare equal weighting over recorded cases with equal weighting over lineages. Give separate leave-one-lineage-out descriptions, weighting equally over remaining cases, to reveal which headline results rely on one archive. Treat this as a sensitivity analysis on adaptive, correlated study cases. Compute no population-level interval or evidence of independent replication from these weights.",
+  "files": {
+    "STEERING.md": "4538bea3c4e1354cd62c1392f405eba4536474f6c56960264a2ac2b7b676e384",
+    "input_tapes.zip": "2d61d6cd6f8fb0578668d9d7fb51318587781d801e513a7a08ffcd178d704740",
+    "paper_metrics.py": "783db6f328f1d5ff09e251d5d936a2d5e62725b363074709ce87714e683411d0",
+    "published_e167.json": "9a1936d58fd4508c26d1ac28e998cea826d380c08654b901de2425f9a27bec74",
+    "published_e168.json": "5317c40a46999f3217c0a73a843946751d635874e37cf51064631ed97a904f0a",
+    "benchmark_attribution.py": "f1dabb4aa752aba6881271a199dec095a4ffbb9a8b86e4ba99638b1c8a764090",
+    "campaign.sbatch": "5b81a633ccfab371c314354b83e1609b2f1f45606a35db753e33086edc6e69b4",
+    "paper_metrics_fixture.py": "924836a1399543a639d581de3947c0ceb55f9e83d4264f5c0fc2db0ea1c0cb3e"
+  }
+}

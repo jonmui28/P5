@@ -863,3 +863,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 175 completed. All early cases had enough baseline headroom for a practical gain, and archived continuations still fell below the threshold in 38 of 42.**
 
 [Numbered report](experiments/0175-p5-archived-headroom-and-continuation.md)
+
+
+## Experiment 176 closed
+
+**Experiment 176 completed. Excluding AFLOW reduced the descriptive assay-40 gain over ordinary EI from 33.92 to 0.71 meV/atom across the remaining archived cases.**
+
+[Numbered report](experiments/0176-p5-archived-source-lineage-sensitivity.md)

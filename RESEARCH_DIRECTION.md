@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 176 closed
+
+**Experiment 176 completed. Excluding AFLOW reduced the descriptive assay-40 gain over ordinary EI from 33.92 to 0.71 meV/atom across the remaining archived cases.**
+
+[Numbered report](experiments/0176-p5-archived-source-lineage-sensitivity.md)
+
 ## Experiment 175 closed
 
 **Experiment 175 completed. All early cases had enough baseline headroom for a practical gain, and archived continuations still fell below the threshold in 38 of 42.**

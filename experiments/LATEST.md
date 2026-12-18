@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 175: Which cases are limited by baseline saturation and which by the saved structure policies?](0175-p5-archived-headroom-and-continuation.md)
+[Experiment 176: How much does repeated source use shape the headline benchmark comparison?](0176-p5-archived-source-lineage-sensitivity.md)
 
 Recorded status: `science_complete`.
 

@@ -177,3 +177,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 173 | [Can twelve paid observations identify which saved AFLOW campaigns should use structure?](0173-p5-paid-pilot-held-out-starts.md) | science_complete |
 | 174 | [When did apparent structural regret gains arise along the recorded campaigns?](0174-p5-archived-regret-timing.md) | science_complete |
 | 175 | [Which cases are limited by baseline saturation and which by the saved structure policies?](0175-p5-archived-headroom-and-continuation.md) | science_complete |
+| 176 | [How much does repeated source use shape the headline benchmark comparison?](0176-p5-archived-source-lineage-sensitivity.md) | science_complete |

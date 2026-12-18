@@ -1,0 +1,165 @@
+{
+  "experiment": 176,
+  "mode": "lineage",
+  "primary_cases": 42,
+  "reference_sha256": {
+    "167": "9a1936d58fd4508c26d1ac28e998cea826d380c08654b901de2425f9a27bec74",
+    "168": "5317c40a46999f3217c0a73a843946751d635874e37cf51064631ed97a904f0a"
+  },
+  "input_manifest_sha256": "df6c688e6ffab04c64830cc0d271651ac73b41b7680050ec20c68afba4bfc767",
+  "results": {
+    "count_by_family": {
+      "aflow": 18,
+      "li": 12,
+      "bare_morelock_musgrave": 2,
+      "castelli_oxynitride": 6,
+      "nykiel_strachan_max": 4
+    },
+    "each_family": {
+      "aflow": {
+        "early": {
+          "ordinary_ei": -2.5774824942129637,
+          "matched_property": -12.300181712962965,
+          "practical_plain_ei_gains": 0
+        },
+        "final": {
+          "ordinary_ei": 78.19632638888889,
+          "matched_property": -12.309737268518518,
+          "practical_plain_ei_gains": 3
+        }
+      },
+      "li": {
+        "early": {
+          "ordinary_ei": -2.345122989230884,
+          "matched_property": 2.358431596156026,
+          "practical_plain_ei_gains": 0
+        },
+        "final": {
+          "ordinary_ei": 0.01880035952253441,
+          "matched_property": 3.9208033950977463,
+          "practical_plain_ei_gains": 0
+        }
+      },
+      "bare_morelock_musgrave": {
+        "early": {
+          "ordinary_ei": -0.4965072916666665,
+          "matched_property": 1.593474140625,
+          "practical_plain_ei_gains": 0
+        },
+        "final": {
+          "ordinary_ei": 5.6207337499999985,
+          "matched_property": 5.332135625,
+          "practical_plain_ei_gains": 0
+        }
+      },
+      "castelli_oxynitride": {
+        "early": {
+          "ordinary_ei": -1.1979166666666665,
+          "matched_property": -1.677083333333333,
+          "practical_plain_ei_gains": 0
+        },
+        "final": {
+          "ordinary_ei": 0.5,
+          "matched_property": -0.44444444444444436,
+          "practical_plain_ei_gains": 0
+        }
+      },
+      "nykiel_strachan_max": {
+        "early": {
+          "ordinary_ei": -3.264582417447903,
+          "matched_property": 0.3517164726562503,
+          "practical_plain_ei_gains": 0
+        },
+        "final": {
+          "ordinary_ei": 0.6684439718750117,
+          "matched_property": -0.430906134374998,
+          "practical_plain_ei_gains": 0
+        }
+      }
+    },
+    "case_weighted_descriptive": {
+      "early": {
+        "ordinary_ei": -2.2803572623744977,
+        "matched_property": -4.727875654942524,
+        "practical_plain_ei_gains": 0
+      },
+      "final": {
+        "ordinary_ei": 33.920826730994534,
+        "matched_property": -4.00599166776969,
+        "practical_plain_ei_gains": 3
+      }
+    },
+    "lineage_weighted_descriptive": {
+      "early": {
+        "ordinary_ei": -1.9763223718450167,
+        "matched_property": -1.9347285673718049
+      },
+      "final": {
+        "ordinary_ei": 17.000860894057286,
+        "matched_property": -0.7864297654480428
+      }
+    },
+    "leave_one_lineage_out_descriptive": {
+      "aflow": {
+        "early": {
+          "ordinary_ei": -2.057513338495648,
+          "matched_property": 0.9513538885728049,
+          "practical_plain_ei_gains": 0
+        },
+        "final": {
+          "ordinary_ei": 0.7142019875737686,
+          "matched_property": 2.221817532791929,
+          "practical_plain_ei_gains": 0
+        }
+      },
+      "bare_morelock_musgrave": {
+        "early": {
+          "ordinary_ei": -2.3695497609098894,
+          "matched_property": -5.043943144720901,
+          "practical_plain_ei_gains": 0
+        },
+        "final": {
+          "ordinary_ei": 35.33583138004426,
+          "matched_property": -4.472898032408175,
+          "practical_plain_ei_gains": 3
+        }
+      },
+      "castelli_oxynitride": {
+        "early": {
+          "ordinary_ei": -2.460764028325803,
+          "matched_property": -5.236341041877391,
+          "practical_plain_ei_gains": 0
+        },
+        "final": {
+          "ordinary_ei": 39.49096451949362,
+          "matched_property": -4.59958287165723,
+          "practical_plain_ei_gains": 3
+        }
+      },
+      "li": {
+        "early": {
+          "ordinary_ei": -2.2544509716319414,
+          "matched_property": -7.562398555381946,
+          "practical_plain_ei_gains": 0
+        },
+        "final": {
+          "ordinary_ei": 47.48163727958333,
+          "matched_property": -7.176709692916663,
+          "practical_plain_ei_gains": 3
+        }
+      },
+      "nykiel_strachan_max": {
+        "early": {
+          "ordinary_ei": -2.1767546144720344,
+          "matched_property": -5.262569563110817,
+          "practical_plain_ei_gains": 0
+        },
+        "final": {
+          "ordinary_ei": 37.42107754774396,
+          "matched_property": -4.382316460758605,
+          "practical_plain_ei_gains": 3
+        }
+      }
+    }
+  }
+}

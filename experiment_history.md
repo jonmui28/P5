@@ -800,3 +800,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 166 completed the ten-experiment run. Adaptation from completed assay blocks did not establish a practical structural regret gain.**
 
 [Numbered report](experiments/0166-p5-paid-block-exploration-allocation.md)
+
+
+## Experiment 167 closed
+
+**Experiment 167 completed. The archive audit found three practical terminal gains against standard EI and zero against the matched property-only optimizer. All three gains against standard EI reused the full AFLOW recipe archive.**
+
+[Numbered report](experiments/0167-p5-archived-structure-attribution.md)

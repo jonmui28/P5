@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-archived-benchmark-e167-e168",
+  "authorization": "Researcher requested experiments on the benchmark and attribution line using only datasets P5 already has, with Locust available for computations.",
+  "authorized_date": "2026-12-18",
+  "previous_experiments": 166,
+  "first_experiment": 167,
+  "last_experiment": 168,
+  "max_starts": 2,
+  "max_plan_review_passes": 3,
+  "status": "planning",
+  "next_experiment": 168,
+  "experiments": [
+    {
+      "number": 167,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T16:56:13+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "8468d084e1f472405ad90c582691dab26aa2ffa6860975d6aa6236b2e973b887",
+      "registration_sha256": "deb96d5d2eca7afa8ff485ed0047f0969348e95c0b9132aa359d27d3b9f41a79",
+      "jobs": [
+        {
+          "id": "193220",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T16:56:14+00:00"
+        }
+      ],
+      "report": "experiments/0167-p5-archived-structure-attribution.md",
+      "post_run_audit_sha256": "3ac878cf9bd80c079710fc4e199e663f4fff0f232bb46417990b8ec75cde0d35",
+      "closed_at": "2026-12-18T16:58:45+00:00"
+    }
+  ]
+}

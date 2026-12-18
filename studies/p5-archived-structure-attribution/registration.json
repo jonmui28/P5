@@ -1,0 +1,27 @@
+{
+  "experiment": 167,
+  "slug": "archived-structure-attribution",
+  "title": "How much of the archived regret gain survives a matched structure-free control?",
+  "worker": "benchmark_attribution.py",
+  "figure_worker": "plot_attribution.py",
+  "fixture": "e167_method_fixture.py",
+  "scope": "Exact public P5 calculated campaigns E147–E155 and E157–E166. No new dataset search, simulator outcomes or optimizer replays. E156 is outside the calculated scope. Primary decomposition includes E151–E155 and E157–E166. E147–E150 are shown with explanation of why their ablations still use structure.",
+  "endpoints": {
+    "start": 12,
+    "early": [
+      13,
+      20
+    ],
+    "total": 40
+  },
+  "comparisons": "Composition EI, measured-structure policy, matched property-only version when present, availability-matched nominal, and reassigned structural input. Check the exact paired identity on each ordered start. Use each original practical margin, its companion harm margin and recorded pairing activity. Record source-family and exact roster overlap without pooling start counts across earlier designs.",
+  "inference": "Twenty thousand paired bootstrap draws, both endpoints and all included contrasts adjusted within each archived experiment. The audit is retrospective and start-conditional; source lineages are descriptive scope, not drawn from a shared independent population. Forecast scores never gate the analysis.",
+  "files": {
+    "STEERING.md": "66e87b9747667e798e786531a6341d4888a1537891c9ae1b5d568bfbe7345436",
+    "input_tapes.zip": "2d61d6cd6f8fb0578668d9d7fb51318587781d801e513a7a08ffcd178d704740",
+    "benchmark_attribution.py": "f1dabb4aa752aba6881271a199dec095a4ffbb9a8b86e4ba99638b1c8a764090",
+    "plot_attribution.py": "dab22dc71faabffbff12c74e48fb516171cc27228823515e73258c8d48e62692",
+    "campaign.sbatch": "fbd7b5fa3f3f0b99825cd90b7a6d9210d76767110bcd8467c2875c54c4715d0b",
+    "e167_method_fixture.py": "f3abf71c13ebcc0815c14c18f4669c6c6c3194d98c3b16b4f3b04051777bfcbc"
+  }
+}

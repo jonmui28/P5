@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 175 completed. All early cases had enough baseline headroom for a practical gain, and archived continuations still fell below the threshold in 38 of 42.**
+
+- [Numbered report](experiments/0175-p5-archived-headroom-and-continuation.md)
+
 **Experiment 174 completed. Late AFLOW gains over ordinary EI often grew without a corresponding gain over the matched property-only policy.**
 
 - [Numbered report](experiments/0174-p5-archived-regret-timing.md)

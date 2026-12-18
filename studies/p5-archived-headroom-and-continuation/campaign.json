@@ -1,0 +1,1146 @@
+{
+  "experiment": 175,
+  "mode": "headroom",
+  "primary_cases": 42,
+  "reference_sha256": {
+    "167": "9a1936d58fd4508c26d1ac28e998cea826d380c08654b901de2425f9a27bec74",
+    "168": "5317c40a46999f3217c0a73a843946751d635874e37cf51064631ed97a904f0a"
+  },
+  "input_manifest_sha256": "df6c688e6ffab04c64830cc0d271651ac73b41b7680050ec20c68afba4bfc767",
+  "results": {
+    "151:aflow": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1001.1629270833331,
+            "ablation": 963.0466874999998,
+            "nominal": 1017.0150625,
+            "swapped": 1000.1211093749998
+          },
+          "joint_ideal_cap": 963.0466874999998,
+          "recorded_lp_upper_bound": 39.302828125,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 690.9738124999998,
+            "ablation": 523.5510833333332,
+            "nominal": 702.1441874999997,
+            "swapped": 636.0552291666664
+          },
+          "joint_ideal_cap": 523.5510833333332,
+          "recorded_lp_upper_bound": 43.563375,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        }
+      }
+    },
+    "151:li27": {
+      "source_family": "li",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 155.08232091059176,
+            "ablation": 156.8742842116973,
+            "nominal": 151.95638021807645,
+            "swapped": 162.78299998815802
+          },
+          "joint_ideal_cap": 151.95638021807645,
+          "recorded_lp_upper_bound": 1.7745052888133774,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 0.0,
+            "ablation": 0.0,
+            "nominal": 7.966455362654163,
+            "swapped": 4.723028595678929
+          },
+          "joint_ideal_cap": 0.0,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "no_headroom_even_with_zero_regret"
+        }
+      }
+    },
+    "151:li64": {
+      "source_family": "li",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 135.29667117563528,
+            "ablation": 132.74684161924154,
+            "nominal": 130.42782249466813,
+            "swapped": 128.58598260719728
+          },
+          "joint_ideal_cap": 128.58598260719728,
+          "recorded_lp_upper_bound": 5.55023719243891,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 47.04240051252699,
+            "ablation": 45.039352753681754,
+            "nominal": 29.465425207435334,
+            "swapped": 28.235300771372152
+          },
+          "joint_ideal_cap": 28.235300771372152,
+          "recorded_lp_upper_bound": 1.3665889062500038,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "152:aflow": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1001.1629270833331,
+            "ablation": 919.3049218749999,
+            "nominal": 936.4724687499998,
+            "swapped": 936.1525338541666
+          },
+          "joint_ideal_cap": 919.3049218749999,
+          "recorded_lp_upper_bound": 15.95783420138889,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 690.9738124999998,
+            "ablation": 537.4792916666664,
+            "nominal": 636.1646874999999,
+            "swapped": 628.6255624999999
+          },
+          "joint_ideal_cap": 537.4792916666664,
+          "recorded_lp_upper_bound": 72.77778451691935,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        }
+      }
+    },
+    "152:li27": {
+      "source_family": "li",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 155.08232091059176,
+            "ablation": 177.90709416536754,
+            "nominal": 175.06176507233593,
+            "swapped": 163.8321518312293
+          },
+          "joint_ideal_cap": 155.08232091059176,
+          "recorded_lp_upper_bound": 8.333756790027197,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 0.0,
+            "ablation": 29.195275138888277,
+            "nominal": 23.685274714505596,
+            "swapped": 31.601275370369653
+          },
+          "joint_ideal_cap": 0.0,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "no_headroom_even_with_zero_regret"
+        }
+      }
+    },
+    "152:li64": {
+      "source_family": "li",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 135.29667117563528,
+            "ablation": 124.34425738028676,
+            "nominal": 120.55261668743255,
+            "swapped": 116.0738037995856
+          },
+          "joint_ideal_cap": 116.0738037995856,
+          "recorded_lp_upper_bound": 3.527856714095039,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 47.04240051252699,
+            "ablation": 17.55968849115478,
+            "nominal": 16.614829424613827,
+            "swapped": 27.52564754287886
+          },
+          "joint_ideal_cap": 16.614829424613827,
+          "recorded_lp_upper_bound": 5.999572849938445,
+          "diagnosis": "no_headroom_even_with_zero_regret"
+        }
+      }
+    },
+    "153:aflow": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1001.1629270833331,
+            "ablation": 963.0466874999998,
+            "nominal": 972.3931432291665,
+            "swapped": 959.0839036458332
+          },
+          "joint_ideal_cap": 959.0839036458332,
+          "recorded_lp_upper_bound": 16.554562500000014,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 690.9738124999998,
+            "ablation": 523.5510833333332,
+            "nominal": 588.2785416666665,
+            "swapped": 504.1460208333331
+          },
+          "joint_ideal_cap": 504.1460208333331,
+          "recorded_lp_upper_bound": 30.11979166666667,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        }
+      }
+    },
+    "153:li27": {
+      "source_family": "li",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 155.08232091059176,
+            "ablation": 156.8742842116973,
+            "nominal": 158.465093597839,
+            "swapped": 156.07710448548403
+          },
+          "joint_ideal_cap": 155.08232091059176,
+          "recorded_lp_upper_bound": 2.169403596576978,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 0.0,
+            "ablation": 0.0,
+            "nominal": 0.0,
+            "swapped": 0.0
+          },
+          "joint_ideal_cap": 0.0,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "no_headroom_even_with_zero_regret"
+        }
+      }
+    },
+    "153:li64": {
+      "source_family": "li",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 135.29667117563528,
+            "ablation": 132.74684161924154,
+            "nominal": 132.24964454873256,
+            "swapped": 131.98022298539072
+          },
+          "joint_ideal_cap": 131.98022298539072,
+          "recorded_lp_upper_bound": 0.08122687348464197,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 47.04240051252699,
+            "ablation": 45.039352753681754,
+            "nominal": 43.777514946120654,
+            "swapped": 41.37454839911099
+          },
+          "joint_ideal_cap": 41.37454839911099,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "154:aflow_dd": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 622.0552395833332,
+            "ablation": 634.3140989583331,
+            "nominal": 631.7225572916665,
+            "swapped": 629.1650052083332
+          },
+          "joint_ideal_cap": 622.0552395833332,
+          "recorded_lp_upper_bound": 2.550906249999997,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 357.9092083333333,
+            "ablation": 354.55474999999996,
+            "nominal": 334.675625,
+            "swapped": 354.89712499999996
+          },
+          "joint_ideal_cap": 334.675625,
+          "recorded_lp_upper_bound": 13.162178393866135,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "154:aflow_dm": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 326.17764583333343,
+            "ablation": 338.36865104166674,
+            "nominal": 326.58059895833344,
+            "swapped": 339.26130729166675
+          },
+          "joint_ideal_cap": 326.17764583333343,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 80.39083333333336,
+            "ablation": 73.34666666666668,
+            "nominal": 76.58500000000002,
+            "swapped": 89.53833333333336
+          },
+          "joint_ideal_cap": 73.34666666666668,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "155:aflow": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1001.1629270833331,
+            "ablation": 1010.1968671874997,
+            "nominal": 1027.5738151041667,
+            "swapped": 982.6140390625
+          },
+          "joint_ideal_cap": 982.6140390625,
+          "recorded_lp_upper_bound": 4.855174479166668,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 690.9738124999998,
+            "ablation": 689.7411666666663,
+            "nominal": 750.2882916666664,
+            "swapped": 618.8855208333331
+          },
+          "joint_ideal_cap": 618.8855208333331,
+          "recorded_lp_upper_bound": 57.113873025029505,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        }
+      }
+    },
+    "155:li64": {
+      "source_family": "li",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 135.29667117563528,
+            "ablation": 136.3656499477763,
+            "nominal": 136.56441230718494,
+            "swapped": 135.96965357896113
+          },
+          "joint_ideal_cap": 135.29667117563528,
+          "recorded_lp_upper_bound": 0.8035030679212761,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 47.04240051252699,
+            "ablation": 69.74723226360447,
+            "nominal": 51.50414852033938,
+            "swapped": 63.231191237428156
+          },
+          "joint_ideal_cap": 47.04240051252699,
+          "recorded_lp_upper_bound": 6.002281839209968,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "155:se": {
+      "source_family": "bare_morelock_musgrave",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 146.32268593749998,
+            "ablation": 150.1893171875,
+            "nominal": 150.19089583333334,
+            "swapped": 149.48387968749998
+          },
+          "joint_ideal_cap": 146.32268593749998,
+          "recorded_lp_upper_bound": 1.2769166172487134,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 109.71671250000001,
+            "ablation": 106.71871666666668,
+            "nominal": 105.39142499999998,
+            "swapped": 100.31127458333333
+          },
+          "joint_ideal_cap": 100.31127458333333,
+          "recorded_lp_upper_bound": 4.054995833333335,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "157:aflow": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1001.1629270833331,
+            "ablation": 993.0052083333331,
+            "nominal": 966.7181484375,
+            "swapped": 985.2525052083332
+          },
+          "joint_ideal_cap": 966.7181484375,
+          "recorded_lp_upper_bound": 2.7282578125,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 690.9738124999998,
+            "ablation": 689.8101458333331,
+            "nominal": 641.7128749999998,
+            "swapped": 661.8343749999998
+          },
+          "joint_ideal_cap": 641.7128749999998,
+          "recorded_lp_upper_bound": 5.174374999999998,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "157:li64": {
+      "source_family": "li",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 135.29667117563528,
+            "ablation": 138.29512567119028,
+            "nominal": 136.47719364950945,
+            "swapped": 135.76486958914214
+          },
+          "joint_ideal_cap": 135.29667117563528,
+          "recorded_lp_upper_bound": 2.1525744639570066,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 47.04240051252699,
+            "ablation": 54.288446463047755,
+            "nominal": 54.745260036368485,
+            "swapped": 46.182524841953985
+          },
+          "joint_ideal_cap": 46.182524841953985,
+          "recorded_lp_upper_bound": 4.673644304769685,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "157:se": {
+      "source_family": "bare_morelock_musgrave",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 146.32268593749998,
+            "ablation": 146.63601755208333,
+            "nominal": 144.4306515625,
+            "swapped": 146.49618072916667
+          },
+          "joint_ideal_cap": 144.4306515625,
+          "recorded_lp_upper_bound": 0.47308802083333273,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 109.71671250000001,
+            "ablation": 112.13751208333333,
+            "nominal": 107.66676625000001,
+            "swapped": 107.88068291666667
+          },
+          "joint_ideal_cap": 107.66676625000001,
+          "recorded_lp_upper_bound": 0.27029166666666765,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "158:aflow": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1001.1629270833331,
+            "ablation": 1008.0795963541665,
+            "nominal": 1016.2636796874999,
+            "swapped": 987.6774374999999
+          },
+          "joint_ideal_cap": 987.6774374999999,
+          "recorded_lp_upper_bound": 2.404376579694178,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 690.9738124999998,
+            "ablation": 699.5298333333332,
+            "nominal": 703.3945416666666,
+            "swapped": 651.9995208333331
+          },
+          "joint_ideal_cap": 651.9995208333331,
+          "recorded_lp_upper_bound": 28.790479166666678,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        }
+      }
+    },
+    "158:oxynitride": {
+      "source_family": "castelli_oxynitride",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 57.041666666666664,
+            "ablation": 57.125,
+            "nominal": 57.666666666666664,
+            "swapped": 54.854166666666664
+          },
+          "joint_ideal_cap": 54.854166666666664,
+          "recorded_lp_upper_bound": 0.7083333333333334,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 26.5,
+            "ablation": 25.833333333333332,
+            "nominal": 27.0,
+            "swapped": 29.5
+          },
+          "joint_ideal_cap": 25.833333333333332,
+          "recorded_lp_upper_bound": 1.6666666666666667,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "159:aflow": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1001.1629270833331,
+            "ablation": 977.6209244791665,
+            "nominal": 1035.7267395833333,
+            "swapped": 965.2100390624997
+          },
+          "joint_ideal_cap": 965.2100390624997,
+          "recorded_lp_upper_bound": 34.42802604166667,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 690.9738124999998,
+            "ablation": 587.0257291666666,
+            "nominal": 597.7338541666664,
+            "swapped": 559.0653333333331
+          },
+          "joint_ideal_cap": 559.0653333333331,
+          "recorded_lp_upper_bound": 56.120250000000006,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        }
+      }
+    },
+    "159:max_carbide": {
+      "source_family": "nykiel_strachan_max",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 90.47579440937496,
+            "ablation": 74.13546013281245,
+            "nominal": 78.05508915937496,
+            "swapped": 75.29708149374996
+          },
+          "joint_ideal_cap": 74.13546013281245,
+          "recorded_lp_upper_bound": 0.3754487937499995,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 17.37300323749999,
+            "ablation": 12.207688166666648,
+            "nominal": 15.573313966666651,
+            "swapped": 16.31400931249998
+          },
+          "joint_ideal_cap": 12.207688166666648,
+          "recorded_lp_upper_bound": 0.45102991449883106,
+          "diagnosis": "no_headroom_even_with_zero_regret"
+        }
+      }
+    },
+    "159:oxynitride": {
+      "source_family": "castelli_oxynitride",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 57.041666666666664,
+            "ablation": 56.5,
+            "nominal": 58.416666666666664,
+            "swapped": 57.604166666666664
+          },
+          "joint_ideal_cap": 56.5,
+          "recorded_lp_upper_bound": 1.2930790960451977,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 26.5,
+            "ablation": 31.333333333333332,
+            "nominal": 30.833333333333332,
+            "swapped": 29.333333333333332
+          },
+          "joint_ideal_cap": 26.5,
+          "recorded_lp_upper_bound": 2.666666666666667,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "160:aflow": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1001.1629270833331,
+            "ablation": 1004.3550781249997,
+            "nominal": 1002.8525442708333,
+            "swapped": 1002.5222682291665
+          },
+          "joint_ideal_cap": 1001.1629270833331,
+          "recorded_lp_upper_bound": 0.5392213541666706,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 690.9738124999998,
+            "ablation": 668.5643124999998,
+            "nominal": 691.9602708333332,
+            "swapped": 684.9419374999998
+          },
+          "joint_ideal_cap": 668.5643124999998,
+          "recorded_lp_upper_bound": 12.476041666666665,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "160:max_carbide": {
+      "source_family": "nykiel_strachan_max",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 90.47579440937496,
+            "ablation": 89.60422493854162,
+            "nominal": 89.60422493854162,
+            "swapped": 92.21893335104163
+          },
+          "joint_ideal_cap": 89.60422493854162,
+          "recorded_lp_upper_bound": 0.2312843015624999,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 17.37300323749999,
+            "ablation": 17.37300323749999,
+            "nominal": 17.37300323749999,
+            "swapped": 17.37300323749999
+          },
+          "joint_ideal_cap": 17.37300323749999,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "no_headroom_even_with_zero_regret"
+        }
+      }
+    },
+    "160:oxynitride": {
+      "source_family": "castelli_oxynitride",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 57.041666666666664,
+            "ablation": 56.520833333333336,
+            "nominal": 57.166666666666664,
+            "swapped": 59.083333333333336
+          },
+          "joint_ideal_cap": 56.520833333333336,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 26.5,
+            "ablation": 27.333333333333332,
+            "nominal": 28.333333333333332,
+            "swapped": 25.5
+          },
+          "joint_ideal_cap": 25.5,
+          "recorded_lp_upper_bound": 2.3333333333333335,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "161:aflow": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1001.1629270833331,
+            "ablation": 1014.4558567708332,
+            "nominal": 1009.4775624999999,
+            "swapped": 1011.5182109374999
+          },
+          "joint_ideal_cap": 1001.1629270833331,
+          "recorded_lp_upper_bound": 1.0490494791666645,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 690.9738124999998,
+            "ablation": 632.2636874999998,
+            "nominal": 627.5746041666665,
+            "swapped": 648.2363541666664
+          },
+          "joint_ideal_cap": 627.5746041666665,
+          "recorded_lp_upper_bound": 3.3576250000000036,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "161:max_carbide": {
+      "source_family": "nykiel_strachan_max",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 90.47579440937496,
+            "ablation": 84.20203620781245,
+            "nominal": 84.32244155989578,
+            "swapped": 81.86156823593745
+          },
+          "joint_ideal_cap": 81.86156823593745,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 17.37300323749999,
+            "ablation": 27.67968452916664,
+            "nominal": 18.003654629166647,
+            "swapped": 21.747940324999973
+          },
+          "joint_ideal_cap": 17.37300323749999,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "no_headroom_even_with_zero_regret"
+        }
+      }
+    },
+    "161:oxynitride": {
+      "source_family": "castelli_oxynitride",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 57.041666666666664,
+            "ablation": 58.1875,
+            "nominal": 58.229166666666664,
+            "swapped": 58.25
+          },
+          "joint_ideal_cap": 57.041666666666664,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 26.5,
+            "ablation": 28.5,
+            "nominal": 32.333333333333336,
+            "swapped": 32.5
+          },
+          "joint_ideal_cap": 26.5,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "162:aflow": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1001.1629270833331,
+            "ablation": 941.1211588541665,
+            "nominal": 952.6075755208332,
+            "swapped": 938.3329140624998
+          },
+          "joint_ideal_cap": 938.3329140624998,
+          "recorded_lp_upper_bound": 37.345850214289065,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 690.9738124999998,
+            "ablation": 433.95585416666637,
+            "nominal": 493.4225416666665,
+            "swapped": 502.0137083333331
+          },
+          "joint_ideal_cap": 433.95585416666637,
+          "recorded_lp_upper_bound": 140.17460416666665,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        }
+      }
+    },
+    "162:sqs_displacement": {
+      "source_family": "li",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 71.9133633686539,
+            "ablation": 97.13306111646521,
+            "nominal": 98.93737524804386,
+            "swapped": 106.27792914271977
+          },
+          "joint_ideal_cap": 71.9133633686539,
+          "recorded_lp_upper_bound": 1.8125135909730548,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 0.0,
+            "ablation": 21.166691125478657,
+            "nominal": 24.594776373190495,
+            "swapped": 24.208676040868227
+          },
+          "joint_ideal_cap": 0.0,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "no_headroom_even_with_zero_regret"
+        }
+      }
+    },
+    "163:oxynitride": {
+      "source_family": "castelli_oxynitride",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 57.041666666666664,
+            "ablation": 56.708333333333336,
+            "nominal": 56.708333333333336,
+            "swapped": 56.708333333333336
+          },
+          "joint_ideal_cap": 56.708333333333336,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 26.5,
+            "ablation": 26.5,
+            "nominal": 26.5,
+            "swapped": 26.5
+          },
+          "joint_ideal_cap": 26.5,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "163:sqs_interpolation": {
+      "source_family": "li",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 76.46008221394035,
+            "ablation": 77.15992897622614,
+            "nominal": 78.1977109408254,
+            "swapped": 77.95624983656563
+          },
+          "joint_ideal_cap": 76.46008221394035,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1.4305830478394626,
+            "ablation": 1.4305830478394626,
+            "nominal": 1.4305830478394626,
+            "swapped": 1.4305830478394626
+          },
+          "joint_ideal_cap": 1.4305830478394626,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "no_headroom_even_with_zero_regret"
+        }
+      }
+    },
+    "164:aflow_full_holdout": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1030.7717968749998,
+            "ablation": 1057.1483124999997,
+            "nominal": 1036.602708333333,
+            "swapped": 979.7644999999999
+          },
+          "joint_ideal_cap": 979.7644999999999,
+          "recorded_lp_upper_bound": 26.945828125,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 720.2836666666666,
+            "ablation": 479.45333333333315,
+            "nominal": 513.1021249999998,
+            "swapped": 463.38137499999976
+          },
+          "joint_ideal_cap": 463.38137499999976,
+          "recorded_lp_upper_bound": 67.4331790834822,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        }
+      }
+    },
+    "164:max_carbide": {
+      "source_family": "nykiel_strachan_max",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 90.47579440937496,
+            "ablation": 128.4266519187499,
+            "nominal": 141.5928277744791,
+            "swapped": 129.88642673541656
+          },
+          "joint_ideal_cap": 90.47579440937496,
+          "recorded_lp_upper_bound": 15.121533292763251,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 17.37300323749999,
+            "ablation": 7.834236591666648,
+            "nominal": 5.19952996249999,
+            "swapped": 14.09192327499999
+          },
+          "joint_ideal_cap": 5.19952996249999,
+          "recorded_lp_upper_bound": 1.1533159374999968,
+          "diagnosis": "no_headroom_even_with_zero_regret"
+        }
+      }
+    },
+    "164:oxynitride": {
+      "source_family": "castelli_oxynitride",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 57.041666666666664,
+            "ablation": 54.333333333333336,
+            "nominal": 52.333333333333336,
+            "swapped": 51.4375
+          },
+          "joint_ideal_cap": 51.4375,
+          "recorded_lp_upper_bound": 1.8430555555555554,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 26.5,
+            "ablation": 13.833333333333334,
+            "nominal": 16.166666666666668,
+            "swapped": 17.5
+          },
+          "joint_ideal_cap": 13.833333333333334,
+          "recorded_lp_upper_bound": 2.666666666666667,
+          "diagnosis": "no_headroom_even_with_zero_regret"
+        }
+      }
+    },
+    "165:aflow_dd": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 622.0552395833332,
+            "ablation": 638.7078281249999,
+            "nominal": 675.0910312499999,
+            "swapped": 679.1517916666666
+          },
+          "joint_ideal_cap": 622.0552395833332,
+          "recorded_lp_upper_bound": 11.671518747536062,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 357.9092083333333,
+            "ablation": 203.1317916666666,
+            "nominal": 320.7235416666666,
+            "swapped": 290.05908333333326
+          },
+          "joint_ideal_cap": 203.1317916666666,
+          "recorded_lp_upper_bound": 43.59195833333332,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        }
+      }
+    },
+    "165:aflow_dm": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 326.17764583333343,
+            "ablation": 336.8147343750001,
+            "nominal": 404.86463020833344,
+            "swapped": 379.74318750000003
+          },
+          "joint_ideal_cap": 326.17764583333343,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 80.39083333333336,
+            "ablation": 35.62166666666668,
+            "nominal": 129.36666666666667,
+            "swapped": 57.72250000000002
+          },
+          "joint_ideal_cap": 35.62166666666668,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "165:aflow_full_holdout": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1030.7717968749998,
+            "ablation": 966.7419791666665,
+            "nominal": 1079.6787239583332,
+            "swapped": 1058.7639427083332
+          },
+          "joint_ideal_cap": 966.7419791666665,
+          "recorded_lp_upper_bound": 10.067578125,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 720.2836666666666,
+            "ablation": 593.0677083333331,
+            "nominal": 690.6330833333332,
+            "swapped": 687.4697499999999
+          },
+          "joint_ideal_cap": 593.0677083333331,
+          "recorded_lp_upper_bound": 107.8785,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        }
+      }
+    },
+    "165:sqs_displacement": {
+      "source_family": "li",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 71.9133633686539,
+            "ablation": 85.44656679175277,
+            "nominal": 83.67515417132255,
+            "swapped": 84.53994868614268
+          },
+          "joint_ideal_cap": 71.9133633686539,
+          "recorded_lp_upper_bound": 0.06348869795341071,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 0.0,
+            "ablation": 0.0,
+            "nominal": 0.0,
+            "swapped": 0.0
+          },
+          "joint_ideal_cap": 0.0,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "no_headroom_even_with_zero_regret"
+        }
+      }
+    },
+    "166:aflow_dm": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 326.17764583333343,
+            "ablation": 352.09127083333345,
+            "nominal": 345.00535937500007,
+            "swapped": 343.58832291666675
+          },
+          "joint_ideal_cap": 326.17764583333343,
+          "recorded_lp_upper_bound": 2.1564719797162435,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 80.39083333333336,
+            "ablation": 22.66833333333334,
+            "nominal": 64.19916666666668,
+            "swapped": 66.7916666666667
+          },
+          "joint_ideal_cap": 22.66833333333334,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        }
+      }
+    },
+    "166:aflow_full_holdout": {
+      "source_family": "aflow",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 1030.7717968749998,
+            "ablation": 1033.1596302083333,
+            "nominal": 1033.7764843749999,
+            "swapped": 1029.1126979166665
+          },
+          "joint_ideal_cap": 1029.1126979166665,
+          "recorded_lp_upper_bound": 1.7053437500000066,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 720.2836666666666,
+            "ablation": 651.1544583333331,
+            "nominal": 684.5867499999998,
+            "swapped": 555.9362083333331
+          },
+          "joint_ideal_cap": 555.9362083333331,
+          "recorded_lp_upper_bound": 68.85479166666667,
+          "diagnosis": "hindsight_continuation_meets_point_threshold"
+        }
+      }
+    },
+    "166:sqs_displacement": {
+      "source_family": "li",
+      "endpoints": {
+        "early": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 71.9133633686539,
+            "ablation": 74.4792102435541,
+            "nominal": 71.71107819391197,
+            "swapped": 72.46512639800147
+          },
+          "joint_ideal_cap": 71.71107819391197,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "headroom_exists_but_recorded_continuations_insufficient"
+        },
+        "final": {
+          "perfect_zero_regret_gain_caps_by_control": {
+            "recipe_ei": 0.0,
+            "ablation": 0.0,
+            "nominal": 0.0,
+            "swapped": 0.0
+          },
+          "joint_ideal_cap": 0.0,
+          "recorded_lp_upper_bound": 0.0,
+          "diagnosis": "no_headroom_even_with_zero_regret"
+        }
+      }
+    }
+  }
+}

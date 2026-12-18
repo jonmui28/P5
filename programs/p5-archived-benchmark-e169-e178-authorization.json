@@ -9,7 +9,7 @@
   "max_starts": 10,
   "max_plan_review_passes": 3,
   "status": "planning",
-  "next_experiment": 175,
+  "next_experiment": 176,
   "experiments": [
     {
       "number": 169,
@@ -118,6 +118,24 @@
       "report": "experiments/0174-p5-archived-regret-timing.md",
       "post_run_audit_sha256": "a244f55bcd67f05810eaeeb08e91c23948405b44c9e717462c94339f4a8c3c86",
       "closed_at": "2026-12-18T17:37:59+00:00"
+    },
+    {
+      "number": 175,
+      "status": "science_complete",
+      "reserved_at": "2026-12-18T17:39:25+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "0b6f3607973198ab266a7f4186fd287b9d0c4ce06ffaf5968dc4c9aa44208fb3",
+      "registration_sha256": "a93c883392d67628fc7e8f83d6313bc4f928b121d5800a14441199c1436329eb",
+      "jobs": [
+        {
+          "id": "193244",
+          "stage": "campaign",
+          "submitted_at": "2026-12-18T17:39:26+00:00"
+        }
+      ],
+      "report": "experiments/0175-p5-archived-headroom-and-continuation.md",
+      "post_run_audit_sha256": "1a2aa365317b298c2ccdf6b4ebe0d9c5e6327408f6e84da6dbc5d6cc33e64882",
+      "closed_at": "2026-12-18T17:40:51+00:00"
     }
   ]
 }

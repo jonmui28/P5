@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 174: When did apparent structural regret gains arise along the recorded campaigns?](0174-p5-archived-regret-timing.md)
+[Experiment 175: Which cases are limited by baseline saturation and which by the saved structure policies?](0175-p5-archived-headroom-and-continuation.md)
 
 Recorded status: `science_complete`.
 

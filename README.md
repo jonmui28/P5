@@ -4,6 +4,10 @@ P5 aims to develop a structure-aware optimizer for composition-controlled materi
 
 ## Current status
 
+**Experiment 171 completed. Relaxing companion-window protection added no 20 meV/atom hindsight opportunities. Every terminal case at a 10 meV/atom target still came from AFLOW.**
+
+- [Numbered report](experiments/0171-p5-switch-opportunity-margin-sensitivity.md)
+
 **Experiment 170 completed. Single-control removal restored three threshold-reaching hindsight opportunities, all on AFLOW.**
 
 - [Numbered report](experiments/0170-p5-switch-opportunity-control-constraints.md)

@@ -20,6 +20,12 @@ The Nb–Ti–Zr–Cr–Mo release supplied 412 native XRD stage positions, 464 
 
 [Qualification and independent review](studies/p5-garel-source-qualification/QUALIFICATION.md)
 
+## Experiment 171 closed
+
+**Experiment 171 completed. Relaxing companion-window protection added no 20 meV/atom hindsight opportunities. Every terminal case at a 10 meV/atom target still came from AFLOW.**
+
+[Numbered report](experiments/0171-p5-switch-opportunity-margin-sensitivity.md)
+
 ## Experiment 170 closed
 
 **Experiment 170 completed. Single-control removal restored three threshold-reaching hindsight opportunities, all on AFLOW.**

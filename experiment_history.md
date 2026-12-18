@@ -828,3 +828,10 @@ Experiment 129 qualified published PBE cell summaries and a recipe-derived ionic
 **Experiment 170 completed. Single-control removal restored three threshold-reaching hindsight opportunities, all on AFLOW.**
 
 [Numbered report](experiments/0170-p5-switch-opportunity-control-constraints.md)
+
+
+## Experiment 171 closed
+
+**Experiment 171 completed. Relaxing companion-window protection added no 20 meV/atom hindsight opportunities. Every terminal case at a 10 meV/atom target still came from AFLOW.**
+
+[Numbered report](experiments/0171-p5-switch-opportunity-margin-sensitivity.md)

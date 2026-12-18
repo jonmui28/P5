@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 170: Which matched controls constrain the apparent hindsight opportunity?](0170-p5-switch-opportunity-control-constraints.md)
+[Experiment 171: How sensitive is benchmark opportunity to the practical gain and companion harm margins?](0171-p5-switch-opportunity-margin-sensitivity.md)
 
 Recorded status: `science_complete`.
 

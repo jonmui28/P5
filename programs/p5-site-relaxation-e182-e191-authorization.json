@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-site-relaxation-e182-e191",
+  "authorized_date": "2026-12-19",
+  "authorization": "Researcher authorized continuing P5 with a fresh budget of up to ten experiments.",
+  "previous_experiments": 181,
+  "first_experiment": 182,
+  "last_experiment": 191,
+  "max_starts": 10,
+  "max_plan_review_passes": 3,
+  "status": "planning",
+  "next_experiment": 182,
+  "objective": "research-objective.md",
+  "predecessor": "p5-acquired-characterization-e181-e200",
+  "opening_question": "Can site-resolved neighbor-dependent atomic relaxation guide early composition search?",
+  "workflow": [
+    "analyze all published evidence",
+    "propose and design next comparison",
+    "independent plan review",
+    "verify implementation and input preflight",
+    "run one experiment on Locust",
+    "audit and analyze",
+    "publish numbered report and verify GitHub"
+  ],
+  "experiments": []
+}

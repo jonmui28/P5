@@ -1,7 +1,7 @@
 # Latest experiment publication
 
-[Experiment 189: Does expected improvement survive omission of structurally similar paid alloys?](0189-p5-triplet-omission-ei.md)
+[Experiment 190: Does displacement weighting improve composition-matched omission EI?](0190-p5-composition-matched-displacement-omission-ei.md)
 
-Recorded status: `science_complete`.
+Recorded status: `failed`.
 
 See the numbered report for conclusions, uncertainty and evidence.

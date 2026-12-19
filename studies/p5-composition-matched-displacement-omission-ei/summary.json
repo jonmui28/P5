@@ -1,0 +1,26 @@
+{
+  "experiment": 190,
+  "efficacy": false,
+  "audit": {
+    "campaign_sha256": "005b79d209333b087d9a3c1d57dd837263e714ca082343433de3e27c4bebca3f",
+    "execution_sha256": "ec7ae6a54521ce0befb362c7afcb4d7a4477218cde15c9862ed990c0dd622e95",
+    "exit_code": "0:0",
+    "experiment": 190,
+    "failure": "ValueError: Numerical diagnostic",
+    "job_id": "193463",
+    "passed": false,
+    "recomputed": 0,
+    "reused": 4,
+    "state": "COMPLETED",
+    "submissions": 1,
+    "verified_observations": 680,
+    "verified_paths": 17,
+    "conditional_paths": 240,
+    "conditional_observations": 9600,
+    "disputed_weights": 8,
+    "independently_reconstructed_weights": 4,
+    "independently_reconstructed_disputed_proposals": 8,
+    "blind_reconstruction_sha256": "119bfa48965896d2c71ac52de5077684403553d2f71916b8a0bd687ea7b50ef1",
+    "efficacy": false
+  }
+}

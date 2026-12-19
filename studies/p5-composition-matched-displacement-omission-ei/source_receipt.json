@@ -1,0 +1,15 @@
+{
+  "experiment": 190,
+  "source": "Li and Hattrick-Simpers, hea.2023-04-06.csv",
+  "doi": "https://doi.org/10.5281/zenodo.10854500",
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "archive_record": "https://github.com/jonmui28/P5/blob/main/studies/p5-triplet-omission-ei/preflight.json",
+  "reward": "Negative 1000 times signed Ef_per_atom in meV/atom",
+  "profile": "Sorted Euclidean norms of the 27 archived normalized initial-to-relaxed site displacements. An unavailable profile is null.",
+  "model": "E181 nominal pair similarity, two Matern components, 0.10 diagonal noise, likelihood mixture and the published standardized-EI tie rule. Omission fits rebuild similarity and evidence using the full history's reward location, scale and incumbent. Each residual fold refits every paid-data-dependent transformation.",
+  "distances": "Euclidean elemental-fraction distances on the registered 27-atom count lattice. Integer squared distances give exact geometric ties. Each group is ordered anchor, nearest, second nearest.",
+  "recovery": "Use the unperturbed archived covariance first, followed by the E189 policy.JITTER diagonal additions in order. Record failed attempts. An exhausted omission or property fit uses ordinary EI. A diagnostic fit failure leaves its diagnostic unavailable.",
+  "settings": {"panels":48,"start":12,"stop":40,"early":[13,20],"arms":["ordinary","uniform","property","reassigned","intact"],"anchors":4,"neighbors":2,"full_weight":0.5,"seed":190,"start_seed":184001,"draws":20000,"bootstrap_seed":190040,"percentiles":[0.3125,99.6875],"margin":20,"changed_ids":4,"changed_fraction":0.2,"active_decisions":5,"active_panels":36,"blocks":1},
+  "e189_result_sha256": "eaf36fa5709e4d1578794c41822dd0b33b10cc1584d216ae575177fbf7bfbd3a",
+  "e189_registration_members": {"asset_receipt.json":"ceead535ce2682d22205e27386e9451b84e406123d55ad354bd58ca28403b84f","source_receipt.json":"51290813e9d1dcfdbaae36bb64b3f5d4eb838d68617947ea09f9cb7ea33e005d","preflight.json":"c4e4508ba3c151e1bddd004d411804099ca66d25c111dd92b4800df3e9ed5808","nominal.npz":"ff77f0326d9ae67e60b2bb10783ff70a840a9c2776f104937556b49b72c9f239","evaluation.npz":"f343463f8e226d620f79b767ffec3d2c42dd972d10ad41fa18c7a6d86d938101","frozen_starts.json":"36cde9fa2cd524b37a06541a09f47c7359e4435ab9daa418a19c38dc3f8318ca"}
+}

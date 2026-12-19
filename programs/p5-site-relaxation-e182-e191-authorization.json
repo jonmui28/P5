@@ -9,7 +9,7 @@
   "max_starts": 10,
   "max_plan_review_passes": 3,
   "status": "planning",
-  "next_experiment": 190,
+  "next_experiment": 191,
   "objective": "research-objective.md",
   "predecessor": "p5-acquired-characterization-e181-e200",
   "opening_question": "Can site-resolved neighbor-dependent atomic relaxation guide early composition search?",
@@ -166,6 +166,24 @@
       "report": "experiments/0189-p5-triplet-omission-ei.md",
       "post_run_audit_sha256": "eeaedae0484831f0e8d5d62508d6e9645ab83fce2f1c559d2ef8b43c26710f0f",
       "closed_at": "2026-12-19T14:29:15+00:00"
+    },
+    {
+      "number": 190,
+      "status": "failed",
+      "reserved_at": "2026-12-19T14:54:52+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "25c9d40a52fbc6e9c2027a10a30b33c2e4a985039d29fe240c6aa7d9c6221770",
+      "registration_sha256": "1459609f01035e972ebea563ba7aeef6d91691b9db4748ace6ac4ed5035dfa7e",
+      "jobs": [
+        {
+          "id": "193463",
+          "stage": "campaign",
+          "submitted_at": "2026-12-19T14:54:52+00:00"
+        }
+      ],
+      "report": "experiments/0190-p5-composition-matched-displacement-omission-ei.md",
+      "post_run_audit_sha256": "1fc29ce71c63ddb037706ad2670a773fc7b8bbbe76b5edfb05b90a9a59dca26f",
+      "closed_at": "2026-12-19T15:10:55+00:00"
     }
   ]
 }

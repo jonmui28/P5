@@ -946,6 +946,15 @@
       "bytes": 79731676,
       "sha256": "f451fdcb6f28ba931bcfb30d965e05934d37c87602739ec1c7f9468bcb88b21e",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0190-p5-composition-matched-displacement-omission-ei.zip",
+      "bytes": 52653757,
+      "sha256": "18ca46e0158fee812a8757f248ee4485bf2b9fe5c0c900db8ed137febb4f7e34",
+      "zip_crc_verified": true,
+      "external_members": {
+        "e189_published.zip": "artifacts/p5-experiment-0189-p5-triplet-omission-ei.zip"
+      }
     }
   ],
   "readable_snapshots": [
@@ -17053,6 +17062,111 @@
       "path": "studies/p5-triplet-omission-ei/campaign.json",
       "bytes": 8861366,
       "sha256": "eaf36fa5709e4d1578794c41822dd0b33b10cc1584d216ae575177fbf7bfbd3a"
+    },
+    {
+      "path": "experiments/0190-p5-composition-matched-displacement-omission-ei.md",
+      "bytes": 729,
+      "sha256": "bf462e8ebc65499b29f93f20516b5f27909f93a787262ae0376a2de025f7c8c2"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/FINDINGS.md",
+      "bytes": 290,
+      "sha256": "400c89ca4fd938fe0d2e3a8389ed3a18e14857a19e3d3be93f9380e0b775c7fc"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/STATUS.md",
+      "bytes": 232,
+      "sha256": "982ade282f88806eaa98f7e222b2b19c15d3f006b0218cea22723e9168d5daf4"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/POST_RUN_REVIEW.md",
+      "bytes": 880,
+      "sha256": "1fc29ce71c63ddb037706ad2670a773fc7b8bbbe76b5edfb05b90a9a59dca26f"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/summary.json",
+      "bytes": 858,
+      "sha256": "6cc70b07fefbefff80a92d7eb3146273a1483448192b87efd5986ad145bd89e2"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/independent_audit.json",
+      "bytes": 759,
+      "sha256": "34dfb86a679de4e18d130259ea95a4d155fee4d37e57d7e91d72193e3b926b1f"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/registration.json",
+      "bytes": 4264,
+      "sha256": "1459609f01035e972ebea563ba7aeef6d91691b9db4748ace6ac4ed5035dfa7e"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/PLAN_REVIEW.md",
+      "bytes": 407,
+      "sha256": "25c9d40a52fbc6e9c2027a10a30b33c2e4a985039d29fe240c6aa7d9c6221770"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/factory_review.json",
+      "bytes": 42247,
+      "sha256": "4bee65cf5efc6a3fd640846d8ab3d5cdb11b5a21901544339e8e1c7d47b8bff9"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/implementation_review.json",
+      "bytes": 3954,
+      "sha256": "b5386e5464ef4b0f19e87f6b983a1f8a1f3efd3603193f0f08508eb98acbb933"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/implementation_acceptance.json",
+      "bytes": 6101,
+      "sha256": "66aea867d10e3f4fc13f89718c2422fe9a0a81697d13637279e45f4f47c0d270"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/source_receipt.json",
+      "bytes": 2355,
+      "sha256": "1cc4e1e54301d8743e0d6b2779441b54513c71a7cadc14ae8bca8bc2fa24c452"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/preflight.json",
+      "bytes": 42346,
+      "sha256": "d7d39c18b66a5c71a354338549e1fb5bdc7fcbd04b3e72e02d68534112727159"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/asset_receipt.json",
+      "bytes": 4731,
+      "sha256": "4fa255117e001bd2876a9eb75c3d118af39be72a061d2182bc8951b68f2e3c2e"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/execution_receipt.json",
+      "bytes": 869,
+      "sha256": "ec7ae6a54521ce0befb362c7afcb4d7a4477218cde15c9862ed990c0dd622e95"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/original_local_audit.json",
+      "bytes": 396,
+      "sha256": "31ae63727c2389c577124d081cb534e02d10552e720a6143877826d614169b12"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/supplemental_review.json",
+      "bytes": 5052,
+      "sha256": "30bd60c661e94f79bf8b1a652c77ed7f7bdfc7818e02f1c457033ff80b2cce4e"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/blind_tie_comparison.json",
+      "bytes": 5483,
+      "sha256": "119bfa48965896d2c71ac52de5077684403553d2f71916b8a0bd687ea7b50ef1"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/blind_paid_reconstruction.json",
+      "bytes": 2538,
+      "sha256": "3ebdc8f8b9b8c5bfbcd488a00c452b99c0b2d74bf90e36f7d925f162415e3b3a"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/conditional_replay_audit.json",
+      "bytes": 830,
+      "sha256": "7ab31f129113ef62d08c626ffcfb00e866f3cf6798c9503c62f0650d4655ad47"
+    },
+    {
+      "path": "studies/p5-composition-matched-displacement-omission-ei/archive_references.json",
+      "bytes": 186,
+      "sha256": "d3ec008b227465f98e249dda4d3efcdc01b127052165e299aff4166353ce66e6"
     }
   ],
   "archive_hash_algorithm": "sha256",

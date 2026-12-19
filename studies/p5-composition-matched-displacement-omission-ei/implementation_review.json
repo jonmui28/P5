@@ -1,0 +1,30 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "Both requested revisions are complete. `acquisition.dispersion` sorts triplet members before computing distances for structural profiles and property residuals. The fixture confirms that identical memberships in different anchor orders produce exactly equal dispersions and tied weights. The code preserves the recorded anchor order and all four omission terms.",
+      "The regenerated preflight reports at least two distinct complete-triplet dispersions on all 24 development histories at every paid count from 12 through 39. Mean regret over counts 13–20 was 70.430 meV/atom for ordinary EI and 74.913 meV/atom for the revised property-only control. Both clear the 20 meV/atom headroom gate.",
+      "The full 240-path synthetic block assumed zero reference reuse and included all 1,344 common-history decisions, durable writes and final JSON serialization. With all three numerical thread limits set to one, it took 152.6 seconds against 2,700 allocated and recorded 373,903,360 bytes of peak resident memory against 2 GiB.",
+      "The preflight verified all 48 ordinary-EI reference paths. The worker commits proposals before revealing observations, and the post-run verifier checks all 9,600 counted observations and replays selections from their paid histories. The one-submission design is ready. The verified baseline limits the possible mean gain over ordinary EI at count 40 to about 0.443 meV/atom, below the registered practical margin. Counts 13–20 remain eligible for a separate claim under the registered contrast and activity criteria."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "aa0ceb353a9d91e32ce0b2e4d7fa6492b5b0e1846004de3a0ad728621ae90bf5",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"Both requested revisions are complete. `acquisition.dispersion` sorts triplet members before computing distances for structural profiles and property residuals. The fixture confirms that identical memberships in different anchor orders produce exactly equal dispersions and tied weights. The code preserves the recorded anchor order and all four omission terms.\",\n    \"The regenerated preflight reports at least two distinct complete-triplet dispersions on all 24 development histories at every paid count from 12 through 39. Mean regret over counts 13–20 was 70.430 meV/atom for ordinary EI and 74.913 meV/atom for the revised property-only control. Both clear the 20 meV/atom headroom gate.\",\n    \"The full 240-path synthetic block assumed zero reference reuse and included all 1,344 common-history decisions, durable writes and final JSON serialization. With all three numerical thread limits set to one, it took 152.6 seconds against 2,700 allocated and recorded 373,903,360 bytes of peak resident memory against 2 GiB.\",\n    \"The preflight verified all 48 ordinary-EI reference paths. The worker commits proposals before revealing observations, and the post-run verifier checks all 9,600 counted observations and replays selections from their paid histories. The one-submission design is ready. The verified baseline limits the possible mean gain over ordinary EI at count 40 to about 0.443 meV/atom, below the registered practical margin. Counts 13–20 remain eligible for a separate claim under the registered contrast and activity criteria.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

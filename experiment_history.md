@@ -955,3 +955,10 @@ E188 completed 192 trajectories in one submission. At count 40 the intact arm av
 On 48 starting sets, intact grouping gained -2.038 meV/atom over ordinary EI at count 40 (simultaneous interval -6.115 to 0.000). E189 did not meet the registered terminal support criterion and did not meet the early criterion. Reassignment was active on 7 early panels and 46 full-window panels. Inference covers starting-set variation on this calculated alloy archive. [Results](studies/p5-triplet-omission-ei/summary.json)
 
 [Numbered report](experiments/0189-p5-triplet-omission-ei.md)
+
+
+## Experiment 190 failed
+
+E190 ran on Locust. A separate reconstruction recovered 8 of eight disputed proposals and 4 of their weight vectors. The independent audit remained incomplete, so this submission consumed one slot with efficacy estimates withheld.
+
+[Numbered report](experiments/0190-p5-composition-matched-displacement-omission-ei.md)

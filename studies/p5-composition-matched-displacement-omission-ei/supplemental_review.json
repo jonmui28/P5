@@ -1,0 +1,32 @@
+{
+  "verdict": {
+    "verdict": "revise",
+    "findings": [
+      "Both audits identify the same campaign and execution-receipt hashes for Slurm job 193463. The supplementary audit covered all 240 paths and 9,600 counted observations from that single job, including 48 reused ordinary-EI paths.",
+      "The supplementary replay checked 6,720 dispersion vectors within the original tolerances. In eight cases, the locally computed dispersions produced different weights. Applying the registered ranking rule to the archived dispersions reproduced the recorded weights and proposals. This establishes consistency with the archived inputs. Independent recovery of the exact tie or ordering from the paid prefix remains unverified in those eight cases.",
+      "Small floating-point differences can change an exact rank. The verifier’s order-change bound follows from the two measured discrepancies by the triangle inequality, so passing it does not identify the arithmetic operation responsible. The audit also does not report whether any of the eight weight differences changed a proposal.",
+      "The registered efficacy criteria remain unchanged. At each endpoint, the adjusted lower gain bounds must exceed 20 meV/atom against ordinary EI and property-only weighting, and zero against uniform and reassigned weighting. The corresponding activity window must also pass. The replay supplies no endpoint estimates supporting an efficacy claim."
+    ],
+    "requested_changes": [
+      "For the eight disagreements, use the sealed paid prefixes and the original job’s numerical environment or documented arithmetic to reconstruct the dispersions locally without reading the archived decision as an input. Report the panel, paid count, channel, resulting tie or order, weights and proposal for each case. Compare with the archived commitment only after reconstruction. If the original arithmetic cannot be reproduced, retain the original audit failure and qualify the supplementary conclusion: all proposals replayed conditional on the archived dispersions, with eight weight determinations still lacking independent confirmation. This requires no second Locust job or change to the registered rule."
+    ],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "0e089cda1ef485a7a53cce8d92be851a9fd394a1ceadaa8e0d3f250bb7a9052a",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"revise\",\n  \"findings\": [\n    \"Both audits identify the same campaign and execution-receipt hashes for Slurm job 193463. The supplementary audit covered all 240 paths and 9,600 counted observations from that single job, including 48 reused ordinary-EI paths.\",\n    \"The supplementary replay checked 6,720 dispersion vectors within the original tolerances. In eight cases, the locally computed dispersions produced different weights. Applying the registered ranking rule to the archived dispersions reproduced the recorded weights and proposals. This establishes consistency with the archived inputs. Independent recovery of the exact tie or ordering from the paid prefix remains unverified in those eight cases.\",\n    \"Small floating-point differences can change an exact rank. The verifier’s order-change bound follows from the two measured discrepancies by the triangle inequality, so passing it does not identify the arithmetic operation responsible. The audit also does not report whether any of the eight weight differences changed a proposal.\",\n    \"The registered efficacy criteria remain unchanged. At each endpoint, the adjusted lower gain bounds must exceed 20 meV/atom against ordinary EI and property-only weighting, and zero against uniform and reassigned weighting. The corresponding activity window must also pass. The replay supplies no endpoint estimates supporting an efficacy claim.\"\n  ],\n  \"requested_changes\": [\n    \"For the eight disagreements, use the sealed paid prefixes and the original job’s numerical environment or documented arithmetic to reconstruct the dispersions locally without reading the archived decision as an input. Report the panel, paid count, channel, resulting tie or order, weights and proposal for each case. Compare with the archived commitment only after reconstruction. If the original arithmetic cannot be reproduced, retain the original audit failure and qualify the supplementary conclusion: all proposals replayed conditional on the archived dispersions, with eight weight determinations still lacking independent confirmation. This requires no second Locust job or change to the registered rule.\"\n  ],\n  \"unresolved_questions\": []\n}"
+  }
+}

@@ -188,3 +188,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 184 | [Can paid relaxation profiles identify the more accurate composition model?](0184-p5-displacement-local-expert-selection.md) | failed |
 | 185 | [Can paid relaxation profiles identify the more accurate composition model on the frozen panels?](0185-p5-displacement-local-expert-selection-replay.md) | science_complete |
 | 186 | [Does choosing paid alloy comparisons by relaxation similarity improve composition search?](0186-p5-displacement-selected-pairwise-ranking.md) | science_complete |
+| 187 | [Does widening the EI shortlist improve displacement-guided alloy search?](0187-p5-displacement-ranking-shortlist-width.md) | science_complete |

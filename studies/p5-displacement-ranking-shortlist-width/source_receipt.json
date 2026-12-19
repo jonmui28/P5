@@ -1,0 +1,14 @@
+{
+  "experiment": 187,
+  "source": "Li and Hattrick-Simpers, hea.2023-04-06.csv",
+  "doi": "https://doi.org/10.5281/zenodo.10854500",
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "parent_report": "https://github.com/jonmui28/P5/blob/main/studies/p5-displacement-selected-pairwise-ranking/FINDINGS.md",
+  "parent_execution": {"experiment": 186, "job_id": "193449", "raw_result_sha256": "3b9acc102d56e4f85398c55a7608724e23b16b47e11e03806a20eb4ca962c9a7"},
+  "roster": "975 unique 27-atom ternary FCC recipes, 4 by 4 by 4 k-point mesh, E140 selected-row order. Row indices, fids, source indices and array keys are recorded by preflight.",
+  "reward": "-1000 times signed Ef_per_atom in meV/atom",
+  "observation": "Only structural arms receive sorted norms of the 27 paid site displacements. Missing geometry retains its reward and selection eligibility.",
+  "policy": "E186 ranking.rank and its archived parameters, including rotation seed 186002. Each fitted ranker scores the top 32 in unrounded composition-EI order. Width 8 uses the first eight scores. Standalone EI uses E181 parent.choose over all unmeasured recipes.",
+  "settings": {"widths":[8,32],"arms":["I8","N8","S8","E","I32","N32","S32"],"panels":48,"initial":12,"final":40,"early":[13,20],"bootstrap_seed":187,"draws":100000,"quantiles":[0.0025,0.9975],"margins":[20,0,20,0,0]},
+  "execution": "One fixed block. Controller approval and review precede launch. A failed submitted block consumes the slot. Incomplete archived references are replayed inside that block."
+}

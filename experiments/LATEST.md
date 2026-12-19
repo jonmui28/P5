@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 186: Does choosing paid alloy comparisons by relaxation similarity improve composition search?](0186-p5-displacement-selected-pairwise-ranking.md)
+[Experiment 187: Does widening the EI shortlist improve displacement-guided alloy search?](0187-p5-displacement-ranking-shortlist-width.md)
 
 Recorded status: `science_complete`.
 

@@ -1,0 +1,31 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The revised implementation addresses both requested changes. `verify.py` requires one completed E187 job with exit code `0:0`, matches its job ID to the recorded submission, and checks the SHA-256 digest of `campaign.json`. `analyze.py` requires a passing audit and rechecks the campaign, execution receipt, and preflight digests before producing efficacy findings.",
+      "When practical attribution passes, `analyze.py` identifies each width criterion whose adjusted upper bound is below zero. It reports cutoff suppression only when both lower bounds exceed zero, and reports the remaining cases as unresolved. The registered margins and window-specific reassignment gate are preserved.",
+      "The supplied preflight reports reconstruction of all 192 reference paths. Its mismatch fixture rejected the differing commitment at count 14 before reading that site's outcome. Across the 24 development panels, early mean regret exceeded 20 meV/atom for both widened nominal ranking (84.405) and standalone EI (70.430).",
+      "The single block adds 144 widened paths, bringing the paired analysis to 336 trajectories and 13,440 counted virtual evaluations. The bootstrap preserves panel pairing across arms and windows. Count 40 remains primary, although the archived EI mean regret of 0.443 meV/atom caps the attainable mean gain over EI there. Only the registered early window can show a 20 meV/atom mean gain over EI.",
+      "Readiness applies to the implementation. The design still lists the factory's independent overlap review of the closest implementations and earlier unnumbered work as pending. Its disposition remains a prerequisite to submission."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "3dd38327eb41faca58a749bc50a04e25ec731412fe8599417f93e5c421bc5df5",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The revised implementation addresses both requested changes. `verify.py` requires one completed E187 job with exit code `0:0`, matches its job ID to the recorded submission, and checks the SHA-256 digest of `campaign.json`. `analyze.py` requires a passing audit and rechecks the campaign, execution receipt, and preflight digests before producing efficacy findings.\",\n    \"When practical attribution passes, `analyze.py` identifies each width criterion whose adjusted upper bound is below zero. It reports cutoff suppression only when both lower bounds exceed zero, and reports the remaining cases as unresolved. The registered margins and window-specific reassignment gate are preserved.\",\n    \"The supplied preflight reports reconstruction of all 192 reference paths. Its mismatch fixture rejected the differing commitment at count 14 before reading that site's outcome. Across the 24 development panels, early mean regret exceeded 20 meV/atom for both widened nominal ranking (84.405) and standalone EI (70.430).\",\n    \"The single block adds 144 widened paths, bringing the paired analysis to 336 trajectories and 13,440 counted virtual evaluations. The bootstrap preserves panel pairing across arms and windows. Count 40 remains primary, although the archived EI mean regret of 0.443 meV/atom caps the attainable mean gain over EI there. Only the registered early window can show a 20 meV/atom mean gain over EI.\",\n    \"Readiness applies to the implementation. The design still lists the factory's independent overlap review of the closest implementations and earlier unnumbered work as pending. Its disposition remains a prerequisite to submission.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

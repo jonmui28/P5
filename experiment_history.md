@@ -934,3 +934,10 @@ The early matched-minus-intact gain was -0.94 meV/atom with an adjusted interval
 At the primary endpoint of 40 evaluations, the intact ranker did not meet the structural attribution criteria. Mean gain against archived EI was -2.45 meV/atom. Reassignment qualified at least five times in 47/48 panels (36 required). Over evaluations 13–20, the intact ranker did not meet the structural attribution criteria. Mean gain against archived EI was 0.80 meV/atom. Reassignment qualified at least five times in 23/48 panels (36 required). Inference covers starting-set variation on this fixed calculated alloy archive.
 
 [Numbered report](experiments/0186-p5-displacement-selected-pairwise-ranking.md)
+
+
+## Experiment 187 closed
+
+E187 completed 336 trajectories and 13,440 counted evaluations. At count 40, the paired gain over widened nominal ranking was 1.947 meV/atom (adjusted interval -10.137 to 11.760). At count 40, widened reassignment qualified on 48/48 panels. The practical structural attribution criteria did not pass. At counts 13–20, widened reassignment qualified on 43/48 panels. The practical structural attribution criteria did not pass.
+
+[Numbered report](experiments/0187-p5-displacement-ranking-shortlist-width.md)

@@ -1,0 +1,30 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The local preflight binds the 48 evaluation memberships to the registered ledger before reconstructing outcomes. It checks all 24 historical development memberships for overlap using unordered site IDs before running the headroom checks.",
+      "The revision resolves the timing gap. For each complete E186 reference, preflight recomputes the proposal from the verified paid history and checks it against the next archived site before reading its reward or profile. Missing or incomplete paths remain for the single approved block.",
+      "The fabricated mismatch fixture proposes site 14 where the archive commits to site 13. It requires the observation log to contain only the 12 starting sites and site 12, the preceding matched commitment.",
+      "The source is ready to run locally. The launch fixture invokes the worker with a mocked gate and keeps the evaluator closed. Execution review still requires the actual passing preflight record, including development headroom and reference-replay results."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "b8465fe37d91548060c8534d5cba82852846c6cdac5056d10cbef2881951e109",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The local preflight binds the 48 evaluation memberships to the registered ledger before reconstructing outcomes. It checks all 24 historical development memberships for overlap using unordered site IDs before running the headroom checks.\",\n    \"The revision resolves the timing gap. For each complete E186 reference, preflight recomputes the proposal from the verified paid history and checks it against the next archived site before reading its reward or profile. Missing or incomplete paths remain for the single approved block.\",\n    \"The fabricated mismatch fixture proposes site 14 where the archive commits to site 13. It requires the observation log to contain only the 12 starting sites and site 12, the preceding matched commitment.\",\n    \"The source is ready to run locally. The launch fixture invokes the worker with a mocked gate and keeps the evaluator closed. Execution review still requires the actual passing preflight record, including development headroom and reference-replay results.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

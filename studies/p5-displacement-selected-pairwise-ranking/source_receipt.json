@@ -1,0 +1,14 @@
+{
+  "experiment": 186,
+  "source": "Li and Hattrick-Simpers, hea.2023-04-06.csv",
+  "doi": "https://doi.org/10.5281/zenodo.10854500",
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "reward": "-1000 * signed Ef_per_atom, meV/atom",
+  "elements": ["Al", "Co", "Cr", "Cu", "Fe", "Mn", "Ni", "Si"],
+  "archive": "E140 selected rows and nominal roster, E185 registered nominal and evaluator tapes, E184/E185 frozen 48-panel ledger",
+  "ei": "E181 nominal arm using archived nominal pair profiles, similarity and mixture prediction. Standalone EI uses parent.choose. The ranker shortlist uses descending unrounded EI and ascending ID. Final ranker ties use descending EI then ascending ID.",
+  "solver": "Zero-start Newton iteration in the span of directed feature differences. Float64. Stop at primal gradient infinity norm at most 1e-13. Fail on iteration exhaustion or nonfinite scores.",
+  "settings": {"arms":["intact","nominal","reassigned","e181"],"panels":48,"initial":12,"final":40,"early":[13,20],"neighbors":5,"pairs":2,"shortlist":8,"l2_penalty":0.05,"gradient_limit":1e-8,"solver_target":1e-13,"solver_iterations":24,"profile_floor":1e-8,"rotation_seed":186002,"bootstrap_seed":186003,"draws":100000,"tail":0.004166666666666667,"composition_margin":20,"reassignment_margin":0,"active_panels":36,"active_decisions":5},
+  "overlap_review": {"closest":"The supplied E161 review describes continuous weighting of paid reward differences for a composition trend. E186 selects two directed comparisons per anchor and fits an equally weighted ordinal likelihood that discards reward magnitude.","available_code":"E140 e140_worker.py changes observation noise using a paid rank. E185 policy.py uses profiles to weight two experts' acquisition values. E181 campaign.py supplies the common composition EI. None of those implementations trains the E186 pairwise ranker.","other_precedents":"The supplied history describes E138 donor-contrast weights, E163 compatible interpolants and E123 structural-dispersion reranking. Those mechanisms act on different quantities from E186 comparison selection.","scope":"The catalog supplies no direct E161, E138, E163 or E123 policy source. Their comparison relies on the supplied reviewed history. Independent line-level overlap for those implementations remains unverified."},
+  "review_scope": "One block, separate researcher approval before submission, original three-pass review ceiling, no replacement block. Development estimates are feasibility evidence only."
+}

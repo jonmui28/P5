@@ -927,3 +927,10 @@ Knowing every candidate’s exact achieved composition improved early regret by 
 The early matched-minus-intact gain was -0.94 meV/atom with an adjusted interval of -3.60 to 0.03. At the early endpoint the adjusted interval against matched was -3.60 to 0.03 meV/atom, below the 20 meV/atom margin. The registered joint endpoint support criterion remained unmet. The terminal matched-minus-intact gain was -0.65 meV/atom with an adjusted interval of -2.59 to 0.00. At the terminal endpoint the adjusted interval against matched was -2.59 to 0.00 meV/atom, below the 20 meV/atom margin. The registered joint endpoint support criterion remained unmet. 18 of 48 panels met the reassignment criterion, against the required 36. Reassignment activity was insufficient to resolve attribution to the correct pairing. Inference covers starting sets on this fixed calculated alloy archive.
 
 [Numbered report](experiments/0185-p5-displacement-local-expert-selection-replay.md)
+
+
+## Experiment 186 closed
+
+At the primary endpoint of 40 evaluations, the intact ranker did not meet the structural attribution criteria. Mean gain against archived EI was -2.45 meV/atom. Reassignment qualified at least five times in 47/48 panels (36 required). Over evaluations 13–20, the intact ranker did not meet the structural attribution criteria. Mean gain against archived EI was 0.80 meV/atom. Reassignment qualified at least five times in 23/48 panels (36 required). Inference covers starting-set variation on this fixed calculated alloy archive.
+
+[Numbered report](experiments/0186-p5-displacement-selected-pairwise-ranking.md)

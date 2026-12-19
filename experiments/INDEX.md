@@ -187,3 +187,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 183 | [Does site-resolved displacement help on fresh starts after the matched solver is repaired?](0183-p5-solver-repair-fresh-panels.md) | science_complete |
 | 184 | [Can paid relaxation profiles identify the more accurate composition model?](0184-p5-displacement-local-expert-selection.md) | failed |
 | 185 | [Can paid relaxation profiles identify the more accurate composition model on the frozen panels?](0185-p5-displacement-local-expert-selection-replay.md) | science_complete |
+| 186 | [Does choosing paid alloy comparisons by relaxation similarity improve composition search?](0186-p5-displacement-selected-pairwise-ranking.md) | science_complete |

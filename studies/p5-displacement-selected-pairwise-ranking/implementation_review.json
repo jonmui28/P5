@@ -1,0 +1,31 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The four arms implement the approved comparison. The nominal ranker controls for the ranking architecture, reassignment tests whether matching profiles to the correct recipes matters, and standalone E181 expected improvement preserves its archived tie rule. Each arm commits its next recipe before receiving the outcome.",
+      "The supplied preflight reconciles all 975 rewards and 974 usable profiles. It reproduces the expected coverage of 560/576 starting anchors and confirms that none of the 24 development memberships equals an evaluation membership, regardless of ordering. The numerical, information-access and batch-argument checks passed.",
+      "Development mean regret over counts 13–20 was 64.60 meV/atom for the nominal ranker and 70.43 for E181. Both exceed the 20 meV/atom margin, establishing early headroom only. If the archived EI paths reproduce, their mean terminal regret caps the observed gain against EI at 0.44 meV/atom. The analysis correctly retains count 40 as primary and assesses early benefit separately.",
+      "The authorized block accounts for 2,304 starting and 5,376 adaptive observations across 192 trajectories. The post-run audit requires reconciliation of every commitment and all 48 archived EI paths before efficacy analysis. The six contrasts share paired whole-panel bootstrap draws, and structural attribution requires the registered margins and endpoint-specific reassignment activity.",
+      "The implementation comparison supports the distinction from the available E140, E181 and E185 code. The draft documents that the E161, E138, E163 and E123 comparisons rely on reviewed history. Conclusions are appropriately limited to starting-set variation on the fixed alloy archive."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "65b8ab185aac59fb742e7c3d01518a3e46fbb00901273b3388da8c5eeb7ded27",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The four arms implement the approved comparison. The nominal ranker controls for the ranking architecture, reassignment tests whether matching profiles to the correct recipes matters, and standalone E181 expected improvement preserves its archived tie rule. Each arm commits its next recipe before receiving the outcome.\",\n    \"The supplied preflight reconciles all 975 rewards and 974 usable profiles. It reproduces the expected coverage of 560/576 starting anchors and confirms that none of the 24 development memberships equals an evaluation membership, regardless of ordering. The numerical, information-access and batch-argument checks passed.\",\n    \"Development mean regret over counts 13–20 was 64.60 meV/atom for the nominal ranker and 70.43 for E181. Both exceed the 20 meV/atom margin, establishing early headroom only. If the archived EI paths reproduce, their mean terminal regret caps the observed gain against EI at 0.44 meV/atom. The analysis correctly retains count 40 as primary and assesses early benefit separately.\",\n    \"The authorized block accounts for 2,304 starting and 5,376 adaptive observations across 192 trajectories. The post-run audit requires reconciliation of every commitment and all 48 archived EI paths before efficacy analysis. The six contrasts share paired whole-panel bootstrap draws, and structural attribution requires the registered margins and endpoint-specific reassignment activity.\",\n    \"The implementation comparison supports the distinction from the available E140, E181 and E185 code. The draft documents that the E161, E138, E163 and E123 comparisons rely on reviewed history. Conclusions are appropriately limited to starting-set variation on the fixed alloy archive.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

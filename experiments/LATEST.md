@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 185: Can paid relaxation profiles identify the more accurate composition model on the frozen panels?](0185-p5-displacement-local-expert-selection-replay.md)
+[Experiment 186: Does choosing paid alloy comparisons by relaxation similarity improve composition search?](0186-p5-displacement-selected-pairwise-ranking.md)
 
 Recorded status: `science_complete`.
 

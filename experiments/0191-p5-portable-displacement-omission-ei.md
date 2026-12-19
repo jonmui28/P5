@@ -9,3 +9,5 @@
 Experiment 191 consumed one authorized slot when Locust accepted job 193468. The scheduler reported a terminal execution failure. This experiment yielded no auditable performance comparison.
 
 [Scheduler receipt](../studies/p5-portable-displacement-omission-ei/terminal_accounting.txt)
+
+[Quota diagnosis and recovered journal](../studies/p5-portable-displacement-omission-ei/LOCUST_QUOTA_FAILURE.md)

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-acquired-characterization-e181-e200",
+  "authorization": "Researcher authorized up to 20 sequential experiments to find higher target-property values sooner than composition-only optimization using structure or another acquired high-dimensional characterization.",
+  "authorized_date": "2026-12-18",
+  "previous_experiments": 180,
+  "first_experiment": 181,
+  "last_experiment": 200,
+  "max_starts": 20,
+  "max_plan_review_passes": 3,
+  "status": "planning",
+  "next_experiment": 181,
+  "objective": "research-objective.md",
+  "objective_commit": "63d3963e5251fc9ddc0adfb3993df4912b8ec159",
+  "workflow": [
+    "check complete experiment history",
+    "design one comparison",
+    "independent plan review",
+    "run on Locust",
+    "audit and analyze results",
+    "publish numbered report and verify GitHub",
+    "design the next experiment from the verified evidence"
+  ],
+  "constraints": [
+    "Use P5 existing public precomputed archives",
+    "Choose unmeasured nominal compositions under fixed processing",
+    "Use only characterization acquired after recipe selection",
+    "Match initial sets, property access, and evaluation budgets",
+    "Report confirmed simple regret trajectories, evaluations 13 through 20, and evaluation 40",
+    "Continue within the authorized budget subject to independent plan and publication checks"
+  ],
+  "experiments": []
+}

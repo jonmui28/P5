@@ -68,6 +68,12 @@ The retrospective GPSS audit verified the archived encoder and found early optim
 
 Judge feasible plans by their archive, paid information, matched controls, and room for a practical regret gain. A pilot score, coverage diagnostic that the policy can safely handle, forecast score, or next-assay metric cannot veto a feasible campaign. The six-sample rule in E99 missed a measured pool where always using XRD improved regret. Audit false negatives before proposing any diagnostic as a decision rule. Confirmed campaign regret remains the efficacy measure. [Researcher guidance](studies/p5-paid-anchor-portfolio/STEERING.md)
 
+## Experiment 184 failed
+
+**Experiment 184 recorded a launch failure.** Locust job 193435 stopped before opening the evaluator. The batch supplied a `.part` filename and the worker required a `.json` suffix. The job consumed one authorized slot and produced no observations or performance comparison.
+
+[Numbered report](experiments/0184-p5-displacement-local-expert-selection.md)
+
 ## Experiment 183 closed
 
 **Experiment 183 completed.** On 24 fresh starts, site-resolved displacement gained **-11.99 [-33.56, 8.02] meV/atom** over the repaired property-only policy at evaluations 13–20 and **3.55 [0.00, 14.21]** at evaluation 40. The intervals adjust for all six registered contrasts.

@@ -1,0 +1,30 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The revision resolves the previous review request. The regenerated preflight receipt includes preflight.py, verify.py and analyze.py and binds them to the frozen 48-panel ledger. Before analysis, gate() checks the current files and ledger. A cached audit must pass and match both the current preflight receipt and the campaign.",
+      "The supplied preflight records 975 reconciled rewards, 974 usable profiles and 48 exact E181 trajectory replays. Only the early endpoint qualified for launch. Mean development regret was 86.54 meV/atom for the matched selector and 70.43 for E181, compared with 3.55 and 2.04 at evaluation 40. This satisfies the registered launch rule while documenting limited terminal headroom on the development panels.",
+      "The worker restricts each selector to its paid history and freezes all trajectories before held-out scoring. The audit checks 192 paths of 40 distinct recipes, totaling 7,680 counted rewards. The analysis preserves whole-panel pairing across all six contrasts and applies the registered reassignment criterion to claims of a structure-specific gain.",
+      "The supplied evidence establishes implementation readiness. The confirmatory result awaits the separately authorized block, and its inference will cover starting sets on this fixed calculated archive."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "6ad85ae110a1716982313d0204ef82758a932998cdb2a3ba40695f886cf696d6",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The revision resolves the previous review request. The regenerated preflight receipt includes preflight.py, verify.py and analyze.py and binds them to the frozen 48-panel ledger. Before analysis, gate() checks the current files and ledger. A cached audit must pass and match both the current preflight receipt and the campaign.\",\n    \"The supplied preflight records 975 reconciled rewards, 974 usable profiles and 48 exact E181 trajectory replays. Only the early endpoint qualified for launch. Mean development regret was 86.54 meV/atom for the matched selector and 70.43 for E181, compared with 3.55 and 2.04 at evaluation 40. This satisfies the registered launch rule while documenting limited terminal headroom on the development panels.\",\n    \"The worker restricts each selector to its paid history and freezes all trajectories before held-out scoring. The audit checks 192 paths of 40 distinct recipes, totaling 7,680 counted rewards. The analysis preserves whole-panel pairing across all six contrasts and applies the registered reassignment criterion to claims of a structure-specific gain.\",\n    \"The supplied evidence establishes implementation readiness. The confirmatory result awaits the separately authorized block, and its inference will cover starting sets on this fixed calculated archive.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

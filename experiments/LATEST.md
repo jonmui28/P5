@@ -1,7 +1,7 @@
 # Latest experiment publication
 
-[Experiment 183: Does site-resolved displacement help on fresh starts after the matched solver is repaired?](0183-p5-solver-repair-fresh-panels.md)
+[Experiment 184: Can paid relaxation profiles identify the more accurate composition model?](0184-p5-displacement-local-expert-selection.md)
 
-Recorded status: `science_complete`.
+Recorded status: `failed`.
 
 See the numbered report for conclusions, uncertainty and evidence.

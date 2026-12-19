@@ -185,3 +185,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 181 | [Can paid element-pair relaxation guide alloy composition search?](0181-p5-element-pair-relaxation.md) | science_complete |
 | 182 | [Can atomic displacement directions guide alloy composition search?](0182-p5-site-relaxation.md) | science_complete |
 | 183 | [Does site-resolved displacement help on fresh starts after the matched solver is repaired?](0183-p5-solver-repair-fresh-panels.md) | science_complete |
+| 184 | [Can paid relaxation profiles identify the more accurate composition model?](0184-p5-displacement-local-expert-selection.md) | failed |

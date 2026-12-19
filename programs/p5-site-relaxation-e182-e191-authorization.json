@@ -9,7 +9,7 @@
   "max_starts": 10,
   "max_plan_review_passes": 3,
   "status": "planning",
-  "next_experiment": 183,
+  "next_experiment": 184,
   "objective": "research-objective.md",
   "predecessor": "p5-acquired-characterization-e181-e200",
   "opening_question": "Can site-resolved neighbor-dependent atomic relaxation guide early composition search?",
@@ -40,6 +40,24 @@
       "report": "experiments/0182-p5-site-relaxation.md",
       "post_run_audit_sha256": "c4317f0e8bed9734c164e6d5409c9f2c62f538c48d51b965b84cc318419dcb6a",
       "closed_at": "2026-12-19T10:08:55+00:00"
+    },
+    {
+      "number": 183,
+      "status": "science_complete",
+      "reserved_at": "2026-12-19T11:28:30+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "a9e40cb3a195b661d2a0390bd4c594aca1ff85da8733936a569771c3fbe02080",
+      "registration_sha256": "2f92db938852bae85ccdb0ab679219d493c87b61d94e85060a82062577e3e6e7",
+      "jobs": [
+        {
+          "id": "193431",
+          "stage": "campaign",
+          "submitted_at": "2026-12-19T11:28:31+00:00"
+        }
+      ],
+      "report": "experiments/0183-p5-solver-repair-fresh-panels.md",
+      "post_run_audit_sha256": "9351d5eedd9f5c609ebf6a2eca6895adf1756320797e3540cf1e890216449806",
+      "closed_at": "2026-12-19T11:38:07+00:00"
     }
   ]
 }

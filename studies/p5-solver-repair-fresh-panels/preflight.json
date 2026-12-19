@@ -1,0 +1,535 @@
+{
+  "passed": true,
+  "fresh_panel_count": 24,
+  "fresh_coverage": {
+    "usable_readouts_range": [
+      12,
+      12
+    ],
+    "maximum_rank_range": [
+      5,
+      6
+    ]
+  },
+  "verified_geometry_rows": 975,
+  "verified_ternary_systems": 35,
+  "historical_execution_receipts_and_worker_bindings_verified": true,
+  "full_fabricated_result_objects_retained": 103,
+  "production_two_endpoint_bootstrap_and_weighted_verifier_exercised": true,
+  "finite_population_independent_fixture_passed": true,
+  "archived_first_fallback_timing": {
+    "late": 2,
+    "unaffected": 17,
+    "early": 5
+  },
+  "archived_suffix_decisions": 174,
+  "verified_prior_paths": 96,
+  "repaired_failure_fixtures": [
+    {
+      "panel": 1,
+      "decision": 22,
+      "recovered": true,
+      "solver": {
+        "status": "repaired",
+        "recipes": 20,
+        "indices": [
+          2,
+          7,
+          8,
+          42,
+          96,
+          187,
+          196,
+          220,
+          253,
+          271,
+          290,
+          316,
+          331,
+          381,
+          382,
+          407,
+          668,
+          688,
+          787,
+          813
+        ],
+        "paths": [
+          [
+            -1,
+            0,
+            59,
+            59,
+            8.103068395090562e-09,
+            true
+          ],
+          [
+            -1,
+            1,
+            60,
+            60,
+            8.492837665768915e-10,
+            true
+          ],
+          [
+            1,
+            0,
+            100,
+            112,
+            2.3215879565996467e-10,
+            true
+          ],
+          [
+            1,
+            1,
+            100,
+            113,
+            6.350859074744086e-11,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "panel": 11,
+      "decision": 13,
+      "recovered": true,
+      "solver": {
+        "status": "repaired",
+        "recipes": 11,
+        "indices": [
+          1,
+          53,
+          62,
+          148,
+          158,
+          384,
+          409,
+          553,
+          557,
+          877,
+          878
+        ],
+        "paths": [
+          [
+            -1,
+            0,
+            100,
+            123,
+            3.4177017604886117e-09,
+            true
+          ],
+          [
+            -1,
+            1,
+            100,
+            146,
+            3.6122679986094752e-09,
+            true
+          ],
+          [
+            1,
+            0,
+            59,
+            59,
+            5.821452079071698e-09,
+            true
+          ],
+          [
+            1,
+            1,
+            58,
+            58,
+            2.3325269181417863e-09,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "panel": 12,
+      "decision": 14,
+      "recovered": true,
+      "solver": {
+        "status": "repaired",
+        "recipes": 12,
+        "indices": [
+          95,
+          186,
+          342,
+          378,
+          403,
+          421,
+          491,
+          677,
+          693,
+          857,
+          865,
+          886
+        ],
+        "paths": [
+          [
+            -1,
+            0,
+            88,
+            88,
+            1.2392254496867983e-09,
+            true
+          ],
+          [
+            -1,
+            1,
+            69,
+            69,
+            3.982863745408127e-09,
+            true
+          ],
+          [
+            1,
+            0,
+            100,
+            114,
+            9.159006154196847e-09,
+            true
+          ],
+          [
+            1,
+            1,
+            100,
+            107,
+            3.143824079537838e-09,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "panel": 13,
+      "decision": 17,
+      "recovered": true,
+      "solver": {
+        "status": "repaired",
+        "recipes": 15,
+        "indices": [
+          1,
+          6,
+          16,
+          95,
+          194,
+          269,
+          386,
+          411,
+          628,
+          661,
+          700,
+          703,
+          845,
+          857,
+          918
+        ],
+        "paths": [
+          [
+            -1,
+            0,
+            61,
+            61,
+            4.045920364362243e-09,
+            true
+          ],
+          [
+            -1,
+            1,
+            100,
+            100,
+            0.0002866648057829116,
+            false
+          ],
+          [
+            1,
+            0,
+            100,
+            109,
+            1.0251576337827473e-08,
+            true
+          ],
+          [
+            1,
+            1,
+            100,
+            146,
+            1.1031098630029379e-08,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "panel": 20,
+      "decision": 21,
+      "recovered": true,
+      "solver": {
+        "status": "repaired",
+        "recipes": 19,
+        "indices": [
+          0,
+          5,
+          22,
+          27,
+          92,
+          94,
+          344,
+          398,
+          416,
+          713,
+          716,
+          720,
+          722,
+          726,
+          763,
+          824,
+          965,
+          966,
+          969
+        ],
+        "paths": [
+          [
+            -1,
+            0,
+            66,
+            66,
+            3.2350532565283974e-09,
+            true
+          ],
+          [
+            -1,
+            1,
+            64,
+            64,
+            3.239048496431196e-09,
+            true
+          ],
+          [
+            1,
+            0,
+            100,
+            116,
+            8.139329554096575e-09,
+            true
+          ],
+          [
+            1,
+            1,
+            100,
+            111,
+            2.0321036710985174e-09,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "panel": 23,
+      "decision": 13,
+      "recovered": true,
+      "solver": {
+        "status": "repaired",
+        "recipes": 11,
+        "indices": [
+          92,
+          94,
+          385,
+          410,
+          447,
+          513,
+          623,
+          720,
+          722,
+          845,
+          857
+        ],
+        "paths": [
+          [
+            -1,
+            0,
+            100,
+            113,
+            5.422221404510763e-10,
+            true
+          ],
+          [
+            -1,
+            1,
+            100,
+            115,
+            4.212831552358187e-09,
+            true
+          ],
+          [
+            1,
+            0,
+            92,
+            92,
+            5.7680313129970795e-09,
+            true
+          ],
+          [
+            1,
+            1,
+            100,
+            100,
+            0.0006568994096347765,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "panel": 24,
+      "decision": 13,
+      "recovered": true,
+      "solver": {
+        "status": "repaired",
+        "recipes": 11,
+        "indices": [
+          3,
+          8,
+          60,
+          156,
+          378,
+          403,
+          419,
+          423,
+          677,
+          693,
+          914
+        ],
+        "paths": [
+          [
+            -1,
+            0,
+            65,
+            65,
+            4.30224582695371e-09,
+            true
+          ],
+          [
+            -1,
+            1,
+            59,
+            59,
+            4.070225396307636e-09,
+            true
+          ],
+          [
+            1,
+            0,
+            100,
+            121,
+            8.992126661333533e-10,
+            true
+          ],
+          [
+            1,
+            1,
+            100,
+            115,
+            5.91151975808113e-09,
+            true
+          ]
+        ]
+      }
+    }
+  ],
+  "single_cpu_nominal_path_seconds": 34.463279499905184,
+  "single_cpu_other_paths_seconds": 0.32921570003964007,
+  "nominal_panel_timings_and_pessimistic_cap_projection_seconds": 72937.55318683825,
+  "allocation_seconds": 73800,
+  "allocation_minutes": 1230,
+  "authorized_one_block_ceiling_seconds": 172800,
+  "stress_all_four_solver_paths": [
+    {
+      "iterations": 73,
+      "configured_limit": 500,
+      "seconds": 0.011584099964238703,
+      "scaled_to_full_cap_seconds": 0.07934315043999111
+    },
+    {
+      "iterations": 56,
+      "configured_limit": 500,
+      "seconds": 0.009121699957177043,
+      "scaled_to_full_cap_seconds": 0.08144374961765218
+    },
+    {
+      "iterations": 62,
+      "configured_limit": 500,
+      "seconds": 0.01057109993416816,
+      "scaled_to_full_cap_seconds": 0.08525080592071096
+    },
+    {
+      "iterations": 63,
+      "configured_limit": 500,
+      "seconds": 0.01035200001206249,
+      "scaled_to_full_cap_seconds": 0.08215873025446421
+    }
+  ],
+  "hard_fixture_iterations": 500,
+  "hard_fixture_seconds": 0.04510200000368059,
+  "full_linesearch_callback_budget_seconds": 0.7407755999593064,
+  "curvature_setup_seconds": 0.0008671760000288487,
+  "timing_thread_limits": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "fabricated_bootstrap_seconds": 0.17638239997904748,
+  "fabricated_verification_seconds": 0.17134510003961623,
+  "verified_e140_development_headroom": {
+    "recipe_ei": 72.10940699140556,
+    "nominal_leverage": 76.49956857386086
+  },
+  "verified_exact_fresh_panel_generation": true,
+  "preflight_peak_memory_bytes": 284999680,
+  "working_storage_estimate_bytes": 31156408,
+  "timing_solver_fits": 742,
+  "files": {
+    "allocation.json": "b444ba3e22622149aeaa0b5a7bf45b1bf0a38e24b428086fd9430d4ca4b21bc1",
+    "analyze.py": "6e153fa64df0604a77550234d77ddf9199bb7779940ae1b146b8d1e3ad0a6cb9",
+    "archived_reproduction.json": "fadf36f936d158d30555ae2006d98111681be58b2b2933b5f68aade1ae9d79ac",
+    "asset_receipt.json": "a8c2397c07d9ab3f7e5cb0917f4fb9a64c58052b7b89ab30a38c085b038b07d1",
+    "campaign.py": "36022def9c0443e49824c2eb222047887dc1d96e5fb9a7dc9e7b0adfeb31b780",
+    "displacement.py": "b9282495ac383fbaa1ad0414731909cb3fbe0c134f124780c386f32ce56bb7b0",
+    "e140_geometry_preflight.json": "901969bbd87c4e268c71959d2f93808dfe6a72bd611c67b511dbecf80cfbb36b",
+    "e140_headroom.json": "54ae89d87d33e9a7d553aa2601eb9f5886df6ffec2a438a003ed1f64a61e37bb",
+    "e140_nominal_roster.json": "412183284c4de839c8e1252db561d533a7875c7ce9cff298e5f01030f15ab7b8",
+    "e140_selected_source_rows.csv.gz": "c1fa3e3e2e41f87e8424f7225d40971936ae92a03d227e626678ca7a0aa4bbc4",
+    "e140_selected_source_rows_receipt.json": "8bf9f6f0e5c0d1e829562f9712c3cc92287665aaed0d6759a9f938f55b58ff97",
+    "e140_worker.py": "22cbc59c5e03802f3b74db0b7ab753cfc9791a4076267a5a4652f3d85d893874",
+    "e181_execution_receipt.json": "76b430b26604174c9fd0e683dee6952c68df851534d20b6e47c96b705285a417",
+    "e181_nominal.npz": "e9877bcce45b374e0076bf77493f7cd9591201fc2314e14f46f29774708cf417",
+    "e181_registration.json": "d4df8de69b4d481a83c2232cd9acbfa80d3251bdcbebe6bae590eb6ab2ddf78a",
+    "e181_source_receipt.json": "fac3f921387144164d48cba022a979e9ba5f97d6d98b5da676c3b12a1d03f355",
+    "e181_worker.py": "708b5d4ca5dd9f29493b7185cbec5a4164f5943a3ce5ede0136f2a6124862c61",
+    "e182_campaign.json": "e187e9e0f04f87433285f64e7d642e9301ce6d5e812a62b57ec6a5f794eb3d6f",
+    "e182_execution_receipt.json": "d99f24d47ba0ac2f2306f533801d10d868c983d376aefa37f8e473ff8beaeca0",
+    "e182_preflight.py": "57aa1a49984515899b2bd0e0db02c640746d15ddfe47b580e1c5ef9b3548550b",
+    "e182_registration.json": "5d6892af4720ba130cea36829362ceb82ea74789bb4acaf1cc8abb4af4ac6f68",
+    "e182_source_receipt.json": "bf21e2fc2e408befaf29b138d9a691699dca82ecaf79c77eac251d6d911e1baa",
+    "e182_stage.py": "0987bcfd2dea30dc6ef7f0006c524cad4f25eab75d2b7b89e676c135fdf9d49f",
+    "e182_summary.json": "2243fa520c6b782464d79274455bc1e5568ef7965570280a4fc1275ab4aab587",
+    "e182_verify.py": "77930159c0c7fe3f9471034c995410f10a41190cd664fd5aee39c1d8eed4f7ac",
+    "e182_worker.py": "e87c2bf8e253891050deb1c885bb355bbc3cb9f60847f3cb1fd20845f9f4f653",
+    "evaluation.npz": "f343463f8e226d620f79b767ffec3d2c42dd972d10ad41fa18c7a6d86d938101",
+    "fresh_starts.json": "357dff05e5bbaf4b8c0662971e3c87b2ccd92ba5b1cf9b240c165acc91c97944",
+    "nominal.npz": "ff77f0326d9ae67e60b2bb10783ff70a840a9c2776f104937556b49b72c9f239",
+    "panels.json": "23adc8a76c4958ae813f30f6cb8b78aaca2227eb3e2157af682f3a786abb2e22",
+    "parent_campaign.json": "2268334998f988871ddd08d526ea1b7c90a2646ced4b68a66251718d4f2f34d8",
+    "preflight.py": "1053d2cf405a9ece28c70062d5b43bb39ff4832096628eb3fdd457f4838ef11c",
+    "repair.py": "1cd6071800acd5c8526ade947354e9728373529e82873eaaad0c641a3fd0f893",
+    "site_model.py": "ad6bc761b447e9caa3c0b61094c8f7d8f0a941ae381ab39088374cadc9624a06",
+    "source_receipt.json": "eef4584b0f53e0432d16cabab4a4905ab80d41244090cf4c68388a2ad2b6661e",
+    "stage_sqs_displacement.py": "3de6082af268558f567b0c395b66992f53db0c05d3f0e0d16f2652614ba3d477",
+    "study.json": "30b3d3c0f0b5773c03f72e84aadeed42b3d8a694c48842e3612bb75e6908a619",
+    "verified_archived_paths.json": "71d27f74aae1c3ba2a2b680cecc910dcaf0d812b395f38b58ced6ef607522637",
+    "verify.py": "fc13fced19a92ee728f384e200dd7665dfd8c3f8b264db51db0854d5e29a4a35"
+  }
+}

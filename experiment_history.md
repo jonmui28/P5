@@ -906,3 +906,10 @@ Knowing every candidate’s exact achieved composition improved early regret by 
 **Experiment 182 completed.** Site-resolved relaxation gained 8.36 [-12.64, 28.38] meV/atom over its matched property control at evaluations 13–20 and -2.34 [-15.77, 10.62] at 40. The nominal optimizer used ordinary-EI fallback on 31 of 672 adaptive decisions.
 
 [Numbered report](experiments/0182-p5-site-relaxation.md)
+
+
+## Experiment 183 closed
+
+**Experiment 183 completed.** On 24 fresh starts, site-resolved displacement gained **-11.99 [-33.56, 8.02] meV/atom** over the repaired property-only policy at evaluations 13–20 and **3.55 [0.00, 14.21]** at evaluation 40. The intervals adjust for all six registered contrasts.
+
+[Numbered report](experiments/0183-p5-solver-repair-fresh-panels.md)

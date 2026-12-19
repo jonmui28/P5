@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 188: Can paid displacement profiles correct composition-based predictions of alloy reward?](0188-p5-displacement-residual-transfer.md)
+[Experiment 189: Does expected improvement survive omission of structurally similar paid alloys?](0189-p5-triplet-omission-ei.md)
 
 Recorded status: `science_complete`.
 

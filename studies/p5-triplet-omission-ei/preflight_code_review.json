@@ -1,0 +1,29 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The supplied code is safe to run as a local preflight. Before opening the evaluator, it checks all 48 confirmatory memberships against the frozen ledger, reproduces them in panel order from seed 184001, and verifies that none duplicates a development membership.",
+      "Real outcomes are used for archive reconciliation, replay of the two frozen controls on 24 historical development starts, and verification of archived ordinary-EI paths. The 192-path capacity check uses fabricated rewards, profiles, and validity flags. It produces no fresh confirmatory efficacy result.",
+      "Preflight reads the batch script and tests the worker filename locally. It makes no network call, starts no subprocess, and consumes no submission. Execution readiness remains pending the actual preflight results, including observed coverage, baseline headroom, reference reuse, and elapsed time."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "d540b6a54bd56725b627317d6bd6a61c4c6609681f322c1fb631fccb1c812e10",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The supplied code is safe to run as a local preflight. Before opening the evaluator, it checks all 48 confirmatory memberships against the frozen ledger, reproduces them in panel order from seed 184001, and verifies that none duplicates a development membership.\",\n    \"Real outcomes are used for archive reconciliation, replay of the two frozen controls on 24 historical development starts, and verification of archived ordinary-EI paths. The 192-path capacity check uses fabricated rewards, profiles, and validity flags. It produces no fresh confirmatory efficacy result.\",\n    \"Preflight reads the batch script and tests the worker filename locally. It makes no network call, starts no subprocess, and consumes no submission. Execution readiness remains pending the actual preflight results, including observed coverage, baseline headroom, reference reuse, and elapsed time.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

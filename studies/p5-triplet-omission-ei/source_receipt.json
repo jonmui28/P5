@@ -1,0 +1,16 @@
+{
+  "experiment": 189,
+  "source": "Li and Hattrick-Simpers, hea.2023-04-06.csv",
+  "doi": "https://doi.org/10.5281/zenodo.10854500",
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "reward": "-1000 times signed Ef_per_atom, meV/atom",
+  "profile": "Sorted 27 normalized displacement norms from the selected calculation's initial and relaxed structures",
+  "development": "E188 development memberships, checked against the E181 panel inventory",
+  "gp": "E181 nominal pair similarity, both archived Matern components, diagonal noise 0.10, marginal-likelihood weights, standardized EI and archived candidate tie rule. Each reduced training set rebuilds nominal similarity and likelihood weights. Acquisition uses the full paid normalization and incumbent. Diagnostic folds also refit normalization.",
+  "settings": {"panels":48,"start":12,"stop":40,"early":[13,20],"anchors":4,"neighbors":2,"full_weight":0.5,"shuffle_seed":189,"bootstrap_seed":189040,"draws":20000,"family":6,"distance_tolerance":"sqrt(2)/27","practical_margin":20,"minimum_active_decisions":5,"minimum_active_panels":36,"budget":1},
+  "registered_members": {
+    "parent_campaign.py":"parent_campaign.py", "policy.py":"policy.py", "source_check.py":"source_check.py", "displacement.py":"displacement.py", "e182_stage.py":"e182_stage.py", "stage_sqs_displacement.py":"stage_sqs_displacement.py", "e140_worker.py":"e140_worker.py", "launch_contract.py":"launch_contract.py", "records.py":"records.py", "transfer.py":"transfer.py", "e188_worker.py":"campaign.py", "nominal.npz":"nominal.npz", "evaluation.npz":"evaluation.npz", "development.npz":"development.npz", "e181_nominal.npz":"e181_nominal.npz", "frozen_starts.json":"frozen_starts.json", "nominal_roster.json":"nominal_roster.json", "selected_source_rows.csv.gz":"selected_source_rows.csv.gz", "selected_source_rows_receipt.json":"selected_source_rows_receipt.json", "e182_source_receipt.json":"e182_source_receipt.json", "e181_source_receipt.json":"e181_source_receipt.json", "e188_source_receipt.json":"source_receipt.json", "e188_asset_receipt.json":"asset_receipt.json", "e188_preflight.json":"preflight.json", "e187_campaign.json":"e187_campaign.json"
+  },
+  "additional_inputs":["e188_registration.json","e188_execution_receipt.json","e188_campaign.json","e188_published.zip","e181_panels.json"],
+  "local_code":["campaign.py","omission.py","concordance.py","checks.py","reference.py"]
+}

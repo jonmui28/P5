@@ -1,0 +1,29 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The revised capacity check closes the remaining timing gap. It runs the worker on fabricated outcomes with reuse disabled, retains all 192 paths across 48 panels, computes 34,272 diagnostic folds, and writes and syncs all 11,136 commit and reveal records. The timed run includes the atomic final write, rename and checksum. The regenerated preflight records 138.7 seconds against the 2,700-second limit. The check used no scheduler submission.",
+      "The four arms, paid-data boundaries, paired contrasts and activity thresholds match the approved design. All 48 ordinary-EI references verified, accounting for 1,920 of the 7,680 counted evaluations. The remaining 5,760 fit within the single authorized block.",
+      "Ordinary EI’s terminal headroom of 0.443 meV/atom rules out the registered 20 meV/atom terminal gain on these starts. The early endpoint remains testable. Development mean regret over counts 13–20 was 70.43 meV/atom for ordinary EI and 68.41 for property-residual omission. Concordance can support an association within this calculated archive."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "fe1078e299a33aa8a16630b329fc9459b5ffb3c0691b1bfd40a383bc944f7585",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The revised capacity check closes the remaining timing gap. It runs the worker on fabricated outcomes with reuse disabled, retains all 192 paths across 48 panels, computes 34,272 diagnostic folds, and writes and syncs all 11,136 commit and reveal records. The timed run includes the atomic final write, rename and checksum. The regenerated preflight records 138.7 seconds against the 2,700-second limit. The check used no scheduler submission.\",\n    \"The four arms, paid-data boundaries, paired contrasts and activity thresholds match the approved design. All 48 ordinary-EI references verified, accounting for 1,920 of the 7,680 counted evaluations. The remaining 5,760 fit within the single authorized block.\",\n    \"Ordinary EI’s terminal headroom of 0.443 meV/atom rules out the registered 20 meV/atom terminal gain on these starts. The early endpoint remains testable. Development mean regret over counts 13–20 was 70.43 meV/atom for ordinary EI and 68.41 for property-residual omission. Concordance can support an association within this calculated archive.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

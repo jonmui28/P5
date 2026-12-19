@@ -190,3 +190,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 186 | [Does choosing paid alloy comparisons by relaxation similarity improve composition search?](0186-p5-displacement-selected-pairwise-ranking.md) | science_complete |
 | 187 | [Does widening the EI shortlist improve displacement-guided alloy search?](0187-p5-displacement-ranking-shortlist-width.md) | science_complete |
 | 188 | [Can paid displacement profiles correct composition-based predictions of alloy reward?](0188-p5-displacement-residual-transfer.md) | science_complete |
+| 189 | [Does expected improvement survive omission of structurally similar paid alloys?](0189-p5-triplet-omission-ei.md) | science_complete |

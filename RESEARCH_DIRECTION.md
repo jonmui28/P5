@@ -20,6 +20,12 @@ Use eligible held-out groups to evaluate whether early structural information pr
 
 The repeat-versus-explore optimizer and counted-assay evaluator passed eleven software checks. The fixed-temperature GPSS raw-data audit found one impedance sweep in every one of 167 already-used lots. The audited public calculated sources lacked independent same-specimen repeats. This preflight is archived. Within-composition variation remains an optional modeling assumption for comparing choices of unmeasured compositions. [Preflight and source audit](studies/p5-xrd-repeat-assay-preflight/FINDINGS.md) · [Independent plan review](studies/p5-xrd-repeat-assay-preflight/PLAN_REVIEW.md)
 
+## Experiment 189 closed
+
+On 48 starting sets, intact grouping gained -2.038 meV/atom over ordinary EI at count 40 (simultaneous interval -6.115 to 0.000). E189 did not meet the registered terminal support criterion and did not meet the early criterion. Reassignment was active on 7 early panels and 46 full-window panels. Inference covers starting-set variation on this calculated alloy archive. [Results](studies/p5-triplet-omission-ei/summary.json)
+
+[Numbered report](experiments/0189-p5-triplet-omission-ei.md)
+
 ## Experiment 188 closed
 
 E188 completed 192 trajectories in one submission. At count 40 the intact arm averaged 2.718 meV/atom regret and ordinary EI averaged 0.443. Window 13-20 did not meet the structural-support criteria, with reassignment active on 6/48 panels. Weak reassignment leaves pairing attribution unresolved. Window 40 did not meet the structural-support criteria, with reassignment active on 45/48 panels.

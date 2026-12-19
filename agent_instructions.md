@@ -68,6 +68,12 @@ The retrospective GPSS audit verified the archived encoder and found early optim
 
 Judge feasible plans by their archive, paid information, matched controls, and room for a practical regret gain. A pilot score, coverage diagnostic that the policy can safely handle, forecast score, or next-assay metric cannot veto a feasible campaign. The six-sample rule in E99 missed a measured pool where always using XRD improved regret. Audit false negatives before proposing any diagnostic as a decision rule. Confirmed campaign regret remains the efficacy measure. [Researcher guidance](studies/p5-paid-anchor-portfolio/STEERING.md)
 
+## Experiment 181 closed
+
+**Experiment 181 completed.** Acquired element-pair relaxation gained 3.54 [−10.40, 17.19] meV/atom over a same-capacity composition-only policy at evaluations 13–20 and 2.04 [0.00, 8.15] at 40. Active within-recipe rotation changed many choices, and the gains fell short of the 20 meV/atom practical target on the 975-composition archive.
+
+[Numbered report](experiments/0181-p5-element-pair-relaxation.md)
+
 ## Experiment 178 closed
 
 **Experiment 178 completed the ten-report program. The reproducible manuscript evidence package separates gains from changing the optimizer, hindsight structural opportunity, and the held-out paid-pilot results.**

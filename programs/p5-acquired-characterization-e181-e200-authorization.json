@@ -9,7 +9,7 @@
   "max_starts": 20,
   "max_plan_review_passes": 3,
   "status": "planning",
-  "next_experiment": 181,
+  "next_experiment": 182,
   "objective": "research-objective.md",
   "objective_commit": "63d3963e5251fc9ddc0adfb3993df4912b8ec159",
   "workflow": [
@@ -29,5 +29,24 @@
     "Report confirmed simple regret trajectories, evaluations 13 through 20, and evaluation 40",
     "Continue within the authorized budget subject to independent plan and publication checks"
   ],
-  "experiments": []
+  "experiments": [
+    {
+      "number": 181,
+      "status": "science_complete",
+      "reserved_at": "2026-12-19T00:47:02+00:00",
+      "review_passes": 2,
+      "plan_review_sha256": "9505404661cc41e6c1ebc817f2adfbc91a400bcc50447e424d8e414b99fc7395",
+      "registration_sha256": "d4df8de69b4d481a83c2232cd9acbfa80d3251bdcbebe6bae590eb6ab2ddf78a",
+      "jobs": [
+        {
+          "id": "193348",
+          "stage": "campaign",
+          "submitted_at": "2026-12-19T00:47:03+00:00"
+        }
+      ],
+      "report": "experiments/0181-p5-element-pair-relaxation.md",
+      "post_run_audit_sha256": "2f3667d6539a7f545648386fb8f1e74909a66af164ab3990e6a1827e543f69cf",
+      "closed_at": "2026-12-19T00:49:28+00:00"
+    }
+  ]
 }

@@ -4,6 +4,10 @@ P5 aims to find higher values of one target property in fewer evaluations than c
 
 ## Current status
 
+**Experiment 181 completed.** Acquired element-pair relaxation gained 3.54 [−10.40, 17.19] meV/atom over a same-capacity composition-only policy at evaluations 13–20 and 2.04 [0.00, 8.15] at 40. Active within-recipe rotation changed many choices, and the gains fell short of the 20 meV/atom practical target on the 975-composition archive.
+
+- [Numbered report](experiments/0181-p5-element-pair-relaxation.md)
+
 **Experiment 180 completed.** Knowing every candidate’s exact achieved composition improved early regret by 0.004 of the target range over exact paid composition alone. The adjusted upper bound of 0.044 was below the 0.05 practical margin on this optimizer and Synthetic D map. [Experiment 180](experiments/0180-p5-full-map-composition-diagnostic.md)
 
 **Experiment 179 completed.** Under controlled Synthetic D composition swaps, XRD correction reduced early regret by 0.014 of the target range versus the matched property-only optimizer. The adjusted interval included zero, and the experiment did not meet the 0.05 practical-gain criterion. [Experiment 179](experiments/0179-p5-synthetic-xrd-composition-correction.md)

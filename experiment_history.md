@@ -892,3 +892,10 @@ Under controlled Synthetic D composition swaps, XRD correction reduced early reg
 ## Experiment 180 closed
 
 Knowing every candidate’s exact achieved composition improved early regret by 0.004 of the target range over exact paid composition alone. The adjusted upper bound of 0.044 was below the 0.05 practical margin on this optimizer and Synthetic D map. [Experiment 180](experiments/0180-p5-full-map-composition-diagnostic.md)
+
+
+## Experiment 181 closed
+
+**Experiment 181 completed.** Acquired element-pair relaxation gained 3.54 [−10.40, 17.19] meV/atom over a same-capacity composition-only policy at evaluations 13–20 and 2.04 [0.00, 8.15] at 40. Active within-recipe rotation changed many choices, and the gains fell short of the 20 meV/atom practical target on the 975-composition archive.
+
+[Numbered report](experiments/0181-p5-element-pair-relaxation.md)

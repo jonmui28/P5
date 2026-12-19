@@ -1,0 +1,142 @@
+{
+  "complete_comparison": true,
+  "matched_panels": 24,
+  "endpoint_names": [
+    "evaluations_13_through_20",
+    "evaluation_40"
+  ],
+  "average_regret": {
+    "ordinary": [
+      71.91336336865389,
+      0.0
+    ],
+    "nominal": [
+      70.4304398265548,
+      2.038196743827141
+    ],
+    "intact": [
+      66.89161821493157,
+      0.0
+    ],
+    "rotated": [
+      71.99496672546789,
+      2.038196743827141
+    ]
+  },
+  "optimum_found_by_40": {
+    "ordinary": 24,
+    "nominal": 23,
+    "intact": 24,
+    "rotated": 23
+  },
+  "adjusted_gains": {
+    "nominal": [
+      [
+        3.5388216116232414,
+        -10.400322990669698,
+        17.18991631011575
+      ],
+      [
+        2.038196743827141,
+        0.0,
+        8.152786975308564
+      ]
+    ],
+    "rotated": [
+      [
+        5.103348510536333,
+        -11.024760401919375,
+        21.413370753574704
+      ],
+      [
+        2.038196743827141,
+        0.0,
+        8.152786975308564
+      ]
+    ],
+    "ordinary": [
+      [
+        5.021745153722354,
+        -9.487527653671197,
+        18.049527146524433
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "pairing": {
+    "early": {
+      "active_panels": 24,
+      "active": true,
+      "decisions": 192,
+      "cross_system_fraction_of_candidates": 0.9782292888363425,
+      "mean_abs_ei_change": 0.002410739426851444,
+      "comparisons": {
+        "choice_changed": {
+          "changed_choices": 118,
+          "changed_with_cross_system_pair": 118,
+          "cross_system_fraction_of_changed": 1.0
+        },
+        "nominal_choice_changed": {
+          "changed_choices": 101,
+          "changed_with_cross_system_pair": 100,
+          "cross_system_fraction_of_changed": 0.9900990099009901
+        }
+      },
+      "mean_signed_forecast_error": {
+        "eligible": {
+          "n": 189,
+          "intact_rotated": [
+            -37.018044922672196,
+            -39.465481160740126
+          ]
+        },
+        "ineligible": {
+          "n": 3,
+          "intact_rotated": [
+            11.088034782111706,
+            11.691151469915104
+          ]
+        }
+      }
+    },
+    "full": {
+      "active_panels": 24,
+      "active": true,
+      "decisions": 672,
+      "cross_system_fraction_of_candidates": 0.9912358860654897,
+      "mean_abs_ei_change": 0.001047705080017934,
+      "comparisons": {
+        "choice_changed": {
+          "changed_choices": 500,
+          "changed_with_cross_system_pair": 499,
+          "cross_system_fraction_of_changed": 0.998
+        },
+        "nominal_choice_changed": {
+          "changed_choices": 475,
+          "changed_with_cross_system_pair": 473,
+          "cross_system_fraction_of_changed": 0.9957894736842106
+        }
+      },
+      "mean_signed_forecast_error": {
+        "eligible": {
+          "n": 668,
+          "intact_rotated": [
+            -28.23783489083193,
+            -29.84241251343457
+          ]
+        },
+        "ineligible": {
+          "n": 4,
+          "intact_rotated": [
+            -8.561904962106656,
+            -9.357675995768947
+          ]
+        }
+      }
+    }
+  }
+}

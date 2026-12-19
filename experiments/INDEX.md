@@ -182,3 +182,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 178 | [Which claims are supported by the archived materials-optimization benchmark?](0178-p5-benchmark-manuscript-evidence.md) | science_complete |
 | 179 | [Does acquired XRD improve optimization under synthetic composition errors?](0179-p5-synthetic-xrd-composition-correction.md) | science_complete |
 | 180 | [Does knowing achieved composition before selection improve optimization?](0180-p5-full-map-composition-diagnostic.md) | science_complete |
+| 181 | [Can paid element-pair relaxation guide alloy composition search?](0181-p5-element-pair-relaxation.md) | science_complete |

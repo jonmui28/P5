@@ -1,0 +1,35 @@
+{
+  "parent_experiment": 140,
+  "input_source_doi": "10.5281/zenodo.10854500",
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "parent_archive": "artifacts/p5-experiment-0140-p5-sqs-observation-leverage.zip",
+  "parent_archive_sha256": "1886daf7665eb3ae491134b08fee58467a08e6454c8076cd86c94c78b11916d6",
+  "source_member_sha256": {
+    "registration.json": "040b5d5d1da5614effea64241b3f654f62d7affbf7c79c0f70c607b92060d333",
+    "input_receipt.json": "a2a4653d080e755eceff843d8b3ff1b25705230341725102bd34c8d4478d5216",
+    "nominal_input_receipt.json": "56bd10b6068d0047ad840edcc81677cf87cfd03b42ac15d8317d0be1b45a066b",
+    "nominal_roster.json": "412183284c4de839c8e1252db561d533a7875c7ce9cff298e5f01030f15ab7b8",
+    "source_nominal_qualification.json": "75011b865c272489c063145048401534033bb235286e5a7c13b30c253ed9a887",
+    "geometry_preflight.json": "901969bbd87c4e268c71959d2f93808dfe6a72bd611c67b511dbecf80cfbb36b",
+    "headroom.json": "54ae89d87d33e9a7d553aa2601eb9f5886df6ffec2a438a003ed1f64a61e37bb",
+    "campaign.json": "016e33f5b06894419a323434e10433caf5b782d9dbdaf768ae361d018fa242d5",
+    "selected_source_rows_receipt.json": "8bf9f6f0e5c0d1e829562f9712c3cc92287665aaed0d6759a9f938f55b58ff97",
+    "nominal.npz": "5f1d391d55c8f93a927edcf43ba46844f30d93e00f38c09a69365417f3e9dd3a",
+    "development.npz": "bc0b06c71dfd8546bdd09648e3a94f6c149d3e42e6e2248e3cd926f56078552a",
+    "radii_receipt.json": "1ad29ae71b4638ff83b9fac13cf00adf61fd87f6316b8e138f51b0372ffd79ce",
+    "selected_source_rows.csv.gz": "c1fa3e3e2e41f87e8424f7225d40971936ae92a03d227e626678ca7a0aa4bbc4",
+    "PLAN_REVIEW.md": "8d0e226eb114ccd1d8ea68ee8ec01518a6c71e5cacfb6a1f915bd879cb9fc8a2",
+    "displacement.py": "b9282495ac383fbaa1ad0414731909cb3fbe0c134f124780c386f32ce56bb7b0",
+    "worker.py": "22cbc59c5e03802f3b74db0b7ab753cfc9791a4076267a5a4652f3d85d893874"
+  },
+  "rows": 975,
+  "features_per_paid_recipe": 15,
+  "panels": 24,
+  "archived_panel_sha256": "cb380299a6b31adbe4401b8811118c622d0fe4b190f924f5d2667bc47d26986e",
+  "input_sha256": {
+    "nominal.npz": "e9877bcce45b374e0076bf77493f7cd9591201fc2314e14f46f29774708cf417",
+    "evaluation.npz": "c7d71fcb9b2fd4cae0ace4baff175cd7b67d1d2ced723a4e9ae29cb72881f357",
+    "reference.json": "1e64f9c428ffacc1f8e9f460875027698f1c9f92b3b3b7af94b935dd15734dbf",
+    "panels.json": "23adc8a76c4958ae813f30f6cb8b78aaca2227eb3e2157af682f3a786abb2e22"
+  }
+}

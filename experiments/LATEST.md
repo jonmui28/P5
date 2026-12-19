@@ -1,7 +1,7 @@
 # Latest experiment publication
 
-[Experiment 184: Can paid relaxation profiles identify the more accurate composition model?](0184-p5-displacement-local-expert-selection.md)
+[Experiment 185: Can paid relaxation profiles identify the more accurate composition model on the frozen panels?](0185-p5-displacement-local-expert-selection-replay.md)
 
-Recorded status: `failed`.
+Recorded status: `science_complete`.
 
 See the numbered report for conclusions, uncertainty and evidence.

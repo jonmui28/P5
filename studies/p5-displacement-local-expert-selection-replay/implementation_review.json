@@ -1,0 +1,31 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The revision resolves the previous review. The roster control now matches the receipt and E184 archive check, and the addendum identifies the earlier digest as a transcription error. The opening control accurately lists the launcher repair, expert-weight audit, per-panel gains, leave-one-panel-out analysis and comparator-specific reporting. The archive comparison confirms that the acquisition rule is unchanged.",
+      "The launch fixture exercised both batch arguments before evaluator access. The corrected `.part.json` basename reached the preflight gate, and the former `.part` basename failed validation. E184 therefore remains closed with zero confirmatory observations.",
+      "The recorded preflight reconciled 975 rewards and 974 usable profiles, reproduced 48 historical E181 baseline trajectories, and confirmed at least 11 usable profiles in every frozen start. The four arms share each panel’s 12 counted starts and make 28 further choices from their own paid histories. The post-run audit checks the observations, choices, regret curves and reassignment activity before analysis.",
+      "Only the early window qualified for development headroom. Evaluation 40 remains primary. The analysis retains all six registered contrasts, resamples whole panels together, and requires both the endpoint-specific gain margins and the reassignment activity threshold for a pairing-specific claim. Inference is limited to starting sets on this calculated archive.",
+      "The researcher’s explicit authorization resolves the prior submission question. E185 is limited to one block of 192 trajectories and 7,680 counted archive evaluations, including starts, with zero new physical measurements and no replacement after failure."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "b8013c7ba5db5da83c9e3e0dc4ac1485f783254c254856d6b9fc99e4aa597798",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The revision resolves the previous review. The roster control now matches the receipt and E184 archive check, and the addendum identifies the earlier digest as a transcription error. The opening control accurately lists the launcher repair, expert-weight audit, per-panel gains, leave-one-panel-out analysis and comparator-specific reporting. The archive comparison confirms that the acquisition rule is unchanged.\",\n    \"The launch fixture exercised both batch arguments before evaluator access. The corrected `.part.json` basename reached the preflight gate, and the former `.part` basename failed validation. E184 therefore remains closed with zero confirmatory observations.\",\n    \"The recorded preflight reconciled 975 rewards and 974 usable profiles, reproduced 48 historical E181 baseline trajectories, and confirmed at least 11 usable profiles in every frozen start. The four arms share each panel’s 12 counted starts and make 28 further choices from their own paid histories. The post-run audit checks the observations, choices, regret curves and reassignment activity before analysis.\",\n    \"Only the early window qualified for development headroom. Evaluation 40 remains primary. The analysis retains all six registered contrasts, resamples whole panels together, and requires both the endpoint-specific gain margins and the reassignment activity threshold for a pairing-specific claim. Inference is limited to starting sets on this calculated archive.\",\n    \"The researcher’s explicit authorization resolves the prior submission question. E185 is limited to one block of 192 trajectories and 7,680 counted archive evaluations, including starts, with zero new physical measurements and no replacement after failure.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

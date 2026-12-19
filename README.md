@@ -4,6 +4,10 @@ P5 aims to find higher values of one target property in fewer evaluations than c
 
 ## Current status
 
+The early matched-minus-intact gain was -0.94 meV/atom with an adjusted interval of -3.60 to 0.03. At the early endpoint the adjusted interval against matched was -3.60 to 0.03 meV/atom, below the 20 meV/atom margin. The registered joint endpoint support criterion remained unmet. The terminal matched-minus-intact gain was -0.65 meV/atom with an adjusted interval of -2.59 to 0.00. At the terminal endpoint the adjusted interval against matched was -2.59 to 0.00 meV/atom, below the 20 meV/atom margin. The registered joint endpoint support criterion remained unmet. 18 of 48 panels met the reassignment criterion, against the required 36. Reassignment activity was insufficient to resolve attribution to the correct pairing. Inference covers starting sets on this fixed calculated alloy archive.
+
+- [Numbered report](experiments/0185-p5-displacement-local-expert-selection-replay.md)
+
 **Experiment 184 recorded a launch failure.** Locust job 193435 stopped before opening the evaluator. The batch supplied a `.part` filename and the worker required a `.json` suffix. The job consumed one authorized slot and produced no observations or performance comparison.
 
 - [Numbered report](experiments/0184-p5-displacement-local-expert-selection.md)

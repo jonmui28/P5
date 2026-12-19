@@ -1,0 +1,75 @@
+{
+  "experiment": 185,
+  "source": "Li and Hattrick-Simpers, hea.2023-04-06.csv",
+  "doi": "https://doi.org/10.5281/zenodo.10854500",
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "reward": "-1000 * Ef_per_atom, meV/atom",
+  "geometry": "E182 ordered site vectors in the initial cell, centered and normalized by the initial FCC nearest-shell radius. Sort their 27 norms after selection.",
+  "direct_pins": {
+    "e183_asset_receipt.json": "a8c2397c07d9ab3f7e5cb0917f4fb9a64c58052b7b89ab30a38c085b038b07d1",
+    "e183_source_receipt.json": "eef4584b0f53e0432d16cabab4a4905ab80d41244090cf4c68388a2ad2b6661e",
+    "e183_campaign.json": "6521c275fe202dbdcebbcd45d2468674bd789ca28c614a1fd1068335fde7cfc1",
+    "nominal_input_receipt.json": "56bd10b6068d0047ad840edcc81677cf87cfd03b42ac15d8317d0be1b45a066b"
+  },
+  "e183_receipt_members": {
+    "parent_campaign.py": "e181_worker.py",
+    "e181_nominal.npz": "e181_nominal.npz",
+    "nominal.npz": "nominal.npz",
+    "evaluation.npz": "evaluation.npz",
+    "e182_stage.py": "e182_stage.py",
+    "stage_sqs_displacement.py": "stage_sqs_displacement.py",
+    "e140_worker.py": "e140_worker.py",
+    "displacement.py": "displacement.py",
+    "nominal_roster.json": "e140_nominal_roster.json",
+    "selected_source_rows.csv.gz": "e140_selected_source_rows.csv.gz",
+    "selected_source_rows_receipt.json": "e140_selected_source_rows_receipt.json",
+    "e181_panels.json": "panels.json",
+    "e182_panels.json": "panels.json",
+    "e183_panels.json": "panels.json",
+    "archived_campaign.json": "parent_campaign.json",
+    "e182_campaign.json": "e182_campaign.json",
+    "e183_fresh_starts.json": "fresh_starts.json",
+    "e182_source_receipt.json": "e182_source_receipt.json",
+    "e181_source_receipt.json": "e181_source_receipt.json"
+  },
+  "settings": {
+    "arms": [
+      "intact",
+      "matched",
+      "reassigned",
+      "e181"
+    ],
+    "panels": 48,
+    "start": 12,
+    "finish": 40,
+    "start_seed": 184001,
+    "shift_seed": 184002,
+    "bootstrap_seed": 184003,
+    "bootstrap_draws": 100000,
+    "panel_index_origin": 0,
+    "length_multipliers": [
+      0.25,
+      1.0
+    ],
+    "ridge": 0.1,
+    "jitter": [
+      1e-10,
+      1e-08,
+      1e-06
+    ],
+    "scale_floor": 1e-08,
+    "early_counts": [
+      13,
+      20
+    ],
+    "margin": 20,
+    "activity_panels": 36,
+    "activity_decisions": 5
+  },
+  "prior_approved_experiment": 184,
+  "prior_archive": {
+    "path": "artifacts/p5-experiment-0184-p5-displacement-local-expert-selection.zip",
+    "sha256": "eaceda6a6dd05319038328ec8d34918fa109e83829e74f293388acebfc9ff99e"
+  },
+  "prior_confirmatory_observations": 0
+}

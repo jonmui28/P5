@@ -20,6 +20,12 @@ Use eligible held-out groups to evaluate whether early structural information pr
 
 The repeat-versus-explore optimizer and counted-assay evaluator passed eleven software checks. The fixed-temperature GPSS raw-data audit found one impedance sweep in every one of 167 already-used lots. The audited public calculated sources lacked independent same-specimen repeats. This preflight is archived. Within-composition variation remains an optional modeling assumption for comparing choices of unmeasured compositions. [Preflight and source audit](studies/p5-xrd-repeat-assay-preflight/FINDINGS.md) · [Independent plan review](studies/p5-xrd-repeat-assay-preflight/PLAN_REVIEW.md)
 
+## Experiment 182 closed
+
+**Experiment 182 completed.** Site-resolved relaxation gained 8.36 [-12.64, 28.38] meV/atom over its matched property control at evaluations 13–20 and -2.34 [-15.77, 10.62] at 40. The nominal optimizer used ordinary-EI fallback on 31 of 672 adaptive decisions.
+
+[Numbered report](experiments/0182-p5-site-relaxation.md)
+
 ## Experiment 181 closed
 
 **Experiment 181 completed.** Acquired element-pair relaxation gained 3.54 [−10.40, 17.19] meV/atom over a same-capacity composition-only policy at evaluations 13–20 and 2.04 [0.00, 8.15] at 40. Active within-recipe rotation changed many choices, and the gains fell short of the 20 meV/atom practical target on the 975-composition archive.

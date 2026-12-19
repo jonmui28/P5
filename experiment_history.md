@@ -899,3 +899,10 @@ Knowing every candidate’s exact achieved composition improved early regret by 
 **Experiment 181 completed.** Acquired element-pair relaxation gained 3.54 [−10.40, 17.19] meV/atom over a same-capacity composition-only policy at evaluations 13–20 and 2.04 [0.00, 8.15] at 40. Active within-recipe rotation changed many choices, and the gains fell short of the 20 meV/atom practical target on the 975-composition archive.
 
 [Numbered report](experiments/0181-p5-element-pair-relaxation.md)
+
+
+## Experiment 182 closed
+
+**Experiment 182 completed.** Site-resolved relaxation gained 8.36 [-12.64, 28.38] meV/atom over its matched property control at evaluations 13–20 and -2.34 [-15.77, 10.62] at 40. The nominal optimizer used ordinary-EI fallback on 31 of 672 adaptive decisions.
+
+[Numbered report](experiments/0182-p5-site-relaxation.md)

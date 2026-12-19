@@ -9,7 +9,7 @@
   "max_starts": 10,
   "max_plan_review_passes": 3,
   "status": "planning",
-  "next_experiment": 182,
+  "next_experiment": 183,
   "objective": "research-objective.md",
   "predecessor": "p5-acquired-characterization-e181-e200",
   "opening_question": "Can site-resolved neighbor-dependent atomic relaxation guide early composition search?",
@@ -22,5 +22,24 @@
     "audit and analyze",
     "publish numbered report and verify GitHub"
   ],
-  "experiments": []
+  "experiments": [
+    {
+      "number": 182,
+      "status": "science_complete",
+      "reserved_at": "2026-12-19T10:01:51+00:00",
+      "review_passes": 3,
+      "plan_review_sha256": "2fb39132069f0c90ca8e6b2ba5f8595412434042d803f21ec39f62754bd1a513",
+      "registration_sha256": "5d6892af4720ba130cea36829362ceb82ea74789bb4acaf1cc8abb4af4ac6f68",
+      "jobs": [
+        {
+          "id": "193423",
+          "stage": "campaign",
+          "submitted_at": "2026-12-19T10:01:52+00:00"
+        }
+      ],
+      "report": "experiments/0182-p5-site-relaxation.md",
+      "post_run_audit_sha256": "c4317f0e8bed9734c164e6d5409c9f2c62f538c48d51b965b84cc318419dcb6a",
+      "closed_at": "2026-12-19T10:08:55+00:00"
+    }
+  ]
 }

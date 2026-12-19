@@ -1,0 +1,51 @@
+{
+  "rows": 975,
+  "counted_starts": 24,
+  "site_count": 27,
+  "usable_displacement_rows": 974,
+  "geometry_issues": [
+    {
+      "source_index": 2443,
+      "fid": "ced39413781",
+      "reason": "Relative displacements depend on reference site"
+    }
+  ],
+  "usable_readouts_per_start": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "source_archive": "artifacts/p5-experiment-0140-p5-sqs-observation-leverage.zip",
+  "source_archive_sha256": "1886daf7665eb3ae491134b08fee58467a08e6454c8076cd86c94c78b11916d6",
+  "source_doi": "10.5281/zenodo.10854500",
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "parent_archive": "artifacts/p5-experiment-0181-p5-element-pair-relaxation.zip",
+  "parent_archive_sha256": "5d491cdb2b02db50d99ce4a304afd0093c2bc5a447eb827b6c6f8ab6a9b9103e",
+  "staged_file_sha256": {
+    "nominal.npz": "ff77f0326d9ae67e60b2bb10783ff70a840a9c2776f104937556b49b72c9f239",
+    "evaluation.npz": "f343463f8e226d620f79b767ffec3d2c42dd972d10ad41fa18c7a6d86d938101",
+    "parent_campaign.json": "2268334998f988871ddd08d526ea1b7c90a2646ced4b68a66251718d4f2f34d8",
+    "panels.json": "23adc8a76c4958ae813f30f6cb8b78aaca2227eb3e2157af682f3a786abb2e22"
+  }
+}

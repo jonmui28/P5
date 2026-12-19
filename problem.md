@@ -1,29 +1,14 @@
 # P5 problem definition
 
-## Current research objective — 7 December 2026
+## Current research objective
 
-The researcher now prioritizes identifying **when structural characterization
-improves property optimization for a dataset, and why**. The aim is to explain
-beneficial, redundant and harmful cases, rather than advance a preferred
-acquisition function or representation.
+How can a composition-controlled materials campaign use structure or another high-dimensional characterization readout acquired during the campaign to find higher values of one target property in fewer counted evaluations than a strong composition-only optimizer?
 
-Define benefit through matched full-budget optimization outcomes relative to
-composition-only baselines. Separate information supplied by structure,
-whether the available observations support learning it, and whether the policy
-can use it to improve decisions. A useful condition must state its dependence
-on observation noise, coverage, representation/model assumptions, policy and
-remaining synthesis budget; do not assume a universal dataset-only threshold.
+Use nominal composition as the synthesis control and hold processing conditions fixed. Compare matched campaigns that start from the same counted set and learn from their paid target-property observations. The characterization-aware policy may also learn from readouts acquired at selected compositions. Choose unmeasured compositions during the campaign. Models may allow for within-composition variability.
 
-The desired result is a set of falsifiable, prospectively testable conditions
-with mechanistic explanations and explicit failure boundaries. Retrospective
-oracle diagnostics may help explain results but must not be presented as
-deployable criteria available before measuring hidden properties or structure.
+Measure benefit through the full confirmed simple regret curves, including the early window at evaluations 13–20 and the endpoint at 40 where reached. An early gain counts even if both policies reach the same best value by the cap. Test conditions for benefit and explain their mechanisms when the evidence supports them.
 
-See [the current research direction](RESEARCH_DIRECTION.md). This priority
-supersedes the starting proposal below for future work. Completed protocols,
-results and frozen artifacts remain unchanged. Experiments 1–110 are closed;
-this objective change does not create a new execution budget. See the
-[current state and model-scope clarification](reports/current-state-e112.md).
+See the [current research direction](RESEARCH_DIRECTION.md) for data and planning guidance.
 
 ---
 

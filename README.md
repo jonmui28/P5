@@ -1,6 +1,6 @@
 # P5 — Structural information for Bayesian optimization
 
-P5 aims to develop a structure-aware optimizer for composition-controlled materials campaigns and identify early evidence that predicts when acquired structure can help. Every future P5 experiment uses publicly available, previously calculated data. The project uses offline replays to test methods and conditions on independent eligible groups under matched observation budgets. The prospective 12-lot physical pilot is closed without execution. [Current research direction](RESEARCH_DIRECTION.md) · [Agent data requirements](agent_instructions.md#required-data-for-every-future-experiment)
+P5 aims to find higher values of one target property in fewer evaluations than composition-only optimization, using structural or other high-dimensional readouts acquired while choosing compositions. Every future P5 experiment uses publicly available, previously calculated data. The project uses offline replays to test methods and conditions on independent eligible groups under matched observation budgets. The prospective 12-lot physical pilot is closed without execution. [Current research direction](RESEARCH_DIRECTION.md) · [Agent data requirements](agent_instructions.md#required-data-for-every-future-experiment)
 
 ## Current status
 

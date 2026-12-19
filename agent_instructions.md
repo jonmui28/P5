@@ -68,6 +68,12 @@ The retrospective GPSS audit verified the archived encoder and found early optim
 
 Judge feasible plans by their archive, paid information, matched controls, and room for a practical regret gain. A pilot score, coverage diagnostic that the policy can safely handle, forecast score, or next-assay metric cannot veto a feasible campaign. The six-sample rule in E99 missed a measured pool where always using XRD improved regret. Audit false negatives before proposing any diagnostic as a decision rule. Confirmed campaign regret remains the efficacy measure. [Researcher guidance](studies/p5-paid-anchor-portfolio/STEERING.md)
 
+## Experiment 191 failed
+
+Experiment 191 consumed one authorized slot when Locust accepted job 193468. The scheduler reported a terminal execution failure. This experiment yielded no auditable performance comparison.
+
+[Numbered report](experiments/0191-p5-portable-displacement-omission-ei.md)
+
 ## Experiment 190 failed
 
 E190 ran on Locust. A separate reconstruction recovered 8 of eight disputed proposals and 4 of their weight vectors. The independent audit remained incomplete, so this submission consumed one slot with efficacy estimates withheld.

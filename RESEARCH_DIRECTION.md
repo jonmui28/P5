@@ -20,6 +20,12 @@ Use eligible held-out groups to evaluate whether early structural information pr
 
 The repeat-versus-explore optimizer and counted-assay evaluator passed eleven software checks. The fixed-temperature GPSS raw-data audit found one impedance sweep in every one of 167 already-used lots. The audited public calculated sources lacked independent same-specimen repeats. This preflight is archived. Within-composition variation remains an optional modeling assumption for comparing choices of unmeasured compositions. [Preflight and source audit](studies/p5-xrd-repeat-assay-preflight/FINDINGS.md) · [Independent plan review](studies/p5-xrd-repeat-assay-preflight/PLAN_REVIEW.md)
 
+## Experiment 191 failed
+
+Experiment 191 consumed one authorized slot when Locust accepted job 193468. The scheduler reported a terminal execution failure. This experiment yielded no auditable performance comparison.
+
+[Numbered report](experiments/0191-p5-portable-displacement-omission-ei.md)
+
 ## Experiment 190 failed
 
 E190 ran on Locust. A separate reconstruction recovered 8 of eight disputed proposals and 4 of their weight vectors. The independent audit remained incomplete, so this submission consumed one slot with efficacy estimates withheld.

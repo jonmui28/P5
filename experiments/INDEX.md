@@ -192,3 +192,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 188 | [Can paid displacement profiles correct composition-based predictions of alloy reward?](0188-p5-displacement-residual-transfer.md) | science_complete |
 | 189 | [Does expected improvement survive omission of structurally similar paid alloys?](0189-p5-triplet-omission-ei.md) | science_complete |
 | 190 | [Does displacement weighting improve composition-matched omission EI?](0190-p5-composition-matched-displacement-omission-ei.md) | failed |
+| 191 | [Does paid displacement improve composition-matched omission EI under portable tie handling?](0191-p5-portable-displacement-omission-ei.md) | failed |

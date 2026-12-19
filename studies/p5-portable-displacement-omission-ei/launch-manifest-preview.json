@@ -1,0 +1,14 @@
+{
+  "experiment": 191,
+  "passed": true,
+  "command": "sha256sum -c launch_sha256.txt",
+  "manifest_lines": [
+    "dcced827994b6a1cb3b3fe97747bbfed4f846e3c10f60474a92deeeefc5a8bd5  paid_cases.json",
+    "2b0ed0f023d4345203dddce711443a1c4c8d3fa4e2427c22327b9698c0497af7  locust_prefix_result.json"
+  ],
+  "stdout": [
+    "paid_cases.json: OK",
+    "locust_prefix_result.json: OK"
+  ],
+  "scope": "Two registered paid-prefix evidence files. The launcher applies the same manifest builder and checks every accepted file after final transfer, before ledger reservation."
+}

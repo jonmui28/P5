@@ -1,0 +1,30 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The revision closes the previous launch prerequisite. The staged manifest contains the registered digests for `paid_cases.json` and `locust_prefix_result.json`, and Locust returned `OK` for both. The preview covered those two files. On submission, the launcher uses the same manifest builder, checks the full manifest after transfer, and requires both confirmations before reserving the single slot.",
+      "All eight disputed property-channel decisions agree across the local and Locust fixtures on tie groups and proposed IDs, with componentwise weight differences within 10⁻¹². This addresses the discrepancy that stopped E190. E190 efficacy remains withheld.",
+      "The five arms share 48 frozen starts and each count 12 initial plus 28 adaptive observations. The block recomputes all 240 paths, totaling 9,600 archive observations and zero new measurements or simulations. The one-CPU synthetic block took 170.7 of the allocated 2,700 seconds and stayed below 2 GiB.",
+      "E191 efficacy remains conditional on post-run verification of all 6,720 adaptive choices and their reward and regret trajectories. The analysis assesses count 40 and counts 13–20 separately using paired whole-panel intervals and window-specific activity criteria. If ordinary-EI path parity holds, its 0.443 meV/atom terminal headroom precludes the required 20 meV/atom terminal gain. Early benefit remains testable on this archive."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "f433aa6d9454c8ba45314aa7b6d9b2034c52f2f5bba53d80153c9fffb0f60d01",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The revision closes the previous launch prerequisite. The staged manifest contains the registered digests for `paid_cases.json` and `locust_prefix_result.json`, and Locust returned `OK` for both. The preview covered those two files. On submission, the launcher uses the same manifest builder, checks the full manifest after transfer, and requires both confirmations before reserving the single slot.\",\n    \"All eight disputed property-channel decisions agree across the local and Locust fixtures on tie groups and proposed IDs, with componentwise weight differences within 10⁻¹². This addresses the discrepancy that stopped E190. E190 efficacy remains withheld.\",\n    \"The five arms share 48 frozen starts and each count 12 initial plus 28 adaptive observations. The block recomputes all 240 paths, totaling 9,600 archive observations and zero new measurements or simulations. The one-CPU synthetic block took 170.7 of the allocated 2,700 seconds and stayed below 2 GiB.\",\n    \"E191 efficacy remains conditional on post-run verification of all 6,720 adaptive choices and their reward and regret trajectories. The analysis assesses count 40 and counts 13–20 separately using paired whole-panel intervals and window-specific activity criteria. If ordinary-EI path parity holds, its 0.443 meV/atom terminal headroom precludes the required 20 meV/atom terminal gain. Early benefit remains testable on this archive.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

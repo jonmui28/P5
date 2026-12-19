@@ -1,0 +1,21 @@
+{
+  "experiment": 191,
+  "source": "Li and Hattrick-Simpers, hea.2023-04-06.csv",
+  "doi": "https://doi.org/10.5281/zenodo.10854500",
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "e190_efficacy": "withheld",
+  "property_tolerance_meV_per_atom": 1e-8,
+  "profile_tolerance": 1e-12,
+  "weight_audit_tolerance": 1e-12,
+  "tie_rule": "Inclusive absolute distance from the smallest remaining dispersion. Average ordinal ranks within each group, with the archived rescaling and missing-triplet allocation.",
+  "reuse": 0,
+  "settings": {"panels":48,"start":12,"stop":40,"early":[13,20],"arms":["ordinary","uniform","property","reassigned","intact"],"anchors":4,"neighbors":2,"full_weight":0.5,"seed":190,"start_seed":184001,"draws":20000,"bootstrap_seed":190040,"percentiles":[0.3125,99.6875],"margin":20,"changed_ids":4,"changed_fraction":0.2,"active_decisions":5,"active_panels":36,"blocks":1},
+  "authored": ["campaign.py","acquisition.py","reference_weights.py","prepare_prefixes.py","prefix_fixture.py","bindings.py","checks.py","preflight.py","verify.py","analyze.py","verify_staged_gate.py","source_receipt.json"],
+  "worker_files": ["campaign.py","acquisition.py","acquisition190.py","worker190.py","parent_campaign.py","policy.py","records.py","e181_nominal.npz","evaluation.npz","source_receipt.json","paid_cases.json","locust_prefix_result.json"],
+  "registered_aliases": {"e190_source_receipt.json":"source_receipt.json","e190_asset_receipt.json":"asset_receipt.json","e190_preflight.json":"preflight.json","acquisition190.py":"acquisition.py","worker190.py":"campaign.py","verify190.py":"verify.py","analysis190.py":"analyze.py","fixtures190.py":"fixtures.py"},
+  "assets": {
+    "e190_registration.json":"e190/registration.json","e190_source_receipt.json":"e190/source_receipt.json","e190_asset_receipt.json":"e190/asset_receipt.json","e190_preflight.json":"e190/preflight.json","e190_execution_receipt.json":"e190/execution_receipt.json","e190_campaign.json":"e190/campaign.json","e190_published.zip":"e190/published_archive.zip","disputed_paid_prefixes.json":"e190/disputed_paid_prefixes.json",
+    "acquisition190.py":"e190/acquisition.py","worker190.py":"e190/campaign.py","verify190.py":"e190/verify.py","analysis190.py":"e190/analyze.py","fixtures190.py":"e190/fixtures.py","parent_campaign.py":"e190/parent_campaign.py","policy.py":"e190/policy.py","records.py":"e190/records.py","launch_contract.py":"e190/launch_contract.py","source_check.py":"e190/source_check.py","displacement.py":"e190/displacement.py","e182_stage.py":"e190/e182_stage.py","stage_sqs_displacement.py":"e190/stage_sqs_displacement.py","e140_worker.py":"e190/e140_worker.py",
+    "e181_nominal.npz":"e190/e181_nominal.npz","nominal.npz":"e190/nominal.npz","evaluation.npz":"e190/evaluation.npz","development.npz":"e190/development.npz","frozen_starts.json":"e190/frozen_starts.json","e181_panels.json":"e181/panels.json","e182_source_receipt.json":"e190/e182_source_receipt.json","selected_source_rows_receipt.json":"e190/selected_source_rows_receipt.json","nominal_roster.json":"p5-e140-sqs-observation-leverage/nominal_roster.json","selected_source_rows.csv.gz":"p5-e140-sqs-observation-leverage/selected_source_rows.csv.gz"
+  }
+}

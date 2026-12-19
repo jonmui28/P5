@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 190: Does displacement weighting improve composition-matched omission EI?](0190-p5-composition-matched-displacement-omission-ei.md)
+[Experiment 191: Does paid displacement improve composition-matched omission EI under portable tie handling?](0191-p5-portable-displacement-omission-ei.md)
 
 Recorded status: `failed`.
 

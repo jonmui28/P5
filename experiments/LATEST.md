@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 187: Does widening the EI shortlist improve displacement-guided alloy search?](0187-p5-displacement-ranking-shortlist-width.md)
+[Experiment 188: Can paid displacement profiles correct composition-based predictions of alloy reward?](0188-p5-displacement-residual-transfer.md)
 
 Recorded status: `science_complete`.
 

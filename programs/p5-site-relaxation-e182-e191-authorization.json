@@ -9,7 +9,7 @@
   "max_starts": 10,
   "max_plan_review_passes": 3,
   "status": "planning",
-  "next_experiment": 188,
+  "next_experiment": 189,
   "objective": "research-objective.md",
   "predecessor": "p5-acquired-characterization-e181-e200",
   "opening_question": "Can site-resolved neighbor-dependent atomic relaxation guide early composition search?",
@@ -130,6 +130,24 @@
       "report": "experiments/0187-p5-displacement-ranking-shortlist-width.md",
       "post_run_audit_sha256": "3892aa3e78f1cc6245316c6ea8f95fd246288aae165cf9686571a09fec7caf94",
       "closed_at": "2026-12-19T13:22:07+00:00"
+    },
+    {
+      "number": 188,
+      "status": "science_complete",
+      "reserved_at": "2026-12-19T13:49:33+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "7f84c9077cb7dcd6f05510b3842a02d7b5114528f9cf86ad9699e51b9448819e",
+      "registration_sha256": "58252062028580b515bb215b310f0c8e2e8e0eb61d0ec255229a723b0bde2d05",
+      "jobs": [
+        {
+          "id": "193453",
+          "stage": "campaign",
+          "submitted_at": "2026-12-19T13:49:34+00:00"
+        }
+      ],
+      "report": "experiments/0188-p5-displacement-residual-transfer.md",
+      "post_run_audit_sha256": "857cc669266b7b6b00944025baa8d33a355d314e07575091bf52b88b9e83748e",
+      "closed_at": "2026-12-19T13:52:31+00:00"
     }
   ]
 }

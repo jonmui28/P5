@@ -1,0 +1,29 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The revision closes the recovery gap. If the job-specific partial file is unavailable, the collector tries campaign.json. Verification checks the recovered file against the scheduler job ID, the preflight digest and the result digest in the execution receipt.",
+      "The local post-rename cancellation fixture accounted for 192 completed paths and 7,680 observations in one consumed submission and withheld efficacy. The earlier timeout fixture recovered 13 observations and kept the pending commitment unconfirmed.",
+      "All 48 ordinary-EI references passed reuse checks. Early development regret cleared the 20 meV/atom headroom threshold for both ordinary EI (70.430) and matched EI (72.966). Their count-40 means of 2.038 and 4.076 show why the primary endpoint remains saturation-limited. Efficacy conclusions require a completed, audited campaign."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "d524da0566b72f1659edebe132837cf1f97ef1dcb8485e51c6c713dc7c9b6063",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The revision closes the recovery gap. If the job-specific partial file is unavailable, the collector tries campaign.json. Verification checks the recovered file against the scheduler job ID, the preflight digest and the result digest in the execution receipt.\",\n    \"The local post-rename cancellation fixture accounted for 192 completed paths and 7,680 observations in one consumed submission and withheld efficacy. The earlier timeout fixture recovered 13 observations and kept the pending commitment unconfirmed.\",\n    \"All 48 ordinary-EI references passed reuse checks. Early development regret cleared the 20 meV/atom headroom threshold for both ordinary EI (70.430) and matched EI (72.966). Their count-40 means of 2.038 and 4.076 show why the primary endpoint remains saturation-limited. Efficacy conclusions require a completed, audited campaign.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

@@ -68,6 +68,12 @@ The retrospective GPSS audit verified the archived encoder and found early optim
 
 Judge feasible plans by their archive, paid information, matched controls, and room for a practical regret gain. A pilot score, coverage diagnostic that the policy can safely handle, forecast score, or next-assay metric cannot veto a feasible campaign. The six-sample rule in E99 missed a measured pool where always using XRD improved regret. Audit false negatives before proposing any diagnostic as a decision rule. Confirmed campaign regret remains the efficacy measure. [Researcher guidance](studies/p5-paid-anchor-portfolio/STEERING.md)
 
+## Experiment 188 closed
+
+E188 completed 192 trajectories in one submission. At count 40 the intact arm averaged 2.718 meV/atom regret and ordinary EI averaged 0.443. Window 13-20 did not meet the structural-support criteria, with reassignment active on 6/48 panels. Weak reassignment leaves pairing attribution unresolved. Window 40 did not meet the structural-support criteria, with reassignment active on 45/48 panels.
+
+[Numbered report](experiments/0188-p5-displacement-residual-transfer.md)
+
 ## Experiment 187 closed
 
 E187 completed 336 trajectories and 13,440 counted evaluations. At count 40, the paired gain over widened nominal ranking was 1.947 meV/atom (adjusted interval -10.137 to 11.760). At count 40, widened reassignment qualified on 48/48 panels. The practical structural attribution criteria did not pass. At counts 13–20, widened reassignment qualified on 43/48 panels. The practical structural attribution criteria did not pass.

@@ -1,0 +1,13 @@
+{
+  "experiment": 188,
+  "source": "Li and Hattrick-Simpers, hea.2023-04-06.csv",
+  "doi": "https://doi.org/10.5281/zenodo.10854500",
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "ledger_sha256": "9344dc2b9aabbf308b7dd02c20ae0980b16e160c3d02e1d8409f08df29b5b903",
+  "parent_campaign_sha256": "50ed1349cc663e4d6cbc363675718d0b0af15925e8a56d36f6802e844dc55a89",
+  "reward": "Minus 1000 times signed Ef_per_atom, in meV/atom. All 975 rows are eligible.",
+  "profile": "27 sorted norms of the archived normalized displacement vectors. Row 929 has reward only.",
+  "gp": "Archived nominal pair similarity and two likelihood-weighted GP components. Add half the correction to each component mean before averaging component EI in archived standardized units.",
+  "settings": {"arms":["ordinary","matched","intact","reassigned"],"budget":1,"panels":48,"initial":12,"final":40,"early":[13,20],"usable_min":8,"edf":3,"rank_rtol":1e-12,"edf_atol":1e-8,"shrinkage":0.5,"shuffle_seed":188002,"bootstrap_seed":188,"draws":100000,"family":6,"margin":20,"active_panels":36,"active_decisions":5},
+  "recovery": "The registered job-specific partial basename holds a newline-committed JSON journal until atomic replacement by the complete JSON document. Preserve the partial basename on a scheduler stop. A trailing unterminated record is unconfirmed. The execution receipt identifies the job even when no file survives."
+}

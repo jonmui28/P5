@@ -1,0 +1,83 @@
+{
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 202 provides no demonstrated benefit from using paid volume to select reward-mean interactions. The completed five-arm comparison covered 48 matched starts and 240 trajectories. Headroom passed. Positive comparator-minus-intact regret gains would favor intact selection.",
+        "evidence_ids": [
+          "p5-e202-locust-output"
+        ]
+      },
+      {
+        "claim": "Against reward-only selection, intact performed worse on average by 5.98 meV/atom early and 54.19 at assay 40. Adjusted gain intervals were [−43.47, 27.30] and [−149.35, 22.59], respectively. Both include zero and the +20 practical margin, leaving the incremental volume benefit unresolved.",
+        "evidence_ids": [
+          "p5-e202-locust-output"
+        ]
+      },
+      {
+        "claim": "Against ordinary EI, intact gains were −34.38 [−85.83, 8.02] early and −254.53 [−420.87, −109.05] at assay 40. The early interval excludes a practical benefit, and the terminal interval establishes substantially higher regret with intact selection.",
+        "evidence_ids": [
+          "p5-e202-locust-output"
+        ]
+      },
+      {
+        "claim": "The Experiment 162 forest outperformed intact at both endpoints. Intact gains were −98.99 [−179.28, −35.45] early and −506.53 [−705.83, −332.71] at assay 40. These differences establish optimizer performance differences without isolating the contribution of structural information.",
+        "evidence_ids": [
+          "p5-e202-locust-output",
+          "p5-e162"
+        ]
+      },
+      {
+        "claim": "Against reassigned volume, intact gains were −1.00 [−13.38, 12.55] early and −65.55 [−150.76, 4.56] at assay 40. Both upper bounds exclude a +20 meV/atom advantage. Reassignment met the five-change requirement on only 30 of 48 early panels, below the required 36, but on all 48 over assays 13–40. The terminal result therefore provides stronger evidence against a practically useful pairing mechanism.",
+        "evidence_ids": [
+          "p5-e202-locust-output",
+          "p5-e177"
+        ]
+      },
+      {
+        "claim": "Earlier evidence reinforces the distinction between optimizer capacity and structural attribution. Experiment 162's AFLOW forest gained 288.02 meV/atom against ordinary EI but only 31.00 against its matched property-only forest, with the latter interval spanning zero. Experiment 164 found a −14.75 matched gain on fresh AFLOW starts. Experiment 167 found no practical terminal gains against matched property-only policies across 42 comparable cases.",
+        "evidence_ids": [
+          "p5-e162",
+          "p5-e164",
+          "p5-e167"
+        ]
+      },
+      {
+        "claim": "The conclusion is conditional on starting-panel variation within this calculated AFLOW archive of 1,036 eligible equiatomic binary recipes. It does not establish that paid volume lacks value in other archives, composition spaces or optimization methods.",
+        "evidence_ids": [
+          "p5-e146",
+          "p5-e164",
+          "p5-e202-locust-output"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The Experiment 202 aggregate reports matched starts and common endpoints, but does not independently document exact starting memberships, seed alignment, per-arm measurement accounting or complete trajectory integrity. The full ledger audit remains a separate publication requirement.",
+      "The adjusted reward-only intervals still permit a practically meaningful volume benefit at both endpoints. Neither equivalence nor a definitive absence of incremental benefit is established.",
+      "Early reassignment activity fell below threshold. Its limited coverage weakens early mechanism attribution even though the adjusted upper bound is below the practical margin.",
+      "The supplied aggregate cannot establish generalization beyond the fixed archive or distinguish all causes of optimizer underperformance. No independent publication verification is supplied."
+    ],
+    "competing_explanations": [
+      "The reward-mean interaction optimizer itself may be poorly suited to this archive. Both intact and reward-only selection have higher terminal mean regret than ordinary EI, consistent with a limitation shared by the two variants.",
+      "Paid volume may provide little useful information for selecting these interactions, or its influence may misdirect selection. Adequate full-window reassignment activity and the terminal interval weigh against a substantial benefit from correct volume pairing.",
+      "Sampling variability across starting panels could conceal a smaller or heterogeneous incremental effect. The reward-only comparison remains too imprecise to resolve this possibility.",
+      "The forest's advantage may arise from its model capacity, partitioning or acquisition behavior. Earlier matched forest comparisons leave the additional contribution of structural supervision unresolved."
+    ]
+  },
+  "invocation": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 3,
+    "provider": "codex",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "c3a2e261b35fd73dd5a4d74c301fcb800d84b6eb319b281c02249575e2ccf5a6",
+    "web_search": "disabled",
+    "input_sha256": "d26ce05224ed444ca4ac817e8a59011aeaf448429eae04aa13f6ba8d466afd3a",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\"findings\":[{\"claim\":\"Experiment 202 provides no demonstrated benefit from using paid volume to select reward-mean interactions. The completed five-arm comparison covered 48 matched starts and 240 trajectories. Headroom passed. Positive comparator-minus-intact regret gains would favor intact selection.\",\"evidence_ids\":[\"p5-e202-locust-output\"]},{\"claim\":\"Against reward-only selection, intact performed worse on average by 5.98 meV/atom early and 54.19 at assay 40. Adjusted gain intervals were [−43.47, 27.30] and [−149.35, 22.59], respectively. Both include zero and the +20 practical margin, leaving the incremental volume benefit unresolved.\",\"evidence_ids\":[\"p5-e202-locust-output\"]},{\"claim\":\"Against ordinary EI, intact gains were −34.38 [−85.83, 8.02] early and −254.53 [−420.87, −109.05] at assay 40. The early interval excludes a practical benefit, and the terminal interval establishes substantially higher regret with intact selection.\",\"evidence_ids\":[\"p5-e202-locust-output\"]},{\"claim\":\"The Experiment 162 forest outperformed intact at both endpoints. Intact gains were −98.99 [−179.28, −35.45] early and −506.53 [−705.83, −332.71] at assay 40. These differences establish optimizer performance differences without isolating the contribution of structural information.\",\"evidence_ids\":[\"p5-e202-locust-output\",\"p5-e162\"]},{\"claim\":\"Against reassigned volume, intact gains were −1.00 [−13.38, 12.55] early and −65.55 [−150.76, 4.56] at assay 40. Both upper bounds exclude a +20 meV/atom advantage. Reassignment met the five-change requirement on only 30 of 48 early panels, below the required 36, but on all 48 over assays 13–40. The terminal result therefore provides stronger evidence against a practically useful pairing mechanism.\",\"evidence_ids\":[\"p5-e202-locust-output\",\"p5-e177\"]},{\"claim\":\"Earlier evidence reinforces the distinction between optimizer capacity and structural attribution. Experiment 162's AFLOW forest gained 288.02 meV/atom against ordinary EI but only 31.00 against its matched property-only forest, with the latter interval spanning zero. Experiment 164 found a −14.75 matched gain on fresh AFLOW starts. Experiment 167 found no practical terminal gains against matched property-only policies across 42 comparable cases.\",\"evidence_ids\":[\"p5-e162\",\"p5-e164\",\"p5-e167\"]},{\"claim\":\"The conclusion is conditional on starting-panel variation within this calculated AFLOW archive of 1,036 eligible equiatomic binary recipes. It does not establish that paid volume lacks value in other archives, composition spaces or optimization methods.\",\"evidence_ids\":[\"p5-e146\",\"p5-e164\",\"p5-e202-locust-output\"]}],\"uncertainties\":[\"The Experiment 202 aggregate reports matched starts and common endpoints, but does not independently document exact starting memberships, seed alignment, per-arm measurement accounting or complete trajectory integrity. The full ledger audit remains a separate publication requirement.\",\"The adjusted reward-only intervals still permit a practically meaningful volume benefit at both endpoints. Neither equivalence nor a definitive absence of incremental benefit is established.\",\"Early reassignment activity fell below threshold. Its limited coverage weakens early mechanism attribution even though the adjusted upper bound is below the practical margin.\",\"The supplied aggregate cannot establish generalization beyond the fixed archive or distinguish all causes of optimizer underperformance. No independent publication verification is supplied.\"],\"competing_explanations\":[\"The reward-mean interaction optimizer itself may be poorly suited to this archive. Both intact and reward-only selection have higher terminal mean regret than ordinary EI, consistent with a limitation shared by the two variants.\",\"Paid volume may provide little useful information for selecting these interactions, or its influence may misdirect selection. Adequate full-window reassignment activity and the terminal interval weigh against a substantial benefit from correct volume pairing.\",\"Sampling variability across starting panels could conceal a smaller or heterogeneous incremental effect. The reward-only comparison remains too imprecise to resolve this possibility.\",\"The forest's advantage may arise from its model capacity, partitioning or acquisition behavior. Earlier matched forest comparisons leave the additional contribution of structural supervision unresolved.\"]}"
+  }
+}

@@ -203,3 +203,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 199 | [Can nominal atomic-size mismatch replace initial Li64 readability?](0199-p5-li64-chemistry-controlled-readability.md) | science_complete |
 | 200 | [Can representative composition and reward coverage replace initial Li64 readability?](0200-p5-li64-readability-coverage.md) | science_complete |
 | 201 | [Do chemical distance and swap count separately affect initial Li64 readability?](0201-p5-li64-matched-readability-exchanges.md) | science_complete |
+| 202 | [Does paid AFLOW volume help select composition interactions for optimization?](0202-p5-aflow-paid-volume-interaction-selection.md) | science_complete |

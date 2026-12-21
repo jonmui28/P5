@@ -1039,3 +1039,10 @@ E200 audited 192 new and 96 archived Li64 trajectories across 48 panels. At coun
 E201 audited 192 logical Li64 paths with 190 unique executions and 144 archived references. At count 40, far minus near regret was +37.97 [+11.35, +71.45] meV/atom on 40 matched panels and three minus two swaps gave +6.12 [-20.63, +32.66] on 42 matched panels. Distance attribution did not pass and strength attribution did not pass. The six-panel interaction is descriptive. Inference covers initialization variation on the fixed calculated archive.
 
 [Numbered report](experiments/0201-p5-li64-matched-readability-exchanges.md)
+
+
+## Experiment 202 closed
+
+E202 ran 240 confirmed-replay trajectories on the previously used AFLOW cohort. At evaluation 40, intact paid-volume interaction selection averaged 926.62 meV/atom regret, versus 872.43 for matched reward-only selection, 672.09 for ordinary composition EI, and 420.08 for the property-only forest. Paired structure added no demonstrated optimization benefit on this archive. The full report includes the paired intervals and reassignment activity.
+
+[Numbered report](experiments/0202-p5-aflow-paid-volume-interaction-selection.md)

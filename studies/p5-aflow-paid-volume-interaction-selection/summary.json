@@ -1,0 +1,471 @@
+{
+  "experiment": 202,
+  "mode": "campaign",
+  "development_control_means": {
+    "forest": {
+      "early": 941.1211588541664,
+      "terminal": 433.95585416666637
+    },
+    "ordinary": {
+      "early": 1001.1629270833331,
+      "terminal": 690.9738124999998
+    },
+    "reward_only": {
+      "early": 1028.0903307291665,
+      "terminal": 885.6434374999998
+    }
+  },
+  "development_common_endpoints": [
+    "early",
+    "terminal"
+  ],
+  "efficacy_trajectories": 240,
+  "efficacy_payments": 9600,
+  "development_trajectories": 48,
+  "development_payments": 1920,
+  "physical_measurements": 0,
+  "fresh_materials_calculations": 0,
+  "bootstrap": {
+    "generator": "PCG64",
+    "seed": 202,
+    "draws": 30000,
+    "quantiles": [
+      0.003125,
+      0.996875
+    ],
+    "sampling_unit": "whole paired panel"
+  },
+  "results": {
+    "early": {
+      "practical_gain": "excluded",
+      "adequate_realized_headroom": true,
+      "attribution_supported": false,
+      "activity_adequate": false,
+      "activity_panels": 30,
+      "attribution_lower": -13.37811043294273
+    },
+    "terminal": {
+      "practical_gain": "excluded",
+      "adequate_realized_headroom": true,
+      "attribution_supported": false,
+      "activity_adequate": true,
+      "activity_panels": 48,
+      "attribution_lower": -150.75915221354168
+    }
+  },
+  "contrasts": [
+    {
+      "endpoint": "early",
+      "comparator": "ordinary",
+      "intact_regret": 1006.8713359374998,
+      "comparator_regret": 972.4937838541665,
+      "gain": -34.37755208333332,
+      "lower": -85.83085146484373,
+      "upper": 8.019106640624987,
+      "wins": 3,
+      "ties": 32,
+      "losses": 13,
+      "loo_min": -42.06436170212765,
+      "loo_max": -25.097515957446795
+    },
+    {
+      "endpoint": "early",
+      "comparator": "reward_only",
+      "intact_regret": 1006.8713359374998,
+      "comparator_regret": 1000.8885651041664,
+      "gain": -5.982770833333343,
+      "lower": -43.47117708333335,
+      "upper": 27.302903645833315,
+      "wins": 3,
+      "ties": 41,
+      "losses": 4,
+      "loo_min": -13.065436170212774,
+      "loo_max": 2.611212765957439
+    },
+    {
+      "endpoint": "early",
+      "comparator": "forest",
+      "intact_regret": 1006.8713359374998,
+      "comparator_regret": 907.8795052083332,
+      "gain": -98.99183072916667,
+      "lower": -179.28297443033853,
+      "upper": -35.44512895507814,
+      "wins": 2,
+      "ties": 25,
+      "losses": 21,
+      "loo_min": -101.65500797872339,
+      "loo_max": -84.92298936170212
+    },
+    {
+      "endpoint": "early",
+      "comparator": "reassigned",
+      "intact_regret": 1006.8713359374998,
+      "comparator_regret": 1005.8711276041664,
+      "gain": -1.0002083333333414,
+      "lower": -13.37811043294273,
+      "upper": 12.54634877115879,
+      "wins": 3,
+      "ties": 40,
+      "losses": 5,
+      "loo_min": -4.2812420212766025,
+      "loo_max": 1.644914893617016
+    },
+    {
+      "endpoint": "terminal",
+      "comparator": "ordinary",
+      "intact_regret": 926.6178333333331,
+      "comparator_regret": 672.0884166666665,
+      "gain": -254.52941666666672,
+      "lower": -420.87135052083335,
+      "upper": -109.04524016927091,
+      "wins": 5,
+      "ties": 18,
+      "losses": 25,
+      "loo_min": -267.1667234042554,
+      "loo_max": -230.53621276595746
+    },
+    {
+      "endpoint": "terminal",
+      "comparator": "reward_only",
+      "intact_regret": 926.6178333333331,
+      "comparator_regret": 872.4271458333332,
+      "gain": -54.1906875,
+      "lower": -149.34979388020835,
+      "upper": 22.58698001302081,
+      "wins": 7,
+      "ties": 32,
+      "losses": 9,
+      "loo_min": -64.61751063829787,
+      "loo_max": -39.637510638297876
+    },
+    {
+      "endpoint": "terminal",
+      "comparator": "forest",
+      "intact_regret": 926.6178333333331,
+      "comparator_regret": 420.08379166666646,
+      "gain": -506.5340416666666,
+      "lower": -705.8311361328125,
+      "upper": -332.7080621744792,
+      "wins": 3,
+      "ties": 6,
+      "losses": 39,
+      "loo_min": -521.1485957446807,
+      "loo_max": -479.77570212765954
+    },
+    {
+      "endpoint": "terminal",
+      "comparator": "reassigned",
+      "intact_regret": 926.6178333333331,
+      "comparator_regret": 861.0641458333331,
+      "gain": -65.55368750000001,
+      "lower": -150.75915221354168,
+      "upper": 4.560896679687445,
+      "wins": 5,
+      "ties": 30,
+      "losses": 13,
+      "loo_min": -74.75406382978726,
+      "loo_max": -51.24227659574469
+    }
+  ],
+  "optimum_hits": {
+    "ordinary": {
+      "12": 1,
+      "20": 1,
+      "40": 1
+    },
+    "reward_only": {
+      "12": 1,
+      "20": 1,
+      "40": 1
+    },
+    "intact": {
+      "12": 1,
+      "20": 1,
+      "40": 1
+    },
+    "reassigned": {
+      "12": 1,
+      "20": 1,
+      "40": 1
+    },
+    "forest": {
+      "12": 1,
+      "20": 1,
+      "40": 4
+    }
+  },
+  "diagnostics": [
+    {
+      "endpoint": "early",
+      "arm": "ordinary",
+      "decisions": 384,
+      "fallbacks": 0,
+      "fallback_reasons": {},
+      "term_counts": {},
+      "term_change_opportunities": 336,
+      "term_set_changes": 0,
+      "reward_n": 384,
+      "reward_bias": -13.516474204249311,
+      "reward_mae": 446.51089924190455,
+      "reward_rmse": 569.8437279272588,
+      "volume_n": 0,
+      "volume_bias": null,
+      "volume_mae": null,
+      "volume_rmse": null
+    },
+    {
+      "endpoint": "early",
+      "arm": "reward_only",
+      "decisions": 384,
+      "fallbacks": 0,
+      "fallback_reasons": {},
+      "term_counts": {
+        "mean radius by radius variation": 135,
+        "mean radius by mean valence": 72,
+        "mean radius by valence gap": 74,
+        "radius variation by mean valence": 246,
+        "radius variation by valence gap": 148,
+        "mean valence by valence gap": 93
+      },
+      "term_change_opportunities": 336,
+      "term_set_changes": 158,
+      "reward_n": 384,
+      "reward_bias": 1236.6452789949888,
+      "reward_mae": 1307.6618104179556,
+      "reward_rmse": 1686.0328052315808,
+      "volume_n": 0,
+      "volume_bias": null,
+      "volume_mae": null,
+      "volume_rmse": null
+    },
+    {
+      "endpoint": "early",
+      "arm": "intact",
+      "decisions": 384,
+      "fallbacks": 0,
+      "fallback_reasons": {},
+      "term_counts": {
+        "mean radius by radius variation": 153,
+        "mean radius by mean valence": 59,
+        "mean radius by valence gap": 67,
+        "radius variation by mean valence": 230,
+        "radius variation by valence gap": 183,
+        "mean valence by valence gap": 76
+      },
+      "term_change_opportunities": 336,
+      "term_set_changes": 145,
+      "reward_n": 384,
+      "reward_bias": 1216.2682090723338,
+      "reward_mae": 1271.6099723506147,
+      "reward_rmse": 1655.816431542102,
+      "volume_n": 384,
+      "volume_bias": 0.008947934986010004,
+      "volume_mae": 0.07212302907776448,
+      "volume_rmse": 0.09670831965070119
+    },
+    {
+      "endpoint": "early",
+      "arm": "reassigned",
+      "decisions": 384,
+      "fallbacks": 0,
+      "fallback_reasons": {},
+      "term_counts": {
+        "mean radius by radius variation": 128,
+        "mean radius by mean valence": 82,
+        "mean radius by valence gap": 99,
+        "radius variation by mean valence": 196,
+        "radius variation by valence gap": 143,
+        "mean valence by valence gap": 120
+      },
+      "term_change_opportunities": 336,
+      "term_set_changes": 271,
+      "reward_n": 384,
+      "reward_bias": 1296.1006564100742,
+      "reward_mae": 1336.6720402382816,
+      "reward_rmse": 1673.8307710492093,
+      "volume_n": 384,
+      "volume_bias": 0.0014633165579210235,
+      "volume_mae": 0.08278008121500031,
+      "volume_rmse": 0.11376989149174388
+    },
+    {
+      "endpoint": "early",
+      "arm": "forest",
+      "decisions": 384,
+      "fallbacks": 0,
+      "fallback_reasons": {},
+      "term_counts": {},
+      "term_change_opportunities": 336,
+      "term_set_changes": 0,
+      "reward_n": 0,
+      "reward_bias": null,
+      "reward_mae": null,
+      "reward_rmse": null,
+      "volume_n": 0,
+      "volume_bias": null,
+      "volume_mae": null,
+      "volume_rmse": null
+    },
+    {
+      "endpoint": "early",
+      "arm": "matched_history_reassignment",
+      "decisions": 384,
+      "fallbacks": 0,
+      "fallback_reasons": {},
+      "term_counts": {
+        "mean radius by radius variation": 142,
+        "mean radius by mean valence": 94,
+        "mean radius by valence gap": 91,
+        "radius variation by mean valence": 190,
+        "radius variation by valence gap": 137,
+        "mean valence by valence gap": 114
+      },
+      "term_change_opportunities": 336,
+      "term_set_changes": 258,
+      "reward_n": 384,
+      "reward_bias": 1317.0386439229985,
+      "reward_mae": 1361.1080399503016,
+      "reward_rmse": 1717.4685269932984,
+      "volume_n": 384,
+      "volume_bias": 0.00575701089041232,
+      "volume_mae": 0.08101088098570441,
+      "volume_rmse": 0.11157559566857059
+    },
+    {
+      "endpoint": "terminal",
+      "arm": "ordinary",
+      "decisions": 1344,
+      "fallbacks": 0,
+      "fallback_reasons": {},
+      "term_counts": {},
+      "term_change_opportunities": 1296,
+      "term_set_changes": 0,
+      "reward_n": 1344,
+      "reward_bias": 8.673841507861548,
+      "reward_mae": 451.7893323609486,
+      "reward_rmse": 576.3016127338777,
+      "volume_n": 0,
+      "volume_bias": null,
+      "volume_mae": null,
+      "volume_rmse": null
+    },
+    {
+      "endpoint": "terminal",
+      "arm": "reward_only",
+      "decisions": 1344,
+      "fallbacks": 0,
+      "fallback_reasons": {},
+      "term_counts": {
+        "mean radius by radius variation": 557,
+        "mean radius by mean valence": 321,
+        "mean radius by valence gap": 272,
+        "radius variation by mean valence": 854,
+        "radius variation by valence gap": 389,
+        "mean valence by valence gap": 295
+      },
+      "term_change_opportunities": 1296,
+      "term_set_changes": 287,
+      "reward_n": 1344,
+      "reward_bias": 433.4639727921562,
+      "reward_mae": 666.6499585553386,
+      "reward_rmse": 1018.4525139668574,
+      "volume_n": 0,
+      "volume_bias": null,
+      "volume_mae": null,
+      "volume_rmse": null
+    },
+    {
+      "endpoint": "terminal",
+      "arm": "intact",
+      "decisions": 1344,
+      "fallbacks": 0,
+      "fallback_reasons": {},
+      "term_counts": {
+        "mean radius by radius variation": 607,
+        "mean radius by mean valence": 280,
+        "mean radius by valence gap": 206,
+        "radius variation by mean valence": 667,
+        "radius variation by valence gap": 557,
+        "mean valence by valence gap": 371
+      },
+      "term_change_opportunities": 1296,
+      "term_set_changes": 251,
+      "reward_n": 1344,
+      "reward_bias": 441.2187733750396,
+      "reward_mae": 636.4045323339915,
+      "reward_rmse": 996.374025877092,
+      "volume_n": 1344,
+      "volume_bias": 0.00019962180213269979,
+      "volume_mae": 0.046575412737422654,
+      "volume_rmse": 0.0665257895899951
+    },
+    {
+      "endpoint": "terminal",
+      "arm": "reassigned",
+      "decisions": 1344,
+      "fallbacks": 0,
+      "fallback_reasons": {},
+      "term_counts": {
+        "mean radius by radius variation": 563,
+        "mean radius by mean valence": 339,
+        "mean radius by valence gap": 371,
+        "radius variation by mean valence": 589,
+        "radius variation by valence gap": 438,
+        "mean valence by valence gap": 388
+      },
+      "term_change_opportunities": 1296,
+      "term_set_changes": 993,
+      "reward_n": 1344,
+      "reward_bias": 529.0476451521381,
+      "reward_mae": 727.1357958620071,
+      "reward_rmse": 1063.880538047406,
+      "volume_n": 1344,
+      "volume_bias": 0.0021494846763876804,
+      "volume_mae": 0.05462685911890953,
+      "volume_rmse": 0.07795215109000495
+    },
+    {
+      "endpoint": "terminal",
+      "arm": "forest",
+      "decisions": 1344,
+      "fallbacks": 0,
+      "fallback_reasons": {},
+      "term_counts": {},
+      "term_change_opportunities": 1296,
+      "term_set_changes": 0,
+      "reward_n": 0,
+      "reward_bias": null,
+      "reward_mae": null,
+      "reward_rmse": null,
+      "volume_n": 0,
+      "volume_bias": null,
+      "volume_mae": null,
+      "volume_rmse": null
+    },
+    {
+      "endpoint": "terminal",
+      "arm": "matched_history_reassignment",
+      "decisions": 1344,
+      "fallbacks": 0,
+      "fallback_reasons": {},
+      "term_counts": {
+        "mean radius by radius variation": 574,
+        "mean radius by mean valence": 360,
+        "mean radius by valence gap": 353,
+        "radius variation by mean valence": 579,
+        "radius variation by valence gap": 432,
+        "mean valence by valence gap": 390
+      },
+      "term_change_opportunities": 1296,
+      "term_set_changes": 990,
+      "reward_n": 1344,
+      "reward_bias": 690.3938726575956,
+      "reward_mae": 816.0800522084506,
+      "reward_rmse": 1184.3895788901907,
+      "volume_n": 1344,
+      "volume_bias": 0.004468258095103083,
+      "volume_mae": 0.05974866320232562,
+      "volume_rmse": 0.08198352680884706
+    }
+  ]
+}

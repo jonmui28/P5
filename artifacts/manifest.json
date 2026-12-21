@@ -1027,6 +1027,12 @@
       "bytes": 2071883,
       "sha256": "0e8c07f2d503883a83ed25433c63f2314867af12d7bf818e99bea0612a8c91c2",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0202-p5-aflow-paid-volume-interaction-selection.zip",
+      "bytes": 1001813,
+      "sha256": "28ada9e447088e82729fb154306a22ccc46de7539f65faf385e5042445e860c4",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -18679,6 +18685,106 @@
       "path": "studies/p5-li64-matched-readability-exchanges/archive_references.json",
       "bytes": 577,
       "sha256": "d081fa4744509913466b2d3efc3a6b39fd95080594592f66db7b656117f8d44a"
+    },
+    {
+      "path": "experiments/0202-p5-aflow-paid-volume-interaction-selection.md",
+      "bytes": 3783,
+      "sha256": "a588725a767755b8192d73a74ca2dd86d01300a71c9218afcd2e2787f9d7ca0e"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/activity.csv",
+      "bytes": 1012,
+      "sha256": "801fb156094c71716e21653eb32c50e0384208efe5ccbb99b881029ec84e885b"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/FINDINGS.md",
+      "bytes": 3354,
+      "sha256": "a09320bc5b12bafc0160ed3eee1d72bf7d4fa9be702fbdf8ada9ea073515ce13"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/independent_audit.json",
+      "bytes": 742,
+      "sha256": "d8f2eceaad21ba2cd31d2268aec00ade5e2fc08f2cb428e04d15f2e033e7b881"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/leave_one_out.csv",
+      "bytes": 15520,
+      "sha256": "4ee9e1ac48926bb925c9d3a3a3672e316d77a3a6696b19b6cc49e7dd6048f563"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/paired_contrasts.csv",
+      "bytes": 1365,
+      "sha256": "14723b5ed4168c2babcc79cfea19ab9039f57c077f1c34aaca99fcf9731585d5"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/predictions_and_terms.csv",
+      "bytes": 819090,
+      "sha256": "5611a37478e33a35973972b13fdaff063904d896c3b4f61f0eb34b8577dd7a96"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/same_history.csv",
+      "bytes": 73142,
+      "sha256": "64005505707bf1a167ab782ee9d19f3410ca6f7e87dc6d5f9dfc43f6e1d7e9d4"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/summary.json",
+      "bytes": 13668,
+      "sha256": "76e5bcdb09d73a4ea66395b7cd82497dca746dd421d51a213d18d8ccdd0bf8a2"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/trajectories.csv",
+      "bytes": 397482,
+      "sha256": "51c29df20fce3bd0d660a16ababa4215d3b500c679d7660a047319a2a838eeb5"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/PLAN_REVIEW.md",
+      "bytes": 28934,
+      "sha256": "c926595687010f4968dd72034da9d508b5b3215e0265d656d63ffc52a90cded1"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/factory-review.json",
+      "bytes": 69710,
+      "sha256": "22c35ea01dd2a81dc106c3b22b6fb8da6ed3fa598cd258cdd92de31f081fdcd2"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/source-qa.json",
+      "bytes": 996,
+      "sha256": "8a27ef09f974a2c1e10e107b4f22c5d39abf610b028307e8c9463812505781e6"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/preflight.json",
+      "bytes": 197,
+      "sha256": "5568ef5e97735a57a909d4243a1cd7fda80545f1757d193ae289d1e2e8c1d815"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/run-manifest.json",
+      "bytes": 1569,
+      "sha256": "903c16213a373e96f06e8f0fdc66dc5c6241fee6362c661acac8ad022a24c989"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/campaign-sha256.txt",
+      "bytes": 65,
+      "sha256": "68496d723a6ae3d9f5bcd5a26b48d97dab994b3667c87764ff2e252eb1aa41db"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/sacct.txt",
+      "bytes": 113,
+      "sha256": "13602666f6117f0a06da56a58d8488c493576a5408192ce4f723ac8026d4568e"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/post-run-analysis.json",
+      "bytes": 10221,
+      "sha256": "2c725241f98b97ebb15888a91882075af4b4bd9a4917a66dc81ca27bc0cce433"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/proposal.json",
+      "bytes": 69710,
+      "sha256": "22c35ea01dd2a81dc106c3b22b6fb8da6ed3fa598cd258cdd92de31f081fdcd2"
+    },
+    {
+      "path": "studies/p5-aflow-paid-volume-interaction-selection/evidence.json",
+      "bytes": 409064,
+      "sha256": "76a1e8fbdb53c7a79de4d3077d8b5bfa0d49765d1fe0e44772adc71a34ec5ae1"
     }
   ],
   "archive_hash_algorithm": "sha256",

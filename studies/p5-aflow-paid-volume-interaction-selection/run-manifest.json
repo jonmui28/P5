@@ -1,0 +1,28 @@
+{
+  "experiment": 202,
+  "source": "AFLOW E146 amended",
+  "arms": [
+    "ordinary",
+    "reward_only",
+    "intact",
+    "reassigned",
+    "forest"
+  ],
+  "files": {
+    "run_aflow.py": "c92bb29010b83ecd003a90ec4c108bbb676b37943e620872302275026903bed3",
+    "policy.py": "4ecbff9cafe7c9c51272adddb659b93422aa7d860690a1182700e86e237a7745",
+    "aflow_interactions.py": "6e712b9e9a73db615059268751bbddfe525be3c2a1221fb979e4888deefd0a0b",
+    "forest_control.py": "c023f8000959118642db38d8f945cbaf2c7151640ceb7ab8fdfbc62306e9bdfb",
+    "aflow-starts.json": "d11b13bd8123bc1aa7e9c97a290fb8b8ea1d03d656c55338876fe8da3fa36ad6",
+    "headroom-starts.json": "791ec731351904c7380e82781a992a1f4bfa149bfacdaccfb9b46270505b6859",
+    "aflow_nominal.npz": "deb0e7a8200b3b2f119cc8a01da4b37cbc25c725bc1f48d9f7140a84a2ef5c59",
+    "aflow_evaluation.npz": "348e425fa941473b612557e32bc849e0b8da0c87b23717d83982edee5fa2473d",
+    "aflow_geometry_features.npz": "8ff37eac1e903c9f246a292709660ff17c353425f48595a7e25c2470985d4664",
+    "nominal_input146.json": "6c129c458c64ac428dc28906c1b608a9344db69bfef664fa966e1efa7b314f18",
+    "PLAN_REVIEW.md": "c926595687010f4968dd72034da9d508b5b3215e0265d656d63ffc52a90cded1",
+    "factory-review.json": "22c35ea01dd2a81dc106c3b22b6fb8da6ed3fa598cd258cdd92de31f081fdcd2",
+    "source-qa.json": "8a27ef09f974a2c1e10e107b4f22c5d39abf610b028307e8c9463812505781e6",
+    "preflight.json": "5568ef5e97735a57a909d4243a1cd7fda80545f1757d193ae289d1e2e8c1d815",
+    "campaign.sbatch": "db4ed5109ba336e9a4a7e1d1a2ea029fc1b41baf32e723df6b91d5992056256c"
+  }
+}

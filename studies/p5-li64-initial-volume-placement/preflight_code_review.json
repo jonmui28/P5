@@ -1,0 +1,35 @@
+{
+  "verdict": {
+    "verdict": "revise",
+    "findings": [
+      "The local preflight uses archived E196 choices for replay and fabricated rewards for full test trajectories. Its E198 calculations on real data stop at the 12 starting observations. Static review found no fresh adaptive campaign call, network access or subprocess launch on this path.",
+      "The entry point qualifies outcomes before sealing membership. `preflight.main` calls `ar.source` before `frozen_panels` and writes its first E198 membership record only at the end. The E196 producer records starts under `freeze.starts` and binds them to composition-based membership hashes and a candidate-order hash. The new reader searches top-level fields and computes hashes of sorted site IDs instead.",
+      "The supplied producers expose three concrete interface mismatches. The evaluator stores phase labels in `structure`, which `ar.source` never reads. The frozen exchange requires `g.keys`, which `campaign.public` never provides. E196's two restricted reference paths store their starting flags in `release.flags` and `observations`, while `ar.history` requires a mask field absent from those paths.",
+      "The exchange qualification calls the same adapter twice and discards the frozen routine's returned pairs. As a result, it cannot independently certify the proposed volume exchanges or reproduce E196's `fallback = not pairs` diagnostic. The historical residual headroom check also selects a summary array by agreement with the expected means, so it does not establish which policy produced them."
+    ],
+    "requested_changes": [
+      "Make nominal membership the first qualification step. Read the pinned E196 freeze, reconstruct the ordered composition keys from the nominal bank, verify the candidate order and all 48 parent membership hashes, and persist the E198 freeze before decoding energies, readability or relaxed volumes. Use that freeze for every subsequent check.",
+      "Bind source reconstruction to the published schemas. Read `y` and `structure`, reconcile `structure >= 0` row by row with independently reconstructed readability, and use the published E141 roster and its count encoding. Verify all 562 publisher ordinals against the existing E196 ordinal witness in the pinned archive.",
+      "Call the frozen classifier and `policy193.exchange` directly with their documented inputs. Supply canonical composition keys, verify the VEC split against the nominal tape, retain the returned exchange pairs, and independently check their endpoints, matching, moved flags and fallback for each starting mask, including inactive cases.",
+      "Read E196's actual release and observation records. Check the release IDs, flags and timing before proposal 13, the withheld adaptive observations, and each archived decision against its paid prefix. Reproduce the historical residual headroom from the explicitly named E196 residual arm's recorded sites and paid rewards. Keep this qualification within archived replay and fabricated trajectories."
+    ],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "69ec820198122b0b6ddba5aea278ebddb7c181c466b3ef1891258c02b6f9ef66",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"revise\",\n  \"findings\": [\n    \"The local preflight uses archived E196 choices for replay and fabricated rewards for full test trajectories. Its E198 calculations on real data stop at the 12 starting observations. Static review found no fresh adaptive campaign call, network access or subprocess launch on this path.\",\n    \"The entry point qualifies outcomes before sealing membership. `preflight.main` calls `ar.source` before `frozen_panels` and writes its first E198 membership record only at the end. The E196 producer records starts under `freeze.starts` and binds them to composition-based membership hashes and a candidate-order hash. The new reader searches top-level fields and computes hashes of sorted site IDs instead.\",\n    \"The supplied producers expose three concrete interface mismatches. The evaluator stores phase labels in `structure`, which `ar.source` never reads. The frozen exchange requires `g.keys`, which `campaign.public` never provides. E196's two restricted reference paths store their starting flags in `release.flags` and `observations`, while `ar.history` requires a mask field absent from those paths.\",\n    \"The exchange qualification calls the same adapter twice and discards the frozen routine's returned pairs. As a result, it cannot independently certify the proposed volume exchanges or reproduce E196's `fallback = not pairs` diagnostic. The historical residual headroom check also selects a summary array by agreement with the expected means, so it does not establish which policy produced them.\"\n  ],\n  \"requested_changes\": [\n    \"Make nominal membership the first qualification step. Read the pinned E196 freeze, reconstruct the ordered composition keys from the nominal bank, verify the candidate order and all 48 parent membership hashes, and persist the E198 freeze before decoding energies, readability or relaxed volumes. Use that freeze for every subsequent check.\",\n    \"Bind source reconstruction to the published schemas. Read `y` and `structure`, reconcile `structure >= 0` row by row with independently reconstructed readability, and use the published E141 roster and its count encoding. Verify all 562 publisher ordinals against the existing E196 ordinal witness in the pinned archive.\",\n    \"Call the frozen classifier and `policy193.exchange` directly with their documented inputs. Supply canonical composition keys, verify the VEC split against the nominal tape, retain the returned exchange pairs, and independently check their endpoints, matching, moved flags and fallback for each starting mask, including inactive cases.\",\n    \"Read E196's actual release and observation records. Check the release IDs, flags and timing before proposal 13, the withheld adaptive observations, and each archived decision against its paid prefix. Reproduce the historical residual headroom from the explicitly named E196 residual arm's recorded sites and paid rewards. Keep this qualification within archived replay and fabricated trajectories.\"\n  ],\n  \"unresolved_questions\": []\n}"
+  }
+}

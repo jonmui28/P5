@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 197: Does initial paired-volume separation improve AFLOW composition search?](0197-p5-aflow-initial-paired-volume-placement.md)
+[Experiment 198: Can initial paired-volume separation retain the Li64 readability benefit?](0198-p5-li64-initial-volume-placement.md)
 
 Recorded status: `science_complete`.
 

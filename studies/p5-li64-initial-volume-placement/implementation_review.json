@@ -1,0 +1,30 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The revision resolves the residual-score audit issue for both residual arms. The verifier checks the worker’s hash against its 12 recorded scores and independently recomputes scores and cutoffs with absolute and relative tolerances of 1e-9. Selected compositions, quota assignments, cutoff ties, masks and adaptive proposals still require exact agreement. The fabricated checks accepted a last-bit change that preserved selection and rejected both a stale hash and a near-tie reversal that changed the selected composition.",
+      "The supplied preflight reconciles 562 parent calculations, all 48 frozen panels and 4,032 adaptive choices across the 144 archived reference paths. Each new arm receives its permitted inputs after payment 12 and before proposal 13. Qualification used zero new E198 campaign trajectories.",
+      "The analysis implements the primary count-40 retention contrast, both structure-free controls, the exchange activity requirement and all 28 paired intervals. The direct conditional-versus-fixed contrast assesses the combined change in enabled count, branch allocation and model weight. Inference is scoped to starting-panel variation on the fixed Li64 archive.",
+      "The single block contains 288 trajectories, with 3,456 starting payments and 8,064 adaptive payments. The storage check passed at the exact worker destination. Efficacy conclusions remain contingent on the completed block passing the post-run audit."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "724b2b268539fc6d602d64eddc793a8ce1d41aa0c43371e214d5ff1d55be28a6",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The revision resolves the residual-score audit issue for both residual arms. The verifier checks the worker’s hash against its 12 recorded scores and independently recomputes scores and cutoffs with absolute and relative tolerances of 1e-9. Selected compositions, quota assignments, cutoff ties, masks and adaptive proposals still require exact agreement. The fabricated checks accepted a last-bit change that preserved selection and rejected both a stale hash and a near-tie reversal that changed the selected composition.\",\n    \"The supplied preflight reconciles 562 parent calculations, all 48 frozen panels and 4,032 adaptive choices across the 144 archived reference paths. Each new arm receives its permitted inputs after payment 12 and before proposal 13. Qualification used zero new E198 campaign trajectories.\",\n    \"The analysis implements the primary count-40 retention contrast, both structure-free controls, the exchange activity requirement and all 28 paired intervals. The direct conditional-versus-fixed contrast assesses the combined change in enabled count, branch allocation and model weight. Inference is scoped to starting-panel variation on the fixed Li64 archive.\",\n    \"The single block contains 288 trajectories, with 3,456 starting payments and 8,064 adaptive payments. The storage check passed at the exact worker destination. Efficacy conclusions remain contingent on the completed block passing the post-run audit.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

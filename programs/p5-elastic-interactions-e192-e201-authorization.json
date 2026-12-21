@@ -10,7 +10,7 @@
   "max_starts": 10,
   "max_plan_review_passes": 3,
   "status": "planning",
-  "next_experiment": 198,
+  "next_experiment": 199,
   "objective": "research-objective.md",
   "opening_question": "Do acquired lattice shifts predict a signed interaction between elemental substitutions and improve regret on Castelli with six- and ten-point starts?",
   "workflow": [
@@ -130,6 +130,24 @@
       "report": "experiments/0197-p5-aflow-initial-paired-volume-placement.md",
       "post_run_audit_sha256": "2d7692dab126032628c120c764e8e57efb13bf9103f4e29c28ff9087a9d8a75d",
       "closed_at": "2026-12-21T06:14:51+00:00"
+    },
+    {
+      "number": 198,
+      "status": "science_complete",
+      "reserved_at": "2026-12-21T06:48:19+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "27c9c338cb4480576e48b055c904f6d447006582552c43628b3a63e75578e261",
+      "registration_sha256": "51f972786199396543b3dcc55e52328ffbae047063bad5981ad7be51ac5c4836",
+      "jobs": [
+        {
+          "id": "194190",
+          "stage": "campaign",
+          "submitted_at": "2026-12-21T06:48:19+00:00"
+        }
+      ],
+      "report": "experiments/0198-p5-li64-initial-volume-placement.md",
+      "post_run_audit_sha256": "2a1899c60783211ec7d3c8f5342be3c3e4bfddcf843d46df5fc8df9c63e39a48",
+      "closed_at": "2026-12-21T06:50:22+00:00"
     }
   ]
 }

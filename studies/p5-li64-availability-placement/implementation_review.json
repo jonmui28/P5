@@ -1,0 +1,31 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The revision addresses all four prior requests. The recorded preflight used campaign.run_path on all 24 reserved starts and matched the pinned E142 transcript on 3,360 adaptive choices, 4,800 paid rewards and all 4,800 regret values. Neither new control ran on its registered trajectory during preflight.",
+      "The storage check covers the exact Locust working directory. The launcher rechecks capacity after verifying the uploaded manifest and before reserving the slot. A fabricated quota drop at that point consumed zero slots.",
+      "The terminal-failure fixtures covered both missing and truncated output. Each recorded one submission, preserved the scheduler evidence, skipped efficacy analysis and published a failure report.",
+      "The residual audit now ranks independently recomputed errors. In the tied-cutoff fixture, a perturbation within numerical tolerance changed the proposed site from 243 to 44, and the audit rejected the altered admission.",
+      "The intact and exchanged masks preserve admitted counts within each VEC class on the same paid history. Both proposals are fixed before the next reward is revealed. The single block covers 168 paths and 6,720 virtual evaluations, including 48 new control paths. Placement support requires both sufficient activity and a positive simultaneous lower bound. Inference is limited to starting-set variation on the calculated Li64 archive."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "2a0900ff0d52843d3974a443aa7ab69d7e8b682a56b9be262bb5a05ca3ea2684",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The revision addresses all four prior requests. The recorded preflight used campaign.run_path on all 24 reserved starts and matched the pinned E142 transcript on 3,360 adaptive choices, 4,800 paid rewards and all 4,800 regret values. Neither new control ran on its registered trajectory during preflight.\",\n    \"The storage check covers the exact Locust working directory. The launcher rechecks capacity after verifying the uploaded manifest and before reserving the slot. A fabricated quota drop at that point consumed zero slots.\",\n    \"The terminal-failure fixtures covered both missing and truncated output. Each recorded one submission, preserved the scheduler evidence, skipped efficacy analysis and published a failure report.\",\n    \"The residual audit now ranks independently recomputed errors. In the tied-cutoff fixture, a perturbation within numerical tolerance changed the proposed site from 243 to 44, and the audit rejected the altered admission.\",\n    \"The intact and exchanged masks preserve admitted counts within each VEC class on the same paid history. Both proposals are fixed before the next reward is revealed. The single block covers 168 paths and 6,720 virtual evaluations, including 48 new control paths. Placement support requires both sufficient activity and a positive simultaneous lower bound. Inference is limited to starting-set variation on the calculated Li64 archive.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

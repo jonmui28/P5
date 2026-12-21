@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 192: Can acquired lattice shifts predict crossed substitution gains?](0192-p5-castelli-signed-lattice-interactions.md)
+[Experiment 193: Does the placement of readable structural observations improve Li64 composition search?](0193-p5-li64-availability-placement.md)
 
 Recorded status: `science_complete`.
 

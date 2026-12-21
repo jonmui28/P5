@@ -10,7 +10,7 @@
   "max_starts": 10,
   "max_plan_review_passes": 3,
   "status": "planning",
-  "next_experiment": 193,
+  "next_experiment": 194,
   "objective": "research-objective.md",
   "opening_question": "Do acquired lattice shifts predict a signed interaction between elemental substitutions and improve regret on Castelli with six- and ten-point starts?",
   "workflow": [
@@ -40,6 +40,24 @@
       "report": "experiments/0192-p5-castelli-signed-lattice-interactions.md",
       "post_run_audit_sha256": "07673d0820e7bbf36fcf40454b947887cd53a276fa8bd23ad75cff0b3c8c08f2",
       "closed_at": "2026-12-21T02:18:02+00:00"
+    },
+    {
+      "number": 193,
+      "status": "science_complete",
+      "reserved_at": "2026-12-21T02:51:27+00:00",
+      "review_passes": 2,
+      "plan_review_sha256": "9f346c80ed7bcfb99063915d2949eefb600edde49006c3a205a0edd3e4948b06",
+      "registration_sha256": "ebdd05d325e9a09e8b68b6957785051e320a3fa98a6520d89ae3f19ed47e6d78",
+      "jobs": [
+        {
+          "id": "193995",
+          "stage": "campaign",
+          "submitted_at": "2026-12-21T02:51:28+00:00"
+        }
+      ],
+      "report": "experiments/0193-p5-li64-availability-placement.md",
+      "post_run_audit_sha256": "a8aa92611eb05e13d0d2c34ab2e0884b059983fbe6e91574853a5835908c20ff",
+      "closed_at": "2026-12-21T02:52:49+00:00"
     }
   ]
 }

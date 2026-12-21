@@ -1,0 +1,30 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The supplied preflight reconciled all 562 source relaxations and reconstructed both archived controls on all 48 panels, including 2,688 adaptive choices and 3,840 historical payments. It verified the intact release before choice 13 and rejected all five corrupted release fixtures.",
+      "The four new arms implement the registered medoid and exchange rules. Preflight reproduced the strict, unrestricted and augmented matching capacities. Each policy receives its authorized information after payment 12, and subsequent choices use paid scalar rewards with the starting assignment frozen.",
+      "The single block accounts for 192 new trajectories and 7,680 virtual payments, comprising 2,304 starting and 5,376 adaptive payments. The common-history exchange checks require no additional observations.",
+      "The post-run audit checks every trajectory and independently recalculates all 14 paired estimates. The archived early gain of 0.73 meV/atom rules out early practical incremental benefit under the registered 20 meV/atom threshold. Exchange sensitivity and medoid retention remain separately assessable. No E200 efficacy result is available yet, and inference is limited to starting-panel variation on this fixed Li64 archive."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "df8a3e4f6999c05a5a70406c729ebb29ac28262149d0284a30fc10b4a6d30a86",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The supplied preflight reconciled all 562 source relaxations and reconstructed both archived controls on all 48 panels, including 2,688 adaptive choices and 3,840 historical payments. It verified the intact release before choice 13 and rejected all five corrupted release fixtures.\",\n    \"The four new arms implement the registered medoid and exchange rules. Preflight reproduced the strict, unrestricted and augmented matching capacities. Each policy receives its authorized information after payment 12, and subsequent choices use paid scalar rewards with the starting assignment frozen.\",\n    \"The single block accounts for 192 new trajectories and 7,680 virtual payments, comprising 2,304 starting and 5,376 adaptive payments. The common-history exchange checks require no additional observations.\",\n    \"The post-run audit checks every trajectory and independently recalculates all 14 paired estimates. The archived early gain of 0.73 meV/atom rules out early practical incremental benefit under the registered 20 meV/atom threshold. Exchange sensitivity and medoid retention remain separately assessable. No E200 efficacy result is available yet, and inference is limited to starting-panel variation on this fixed Li64 archive.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

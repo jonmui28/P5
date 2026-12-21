@@ -1,0 +1,29 @@
+first,second,category,count,panel_ids,contribution_meV_atom,denominator
+recipe_ei,initial_only,first_only,11,2 4 8 14 16 27 28 29 32 38 44,36.927434921313825,48
+recipe_ei,initial_only,second_only,1,22,-1.5761930171291356,48
+recipe_ei,initial_only,both,0,,0.0,48
+recipe_ei,initial_only,neither,36,0 1 3 5 6 7 9 10 11 12 13 15 17 18 19 20 21 23 24 25 26 30 31 33 34 35 36 37 39 40 41 42 43 45 46 47,10.549408639322841,48
+fixed_medoids,initial_only,first_only,38,0 2 3 4 5 6 7 8 9 10 12 13 14 15 16 17 18 19 23 24 26 27 28 29 31 32 33 35 36 37 38 39 40 42 43 44 46 47,117.1046913280126,48
+fixed_medoids,initial_only,second_only,0,,0.0,48
+fixed_medoids,initial_only,both,1,22,0.0,48
+fixed_medoids,initial_only,neither,9,1 11 20 21 25 30 34 41 45,8.554804811197899,48
+measured_medoids,initial_only,first_only,38,0 2 3 4 5 6 7 8 9 10 12 13 14 15 16 17 18 19 23 24 25 26 27 30 31 32 33 35 36 37 38 39 40 42 43 44 46 47,118.52358138357572,48
+measured_medoids,initial_only,second_only,0,,0.0,48
+measured_medoids,initial_only,both,1,22,-0.4262415750718566,48
+measured_medoids,initial_only,neither,9,1 11 20 21 28 29 34 41 45,5.636381155598929,48
+strict_exchange,initial_only,first_only,11,2 4 8 12 14 19 27 29 31 46 47,33.86103402085573,48
+strict_exchange,initial_only,second_only,1,22,-3.224381269082256,48
+strict_exchange,initial_only,both,0,,0.0,48
+strict_exchange,initial_only,neither,36,0 1 3 5 6 7 9 10 11 13 15 16 17 18 20 21 23 24 25 26 28 30 32 33 34 35 36 37 38 39 40 41 42 43 44 45,3.292115530598958,48
+augmented_exchange,initial_only,first_only,19,2 4 6 8 10 12 14 17 19 24 26 27 29 31 32 35 44 46 47,59.59634072478892,48
+augmented_exchange,initial_only,second_only,1,22,-1.5761930171291356,48
+augmented_exchange,initial_only,both,0,,0.0,48
+augmented_exchange,initial_only,neither,28,0 1 3 5 7 9 11 13 15 16 18 20 21 23 25 28 30 33 34 36 37 38 39 40 41 42 43 45,6.145111627604154,48
+recipe_ei,fixed_medoids,first_only,0,,0.0,48
+recipe_ei,fixed_medoids,second_only,28,0 3 5 6 7 9 10 12 13 15 17 18 19 22 23 24 26 31 33 35 36 37 39 40 42 43 46 47,-72.99289546830087,48
+recipe_ei,fixed_medoids,both,11,2 4 8 14 16 27 28 29 32 38 44,1.1098212039781228,48
+recipe_ei,fixed_medoids,neither,9,1 11 20 21 25 30 34 41 45,-7.875771331380179,48
+augmented_exchange,strict_exchange,first_only,8,6 10 17 24 26 32 35 44,25.73956767724047,48
+augmented_exchange,strict_exchange,second_only,0,,0.0,48
+augmented_exchange,strict_exchange,both,11,2 4 8 12 14 19 27 29 31 46 47,0.0,48
+augmented_exchange,strict_exchange,neither,29,0 1 3 5 7 9 11 13 15 16 18 20 21 22 23 25 28 30 33 34 36 37 38 39 40 41 42 43 45,4.496923375651034,48

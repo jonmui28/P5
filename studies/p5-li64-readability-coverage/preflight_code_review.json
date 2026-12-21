@@ -1,0 +1,34 @@
+{
+  "verdict": {
+    "verdict": "revise",
+    "findings": [
+      "The local preflight cannot pass on the named inputs. Its measurement boundary is sound on source inspection. It binds all 48 starting panels to pinned historical records before reconstructing outcomes. Real-data checks use archived starting observations and the two historical reference trajectories. New adaptive trajectories use fabricated rewards and flags.",
+      "The source reconstruction calls `archive198.source()`, which opens `published196.zip` and `registration196.json` to verify the original publisher row ordinals. Both files are absent from the staged inventory.",
+      "The intact-reference check reads `observed['initial_mask']`, but the E196 producer stores the twelve flags in `release['flags']` and the visibility history in `observations`. The current check raises `KeyError` on the first intact path.",
+      "The E199 reference-record check confirms that the staged file matches its ZIP member. It accepts any nonempty list or dictionary without checking what historical artifact the record identifies. The E196 campaign digest is checked separately."
+    ],
+    "requested_changes": [
+      "Stage the exact E196 publication archive and registration expected by the inherited reader, with their source keys and digests bound to the verified parent inventory. Exercise the publisher-ordinal check offline against all 562 projected rows.",
+      "Validate the E196 intact `release` against the sorted starting IDs, the twelve reconstructed flags and release before choice 13. Check that `observations` contains those flags followed by 28 nulls. Use the verified flags as the normalized initial mask. For ordinary EI, verify the archived null observations and absence of a structural release.",
+      "Validate the E199 reference record against its published schema and reconcile its E196 reference with the staged campaign and execution evidence. Then run the corrected local preflight and retain its result for the separate execution review."
+    ],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "b78395907c0b39e8b1c03e35c3c0320efbaa33ba06d648a0a4bff3075c692463",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"revise\",\n  \"findings\": [\n    \"The local preflight cannot pass on the named inputs. Its measurement boundary is sound on source inspection. It binds all 48 starting panels to pinned historical records before reconstructing outcomes. Real-data checks use archived starting observations and the two historical reference trajectories. New adaptive trajectories use fabricated rewards and flags.\",\n    \"The source reconstruction calls `archive198.source()`, which opens `published196.zip` and `registration196.json` to verify the original publisher row ordinals. Both files are absent from the staged inventory.\",\n    \"The intact-reference check reads `observed['initial_mask']`, but the E196 producer stores the twelve flags in `release['flags']` and the visibility history in `observations`. The current check raises `KeyError` on the first intact path.\",\n    \"The E199 reference-record check confirms that the staged file matches its ZIP member. It accepts any nonempty list or dictionary without checking what historical artifact the record identifies. The E196 campaign digest is checked separately.\"\n  ],\n  \"requested_changes\": [\n    \"Stage the exact E196 publication archive and registration expected by the inherited reader, with their source keys and digests bound to the verified parent inventory. Exercise the publisher-ordinal check offline against all 562 projected rows.\",\n    \"Validate the E196 intact `release` against the sorted starting IDs, the twelve reconstructed flags and release before choice 13. Check that `observations` contains those flags followed by 28 nulls. Use the verified flags as the normalized initial mask. For ordinary EI, verify the archived null observations and absence of a structural release.\",\n    \"Validate the E199 reference record against its published schema and reconcile its E196 reference with the staged campaign and execution evidence. Then run the corrected local preflight and retain its result for the separate execution review.\"\n  ],\n  \"unresolved_questions\": []\n}"
+  }
+}

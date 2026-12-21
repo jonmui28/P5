@@ -1,0 +1,29 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The local preflight reproduces the 24 starting panels from nominal inputs with PCG64 seed 194001 and checks their memberships, historical exclusions and candidate order against the pinned E194 freeze before opening the evaluator for rowwise checks.",
+      "The only full paths preflight runs use fabricated outcomes or replay the 120 archived E194 references. The initial-only check proposes choice 13 from each archived starting history and compares it with the recorded continuous-access choice. It reveals no new outcome and consumes no E195 block.",
+      "The preflight uses local files and numerical routines without network access or subprocess calls. This verdict covers running preflight locally. Campaign submission remains subject to review of the actual preflight results."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "9c71decdebf6f5e69c10a672144be181d1494d2cd5b046e73efcff95bf37efb6",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The local preflight reproduces the 24 starting panels from nominal inputs with PCG64 seed 194001 and checks their memberships, historical exclusions and candidate order against the pinned E194 freeze before opening the evaluator for rowwise checks.\",\n    \"The only full paths preflight runs use fabricated outcomes or replay the 120 archived E194 references. The initial-only check proposes choice 13 from each archived starting history and compares it with the recorded continuous-access choice. It reveals no new outcome and consumes no E195 block.\",\n    \"The preflight uses local files and numerical routines without network access or subprocess calls. This verdict covers running preflight locally. Campaign submission remains subject to review of the actual preflight results.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

@@ -196,3 +196,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 192 | [Can acquired lattice shifts predict crossed substitution gains?](0192-p5-castelli-signed-lattice-interactions.md) | science_complete |
 | 193 | [Does the placement of readable structural observations improve Li64 composition search?](0193-p5-li64-availability-placement.md) | science_complete |
 | 194 | [Does paid structural availability improve Li64 search on fresh starting panels?](0194-p5-li64-fresh-availability-placement.md) | science_complete |
+| 195 | [Do twelve initial structural readouts protect Li64 search against severe misses?](0195-p5-li64-readability-timing.md) | science_complete |

@@ -1,0 +1,31 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The supplied preflight reproduced rewards and readability for all 281 compositions from 562 parent calculations. It also reconstructed all 120 archived E194 reference paths and their 3,360 adaptive choices on the 24 frozen panels.",
+      "The worker commits each choice before revealing its reward and any permitted flag. Fabricated histories confirmed that a flag received at count 13 first enters choice 14, and that changing withheld flags or winner identities preserves the path. Initial-only and continuous access agreed at choice 13 on all 24 panels.",
+      "The single block contains 120 new paths, 4,800 counted replay observations and 3,360 adaptive choices. Preflight ran zero new real paths. The batch fixes one CPU, 2 GiB and 45 minutes, and the destination storage check passed.",
+      "The post-run audit reconstructs each paid decision, exchange and regret curve. The analysis pairs all arms by panel across both endpoints and all 28 registered contrasts. It reports severe misses separately from exact discovery and treats early adaptive-exchange attribution as descriptive because at most four choices can qualify.",
+      "The equal-opportunity comparison estimates the effect of offering 12 readouts at different times. Selected compositions and realized readable counts can differ. Efficacy conclusions require a passing post-run audit and apply to starting-panel variation on this fixed archive."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "1e4e0642f7fc0f81e87b6943d0e610fd10a49c49cb8027643b9851bf3bf94fcb",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The supplied preflight reproduced rewards and readability for all 281 compositions from 562 parent calculations. It also reconstructed all 120 archived E194 reference paths and their 3,360 adaptive choices on the 24 frozen panels.\",\n    \"The worker commits each choice before revealing its reward and any permitted flag. Fabricated histories confirmed that a flag received at count 13 first enters choice 14, and that changing withheld flags or winner identities preserves the path. Initial-only and continuous access agreed at choice 13 on all 24 panels.\",\n    \"The single block contains 120 new paths, 4,800 counted replay observations and 3,360 adaptive choices. Preflight ran zero new real paths. The batch fixes one CPU, 2 GiB and 45 minutes, and the destination storage check passed.\",\n    \"The post-run audit reconstructs each paid decision, exchange and regret curve. The analysis pairs all arms by panel across both endpoints and all 28 registered contrasts. It reports severe misses separately from exact discovery and treats early adaptive-exchange attribution as descriptive because at most four choices can qualify.\",\n    \"The equal-opportunity comparison estimates the effect of offering 12 readouts at different times. Selected compositions and realized readable counts can differ. Efficacy conclusions require a passing post-run audit and apply to starting-panel variation on this fixed archive.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

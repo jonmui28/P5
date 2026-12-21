@@ -1,0 +1,61 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The supplied preflight reproduced rewards and readability for all 281 compositions from 562 parent calculations. It also reconstructed all 120 archived E194 reference paths and their 3,360 adaptive choices on the 24 frozen panels.",
+      "The worker commits each choice before revealing its reward and any permitted flag. Fabricated histories confirmed that a flag received at count 13 first enters choice 14, and that changing withheld flags or winner identities preserves the path. Initial-only and continuous access agreed at choice 13 on all 24 panels.",
+      "The single block contains 120 new paths, 4,800 counted replay observations and 3,360 adaptive choices. Preflight ran zero new real paths. The batch fixes one CPU, 2 GiB and 45 minutes, and the destination storage check passed.",
+      "The post-run audit reconstructs each paid decision, exchange and regret curve. The analysis pairs all arms by panel across both endpoints and all 28 registered contrasts. It reports severe misses separately from exact discovery and treats early adaptive-exchange attribution as descriptive because at most four choices can qualify.",
+      "The equal-opportunity comparison estimates the effect of offering 12 readouts at different times. Selected compositions and realized readable counts can differ. Efficacy conclusions require a passing post-run audit and apply to starting-panel variation on this fixed archive."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "binding": {
+    "registration": "b2e1b3adce0848cde103456696fc12d216b6ce24e0c99ff146ec7fd74ed8c11e",
+    "plan_review": "1ffbb12c7148e1303390f2bd1ff42d64c6fd5877a650443e5e4979ac880ef6ea",
+    "preflight": "bd2dfcac5ac58e409d38fd665be876d7eef1e54ed99ec4a95be6ecbfdc9c04fc",
+    "code_and_inputs": {
+      "campaign.py": "45d67687beb9a8038ee7dc6faa58ac1092dedefa6818a151480cf844fec8bebc",
+      "preflight.py": "bbe3f295974c628441e677a8e6efdea2a9847674976cc09bb950fdc4dc0468e4",
+      "verify.py": "1fda419e61c713991805a56c363c76c135b918e5df4d898ab00484e914e9d37a",
+      "analyze.py": "d3164fbf64b2c0856d14e8e756080bd5c64350570c8ca3872da75ca2e6ed7c06",
+      "campaign194.py": "df11592e99e56dd158e6244bcbb36a7f35c9dd29638ec1247cdec1787efcfa65",
+      "campaign193.py": "bf73482bbcdfd1b71e91c6b24fc12d77324d79246087274916b0cf1ab71f2efc",
+      "policy193.py": "0e33c4bf161a85cfd2c9b114d492d15bbad1d0f2e470c61133e39abebb314aea",
+      "audit193.py": "591c566fba198b1a5efe060621f208eb953a00e192d511adb06d2bbceb986e1a",
+      "archive193.py": "30ba67cf5bb203203e4419b38e3693f3fe5802e6b8c6db7c1740c9a69b2413e2",
+      "lineage194.py": "d7e47530dcf08e9a4bf84c1bb18b7fae48c85725e30e1f9dd00d8f92579b00dc",
+      "phase_geometry141.py": "587cbc504407723be7e7ae4cacb8304b1cfcbda2eea05cb05fe8d1b4d1eeef9d",
+      "frozen_worker.py": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+      "worker.py": "c49b127df9894ad9cf5c0a84447d49413ce2055d73da0e103a82e3258b9381fe",
+      "source_receipt.json": "818acf16969a5d6c82919c71b2e8b64950b058d911247b81ecd984b4d171ef1a",
+      "li64_nominal.npz": "3c05938e0b499bbb8a26ee15d8cdae934248cfe65399b2020044a0558f7eef0b",
+      "li64_evaluation.npz": "45e08ee0272103b5dba44f03a475238d12685e474cec39d848d51b9c70eeee7f",
+      "li64_parent.json": "4820900f11150eba5357a40e6490d7f0fd1cf0c1acdfad1ae045a0fcb1eb8e7c",
+      "selected_source_pairs_receipt.json": "3025df4da8854c128bce96311a461d7d19c1a43b8953fc9f814245f0a3db8e00",
+      "nominal_roster.json": "03a300601809d0d3be183d315615e8d9dbf9f1f870879ebfe62ea1b2436e7a56",
+      "registration194.json": "3d4b73843fa2a54fdc764e1661e7dd1a78fa7c75125b224655f2dd95f37b4351",
+      "source194.json": "4520ce1507dea0556552cc0a047e0d3dff46feb51c09c558dee179fd882de0c9",
+      "preflight194.json": "f6b36bea56a8176a838b4ba70d62b02c68c8e05cb712ec64c18c7d26ba114a6c",
+      "campaign194.json": "be824229ce5f43cae53a176ffa6b458f0c880eb98dae63cda347476f4e109408",
+      "source193.json": "771149a60b54ffff4d04b12f325cc2dcec1c69edaf361342e932ca2537dc9663",
+      "e141_registration.json": "3daeb1a9a52ef0e7e41fab2325baec23eb269c7694fc1d4d795a93c754693a9a",
+      "e142_registration.json": "5620da438df240cd5ec2b9dca8ca552bd0f2e1b376535f3b9757e9d60a9f1741",
+      "e141_headroom_gate.json": "7a3fd6a473db8ffae7ce2ed44f894ebd17edd8a53daf9905e2723cd2ea52c354",
+      "e141_published.zip": "eb0ab7ee0959afacb938d2e99abfedaa0c899d8db2891cdc7883ef4b662a9b53",
+      "e142_published.zip": "4e2432090c37581ddf41a17ab1508f15d7819e289c22acdd355f00d691daf340",
+      "storage-review.json": "9e865b3f93d79d78b9b92540803e4759238c39fe9682afa2310ef157cc82f732",
+      "preflight.json": "bd2dfcac5ac58e409d38fd665be876d7eef1e54ed99ec4a95be6ecbfdc9c04fc",
+      "asset_receipt.json": "3ebf21f1e89949e12c9e1631bc23a3694608f84537db9d84d9b35ef2807439d3",
+      "campaign.sbatch": "4b7646a9cfd6bfa29ea96a482af721f6ee9b314a9dea9be4db5b2e73df8d650b",
+      "study.json": "d27ad36bf25e0fd3fa75cb62d1dfb3c80f57ea8dd2923f97194e3997f5356eb4",
+      "implementation_review.json": "e67a4ce9ec339e7ee52147301a86135d87bab9cbdd06c9e14f9af04f61fd0fd5",
+      "factory_review.json": "5725afadf55f9f563e004362a9197bf3a11ba4b737012cd677a4f6301a64a90a",
+      "locust.ps1": "b99e1b483c077fe77912a80bd14391ab50d85a304ad3b55a9221278a9742d060",
+      "submission_launcher.ps1": "d2c70bf379b00ce6ff33a7948c4d37ec095d51bd55ca3999599f6db131813368",
+      "execution-receipt.ps1": "9f056292a9f1a3ebd583329e696b14585de6390765ff8956d5ffc16ba0f02168",
+      "preflight_code_review.json": "7ea327179f05918537a6df584978927303ff8d86935892e01805d8e6f2fcc408"
+    }
+  }
+}

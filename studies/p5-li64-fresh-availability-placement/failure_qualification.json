@@ -1,0 +1,234 @@
+{
+  "experiment": 194,
+  "passed": true,
+  "scope": "Fabricated Slurm states and partial files. Real collection, reconciliation, failure reporting, ledger and local numbered publication. Scheduler submission and all network writes were replaced by fixture operations.",
+  "sha256": {
+    "failure_qualification.py": "19acc38f024ef60b86c1fc711122bcb84dc99a3544410513c260b7096350b520",
+    "continue.py": "6c4d85a1c3426039e587737a8bc70eebc9bf29148d7a3bbe777ad25d0d8b24da",
+    "run.ps1": "d2c70bf379b00ce6ff33a7948c4d37ec095d51bd55ca3999599f6db131813368",
+    "templates/publish.py": "3ad4f5dadaa5ca2424c7e2e2de5f7e0f70ecbe1ecf126c9b0c0d2369ae3c1cc0"
+  },
+  "cases": {
+    "direct_timeout": {
+      "pending_before_resume": null,
+      "scheduler_accounting": [
+        "90000194|TIMEOUT|0:0|00:45:00||",
+        "90000194.batch|CANCELLED|0:15|00:45:00|"
+      ],
+      "durable_scheduler_snapshot_sha256": "18018694ab9c104ddcc0bc6646066db82a7edcc3ee02975033987169c6cddc76",
+      "failure_record": {
+        "experiment": 194,
+        "job_id": "90000194",
+        "state": "TIMEOUT",
+        "exit_code": "0:0",
+        "passed": false,
+        "efficacy": false,
+        "reason": "The scheduler reported a failed execution.",
+        "accounting_file": "terminal_accounting.txt",
+        "accounting_sha256": "18018694ab9c104ddcc0bc6646066db82a7edcc3ee02975033987169c6cddc76",
+        "retained_locust_files": {
+          "campaign-90000194.log": "844024082de71f01b45373ad10405a258da9adea9626e58a9012f78e2f41945a",
+          "campaign-90000194.part.json.journal": "a7d4d46915e0fd9183740b158fa0d961928dd801fd835c54cd31103eadb52b9a"
+        }
+      },
+      "authorized_slots_consumed": 1,
+      "worker_output": "missing",
+      "repeated_collection": null,
+      "scheduler_ids_recorded": [
+        "90000194"
+      ],
+      "ledger_status": "failed",
+      "next_experiment": 195,
+      "calls": {
+        "submit": 1,
+        "collect": 1,
+        "reconcile": 0,
+        "local_publication": 1,
+        "science_analysis": 0
+      },
+      "numbered_report": "experiments/0194-p5-failure-qualification.md",
+      "local_archive_crc_verified": true
+    },
+    "resume_after_pending": {
+      "pending_before_resume": {
+        "state": "PENDING",
+        "controller_polling_deadline_elapsed": true,
+        "ledger_status": "running",
+        "terminal_receipt_created": false,
+        "failure_report_created": false,
+        "local_publication_attempts": 0
+      },
+      "scheduler_accounting": [
+        "90000194|TIMEOUT|0:0|00:45:00||",
+        "90000194.batch|CANCELLED|0:15|00:45:00|"
+      ],
+      "durable_scheduler_snapshot_sha256": "18018694ab9c104ddcc0bc6646066db82a7edcc3ee02975033987169c6cddc76",
+      "failure_record": {
+        "experiment": 194,
+        "job_id": "90000194",
+        "state": "TIMEOUT",
+        "exit_code": "0:0",
+        "passed": false,
+        "efficacy": false,
+        "reason": "The scheduler reported a failed execution.",
+        "accounting_file": "terminal_accounting.txt",
+        "accounting_sha256": "18018694ab9c104ddcc0bc6646066db82a7edcc3ee02975033987169c6cddc76",
+        "retained_locust_files": {
+          "campaign-90000194.log": "844024082de71f01b45373ad10405a258da9adea9626e58a9012f78e2f41945a",
+          "campaign-90000194.part.json.journal": "a7d4d46915e0fd9183740b158fa0d961928dd801fd835c54cd31103eadb52b9a"
+        }
+      },
+      "authorized_slots_consumed": 1,
+      "worker_output": "missing",
+      "repeated_collection": null,
+      "scheduler_ids_recorded": [
+        "90000194"
+      ],
+      "ledger_status": "failed",
+      "next_experiment": 195,
+      "calls": {
+        "submit": 1,
+        "collect": 2,
+        "reconcile": 1,
+        "local_publication": 1,
+        "science_analysis": 0
+      },
+      "numbered_report": "experiments/0194-p5-failure-qualification.md",
+      "local_archive_crc_verified": true
+    },
+    "failed_with_only_log_available": {
+      "pending_before_resume": null,
+      "scheduler_accounting": [
+        "90000194|FAILED|1:0|00:45:00||",
+        "90000194.batch|CANCELLED|0:15|00:45:00|"
+      ],
+      "durable_scheduler_snapshot_sha256": "479bb0bfc7c7ae52bfb3464efc8474f8225fbced2320ef2754ca8f99da963e4d",
+      "failure_record": {
+        "experiment": 194,
+        "job_id": "90000194",
+        "state": "FAILED",
+        "exit_code": "1:0",
+        "passed": false,
+        "efficacy": false,
+        "reason": "The scheduler reported a failed execution.",
+        "accounting_file": "terminal_accounting.txt",
+        "accounting_sha256": "479bb0bfc7c7ae52bfb3464efc8474f8225fbced2320ef2754ca8f99da963e4d",
+        "retained_locust_files": {
+          "campaign-90000194.log": "844024082de71f01b45373ad10405a258da9adea9626e58a9012f78e2f41945a"
+        }
+      },
+      "authorized_slots_consumed": 1,
+      "worker_output": "missing",
+      "repeated_collection": null,
+      "scheduler_ids_recorded": [
+        "90000194"
+      ],
+      "ledger_status": "failed",
+      "next_experiment": 195,
+      "calls": {
+        "submit": 1,
+        "collect": 1,
+        "reconcile": 0,
+        "local_publication": 1,
+        "science_analysis": 0
+      },
+      "numbered_report": "experiments/0194-p5-failure-qualification.md",
+      "local_archive_crc_verified": true
+    },
+    "failed_with_truncated_result": {
+      "pending_before_resume": null,
+      "scheduler_accounting": [
+        "90000194|FAILED|1:0|00:45:00||",
+        "90000194.batch|CANCELLED|0:15|00:45:00|"
+      ],
+      "durable_scheduler_snapshot_sha256": "479bb0bfc7c7ae52bfb3464efc8474f8225fbced2320ef2754ca8f99da963e4d",
+      "failure_record": {
+        "experiment": 194,
+        "job_id": "90000194",
+        "state": "FAILED",
+        "exit_code": "1:0",
+        "passed": false,
+        "efficacy": false,
+        "reason": "The scheduler reported a failed execution.",
+        "accounting_file": "terminal_accounting.txt",
+        "accounting_sha256": "479bb0bfc7c7ae52bfb3464efc8474f8225fbced2320ef2754ca8f99da963e4d",
+        "retained_locust_files": {
+          "campaign-90000194.log": "844024082de71f01b45373ad10405a258da9adea9626e58a9012f78e2f41945a",
+          "campaign-90000194.part.json.journal": "a7d4d46915e0fd9183740b158fa0d961928dd801fd835c54cd31103eadb52b9a",
+          "campaign.json": "2328718e1a6f5d85d40b0c783788245f69ed6c0c2cf371b1ef58ac4934428380"
+        }
+      },
+      "authorized_slots_consumed": 1,
+      "worker_output": "truncated",
+      "repeated_collection": null,
+      "scheduler_ids_recorded": [
+        "90000194"
+      ],
+      "ledger_status": "failed",
+      "next_experiment": 195,
+      "calls": {
+        "submit": 1,
+        "collect": 1,
+        "reconcile": 0,
+        "local_publication": 1,
+        "science_analysis": 0
+      },
+      "numbered_report": "experiments/0194-p5-failure-qualification.md",
+      "local_archive_crc_verified": true
+    },
+    "failed_after_repeated_collection_and_reconcile": {
+      "pending_before_resume": {
+        "state": "PENDING",
+        "controller_polling_deadline_elapsed": true,
+        "ledger_status": "running",
+        "terminal_receipt_created": false,
+        "failure_report_created": false,
+        "local_publication_attempts": 0
+      },
+      "scheduler_accounting": [
+        "90000194|FAILED|1:0|00:45:00||",
+        "90000194.batch|CANCELLED|0:15|00:45:00|"
+      ],
+      "durable_scheduler_snapshot_sha256": "479bb0bfc7c7ae52bfb3464efc8474f8225fbced2320ef2754ca8f99da963e4d",
+      "failure_record": {
+        "experiment": 194,
+        "job_id": "90000194",
+        "state": "FAILED",
+        "exit_code": "1:0",
+        "passed": false,
+        "efficacy": false,
+        "reason": "The scheduler reported a failed execution.",
+        "accounting_file": "terminal_accounting.txt",
+        "accounting_sha256": "479bb0bfc7c7ae52bfb3464efc8474f8225fbced2320ef2754ca8f99da963e4d",
+        "retained_locust_files": {
+          "campaign-90000194.log": "844024082de71f01b45373ad10405a258da9adea9626e58a9012f78e2f41945a",
+          "campaign-90000194.part.json.journal": "a7d4d46915e0fd9183740b158fa0d961928dd801fd835c54cd31103eadb52b9a",
+          "campaign.json": "2328718e1a6f5d85d40b0c783788245f69ed6c0c2cf371b1ef58ac4934428380"
+        }
+      },
+      "authorized_slots_consumed": 1,
+      "worker_output": "truncated",
+      "repeated_collection": {
+        "terminal_collection_calls": 3,
+        "durable_accounting_unchanged": true,
+        "publication_replay_verified": true,
+        "closed_ledger_and_report_unchanged": true,
+        "replacement_blocked_before_ssh": true
+      },
+      "scheduler_ids_recorded": [
+        "90000194"
+      ],
+      "ledger_status": "failed",
+      "next_experiment": 195,
+      "calls": {
+        "submit": 1,
+        "collect": 4,
+        "reconcile": 1,
+        "local_publication": 1,
+        "science_analysis": 0
+      },
+      "numbered_report": "experiments/0194-p5-failure-qualification.md",
+      "local_archive_crc_verified": true
+    }
+  }
+}

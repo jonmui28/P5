@@ -20,6 +20,12 @@ Use eligible held-out groups to evaluate whether early structural information pr
 
 The repeat-versus-explore optimizer and counted-assay evaluator passed eleven software checks. The fixed-temperature GPSS raw-data audit found one impedance sweep in every one of 167 already-used lots. The audited public calculated sources lacked independent same-specimen repeats. This preflight is archived. Within-composition variation remains an optional modeling assumption for comparing choices of unmeasured compositions. [Preflight and source audit](studies/p5-xrd-repeat-assay-preflight/FINDINGS.md) · [Independent plan review](studies/p5-xrd-repeat-assay-preflight/PLAN_REVIEW.md)
 
+## Experiment 194 closed
+
+E194 audited 120 fresh Li64 paths on 24 matched panels. Exchanged minus intact regret was +61.40 [+26.70, +96.10] meV/atom at count 40 and +1.05 [-33.65, +35.75] over counts 13–20, with simultaneous 95% intervals. The terminal benefit replicated. The early comparison had insufficient exchange activity for attribution. These findings concern initialization on the fixed calculated archive.
+
+[Numbered report](experiments/0194-p5-li64-fresh-availability-placement.md)
+
 ## Experiment 193 closed
 
 E193 audited all 168 Li64 paths across 24 matched starts. Exchanged-mask minus intact-mask regret was +47.77 [+12.58, +82.95] meV/atom at count 40 and +3.52 [-31.66, +38.71] early, with simultaneous 95% intervals. The placement benefit is supported at count 40 and unresolved under the registered positive-lower-bound rule early. Inference is limited to the calculated paired-relaxation archive.

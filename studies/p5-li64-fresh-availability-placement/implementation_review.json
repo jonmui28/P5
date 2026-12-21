@@ -1,0 +1,30 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "Both prior review requests are resolved. On success, `verify.execution` hashes the collected result, worker log and scheduler record, checks the result checksum against the log, verifies the job ID and successful exit, and matches the receipt to the sealed allocation of one CPU, 2 GiB and 45 minutes. The fabricated success fixture accepted the valid records and rejected each tested mismatch.",
+      "The terminal-failure fixtures exercised timeout, missing or truncated output, reconciliation and repeated collection. Each accepted job consumed one slot and produced a numbered failure report withholding efficacy claims. Repeated collection preserved the closed ledger and report, and the replacement submission was blocked.",
+      "The supplied preflight verified 48 historical panel memberships, froze 24 fresh panels before evaluator access, and reconstructed all 281 rewards and readability indicators from 562 archived calculations. It ran zero fresh adaptive paths. The five policies use only their authorized paid observations, and the historical runtime, memory use and destination storage check support the allocation.",
+      "The single block accounts for 120 paths, 4,800 virtual observations and 3,360 adaptive choices. The analysis uses the registered eight paired contrasts and requires both adequate exchange activity and a positive placement lower bound, plus practical support against both structure-free controls, to declare replication at count 40. Approval covers the prospective comparison on the fixed Li64 archive. Efficacy depends on the subsequent independent audit."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "46655a1eef97df133316f277439f1b057df1b795c66fd08370ef62c299121c54",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"Both prior review requests are resolved. On success, `verify.execution` hashes the collected result, worker log and scheduler record, checks the result checksum against the log, verifies the job ID and successful exit, and matches the receipt to the sealed allocation of one CPU, 2 GiB and 45 minutes. The fabricated success fixture accepted the valid records and rejected each tested mismatch.\",\n    \"The terminal-failure fixtures exercised timeout, missing or truncated output, reconciliation and repeated collection. Each accepted job consumed one slot and produced a numbered failure report withholding efficacy claims. Repeated collection preserved the closed ledger and report, and the replacement submission was blocked.\",\n    \"The supplied preflight verified 48 historical panel memberships, froze 24 fresh panels before evaluator access, and reconstructed all 281 rewards and readability indicators from 562 archived calculations. It ran zero fresh adaptive paths. The five policies use only their authorized paid observations, and the historical runtime, memory use and destination storage check support the allocation.\",\n    \"The single block accounts for 120 paths, 4,800 virtual observations and 3,360 adaptive choices. The analysis uses the registered eight paired contrasts and requires both adequate exchange activity and a positive placement lower bound, plus practical support against both structure-free controls, to declare replication at count 40. Approval covers the prospective comparison on the fixed Li64 archive. Efficacy depends on the subsequent independent audit.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

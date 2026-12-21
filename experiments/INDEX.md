@@ -195,3 +195,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 191 | [Does paid displacement improve composition-matched omission EI under portable tie handling?](0191-p5-portable-displacement-omission-ei.md) | failed |
 | 192 | [Can acquired lattice shifts predict crossed substitution gains?](0192-p5-castelli-signed-lattice-interactions.md) | science_complete |
 | 193 | [Does the placement of readable structural observations improve Li64 composition search?](0193-p5-li64-availability-placement.md) | science_complete |
+| 194 | [Does paid structural availability improve Li64 search on fresh starting panels?](0194-p5-li64-fresh-availability-placement.md) | science_complete |

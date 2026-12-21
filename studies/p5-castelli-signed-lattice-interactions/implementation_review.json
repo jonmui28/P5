@@ -1,0 +1,30 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "Both prior revision requests are resolved. The preflight includes 512 fabricated durable writes at the registered worker destination. Its estimate covers all 12,418 journal records, numerical work and a 600-second margin, totaling 686 seconds within the 2,700-second allocation. The destination storage check also passes.",
+      "The collector distinguishes pending jobs from terminal failures. Fabricated timeout, resume and log-only failure cases each closed one slot, preserved scheduler accounting and available files, withheld efficacy claims and recorded no resubmission.",
+      "The four policies share each frozen start and the same 40-observation budget. The 192 trajectories total 7,680 archived observations with zero new assays or calculations. The post-run audit checks paid-history decisions, regret and the ordered commit-and-reveal journal before efficacy analysis.",
+      "The paired bootstrap preserves all three starts within each grid across both endpoints and all controls. Pairing claims require adequate reassignment activity and a positive simultaneous lower bound. The eight-versus-ten-corner comparison remains descriptive because starting recipes and rewards differ. Inference is limited to the fixed Castelli archive."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "65773beb6d33d0a8b2aa983658ad76eaee5d3e5c164686d2d4c12da267aec78b",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"Both prior revision requests are resolved. The preflight includes 512 fabricated durable writes at the registered worker destination. Its estimate covers all 12,418 journal records, numerical work and a 600-second margin, totaling 686 seconds within the 2,700-second allocation. The destination storage check also passes.\",\n    \"The collector distinguishes pending jobs from terminal failures. Fabricated timeout, resume and log-only failure cases each closed one slot, preserved scheduler accounting and available files, withheld efficacy claims and recorded no resubmission.\",\n    \"The four policies share each frozen start and the same 40-observation budget. The 192 trajectories total 7,680 archived observations with zero new assays or calculations. The post-run audit checks paid-history decisions, regret and the ordered commit-and-reveal journal before efficacy analysis.\",\n    \"The paired bootstrap preserves all three starts within each grid across both endpoints and all controls. Pairing claims require adequate reassignment activity and a positive simultaneous lower bound. The eight-versus-ten-corner comparison remains descriptive because starting recipes and rewards differ. Inference is limited to the fixed Castelli archive.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

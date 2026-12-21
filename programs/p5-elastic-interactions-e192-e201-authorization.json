@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-elastic-interactions-e192-e201",
+  "authorized_date": "2026-12-20",
+  "authorization": "Researcher directed the agents to continue experimenting with a budget of ten experiments.",
+  "predecessor": "p5-site-relaxation-e182-e191",
+  "previous_experiments": 191,
+  "first_experiment": 192,
+  "last_experiment": 201,
+  "max_starts": 10,
+  "max_plan_review_passes": 3,
+  "status": "planning",
+  "next_experiment": 193,
+  "objective": "research-objective.md",
+  "opening_question": "Do acquired lattice shifts predict a signed interaction between elemental substitutions and improve regret on Castelli with six- and ten-point starts?",
+  "workflow": [
+    "analyze all published evidence",
+    "propose and design next comparison",
+    "independent plan review",
+    "verify implementation and input preflight",
+    "run one experiment on Locust",
+    "audit and analyze",
+    "publish numbered report and verify GitHub"
+  ],
+  "experiments": [
+    {
+      "number": 192,
+      "status": "science_complete",
+      "reserved_at": "2026-12-21T02:16:52+00:00",
+      "review_passes": 1,
+      "plan_review_sha256": "f6c567956dc4ddbf41a55655180a8195664afcdfdf430df86b3f054e3dd83bb1",
+      "registration_sha256": "5c2be9f761de6bd633162d53df3865100a6902d4ed3c32f4871f23aebb58f0cc",
+      "jobs": [
+        {
+          "id": "193895",
+          "stage": "campaign",
+          "submitted_at": "2026-12-21T02:16:53+00:00"
+        }
+      ],
+      "report": "experiments/0192-p5-castelli-signed-lattice-interactions.md",
+      "post_run_audit_sha256": "07673d0820e7bbf36fcf40454b947887cd53a276fa8bd23ad75cff0b3c8c08f2",
+      "closed_at": "2026-12-21T02:18:02+00:00"
+    }
+  ]
+}

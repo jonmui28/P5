@@ -1,7 +1,7 @@
 # Latest experiment publication
 
-[Experiment 191: Does paid displacement improve composition-matched omission EI under portable tie handling?](0191-p5-portable-displacement-omission-ei.md)
+[Experiment 192: Can acquired lattice shifts predict crossed substitution gains?](0192-p5-castelli-signed-lattice-interactions.md)
 
-Recorded status: `failed`.
+Recorded status: `science_complete`.
 
 See the numbered report for conclusions, uncertainty and evidence.

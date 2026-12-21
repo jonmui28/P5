@@ -1,0 +1,52 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "Both prior revision requests are resolved. The preflight includes 512 fabricated durable writes at the registered worker destination. Its estimate covers all 12,418 journal records, numerical work and a 600-second margin, totaling 686 seconds within the 2,700-second allocation. The destination storage check also passes.",
+      "The collector distinguishes pending jobs from terminal failures. Fabricated timeout, resume and log-only failure cases each closed one slot, preserved scheduler accounting and available files, withheld efficacy claims and recorded no resubmission.",
+      "The four policies share each frozen start and the same 40-observation budget. The 192 trajectories total 7,680 archived observations with zero new assays or calculations. The post-run audit checks paid-history decisions, regret and the ordered commit-and-reveal journal before efficacy analysis.",
+      "The paired bootstrap preserves all three starts within each grid across both endpoints and all controls. Pairing claims require adequate reassignment activity and a positive simultaneous lower bound. The eight-versus-ten-corner comparison remains descriptive because starting recipes and rewards differ. Inference is limited to the fixed Castelli archive."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "binding": {
+    "registration": "5c2be9f761de6bd633162d53df3865100a6902d4ed3c32f4871f23aebb58f0cc",
+    "plan_review": "f6c567956dc4ddbf41a55655180a8195664afcdfdf430df86b3f054e3dd83bb1",
+    "preflight": "d9407c02ce214e830fa4915cc188db169433739da561d1d9c1f1e4ea006662d1",
+    "code_and_inputs": {
+      "campaign.py": "27ac7f78928d40ac447e194cfe61099fd0b09c147c619fa4b900518500f9df1c",
+      "preflight.py": "500ccd47cc49436751707249e6183bd1ecbb632de1b04ce729e1312289edc7bd",
+      "verify.py": "1443c137e57c64b9cd9e8eb33a96d92f3b5559967642abb41050739ab1ecd2a3",
+      "analyze.py": "bfd3c999fc4d7aa43926e5ad28bf0252f2e0c4f7122c335e5f6c15ec4707c310",
+      "interaction.py": "ad3a6d681c589272fb365ee12b187292d3bab9da01ea9084f638ba6fbbe21d45",
+      "nominal192.py": "cebb4b383e1b68d41dbd8a707fbac274ebbd040903455f447d41b98c2d0543e0",
+      "fixtures192.py": "8e6653f5753f636423f52515d98f89d016c5a90a35b5cf6cc1ca16054d4bcfda",
+      "source_receipt.json": "41915ea0f33c46bcb55ddeae2d1d0bb3628b875936bfbfc7269a7e6268b1fbd3",
+      "design.json": "4f00d5775f1cba9844b53b94f61863d5bb29ed4eddf5b9e603e3ecc74470e5ec",
+      "nominal.npz": "047b5c273d3aa746c7d2106ece1e444f8a10a681c2095459bac9cd1c9ca499f3",
+      "nominal_roster.json": "ab46969b6a9a1a8161b3657e56b6586f90e9716d9cd6fc96d54412d54822628f",
+      "panels.json": "75eb35e652ebd778e4e111dc809cd7f3369aebf0450d4b213a10df78fd499e7c",
+      "nominal_receipt.json": "5517d8587208857d734df025cbbc5d38618332f458358fcac3107d1d56952f8a",
+      "evaluation.npz": "01d58d4a200742e1e35cabe5a25f083ae48a97c356db6cc200cc24c0d5a956d2",
+      "evaluation_receipt.json": "f1daf150e1e053246c66e05fd1767a8bfce11c265a8c969c877093010c6001df",
+      "SOURCE_QUALIFICATION.md": "938b026b9c9500a52ea5907dd3abb68e5deecd504dbcd4975c7682f0d279698f",
+      "castelli_source.py": "261856c52a6eee79884f35235c5d914cbfe4aca4c1fb38085f04d8792aa19f58",
+      "stage_oxynitride_e158.py": "31f7ae6a008353ee7ff20f2c917fe8b53fc5580e360967e458061a426b3f556a",
+      "outcome-free-entry-receipt.json": "18e8ffeeb3f04a09824888f2b082ed560effa99e9053ce625aac32465eb56fe4",
+      "journal_latency.json": "623e7688979840e03bd77989f18b991c4afb0bbeaad5e03ca54b82d74c706bcf",
+      "remote_directory.txt": "fddc5668d8e2cc124a136273c093f5004189b63ac27b47ee454eb8c773c4bd74",
+      "storage-review.json": "7aae430f6479ef85f326e5b37f8adfe9bd982de8e2aed9e3caf98a3be13e6ee1",
+      "failure_qualification.json": "099fba8207f456bd18515e22aeb9e94cf33f15e3599725e4a53be532d6f278b9",
+      "preflight.json": "d9407c02ce214e830fa4915cc188db169433739da561d1d9c1f1e4ea006662d1",
+      "asset_receipt.json": "f6edb541da8ffe7262267d8e133424b065759e813e582ca9257f9d5244a1d83b",
+      "campaign.sbatch": "2f26f4cfdf473b60909c832fdd46f4ae3fecdafcdf79b2a0b9fd48fa5fa04db7",
+      "study.json": "1561156bf286b99836d9f8b90b64b73656fecb43c2dc8b73bf10fe3c6cc95d4c",
+      "implementation_review.json": "344d46c6f039dafa18faca81fdc8ff079402bbb439de86228fe60393bbf046bf",
+      "factory_review.json": "3020e750de4708a726bed50ca2aaf05855f3a177f0a4e2c3cb34750f4f6bd5cc",
+      "locust.ps1": "b99e1b483c077fe77912a80bd14391ab50d85a304ad3b55a9221278a9742d060",
+      "submission_launcher.ps1": "67b693c76282fbd82049a6192277a5fc6d7f541446b209432d24043bcc6cec53",
+      "execution-receipt.ps1": "9f056292a9f1a3ebd583329e696b14585de6390765ff8956d5ffc16ba0f02168"
+    }
+  }
+}

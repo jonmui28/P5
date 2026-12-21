@@ -206,3 +206,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 202 | [Does paid AFLOW volume help select composition interactions for optimization?](0202-p5-aflow-paid-volume-interaction-selection.md) | science_complete |
 | 203 | [Does retraining PIMA after every measurement improve composition optimization?](0203-p5-adaptive-pima-retraining.md) | science_complete |
 | 204 | [Does retraining PIMA after every measurement improve optimization on measured XRD archives?](0204-p5-adaptive-pima-measured-xrd.md) | science_complete |
+| 205 | [Does NMF improve XRD-augmented composition optimization relative to PCA?](0205-p5-nmf-vs-pca-xrd.md) | science_complete |

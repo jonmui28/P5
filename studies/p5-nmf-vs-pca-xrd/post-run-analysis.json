@@ -1,0 +1,96 @@
+{
+  "analysis": {
+    "findings": [
+      {
+        "claim": "P5 Experiment 205 found no detectable advantage of rank-two NMF over PCA in the joint-input GP at either endpoint in any of the four cases. None of the eight case-by-endpoint comparisons met the registered joint criterion. This was a completed replay with observed outcomes.",
+        "evidence_ids": [
+          "p5-e205-audited"
+        ]
+      },
+      {
+        "claim": "The comparisons used matched starting panels and common measurement endpoints. Each measured archive had 24 starts. Synthetic D had eight libraries with four starting panels each, giving 32 starts. The bootstrap used 30,000 draws, seed 205, and multiplicity adjustment across 24 contrasts. Resampling units were matched panels within each fixed measured archive and whole libraries for Synthetic D. Positive comparator-minus-NMF gains favor NMF.",
+        "evidence_ids": [
+          "p5-e205-audited"
+        ]
+      },
+      {
+        "claim": "Direct PCA-minus-NMF gains for counts 13–20, with adjusted bootstrap intervals, were GPSS at 400 °C +0.01673 [−0.03108, 0.06052] log₁₀(S/cm), Ba–Cu–S at 300 °C +0.02086 [−0.04804, 0.09248] eV, Cr–Mn–O at 700 °C +0.00754 [−0.01058, 0.02874] eV, and Synthetic D −0.00432 [−0.04399, 0.05707] of target range. All intervals included zero.",
+        "evidence_ids": [
+          "p5-e205-audited"
+        ]
+      },
+      {
+        "claim": "Direct PCA-minus-NMF gains at count 40 were GPSS 0 [0, 0] log₁₀(S/cm), Ba–Cu–S +0.01679 [−0.05121, 0.10991] eV, Cr–Mn–O +0.00463 [−0.04958, 0.05961] eV, and Synthetic D −0.00427 [−0.01707, 0] of target range. All intervals included zero.",
+        "evidence_ids": [
+          "p5-e205-audited"
+        ]
+      },
+      {
+        "claim": "The adjusted intervals excluded a practical NMF advantage over PCA for GPSS at both endpoints, Cr–Mn–O at counts 13–20, and Synthetic D at count 40. Practical gains remained compatible with the other four intervals. The registered margins were 0.10 log₁₀(S/cm) for GPSS, 0.05 eV for each measured energy case, and 0.02 of target range for Synthetic D.",
+        "evidence_ids": [
+          "p5-e205-audited"
+        ]
+      },
+      {
+        "claim": "NMF versus PCA hit counts at 20 and 40 were respectively 19 versus 19 and 24 versus 24 for GPSS, 1 versus 1 and 2 versus 1 for Ba–Cu–S, 5 versus 3 and 8 versus 7 for Cr–Mn–O, and 18 versus 20 and 31 versus 32 for Synthetic D. All four methods reached 24/24 GPSS hits by count 40, with zero terminal loss.",
+        "evidence_ids": [
+          "p5-e205-audited"
+        ]
+      },
+      {
+        "claim": "Against composition-only recipe EI, NMF gains at counts 13–20 and 40 respectively were −0.01980 and 0 log₁₀(S/cm) for GPSS, −0.04786 and −0.02792 eV for Ba–Cu–S, +0.00108 and +0.00896 eV for Cr–Mn–O, and +0.07481 and +0.05513 of target range for Synthetic D. Only the Synthetic D early interval excluded zero [+0.01807, +0.13327]. Its lower bound fell below the 0.02 practical margin. The terminal interval was [−0.01573, +0.20327].",
+        "evidence_ids": [
+          "p5-e205-audited"
+        ]
+      },
+      {
+        "claim": "Against live shuffled NMF, gains at counts 13–20 and 40 respectively were +0.09712 and 0 log₁₀(S/cm) for GPSS, −0.01026 and −0.01342 eV for Ba–Cu–S, +0.00928 and −0.00571 eV for Cr–Mn–O, and +0.05722 and +0.10173 of target range for Synthetic D. Only Synthetic D at count 40 showed a detectable gain, with interval [+0.02360, +0.20669] exceeding the 0.02 practical margin throughout. The early Synthetic D interval was [−0.02021, +0.14364].",
+        "evidence_ids": [
+          "p5-e205-audited"
+        ]
+      },
+      {
+        "claim": "The shuffle control met the activity requirement in every case at both endpoints. Same-history active choice changes for the early window and through count 40 were 139/192 and 573/672 for GPSS, 157/192 and 612/672 for Ba–Cu–S, 183/192 and 643/672 for Cr–Mn–O, and 234/256 and 843/896 for Synthetic D. Every start passed the corresponding activity thresholds.",
+        "evidence_ids": [
+          "p5-e205-audited"
+        ]
+      },
+      {
+        "claim": "NMF and shuffled-NMF iteration-limit counts were respectively 0/672 and 0/672 for GPSS, 1/672 and 13/672 for Ba–Cu–S, 11/672 and 16/672 for Cr–Mn–O, and 0/896 and 0/896 for Synthetic D. Shadow-fit cap counts matched unshuffled NMF. PCA recorded no iteration-limit events.",
+        "evidence_ids": [
+          "p5-e205-audited"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The snapshot identifies bootstrap seed 205 and matched starting panels, but does not independently document method-level random seeds or provide individual replay trajectories for auditing seed alignment.",
+      "Failure to detect a direct NMF advantage does not establish equivalence. Four direct intervals still admit gains reaching the registered practical margin.",
+      "The Synthetic D early shuffled-control gain and terminal composition-only gain numerically exceed 0.02, although their recorded practical_point_gain flags are false. The snapshot does not explain that classification. Both intervals include zero.",
+      "Iteration-limit events leave uncertainty about the influence of incomplete NMF convergence on the measured energy cases. Their effect on outcomes is unquantified.",
+      "Inference is conditional on the reused archives and starting panels. Synthetic D contributes eight independent library-level resampling units. The evidence does not establish material-general performance or prospective laboratory outcomes."
+    ],
+    "competing_explanations": [
+      "NMF and PCA may provide similarly useful joint inputs, or genuine differences may be too small or variable to resolve with the available panels and libraries.",
+      "Synthetic D's early improvement over composition-only optimization and terminal improvement over shuffled NMF are consistent with useful structured auxiliary information shared by both representations. PCA's slightly better point estimates leave an NMF-specific advantage unsupported.",
+      "GPSS terminal saturation eliminated observable differences at count 40, even though the methods differed earlier.",
+      "The active shuffle control makes an inert perturbation an unlikely explanation for the inconclusive control contrasts. Similar predictive utility, variation across starts, and occasional convergence limitations remain plausible explanations."
+    ]
+  },
+  "invocation": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 3,
+    "provider": "codex",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "c3a2e261b35fd73dd5a4d74c301fcb800d84b6eb319b281c02249575e2ccf5a6",
+    "web_search": "disabled",
+    "input_sha256": "5833f12722469ef51f4c576f67cd66c8d56e93832ef15509a92e1e8276a97bbe",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\"findings\":[{\"claim\":\"P5 Experiment 205 found no detectable advantage of rank-two NMF over PCA in the joint-input GP at either endpoint in any of the four cases. None of the eight case-by-endpoint comparisons met the registered joint criterion. This was a completed replay with observed outcomes.\",\"evidence_ids\":[\"p5-e205-audited\"]},{\"claim\":\"The comparisons used matched starting panels and common measurement endpoints. Each measured archive had 24 starts. Synthetic D had eight libraries with four starting panels each, giving 32 starts. The bootstrap used 30,000 draws, seed 205, and multiplicity adjustment across 24 contrasts. Resampling units were matched panels within each fixed measured archive and whole libraries for Synthetic D. Positive comparator-minus-NMF gains favor NMF.\",\"evidence_ids\":[\"p5-e205-audited\"]},{\"claim\":\"Direct PCA-minus-NMF gains for counts 13–20, with adjusted bootstrap intervals, were GPSS at 400 °C +0.01673 [−0.03108, 0.06052] log₁₀(S/cm), Ba–Cu–S at 300 °C +0.02086 [−0.04804, 0.09248] eV, Cr–Mn–O at 700 °C +0.00754 [−0.01058, 0.02874] eV, and Synthetic D −0.00432 [−0.04399, 0.05707] of target range. All intervals included zero.\",\"evidence_ids\":[\"p5-e205-audited\"]},{\"claim\":\"Direct PCA-minus-NMF gains at count 40 were GPSS 0 [0, 0] log₁₀(S/cm), Ba–Cu–S +0.01679 [−0.05121, 0.10991] eV, Cr–Mn–O +0.00463 [−0.04958, 0.05961] eV, and Synthetic D −0.00427 [−0.01707, 0] of target range. All intervals included zero.\",\"evidence_ids\":[\"p5-e205-audited\"]},{\"claim\":\"The adjusted intervals excluded a practical NMF advantage over PCA for GPSS at both endpoints, Cr–Mn–O at counts 13–20, and Synthetic D at count 40. Practical gains remained compatible with the other four intervals. The registered margins were 0.10 log₁₀(S/cm) for GPSS, 0.05 eV for each measured energy case, and 0.02 of target range for Synthetic D.\",\"evidence_ids\":[\"p5-e205-audited\"]},{\"claim\":\"NMF versus PCA hit counts at 20 and 40 were respectively 19 versus 19 and 24 versus 24 for GPSS, 1 versus 1 and 2 versus 1 for Ba–Cu–S, 5 versus 3 and 8 versus 7 for Cr–Mn–O, and 18 versus 20 and 31 versus 32 for Synthetic D. All four methods reached 24/24 GPSS hits by count 40, with zero terminal loss.\",\"evidence_ids\":[\"p5-e205-audited\"]},{\"claim\":\"Against composition-only recipe EI, NMF gains at counts 13–20 and 40 respectively were −0.01980 and 0 log₁₀(S/cm) for GPSS, −0.04786 and −0.02792 eV for Ba–Cu–S, +0.00108 and +0.00896 eV for Cr–Mn–O, and +0.07481 and +0.05513 of target range for Synthetic D. Only the Synthetic D early interval excluded zero [+0.01807, +0.13327]. Its lower bound fell below the 0.02 practical margin. The terminal interval was [−0.01573, +0.20327].\",\"evidence_ids\":[\"p5-e205-audited\"]},{\"claim\":\"Against live shuffled NMF, gains at counts 13–20 and 40 respectively were +0.09712 and 0 log₁₀(S/cm) for GPSS, −0.01026 and −0.01342 eV for Ba–Cu–S, +0.00928 and −0.00571 eV for Cr–Mn–O, and +0.05722 and +0.10173 of target range for Synthetic D. Only Synthetic D at count 40 showed a detectable gain, with interval [+0.02360, +0.20669] exceeding the 0.02 practical margin throughout. The early Synthetic D interval was [−0.02021, +0.14364].\",\"evidence_ids\":[\"p5-e205-audited\"]},{\"claim\":\"The shuffle control met the activity requirement in every case at both endpoints. Same-history active choice changes for the early window and through count 40 were 139/192 and 573/672 for GPSS, 157/192 and 612/672 for Ba–Cu–S, 183/192 and 643/672 for Cr–Mn–O, and 234/256 and 843/896 for Synthetic D. Every start passed the corresponding activity thresholds.\",\"evidence_ids\":[\"p5-e205-audited\"]},{\"claim\":\"NMF and shuffled-NMF iteration-limit counts were respectively 0/672 and 0/672 for GPSS, 1/672 and 13/672 for Ba–Cu–S, 11/672 and 16/672 for Cr–Mn–O, and 0/896 and 0/896 for Synthetic D. Shadow-fit cap counts matched unshuffled NMF. PCA recorded no iteration-limit events.\",\"evidence_ids\":[\"p5-e205-audited\"]}],\"uncertainties\":[\"The snapshot identifies bootstrap seed 205 and matched starting panels, but does not independently document method-level random seeds or provide individual replay trajectories for auditing seed alignment.\",\"Failure to detect a direct NMF advantage does not establish equivalence. Four direct intervals still admit gains reaching the registered practical margin.\",\"The Synthetic D early shuffled-control gain and terminal composition-only gain numerically exceed 0.02, although their recorded practical_point_gain flags are false. The snapshot does not explain that classification. Both intervals include zero.\",\"Iteration-limit events leave uncertainty about the influence of incomplete NMF convergence on the measured energy cases. Their effect on outcomes is unquantified.\",\"Inference is conditional on the reused archives and starting panels. Synthetic D contributes eight independent library-level resampling units. The evidence does not establish material-general performance or prospective laboratory outcomes.\"],\"competing_explanations\":[\"NMF and PCA may provide similarly useful joint inputs, or genuine differences may be too small or variable to resolve with the available panels and libraries.\",\"Synthetic D's early improvement over composition-only optimization and terminal improvement over shuffled NMF are consistent with useful structured auxiliary information shared by both representations. PCA's slightly better point estimates leave an NMF-specific advantage unsupported.\",\"GPSS terminal saturation eliminated observable differences at count 40, even though the methods differed earlier.\",\"The active shuffle control makes an inert perturbation an unlikely explanation for the inconclusive control contrasts. Similar predictive utility, variation across starts, and occasional convergence limitations remain plausible explanations.\"]}"
+  }
+}

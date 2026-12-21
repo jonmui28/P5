@@ -1060,3 +1060,10 @@ Experiment 203 tested whether refitting both stages of PIMA after each paid meas
 Experiment 204 carried out the adaptive PIMA comparison on the two previously used measured HTEM archives. Both audits verified 192 matched campaign replays through count 40. Retraining reduced early mean regret versus frozen PIMA on Ba–Cu–S by 0.0307 eV, with an adjusted 95% interval of 0.0052 to 0.0783 eV. On that archive, retrained PIMA had 0.0663 eV more early regret than composition-only expected improvement, and its adjusted terminal interval excluded a 0.05 eV gain over that baseline. The retraining effect versus frozen PIMA remained unresolved on Cr–Mn–O at both endpoints and on Ba–Cu–S at 40. Neither archive met the joint criterion for a structural optimization gain. The comparisons describe site selection within the two fixed measured archives.
 
 [Numbered report](experiments/0204-p5-adaptive-pima-measured-xrd.md)
+
+
+## Experiment 205 closed
+
+Experiment 205 compared rank-two NMF and PCA inside the same concatenated composition and XRD score GP. The independently audited replay covered 104 matched starts and 416 campaigns across three measured archives and eight Synthetic D libraries. No archive showed a clear NMF advantage over matched PCA at either endpoint. Synthetic D showed a 0.07481 reduction in early regret relative to composition EI on the target-range scale, with an adjusted interval of 0.01807 to 0.13327. The synthetic terminal interval favored correct pairing against live reassignment, while the PCA arm found all 32 optima by count 40. The registered joint criterion was unmet throughout. The NMF solver reached its iteration cap in 53 of 8,736 live and shadow NMF fits. All runs used the finite-iteration procedure registered before launch.
+
+[Numbered report](experiments/0205-p5-nmf-vs-pca-xrd.md)

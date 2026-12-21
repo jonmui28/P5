@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 204: Does retraining PIMA after every measurement improve optimization on measured XRD archives?](0204-p5-adaptive-pima-measured-xrd.md)
+[Experiment 205: Does NMF improve XRD-augmented composition optimization relative to PCA?](0205-p5-nmf-vs-pca-xrd.md)
 
 Recorded status: `science_complete`.
 

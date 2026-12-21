@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-nmf-vs-pca-e205",
+  "predecessor": "p5-adaptive-pima-e204",
+  "authorization": "The researcher requested one joint-input NMF vs PCA replay on the already PCA-tested archives.",
+  "authorized_date": "2026-12-21",
+  "first_experiment": 205,
+  "last_experiment": 205,
+  "max_starts": 1,
+  "max_plan_review_passes": 3,
+  "review_passes": 2,
+  "status": "complete",
+  "next_experiment": null,
+  "jobs": [
+    {
+      "id": "194490",
+      "stage": "one four-policy replay in 26 Slurm shards",
+      "submitted_at": "2026-12-21T19:01:46.660802+00:00"
+    }
+  ],
+  "plan_review_sha256": "ce2f3c795c37ca6d1798179be585e9ef8b016c98a1ef406345d51430bcfc1bb7",
+  "registration_sha256": "0254f953e4ada253316d81df153cc06b3d594156b469aab3a56b2b9f791b58cd",
+  "launch_sha256": "2bf7ef446e4d1bed8bb7fea41569a2f76e1dd0cb3cbb4f8f14c29c65ddd904de",
+  "created_at": "2026-12-21T19:01:43.326395+00:00",
+  "result_status": "science_complete",
+  "report": "experiments/0205-p5-nmf-vs-pca-xrd.md",
+  "audit_sha256": "99f724bd6081729ac96de5b4fd3672b16a7c6507f7c5c79cf1a023e36337e336",
+  "result_sha256": "c9fbbd03306d06324de9f6de79542d90eee66971b1ba8139a36abbcb7fa43f95"
+}

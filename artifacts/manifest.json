@@ -1045,6 +1045,12 @@
       "bytes": 12642884,
       "sha256": "b0856b7cfd5dea5fd04186eb4ff25acc9c53dec9a0ec4942d69c75610dd77ce5",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0205-p5-nmf-vs-pca-xrd.zip",
+      "bytes": 42937116,
+      "sha256": "919fd82de2ba8b38d39654300aebf852ea8af01882ecfb4225bceb383f9a24f3",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -19002,6 +19008,106 @@
       "path": "studies/p5-adaptive-pima-measured-xrd/evidence.json",
       "bytes": 415108,
       "sha256": "211dfc43242a14a6734b917a8caedfdc9f650e8dfb86aa048f272f84c4d9b153"
+    },
+    {
+      "path": "experiments/0205-p5-nmf-vs-pca-xrd.md",
+      "bytes": 10000,
+      "sha256": "1641ca97baad019d92d0cb616784371767fa0320f07b41edb1f8d80e5184be73"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/FINDINGS.md",
+      "bytes": 9415,
+      "sha256": "13b2b08f771d3282e16c88e9e13c8b7e3166ecb4fbd8100576028f39b7d93201"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/summary.json",
+      "bytes": 91955,
+      "sha256": "5811b176684abed22c56bb0d63c46ad4ec0c6c9a087db6a4311b49376d238fa2"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/independent_audit.json",
+      "bytes": 428,
+      "sha256": "2f85072fdfbae0b55fb07a8dbb4cd6e970fa9d61f538d2f873bed9d09305773d"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/regret_curves.csv",
+      "bytes": 26724,
+      "sha256": "bf61cdd03bc1333b44d8f69aaacfb839a7c648d82419e519e301884a564a2efe"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/regret_curves.png",
+      "bytes": 516469,
+      "sha256": "e95a10ce7fcb7587ce842b0ed88a3470c190cb96c40037a7d829a1e295d6efd4"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/source205.json",
+      "bytes": 8907,
+      "sha256": "e3d1d0058242ace367cdfaad7600b7e3c564a3d22eaf90c065bbd38f4bf60659"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/registration205.json",
+      "bytes": 3193,
+      "sha256": "0254f953e4ada253316d81df153cc06b3d594156b469aab3a56b2b9f791b58cd"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/approved-preflight205.json",
+      "bytes": 6904,
+      "sha256": "aa11558a45a5266278440fbc0adfb2ef041518e8720a23ff06178c4e8cb26857"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/approved-remote-sha256.txt",
+      "bytes": 569,
+      "sha256": "3179766a781f55d69c2f249c93ea5bea39e06d324613ca23de1d7885a6dd44cc"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/sacct205.txt",
+      "bytes": 848,
+      "sha256": "275a296c7a666eff58d2df86e2090bf0ee25427fb8c33e1c7d71d110c9b2e398"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/results205.sha256",
+      "bytes": 65,
+      "sha256": "8fc0829d46bf51c373547f0fed059322b1fe529053f8dad0fd04b33e1b0a6db0"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/audit205.json",
+      "bytes": 235871,
+      "sha256": "99f724bd6081729ac96de5b4fd3672b16a7c6507f7c5c79cf1a023e36337e336"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/publish-check205.json",
+      "bytes": 425,
+      "sha256": "e98cca34a48e383c5b917cd0b6b5c5662bb9bfcc347cced7b1dc3e321e6430bb"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/INDEPENDENT_REVIEW.md",
+      "bytes": 6109,
+      "sha256": "8024c2a5a159290e4ce5cafa5d305a5e55b615266b68f37ec290d332bdd89386"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/staged-decision205.json",
+      "bytes": 2990,
+      "sha256": "c0fcbd06226ca43d61550153913e46dcedde5cb5e5172996c90dbf86a0ec8e05"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/post-run-analysis.json",
+      "bytes": 13311,
+      "sha256": "b63bd4da39b4926c7fc6181728eaf97175002495ab6351ca8bd04bd742445061"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/PLAN_REVIEW.md",
+      "bytes": 19772,
+      "sha256": "808225850371d1b0fbfef41326ede3cea8418a5a9b3fb63e78d1d04febe3de5d"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/proposal.json",
+      "bytes": 69435,
+      "sha256": "ce2f3c795c37ca6d1798179be585e9ef8b016c98a1ef406345d51430bcfc1bb7"
+    },
+    {
+      "path": "studies/p5-nmf-vs-pca-xrd/evidence.json",
+      "bytes": 413810,
+      "sha256": "5ae0a2f60d16771313575d8ad6e9df9012ea8756529541f0c9d96860909bab15"
     }
   ],
   "archive_hash_algorithm": "sha256",

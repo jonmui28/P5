@@ -1,0 +1,277 @@
+{
+  "experiment": 205,
+  "evaluator_input_sha256": "ef31cd117ac2f7a542e1c11ed6e3e6923701e7406d2ec528fb4cb00bb0a7d93b",
+  "data_boundary": "The normalized tape is evaluator-side. PCA and NMF consume the identical nonnegative acquired fingerprints. Forecast untested latent scores from public composition only. Never expose untested scans or targets.",
+  "spectral_transform_e125": "Exact archived E125 fingerprint. Apply sign times square root of absolute counts divided by the scan's own absolute-area sum. No cross-row fitting or extra clipping occurred in source preparation.",
+  "spectral_transform_gpss": "Native 8,282 channels averaged in consecutive bins of eight including the final two-channel bin. Then apply the E125 per-scan fingerprint as in the archived validation. No cross-row fitting.",
+  "gpss_partition": "Preserve the exact historical 24 starts and original single-group shuffle roster. Drop the fixed temperature coordinate. Source batches do not enter the policy.",
+  "e125_assembled_input_sha256": "7634b66b95bd2de55bd5a6d876b01e5eaead1354a97ed374a06ba4d00adc832d",
+  "e125_publication_zip": "p5-experiment-0125-p5-frozen-property-free-pima.zip",
+  "e125_publication_zip_sha256": "321bfcaa02d218f1d95fdb0af163841500aa10380e4b081c235979285a3c4622",
+  "e108_publication_zip": "p5-experiment-0108-gpss-long-horizon-xrd-replay.zip",
+  "e108_publication_zip_sha256": "cf7081a7e0aaf6ec7afed5792b3a0d370f91ed12e438072a8e4539b9f23b92c0",
+  "gpss_source_member": "ARCHIVED_GPSS_INPUT.npz",
+  "gpss_source_member_sha256": "0faefde02108f9a06180e9904f18b4c76e2faf40e03850c50c6d508981102ac1",
+  "gpss_assay_index_sha256": "07590a714a214e87bc00371d98d6f68e0115111b28c1f31175cfb9fbe1448d97",
+  "gpss_validation_report_results_sha256": "cda0808088c4275a48c03fb02a323fdf338ae500859e28e1f425807f8cfc6448",
+  "pca_replay_sources": [
+    "experiments/0125-p5-frozen-property-free-pima.md",
+    "reports/pima-validation/FINDINGS.md"
+  ],
+  "source_provenance": [
+    "studies/p5-gpss-long-horizon-xrd-replay/DATA_PROVENANCE.md",
+    "studies/p5-adaptive-pima-measured-xrd/source204.json",
+    "studies/p5-adaptive-pima-retraining/source203.json"
+  ],
+  "new_physical_measurements": 0,
+  "new_simulations": 0,
+  "cases": {
+    "crmno_a_700": {
+      "label": "Cr–Mn–O at 700 °C",
+      "sites": 132,
+      "starts": 24,
+      "starting_sites": 12,
+      "recipe_columns": 3,
+      "objective": "Maximize archived optical band gap",
+      "regret_unit": "eV",
+      "historical_practical_margin": 0.05,
+      "channels": 661,
+      "minimum_fingerprint": 0.02307327339527737,
+      "maximum_fingerprint": 0.04997898507877789,
+      "negative_entries": 0
+    },
+    "bacus_a_300": {
+      "label": "Ba–Cu–S at 300 °C",
+      "sites": 132,
+      "starts": 24,
+      "starting_sites": 12,
+      "recipe_columns": 3,
+      "objective": "Maximize archived optical band gap",
+      "regret_unit": "eV",
+      "historical_practical_margin": 0.05,
+      "channels": 661,
+      "minimum_fingerprint": 0.028717276167250685,
+      "maximum_fingerprint": 0.07228870826965708,
+      "negative_entries": 0
+    },
+    "gpss_400c": {
+      "label": "GPSS lithium halides at 400 °C",
+      "sites": 167,
+      "starts": 24,
+      "starting_sites": 12,
+      "recipe_columns": 21,
+      "objective": "Maximize log10 of published corrected room-temperature conductivity in S/cm",
+      "regret_unit": "log10(S/cm)",
+      "historical_practical_margin": 0.1,
+      "historical_replay_regret": {
+        "composition": {
+          "early": 0.19495387905387662,
+          "terminal": 0.0
+        },
+        "pca": {
+          "early": 0.43070758270728293,
+          "terminal": 0.18603263641909426
+        },
+        "pima": {
+          "early": 0.43148003573690696,
+          "terminal": 0.14212390869533906
+        },
+        "pima_rotated": {
+          "early": 0.44640780154423143,
+          "terminal": 0.15760998133511148
+        }
+      },
+      "archived_campaigns_verified": 96,
+      "channels": 1036,
+      "minimum_fingerprint": 0.013637069136547067,
+      "maximum_fingerprint": 0.10791201655098391,
+      "negative_entries": 0
+    },
+    "synthetic_d": {
+      "label": "Synthetic D",
+      "sites_per_library": 177,
+      "libraries": 8,
+      "starts_per_library": 4,
+      "starting_sites": 12,
+      "recipe_columns": 3,
+      "objective": "Maximize archived synthetic property within each library",
+      "regret_unit": "fraction of library target range",
+      "historical_practical_margin": 0.02,
+      "channels": 281,
+      "minimum_fingerprint": 1.687596578399686e-11,
+      "maximum_fingerprint": 0.21804211349474506,
+      "negative_entries": 0
+    }
+  },
+  "arrays": {
+    "crmno_a_700_x": {
+      "shape": [
+        132,
+        3
+      ],
+      "dtype": "float64",
+      "array_sha256": "b4a2825a40622b7a994c62c1e9e48f798cc3a79e010030d041b6b82dc47e078f"
+    },
+    "crmno_a_700_y": {
+      "shape": [
+        132
+      ],
+      "dtype": "float64",
+      "array_sha256": "33525ef836708810eeb3933d85643b65116e405bafbb9a18c56debc515c2b792"
+    },
+    "crmno_a_700_ids": {
+      "shape": [
+        132
+      ],
+      "dtype": "int64",
+      "array_sha256": "8d5bfada591303b05d8faf074cfd128c697fac40f5b07c1fd63df003a86af6d0"
+    },
+    "crmno_a_700_g": {
+      "shape": [
+        132
+      ],
+      "dtype": "int64",
+      "array_sha256": "3ddfcc4519adc2a75961ccff3c324e21879e7b23c141b313fe92d99a60915c2e"
+    },
+    "crmno_a_700_starts": {
+      "shape": [
+        24,
+        12
+      ],
+      "dtype": "int64",
+      "array_sha256": "ffabe59b825e81c22e84b0555716cc069994137d8ce78a4abc89f28629c65653"
+    },
+    "crmno_a_700_spectra": {
+      "shape": [
+        132,
+        661
+      ],
+      "dtype": "float64",
+      "array_sha256": "90b38a1097b12f57d945f86fb8fa51a316d9b86485041a3f31197aefccd30f0b"
+    },
+    "bacus_a_300_x": {
+      "shape": [
+        132,
+        3
+      ],
+      "dtype": "float64",
+      "array_sha256": "e5aae8f2a02b51482d13005d55bdba388d6235b7c490f1868192a4e552b16122"
+    },
+    "bacus_a_300_y": {
+      "shape": [
+        132
+      ],
+      "dtype": "float64",
+      "array_sha256": "9857abcf03aa8e6056cc51a44a9bebde6369d3dbc88eb9bcf6f8957231ebd14e"
+    },
+    "bacus_a_300_ids": {
+      "shape": [
+        132
+      ],
+      "dtype": "int64",
+      "array_sha256": "0c6d0c213cf76fa6c72582ef335a4b79219889e114e12689eb753a5852eea0f6"
+    },
+    "bacus_a_300_g": {
+      "shape": [
+        132
+      ],
+      "dtype": "int64",
+      "array_sha256": "e17305c0851409f6619e36e462480c909c5eefa5ffa4867ac4bac03997948469"
+    },
+    "bacus_a_300_starts": {
+      "shape": [
+        24,
+        12
+      ],
+      "dtype": "int64",
+      "array_sha256": "614d6c6b704e98604cef8f0d9cdde5d236cbba91ab347b561979590419d5fdfd"
+    },
+    "bacus_a_300_spectra": {
+      "shape": [
+        132,
+        661
+      ],
+      "dtype": "float64",
+      "array_sha256": "9f7ee9b44a72c593cde089e492ecdf41637c17334244e4471b6d80478a90ea83"
+    },
+    "synthetic_d_x": {
+      "shape": [
+        177,
+        3
+      ],
+      "dtype": "float64",
+      "array_sha256": "1946d314ffd84d4f6831020e16ea19d8e66edae36096e841d4c7e95a2fe24b3c"
+    },
+    "synthetic_d_y": {
+      "shape": [
+        8,
+        177
+      ],
+      "dtype": "float64",
+      "array_sha256": "c6a808817a1544feef3b78cd91316b5f360d096374801902154af5a98368b56f"
+    },
+    "synthetic_d_spectra": {
+      "shape": [
+        8,
+        177,
+        281
+      ],
+      "dtype": "float64",
+      "array_sha256": "f12aa37d852de8f810ee61aa6cfa9ef28ab20387f9f7d453b82c012f5607bf56"
+    },
+    "synthetic_d_starts": {
+      "shape": [
+        8,
+        4,
+        12
+      ],
+      "dtype": "int64",
+      "array_sha256": "d6a197060b902ff46cc7bda29de46f9f5cbbab1ecfef46932adae07c703f1f33"
+    },
+    "gpss_400c_x": {
+      "shape": [
+        167,
+        21
+      ],
+      "dtype": "float64",
+      "array_sha256": "7e0f8366b0f2b6713445365cf8039cb501cb85f84224cfd2f009a79615d3ecc5"
+    },
+    "gpss_400c_y": {
+      "shape": [
+        167
+      ],
+      "dtype": "float64",
+      "array_sha256": "75dd5841b47e63d2259574ad3ff820907edca3af0a245e9843270fee047087de"
+    },
+    "gpss_400c_ids": {
+      "shape": [
+        167
+      ],
+      "dtype": "int64",
+      "array_sha256": "287562bc161869f6373c3e30f314a6e654276f2d57a4426d8ed246e781767b61"
+    },
+    "gpss_400c_g": {
+      "shape": [
+        167
+      ],
+      "dtype": "int64",
+      "array_sha256": "e6c5b2ff5b38460f60b8a4a405dfe736eaf4a028d468623ce4e9ca004a5c5f11"
+    },
+    "gpss_400c_starts": {
+      "shape": [
+        24,
+        12
+      ],
+      "dtype": "int64",
+      "array_sha256": "e9d255545dfb2a75f03785e8d2cda08751b90afffd9c3b61fd5b309c67078e6a"
+    },
+    "gpss_400c_spectra": {
+      "shape": [
+        167,
+        1036
+      ],
+      "dtype": "float64",
+      "array_sha256": "426442d12c75e47362e0af1d7621fabb14e5202e24c9650e548f00a5fbfac508"
+    }
+  }
+}

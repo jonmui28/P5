@@ -1,0 +1,62 @@
+{
+  "experiment": 205,
+  "starts": 104,
+  "arms": [
+    "recipe_ei",
+    "pca_joint",
+    "nmf_joint",
+    "nmf_shuffled_joint"
+  ],
+  "cases": {
+    "crmno_a_700": 24,
+    "bacus_a_300": 24,
+    "gpss_400c": 24,
+    "synthetic_d": 32
+  },
+  "input_sha256": "ef31cd117ac2f7a542e1c11ed6e3e6923701e7406d2ec528fb4cb00bb0a7d93b",
+  "worker_sha256": "8f8dc9be916736cf918a0591956b09cc272327661f635909194f2467c3157674",
+  "preflight_sha256": "aa11558a45a5266278440fbc0adfb2ef041518e8720a23ff06178c4e8cb26857",
+  "source_receipt_sha256": "e3d1d0058242ace367cdfaad7600b7e3c564a3d22eaf90c065bbd38f4bf60659",
+  "initial_count": 12,
+  "terminal_count": 40,
+  "early_counts_inclusive": [
+    13,
+    20
+  ],
+  "memory_gib_per_shard": 8,
+  "representation": "Rank-two paid-only NMF vs PCA. NMF CD uses fixed NNDSVDa, seed 205, tolerance 1e-4 and an upper limit of 5000 updates with logged convergence. Use finite capped iterates as registered. Use one common per-channel nonnegative offset based on the current paid scans, which is zero on all four source tapes.",
+  "property_gp": "Two fixed Matérn5/2 lengths 0.5 and 1.5 of the public composition median. Append measured paid scores and composition-only predicted untested scores, using the same closed-form RBF ridge with ridge 0.01 and the same aggregate paid RMS normalization in all structure arms. Stop after the 40th counted outcome.",
+  "statistics": {
+    "seed": 205,
+    "draws": 30000,
+    "family": 24,
+    "tails": [
+      0.0010416666666666667,
+      0.9989583333333333
+    ],
+    "units": "Paired starts within each measured archive. Eight whole libraries with four retained starts each for Synthetic D.",
+    "practical_margins": {
+      "crmno_a_700": 0.05,
+      "bacus_a_300": 0.05,
+      "gpss_400c": 0.1,
+      "synthetic_d": 0.02
+    },
+    "signed_gain": "comparator minus NMF regret"
+  },
+  "decision_rule": "A positive simultaneous lower bound vs PCA supports preferring NMF within this policy. An estimate at least the margin with a positive lower bound qualifies a practical point gain. A lower bound at least the margin establishes that size, and an upper bound below it rules it out. Joint practical structure benefit at one endpoint requires practical point gains vs both PCA and recipe EI, positive lower bound vs live shuffled NMF, and adequate same-history pairing perturbation in the applicable window.",
+  "shadow_activity": {
+    "materially_moved_fraction": 0.3333333333333333,
+    "paid_scan_rms_threshold": 0.15,
+    "kernel_rms": 0.01,
+    "choice_changes": true,
+    "early_minimum_per_panel": 2,
+    "full_minimum_per_panel": 5,
+    "minimum_passing_panels": {
+      "crmno_a_700": 18,
+      "bacus_a_300": 18,
+      "gpss_400c": 18,
+      "synthetic_d": 24
+    }
+  },
+  "scope": "Use the exact previously used archival starts and preprocessed spectra. Three measured archives and eight reused Synthetic D worlds. Distinct HTEM sites can share composition. Endpoints are conditional on these finite pools."
+}

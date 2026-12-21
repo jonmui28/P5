@@ -1,0 +1,361 @@
+{
+  "experiment": 205,
+  "input_sha256": "ef31cd117ac2f7a542e1c11ed6e3e6923701e7406d2ec528fb4cb00bb0a7d93b",
+  "validation_job": "194489",
+  "hostname": "node11.cl.upenn.edu",
+  "checked_cases": {
+    "crmno_a_700": {
+      "sites": 132,
+      "recipe_columns": 3,
+      "channels": 661,
+      "starts": 24,
+      "nonnegative_input_verified": true
+    },
+    "bacus_a_300": {
+      "sites": 132,
+      "recipe_columns": 3,
+      "channels": 661,
+      "starts": 24,
+      "nonnegative_input_verified": true
+    },
+    "gpss_400c": {
+      "sites": 167,
+      "recipe_columns": 21,
+      "channels": 1036,
+      "starts": 24,
+      "nonnegative_input_verified": true
+    },
+    "synthetic_d": {
+      "sites": 177,
+      "recipe_columns": 3,
+      "channels": 281,
+      "starts": 32,
+      "nonnegative_input_verified": true
+    }
+  },
+  "fabricated_checks": {
+    "experiment": 205,
+    "fabricated_only": true,
+    "four_arms_checked": true,
+    "unpaid_scan_outcome_mutation_and_paid_order_invariant": true,
+    "signed_spectra_and_rank_fallback_checked": true,
+    "paired_shuffle_group_check": true,
+    "sklearn_version": "1.9.0",
+    "seconds": 0.05339317210018635
+  },
+  "timing_fixtures": [
+    {
+      "shape": [
+        132,
+        3,
+        661
+      ],
+      "count": 12,
+      "arm": "pca_joint",
+      "seconds": 0.005977366119623184,
+      "iterations": 0,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        132,
+        3,
+        661
+      ],
+      "count": 12,
+      "arm": "nmf_joint",
+      "seconds": 0.014375487342476845,
+      "iterations": 617,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        132,
+        3,
+        661
+      ],
+      "count": 20,
+      "arm": "pca_joint",
+      "seconds": 0.003011917695403099,
+      "iterations": 0,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        132,
+        3,
+        661
+      ],
+      "count": 20,
+      "arm": "nmf_joint",
+      "seconds": 0.016640828922390938,
+      "iterations": 830,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        132,
+        3,
+        661
+      ],
+      "count": 30,
+      "arm": "pca_joint",
+      "seconds": 0.00925213098526001,
+      "iterations": 0,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        132,
+        3,
+        661
+      ],
+      "count": 30,
+      "arm": "nmf_joint",
+      "seconds": 0.017533551901578903,
+      "iterations": 758,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        132,
+        3,
+        661
+      ],
+      "count": 39,
+      "arm": "pca_joint",
+      "seconds": 0.0033306796103715897,
+      "iterations": 0,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        132,
+        3,
+        661
+      ],
+      "count": 39,
+      "arm": "nmf_joint",
+      "seconds": 0.015872469171881676,
+      "iterations": 592,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        177,
+        3,
+        281
+      ],
+      "count": 12,
+      "arm": "pca_joint",
+      "seconds": 0.0010261386632919312,
+      "iterations": 0,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        177,
+        3,
+        281
+      ],
+      "count": 12,
+      "arm": "nmf_joint",
+      "seconds": 0.008146127685904503,
+      "iterations": 545,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        177,
+        3,
+        281
+      ],
+      "count": 20,
+      "arm": "pca_joint",
+      "seconds": 0.0010904129594564438,
+      "iterations": 0,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        177,
+        3,
+        281
+      ],
+      "count": 20,
+      "arm": "nmf_joint",
+      "seconds": 0.008796455338597298,
+      "iterations": 561,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        177,
+        3,
+        281
+      ],
+      "count": 30,
+      "arm": "pca_joint",
+      "seconds": 0.0012471005320549011,
+      "iterations": 0,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        177,
+        3,
+        281
+      ],
+      "count": 30,
+      "arm": "nmf_joint",
+      "seconds": 0.011116839945316315,
+      "iterations": 671,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        177,
+        3,
+        281
+      ],
+      "count": 39,
+      "arm": "pca_joint",
+      "seconds": 0.001496143639087677,
+      "iterations": 0,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        177,
+        3,
+        281
+      ],
+      "count": 39,
+      "arm": "nmf_joint",
+      "seconds": 0.012849362567067146,
+      "iterations": 735,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        167,
+        21,
+        1036
+      ],
+      "count": 12,
+      "arm": "pca_joint",
+      "seconds": 0.0013094954192638397,
+      "iterations": 0,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        167,
+        21,
+        1036
+      ],
+      "count": 12,
+      "arm": "nmf_joint",
+      "seconds": 0.015560640022158623,
+      "iterations": 667,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        167,
+        21,
+        1036
+      ],
+      "count": 20,
+      "arm": "pca_joint",
+      "seconds": 0.0015358589589595795,
+      "iterations": 0,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        167,
+        21,
+        1036
+      ],
+      "count": 20,
+      "arm": "nmf_joint",
+      "seconds": 0.013049161061644554,
+      "iterations": 459,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        167,
+        21,
+        1036
+      ],
+      "count": 30,
+      "arm": "pca_joint",
+      "seconds": 0.0018963441252708435,
+      "iterations": 0,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        167,
+        21,
+        1036
+      ],
+      "count": 30,
+      "arm": "nmf_joint",
+      "seconds": 0.010749995708465576,
+      "iterations": 282,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        167,
+        21,
+        1036
+      ],
+      "count": 39,
+      "arm": "pca_joint",
+      "seconds": 0.0022818706929683685,
+      "iterations": 0,
+      "converged": true,
+      "valid_choice": true
+    },
+    {
+      "shape": [
+        167,
+        21,
+        1036
+      ],
+      "count": 39,
+      "arm": "nmf_joint",
+      "seconds": 0.025163007900118828,
+      "iterations": 678,
+      "converged": true,
+      "valid_choice": true
+    }
+  ],
+  "maximum_resident_kib": 3184912
+}

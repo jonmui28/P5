@@ -20,6 +20,12 @@ Use eligible held-out groups to evaluate whether early structural information pr
 
 The repeat-versus-explore optimizer and counted-assay evaluator passed eleven software checks. The fixed-temperature GPSS raw-data audit found one impedance sweep in every one of 167 already-used lots. The audited public calculated sources lacked independent same-specimen repeats. This preflight is archived. Within-composition variation remains an optional modeling assumption for comparing choices of unmeasured compositions. [Preflight and source audit](studies/p5-xrd-repeat-assay-preflight/FINDINGS.md) · [Independent plan review](studies/p5-xrd-repeat-assay-preflight/PLAN_REVIEW.md)
 
+## Experiment 196 closed
+
+E196 audited 288 trajectories on 48 fresh matched Li64 panels. Initial-only minus continuous regret at count 40 was +1.14 [-4.12, +10.62] meV/atom with an adjusted 99.5% interval. The retention assessment was retained. The timing assessment was unresolved. Inference covers starting-panel variation on this fixed calculated archive.
+
+[Numbered report](experiments/0196-p5-li64-initial-readability-retention.md)
+
 ## Experiment 195 closed
 
 E195 audited 120 new paths and 120 E194 references on 24 matched Li64 panels. Initial-only minus continuous regret at count 40 was -2.88 [-45.00, +39.24] meV/atom with a simultaneous 95% interval. The initial-only retention assessment was unresolved. Severe misses occurred on 0 initial-only and 0 continuous panels. These results concern starting-panel variation on one fixed calculated archive.

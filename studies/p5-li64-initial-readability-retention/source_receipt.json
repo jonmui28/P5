@@ -1,0 +1,205 @@
+{
+  "experiment": 196,
+  "parent_experiment": 195,
+  "source_doi": "10.5281/zenodo.10854500",
+  "source": "https://zenodo.org/records/10854500/files/hea.2023-04-06.csv",
+  "source_sha256": "42722654902f03efde4e1d53284741033f4c43b77d7ba5ced29e4cf873c455fe",
+  "source_projection_sha256": "c03a8a10cad91ec375825158086e9f33485ef972c6c8cef2688d85692769776c",
+  "relaxed_geometry_tape_sha256": "c4b098c56ef102b85f26bcd396f7fc18a727f7db25dd5bbfed633a394586d365",
+  "geometry_classification_receipt_sha256": "3e58422bd052f8daab4b7c73732ab5625a216171195eb028f993a85e1ab787f3",
+  "assembled_reward_label_sha256": "5acad6c54961dad32b26cb0699fcbe6fb21ae9ca0055b316d563f3b9c7116ef0",
+  "parent_pins": {
+    "campaign195.py": "45d67687beb9a8038ee7dc6faa58ac1092dedefa6818a151480cf844fec8bebc",
+    "preflight195.py": "bbe3f295974c628441e677a8e6efdea2a9847674976cc09bb950fdc4dc0468e4",
+    "verify195.py": "1fda419e61c713991805a56c363c76c135b918e5df4d898ab00484e914e9d37a",
+    "analyze195.py": "d3164fbf64b2c0856d14e8e756080bd5c64350570c8ca3872da75ca2e6ed7c06",
+    "source195.json": "818acf16969a5d6c82919c71b2e8b64950b058d911247b81ecd984b4d171ef1a",
+    "preflight195.json": "bd2dfcac5ac58e409d38fd665be876d7eef1e54ed99ec4a95be6ecbfdc9c04fc",
+    "campaign195.json": "9dca0fd20805f6207f55588f47b5705ba5eee2436c0fb2378dcfa9f2169518e7",
+    "campaign194.json": "be824229ce5f43cae53a176ffa6b458f0c880eb98dae63cda347476f4e109408",
+    "registration194.json": "3d4b73843fa2a54fdc764e1661e7dd1a78fa7c75125b224655f2dd95f37b4351",
+    "source194.json": "4520ce1507dea0556552cc0a047e0d3dff46feb51c09c558dee179fd882de0c9",
+    "preflight194.json": "f6b36bea56a8176a838b4ba70d62b02c68c8e05cb712ec64c18c7d26ba114a6c",
+    "source193.json": "771149a60b54ffff4d04b12f325cc2dcec1c69edaf361342e932ca2537dc9663",
+    "campaign194.py": "df11592e99e56dd158e6244bcbb36a7f35c9dd29638ec1247cdec1787efcfa65",
+    "campaign193.py": "bf73482bbcdfd1b71e91c6b24fc12d77324d79246087274916b0cf1ab71f2efc",
+    "policy193.py": "0e33c4bf161a85cfd2c9b114d492d15bbad1d0f2e470c61133e39abebb314aea",
+    "audit193.py": "591c566fba198b1a5efe060621f208eb953a00e192d511adb06d2bbceb986e1a",
+    "archive193.py": "30ba67cf5bb203203e4419b38e3693f3fe5802e6b8c6db7c1740c9a69b2413e2",
+    "lineage194.py": "d7e47530dcf08e9a4bf84c1bb18b7fae48c85725e30e1f9dd00d8f92579b00dc",
+    "phase_geometry141.py": "587cbc504407723be7e7ae4cacb8304b1cfcbda2eea05cb05fe8d1b4d1eeef9d",
+    "frozen_worker.py": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+    "worker.py": "c49b127df9894ad9cf5c0a84447d49413ce2055d73da0e103a82e3258b9381fe",
+    "li64_nominal.npz": "3c05938e0b499bbb8a26ee15d8cdae934248cfe65399b2020044a0558f7eef0b",
+    "li64_evaluation.npz": "45e08ee0272103b5dba44f03a475238d12685e474cec39d848d51b9c70eeee7f",
+    "li64_parent.json": "4820900f11150eba5357a40e6490d7f0fd1cf0c1acdfad1ae045a0fcb1eb8e7c",
+    "selected_source_pairs_receipt.json": "3025df4da8854c128bce96311a461d7d19c1a43b8953fc9f814245f0a3db8e00",
+    "nominal_roster.json": "03a300601809d0d3be183d315615e8d9dbf9f1f870879ebfe62ea1b2436e7a56",
+    "e141_published.zip": "eb0ab7ee0959afacb938d2e99abfedaa0c899d8db2891cdc7883ef4b662a9b53",
+    "e142_published.zip": "4e2432090c37581ddf41a17ab1508f15d7819e289c22acdd355f00d691daf340"
+  },
+  "specification": {
+    "blocks": 1,
+    "panels": 48,
+    "panel_seed": 196001,
+    "fixture_seed": 19601,
+    "generator": "Frozen nominal panel procedure, PCG64, first 48 unique whole memberships outside historical aliases",
+    "initial": 12,
+    "final": 40,
+    "early_inclusive": [
+      13,
+      20
+    ],
+    "paths": 288,
+    "starting": 3456,
+    "adaptive": 8064,
+    "counted": 11520,
+    "rows": 281,
+    "relaxations": 562,
+    "elements": [
+      "Al",
+      "Co",
+      "Cr",
+      "Cu",
+      "Fe",
+      "Mn",
+      "Ni",
+      "Si"
+    ],
+    "sites_per_parent": 64,
+    "mesh": [
+      3,
+      3,
+      3
+    ],
+    "parent_order": [
+      "bcc",
+      "fcc"
+    ],
+    "reward": "Negative 1000 times the smaller signed parent formation energy in eV/atom",
+    "units": "meV/atom",
+    "readability": "One FCC-like and one BCC-like relaxed geometry and unequal energies. Tied, same-class and unresolved pairs remain eligible with flag zero.",
+    "vec_threshold": 8.125,
+    "blend_count": 6,
+    "arms": [
+      "recipe_ei",
+      "residual_selected_vec",
+      "masked_vec",
+      "initial_only",
+      "exchanged_initial_only",
+      "delayed_initial_only"
+    ],
+    "delay_before_decision": 21,
+    "readouts": {
+      "recipe_ei": "none",
+      "residual_selected_vec": "none",
+      "masked_vec": "after each payment",
+      "initial_only": "starting twelve before decision 13",
+      "exchanged_initial_only": "within-group exchange of starting twelve before decision 13",
+      "delayed_initial_only": "original starting twelve before decision 21"
+    },
+    "adaptive_readouts": [
+      "masked_vec"
+    ],
+    "model": "Frozen residual selection, scalar EI, censored nominal VEC surfaces, scalar incumbent, blend k/(k+6) and canonical ties",
+    "activity": {
+      "minimum_moved": 4,
+      "minimum_fraction": 0.2,
+      "minimum_joint": 5,
+      "minimum_panels": 36
+    },
+    "activity_history": "Intact initial-only history determines attribution. Exchanged initial-only history is diagnostic. Denominator is every composition paid before the decision.",
+    "contrasts": [
+      [
+        "initial_only",
+        "masked_vec"
+      ],
+      [
+        "recipe_ei",
+        "initial_only"
+      ],
+      [
+        "residual_selected_vec",
+        "initial_only"
+      ],
+      [
+        "exchanged_initial_only",
+        "initial_only"
+      ],
+      [
+        "delayed_initial_only",
+        "initial_only"
+      ]
+    ],
+    "primary": "Count-40 initial-only minus continuous confirmed regret",
+    "bootstrap": {
+      "seed": 196,
+      "draws": 30000,
+      "panels": 48,
+      "family": 10,
+      "quantiles": [
+        0.0025,
+        0.9975
+      ],
+      "method": "linear"
+    },
+    "interval": "One PCG64 whole-panel stream for all six arms and both endpoints, with a separate two-sided 99.5% percentile interval for each contrast",
+    "practical": "Both property-control mean gains at least 20 and both adjusted lower bounds strictly positive",
+    "retention": "Practical benefit and adjusted initial-only minus continuous upper bound strictly below 20",
+    "material_loss": "Adjusted initial-only minus continuous lower bound strictly above 20",
+    "placement": "Positive adjusted exchange-minus-intact lower bound and sufficient intact-history activity",
+    "timing": "Positive adjusted delayed-minus-immediate lower bound supports earlier access",
+    "severe_miss": "Terminal regret strictly above 100. Four paired categories contribute their difference sums divided by 48.",
+    "attainment": "First confirmed regret at or below 20 from count 12, or unachieved by 40",
+    "stopping": "One accepted block consumes the slot. Complete every path without interim stopping or replacement. Withhold efficacy after execution or audit failure."
+  },
+  "assets": {
+    "campaign195.py": "e195/campaign.py",
+    "campaign194.py": "e195/campaign194.py",
+    "campaign193.py": "e195/campaign193.py",
+    "preflight195.py": "e195/preflight.py",
+    "verify195.py": "e195/verify.py",
+    "analyze195.py": "e195/analyze.py",
+    "policy193.py": "e195/policy193.py",
+    "audit193.py": "e195/audit193.py",
+    "archive193.py": "e195/archive193.py",
+    "lineage194.py": "e195/lineage194.py",
+    "phase_geometry141.py": "e195/phase_geometry141.py",
+    "frozen_worker.py": "e195/frozen_worker.py",
+    "worker.py": "e195/worker.py",
+    "li64_nominal.npz": "e195/li64_nominal.npz",
+    "li64_evaluation.npz": "e195/li64_evaluation.npz",
+    "li64_parent.json": "e195/li64_parent.json",
+    "selected_source_pairs_receipt.json": "e195/selected_source_pairs_receipt.json",
+    "nominal_roster.json": "e141/nominal_roster_receipt.json",
+    "registration195.json": "e195/registration.json",
+    "source195.json": "e195/source_receipt.json",
+    "preflight195.json": "e195/preflight.json",
+    "summary195.json": "e195/summary.json",
+    "execution195.json": "e195/execution_receipt.json",
+    "registration194.json": "e194/registration.json",
+    "source194.json": "e194/source_receipt.json",
+    "preflight194.json": "e194/preflight.json",
+    "execution194.json": "e194/execution_receipt.json",
+    "source193.json": "e193/source_receipt.json",
+    "execution193.json": "e193/execution_receipt.json",
+    "campaign193.json": "e193/campaign.json",
+    "campaign194.json": "e194/campaign.json",
+    "campaign195.json": "e195/campaign.json",
+    "e141_registration.json": "e142/e141_registration_receipt.json",
+    "e142_registration.json": "e142/original_registration_receipt.json",
+    "e141_headroom_gate.json": "e142/e141_headroom_gate_receipt.json",
+    "e141_published.zip": "e141/published_archive.zip",
+    "e142_published.zip": "e142/published_archive.zip",
+    "bank147_nominal.npz": "e194/bank147_nominal.npz",
+    "bank147_parent.json": "e194/bank147_parent.json",
+    "bank157_nominal.npz": "e194/bank157_nominal.npz",
+    "bank157_parent.json": "e194/bank157_parent.json",
+    "e141_nominal.npz": "e194/e141_nominal.npz",
+    "e142_nominal.npz": "e194/e142_nominal.npz",
+    "e195_published.zip": "e195/published_archive.zip",
+    "archive_references195.json": "e195/archive_references.json",
+    "publisher196.py": "local:E196-verified-publisher-csv/publisher196.py",
+    "publisher196_ordinals.json": "local:E196-verified-publisher-csv/publisher196_ordinals.json"
+  }
+}

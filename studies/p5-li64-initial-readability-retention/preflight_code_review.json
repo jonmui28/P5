@@ -1,0 +1,36 @@
+{
+  "verdict": {
+    "verdict": "revise",
+    "findings": [
+      "The local preflight cannot reach its checks. Importing `preflight195.py` loads `lineage194.py`, which imports `EXCHANGE` and `fresh` from `campaign.py`. The supplied E196 module exports neither name. This failure occurs before `preflight.main()` can write a failure receipt.",
+      "`preflight194.json` is present in the supplied asset inventory and is required by `parent.draw()`, but is absent from `campaign.RUNTIME`. The exact inventory comparison in `pins()` therefore fails even after the import is repaired.",
+      "`historical()` checks every historical membership digest against the canonical composition tuples. E193 recorded `fingerprint(sorted(start))` over integer site indices. The current check rejects a valid E193 transcript before the fresh panels can be selected.",
+      "The fresh draw is deterministic and uses nominal inputs. The only full policy replays in preflight use E194 histories or fabricated rewards and flags. However, the 48-panel freeze remains in memory while `source()` reads the evaluator and tabulates fresh-panel readability. The first on-disk record of that freeze is written afterward.",
+      "The composition join checks reordered evaluator features and rewards, but never checks the reordered `structure` array against the reconstructed labels. `Evaluator.load()` uses raw row order. Equal rewards can therefore mask a row-order discrepancy in the readability check."
+    ],
+    "requested_changes": [
+      "Export the two E194 compatibility names from the E196 `campaign.py`, preserving the pinned historical modules. Add `preflight194.json` to `RUNTIME` so the inventory check and file digest checks cover the staged dependency.",
+      "Validate each historical digest using its producer’s encoding. For E193, verify the sorted-index digest and reconcile the 24 memberships with the frozen reserved panels. Then convert all experiments’ starts to unordered composition tuples for exclusion.",
+      "Write a create-once freeze receipt immediately after the nominal draw and before opening the evaluator for source reconstruction. On rerun, require exact agreement with the existing receipt. Bind its digest into the preflight result and use those recorded memberships for the panel census.",
+      "Since the active evaluator indexes raw rows, require the composition join to yield the identity permutation. Check both `y` and `structure` against the source reconstruction in that order. Exercise the check with a fabricated pair of equal-reward rows with different readability."
+    ],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "cc31ec409c41de13c159d273c6779c28ce5c4c2522ae54a5ec352fb49d41c687",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"revise\",\n  \"findings\": [\n    \"The local preflight cannot reach its checks. Importing `preflight195.py` loads `lineage194.py`, which imports `EXCHANGE` and `fresh` from `campaign.py`. The supplied E196 module exports neither name. This failure occurs before `preflight.main()` can write a failure receipt.\",\n    \"`preflight194.json` is present in the supplied asset inventory and is required by `parent.draw()`, but is absent from `campaign.RUNTIME`. The exact inventory comparison in `pins()` therefore fails even after the import is repaired.\",\n    \"`historical()` checks every historical membership digest against the canonical composition tuples. E193 recorded `fingerprint(sorted(start))` over integer site indices. The current check rejects a valid E193 transcript before the fresh panels can be selected.\",\n    \"The fresh draw is deterministic and uses nominal inputs. The only full policy replays in preflight use E194 histories or fabricated rewards and flags. However, the 48-panel freeze remains in memory while `source()` reads the evaluator and tabulates fresh-panel readability. The first on-disk record of that freeze is written afterward.\",\n    \"The composition join checks reordered evaluator features and rewards, but never checks the reordered `structure` array against the reconstructed labels. `Evaluator.load()` uses raw row order. Equal rewards can therefore mask a row-order discrepancy in the readability check.\"\n  ],\n  \"requested_changes\": [\n    \"Export the two E194 compatibility names from the E196 `campaign.py`, preserving the pinned historical modules. Add `preflight194.json` to `RUNTIME` so the inventory check and file digest checks cover the staged dependency.\",\n    \"Validate each historical digest using its producer’s encoding. For E193, verify the sorted-index digest and reconcile the 24 memberships with the frozen reserved panels. Then convert all experiments’ starts to unordered composition tuples for exclusion.\",\n    \"Write a create-once freeze receipt immediately after the nominal draw and before opening the evaluator for source reconstruction. On rerun, require exact agreement with the existing receipt. Bind its digest into the preflight result and use those recorded memberships for the panel census.\",\n    \"Since the active evaluator indexes raw rows, require the composition join to yield the identity permutation. Check both `y` and `structure` against the source reconstruction in that order. Exercise the check with a fabricated pair of equal-reward rows with different readability.\"\n  ],\n  \"unresolved_questions\": []\n}"
+  }
+}

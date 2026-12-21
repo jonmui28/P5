@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 195: Do twelve initial structural readouts protect Li64 search against severe misses?](0195-p5-li64-readability-timing.md)
+[Experiment 196: Do twelve initial structural readouts retain the benefit of continuous access on fresh Li64 panels?](0196-p5-li64-initial-readability-retention.md)
 
 Recorded status: `science_complete`.
 

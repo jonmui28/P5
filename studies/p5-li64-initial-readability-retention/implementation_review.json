@@ -1,0 +1,31 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "Preflight and verification now use the same 55-file inventory, including `panel_freeze.json`. The recorded fixture passed with the complete inventory and rejected both an omitted freeze and altered freeze bytes.",
+      "The pinned publisher receipt binds all 562 calculation IDs to their zero-based record positions in the original CSV. Preflight also checked all 562 initial structures for a finite, nonsingular 3×3 lattice and 64 finite fractional-coordinate triples. The fixtures rejected malformed geometries and an altered ordinal receipt.",
+      "The inherited `archive_references195.json` and the generated E196 `archive_references.json` have distinct names. The restoration fixture recovered all 55 registered inputs from 52 bundled files and three linked archives.",
+      "The six arms share 48 fresh starting memberships outside the 72 historical memberships. The timing fixture reproduced recipe EI through decision 20 and released the same 12 starting flags before decision 21. The historical control regrets support the 20 meV/atom headroom criterion at both endpoints.",
+      "The single block covers 288 trajectories, 3,456 starting observations and 8,064 adaptive observations. The recorded time, memory and destination storage checks cover that budget. The post-run audit reconstructs every paid choice and all ten paired contrasts before efficacy reporting. Retention remains a count-40 conclusion about this fixed archive."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "38d2d3cd3c5cb37e4fe77c1171b8881911c84d48edc5e62b764071189589bb42",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"Preflight and verification now use the same 55-file inventory, including `panel_freeze.json`. The recorded fixture passed with the complete inventory and rejected both an omitted freeze and altered freeze bytes.\",\n    \"The pinned publisher receipt binds all 562 calculation IDs to their zero-based record positions in the original CSV. Preflight also checked all 562 initial structures for a finite, nonsingular 3×3 lattice and 64 finite fractional-coordinate triples. The fixtures rejected malformed geometries and an altered ordinal receipt.\",\n    \"The inherited `archive_references195.json` and the generated E196 `archive_references.json` have distinct names. The restoration fixture recovered all 55 registered inputs from 52 bundled files and three linked archives.\",\n    \"The six arms share 48 fresh starting memberships outside the 72 historical memberships. The timing fixture reproduced recipe EI through decision 20 and released the same 12 starting flags before decision 21. The historical control regrets support the 20 meV/atom headroom criterion at both endpoints.\",\n    \"The single block covers 288 trajectories, 3,456 starting observations and 8,064 adaptive observations. The recorded time, memory and destination storage checks cover that budget. The post-run audit reconstructs every paid choice and all ten paired contrasts before efficacy reporting. Retention remains a count-40 conclusion about this fixed archive.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

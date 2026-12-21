@@ -997,3 +997,10 @@ E194 audited 120 fresh Li64 paths on 24 matched panels. Exchanged minus intact r
 E195 audited 120 new paths and 120 E194 references on 24 matched Li64 panels. Initial-only minus continuous regret at count 40 was -2.88 [-45.00, +39.24] meV/atom with a simultaneous 95% interval. The initial-only retention assessment was unresolved. Severe misses occurred on 0 initial-only and 0 continuous panels. These results concern starting-panel variation on one fixed calculated archive.
 
 [Numbered report](experiments/0195-p5-li64-readability-timing.md)
+
+
+## Experiment 196 closed
+
+E196 audited 288 trajectories on 48 fresh matched Li64 panels. Initial-only minus continuous regret at count 40 was +1.14 [-4.12, +10.62] meV/atom with an adjusted 99.5% interval. The retention assessment was retained. The timing assessment was unresolved. Inference covers starting-panel variation on this fixed calculated archive.
+
+[Numbered report](experiments/0196-p5-li64-initial-readability-retention.md)

@@ -1,0 +1,76 @@
+{
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 204 found no registered practical advantage from retraining PIMA after each paid scan. Neither material met the joint success criterion at either endpoint. None of the 12 estimated gains reached the registered 0.05 eV margin.",
+        "evidence_ids": [
+          "p5-e204-audited"
+        ]
+      },
+      {
+        "claim": "Experiment 204 refitted both neural stages on acquired pairs using matched starting panels, original per-panel seeds and equal site budgets. The intact frozen and retrained arms shared the count-12 fit. Experiment 125 supplied archived data, seeds and comparator paths. Experiment 204 conducted the retraining test. All 24 trajectories per material were completed and verified.",
+        "evidence_ids": [
+          "p5-e204-audited"
+        ]
+      },
+      {
+        "claim": "On Ba–Cu–S at 300 °C, retraining improved over frozen PIMA by 0.0307 eV early (counts 13–20, simultaneous interval 0.0052 to 0.0783 eV) and 0.0223 eV at count 40 (−0.0331 to 0.0726 eV). The early improvement was distinguishable from zero, but its practical magnitude remains uncertain. Against recipe EI, retraining was worse early by 0.0663 eV and worse at count 40 by 0.0073 eV.",
+        "evidence_ids": [
+          "p5-e204-audited"
+        ]
+      },
+      {
+        "claim": "On Cr–Mn–O at 700 °C, retraining versus frozen PIMA yielded −0.0064 eV early (−0.0322 to 0.0129 eV) and +0.0065 eV at count 40 (−0.0679 to 0.0819 eV). Against recipe EI, gains were −0.0017 eV early and +0.0447 eV at count 40. The latter interval spanned −0.0164 to 0.1090 eV.",
+        "evidence_ids": [
+          "p5-e204-audited"
+        ]
+      },
+      {
+        "claim": "Correct pairing showed no clear independent benefit over reassigned pairing. Early and terminal gains were −0.0030 and +0.0170 eV on Ba–Cu–S, and +0.0052 and +0.0096 eV on Cr–Mn–O. All four intervals included zero. The reassignment control passed its activity checks at both endpoints on both maps, and both reassignment and refitting frequently changed acquisition choices.",
+        "evidence_ids": [
+          "p5-e204-audited"
+        ]
+      },
+      {
+        "claim": "The archived comparators provide descriptive context. At count 40, retrained PIMA recorded 0.0991 eV on Ba–Cu–S and 0.0989 eV on Cr–Mn–O. Corresponding wafer-aware recipe EI values were 0.0483 and 0.0722 eV, frozen PCA values were 0.1119 and 0.0620 eV, and autoencoder values were 0.1019 and 0.1581 eV.",
+        "evidence_ids": [
+          "p5-e204-audited"
+        ]
+      },
+      {
+        "claim": "This was a completed retrospective replay of measured HTEM data, with no new laboratory measurements. Budgets counted sites. On Cr–Mn–O, 14 of 24 retrained trajectories and 8 of 24 frozen trajectories revisited a composition at another site. Ba–Cu–S had no repeated composition coordinates.",
+        "evidence_ids": [
+          "p5-e204-audited"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The 95% familywise intervals used 30,000 matched-start bootstrap draws across 12 comparisons with each material map fixed. They describe starting-panel uncertainty within these archives and cannot establish performance across wafers or materials.",
+      "Six of the 12 intervals still allowed a gain of at least 0.05 eV, including both terminal retraining-versus-frozen comparisons. Failure to meet the registered criterion does not establish equivalence or rule out useful retraining effects.",
+      "The most decision-relevant open question is whether a terminal gain of at least 0.05 eV over frozen PIMA and recipe EI would persist with correctly paired data. More precise matched comparisons and independent wafer evidence would be needed to establish that benefit. No additional experiment is authorized."
+    ],
+    "competing_explanations": [
+      "Retraining may extract useful information early on Ba–Cu–S, or it may partly compensate for a weak frozen representation while still trailing recipe EI. A sustained advantage over both comparators would distinguish these explanations.",
+      "The favorable terminal estimate against recipe EI on Cr–Mn–O could reflect a delayed retraining benefit or variation among starting panels. The much smaller gain over frozen PIMA and wide terminal intervals leave both explanations open.",
+      "Changing pair assignments may alter acquisition paths without materially improving outcomes. A reproducible advantage of intact pairing over active reassignment would support a pairing-specific benefit.",
+      "Different rates of revisiting compositions could contribute to the Cr–Mn–O results. Comparisons accounting for distinct composition coverage would help separate that influence from the effect of retraining."
+    ]
+  },
+  "invocation": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 3,
+    "provider": "codex",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "c3a2e261b35fd73dd5a4d74c301fcb800d84b6eb319b281c02249575e2ccf5a6",
+    "web_search": "disabled",
+    "input_sha256": "d7faecb9e3a6d13bca2f0d74fd65db5931472bc899f5dbb6f697e60e3c5d32ce",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\"findings\":[{\"claim\":\"Experiment 204 found no registered practical advantage from retraining PIMA after each paid scan. Neither material met the joint success criterion at either endpoint. None of the 12 estimated gains reached the registered 0.05 eV margin.\",\"evidence_ids\":[\"p5-e204-audited\"]},{\"claim\":\"Experiment 204 refitted both neural stages on acquired pairs using matched starting panels, original per-panel seeds and equal site budgets. The intact frozen and retrained arms shared the count-12 fit. Experiment 125 supplied archived data, seeds and comparator paths. Experiment 204 conducted the retraining test. All 24 trajectories per material were completed and verified.\",\"evidence_ids\":[\"p5-e204-audited\"]},{\"claim\":\"On Ba–Cu–S at 300 °C, retraining improved over frozen PIMA by 0.0307 eV early (counts 13–20, simultaneous interval 0.0052 to 0.0783 eV) and 0.0223 eV at count 40 (−0.0331 to 0.0726 eV). The early improvement was distinguishable from zero, but its practical magnitude remains uncertain. Against recipe EI, retraining was worse early by 0.0663 eV and worse at count 40 by 0.0073 eV.\",\"evidence_ids\":[\"p5-e204-audited\"]},{\"claim\":\"On Cr–Mn–O at 700 °C, retraining versus frozen PIMA yielded −0.0064 eV early (−0.0322 to 0.0129 eV) and +0.0065 eV at count 40 (−0.0679 to 0.0819 eV). Against recipe EI, gains were −0.0017 eV early and +0.0447 eV at count 40. The latter interval spanned −0.0164 to 0.1090 eV.\",\"evidence_ids\":[\"p5-e204-audited\"]},{\"claim\":\"Correct pairing showed no clear independent benefit over reassigned pairing. Early and terminal gains were −0.0030 and +0.0170 eV on Ba–Cu–S, and +0.0052 and +0.0096 eV on Cr–Mn–O. All four intervals included zero. The reassignment control passed its activity checks at both endpoints on both maps, and both reassignment and refitting frequently changed acquisition choices.\",\"evidence_ids\":[\"p5-e204-audited\"]},{\"claim\":\"The archived comparators provide descriptive context. At count 40, retrained PIMA recorded 0.0991 eV on Ba–Cu–S and 0.0989 eV on Cr–Mn–O. Corresponding wafer-aware recipe EI values were 0.0483 and 0.0722 eV, frozen PCA values were 0.1119 and 0.0620 eV, and autoencoder values were 0.1019 and 0.1581 eV.\",\"evidence_ids\":[\"p5-e204-audited\"]},{\"claim\":\"This was a completed retrospective replay of measured HTEM data, with no new laboratory measurements. Budgets counted sites. On Cr–Mn–O, 14 of 24 retrained trajectories and 8 of 24 frozen trajectories revisited a composition at another site. Ba–Cu–S had no repeated composition coordinates.\",\"evidence_ids\":[\"p5-e204-audited\"]}],\"uncertainties\":[\"The 95% familywise intervals used 30,000 matched-start bootstrap draws across 12 comparisons with each material map fixed. They describe starting-panel uncertainty within these archives and cannot establish performance across wafers or materials.\",\"Six of the 12 intervals still allowed a gain of at least 0.05 eV, including both terminal retraining-versus-frozen comparisons. Failure to meet the registered criterion does not establish equivalence or rule out useful retraining effects.\",\"The most decision-relevant open question is whether a terminal gain of at least 0.05 eV over frozen PIMA and recipe EI would persist with correctly paired data. More precise matched comparisons and independent wafer evidence would be needed to establish that benefit. No additional experiment is authorized.\"],\"competing_explanations\":[\"Retraining may extract useful information early on Ba–Cu–S, or it may partly compensate for a weak frozen representation while still trailing recipe EI. A sustained advantage over both comparators would distinguish these explanations.\",\"The favorable terminal estimate against recipe EI on Cr–Mn–O could reflect a delayed retraining benefit or variation among starting panels. The much smaller gain over frozen PIMA and wide terminal intervals leave both explanations open.\",\"Changing pair assignments may alter acquisition paths without materially improving outcomes. A reproducible advantage of intact pairing over active reassignment would support a pairing-specific benefit.\",\"Different rates of revisiting compositions could contribute to the Cr–Mn–O results. Comparisons accounting for distinct composition coverage would help separate that influence from the effect of retraining.\"]}"
+  }
+}

@@ -205,3 +205,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 201 | [Do chemical distance and swap count separately affect initial Li64 readability?](0201-p5-li64-matched-readability-exchanges.md) | science_complete |
 | 202 | [Does paid AFLOW volume help select composition interactions for optimization?](0202-p5-aflow-paid-volume-interaction-selection.md) | science_complete |
 | 203 | [Does retraining PIMA after every measurement improve composition optimization?](0203-p5-adaptive-pima-retraining.md) | science_complete |
+| 204 | [Does retraining PIMA after every measurement improve optimization on measured XRD archives?](0204-p5-adaptive-pima-measured-xrd.md) | science_complete |

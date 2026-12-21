@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 203: Does retraining PIMA after every measurement improve composition optimization?](0203-p5-adaptive-pima-retraining.md)
+[Experiment 204: Does retraining PIMA after every measurement improve optimization on measured XRD archives?](0204-p5-adaptive-pima-measured-xrd.md)
 
 Recorded status: `science_complete`.
 

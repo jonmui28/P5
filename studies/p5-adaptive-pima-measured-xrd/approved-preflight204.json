@@ -1,0 +1,873 @@
+{
+  "experiment": 204,
+  "torch": "2.5.1",
+  "torch_threads": 1,
+  "hostname": "node11.cl.upenn.edu",
+  "validation_job": "194344",
+  "e125_parity": {
+    "experiment": 204,
+    "input_sha256": "bf4c8a875c80797b9976bcc9844e8a256c385a0862120b2a76adb80bbff33d98",
+    "torch_version": "2.5.1",
+    "numpy_version": "1.26.4",
+    "scipy_version": "1.17.1",
+    "host": "node11.cl.upenn.edu",
+    "torch_cpu_capability": "AVX512",
+    "reference_sha256": "24e9d8d6106e4356a1bd8a7e3e45bc20dc06ac64c18b7b2a7fee9e4d66f4eafe",
+    "cases": {
+      "crmno_a_700": {
+        "historical_paths_verified": 144,
+        "historical_choices_verified": 4032,
+        "exact_historical_paths_by_arm": {
+          "composition": 24,
+          "composition_context": 24,
+          "recipe_autoencoder": 24,
+          "pca": 24,
+          "pima": 24,
+          "pima_rotated": 24
+        },
+        "historical_path_tie_diagnostics_by_trial": {},
+        "archived_initial_donor_assignments_verified": 288,
+        "archived_fixed_donors_due_to_singletons": 0,
+        "initial_neural_parity_refits": {
+          "0": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "1": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "2": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "3": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "4": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "5": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "6": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "7": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "8": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "9": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "10": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "11": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "12": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "13": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "14": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "15": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "16": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "17": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "18": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "19": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "20": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "21": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "22": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "23": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          }
+        }
+      },
+      "bacus_a_300": {
+        "historical_paths_verified": 144,
+        "historical_choices_verified": 4032,
+        "exact_historical_paths_by_arm": {
+          "composition": 24,
+          "composition_context": 24,
+          "recipe_autoencoder": 24,
+          "pca": 24,
+          "pima": 24,
+          "pima_rotated": 24
+        },
+        "historical_path_tie_diagnostics_by_trial": {},
+        "archived_initial_donor_assignments_verified": 288,
+        "archived_fixed_donors_due_to_singletons": 0,
+        "initial_neural_parity_refits": {
+          "0": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "1": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "2": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "3": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "4": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "5": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "6": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "7": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "8": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "9": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "10": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "11": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "12": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "13": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "14": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "15": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "16": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "17": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "18": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "19": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "20": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "21": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "22": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          },
+          "23": {
+            "frozen_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            },
+            "adaptive_reassigned_pima": {
+              "e203_implementation_matches_local_e125": true,
+              "archived_embedding_exact": true,
+              "max_abs_archive_embedding_delta": 0.0,
+              "archived_first_choice_exact": true,
+              "teacher_student_changed": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "core_boundary_checks": {
+    "e125_one_fit_exact_parity": true,
+    "paid_histories_checked": [
+      12,
+      13,
+      14
+    ],
+    "same_history_rotated_fits_checked": [
+      12,
+      13
+    ],
+    "last_paid_row_used_in_terminal_refit": true,
+    "unpaid_target_scan_mutation_preserves_initial_choice": true,
+    "starting_order_mutation_preserves_embedding": true,
+    "both_training_stages_change_parameters": true,
+    "full_steps_per_training_stage": 500,
+    "synthetic_fixture_seconds_per_double_fit": 0.9588148146867752
+  },
+  "measured_shape_checks": {
+    "shape": [
+      132,
+      661
+    ],
+    "fabricated_only": true,
+    "permuted_paid_order_and_unpaid_scan_reward_mutation_same_fit_and_proposal": true,
+    "duplicate_composition_rows_retained": true,
+    "within_wafer_donors_and_singleton_checked": true,
+    "timing": [
+      {
+        "paid": 12,
+        "seconds": 1.0344266016036272,
+        "steps_per_stage": 500
+      },
+      {
+        "paid": 20,
+        "seconds": 1.057659912854433,
+        "steps_per_stage": 500
+      },
+      {
+        "paid": 30,
+        "seconds": 1.0898577719926834,
+        "steps_per_stage": 500
+      },
+      {
+        "paid": 40,
+        "seconds": 1.1107528079301119,
+        "steps_per_stage": 500
+      }
+    ],
+    "projected_seconds_per_four_trial_shard": 386.54197715967894,
+    "process_peak_kib": 3184880
+  }
+}

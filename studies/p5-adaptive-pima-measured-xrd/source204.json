@@ -1,0 +1,148 @@
+{
+  "experiment": 204,
+  "source": "Archived measured HTEM composition, XRD, and optical band-gap records",
+  "scope": "Fixed-composition search within each of two archived HTEM pools. The original XRD intensities were converted to 661-channel per-scan sign-preserving square-root absolute-area-normalized fingerprints by E125. This preparation preserves those fingerprints and all original arrays.",
+  "source_urls": {
+    "htem_catalog": "https://data.nlr.gov/submissions/75",
+    "htem_infrastructure_and_data_license": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8672147/"
+  },
+  "source_pins": {
+    "starts": {
+      "path": "p5-e124-latent/inputs.npz",
+      "sha256": "0dac15c2eebd6fc2bdaf0b948db88ac8065e09c46af064f4a4f9693a7620ec2b"
+    },
+    "ba": {
+      "path": "p5-adaptive-80-86/e83/private/bacus_7wafer_canonical.npz",
+      "sha256": "5a302cc035c55801f79518e8bd5ec1dbac49e0a107e0f16f5ee6125a60977b86"
+    },
+    "cr": {
+      "path": "p5-e123-xrd-rerank/crmno.npz",
+      "sha256": "98315a642dfdc794efaed232a99bd4239ea6f611f25608e484875cd20236b551"
+    }
+  },
+  "e125_assembled_sha256": "7634b66b95bd2de55bd5a6d876b01e5eaead1354a97ed374a06ba4d00adc832d",
+  "published_e125_archive": "p5-experiment-0125-p5-frozen-property-free-pima.zip",
+  "published_e125_sha256": "321bfcaa02d218f1d95fdb0af163841500aa10380e4b081c235979285a3c4622",
+  "published_e125_result_tar_sha256": "7dcbb33384f1d768ae4405a0a034f5e59a5b018618288d1fb9898702da1501c7",
+  "published_e125_code_sha256": {
+    "encoder.py": "538ded9bad4cf6787ac8dcac78f6b7bd5804f94acd1ff943c647ee62cf33be32",
+    "worker.py": "d258402a65df6063c12acaa6ed140a9162803218833b2ae530e1fff02b970a66",
+    "prepare_inputs.py": "fa819081cbf978eec72aaa5ae24654167aea0348f8ebf22fad2ec8c95e87b2d6"
+  },
+  "reconstructed_input_sha256": "bf4c8a875c80797b9976bcc9844e8a256c385a0862120b2a76adb80bbff33d98",
+  "historical_reference_sha256": "24e9d8d6106e4356a1bd8a7e3e45bc20dc06ac64c18b7b2a7fee9e4d66f4eafe",
+  "exact_e125_measured_array_match": true,
+  "archived_start_and_donor_assignments_verified": 48,
+  "archived_site_and_assay_histories_verified": 288,
+  "new_physical_measurements": 0,
+  "new_materials_calculations": 0,
+  "wafer_library_ids": {
+    "crmno_a_700": [
+      6837,
+      6959,
+      7213
+    ],
+    "bacus_a_300": [
+      10037,
+      10038,
+      10044
+    ]
+  },
+  "duplicate_unordered_start_memberships": {
+    "crmno_a_700": 0,
+    "bacus_a_300": 0
+  },
+  "arrays": {
+    "crmno_a_700_x": {
+      "shape": [
+        132,
+        3
+      ],
+      "dtype": "float64",
+      "array_sha256": "b4a2825a40622b7a994c62c1e9e48f798cc3a79e010030d041b6b82dc47e078f"
+    },
+    "crmno_a_700_y": {
+      "shape": [
+        132
+      ],
+      "dtype": "float64",
+      "array_sha256": "33525ef836708810eeb3933d85643b65116e405bafbb9a18c56debc515c2b792"
+    },
+    "crmno_a_700_ids": {
+      "shape": [
+        132
+      ],
+      "dtype": "int64",
+      "array_sha256": "8d5bfada591303b05d8faf074cfd128c697fac40f5b07c1fd63df003a86af6d0"
+    },
+    "crmno_a_700_g": {
+      "shape": [
+        132
+      ],
+      "dtype": "int64",
+      "array_sha256": "3ddfcc4519adc2a75961ccff3c324e21879e7b23c141b313fe92d99a60915c2e"
+    },
+    "crmno_a_700_starts": {
+      "shape": [
+        24,
+        12
+      ],
+      "dtype": "int64",
+      "array_sha256": "ffabe59b825e81c22e84b0555716cc069994137d8ce78a4abc89f28629c65653"
+    },
+    "crmno_a_700_spectra": {
+      "shape": [
+        132,
+        661
+      ],
+      "dtype": "float64",
+      "array_sha256": "90b38a1097b12f57d945f86fb8fa51a316d9b86485041a3f31197aefccd30f0b"
+    },
+    "bacus_a_300_x": {
+      "shape": [
+        132,
+        3
+      ],
+      "dtype": "float64",
+      "array_sha256": "e5aae8f2a02b51482d13005d55bdba388d6235b7c490f1868192a4e552b16122"
+    },
+    "bacus_a_300_y": {
+      "shape": [
+        132
+      ],
+      "dtype": "float64",
+      "array_sha256": "9857abcf03aa8e6056cc51a44a9bebde6369d3dbc88eb9bcf6f8957231ebd14e"
+    },
+    "bacus_a_300_ids": {
+      "shape": [
+        132
+      ],
+      "dtype": "int64",
+      "array_sha256": "0c6d0c213cf76fa6c72582ef335a4b79219889e114e12689eb753a5852eea0f6"
+    },
+    "bacus_a_300_g": {
+      "shape": [
+        132
+      ],
+      "dtype": "int64",
+      "array_sha256": "e17305c0851409f6619e36e462480c909c5eefa5ffa4867ac4bac03997948469"
+    },
+    "bacus_a_300_starts": {
+      "shape": [
+        24,
+        12
+      ],
+      "dtype": "int64",
+      "array_sha256": "614d6c6b704e98604cef8f0d9cdde5d236cbba91ab347b561979590419d5fdfd"
+    },
+    "bacus_a_300_spectra": {
+      "shape": [
+        132,
+        661
+      ],
+      "dtype": "float64",
+      "array_sha256": "9f7ee9b44a72c593cde089e492ecdf41637c17334244e4471b6d80478a90ea83"
+    }
+  },
+  "data_boundary": "The packed measured bank remains evaluator-side. Public records are available at HTEM. The historical result-derived reference is in the numbered E125 artifact."
+}

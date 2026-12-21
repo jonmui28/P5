@@ -24,6 +24,12 @@ Use eligible held-out groups to evaluate whether early structural information pr
 
 The repeat-versus-explore optimizer and counted-assay evaluator passed eleven software checks. The fixed-temperature GPSS raw-data audit found one impedance sweep in every one of 167 already-used lots. The audited public calculated sources lacked independent same-specimen repeats. This preflight is archived. Within-composition variation remains an optional modeling assumption for comparing choices of unmeasured compositions. [Preflight and source audit](studies/p5-xrd-repeat-assay-preflight/FINDINGS.md) · [Independent plan review](studies/p5-xrd-repeat-assay-preflight/PLAN_REVIEW.md)
 
+## Experiment 204 closed
+
+Experiment 204 carried out the adaptive PIMA comparison on the two previously used measured HTEM archives. Both audits verified 192 matched campaign replays through count 40. Retraining reduced early mean regret versus frozen PIMA on Ba–Cu–S by 0.0307 eV, with an adjusted 95% interval of 0.0052 to 0.0783 eV. On that archive, retrained PIMA had 0.0663 eV more early regret than composition-only expected improvement, and its adjusted terminal interval excluded a 0.05 eV gain over that baseline. The retraining effect versus frozen PIMA remained unresolved on Cr–Mn–O at both endpoints and on Ba–Cu–S at 40. Neither archive met the joint criterion for a structural optimization gain. The comparisons describe site selection within the two fixed measured archives.
+
+[Numbered report](experiments/0204-p5-adaptive-pima-measured-xrd.md)
+
 ## Experiment 203 closed
 
 Experiment 203 tested whether refitting both stages of PIMA after each paid measurement improves optimization. Across 32 matched starts on eight previously used Synthetic D libraries, retrained PIMA had higher mean regret than frozen PIMA at measurements 13–20 and at 40. The adjusted early interval excludes an improvement of two percentage points of the target range from retraining versus freezing. The terminal interval leaves that size of improvement possible. Correctly paired XRD did improve early regret over the retrained shuffled-XRD control. The registered improvement over composition-only expected improvement was unresolved at both endpoints. The results apply to these simulated libraries.

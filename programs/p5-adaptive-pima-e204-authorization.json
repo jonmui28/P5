@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-adaptive-pima-e204",
+  "predecessor": "p5-adaptive-pima-e203",
+  "authorization": "Researcher requested the same adaptive-PIMA experiment on experimental data. One measured replay only.",
+  "authorized_date": "2026-12-21",
+  "first_experiment": 204,
+  "last_experiment": 204,
+  "max_starts": 1,
+  "max_plan_review_passes": 3,
+  "review_passes": 2,
+  "status": "complete",
+  "next_experiment": null,
+  "jobs": [
+    {
+      "id": "194345",
+      "stage": "one measured replay with twelve Slurm tasks",
+      "submitted_at": "2026-12-21T12:44:52.396630+00:00"
+    }
+  ],
+  "plan_review_sha256": "402e5e35fe20959ab8c4a3ddd552f31d3250e22c45216cabe3c53ccebed4c774",
+  "registration_sha256": "fff1867d818f0715c1419e6ec987eff12e360dcd79e20be80f9b7770fd435cf1",
+  "launch_sha256": "ef782ff14e4dad08c18323499d8bf4aa82215f9f6bcdcf3a34fbd748bb2d09a9",
+  "created_at": "2026-12-21T12:44:49.073625+00:00",
+  "result_status": "science_complete",
+  "report": "experiments/0204-p5-adaptive-pima-measured-xrd.md",
+  "audit_sha256": "197e954fd0f0c8c61e3e34f31a2afceb070375f312fcd4201dfc4b0ec02aa422",
+  "result_sha256": "f06922f35ef3cb9432b8c4359b5cc51abb83a60dbb8553a507af69e710015205"
+}

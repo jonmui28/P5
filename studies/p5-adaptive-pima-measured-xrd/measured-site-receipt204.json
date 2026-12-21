@@ -1,0 +1,66 @@
+{
+  "crmno_a_700": {
+    "site_count": 132,
+    "distinct_exact_mapped_compositions": 128,
+    "duplicate_coordinate_groups": 4,
+    "sites_in_duplicate_groups": 8,
+    "historical_repeated_compositions": {
+      "composition": {
+        "trajectories_with_repeats": 10,
+        "max_repeats": 1
+      },
+      "composition_context": {
+        "trajectories_with_repeats": 13,
+        "max_repeats": 2
+      },
+      "recipe_autoencoder": {
+        "trajectories_with_repeats": 10,
+        "max_repeats": 1
+      },
+      "pca": {
+        "trajectories_with_repeats": 10,
+        "max_repeats": 1
+      },
+      "pima": {
+        "trajectories_with_repeats": 8,
+        "max_repeats": 2
+      },
+      "pima_rotated": {
+        "trajectories_with_repeats": 7,
+        "max_repeats": 1
+      }
+    }
+  },
+  "bacus_a_300": {
+    "site_count": 132,
+    "distinct_exact_mapped_compositions": 132,
+    "duplicate_coordinate_groups": 0,
+    "sites_in_duplicate_groups": 0,
+    "historical_repeated_compositions": {
+      "composition": {
+        "trajectories_with_repeats": 0,
+        "max_repeats": 0
+      },
+      "composition_context": {
+        "trajectories_with_repeats": 0,
+        "max_repeats": 0
+      },
+      "recipe_autoencoder": {
+        "trajectories_with_repeats": 0,
+        "max_repeats": 0
+      },
+      "pca": {
+        "trajectories_with_repeats": 0,
+        "max_repeats": 0
+      },
+      "pima": {
+        "trajectories_with_repeats": 0,
+        "max_repeats": 0
+      },
+      "pima_rotated": {
+        "trajectories_with_repeats": 0,
+        "max_repeats": 0
+      }
+    }
+  }
+}

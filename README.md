@@ -4,6 +4,10 @@ P5 aims to find higher values of one target property in fewer evaluations than c
 
 ## Current status
 
+E197 audited 192 trajectories on 48 matched AFLOW panels. At count 40, mean intact regret was 720.69 meV/atom. Comparator-minus-intact gains with adjusted intervals were -48.60 [-168.39, +77.54] for ordinary EI, +50.10 [-68.24, +175.91] for residual placement and +8.16 [-126.93, +145.50] for exchanged placement. The terminal practical assessment was unresolved and placement attribution was unresolved. The early practical assessment was joint margin excluded and placement attribution was unresolved. Inference covers starting-panel variation on this fixed calculated archive.
+
+- [Numbered report](experiments/0197-p5-aflow-initial-paired-volume-placement.md)
+
 E196 audited 288 trajectories on 48 fresh matched Li64 panels. Initial-only minus continuous regret at count 40 was +1.14 [-4.12, +10.62] meV/atom with an adjusted 99.5% interval. The retention assessment was retained. The timing assessment was unresolved. Inference covers starting-panel variation on this fixed calculated archive.
 
 - [Numbered report](experiments/0196-p5-li64-initial-readability-retention.md)

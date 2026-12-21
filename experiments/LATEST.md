@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 196: Do twelve initial structural readouts retain the benefit of continuous access on fresh Li64 panels?](0196-p5-li64-initial-readability-retention.md)
+[Experiment 197: Does initial paired-volume separation improve AFLOW composition search?](0197-p5-aflow-initial-paired-volume-placement.md)
 
 Recorded status: `science_complete`.
 

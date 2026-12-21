@@ -68,6 +68,12 @@ The retrospective GPSS audit verified the archived encoder and found early optim
 
 Judge feasible plans by their archive, paid information, matched controls, and room for a practical regret gain. A pilot score, coverage diagnostic that the policy can safely handle, forecast score, or next-assay metric cannot veto a feasible campaign. The six-sample rule in E99 missed a measured pool where always using XRD improved regret. Audit false negatives before proposing any diagnostic as a decision rule. Confirmed campaign regret remains the efficacy measure. [Researcher guidance](studies/p5-paid-anchor-portfolio/STEERING.md)
 
+## Experiment 197 closed
+
+E197 audited 192 trajectories on 48 matched AFLOW panels. At count 40, mean intact regret was 720.69 meV/atom. Comparator-minus-intact gains with adjusted intervals were -48.60 [-168.39, +77.54] for ordinary EI, +50.10 [-68.24, +175.91] for residual placement and +8.16 [-126.93, +145.50] for exchanged placement. The terminal practical assessment was unresolved and placement attribution was unresolved. The early practical assessment was joint margin excluded and placement attribution was unresolved. Inference covers starting-panel variation on this fixed calculated archive.
+
+[Numbered report](experiments/0197-p5-aflow-initial-paired-volume-placement.md)
+
 ## Experiment 196 closed
 
 E196 audited 288 trajectories on 48 fresh matched Li64 panels. Initial-only minus continuous regret at count 40 was +1.14 [-4.12, +10.62] meV/atom with an adjusted 99.5% interval. The retention assessment was retained. The timing assessment was unresolved. Inference covers starting-panel variation on this fixed calculated archive.

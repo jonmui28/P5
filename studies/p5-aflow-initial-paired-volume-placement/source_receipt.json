@@ -1,0 +1,139 @@
+{
+  "experiment": 197,
+  "parent_experiment": 146,
+  "policy_parent": 196,
+  "source": "https://github.com/jonmui28/P5/blob/4127979b92c8ccb66a74afe088254423e3275370/artifacts/p5-experiment-0146-p5-aflow-pilot-selector.zip",
+  "commit": "4127979b92c8ccb66a74afe088254423e3275370",
+  "publication_zip": "artifacts/p5-experiment-0146-p5-aflow-pilot-selector.zip",
+  "generated_inputs": {
+    "panel_freeze.json": "Persisted create-once from public composition descriptors and published pilot memberships before evaluator or geometry qualification."
+  },
+  "pins": {
+    "e146_published.zip": "2204802f3fdef6f18d863bd05d5d48a24c0c86c029b2f4563df7e767df858d47",
+    "aflow_nominal.npz": "deb0e7a8200b3b2f119cc8a01da4b37cbc25c725bc1f48d9f7140a84a2ef5c59",
+    "aflow_evaluation.npz": "348e425fa941473b612557e32bc849e0b8da0c87b23717d83982edee5fa2473d",
+    "aflow_full_holdout_parent.json": "780d436a84b560d65574d9feec128a33d29a2f5be8ea643f4bb07f1279e4c97a",
+    "aflow_full_holdout_source_receipt.json": "78eb4b5d7e69ff73eedd9f5285377cf3260c035fd65e312f9dfd0a41167e0638",
+    "aflow_full_holdout_geometry_features.npz": "8ff37eac1e903c9f246a292709660ff17c353425f48595a7e25c2470985d4664",
+    "frozen_worker.py": "169c30e3bcb7aa23f3438a90228d0cd7200fb7de6fdb9901946e50d9a98e9b8e",
+    "policy193.py": "0e33c4bf161a85cfd2c9b114d492d15bbad1d0f2e470c61133e39abebb314aea",
+    "worker.py": "c49b127df9894ad9cf5c0a84447d49413ce2055d73da0e103a82e3258b9381fe",
+    "e164_published.zip": "13f1a3f4f7ffbacca8c2ed9de339e4ba907f12dca9f693ceaf8b73e649774099"
+  },
+  "specification": {
+    "blocks": 1,
+    "rows": 1036,
+    "relaxations": 2072,
+    "raw_records_per_archive": 2074,
+    "prototypes": [
+      201,
+      61
+    ],
+    "panels": 48,
+    "seed": 197,
+    "initial": 12,
+    "final": 40,
+    "early": [
+      13,
+      20
+    ],
+    "paths": 192,
+    "starting": 2304,
+    "adaptive": 5376,
+    "counted": 7680,
+    "panel_sha256": "64cf10e81a6635c67b17e1ac59a1fb46c39dd6d7b3483ad5bb04e89e9bf54963",
+    "generator": "PCG64 nominal maximin, twelve-decimal distances, lowest amended ordinal ties, sorted membership in generation order",
+    "historical_memberships": 120,
+    "historical_sources": [
+      146,
+      154,
+      164
+    ],
+    "skipped": 5,
+    "distinct_start_recipes": 208,
+    "reward": "-1000 times the smaller signed formation enthalpy in eV/atom",
+    "units": "meV/atom",
+    "contrast": "Natural logarithm of relaxed B2 volume per atom divided by relaxed B1 volume per atom",
+    "eligibility": "Retain all 1036 amended recipes including complete-volume unknown/B2. Exclude the two Ce\u2013Mg source records.",
+    "arms": [
+      "ordinary",
+      "residual",
+      "intact",
+      "exchanged"
+    ],
+    "comparators": [
+      "ordinary",
+      "residual",
+      "exchanged"
+    ],
+    "branches": "Sort twelve paid starts by mean periodic group then ordinal. La and Ce have group 3. Lower six have label 0 and upper six have label 1.",
+    "per_group": 3,
+    "blend_count": 6,
+    "placement": "Largest absolute signed volume contrasts within each branch. Freeze initial labels and treat all adaptive observations as missing labels.",
+    "residual": "Largest absolute leave-one-out standardized reward residuals within each branch. Use two inherited kernels, likelihood weights and latent mixture variance including between-kernel dispersion.",
+    "exchange_per_direction": 2,
+    "exchange": "PCG64 seeded by [197,panel,branch] permutes the six canonical ordinals. Disable the first two enabled and enable the first two disabled.",
+    "release": "Only intact and exchanged receive the twelve volume contrasts after the twelfth payment. All other geometry, winner identities and losing enthalpies remain withheld.",
+    "model": "Inherited two-kernel scalar EI and censored branch likelihood. Six enabled labels give a blend of 0.5. The confirmed scalar incumbent includes every paid observation.",
+    "qualification": {
+      "minimum_strict_panels": 36,
+      "expected_strict_groups": 96,
+      "expected_both_strict": 48,
+      "expected_minimum_gap": 0.000776583,
+      "historical_choices": 2688,
+      "ordinary_means": [
+        1001.16,
+        690.97
+      ],
+      "residual_means": [
+        1019.44,
+        770.31
+      ]
+    },
+    "primary": "Mean confirmed simple regret at count 40",
+    "bootstrap": {
+      "seed": 197,
+      "draws": 30000,
+      "family": 6,
+      "method": "linear",
+      "tail": "0.05/12"
+    },
+    "margin": 20,
+    "activity": [
+      5,
+      36
+    ],
+    "practical": "Both nonstructural mean gains reach 20 and both adjusted lower bounds exceed zero. With adequate headroom, an adjusted upper bound below 20 against either excludes the joint margin.",
+    "attribution": "Practical support, a positive exchange-minus-intact adjusted lower bound and at least five changed proposals on at least 36 intact-history panels at the assessed endpoint.",
+    "severe": 100,
+    "attainment": "First regret at most 20 from count 12, with nonattainment by 40 recorded explicitly.",
+    "stopping": "Separate researcher approval is required after passing qualification and implementation review. One submission consumes the slot. Complete all paths through 40. Withhold efficacy following failed execution or audit."
+  },
+  "assets": {
+    "frozen_worker.py": "e196/frozen_worker.py",
+    "policy193.py": "e196/policy193.py",
+    "worker.py": "e196/worker.py",
+    "e146_published.zip": "e146/published_archive.zip",
+    "e154_published.zip": "e154/published_archive.zip",
+    "e158_published.zip": "e158/published_archive.zip",
+    "aflow-geometry-responses.zip": "p5-e146-aflow-pilot-selector/aflow-geometry-responses.zip",
+    "nominal146.npz": "p5-e146-aflow-pilot-selector/nominal.npz",
+    "nominal_roster146.json": "p5-e146-aflow-pilot-selector/nominal_roster.json",
+    "nominal_input146.json": "p5-e146-aflow-pilot-selector/nominal_input_receipt.json",
+    "geometry_classification146.json": "p5-e146-aflow-pilot-selector/geometry_classification_receipt.json",
+    "aflow_nominal.npz": "p5-e157-e166/aflow_nominal.npz",
+    "aflow_evaluation.npz": "p5-e157-e166/aflow_evaluation.npz",
+    "aflow_geometry_features.npz": "p5-e157-e166/aflow_geometry_features.npz",
+    "aflow_parent.json": "p5-e157-e166/aflow_parent.json",
+    "geometry_features_receipt.json": "p5-e157-e166/geometry_features_receipt.json",
+    "aflow_dd_nominal.npz": "p5-e157-e166/aflow_dd_nominal.npz",
+    "aflow_dd_parent.json": "p5-e157-e166/aflow_dd_parent.json",
+    "aflow_dm_nominal.npz": "p5-e157-e166/aflow_dm_nominal.npz",
+    "aflow_dm_parent.json": "p5-e157-e166/aflow_dm_parent.json",
+    "aflow_full_holdout_bank.json": "p5-e157-e166/aflow_full_holdout_bank.json",
+    "aflow_full_holdout_parent.json": "p5-e157-e166/aflow_full_holdout_parent.json",
+    "aflow_full_holdout_source_receipt.json": "p5-e157-e166/aflow_full_holdout_source_receipt.json",
+    "aflow_full_holdout_geometry_features.npz": "p5-e157-e166/aflow_full_holdout_geometry_features.npz",
+    "e164_published.zip": "e164/published_archive.zip"
+  }
+}

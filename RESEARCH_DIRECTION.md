@@ -24,6 +24,12 @@ Use eligible held-out groups to evaluate whether early structural information pr
 
 The repeat-versus-explore optimizer and counted-assay evaluator passed eleven software checks. The fixed-temperature GPSS raw-data audit found one impedance sweep in every one of 167 already-used lots. The audited public calculated sources lacked independent same-specimen repeats. This preflight is archived. Within-composition variation remains an optional modeling assumption for comparing choices of unmeasured compositions. [Preflight and source audit](studies/p5-xrd-repeat-assay-preflight/FINDINGS.md) · [Independent plan review](studies/p5-xrd-repeat-assay-preflight/PLAN_REVIEW.md)
 
+## Experiment 203 closed
+
+Experiment 203 tested whether refitting both stages of PIMA after each paid measurement improves optimization. Across 32 matched starts on eight previously used Synthetic D libraries, retrained PIMA had higher mean regret than frozen PIMA at measurements 13–20 and at 40. The adjusted early interval excludes an improvement of two percentage points of the target range from retraining versus freezing. The terminal interval leaves that size of improvement possible. Correctly paired XRD did improve early regret over the retrained shuffled-XRD control. The registered improvement over composition-only expected improvement was unresolved at both endpoints. The results apply to these simulated libraries.
+
+[Numbered report](experiments/0203-p5-adaptive-pima-retraining.md)
+
 ## Experiment 202 closed
 
 E202 ran 240 confirmed-replay trajectories on the previously used AFLOW cohort. At evaluation 40, intact paid-volume interaction selection averaged 926.62 meV/atom regret, versus 872.43 for matched reward-only selection, 672.09 for ordinary composition EI, and 420.08 for the property-only forest. Paired structure added no demonstrated optimization benefit on this archive. The full report includes the paired intervals and reassignment activity.

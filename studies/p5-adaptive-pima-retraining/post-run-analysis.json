@@ -1,0 +1,78 @@
+{
+  "analysis": {
+    "findings": [
+      {
+        "claim": "The completed, independently audited replay does not establish that retraining both PIMA neural stages after every paid measurement improves optimization. Neither endpoint met the registered joint decision criterion.",
+        "evidence_ids": [
+          "p5-e203-audited"
+        ]
+      },
+      {
+        "claim": "The comparison used 32 matched starts across eight reused Synthetic D libraries, with no initial hits in any arm and a common budget of 40 paid measurements. The bootstrap resampled whole libraries over 30,000 draws and adjusted for six registered contrasts.",
+        "evidence_ids": [
+          "p5-e203-audited"
+        ]
+      },
+      {
+        "claim": "Against frozen PIMA, retraining increased mean regret at both endpoints. Paired gains were −0.0274 early (adjusted interval −0.0663 to 0.0015) and −0.0175 terminal (−0.0922 to 0.0286). The early interval excludes a practical gain of 0.02. The terminal interval leaves that possibility open. Neither establishes harm conclusively.",
+        "evidence_ids": [
+          "p5-e203-audited"
+        ]
+      },
+      {
+        "claim": "Against recipe-only optimization, retraining produced favorable point estimates of 0.0505 early (−0.0174 to 0.1186) and 0.0096 terminal (−0.0211 to 0.0458). Both intervals include zero, leaving superiority unresolved.",
+        "evidence_ids": [
+          "p5-e203-audited"
+        ]
+      },
+      {
+        "claim": "Against adaptive PIMA with reassigned XRD, correctly paired retraining achieved an early gain of 0.1041 (0.0369 to 0.1713), exceeding the practical margin even at the lower bound and winning in seven of eight libraries. The terminal gain of 0.0805 (−0.0081 to 0.1897) remains uncertain.",
+        "evidence_ids": [
+          "p5-e203-audited"
+        ]
+      },
+      {
+        "claim": "Same-history shadows showed that retraining changed 143 of 256 early decisions and 656 of 896 overall. Reassigning XRD changed 226 of 256 early decisions and 830 of 896 overall, passing the activity requirement in all 32 starts. The interventions materially affected choices, so inactivity does not explain the lack of demonstrated retraining benefit.",
+        "evidence_ids": [
+          "p5-e203-audited"
+        ]
+      },
+      {
+        "claim": "Frozen PIMA recorded 13 hits by measurement 20 and 28 by measurement 40, compared with 10 and 26 for retraining, 5 and 25 for recipe-only optimization, and 2 and 17 for reassigned XRD. These descriptive counts favor frozen PIMA among the four live arms.",
+        "evidence_ids": [
+          "p5-e203-audited"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The snapshot describes a matched replay but does not provide individual starting-data identifiers or per-arm random seeds for independent verification. The reported seed of 203 belongs to the bootstrap.",
+      "Only eight reused synthetic libraries contribute independent library-level variation. The 32 starts do not establish generalization to new libraries, real experimental systems, or different measurement budgets.",
+      "The terminal intervals remain compatible with practically meaningful benefits and losses against frozen and recipe-only optimization. This completed replay does not establish equivalence.",
+      "The same-history shadows isolate changes in decisions, while live arms accumulate different paid histories. The evidence cannot isolate the contribution of either neural stage or determine which changed decisions caused subsequent regret differences.",
+      "Early regret averages paid counts 13–20, and terminal regret is measured at 40. Performance beyond that budget is unobserved. No additional measurements are available or authorized."
+    ],
+    "competing_explanations": [
+      "Correct recipe–XRD pairing may provide useful early information that frozen PIMA already captures, leaving little incremental benefit from repeated retraining.",
+      "Retraining on small, selectively acquired datasets may destabilize fitted representations or acquisition rankings. Alternatively, the apparent frozen advantage may reflect variation across the eight libraries.",
+      "The early advantage over reassigned XRD may arise partly because reassignment introduces misleading associations. It does not independently demonstrate that retraining improves on frozen PIMA or recipe-only optimization.",
+      "Diverging acquisition histories may amplify early differences, while convergence toward good recipes and terminal ties may reduce the ability to distinguish methods at measurement 40."
+    ]
+  },
+  "invocation": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 3,
+    "provider": "codex",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "c3a2e261b35fd73dd5a4d74c301fcb800d84b6eb319b281c02249575e2ccf5a6",
+    "web_search": "disabled",
+    "input_sha256": "21e6a853b0ec03bebea8ce13085d78e663f7587eeaa0b7fa27fbf2cca131a3a9",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\"findings\":[{\"claim\":\"The completed, independently audited replay does not establish that retraining both PIMA neural stages after every paid measurement improves optimization. Neither endpoint met the registered joint decision criterion.\",\"evidence_ids\":[\"p5-e203-audited\"]},{\"claim\":\"The comparison used 32 matched starts across eight reused Synthetic D libraries, with no initial hits in any arm and a common budget of 40 paid measurements. The bootstrap resampled whole libraries over 30,000 draws and adjusted for six registered contrasts.\",\"evidence_ids\":[\"p5-e203-audited\"]},{\"claim\":\"Against frozen PIMA, retraining increased mean regret at both endpoints. Paired gains were −0.0274 early (adjusted interval −0.0663 to 0.0015) and −0.0175 terminal (−0.0922 to 0.0286). The early interval excludes a practical gain of 0.02. The terminal interval leaves that possibility open. Neither establishes harm conclusively.\",\"evidence_ids\":[\"p5-e203-audited\"]},{\"claim\":\"Against recipe-only optimization, retraining produced favorable point estimates of 0.0505 early (−0.0174 to 0.1186) and 0.0096 terminal (−0.0211 to 0.0458). Both intervals include zero, leaving superiority unresolved.\",\"evidence_ids\":[\"p5-e203-audited\"]},{\"claim\":\"Against adaptive PIMA with reassigned XRD, correctly paired retraining achieved an early gain of 0.1041 (0.0369 to 0.1713), exceeding the practical margin even at the lower bound and winning in seven of eight libraries. The terminal gain of 0.0805 (−0.0081 to 0.1897) remains uncertain.\",\"evidence_ids\":[\"p5-e203-audited\"]},{\"claim\":\"Same-history shadows showed that retraining changed 143 of 256 early decisions and 656 of 896 overall. Reassigning XRD changed 226 of 256 early decisions and 830 of 896 overall, passing the activity requirement in all 32 starts. The interventions materially affected choices, so inactivity does not explain the lack of demonstrated retraining benefit.\",\"evidence_ids\":[\"p5-e203-audited\"]},{\"claim\":\"Frozen PIMA recorded 13 hits by measurement 20 and 28 by measurement 40, compared with 10 and 26 for retraining, 5 and 25 for recipe-only optimization, and 2 and 17 for reassigned XRD. These descriptive counts favor frozen PIMA among the four live arms.\",\"evidence_ids\":[\"p5-e203-audited\"]}],\"uncertainties\":[\"The snapshot describes a matched replay but does not provide individual starting-data identifiers or per-arm random seeds for independent verification. The reported seed of 203 belongs to the bootstrap.\",\"Only eight reused synthetic libraries contribute independent library-level variation. The 32 starts do not establish generalization to new libraries, real experimental systems, or different measurement budgets.\",\"The terminal intervals remain compatible with practically meaningful benefits and losses against frozen and recipe-only optimization. This completed replay does not establish equivalence.\",\"The same-history shadows isolate changes in decisions, while live arms accumulate different paid histories. The evidence cannot isolate the contribution of either neural stage or determine which changed decisions caused subsequent regret differences.\",\"Early regret averages paid counts 13–20, and terminal regret is measured at 40. Performance beyond that budget is unobserved. No additional measurements are available or authorized.\"],\"competing_explanations\":[\"Correct recipe–XRD pairing may provide useful early information that frozen PIMA already captures, leaving little incremental benefit from repeated retraining.\",\"Retraining on small, selectively acquired datasets may destabilize fitted representations or acquisition rankings. Alternatively, the apparent frozen advantage may reflect variation across the eight libraries.\",\"The early advantage over reassigned XRD may arise partly because reassignment introduces misleading associations. It does not independently demonstrate that retraining improves on frozen PIMA or recipe-only optimization.\",\"Diverging acquisition histories may amplify early differences, while convergence toward good recipes and terminal ties may reduce the ability to distinguish methods at measurement 40.\"]}"
+  }
+}

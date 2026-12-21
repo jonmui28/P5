@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 202: Does paid AFLOW volume help select composition interactions for optimization?](0202-p5-aflow-paid-volume-interaction-selection.md)
+[Experiment 203: Does retraining PIMA after every measurement improve composition optimization?](0203-p5-adaptive-pima-retraining.md)
 
 Recorded status: `science_complete`.
 

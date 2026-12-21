@@ -1,0 +1,66 @@
+{
+  "experiment": 203,
+  "published_e179_archive": "p5-experiment-0179-p5-synthetic-xrd-composition-correction.zip",
+  "published_e179_sha256": "30565a4ba5dbd9ff9ca9b9e3e53259dd545fea4776a38eeff664f53d918c67da",
+  "validation_member": "validation.npz",
+  "validation_sha256": "dc8227bd7d4ab725854f8ae4620de30085bb939e9362f8b16a126be25c033f24",
+  "published_e125_archive": "p5-experiment-0125-p5-frozen-property-free-pima.zip",
+  "published_e125_sha256": "321bfcaa02d218f1d95fdb0af163841500aa10380e4b081c235979285a3c4622",
+  "e125_members": {
+    "encoder.py": {
+      "member": "studies/p5-frozen-property-free-pima/encoder.py",
+      "sha256": "538ded9bad4cf6787ac8dcac78f6b7bd5804f94acd1ff943c647ee62cf33be32"
+    },
+    "worker.py": {
+      "member": "studies/p5-frozen-property-free-pima/worker.py",
+      "sha256": "d258402a65df6063c12acaa6ed140a9162803218833b2ae530e1fff02b970a66"
+    },
+    "prepare125.py": {
+      "member": "studies/p5-frozen-property-free-pima/prepare_inputs.py",
+      "sha256": "fa819081cbf978eec72aaa5ae24654167aea0348f8ebf22fad2ec8c95e87b2d6"
+    },
+    "registration125.json": {
+      "member": "studies/p5-frozen-property-free-pima/registration.json",
+      "sha256": "d6f4b392bc3c8f50373d43b008441df23d9b663cb4d5c793163ed83323e87a30"
+    },
+    "input-receipt125.json": {
+      "member": "studies/p5-frozen-property-free-pima/input_receipt.json",
+      "sha256": "9991009af3fb64fe86eb4c71a2e5e4b67fc41c6253b2819b6c9d09a9a419fe03"
+    }
+  },
+  "e125_assembled_sha256": "7634b66b95bd2de55bd5a6d876b01e5eaead1354a97ed374a06ba4d00adc832d",
+  "reconstructed_input_sha256": "f1064859c1b5b7c53f37cb97d242c36ea529d751eea8d9de5261bdd88b9872c5",
+  "exact_e125_synthetic_array_match": true,
+  "new_materials_calculations": 0,
+  "scope": "Eight archived Synthetic D libraries, each with 177 recipes, 281 diffraction channels and four E125 starts.",
+  "duplicate_unordered_starts": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 1
+  },
+  "arrays": {
+    "synthetic_d_x": [
+      177,
+      3
+    ],
+    "synthetic_d_y": [
+      8,
+      177
+    ],
+    "synthetic_d_spectra": [
+      8,
+      177,
+      281
+    ],
+    "synthetic_d_starts": [
+      8,
+      4,
+      12
+    ]
+  }
+}

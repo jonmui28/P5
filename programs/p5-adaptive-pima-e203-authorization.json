@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "program_id": "p5-adaptive-pima-e203",
+  "authorization": "Researcher asked the factory to carry out the per-evaluation PIMA retraining test. One experiment.",
+  "authorized_date": "2026-12-21",
+  "predecessor": "p5-older-dataset-method-e202",
+  "first_experiment": 203,
+  "last_experiment": 203,
+  "max_starts": 1,
+  "max_plan_review_passes": 3,
+  "review_passes": 2,
+  "status": "complete",
+  "next_experiment": null,
+  "jobs": [
+    {
+      "id": "194302",
+      "stage": "one scientific replay with eight library tasks",
+      "submitted_at": "2026-12-21T11:59:57.661546+00:00"
+    }
+  ],
+  "plan_review_sha256": "786fbf12aefa820932a3661ea9e41c26d0510a6ebd79d2d71f4acefda9d5e1b6",
+  "registration_sha256": "8ad126998ccd13ca8c23fcc9f96aa3be25ee810f6cb7fc7d9d7b3130ea2898c9",
+  "launch_sha256": "408b8d30ed7470510206dc095b8d8ebcec5fddb1ecb6a07dd1ec921ff1b4d1c2",
+  "created_at": "2026-12-21T11:59:39.121561+00:00",
+  "result_status": "science_complete",
+  "report": "experiments/0203-p5-adaptive-pima-retraining.md",
+  "audit_sha256": "7b3e517523518185d102f6eb1ec1abf8df3b425eef367cc3da50476c92de7a5c",
+  "result_sha256": "6dfd1f5c463e40accea70db18155587a161e234bbb99aa74c5aaba6ff6a91c93"
+}

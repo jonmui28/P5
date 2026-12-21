@@ -1,0 +1,32 @@
+{
+  "fabricated_only": true,
+  "torch": "2.5.1",
+  "torch_threads": 1,
+  "fits": [
+    {
+      "paid": 12,
+      "seconds": 2.274563957005739,
+      "steps_per_stage": 500
+    },
+    {
+      "paid": 20,
+      "seconds": 1.3785638250410557,
+      "steps_per_stage": 500
+    },
+    {
+      "paid": 30,
+      "seconds": 1.380484773311764,
+      "steps_per_stage": 500
+    },
+    {
+      "paid": 40,
+      "seconds": 1.4271206767298281,
+      "steps_per_stage": 500
+    }
+  ],
+  "projected_seconds_per_trial": 197.8870642594993,
+  "projected_seconds_per_four_trial_library": 791.5482570379972,
+  "projected_shards": 8,
+  "max_concurrent_shards": 8,
+  "process_peak_kib": 504912
+}

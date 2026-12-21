@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 198: Can initial paired-volume separation retain the Li64 readability benefit?](0198-p5-li64-initial-volume-placement.md)
+[Experiment 199: Can nominal atomic-size mismatch replace initial Li64 readability?](0199-p5-li64-chemistry-controlled-readability.md)
 
 Recorded status: `science_complete`.
 

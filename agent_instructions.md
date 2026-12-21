@@ -68,6 +68,12 @@ The retrospective GPSS audit verified the archived encoder and found early optim
 
 Judge feasible plans by their archive, paid information, matched controls, and room for a practical regret gain. A pilot score, coverage diagnostic that the policy can safely handle, forecast score, or next-assay metric cannot veto a feasible campaign. The six-sample rule in E99 missed a measured pool where always using XRD improved regret. Audit false negatives before proposing any diagnostic as a decision rule. Confirmed campaign regret remains the efficacy measure. [Researcher guidance](studies/p5-paid-anchor-portfolio/STEERING.md)
 
+## Experiment 199 closed
+
+E199 audited 144 new and 192 archived Li64 trajectories across 48 matched panels. At count 40, fully nominal minus intact regret was +78.16 [+46.02, +107.91] meV/atom and measured quota minus intact was +64.78 [+37.83, +92.50]. Incremental readability support was supported. Chemistry-constrained placement was insufficient activity with 32 adequate panels. Early incremental support was joint margin excluded. Inference covers variation in starting panels on this fixed archive.
+
+[Numbered report](experiments/0199-p5-li64-chemistry-controlled-readability.md)
+
 ## Experiment 198 closed
 
 E198 audited 288 new and 144 archived trajectories on 48 matched Li64 panels. At count 40, fixed-quota volume minus readability regret was +123.59 [+96.00, +146.66] meV/atom. Fixed-quota retention was material loss and placement was unresolved. Conditional volume retention was material loss. Early fixed-quota retention was within margin without practical support. Inference covers starting-panel variation on this fixed calculated archive.

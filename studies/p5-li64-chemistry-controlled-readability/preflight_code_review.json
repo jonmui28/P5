@@ -1,0 +1,32 @@
+{
+  "verdict": {
+    "verdict": "revise",
+    "findings": [
+      "The radius-ranked controls can qualify with the wrong chemistry. E199 names Ti as the eighth composition column, while `archive198.source` verifies that column against Si in the publisher roster. Both use a VEC contribution of 4, so the branch check cannot detect the substitution. The two radius calculations also share the same radius vector and can agree on incorrect rankings.",
+      "The preflight respects the prospective measurement cap. It binds all 48 memberships to pinned historical records, checks each historical proposal against the archived choice before reading its next reward, and exercises the three new adaptive policies only on fabricated outcomes.",
+      "`preflight.pins` checks whether the basename, source key and digest each appear somewhere in the serialized asset receipt. That can accept values from different entries and therefore does not establish the claimed per-file provenance."
+    ],
+    "requested_changes": [
+      "Correct the E199 element list and specification to use Si. Before computing any radius ranks, require exact agreement with the source-verified element order and select each Cordero radius by element name from the pinned receipt. Add a qualification check that replacing Si with Ti fails even though VEC is unchanged.",
+      "Validate each staged basename, source key and digest together in its own structured receipt entry. Check that exchanging the source keys of two entries causes preflight to fail."
+    ],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "40945406263d0b9267bb691c826befa041cd4ac21f1e86099396e03ddd8204bc",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"revise\",\n  \"findings\": [\n    \"The radius-ranked controls can qualify with the wrong chemistry. E199 names Ti as the eighth composition column, while `archive198.source` verifies that column against Si in the publisher roster. Both use a VEC contribution of 4, so the branch check cannot detect the substitution. The two radius calculations also share the same radius vector and can agree on incorrect rankings.\",\n    \"The preflight respects the prospective measurement cap. It binds all 48 memberships to pinned historical records, checks each historical proposal against the archived choice before reading its next reward, and exercises the three new adaptive policies only on fabricated outcomes.\",\n    \"`preflight.pins` checks whether the basename, source key and digest each appear somewhere in the serialized asset receipt. That can accept values from different entries and therefore does not establish the claimed per-file provenance.\"\n  ],\n  \"requested_changes\": [\n    \"Correct the E199 element list and specification to use Si. Before computing any radius ranks, require exact agreement with the source-verified element order and select each Cordero radius by element name from the pinned receipt. Add a qualification check that replacing Si with Ti fails even though VEC is unchanged.\",\n    \"Validate each staged basename, source key and digest together in its own structured receipt entry. Check that exchanging the source keys of two entries causes preflight to fail.\"\n  ],\n  \"unresolved_questions\": []\n}"
+  }
+}

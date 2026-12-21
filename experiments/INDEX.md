@@ -202,3 +202,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 198 | [Can initial paired-volume separation retain the Li64 readability benefit?](0198-p5-li64-initial-volume-placement.md) | science_complete |
 | 199 | [Can nominal atomic-size mismatch replace initial Li64 readability?](0199-p5-li64-chemistry-controlled-readability.md) | science_complete |
 | 200 | [Can representative composition and reward coverage replace initial Li64 readability?](0200-p5-li64-readability-coverage.md) | science_complete |
+| 201 | [Do chemical distance and swap count separately affect initial Li64 readability?](0201-p5-li64-matched-readability-exchanges.md) | science_complete |

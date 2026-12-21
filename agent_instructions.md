@@ -68,6 +68,12 @@ The retrospective GPSS audit verified the archived encoder and found early optim
 
 Judge feasible plans by their archive, paid information, matched controls, and room for a practical regret gain. A pilot score, coverage diagnostic that the policy can safely handle, forecast score, or next-assay metric cannot veto a feasible campaign. The six-sample rule in E99 missed a measured pool where always using XRD improved regret. Audit false negatives before proposing any diagnostic as a decision rule. Confirmed campaign regret remains the efficacy measure. [Researcher guidance](studies/p5-paid-anchor-portfolio/STEERING.md)
 
+## Experiment 201 closed
+
+E201 audited 192 logical Li64 paths with 190 unique executions and 144 archived references. At count 40, far minus near regret was +37.97 [+11.35, +71.45] meV/atom on 40 matched panels and three minus two swaps gave +6.12 [-20.63, +32.66] on 42 matched panels. Distance attribution did not pass and strength attribution did not pass. The six-panel interaction is descriptive. Inference covers initialization variation on the fixed calculated archive.
+
+[Numbered report](experiments/0201-p5-li64-matched-readability-exchanges.md)
+
 ## Experiment 200 closed
 
 E200 audited 192 new and 96 archived Li64 trajectories across 48 panels. At count 40, EI minus intact regret was +45.90 [+18.65, +75.11] meV/atom and fixed-quota medoids minus intact was +125.66 [+103.67, +143.07]. Practical incremental benefit passed. Strict exchange sensitivity did not pass and augmented exchange sensitivity passed. Fixed-quota retention was material loss and measured-quota retention was material loss. Early incremental benefit did not pass. Inference covers starting-panel variation on this fixed archive.

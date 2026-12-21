@@ -1,0 +1,30 @@
+{
+  "verdict": {
+    "verdict": "ready",
+    "findings": [
+      "The researcher explicitly approved all six independently reconstructed support lists. The approval record matches the frozen support SHA-256 `88e66653a7598e6e4550731665ca92f9abce00d65150072058db050470b9bfbf` and identifies the exact assignment freeze. It acknowledges that the proposer’s original panel IDs are unavailable. This closes the sole outstanding review item.",
+      "Preflight reproduced the 48 starting panels, all 4,032 choices across 144 archived control paths, and the registered matched-control headrooms. The fabricated replay recorded proposals before each of the 28 subsequent observations and independently reproduced all 112 masked proposals with zero additional evaluator queries.",
+      "The approved block accounts for 192 logical paths and 7,680 virtual payments. Deduplication gives 190 unique executions and 7,600 payments. Preflight ran zero real E201 adaptive paths.",
+      "The analysis retains every panel in its frozen cohort. Factor attribution requires practical benefit over both controls, a positive adjusted lower bound, and adequate proposal activity on the same matched panels. The six-panel interaction remains descriptive. Efficacy conclusions require a passing post-run audit and apply only to initialization variation on the fixed Li64 archive."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "b5dd00e429dfdf362465a8647fa0181f0cd209ee2fc02cb4374a63218288bede",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The researcher explicitly approved all six independently reconstructed support lists. The approval record matches the frozen support SHA-256 `88e66653a7598e6e4550731665ca92f9abce00d65150072058db050470b9bfbf` and identifies the exact assignment freeze. It acknowledges that the proposer’s original panel IDs are unavailable. This closes the sole outstanding review item.\",\n    \"Preflight reproduced the 48 starting panels, all 4,032 choices across 144 archived control paths, and the registered matched-control headrooms. The fabricated replay recorded proposals before each of the 28 subsequent observations and independently reproduced all 112 masked proposals with zero additional evaluator queries.\",\n    \"The approved block accounts for 192 logical paths and 7,680 virtual payments. Deduplication gives 190 unique executions and 7,600 payments. Preflight ran zero real E201 adaptive paths.\",\n    \"The analysis retains every panel in its frozen cohort. Factor attribution requires practical benefit over both controls, a positive adjusted lower bound, and adequate proposal activity on the same matched panels. The six-panel interaction remains descriptive. Efficacy conclusions require a passing post-run audit and apply only to initialization variation on the fixed Li64 archive.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  }
+}

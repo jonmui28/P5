@@ -1,0 +1,31 @@
+{
+  "verdict": {
+    "verdict": "revise",
+    "findings": [
+      "The local preflight uses archived source records, replays the 144 historical control paths, and exercises the E201 adaptive policy only with fabricated rewards. It makes no network or subprocess calls and consumes none of the one-block campaign budget.",
+      "The blocking defect is in `preflight.py::panel_check`. It draws 12 uniformly random ordinals per panel. The E196 sampler uses PCG64 seed 196001 to select an initial anchor, constructs six same-chemistry pairs using nominal distances and ordinal tie rules, and skips duplicate or historically excluded memberships. The uniform draw cannot certify the registered panels on which the controls and matched contrasts depend.",
+      "The E196 comparison also searches recursively for sorted ordinal lists or their hashes. E196 stores ordered starts in `freeze.starts` and hashes sorted composition tuples in `freeze.membership_sha256`. The candidate-order check is conditional on a top-level field, although E196 records it in `freeze.candidate_order_sha256`."
+    ],
+    "requested_changes": [
+      "Replace the uniform draw and recursive lookup with an independent nominal-only reconstruction of the E196 sampler. Apply its exclusion and duplicate rules, then compare all 48 ordered starts, all 48 composition-membership hashes, and the candidate-order hash directly with the named fields in the pinned E196 freeze. Check the sorted starts against the archived control paths panel by panel. Keep any mismatch as a preflight failure before freezing E201 support and assignments."
+    ],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "94e30555d15115f42863207c3ed738969f8f34201c742a22bc860e3f0b2b6f42",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"revise\",\n  \"findings\": [\n    \"The local preflight uses archived source records, replays the 144 historical control paths, and exercises the E201 adaptive policy only with fabricated rewards. It makes no network or subprocess calls and consumes none of the one-block campaign budget.\",\n    \"The blocking defect is in `preflight.py::panel_check`. It draws 12 uniformly random ordinals per panel. The E196 sampler uses PCG64 seed 196001 to select an initial anchor, constructs six same-chemistry pairs using nominal distances and ordinal tie rules, and skips duplicate or historically excluded memberships. The uniform draw cannot certify the registered panels on which the controls and matched contrasts depend.\",\n    \"The E196 comparison also searches recursively for sorted ordinal lists or their hashes. E196 stores ordered starts in `freeze.starts` and hashes sorted composition tuples in `freeze.membership_sha256`. The candidate-order check is conditional on a top-level field, although E196 records it in `freeze.candidate_order_sha256`.\"\n  ],\n  \"requested_changes\": [\n    \"Replace the uniform draw and recursive lookup with an independent nominal-only reconstruction of the E196 sampler. Apply its exclusion and duplicate rules, then compare all 48 ordered starts, all 48 composition-membership hashes, and the candidate-order hash directly with the named fields in the pinned E196 freeze. Check the sorted starts against the archived control paths panel by panel. Keep any mismatch as a preflight failure before freezing E201 support and assignments.\"\n  ],\n  \"unresolved_questions\": []\n}"
+  }
+}

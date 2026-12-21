@@ -1,0 +1,101 @@
+cohort,contrast,category,weighted_count,physical_comparisons,denominator,contribution,panel_ids
+distance,distance,first_only,10.0,10,40,33.137728820177706,2 4 8 12 14 24 28 37 40 42
+distance,distance,second_only,0.0,0,40,0.0,
+distance,distance,both,7.0,7,40,0.4954100781250155,0 3 23 25 26 27 38
+distance,distance,neither,23.0,23,40,4.332288066406244,1 5 6 7 9 10 11 15 16 18 19 20 29 30 31 33 34 36 39 41 45 46 47
+distance,near_minus_intact,first_only,7.0,7,40,25.34560210977905,0 3 23 25 26 27 38
+distance,near_minus_intact,second_only,0.0,0,40,0.0,
+distance,near_minus_intact,both,0.0,0,40,0.0,
+distance,near_minus_intact,neither,33.0,33,40,6.315227136718727,1 2 4 5 6 7 8 9 10 11 12 14 15 16 18 19 20 24 28 29 30 31 33 34 36 37 39 40 41 42 45 46 47
+distance,far_minus_intact,first_only,17.0,17,40,61.77652025417553,0 2 3 4 8 12 14 23 24 25 26 27 28 37 38 40 42
+distance,far_minus_intact,second_only,0.0,0,40,0.0,
+distance,far_minus_intact,both,0.0,0,40,0.0,
+distance,far_minus_intact,neither,23.0,23,40,7.849735957031223,1 5 6 7 9 10 11 15 16 18 19 20 29 30 31 33 34 36 39 41 45 46 47
+distance,ei_minus_intact,first_only,9.0,9,40,36.252308346039946,2 4 8 14 16 27 28 29 38
+distance,ei_minus_intact,second_only,0.0,0,40,0.0,
+distance,ei_minus_intact,both,0.0,0,40,0.0,
+distance,ei_minus_intact,neither,31.0,31,40,11.844450191406146,0 1 3 5 6 7 9 10 11 12 15 18 19 20 23 24 25 26 30 31 33 34 36 37 39 40 41 42 45 46 47
+distance,medoids_minus_intact,first_only,32.0,32,40,118.04920257367979,0 2 3 4 5 6 7 8 9 10 12 14 15 16 18 19 23 24 26 27 28 29 31 33 36 37 38 39 40 42 46 47
+distance,medoids_minus_intact,second_only,0.0,0,40,0.0,
+distance,medoids_minus_intact,both,0.0,0,40,0.0,
+distance,medoids_minus_intact,neither,8.0,8,40,8.287939871093732,1 11 20 25 30 34 41 45
+strength,strength,first_only,4.0,4,42,11.518547599420128,15 35 37 40
+strength,strength,second_only,2.0,2,42,-6.846465052083311,17 42
+strength,strength,both,15.0,16,42,0.6261808348727576,2 10 12 13 14 19 22 23 24 26 33 38 39 46 47
+strength,strength,neither,21.0,26,42,0.8199652436755784,0 3 4 5 6 7 8 9 11 16 18 20 25 27 28 29 30 31 34 36 45
+strength,two_minus_intact,first_only,16.0,17,42,57.58381696620993,2 10 12 13 14 17 19 23 24 26 33 38 39 42 46 47
+strength,two_minus_intact,second_only,0.0,0,42,0.0,
+strength,two_minus_intact,both,1.0,1,42,0.0,22
+strength,two_minus_intact,neither,25.0,30,42,5.933952598586332,0 3 4 5 6 7 8 9 11 15 16 18 20 25 27 28 29 30 31 34 35 36 37 40 45
+strength,three_minus_intact,first_only,18.0,19,42,65.61642817900756,2 10 12 13 14 15 19 23 24 26 33 35 37 38 39 40 46 47
+strength,three_minus_intact,second_only,0.0,0,42,0.0,
+strength,three_minus_intact,both,1.0,1,42,-0.4871332286535504,22
+strength,three_minus_intact,neither,23.0,28,42,4.506703240327397,0 3 4 5 6 7 8 9 11 16 17 18 20 25 27 28 29 30 31 34 36 42 45
+strength,ei_minus_intact,first_only,9.0,9,42,34.52600794860946,2 4 8 14 16 27 28 29 38
+strength,ei_minus_intact,second_only,1.0,1,42,-1.8013634481475838,22
+strength,ei_minus_intact,both,0.0,0,42,0.0,
+strength,ei_minus_intact,neither,32.0,32,42,11.275559069940389,0 3 5 6 7 9 10 11 12 13 15 17 18 19 20 23 24 25 26 30 31 33 34 35 36 37 39 40 42 45 46 47
+strength,medoids_minus_intact,first_only,35.0,35,42,122.95928419168189,0 2 3 4 5 6 7 8 9 10 12 13 14 15 16 17 18 19 23 24 26 27 28 29 31 33 35 36 37 38 39 40 42 46 47
+strength,medoids_minus_intact,second_only,0.0,0,42,0.0,
+strength,medoids_minus_intact,both,1.0,1,42,0.0,22
+strength,medoids_minus_intact,neither,6.0,6,42,6.004762667410714,11 20 25 30 34 45
+factorial,interaction,first_only,0.0,0,6,0.0,
+factorial,interaction,second_only,0.0,0,6,0.0,
+factorial,interaction,both,2.0,2,6,0.0,38
+factorial,interaction,neither,10.0,10,6,-5.432267838541752,5 11 20 29 36
+factorial,distance_two,first_only,0.0,0,6,0.0,
+factorial,distance_two,second_only,0.0,0,6,0.0,
+factorial,distance_two,both,1.0,1,6,0.0,38
+factorial,distance_two,neither,5.0,5,6,0.03408778645826279,5 11 20 29 36
+factorial,distance_three,first_only,0.0,0,6,0.0,
+factorial,distance_three,second_only,0.0,0,6,0.0,
+factorial,distance_three,both,1.0,1,6,0.0,38
+factorial,distance_three,neither,5.0,5,6,-5.3981800520834895,5 11 20 29 36
+factorial,strength_near,first_only,0.0,0,6,0.0,
+factorial,strength_near,second_only,0.0,0,6,0.0,
+factorial,strength_near,both,1.0,1,6,0.0,38
+factorial,strength_near,neither,5.0,5,6,5.466355625000015,5 11 20 29 36
+factorial,strength_far,first_only,0.0,0,6,0.0,
+factorial,strength_far,second_only,0.0,0,6,0.0,
+factorial,strength_far,both,1.0,1,6,0.0,38
+factorial,strength_far,neither,5.0,5,6,0.03408778645826279,5 11 20 29 36
+factorial,ei_minus_intact,first_only,2.0,2,6,53.737423730244295,29 38
+factorial,ei_minus_intact,second_only,0.0,0,6,0.0,
+factorial,ei_minus_intact,both,0.0,0,6,0.0,
+factorial,ei_minus_intact,neither,4.0,4,6,26.37101203124993,5 11 20 36
+factorial,medoids_minus_intact,first_only,4.0,4,6,105.3275240355604,5 29 36 38
+factorial,medoids_minus_intact,second_only,0.0,0,6,0.0,
+factorial,medoids_minus_intact,both,0.0,0,6,0.0,
+factorial,medoids_minus_intact,neither,2.0,2,6,10.230058802083315,11 20
+all,distance,first_only,12.0,12,48,32.354276656339714,2 4 8 12 14 24 28 35 37 40 42 43
+all,distance,second_only,0.0,0,48,0.0,
+all,distance,both,11.0,11,48,1.386132752671561,0 3 13 22 23 25 26 27 32 38 44
+all,distance,neither,25.0,25,48,3.6102400553385365,1 5 6 7 9 10 11 15 16 17 18 19 20 21 29 30 31 33 34 36 39 41 45 46 47
+all,near_minus_intact,first_only,10.0,10,48,29.941995748585597,0 3 13 23 25 26 27 32 38 44
+all,near_minus_intact,second_only,0.0,0,48,0.0,
+all,near_minus_intact,both,1.0,1,48,0.0,22
+all,near_minus_intact,neither,37.0,37,48,8.189634882812474,1 2 4 5 6 7 8 9 10 11 12 14 15 16 17 18 19 20 21 24 28 29 30 31 33 34 35 36 37 39 40 41 42 43 45 46 47
+all,far_minus_intact,first_only,22.0,22,48,67.29690618624268,0 2 3 4 8 12 13 14 23 24 25 26 27 28 32 35 37 38 40 42 43 44
+all,far_minus_intact,second_only,0.0,0,48,0.0,
+all,far_minus_intact,both,1.0,1,48,0.0,22
+all,far_minus_intact,neither,25.0,25,48,8.185373909505193,1 5 6 7 9 10 11 15 16 17 18 19 20 21 29 30 31 33 34 36 39 41 45 46 47
+all,strength,first_only,4.0,4,48,10.078729149492613,15 35 37 40
+all,strength,second_only,2.0,2,48,-5.9906569205728974,17 42
+all,strength,both,18.0,19,48,0.5479082305136629,2 10 12 13 14 19 22 23 24 26 32 33 38 39 43 44 46 47
+all,strength,neither,24.0,29,48,0.7174695882161312,0 1 3 4 5 6 7 8 9 11 16 18 20 21 25 27 28 29 30 31 34 36 41 45
+all,two_minus_intact,first_only,19.0,20,48,59.90115750572461,2 10 12 13 14 17 19 23 24 26 32 33 38 39 42 43 44 46 47
+all,two_minus_intact,second_only,0.0,0,48,0.0,
+all,two_minus_intact,both,1.0,1,48,0.0,22
+all,two_minus_intact,neither,28.0,33,48,8.492846000976563,0 1 3 4 5 6 7 8 9 11 15 16 18 20 21 25 27 28 29 30 31 34 35 36 37 40 41 45
+all,three_minus_intact,first_only,21.0,22,48,66.92969231692256,2 10 12 13 14 15 19 23 24 26 32 33 35 37 38 39 40 43 44 46 47
+all,three_minus_intact,second_only,0.0,0,48,0.0,
+all,three_minus_intact,both,1.0,1,48,-0.4262415750718566,22
+all,three_minus_intact,neither,26.0,31,48,7.244002812499997,0 1 3 4 5 6 7 8 9 11 16 17 18 20 21 25 27 28 29 30 31 34 36 41 42 45
+all,ei_minus_intact,first_only,11.0,11,48,36.92743492131382,2 4 8 14 16 27 28 29 32 38 44
+all,ei_minus_intact,second_only,1.0,1,48,-1.5761930171291356,22
+all,ei_minus_intact,both,0.0,0,48,0.0,
+all,ei_minus_intact,neither,36.0,36,48,10.549408639322841,0 1 3 5 6 7 9 10 11 12 13 15 17 18 19 20 21 23 24 25 26 30 31 33 34 35 36 37 39 40 41 42 43 45 46 47
+all,medoids_minus_intact,first_only,38.0,38,48,117.10469132801259,0 2 3 4 5 6 7 8 9 10 12 13 14 15 16 17 18 19 23 24 26 27 28 29 31 32 33 35 36 37 38 39 40 42 43 44 46 47
+all,medoids_minus_intact,second_only,0.0,0,48,0.0,
+all,medoids_minus_intact,both,1.0,1,48,0.0,22
+all,medoids_minus_intact,neither,9.0,9,48,8.554804811197899,1 11 20 21 25 30 34 41 45

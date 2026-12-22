@@ -74,6 +74,12 @@ The retrospective GPSS audit verified the archived encoder and found early optim
 
 Judge feasible plans by their archive, paid information, matched controls, and room for a practical regret gain. A pilot score, coverage diagnostic that the policy can safely handle, forecast score, or next-assay metric cannot veto a feasible campaign. The six-sample rule in E99 missed a measured pool where always using XRD improved regret. Audit false negatives before proposing any diagnostic as a decision rule. Confirmed campaign regret remains the efficacy measure. [Researcher guidance](studies/p5-paid-anchor-portfolio/STEERING.md)
 
+## Experiment 209 closed
+
+Experiment 209 completed 240 independently checked campaigns on the two previously used measured XRD archives. Paired entropy search passed the registered joint criterion in none of four archive–endpoint comparisons. The adjusted intervals against matching composition entropy excluded a 0.05 eV gain in all four. On Cr–Mn–O, paired entropy had 0.08613 eV more regret than either EI policy at count 40. Ba–Cu–S paired entropy and composition entropy tied at count 40. The reassignment control did not meet the activity criterion on either archive, and doubling the posterior draws changed the selected recipe on 114 of 192 checked histories. The finding is conditional on the tested predictor, numerical approximation and archived pools.
+
+[Numbered report](experiments/0209-p5-paired-entropy.md)
+
 ## Experiment 208 closed
 
 Experiment 208 reran the E206 oracle noise calibration across 32 matched Synthetic D panels. The calibrated oracle met the registered joint practical criterion in zero of eight coupled setting–endpoint comparisons. An adjusted interval excluded a practical combined gain in one comparison. At the strongest coupling and highest noise, the terminal gain over the original composition baseline was +0.03144 with an adjusted 95% interval of −0.15049 to +0.19102 of the target range. Applying the same reduced GP noise to raw observations captured most of that point gain. The incremental benefit attributable to XRD remained unresolved.

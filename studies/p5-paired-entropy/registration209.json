@@ -1,0 +1,77 @@
+{
+  "experiment": 209,
+  "registered_utc": "2026-12-22T16:01:38.735950+00:00",
+  "source_sha256": {
+    "DESIGN.md": "8cc0ae501bb18117d98a94a612c2e687a3592986c33b34d71e9baa8104641183",
+    "REVIEW.md": "21e0d95f89c196410f1acba4be7ed59857106db7c25fe7ec8f0ed77579a518ac",
+    "replay209.py": "833d4ba56989a7985ff8d980aa2028eccc50b5514fffb0260749f91b4ed8e8b2",
+    "acquisition209.py": "1b97d0b142e495987d282b0a3162fd12c120bda5c2f9d7cf868086e5396522d5",
+    "model209.py": "a616709cefbb74518fb28ec1a94c91dc97fec4cbb5f33c3e8b381c9ca60dced4",
+    "analyze209.py": "9937d059f1353c0f213dbd5dfe56ec68de340754eeb23da4af41ceb116a24ffb",
+    "inputs.npz": "ef31cd117ac2f7a542e1c11ed6e3e6923701e7406d2ec528fb4cb00bb0a7d93b",
+    "worker205.py": "8f8dc9be916736cf918a0591956b09cc272327661f635909194f2467c3157674",
+    "worker.py": "d258402a65df6063c12acaa6ed140a9162803218833b2ae530e1fff02b970a66",
+    "encoder.py": "538ded9bad4cf6787ac8dcac78f6b7bd5804f94acd1ff943c647ee62cf33be32"
+  },
+  "preflight": {
+    "independent_score_adds_exactly_zero": true,
+    "conditional_score_adds_information": true,
+    "duplicate_latent_recipe_invariance": true,
+    "property_only_nats": [
+      0.1288021601946831,
+      0.11746583753353272
+    ],
+    "paired_nats": [
+      0.2734156357933585,
+      0.11746583753353279
+    ],
+    "joint_gp": {
+      "fabricated_only": true,
+      "exact_rho_zero": true,
+      "canonical_order": true,
+      "acquired_score_sign": true,
+      "cross_orientation": true,
+      "latent_duplicate": true,
+      "chosen_coupling": 0.1
+    },
+    "hidden_mutation_and_unordered_start": true,
+    "spectral_sign_invariant": true,
+    "fabricated_draw_count_diagnostic": {
+      "draws": [
+        768,
+        1536
+      ],
+      "choices": [
+        34,
+        33
+      ],
+      "max_absolute_score_change_nats": 0.03260817718952872
+    }
+  },
+  "cases": {
+    "crmno_a_700": 24,
+    "bacus_a_300": 24
+  },
+  "arms": [
+    "recipe_ei",
+    "joint_ei",
+    "recipe_es",
+    "joint_es",
+    "shuffled_es"
+  ],
+  "start": 12,
+  "total": 40,
+  "early_counts_inclusive": [
+    13,
+    20
+  ],
+  "practical_margin_ev": 0.05,
+  "bootstrap_draws": 30000,
+  "bootstrap_seed": 209,
+  "simultaneous_intervals": 16,
+  "backend": "Windows",
+  "python": "3.12.5",
+  "numpy": "1.26.4",
+  "scipy": "1.16.0",
+  "local_workers": 8
+}

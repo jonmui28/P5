@@ -1,0 +1,7 @@
+# E209 design review
+
+The design reviewer found E59, E148 and E112 to be the nearest P5 precedents. The registered contrast is the use of paired observations to learn the finite-pool property argmax. The five arms isolate the acquisition change, the addition of XRD and correct XRD pairing. The comparator against standard composition EI anchors the practical claim.
+
+The reviewer called for counting already measured sites in the latent maximum while omitting them from the acquisition set, sharing latent draws across exact composition–wafer duplicates, and holding the scoring rule fixed across intact and reassigned histories. The protocol includes each condition. The approximated information score is computed from the conditional moments of observations grouped by the winning posterior draw. Positive observation variance, fixed conditional shrinkage, and matching the zero-coupling case to composition-only search address known numerical risks. The added score contribution and a larger-draw check are diagnostic. Full campaign regret determines optimization performance.
+
+The model and scientific decision audit use separately implemented modules. The score-to-target cross-covariance orientation and finite-pool acquisition are checked on fabricated arrays before the data tapes are scored. The held-out-property coupling fit recomputes scaling with both paired values withheld and is conditional on the frozen start PCA, as specified in the design. The original two archives and starting panels remain fixed.

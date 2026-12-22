@@ -210,3 +210,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 206 | [Can acquired XRD reduce specimen-level property noise during composition optimization?](0206-p5-xrd-control-variate.md) | science_complete |
 | 207 | [Does fitting GP hyperparameters change the E205 XRD comparison?](0207-p5-e205-hyperparameter-sensitivity.md) | science_complete |
 | 208 | [Does calibrating GP noise after an oracle XRD correction improve composition optimization?](0208-p5-e206-oracle-noise-calibration.md) | science_complete |
+| 209 | [Does paired entropy search make acquired XRD useful for composition optimization?](0209-p5-paired-entropy.md) | science_complete |

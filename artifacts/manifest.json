@@ -1069,6 +1069,12 @@
       "bytes": 1319813,
       "sha256": "ea140900d1f20be5daeddb071463cc003578ee1077ea8f34b153b07fb7e70c22",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0209-p5-paired-entropy.zip",
+      "bytes": 6627677,
+      "sha256": "a40bbbb6db77612690e132435c7e2d3a42189a7831c1f4920be34d62259c5ace",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -19341,6 +19347,66 @@
       "path": "studies/p5-e206-oracle-noise-calibration/execution.json",
       "bytes": 3469,
       "sha256": "916e34127ab81e4445d83b7d45030ad071becada1e2aa5e82787be769ace0ae8"
+    },
+    {
+      "path": "experiments/0209-p5-paired-entropy.md",
+      "bytes": 8520,
+      "sha256": "65c11370eca3783efe91760a77ef1db3f6df88aa39fbc4a962f174280891a3f8"
+    },
+    {
+      "path": "studies/p5-paired-entropy/FINDINGS.md",
+      "bytes": 8084,
+      "sha256": "89a90e67cebf72bad7178721a084248f6dae136bc0966ea5ad88e2daec4ed432"
+    },
+    {
+      "path": "studies/p5-paired-entropy/DESIGN.md",
+      "bytes": 6906,
+      "sha256": "8cc0ae501bb18117d98a94a612c2e687a3592986c33b34d71e9baa8104641183"
+    },
+    {
+      "path": "studies/p5-paired-entropy/REVIEW.md",
+      "bytes": 1523,
+      "sha256": "21e0d95f89c196410f1acba4be7ed59857106db7c25fe7ec8f0ed77579a518ac"
+    },
+    {
+      "path": "studies/p5-paired-entropy/REPRODUCE.md",
+      "bytes": 1092,
+      "sha256": "f6f4a15516d16419c5e6d7e5c20affd438da9481efd87e726493c5464356c852"
+    },
+    {
+      "path": "studies/p5-paired-entropy/summary.json",
+      "bytes": 35150,
+      "sha256": "ccf337c8479921bdf721c789f87a948cd2e03bbc92f4e310ac37615417c1b0dd"
+    },
+    {
+      "path": "studies/p5-paired-entropy/audit.json",
+      "bytes": 5663,
+      "sha256": "094cb41daf932edabae3d79d70a9635ca8d4498edfd29b07c04bcbf073ba9385"
+    },
+    {
+      "path": "studies/p5-paired-entropy/contrasts.csv",
+      "bytes": 2427,
+      "sha256": "57c047b4f2e9e6773b0c8e49aa5616233e45592a499aea781b8491fcee38aa76"
+    },
+    {
+      "path": "studies/p5-paired-entropy/regret_curves.png",
+      "bytes": 275157,
+      "sha256": "9d3630942895372ad46e62b9cb8bc873889417805ef4ea22caee173ccffaaeb1"
+    },
+    {
+      "path": "studies/p5-paired-entropy/registration209.json",
+      "bytes": 2401,
+      "sha256": "26286c0a30390610d76902ab596a27ed2890821092691f8f8ea35cf096e04d33"
+    },
+    {
+      "path": "studies/p5-paired-entropy/execution.json",
+      "bytes": 4957,
+      "sha256": "f4eb8e7e87957901391bbdfbd5f132420dbab6574917ea231d5ced4bf5f39016"
+    },
+    {
+      "path": "studies/p5-paired-entropy/draw_sensitivity.json",
+      "bytes": 37678,
+      "sha256": "38521a10c7c303d6f87738a4f3e377d5179165c5eae9540efd9ab9f3f366c7ca"
     }
   ],
   "archive_hash_algorithm": "sha256",

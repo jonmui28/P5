@@ -1,0 +1,5 @@
+# Experiment 209 reproduction
+
+Use the original [E205 evidence archive](../../artifacts/p5-experiment-0205-p5-nmf-vs-pca-xrd.zip) and its archived preparation script and source receipt to reconstruct `inputs.npz`. Place that tape and the archived `worker205.py`, `worker.py` and `encoder.py` in `tmp/p5-e205-nmf-vs-pca` in the factory workspace. Place the E209 code and design from the evidence archive in `tmp/p5-e209-paired-entropy`. The E209 registration binds the input tape and loaded source code by SHA-256. The complete E209 archive retains all 48 panel receipts and their individual hashes.
+
+From the E209 directory, run `python -B replay209.py`, then `python -B analyze209.py` and `python -B draw_check209.py`. Use the Python, NumPy and SciPy versions in `registration209.json`. The imported archived E205 worker also uses scikit-learn and PyTorch. The analysis figure uses Matplotlib. The fixed draw scheme and bootstrap seed are recorded in the design and registration. The post-run doubled-draw check uses identical paid histories and makes no additional experimental selections.

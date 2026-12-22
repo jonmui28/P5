@@ -211,3 +211,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 207 | [Does fitting GP hyperparameters change the E205 XRD comparison?](0207-p5-e205-hyperparameter-sensitivity.md) | science_complete |
 | 208 | [Does calibrating GP noise after an oracle XRD correction improve composition optimization?](0208-p5-e206-oracle-noise-calibration.md) | science_complete |
 | 209 | [Does paired entropy search make acquired XRD useful for composition optimization?](0209-p5-paired-entropy.md) | science_complete |
+| 210 | [Can acquired XRD choose productive parent pairs for composition recombination?](0210-p5-xrd-parent-recombination.md) | science_complete |

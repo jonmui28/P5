@@ -1,0 +1,175 @@
+{
+  "ready": true,
+  "criteria": "early headroom >=20 meV/atom in every primary control; at least 8 of 16 forest development histories have an early slot in which two shortlisted parents produce different forest-EI winners",
+  "groups": {
+    "alkaline_transition": {
+      "pool": 98,
+      "nominal_pairs_with_crosses": 2613,
+      "public_only_random_starts_with_multiple_available_offspring": [
+        1001,
+        1024
+      ],
+      "development_baseline_regret_meV": {
+        "ei": [
+          102.31570312500004,
+          0.0
+        ],
+        "forest": [
+          87.93312500000008,
+          4.745625000000031
+        ],
+        "nominal": [
+          87.32601562500008,
+          1.5818750000000104
+        ],
+        "unrestricted": [
+          128.58109375000006,
+          7.909375000000052
+        ]
+      },
+      "development_competition": {
+        "ei": {
+          "slots_competitive": [
+            14,
+            14,
+            9,
+            4,
+            8,
+            6,
+            3,
+            1
+          ],
+          "starts_with_at_least_one_early_slot": 16
+        },
+        "forest": {
+          "slots_competitive": [
+            15,
+            14,
+            10,
+            7,
+            1,
+            2,
+            1,
+            1
+          ],
+          "starts_with_at_least_one_early_slot": 16
+        },
+        "nominal": {
+          "slots_competitive": [
+            15,
+            7,
+            5,
+            5,
+            1,
+            1,
+            1,
+            1
+          ],
+          "starts_with_at_least_one_early_slot": 16
+        },
+        "unrestricted": {
+          "slots_competitive": [
+            15,
+            8,
+            10,
+            7,
+            2,
+            1,
+            0,
+            0
+          ],
+          "starts_with_at_least_one_early_slot": 16
+        }
+      },
+      "minimum_baseline_regret_meV": [
+        87.32601562500008,
+        0.0
+      ]
+    },
+    "lanthanide_transition": {
+      "pool": 75,
+      "nominal_pairs_with_crosses": 1526,
+      "public_only_random_starts_with_multiple_available_offspring": [
+        971,
+        1024
+      ],
+      "development_baseline_regret_meV": {
+        "ei": [
+          5.132343749999948,
+          0.0
+        ],
+        "forest": [
+          17.865078124999886,
+          0.0
+        ],
+        "nominal": [
+          12.191093749999894,
+          0.0
+        ],
+        "unrestricted": [
+          14.886953124999874,
+          0.0
+        ]
+      },
+      "development_competition": {
+        "ei": {
+          "slots_competitive": [
+            15,
+            10,
+            5,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "starts_with_at_least_one_early_slot": 15
+        },
+        "forest": {
+          "slots_competitive": [
+            15,
+            13,
+            10,
+            6,
+            3,
+            0,
+            0,
+            0
+          ],
+          "starts_with_at_least_one_early_slot": 15
+        },
+        "nominal": {
+          "slots_competitive": [
+            15,
+            10,
+            5,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "starts_with_at_least_one_early_slot": 15
+        },
+        "unrestricted": {
+          "slots_competitive": [
+            15,
+            13,
+            10,
+            3,
+            2,
+            0,
+            0,
+            0
+          ],
+          "starts_with_at_least_one_early_slot": 15
+        }
+      },
+      "minimum_baseline_regret_meV": [
+        5.132343749999948,
+        0.0
+      ]
+    }
+  },
+  "development_only": true
+}

@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 209: Does paired entropy search make acquired XRD useful for composition optimization?](0209-p5-paired-entropy.md)
+[Experiment 210: Can acquired XRD choose productive parent pairs for composition recombination?](0210-p5-xrd-parent-recombination.md)
 
 Recorded status: `science_complete`.
 

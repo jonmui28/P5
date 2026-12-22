@@ -1,0 +1,31 @@
+{
+  "review": {
+    "verdict": "revise",
+    "findings": [
+      "The matched starts, common forest scorer, and nominal, unrestricted, and reassigned controls support a comparison of parent-selection policies within the two fixed archives. Each path stays within the 40-recipe cap.",
+      "The primary endpoint and 20 meV/atom development headroom check are specified. The remaining gap is the competition check. A single shortlisted pair can supply two unpaid offspring, and several pairs can share the same highest-EI offspring. In either case, changing the parent-pair ranking cannot change the next recipe."
+    ],
+    "requested_changes": [
+      "Register an automated competition check before reserved replay. At each scheduled decision in the primary development window, record the highest-EI unpaid offspring of each shortlisted pair using the policy\u2019s tie rule. Count a decision as competitive only if at least two pairs would select different recipes. Specify how the resulting fraction of development starts triggers return to the designer. This check can use the existing development control histories without running a structure arm."
+    ],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "7abeb98edfb8e84551c36b10a8a8d06bd1b6ec79b52610a2d0f425309e022e9f",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"revise\",\n  \"findings\": [\n    \"The matched starts, common forest scorer, and nominal, unrestricted, and reassigned controls support a comparison of parent-selection policies within the two fixed archives. Each path stays within the 40-recipe cap.\",\n    \"The primary endpoint and 20 meV/atom development headroom check are specified. The remaining gap is the competition check. A single shortlisted pair can supply two unpaid offspring, and several pairs can share the same highest-EI offspring. In either case, changing the parent-pair ranking cannot change the next recipe.\"\n  ],\n  \"requested_changes\": [\n    \"Register an automated competition check before reserved replay. At each scheduled decision in the primary development window, record the highest-EI unpaid offspring of each shortlisted pair using the policy\u2019s tie rule. Count a decision as competitive only if at least two pairs would select different recipes. Specify how the resulting fraction of development starts triggers return to the designer. This check can use the existing development control histories without running a structure arm.\"\n  ],\n  \"unresolved_questions\": []\n}"
+  },
+  "revision": 1
+}

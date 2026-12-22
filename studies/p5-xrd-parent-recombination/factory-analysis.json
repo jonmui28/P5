@@ -1,0 +1,87 @@
+{
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 210 found no evidence that correctly paired acquired diffraction improved composition optimization. In the primary 98-formula comparison, intact pairing produced higher mean early regret than every recipe-only alternative.",
+        "evidence_ids": [
+          "E210-design",
+          "E210-results"
+        ]
+      },
+      {
+        "claim": "The comparison was matched and audited. Each cohort retained 48 reserved starts shared across six policies, with 12 initial recipes and 28 additional distinct selections per campaign. Forest-based policies shared model and seed rules. The audit passed across 576 campaigns and 23,040 counted recipes.",
+        "evidence_ids": [
+          "E210-design",
+          "E210-audit",
+          "E210-results"
+        ]
+      },
+      {
+        "claim": "The primary comparison had genuine opportunity for improvement. Every development control had at least 87.33 meV/atom of early regret, and all 16 development forest histories offered competing parent choices. The negative result cannot be attributed to an absence of early opportunities.",
+        "evidence_ids": [
+          "E210-qualification",
+          "E210-design"
+        ]
+      },
+      {
+        "claim": "Over evaluations 13\u201320 in the 98-formula cohort, intact mean regret was 151.93 meV/atom. Comparator-minus-intact gains and simultaneous 95% intervals were \u221251.54 [\u2212104.97, \u22122.01] against composition EI, \u221240.13 [\u221295.91, 3.63] against global forest, \u221234.49 [\u221282.14, 5.43] against nominal recombination, and \u221220.89 [\u221261.52, 15.85] against unrestricted recombination. All four intervals exclude the prespecified 20 meV/atom practical benefit. Only the EI comparison establishes increased early regret at the adjusted confidence level.",
+        "evidence_ids": [
+          "E210-results",
+          "E210-design"
+        ]
+      },
+      {
+        "claim": "Correct pairing demonstrably changed decisions. Same-history reassignment changed early choices on 39 of 48 primary starts (81.25%), exceeding the 75% activity requirement, with 66 changed choices among 192 scheduled slots. However, intact gained only 6.23 meV/atom against live reassignment [\u221234.56, 48.13], with 15 wins, 22 ties and 11 losses. Pairing activity was established, but its benefit was unresolved.",
+        "evidence_ids": [
+          "E210-results",
+          "E210-design",
+          "E210-audit"
+        ]
+      },
+      {
+        "claim": "At evaluation 40 in the 98-formula cohort, composition EI reached the optimum on all 48 starts. Remaining opportunities were confined to the 15 global forest, 13 nominal, 14 unrestricted, 13 reassigned and 14 intact paths that missed the optimum. Intact regret was 7.38 meV/atom, significantly worse than EI by 7.38 [3.16, 12.66]. No comparator retained enough mean regret for a 20 meV/atom improvement.",
+        "evidence_ids": [
+          "E210-results",
+          "E210-design"
+        ]
+      },
+      {
+        "claim": "The secondary 75-formula cohort also showed worse early regret for intact pairing than composition EI, with a gain of \u221237.05 meV/atom [\u221295.62, \u22122.55]. The reassignment contrast was \u221216.37 [\u221260.63, 0.51]. At evaluation 40 all six policies reached the optimum on every start, leaving no remaining opportunity for improvement.",
+        "evidence_ids": [
+          "E210-results",
+          "E210-qualification",
+          "E210-design"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The primary reassignment interval permits both substantial benefit and substantial harm from correct pairing. The 48 matched starts do not establish the direction or magnitude of the pairing-specific effect.",
+      "The primary early intervals against forest, nominal and unrestricted recombination include zero. They exclude the practical benefit threshold without establishing that intact pairing is consistently harmful against each alternative.",
+      "The secondary cohort had limited development headroom, and its terminal endpoint was fully saturated. These comparisons cannot establish whether pairing would help under greater headroom.",
+      "The simultaneous intervals describe variation over starting panels within two fixed archives. They do not establish effects in independent physical campaigns or other materials populations."
+    ],
+    "competing_explanations": [
+      "Diffraction similarity may change parent selection without reliably identifying productive exchanges. The observed decision changes alongside uncertain reassignment gains are consistent with this explanation.",
+      "Restricting acquisition to offspring from a selected parent pair may sacrifice stronger available choices. The primary point estimates favor both global forest and unrestricted recombination, although their intervals leave the magnitude and direction of this cost uncertain.",
+      "A genuine pairing-specific advantage could be obscured by variation across starts and divergent acquisition histories. The primary reassignment interval allows this possibility, while the matched recipe-only comparisons still exclude the targeted practical improvement.",
+      "Terminal convergence explains the complete absence of differences in the 75-formula cohort. It does not explain the primary early result, where substantial regret and competitive parent choices were available."
+    ]
+  },
+  "trace": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 3,
+    "provider": "codex",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "c3a2e261b35fd73dd5a4d74c301fcb800d84b6eb319b281c02249575e2ccf5a6",
+    "web_search": "disabled",
+    "input_sha256": "031c2eedc463b1edda5287d58007ad44d66518408d21ab7e4c4c06a92f5d0cf1",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\"findings\":[{\"claim\":\"Experiment 210 found no evidence that correctly paired acquired diffraction improved composition optimization. In the primary 98-formula comparison, intact pairing produced higher mean early regret than every recipe-only alternative.\",\"evidence_ids\":[\"E210-design\",\"E210-results\"]},{\"claim\":\"The comparison was matched and audited. Each cohort retained 48 reserved starts shared across six policies, with 12 initial recipes and 28 additional distinct selections per campaign. Forest-based policies shared model and seed rules. The audit passed across 576 campaigns and 23,040 counted recipes.\",\"evidence_ids\":[\"E210-design\",\"E210-audit\",\"E210-results\"]},{\"claim\":\"The primary comparison had genuine opportunity for improvement. Every development control had at least 87.33 meV/atom of early regret, and all 16 development forest histories offered competing parent choices. The negative result cannot be attributed to an absence of early opportunities.\",\"evidence_ids\":[\"E210-qualification\",\"E210-design\"]},{\"claim\":\"Over evaluations 13\u201320 in the 98-formula cohort, intact mean regret was 151.93 meV/atom. Comparator-minus-intact gains and simultaneous 95% intervals were \u221251.54 [\u2212104.97, \u22122.01] against composition EI, \u221240.13 [\u221295.91, 3.63] against global forest, \u221234.49 [\u221282.14, 5.43] against nominal recombination, and \u221220.89 [\u221261.52, 15.85] against unrestricted recombination. All four intervals exclude the prespecified 20 meV/atom practical benefit. Only the EI comparison establishes increased early regret at the adjusted confidence level.\",\"evidence_ids\":[\"E210-results\",\"E210-design\"]},{\"claim\":\"Correct pairing demonstrably changed decisions. Same-history reassignment changed early choices on 39 of 48 primary starts (81.25%), exceeding the 75% activity requirement, with 66 changed choices among 192 scheduled slots. However, intact gained only 6.23 meV/atom against live reassignment [\u221234.56, 48.13], with 15 wins, 22 ties and 11 losses. Pairing activity was established, but its benefit was unresolved.\",\"evidence_ids\":[\"E210-results\",\"E210-design\",\"E210-audit\"]},{\"claim\":\"At evaluation 40 in the 98-formula cohort, composition EI reached the optimum on all 48 starts. Remaining opportunities were confined to the 15 global forest, 13 nominal, 14 unrestricted, 13 reassigned and 14 intact paths that missed the optimum. Intact regret was 7.38 meV/atom, significantly worse than EI by 7.38 [3.16, 12.66]. No comparator retained enough mean regret for a 20 meV/atom improvement.\",\"evidence_ids\":[\"E210-results\",\"E210-design\"]},{\"claim\":\"The secondary 75-formula cohort also showed worse early regret for intact pairing than composition EI, with a gain of \u221237.05 meV/atom [\u221295.62, \u22122.55]. The reassignment contrast was \u221216.37 [\u221260.63, 0.51]. At evaluation 40 all six policies reached the optimum on every start, leaving no remaining opportunity for improvement.\",\"evidence_ids\":[\"E210-results\",\"E210-qualification\",\"E210-design\"]}],\"uncertainties\":[\"The primary reassignment interval permits both substantial benefit and substantial harm from correct pairing. The 48 matched starts do not establish the direction or magnitude of the pairing-specific effect.\",\"The primary early intervals against forest, nominal and unrestricted recombination include zero. They exclude the practical benefit threshold without establishing that intact pairing is consistently harmful against each alternative.\",\"The secondary cohort had limited development headroom, and its terminal endpoint was fully saturated. These comparisons cannot establish whether pairing would help under greater headroom.\",\"The simultaneous intervals describe variation over starting panels within two fixed archives. They do not establish effects in independent physical campaigns or other materials populations.\"],\"competing_explanations\":[\"Diffraction similarity may change parent selection without reliably identifying productive exchanges. The observed decision changes alongside uncertain reassignment gains are consistent with this explanation.\",\"Restricting acquisition to offspring from a selected parent pair may sacrifice stronger available choices. The primary point estimates favor both global forest and unrestricted recombination, although their intervals leave the magnitude and direction of this cost uncertain.\",\"A genuine pairing-specific advantage could be obscured by variation across starts and divergent acquisition histories. The primary reassignment interval allows this possibility, while the matched recipe-only comparisons still exclude the targeted practical improvement.\",\"Terminal convergence explains the complete absence of differences in the 75-formula cohort. It does not explain the primary early result, where substantial regret and competitive parent choices were available.\"]}"
+  }
+}

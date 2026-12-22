@@ -4,6 +4,10 @@ P5 aims to find higher values of one target property in fewer evaluations than c
 
 ## Current status
 
+Experiment 210 did not improve composition optimization with acquired XRD. On the 98-formula public calculated JARVIS archive, XRD-guided recombination had 151.93 meV/atom of mean regret over evaluations 13–20 versus 100.38 for composition EI and 117.44 for the same recombination rule driven by nominal chemistry. The adjusted interval versus composition EI confirmed higher regret, and all four composition-only comparisons excluded a 20 meV/atom early gain. Reassigning paid diffraction changed at least one early choice on 39/48 starts, so the structural input could affect selection. Its early regret contrast with live reassignment was unresolved. The two calculated archives support an inference about this mechanism and search policy, with no physical measurements.
+
+- [Numbered report](experiments/0210-p5-xrd-parent-recombination.md)
+
 Experiment 209 completed 240 independently checked campaigns on the two previously used measured XRD archives. Paired entropy search passed the registered joint criterion in none of four archive–endpoint comparisons. The adjusted intervals against matching composition entropy excluded a 0.05 eV gain in all four. On Cr–Mn–O, paired entropy had 0.08613 eV more regret than either EI policy at count 40. Ba–Cu–S paired entropy and composition entropy tied at count 40. The reassignment control did not meet the activity criterion on either archive, and doubling the posterior draws changed the selected recipe on 114 of 192 checked histories. The finding is conditional on the tested predictor, numerical approximation and archived pools.
 
 - [Numbered report](experiments/0209-p5-paired-entropy.md)

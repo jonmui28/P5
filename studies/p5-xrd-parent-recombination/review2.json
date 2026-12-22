@@ -1,0 +1,30 @@
+{
+  "review": {
+    "verdict": "ready",
+    "findings": [
+      "The revision resolves the prior competition issue. An early decision counts only when at least two shortlisted parent pairs select different unpaid offspring under the forest-EI tie rule. At least 8 of the 16 primary development forest paths must contain such a decision.",
+      "Readiness for reserved replay remains conditional. Every recipe-only development comparator must also have mean regret of at least 20 meV/atom over evaluations 13\u201320 in the 98-formula cohort. If either gate fails, the design returns to the designer before reserved replay.",
+      "Matched starts, a common forest scorer, and the nominal-distance, unrestricted, and paid-only reassignment controls address whether correctly paired XRD adds value beyond nominal chemistry or recombination alone. Each path uses 12 initial recipes and 28 further distinct recipes, within the 40-recipe cap. Conclusions are limited to starting-panel variation within the fixed calculated archives."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "928a52c072f1a8fc2505562027c3eec8ca93b58eb85d640ecfa8620db27e95af",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The revision resolves the prior competition issue. An early decision counts only when at least two shortlisted parent pairs select different unpaid offspring under the forest-EI tie rule. At least 8 of the 16 primary development forest paths must contain such a decision.\",\n    \"Readiness for reserved replay remains conditional. Every recipe-only development comparator must also have mean regret of at least 20 meV/atom over evaluations 13\u201320 in the 98-formula cohort. If either gate fails, the design returns to the designer before reserved replay.\",\n    \"Matched starts, a common forest scorer, and the nominal-distance, unrestricted, and paid-only reassignment controls address whether correctly paired XRD adds value beyond nominal chemistry or recombination alone. Each path uses 12 initial recipes and 28 further distinct recipes, within the 40-recipe cap. Conclusions are limited to starting-panel variation within the fixed calculated archives.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  },
+  "revision": 2
+}

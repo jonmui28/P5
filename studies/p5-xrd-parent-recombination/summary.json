@@ -1,0 +1,340 @@
+{
+  "groups": {
+    "alkaline_transition": {
+      "starts": 48,
+      "endpoints": {
+        "early": {
+          "regret": {
+            "ei": 100.38304687500005,
+            "forest": 111.79424479166674,
+            "nominal": 117.43513020833342,
+            "unrestricted": 131.03205729166675,
+            "reassigned": 158.1599218750001,
+            "intact": 151.92700520833338
+          },
+          "active_starts": 39,
+          "active_slots": 66,
+          "competitive_slots": 112,
+          "slots": 192,
+          "supported": false,
+          "practical_excluded": [
+            "ei",
+            "forest",
+            "nominal",
+            "unrestricted"
+          ]
+        },
+        "terminal": {
+          "regret": {
+            "ei": 0.0,
+            "forest": 7.909375000000053,
+            "nominal": 6.854791666666713,
+            "unrestricted": 7.382083333333383,
+            "reassigned": 6.854791666666713,
+            "intact": 7.382083333333383
+          },
+          "active_starts": 23,
+          "active_slots": 77,
+          "competitive_slots": 133,
+          "slots": 384,
+          "supported": false,
+          "practical_excluded": [
+            "ei",
+            "forest",
+            "nominal",
+            "unrestricted"
+          ]
+        }
+      },
+      "hits_at_40": {
+        "ei": 48,
+        "forest": 33,
+        "nominal": 35,
+        "unrestricted": 34,
+        "reassigned": 35,
+        "intact": 34
+      }
+    },
+    "lanthanide_transition": {
+      "starts": 48,
+      "endpoints": {
+        "early": {
+          "regret": {
+            "ei": 16.743098958333277,
+            "forest": 45.57507812499987,
+            "nominal": 40.722864583333205,
+            "unrestricted": 40.06809895833322,
+            "reassigned": 37.4287239583332,
+            "intact": 53.796953124999874
+          },
+          "active_starts": 35,
+          "active_slots": 58,
+          "competitive_slots": 101,
+          "slots": 192,
+          "supported": false,
+          "practical_excluded": [
+            "ei",
+            "nominal",
+            "unrestricted"
+          ]
+        },
+        "terminal": {
+          "regret": {
+            "ei": 0.0,
+            "forest": 0.0,
+            "nominal": 0.0,
+            "unrestricted": 0.0,
+            "reassigned": 0.0,
+            "intact": 0.0
+          },
+          "active_starts": 18,
+          "active_slots": 65,
+          "competitive_slots": 111,
+          "slots": 384,
+          "supported": false,
+          "practical_excluded": [
+            "ei",
+            "forest",
+            "nominal",
+            "unrestricted"
+          ]
+        }
+      },
+      "hits_at_40": {
+        "ei": 48,
+        "forest": 48,
+        "nominal": 48,
+        "unrestricted": 48,
+        "reassigned": 48,
+        "intact": 48
+      }
+    }
+  },
+  "contrasts": [
+    {
+      "stratum": "alkaline_transition",
+      "window": "early",
+      "comparator": "ei",
+      "gain": -51.54395833333334,
+      "low": -104.96711360677085,
+      "high": -2.012036035156223,
+      "wins": 6,
+      "ties": 7,
+      "losses": 35
+    },
+    {
+      "stratum": "alkaline_transition",
+      "window": "early",
+      "comparator": "forest",
+      "gain": -40.132760416666656,
+      "low": -95.9133872721354,
+      "high": 3.6281041341146105,
+      "wins": 12,
+      "ties": 11,
+      "losses": 25
+    },
+    {
+      "stratum": "alkaline_transition",
+      "window": "early",
+      "comparator": "nominal",
+      "gain": -34.491875,
+      "low": -82.14154622395833,
+      "high": 5.4294954752606595,
+      "wins": 8,
+      "ties": 22,
+      "losses": 18
+    },
+    {
+      "stratum": "alkaline_transition",
+      "window": "early",
+      "comparator": "unrestricted",
+      "gain": -20.89494791666665,
+      "low": -61.519882194010385,
+      "high": 15.850366861979332,
+      "wins": 9,
+      "ties": 25,
+      "losses": 14
+    },
+    {
+      "stratum": "alkaline_transition",
+      "window": "early",
+      "comparator": "reassigned",
+      "gain": 6.232916666666671,
+      "low": -34.55941582031248,
+      "high": 48.13303427734418,
+      "wins": 15,
+      "ties": 22,
+      "losses": 11
+    },
+    {
+      "stratum": "alkaline_transition",
+      "window": "terminal",
+      "comparator": "ei",
+      "gain": -7.382083333333381,
+      "low": -12.655000000000081,
+      "high": -3.1637500000000203,
+      "wins": 0,
+      "ties": 34,
+      "losses": 14
+    },
+    {
+      "stratum": "alkaline_transition",
+      "window": "terminal",
+      "comparator": "forest",
+      "gain": 0.5272916666666702,
+      "low": -5.272916666666701,
+      "high": 6.3275000000000405,
+      "wins": 7,
+      "ties": 35,
+      "losses": 6
+    },
+    {
+      "stratum": "alkaline_transition",
+      "window": "terminal",
+      "comparator": "nominal",
+      "gain": -0.5272916666666702,
+      "low": -5.80020833333337,
+      "high": 4.7456250000000315,
+      "wins": 5,
+      "ties": 37,
+      "losses": 6
+    },
+    {
+      "stratum": "alkaline_transition",
+      "window": "terminal",
+      "comparator": "unrestricted",
+      "gain": 0.0,
+      "low": -5.272916666666701,
+      "high": 5.272916666666701,
+      "wins": 5,
+      "ties": 38,
+      "losses": 5
+    },
+    {
+      "stratum": "alkaline_transition",
+      "window": "terminal",
+      "comparator": "reassigned",
+      "gain": -0.5272916666666699,
+      "low": -6.854791666666711,
+      "high": 5.537221614583983,
+      "wins": 7,
+      "ties": 33,
+      "losses": 8
+    },
+    {
+      "stratum": "lanthanide_transition",
+      "window": "early",
+      "comparator": "ei",
+      "gain": -37.05385416666659,
+      "low": -95.62020312499989,
+      "high": -2.5530926757810444,
+      "wins": 6,
+      "ties": 9,
+      "losses": 33
+    },
+    {
+      "stratum": "lanthanide_transition",
+      "window": "early",
+      "comparator": "forest",
+      "gain": -8.221875000000002,
+      "low": -64.99700094401041,
+      "high": 25.694062890625002,
+      "wins": 16,
+      "ties": 13,
+      "losses": 19
+    },
+    {
+      "stratum": "lanthanide_transition",
+      "window": "early",
+      "comparator": "nominal",
+      "gain": -13.07408854166667,
+      "low": -57.35005475260417,
+      "high": 2.163725976562486,
+      "wins": 11,
+      "ties": 29,
+      "losses": 8
+    },
+    {
+      "stratum": "lanthanide_transition",
+      "window": "early",
+      "comparator": "unrestricted",
+      "gain": -13.728854166666656,
+      "low": -51.05649752604163,
+      "high": 16.136252441406498,
+      "wins": 10,
+      "ties": 20,
+      "losses": 18
+    },
+    {
+      "stratum": "lanthanide_transition",
+      "window": "early",
+      "comparator": "reassigned",
+      "gain": -16.36822916666667,
+      "low": -60.630643359374986,
+      "high": 0.5134554361979055,
+      "wins": 7,
+      "ties": 26,
+      "losses": 15
+    },
+    {
+      "stratum": "lanthanide_transition",
+      "window": "terminal",
+      "comparator": "ei",
+      "gain": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "wins": 0,
+      "ties": 48,
+      "losses": 0
+    },
+    {
+      "stratum": "lanthanide_transition",
+      "window": "terminal",
+      "comparator": "forest",
+      "gain": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "wins": 0,
+      "ties": 48,
+      "losses": 0
+    },
+    {
+      "stratum": "lanthanide_transition",
+      "window": "terminal",
+      "comparator": "nominal",
+      "gain": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "wins": 0,
+      "ties": 48,
+      "losses": 0
+    },
+    {
+      "stratum": "lanthanide_transition",
+      "window": "terminal",
+      "comparator": "unrestricted",
+      "gain": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "wins": 0,
+      "ties": 48,
+      "losses": 0
+    },
+    {
+      "stratum": "lanthanide_transition",
+      "window": "terminal",
+      "comparator": "reassigned",
+      "gain": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "wins": 0,
+      "ties": 48,
+      "losses": 0
+    }
+  ],
+  "bootstrap_draws": 30000,
+  "simultaneous_family": 20,
+  "practical_margin_meV_per_atom": 20.0,
+  "units": "meV/atom",
+  "retained_starts": true
+}

@@ -4,6 +4,10 @@ P5 aims to find higher values of one target property in fewer evaluations than c
 
 ## Current status
 
+Experiment 208 reran the E206 oracle noise calibration across 32 matched Synthetic D panels. The calibrated oracle met the registered joint practical criterion in zero of eight coupled setting–endpoint comparisons. An adjusted interval excluded a practical combined gain in one comparison. At the strongest coupling and highest noise, the terminal gain over the original composition baseline was +0.03144 with an adjusted 95% interval of −0.15049 to +0.19102 of the target range. Applying the same reduced GP noise to raw observations captured most of that point gain. The incremental benefit attributable to XRD remained unresolved.
+
+- [Numbered report](experiments/0208-p5-e206-oracle-noise-calibration.md)
+
 Experiment 207 ran the E205 hyperparameter sensitivity supplement on 104 matched archived starting panels. Neither refitted XRD policy met the practical gain criterion over refitted composition on any measured archive or endpoint. Adjusted intervals excluded a practical gain in 7/12 measured XRD-versus-composition comparisons. Synthetic D was sensitive to the refit. PCA had lower early regret than both composition and NMF under MAP.
 
 - [Numbered report](experiments/0207-p5-e205-hyperparameter-sensitivity.md)

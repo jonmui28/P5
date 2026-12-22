@@ -1063,6 +1063,12 @@
       "bytes": 36738986,
       "sha256": "c11b9c38f17f5a40feb16e5f5726bafb4ce6041ba4f2b02021d130fadf4909a9",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0208-p5-e206-oracle-noise-calibration.zip",
+      "bytes": 1319813,
+      "sha256": "ea140900d1f20be5daeddb071463cc003578ee1077ea8f34b153b07fb7e70c22",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -19290,6 +19296,51 @@
       "path": "studies/p5-e205-hyperparameter-sensitivity/METHODS_RATIONALE.md",
       "bytes": 4130,
       "sha256": "27f6341a7d5d4cd77509da918a51cb1b612e6656c0b93aad14853922012534b0"
+    },
+    {
+      "path": "experiments/0208-p5-e206-oracle-noise-calibration.md",
+      "bytes": 7662,
+      "sha256": "80341680fc214b2ca18e0c800feea9be8027ccaa5258da3f787c7d74d2a03193"
+    },
+    {
+      "path": "studies/p5-e206-oracle-noise-calibration/FINDINGS.md",
+      "bytes": 7027,
+      "sha256": "1ed58f431a847e45af91ac25e24a7f2d0c6047d7f93f5546adb21553373a6ca7"
+    },
+    {
+      "path": "studies/p5-e206-oracle-noise-calibration/DESIGN.md",
+      "bytes": 4757,
+      "sha256": "403c68776617b5c607d926fbae7a81e81ff71d495a790c9978221c5fdaa46849"
+    },
+    {
+      "path": "studies/p5-e206-oracle-noise-calibration/summary.json",
+      "bytes": 48874,
+      "sha256": "3818ee47bcfbb33312a7051a5e665d59341735dbbf9537147d80d84366499fe9"
+    },
+    {
+      "path": "studies/p5-e206-oracle-noise-calibration/audit.json",
+      "bytes": 137,
+      "sha256": "5ed7b1cfe8726fa39f00edde42e196a6dad78300b60fba11f9b8b78b9307efbd"
+    },
+    {
+      "path": "studies/p5-e206-oracle-noise-calibration/contrasts.csv",
+      "bytes": 3570,
+      "sha256": "031ec32508c0a2df3be32be2fd5d41ed1d094651d35edf51b4db4ef3e9356d66"
+    },
+    {
+      "path": "studies/p5-e206-oracle-noise-calibration/regret_curves.png",
+      "bytes": 247694,
+      "sha256": "2f459f78cb4c20b5a3ef0de0492f46a672a1186ff9ca78fc8b959a6361714c8f"
+    },
+    {
+      "path": "studies/p5-e206-oracle-noise-calibration/registration.json",
+      "bytes": 1582,
+      "sha256": "a70da31ab15fd90f7c91e4a83ca15a1fb622c5df1a015d6479d48ea2be9a4794"
+    },
+    {
+      "path": "studies/p5-e206-oracle-noise-calibration/execution.json",
+      "bytes": 3469,
+      "sha256": "916e34127ab81e4445d83b7d45030ad071becada1e2aa5e82787be769ace0ae8"
     }
   ],
   "archive_hash_algorithm": "sha256",

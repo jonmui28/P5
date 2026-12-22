@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 207: Does fitting GP hyperparameters change the E205 XRD comparison?](0207-p5-e205-hyperparameter-sensitivity.md)
+[Experiment 208: Does calibrating GP noise after an oracle XRD correction improve composition optimization?](0208-p5-e206-oracle-noise-calibration.md)
 
 Recorded status: `science_complete`.
 

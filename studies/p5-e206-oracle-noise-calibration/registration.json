@@ -1,0 +1,53 @@
+{
+  "experiment": 208,
+  "parent": 206,
+  "registered_utc": "2026-12-22T10:56:41.437891+00:00",
+  "source_sha256": {
+    "DESIGN.md": "403c68776617b5c607d926fbae7a81e81ff71d495a790c9978221c5fdaa46849",
+    "replay208.py": "91ac13f204c6e062f499f696bb46760d95de30570c3d98d75b66baaf2461b6c8",
+    "audit_and_report208.py": "09f78c4bc464864c1059c5312f3c6f7b916d8f0389c9c191abbc400ab45f7d27",
+    "inputs.npz": "f1064859c1b5b7c53f37cb97d242c36ea529d751eea8d9de5261bdd88b9872c5",
+    "results206.tar.gz": "e70db79f8ed4e6ce05121f1361bc4dd7d5cbb2dd62bc5ba03c11cd6dec15c4bc",
+    "worker206.py": "e7ea24c842aaf08527f14ed4a1336916fa307820623d8d300c90b3e01d4e2a36",
+    "audit206.py": "7d260c2d42abf4097c4800b996950111d3a6ce2dc4649cd753ddba1f76633c18"
+  },
+  "fixture": {
+    "passed": true,
+    "fabricated_only": true,
+    "residual_variance": 0.008991000000000002,
+    "oracle_original_matches_parent": true,
+    "zero_coupling_all_arms_identical": true,
+    "hidden_mutation_and_start_order_invariance": true,
+    "forty_distinct_recipes": true
+  },
+  "panels": 32,
+  "arms": [
+    "raw_original",
+    "raw_reduced",
+    "oracle_original",
+    "oracle_reduced"
+  ],
+  "gross_noise_sd": [
+    0.06,
+    0.18
+  ],
+  "couplings": [
+    0.0,
+    0.5,
+    0.85
+  ],
+  "initial": 12,
+  "budget": 40,
+  "early_window_inclusive": [
+    13,
+    20
+  ],
+  "draws": 30000,
+  "bootstrap_seed": 208,
+  "simultaneous_contrasts": 32,
+  "practical_margin": 0.02,
+  "backend": "Windows",
+  "python": "3.12.5",
+  "numpy": "1.26.4",
+  "scipy": "1.16.0"
+}

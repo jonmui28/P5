@@ -4,7 +4,7 @@
 - Experiment key: `study:p5-e205-hyperparameter-sensitivity`
 - Status: `science_complete`
 - [Original report](../studies/p5-e205-hyperparameter-sensitivity/FINDINGS.md)
-- Original report SHA-256: `83f3c9f05bd5256837e00e883cedb806af7b504a9000a5a5bcf305f7ea813824`
+- Original report SHA-256: `243445356e18a6f3faa772e2f97b6cce4ee5d3037290ce5145a179372066a0f5`
 
 
 Supplement to [Experiment 205](0205-p5-nmf-vs-pca-xrd.md).

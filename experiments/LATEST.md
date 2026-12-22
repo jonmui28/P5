@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 205: Does NMF improve XRD-augmented composition optimization relative to PCA?](0205-p5-nmf-vs-pca-xrd.md)
+[Experiment 206: Can acquired XRD reduce specimen-level property noise during composition optimization?](0206-p5-xrd-control-variate.md)
 
 Recorded status: `science_complete`.
 

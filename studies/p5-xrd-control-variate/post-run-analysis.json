@@ -1,0 +1,103 @@
+{
+  "analysis": {
+    "findings": [
+      {
+        "claim": "P5 Experiment 206 found no demonstrated search benefit from learning to remove same-specimen measurement noise using acquired XRD. None of the four nonzero-coupling conditions met the joint superiority criterion against noise-aware composition and reassigned XRD, either early or at 40 recipes. This was a completed synthetic comparison.",
+        "evidence_ids": [
+          "p5-e206-audited"
+        ]
+      },
+      {
+        "claim": "The comparison used eight archived Synthetic D libraries with four matched starts each, giving 32 paired panels but eight independent units. All arms began with identical mean latent regret of 0.52686 after 12 counted recipes and had 28 additional measurements. Early regret averages recipes 13–20, and terminal regret is measured at recipe 40. The bootstrap retained whole libraries and all paired conditions, using 30,000 draws, seed 206 and adjustment across 24 contrasts.",
+        "evidence_ids": [
+          "p5-e206-audited"
+        ]
+      },
+      {
+        "claim": "Against noise-aware composition, learned XRD gains in early/terminal latent normalized regret were −0.00285/−0.00136 at noise 0.06 and ρ=0.50, −0.00815/+0.01001 at noise 0.06 and ρ=0.85, −0.00773/−0.02870 at noise 0.18 and ρ=0.50, and −0.00827/−0.02292 at noise 0.18 and ρ=0.85. Positive gains favor learned XRD. No point estimate reached the 0.02 practical gain margin.",
+        "evidence_ids": [
+          "p5-e206-audited"
+        ]
+      },
+      {
+        "claim": "The adjusted intervals excluded a practical gain over composition early in all six conditions and terminally at ρ=0.50 under both noise levels, as well as at high noise with ρ=0. Terminal practical gains remained unresolved at ρ=0.85 under both noise levels and at low noise with ρ=0. At low noise and ρ=0.85, the early disadvantage was detectable at −0.00815 [−0.01873, −0.00013], but smaller than the practical harm margin. No comparison confirmed practical harm.",
+        "evidence_ids": [
+          "p5-e206-audited"
+        ]
+      },
+      {
+        "claim": "Against reassigned XRD, learned early/terminal gains were −0.00204/−0.00092 and −0.00018/−0.00402 at low noise for ρ=0.50 and 0.85 respectively, and +0.02470/+0.03674 and +0.01118/+0.00718 at high noise. All adjusted intervals included zero. The largest apparent advantage, high noise and ρ=0.50, had intervals [−0.00976, +0.06101] early and [−0.00282, +0.14619] terminally. Both estimates exceeded 0.02 numerically, but neither established superiority or a practical effect.",
+        "evidence_ids": [
+          "p5-e206-audited"
+        ]
+      },
+      {
+        "claim": "Reassignment was an active control in every coupled condition at both endpoints, with all 32 panels passing the activity test. At ρ=0.85, terminal intact estimated residual correlations were approximately 0.68–0.69, compared with −0.17 to −0.23 after reassignment. The absence of demonstrated search superiority therefore cannot be attributed to an inactive pairing control in those conditions.",
+        "evidence_ids": [
+          "p5-e206-audited"
+        ]
+      },
+      {
+        "claim": "With no planted coupling, learned gains over composition were +0.00194 [−0.00481, +0.00885] early and +0.00597 [−0.02001, +0.03514] terminally at low noise. At high noise they were −0.01988 [−0.06212, +0.00811] and −0.05237 [−0.11276, 0]. The latter is a substantial adverse point estimate, although practical harm remained unconfirmed. The known-mechanism arm exactly matched composition at ρ=0. Reassignment passed its activity threshold only at the high-noise terminal endpoint under zero coupling.",
+        "evidence_ids": [
+          "p5-e206-audited"
+        ]
+      },
+      {
+        "claim": "Increasing coupling from ρ=0 to 0.85 changed learned gains over composition by −0.01009 [−0.02328, +0.00264] early and +0.00403 [−0.01890, +0.02934] terminally at low noise. At high noise the changes were +0.01160 [−0.01197, +0.04732] and +0.02945 [−0.00878, +0.08224]. All four interaction intervals included zero. The high-noise terminal improvement relative to zero coupling still left learned XRD behind composition.",
+        "evidence_ids": [
+          "p5-e206-audited"
+        ]
+      },
+      {
+        "claim": "The learned correction did reduce observed measurement error under strong coupling. At ρ=0.85 and recipe 40, error RMS fell from 0.05951 for composition to 0.05046 for learned XRD at low noise, and from 0.17985 to 0.12333 at high noise. The known-mechanism arm achieved 0.03146 and 0.09375 respectively. Better measurement correction did not consistently translate into lower latent search regret.",
+        "evidence_ids": [
+          "p5-e206-audited"
+        ]
+      },
+      {
+        "claim": "The known-mechanism arm showed a distinct temporal pattern. At low noise, its early/terminal gains over composition were −0.01680/+0.02549 at ρ=0.50 and −0.02517/+0.01685 at ρ=0.85. At high noise they were −0.00813/−0.05386 and −0.00370/−0.07237 respectively. At high noise and ρ=0.85 it had 10 hits versus 6 at recipe 20, but 20 versus 22 at recipe 40. These are descriptive comparisons without supplied adjusted oracle contrasts.",
+        "evidence_ids": [
+          "p5-e206-audited"
+        ]
+      },
+      {
+        "claim": "Projection and small-start calibration remained imperfect. At ρ=0.85, estimated XRD residual RMSE was 0.17147 initially and approximately 0.10–0.11 finally, while the known-mechanism arm had zero projection error. The learned mean correction coefficient started at 0.069 versus the known 0.255 at low noise and 0.564 versus 0.765 at high noise. By recipe 40 it reached 0.187 and 0.784 respectively. Twelve initial recipes provided limited calibration, particularly at low noise.",
+        "evidence_ids": [
+          "p5-e206-audited"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "Only eight independent synthetic landscapes support the adjusted inference. The 32 starts share those landscapes, and many terminal comparisons were ties. At low noise and ρ=0.85, the apparent terminal gain over composition came from one win, one loss and 30 ties. Omitting one library reversed its sign.",
+      "The snapshot confirms matched starts, budgets and paired bootstrap sampling, but does not enumerate the simulation and acquisition seeds for each panel. Exact seed matching cannot be independently audited from the supplied record.",
+      "The recorded practical-point flags for the two high-noise, ρ=0.50 reassignment contrasts are false despite numerical gains exceeding 0.02. The snapshot does not explain the additional decision rule, if any. Their adjusted intervals independently establish that practical superiority remains unconfirmed.",
+      "Adjusted learned-versus-reassigned contrasts at ρ=0 and adjusted known-mechanism contrasts are absent. Descriptive arm differences cannot establish statistical superiority in those comparisons.",
+      "The evidence is conditional on the reused Synthetic D landscapes and planted noise generator. It does not establish that physical XRD contains removable within-recipe measurement noise. That inference would require independently measured, paired physical replicates capable of separating composition effects from same-specimen residual covariance.",
+      "No measurements remain and no further experiment has been authorized."
+    ],
+    "competing_explanations": [
+      "The learned correction may lose useful information through imperfect projection of composition-dependent XRD and unstable coefficient estimation from small initial samples. The residual errors and initial coefficient discrepancies support this possibility.",
+      "Even accurate noise removal may change the acquisition trajectory without improving discovery. The known-mechanism arm's lower measurement error alongside unfavorable high-noise terminal regret shows that calibration error alone cannot explain the search outcomes.",
+      "At high noise, intact pairing may provide some benefit relative to reassignment while still failing to outperform composition. Reassignment can itself degrade performance, and the positive interaction estimates remain compatible with sampling variation.",
+      "Sparse terminal differences, limited remaining regret at low noise and variation across libraries could obscure modest benefits or harms. The evidence excludes several practical gains but does not establish universal equivalence or absence of a mechanism."
+    ]
+  },
+  "invocation": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 3,
+    "provider": "codex",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "c3a2e261b35fd73dd5a4d74c301fcb800d84b6eb319b281c02249575e2ccf5a6",
+    "web_search": "disabled",
+    "input_sha256": "fe76b2a34329273a35f849d74fc8078d4f863d610d1fd30620552ecc203c99bf",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\"findings\":[{\"claim\":\"P5 Experiment 206 found no demonstrated search benefit from learning to remove same-specimen measurement noise using acquired XRD. None of the four nonzero-coupling conditions met the joint superiority criterion against noise-aware composition and reassigned XRD, either early or at 40 recipes. This was a completed synthetic comparison.\",\"evidence_ids\":[\"p5-e206-audited\"]},{\"claim\":\"The comparison used eight archived Synthetic D libraries with four matched starts each, giving 32 paired panels but eight independent units. All arms began with identical mean latent regret of 0.52686 after 12 counted recipes and had 28 additional measurements. Early regret averages recipes 13–20, and terminal regret is measured at recipe 40. The bootstrap retained whole libraries and all paired conditions, using 30,000 draws, seed 206 and adjustment across 24 contrasts.\",\"evidence_ids\":[\"p5-e206-audited\"]},{\"claim\":\"Against noise-aware composition, learned XRD gains in early/terminal latent normalized regret were −0.00285/−0.00136 at noise 0.06 and ρ=0.50, −0.00815/+0.01001 at noise 0.06 and ρ=0.85, −0.00773/−0.02870 at noise 0.18 and ρ=0.50, and −0.00827/−0.02292 at noise 0.18 and ρ=0.85. Positive gains favor learned XRD. No point estimate reached the 0.02 practical gain margin.\",\"evidence_ids\":[\"p5-e206-audited\"]},{\"claim\":\"The adjusted intervals excluded a practical gain over composition early in all six conditions and terminally at ρ=0.50 under both noise levels, as well as at high noise with ρ=0. Terminal practical gains remained unresolved at ρ=0.85 under both noise levels and at low noise with ρ=0. At low noise and ρ=0.85, the early disadvantage was detectable at −0.00815 [−0.01873, −0.00013], but smaller than the practical harm margin. No comparison confirmed practical harm.\",\"evidence_ids\":[\"p5-e206-audited\"]},{\"claim\":\"Against reassigned XRD, learned early/terminal gains were −0.00204/−0.00092 and −0.00018/−0.00402 at low noise for ρ=0.50 and 0.85 respectively, and +0.02470/+0.03674 and +0.01118/+0.00718 at high noise. All adjusted intervals included zero. The largest apparent advantage, high noise and ρ=0.50, had intervals [−0.00976, +0.06101] early and [−0.00282, +0.14619] terminally. Both estimates exceeded 0.02 numerically, but neither established superiority or a practical effect.\",\"evidence_ids\":[\"p5-e206-audited\"]},{\"claim\":\"Reassignment was an active control in every coupled condition at both endpoints, with all 32 panels passing the activity test. At ρ=0.85, terminal intact estimated residual correlations were approximately 0.68–0.69, compared with −0.17 to −0.23 after reassignment. The absence of demonstrated search superiority therefore cannot be attributed to an inactive pairing control in those conditions.\",\"evidence_ids\":[\"p5-e206-audited\"]},{\"claim\":\"With no planted coupling, learned gains over composition were +0.00194 [−0.00481, +0.00885] early and +0.00597 [−0.02001, +0.03514] terminally at low noise. At high noise they were −0.01988 [−0.06212, +0.00811] and −0.05237 [−0.11276, 0]. The latter is a substantial adverse point estimate, although practical harm remained unconfirmed. The known-mechanism arm exactly matched composition at ρ=0. Reassignment passed its activity threshold only at the high-noise terminal endpoint under zero coupling.\",\"evidence_ids\":[\"p5-e206-audited\"]},{\"claim\":\"Increasing coupling from ρ=0 to 0.85 changed learned gains over composition by −0.01009 [−0.02328, +0.00264] early and +0.00403 [−0.01890, +0.02934] terminally at low noise. At high noise the changes were +0.01160 [−0.01197, +0.04732] and +0.02945 [−0.00878, +0.08224]. All four interaction intervals included zero. The high-noise terminal improvement relative to zero coupling still left learned XRD behind composition.\",\"evidence_ids\":[\"p5-e206-audited\"]},{\"claim\":\"The learned correction did reduce observed measurement error under strong coupling. At ρ=0.85 and recipe 40, error RMS fell from 0.05951 for composition to 0.05046 for learned XRD at low noise, and from 0.17985 to 0.12333 at high noise. The known-mechanism arm achieved 0.03146 and 0.09375 respectively. Better measurement correction did not consistently translate into lower latent search regret.\",\"evidence_ids\":[\"p5-e206-audited\"]},{\"claim\":\"The known-mechanism arm showed a distinct temporal pattern. At low noise, its early/terminal gains over composition were −0.01680/+0.02549 at ρ=0.50 and −0.02517/+0.01685 at ρ=0.85. At high noise they were −0.00813/−0.05386 and −0.00370/−0.07237 respectively. At high noise and ρ=0.85 it had 10 hits versus 6 at recipe 20, but 20 versus 22 at recipe 40. These are descriptive comparisons without supplied adjusted oracle contrasts.\",\"evidence_ids\":[\"p5-e206-audited\"]},{\"claim\":\"Projection and small-start calibration remained imperfect. At ρ=0.85, estimated XRD residual RMSE was 0.17147 initially and approximately 0.10–0.11 finally, while the known-mechanism arm had zero projection error. The learned mean correction coefficient started at 0.069 versus the known 0.255 at low noise and 0.564 versus 0.765 at high noise. By recipe 40 it reached 0.187 and 0.784 respectively. Twelve initial recipes provided limited calibration, particularly at low noise.\",\"evidence_ids\":[\"p5-e206-audited\"]}],\"uncertainties\":[\"Only eight independent synthetic landscapes support the adjusted inference. The 32 starts share those landscapes, and many terminal comparisons were ties. At low noise and ρ=0.85, the apparent terminal gain over composition came from one win, one loss and 30 ties. Omitting one library reversed its sign.\",\"The snapshot confirms matched starts, budgets and paired bootstrap sampling, but does not enumerate the simulation and acquisition seeds for each panel. Exact seed matching cannot be independently audited from the supplied record.\",\"The recorded practical-point flags for the two high-noise, ρ=0.50 reassignment contrasts are false despite numerical gains exceeding 0.02. The snapshot does not explain the additional decision rule, if any. Their adjusted intervals independently establish that practical superiority remains unconfirmed.\",\"Adjusted learned-versus-reassigned contrasts at ρ=0 and adjusted known-mechanism contrasts are absent. Descriptive arm differences cannot establish statistical superiority in those comparisons.\",\"The evidence is conditional on the reused Synthetic D landscapes and planted noise generator. It does not establish that physical XRD contains removable within-recipe measurement noise. That inference would require independently measured, paired physical replicates capable of separating composition effects from same-specimen residual covariance.\",\"No measurements remain and no further experiment has been authorized.\"],\"competing_explanations\":[\"The learned correction may lose useful information through imperfect projection of composition-dependent XRD and unstable coefficient estimation from small initial samples. The residual errors and initial coefficient discrepancies support this possibility.\",\"Even accurate noise removal may change the acquisition trajectory without improving discovery. The known-mechanism arm's lower measurement error alongside unfavorable high-noise terminal regret shows that calibration error alone cannot explain the search outcomes.\",\"At high noise, intact pairing may provide some benefit relative to reassignment while still failing to outperform composition. Reassignment can itself degrade performance, and the positive interaction estimates remain compatible with sampling variation.\",\"Sparse terminal differences, limited remaining regret at low noise and variation across libraries could obscure modest benefits or harms. The evidence excludes several practical gains but does not establish universal equivalence or absence of a mechanism.\"]}"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "experiment": 206,
+  "execution_backend": "local_cpu",
+  "input_sha256": "f1064859c1b5b7c53f37cb97d242c36ea529d751eea8d9de5261bdd88b9872c5",
+  "worker_sha256": "e7ea24c842aaf08527f14ed4a1336916fa307820623d8d300c90b3e01d4e2a36",
+  "technical_receipt_sha256": "d2bb2f1842044d0f30b3aa4c9ce3597538afc4b5df80580c5731f97fb9cdf387",
+  "design_sha256": "1003090337d1289cb443d293662ab7746a9ebe7d7359f7cff623e7b674fa3946",
+  "starts": 32,
+  "libraries": 8,
+  "sites": 177,
+  "initial_count": 12,
+  "terminal_count": 40,
+  "early_counts_inclusive": [
+    13,
+    20
+  ],
+  "arms": [
+    "noise_aware_ei",
+    "learned_cv",
+    "shuffled_cv",
+    "oracle_cv"
+  ],
+  "noise_sd": [
+    0.06,
+    0.18
+  ],
+  "correlation": [
+    0.0,
+    0.5,
+    0.85
+  ],
+  "spectrum_bands": [
+    [
+      40,
+      90
+    ],
+    [
+      180,
+      230
+    ]
+  ],
+  "log_band_ratio_perturbation_sd": 0.2,
+  "generator_seed": 2062026,
+  "model": {
+    "arms": [
+      "noise_aware_ei",
+      "learned_cv",
+      "shuffled_cv",
+      "oracle_cv"
+    ],
+    "structure_noise_sd": 0.2,
+    "property_prior_sd": 0.2,
+    "length_scale": "Median positive public composition distance for both kernels",
+    "conditional_center": "GLS intercept in a fixed Matérn 5/2 structural model; posterior mean of paid recipe-specific variation",
+    "coefficient": "Signed GLS after property-GP centering, prior SD sigma_y/.20, bounded to plus/minus the same prior SD",
+    "pairing_control": "Reassign only paid centered structural residuals with greedy nearest disjoint chemistry pairs",
+    "acquisition": "Fixed property GP with gross noise SD known and shared across arms. Latent-EI incumbent is the maximum posterior mean among paid recipes. The oracle knows the paid jitter and simulated slope only. A final posterior recommendation is produced without an additional paid selection."
+  },
+  "statistics": {
+    "draws": 30000,
+    "seed": 206,
+    "family": 24,
+    "tail_probabilities": [
+      0.0010416666666666667,
+      0.9989583333333333
+    ],
+    "unit": "Whole Synthetic D libraries; 4 matched starts retained in each draw",
+    "practical_margin": 0.02,
+    "score": "Archive normalized latent simple regret",
+    "contrasts": "16: learned vs noise-aware composition and vs reassignment at rho=.50/.85 for both sigma and windows. Four: learned vs composition at rho=0 for each sigma and window. Four: strong-minus-zero gain vs composition for each sigma and window. Oracle descriptive."
+  },
+  "pairing_adequacy": {
+    "comparison": "Intact learned history, recompute local shuffle of paid estimated deviations. Compare their Pearson correlations with the true property noise; zero SD gives zero.",
+    "min_material_move_fraction": 0.3333333333333333,
+    "material_move_sd": 0.15,
+    "min_signed_correlation_reduction": 0.1,
+    "early_prefixes_required": 2,
+    "full_prefixes_required": 5,
+    "panels_required": 24
+  },
+  "decision_rule": "A coupled result qualifies if the gain point estimate versus noise-aware composition is at least 0.02, adjusted lower bounds versus both that baseline and reassignment exceed zero, and same-history pairing adequacy passes in that window. Test null gains and a strong-minus-null difference, retain all starts/cells, and treat the known-mechanism arm descriptively.",
+  "scope": "32 E203/E205 panels across eight fixed Synthetic D libraries. Same 177-site latent objective, one paid visit per site, no other data. Three couplings share the same y tape at each noise level. All control estimates are paid-only. Locust reset SSH twice before login. Use the same sealed worker and independent audits locally."
+}

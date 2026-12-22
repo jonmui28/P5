@@ -4,6 +4,10 @@ P5 aims to find higher values of one target property in fewer evaluations than c
 
 ## Current status
 
+Experiment 206 tested a paid-only XRD control variate on eight reused Synthetic D landscapes. All 768 paired campaigns completed and passed their independent audits. The learned adjustment met the registered joint regret criterion at none of the eight coupled noise-by-endpoint comparisons, and the reassignment control was active in every coupled window. At the strongest planted coupling and higher noise, the correction reduced the common-start property error RMS from 0.18094 to 0.16634 but produced 0.02292 more terminal latent regret than noise-aware composition EI, in fractions of the target range. The adjusted gain interval was −0.08433 to +0.02243. The oracle reduced observation error further and had inconsistent regret across settings. The controlled result concerns this learner, fixed acquisition rule, and the simulated within-specimen noise. The sealed replay ran on local CPU after Locust reset both SSH connections before login.
+
+- [Numbered report](experiments/0206-p5-xrd-control-variate.md)
+
 Experiment 205 compared rank-two NMF and PCA inside the same concatenated composition and XRD score GP. The independently audited replay covered 104 matched starts and 416 campaigns across three measured archives and eight Synthetic D libraries. No archive showed a clear NMF advantage over matched PCA at either endpoint. Synthetic D showed a 0.07481 reduction in early regret relative to composition EI on the target-range scale, with an adjusted interval of 0.01807 to 0.13327. The synthetic terminal interval favored correct pairing against live reassignment, while the PCA arm found all 32 optima by count 40. The registered joint criterion was unmet throughout. The NMF solver reached its iteration cap in 53 of 8,736 live and shadow NMF fits. All runs used the finite-iteration procedure registered before launch.
 
 - [Numbered report](experiments/0205-p5-nmf-vs-pca-xrd.md)

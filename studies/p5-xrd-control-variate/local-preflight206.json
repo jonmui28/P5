@@ -1,0 +1,38 @@
+{
+  "experiment": 206,
+  "passed": true,
+  "input_sha256": "f1064859c1b5b7c53f37cb97d242c36ea529d751eea8d9de5261bdd88b9872c5",
+  "published_source_sha256": "28ad59196ac817c1ab19f5c2c41e88195b8068ee7f0e462104b081bb436e84d1",
+  "archived_starts_verified": 32,
+  "worker_sha256": "e7ea24c842aaf08527f14ed4a1336916fa307820623d8d300c90b3e01d4e2a36",
+  "worker_fixture_sha256": "72de72c8ce6c627c9c34073824d6d580fb5ff929e05999400bfa3b575b595648",
+  "local_fabricated_probe": {
+    "experiment": 206,
+    "fabricated_only": true,
+    "four_arms_checked": true,
+    "hidden_state_mutation_and_paid_order_invariant": true,
+    "baseline_xrd_isolated": true,
+    "explicit_positive_scan_log_ratio_checked": true,
+    "zero_coupling_oracle_identity": true,
+    "forty_distinct_evaluations": true,
+    "seconds": 0.2636972999898717,
+    "forty_count_learned_path_seconds": 0.006753200083039701
+  },
+  "numpy": "1.26.4",
+  "scipy": "1.14.1",
+  "model": {
+    "arms": [
+      "noise_aware_ei",
+      "learned_cv",
+      "shuffled_cv",
+      "oracle_cv"
+    ],
+    "structure_noise_sd": 0.2,
+    "property_prior_sd": 0.2,
+    "length_scale": "Median positive public composition distance for both kernels",
+    "conditional_center": "GLS intercept in a fixed Matérn 5/2 structural model; posterior mean of paid recipe-specific variation",
+    "coefficient": "Signed GLS after property-GP centering, prior SD sigma_y/.20, bounded to plus/minus the same prior SD",
+    "pairing_control": "Reassign only paid centered structural residuals with greedy nearest disjoint chemistry pairs",
+    "acquisition": "Fixed property GP with gross noise SD known and shared across arms. Latent-EI incumbent is the maximum posterior mean among paid recipes. The oracle knows the paid jitter and simulated slope only. A final posterior recommendation is produced without an additional paid selection."
+  }
+}

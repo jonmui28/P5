@@ -1051,6 +1051,12 @@
       "bytes": 42937116,
       "sha256": "919fd82de2ba8b38d39654300aebf852ea8af01882ecfb4225bceb383f9a24f3",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0206-p5-xrd-control-variate.zip",
+      "bytes": 8831452,
+      "sha256": "90c03f2016592daef463980fd2767942d8d24d0d95e18f13cdb8ce81e7662c10",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -19108,6 +19114,111 @@
       "path": "studies/p5-nmf-vs-pca-xrd/evidence.json",
       "bytes": 413810,
       "sha256": "5ae0a2f60d16771313575d8ad6e9df9012ea8756529541f0c9d96860909bab15"
+    },
+    {
+      "path": "experiments/0206-p5-xrd-control-variate.md",
+      "bytes": 9408,
+      "sha256": "cb023da8f25e8ea378e8836d083f30ed34fad39be9b21ac6470c3a4ca6cfb79b"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/FINDINGS.md",
+      "bytes": 8758,
+      "sha256": "c4757943c7b6f7e5c061f8ac6dcfd5f8f8a47a596fc1c930ddb75e4e40dc5794"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/summary.json",
+      "bytes": 104156,
+      "sha256": "18b2bb2f6e5b1bb23b3e8d99cbb3984c0581768532fbc05d64685c4775af8848"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/independent_audit.json",
+      "bytes": 396,
+      "sha256": "9532b07cdd38a48902d2d27811d710e500d72457224c4081b580f3111cf0a3d9"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/regret_curves.csv",
+      "bytes": 57379,
+      "sha256": "8df6863707fb66dd96a5626aea31e63a481d8867e7c586a702e8bec3c7560420"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/regret_curves.png",
+      "bytes": 229568,
+      "sha256": "fa6213f4f8ccc3b1cd4bd77f01ad95543418360c44d5fe778ab6cc408fd57157"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/source206.json",
+      "bytes": 1269,
+      "sha256": "92af2ad7cabce64809831342fc9bfbfe36cedc4a1670e8145d592190caa72e4e"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/registration206.json",
+      "bytes": 3832,
+      "sha256": "1e5849052c16ebb7eaad824203ab8ca022544bca319cdda858c6fe1a18350529"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/local-preflight206.json",
+      "bytes": 1874,
+      "sha256": "d2bb2f1842044d0f30b3aa4c9ce3597538afc4b5df80580c5731f97fb9cdf387"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/worker-fixture206.json",
+      "bytes": 355,
+      "sha256": "72de72c8ce6c627c9c34073824d6d580fb5ff929e05999400bfa3b575b595648"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/independent-design-preflight206.json",
+      "bytes": 354,
+      "sha256": "9c8d78f3b83c87d3b38bec34f2a5ea72093e508d8edd1c223cc076ea0d4da5ae"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/execution206.json",
+      "bytes": 616,
+      "sha256": "1a82b37cf68d423556cb807efccf702dda86c275fe90aa3caa5504ea260af5a4"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/results206.sha256",
+      "bytes": 65,
+      "sha256": "78df64bc1428e9b9ee211a34a95fbf2298bd962c91448e4c327789108f652e51"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/audit206.json",
+      "bytes": 1863040,
+      "sha256": "54471bce180339f3190f8ba4fdb52b4d4743fabb4bae9dfa614ceec1b645f4d1"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/publish-check206.json",
+      "bytes": 425,
+      "sha256": "0e039650ca34590c5be783d178f403571c9e33bcc0b64fc2518ef9ddb63feb4c"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/CONTROL_VARIATE_DESIGN.md",
+      "bytes": 11104,
+      "sha256": "1003090337d1289cb443d293662ab7746a9ebe7d7359f7cff623e7b674fa3946"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/staged-decision206.json",
+      "bytes": 3629,
+      "sha256": "ab0b0b9a1dbef28524c7851c5798c8124f7aa0605d54720691b505a963c171ae"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/post-run-analysis.json",
+      "bytes": 17379,
+      "sha256": "0358d1af66f7ae5870b93a1af50a54bd54410f0646e49d19e2e48dfb96625e28"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/PLAN_REVIEW.md",
+      "bytes": 21494,
+      "sha256": "d94bf8a11df23851b893e17dfb817611255f86ebec10fcb129d302e74c670959"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/proposal.json",
+      "bytes": 75140,
+      "sha256": "2fc27939ca58ebec080a7ec5f7b771c6899474b86f4744f0be86a6edc1937ff3"
+    },
+    {
+      "path": "studies/p5-xrd-control-variate/evidence.json",
+      "bytes": 427723,
+      "sha256": "7eac878bbd7c3a54fc376d528d7d2f86674c9d5422fb0bc7839a79e1d4ea515d"
     }
   ],
   "archive_hash_algorithm": "sha256",

@@ -1,0 +1,18 @@
+{
+  "experiment": 206,
+  "source_experiment": 203,
+  "source_artifact": "artifacts/p5-experiment-0203-p5-adaptive-pima-retraining.zip",
+  "archive_member": "studies/p5-adaptive-pima-retraining/inputs.npz",
+  "input_sha256": "f1064859c1b5b7c53f37cb97d242c36ea529d751eea8d9de5261bdd88b9872c5",
+  "evaluator_input_sha256": "f1064859c1b5b7c53f37cb97d242c36ea529d751eea8d9de5261bdd88b9872c5",
+  "exact_source_bytes": true,
+  "cases": {"synthetic_d": {"libraries": 8, "sites_per_library": 177, "channels": 281, "starts_per_library": 4, "sites_per_start": 12}},
+  "arrays": {
+    "synthetic_d_x": [177, 3],
+    "synthetic_d_y": [8, 177],
+    "synthetic_d_spectra": [8, 177, 281],
+    "synthetic_d_starts": [8, 4, 12]
+  },
+  "scope": "One reanalysis of the archived Synthetic D latent targets, composition grid and original starting memberships under prospectively added synthetic spectrum and target perturbations. Expensive observations are virtual, at most one per distinct recipe. No new lab data.",
+  "data_boundary": "The archive target arrays and clean spectral scores belong to the evaluator. For each selection the practical structural policy receives only the noisy target and perturbed score at the selected site. All policies use public composition coordinates."
+}

@@ -1,0 +1,49 @@
+{
+  "experiment": 207,
+  "supplements": 205,
+  "utc": "2026-12-22T09:55:18.202557+00:00",
+  "cases": {
+    "crmno_a_700": 24,
+    "bacus_a_300": 24,
+    "gpss_400c": 24,
+    "synthetic_d": 32
+  },
+  "arms": [
+    "recipe_ei",
+    "pca_joint",
+    "nmf_joint",
+    "nmf_shuffled_joint"
+  ],
+  "panels": 104,
+  "status": "preflight passed",
+  "source_sha256": {
+    "inputs.npz": "ef31cd117ac2f7a542e1c11ed6e3e6923701e7406d2ec528fb4cb00bb0a7d93b",
+    "DESIGN.md": "7cd12b454dec2122c6f4e33c286be1dcddd410d5ebfce377d12164acbd92e454",
+    "replay.py": "5a3a61ed4c554921147e3ea1ab23a172e85fd3687b47bc32fcd6118e151f8ce3",
+    "analyze.py": "cc34b638e992141bda766df7e695b15f3380a79d3628750cfbeba88abc4cf412",
+    "worker.py": "d258402a65df6063c12acaa6ed140a9162803218833b2ae530e1fff02b970a66",
+    "worker205.py": "8f8dc9be916736cf918a0591956b09cc272327661f635909194f2467c3157674",
+    "encoder.py": "538ded9bad4cf6787ac8dcac78f6b7bd5804f94acd1ff943c647ee62cf33be32",
+    "audit205.py": "b825608f63740151e46c22665e45f368127b0a276d94eac9b80ddc30954cb7e9"
+  },
+  "parent_campaign_sha256": "c9fbbd03306d06324de9f6de79542d90eee66971b1ba8139a36abbcb7fa43f95",
+  "backend": "Windows",
+  "python": "3.12.5",
+  "numpy": "1.26.4",
+  "scipy": "1.16.0",
+  "sklearn": "1.6.1",
+  "workers": 8,
+  "fixture": {
+    "passed": true,
+    "gradient_errors": [
+      1.0020126100552663e-06,
+      1.292892195351256e-06
+    ],
+    "hidden_mutation_arms": [
+      "recipe_ei",
+      "pca_joint",
+      "nmf_joint",
+      "nmf_shuffled_joint"
+    ]
+  }
+}

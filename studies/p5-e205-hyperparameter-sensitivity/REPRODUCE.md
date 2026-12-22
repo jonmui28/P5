@@ -1,0 +1,7 @@
+# Experiment 207 reproduction
+
+Use the published [E205 archive](../../artifacts/p5-experiment-0205-p5-nmf-vs-pca-xrd.zip) for the original workers, audit code and fixed-setting trajectories. Rebuild the input tape using E205's `prepare_inputs205.py` and `source205.json`. The tape and original result archive must match the digests in E207's registration. The E207 artifact archive contains all 104 locked MAP panels and the same-runtime fixed-setting paths. The standalone Markdown report links to the directly readable numerical evidence.
+
+The scripts use the same working-directory layout as the E205 preparation. Place the original `worker.py`, `worker205.py`, `encoder.py`, `audit205.py` and `inputs.npz` in `tmp/p5-e205-nmf-vs-pca`. Place the E207 scripts and design in `tmp/p5-e207-e205-hyperparameter-sensitivity`. The original P5 repository checkout is the sibling `Agentic-Research-Workspace/P5` directory outside the factory repository. The environment recorded in `registration.json` used Python 3.12.5, NumPy 1.26.4, SciPy 1.16.0 and scikit-learn 1.6.1. The inherited E205 modules also import PyTorch. The report generator uses Matplotlib.
+
+From the E207 working directory, run `python -B replay.py --workers 8`, then `python -B analyze.py` and `python -B bridge.py`. Run `python -B runtime_sensitivity.py` to analyze the fixed-setting runtime bridge, and `python -B make_report.py` to render the supplementary report and figure. The bootstrap uses its registered fixed seed and preserves all matched paths within each resampling unit.

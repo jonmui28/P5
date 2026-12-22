@@ -1057,6 +1057,12 @@
       "bytes": 8831452,
       "sha256": "90c03f2016592daef463980fd2767942d8d24d0d95e18f13cdb8ce81e7662c10",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0207-p5-e205-hyperparameter-sensitivity.zip",
+      "bytes": 36738986,
+      "sha256": "c11b9c38f17f5a40feb16e5f5726bafb4ce6041ba4f2b02021d130fadf4909a9",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -19219,6 +19225,66 @@
       "path": "studies/p5-xrd-control-variate/evidence.json",
       "bytes": 427723,
       "sha256": "7eac878bbd7c3a54fc376d528d7d2f86674c9d5422fb0bc7839a79e1d4ea515d"
+    },
+    {
+      "path": "experiments/0207-p5-e205-hyperparameter-sensitivity.md",
+      "bytes": 13418,
+      "sha256": "06ab727ed6c06aa7967d31c02d88d62c2174d30f913f9688ac97d75163ffd8b6"
+    },
+    {
+      "path": "studies/p5-e205-hyperparameter-sensitivity/DESIGN.md",
+      "bytes": 4050,
+      "sha256": "7cd12b454dec2122c6f4e33c286be1dcddd410d5ebfce377d12164acbd92e454"
+    },
+    {
+      "path": "studies/p5-e205-hyperparameter-sensitivity/FINDINGS.md",
+      "bytes": 12767,
+      "sha256": "497c944d75d665f2d775292518a0862cf9c688a8e65da800c1f69c696fbdf235"
+    },
+    {
+      "path": "studies/p5-e205-hyperparameter-sensitivity/REPRODUCE.md",
+      "bytes": 1549,
+      "sha256": "20daacf9c9923a0121f14beb914eb5defe3f731e1f745c51efef3562e0888c1e"
+    },
+    {
+      "path": "studies/p5-e205-hyperparameter-sensitivity/regret_curves.png",
+      "bytes": 446338,
+      "sha256": "44c5a6d8d5feda081c76c89e5a5f4e5c38c7ba941d73f89c0de7a06292f475ca"
+    },
+    {
+      "path": "studies/p5-e205-hyperparameter-sensitivity/summary.json",
+      "bytes": 112892,
+      "sha256": "5252819c3b713c4489688ed8cf1bea16b05d3095a040f01447505be64a41de23"
+    },
+    {
+      "path": "studies/p5-e205-hyperparameter-sensitivity/contrasts.csv",
+      "bytes": 5725,
+      "sha256": "60326f7d2ba9179377634dc431f19d8f1966865fa68ee770c01229518c0de92f"
+    },
+    {
+      "path": "studies/p5-e205-hyperparameter-sensitivity/registration.json",
+      "bytes": 1574,
+      "sha256": "574beebd3ef2e37b95f5a279d530a2f7a0c1eb4a5e3ff60aa714e483ba06b869"
+    },
+    {
+      "path": "studies/p5-e205-hyperparameter-sensitivity/preflight.json",
+      "bytes": 225,
+      "sha256": "5a5f7283d43e5eab6d824c86b1fd11beae485e1bf4a20288926eb229e357fa52"
+    },
+    {
+      "path": "studies/p5-e205-hyperparameter-sensitivity/execution.json",
+      "bytes": 10454,
+      "sha256": "d534b2eabfcd518a82cf4519d1f69395ffb2624dfc4273884ecf1079736a0e26"
+    },
+    {
+      "path": "studies/p5-e205-hyperparameter-sensitivity/runtime_bridge.json",
+      "bytes": 393,
+      "sha256": "f5c744691ff684a9801c1a25a43b310f5c661ccfe04c77bdaceedb2d8e0c3d13"
+    },
+    {
+      "path": "studies/p5-e205-hyperparameter-sensitivity/matched_runtime.json",
+      "bytes": 57716,
+      "sha256": "fb6e793fca571aa74101d7b9263e8883ae69d2947f204b7ad923349baa31dcb3"
     }
   ],
   "archive_hash_algorithm": "sha256",

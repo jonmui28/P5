@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 206: Can acquired XRD reduce specimen-level property noise during composition optimization?](0206-p5-xrd-control-variate.md)
+[Experiment 207: Does fitting GP hyperparameters change the E205 XRD comparison?](0207-p5-e205-hyperparameter-sensitivity.md)
 
 Recorded status: `science_complete`.
 

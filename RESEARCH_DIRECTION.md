@@ -24,6 +24,12 @@ Use eligible held-out groups to evaluate whether early structural information pr
 
 The repeat-versus-explore optimizer and counted-assay evaluator passed eleven software checks. The fixed-temperature GPSS raw-data audit found one impedance sweep in every one of 167 already-used lots. The audited public calculated sources lacked independent same-specimen repeats. This preflight is archived. Within-composition variation remains an optional modeling assumption for comparing choices of unmeasured compositions. [Preflight and source audit](studies/p5-xrd-repeat-assay-preflight/FINDINGS.md) · [Independent plan review](studies/p5-xrd-repeat-assay-preflight/PLAN_REVIEW.md)
 
+## Experiment 207 closed
+
+Experiment 207 ran the E205 hyperparameter sensitivity supplement on 104 matched archived starting panels. Neither refitted XRD policy met the practical gain criterion over refitted composition on any measured archive or endpoint. Adjusted intervals excluded a practical gain in 7/12 measured XRD-versus-composition comparisons. Synthetic D was sensitive to the refit. PCA had lower early regret than both composition and NMF under MAP.
+
+[Numbered report](experiments/0207-p5-e205-hyperparameter-sensitivity.md)
+
 ## Experiment 206 closed
 
 Experiment 206 tested a paid-only XRD control variate on eight reused Synthetic D landscapes. All 768 paired campaigns completed and passed their independent audits. The learned adjustment met the registered joint regret criterion at none of the eight coupled noise-by-endpoint comparisons, and the reassignment control was active in every coupled window. At the strongest planted coupling and higher noise, the correction reduced the common-start property error RMS from 0.18094 to 0.16634 but produced 0.02292 more terminal latent regret than noise-aware composition EI, in fractions of the target range. The adjusted gain interval was −0.08433 to +0.02243. The oracle reduced observation error further and had inconsistent regret across settings. The controlled result concerns this learner, fixed acquisition rule, and the simulated within-specimen noise. The sealed replay ran on local CPU after Locust reset both SSH connections before login.

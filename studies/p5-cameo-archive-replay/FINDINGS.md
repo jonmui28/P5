@@ -2,6 +2,8 @@
 
 Experiment 212 audited 104 matched starts across three measured archives and eight Synthetic D libraries. The no-prior CAMEO adaptation lowered regret against both composition-only controls on Cr–Mn–O at 700 °C (evaluation 40). At least one composition-only comparator had lower regret with simultaneous interval support on Ba–Cu–S at 300 °C (mean evaluations 13–20), Ba–Cu–S at 300 °C (evaluation 40), GPSS at 400 °C (evaluation 40).
 
+The Fe–Ga–Pd implementation audit verified that the E212 adapter reproduces CAMEO phase mapping and the phase-to-property switch on identical measured histories. The property-stage choices diverged. E212 evaluates the P5 adaptation of CAMEO. [Implementation audit](CAMEO-IMPLEMENTATION-AUDIT.md)
+
 ## Matched campaign design
 
 The replay reused E205’s exact 12 counted starting recipes on each panel. Local MATLAB ran the CAMEO adaptation and a composition-only UCB policy for 28 further selections. The published E205 composition-EI paths supplied a second, independently reconstructed matched comparator. CAMEO began with the authors’ phase mapping and risk-minimizing selection and switched to the phase-region property UCB after the original map-stability criterion. The replay excludes full-library optical data and reads each paid diffraction pattern only after selection. The nominal graph uses the original Voronoi construction where feasible and a nearest-neighbor adaptation for Cr–Mn–O and GPSS. All 40 counted selections are retained, including paths that found an optimum earlier.

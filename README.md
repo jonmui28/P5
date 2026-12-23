@@ -6,6 +6,8 @@ P5 aims to find higher values of one target property in fewer evaluations than c
 
 Experiment 212 audited 104 matched starts across three measured archives and eight Synthetic D libraries. The no-prior CAMEO adaptation lowered regret against both composition-only controls on Cr–Mn–O at 700 °C (evaluation 40). At least one composition-only comparator had lower regret with simultaneous interval support on Ba–Cu–S at 300 °C (mean evaluations 13–20), Ba–Cu–S at 300 °C (evaluation 40), GPSS at 400 °C (evaluation 40).
 
+The Fe–Ga–Pd implementation audit verified that the E212 adapter reproduces CAMEO phase mapping and the phase-to-property switch on identical measured histories. The property-stage choices diverged. E212 evaluates the P5 adaptation of CAMEO. [Implementation audit](studies/p5-cameo-archive-replay/CAMEO-IMPLEMENTATION-AUDIT.md)
+
 - [Numbered report](experiments/0212-p5-cameo-archive-replay.md)
 
 Experiment 211 completed 144 audited Locust campaigns on the public calculated E136 selenium-oxide archive. Using an observed topology change to accelerate a local shrink or restart did not achieve the registered regret benefit. Early regret was 144.67 meV/atom with intact topology versus 145.18 for the matched property-only regional policy and 144.65 for the rate-matched policy. The adjusted intervals excluded a 20 meV/atom gain against all composition-only controls at both endpoints. Same-history topology reassignment changed 13 choices through evaluation 20 and 71 through evaluation 40. At evaluation 40 the global composition forest averaged 70.30 meV/atom regret, versus 111.40 for intact topology. These results describe the tested policy and reused, fixed calculated archive.

@@ -80,6 +80,8 @@ Experiment 210 did not improve composition optimization with acquired XRD. On th
 
 [Numbered report](experiments/0210-p5-xrd-parent-recombination.md)
 
+The sealed Locust rerun reproduced the primary early-regret comparison exactly. The same recipe sequence was selected in 574 of 576 campaigns and the registered decision was unchanged. [Locust reproduction](studies/p5-xrd-parent-recombination/LOCUST_REPLAY.md)
+
 ## Experiment 209 closed
 
 Experiment 209 completed 240 independently checked campaigns on the two previously used measured XRD archives. Paired entropy search passed the registered joint criterion in none of four archive–endpoint comparisons. The adjusted intervals against matching composition entropy excluded a 0.05 eV gain in all four. On Cr–Mn–O, paired entropy had 0.08613 eV more regret than either EI policy at count 40. Ba–Cu–S paired entropy and composition entropy tied at count 40. The reassignment control did not meet the activity criterion on either archive, and doubling the posterior draws changed the selected recipe on 114 of 192 checked histories. The finding is conditional on the tested predictor, numerical approximation and archived pools.

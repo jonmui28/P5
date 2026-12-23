@@ -1102,3 +1102,5 @@ Experiment 210 did not improve composition optimization with acquired XRD. On th
 
 [Numbered report](experiments/0210-p5-xrd-parent-recombination.md)
 
+The sealed Locust rerun reproduced the primary early-regret comparison exactly. The same recipe sequence was selected in 574 of 576 campaigns and the registered decision was unchanged. [Locust reproduction](studies/p5-xrd-parent-recombination/LOCUST_REPLAY.md)
+

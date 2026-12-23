@@ -4,4 +4,6 @@ Experiment 212 audited 104 matched starts across three measured archives and eig
 
 The Fe–Ga–Pd implementation audit verified that the E212 adapter reproduces CAMEO phase mapping and the phase-to-property switch on identical measured histories. The property-stage choices diverged. E212 evaluates the P5 adaptation of CAMEO. [Implementation audit](../studies/p5-cameo-archive-replay/CAMEO-IMPLEMENTATION-AUDIT.md)
 
+The authors’ MATLAB controller is now packaged as an offline CAMEO entry point. It matched the corrected author reference on 336 of 336 next-recipe choices and all 12 uninterrupted Fe–Ga–Pd paths. The paired P5 transfer remains a separate validation stage. [Runnable reference and verification](../studies/p5-cameo-archive-replay/DIRECT-CAMEO.md)
+
 [Numbered report](../experiments/0212-p5-cameo-archive-replay.md)

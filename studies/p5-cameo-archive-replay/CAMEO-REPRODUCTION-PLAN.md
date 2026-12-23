@@ -1,5 +1,7 @@
 # Published CAMEO reproduction plan
 
+The authors’ MATLAB controller is now packaged as an offline CAMEO entry point. It matched the corrected author reference on 336 of 336 next-recipe choices and all 12 uninterrupted Fe–Ga–Pd paths. The paired P5 transfer remains a separate validation stage. [Runnable reference and verification](DIRECT-CAMEO.md)
+
 The Research Factory designer and reviewer approved the revised plan after checking the geometry of the archived inputs. The first deliverable is a runnable offline entry point that calls the authors’ MATLAB controller. A subsequent one-panel transfer is conditional on software conformance and the archive checks below.
 
 ## Verify the original controller

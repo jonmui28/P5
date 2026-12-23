@@ -4,6 +4,8 @@ Experiment 212 audited 104 matched starts across three measured archives and eig
 
 The Fe–Ga–Pd implementation audit verified that the E212 adapter reproduces CAMEO phase mapping and the phase-to-property switch on identical measured histories. The property-stage choices diverged. E212 evaluates the P5 adaptation of CAMEO. [Implementation audit](CAMEO-IMPLEMENTATION-AUDIT.md)
 
+The authors’ MATLAB controller is now packaged as an offline CAMEO entry point. It matched the corrected author reference on 336 of 336 next-recipe choices and all 12 uninterrupted Fe–Ga–Pd paths. The paired P5 transfer remains a separate validation stage. [Runnable reference and verification](DIRECT-CAMEO.md)
+
 ## Matched campaign design
 
 The replay reused E205’s exact 12 counted starting recipes on each panel. Local MATLAB ran the CAMEO adaptation and a composition-only UCB policy for 28 further selections. The published E205 composition-EI paths supplied a second, independently reconstructed matched comparator. CAMEO began with the authors’ phase mapping and risk-minimizing selection and switched to the phase-region property UCB after the original map-stability criterion. The replay excludes full-library optical data and reads each paid diffraction pattern only after selection. The nominal graph uses the original Voronoi construction where feasible and a nearest-neighbor adaptation for Cr–Mn–O and GPSS. All 40 counted selections are retained, including paths that found an optimum earlier.

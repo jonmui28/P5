@@ -4,12 +4,14 @@
 - Experiment key: `study:p5-cameo-archive-replay`
 - Status: `science_complete`
 - [Original report](../studies/p5-cameo-archive-replay/FINDINGS.md)
-- Original report SHA-256: `0308913e81c90671111d1661ba4c9acd4e6feecf0392b2ad95767e292d257c10`
+- Original report SHA-256: `61f8cafca8765d261e3568dd1b3370ffc4a05b49791474e46312af51e9d68bea`
 
 
 Experiment 212 audited 104 matched starts across three measured archives and eight Synthetic D libraries. The no-prior CAMEO adaptation lowered regret against both composition-only controls on Cr–Mn–O at 700 °C (evaluation 40). At least one composition-only comparator had lower regret with simultaneous interval support on Ba–Cu–S at 300 °C (mean evaluations 13–20), Ba–Cu–S at 300 °C (evaluation 40), GPSS at 400 °C (evaluation 40).
 
 The Fe–Ga–Pd implementation audit verified that the E212 adapter reproduces CAMEO phase mapping and the phase-to-property switch on identical measured histories. The property-stage choices diverged. E212 evaluates the P5 adaptation of CAMEO. [Implementation audit](../studies/p5-cameo-archive-replay/CAMEO-IMPLEMENTATION-AUDIT.md)
+
+The authors’ MATLAB controller is now packaged as an offline CAMEO entry point. It matched the corrected author reference on 336 of 336 next-recipe choices and all 12 uninterrupted Fe–Ga–Pd paths. The paired P5 transfer remains a separate validation stage. [Runnable reference and verification](../studies/p5-cameo-archive-replay/DIRECT-CAMEO.md)
 
 ## Matched campaign design
 

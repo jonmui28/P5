@@ -1,8 +1,8 @@
 # P5 current research direction
 
-## Current priority — Find higher target-property values sooner
+## Research objective — Find higher target-property values sooner
 
-P5 aims to find higher values of one target property in fewer counted evaluations than a strong composition-only policy. Both policies choose unmeasured nominal compositions under the same fixed process and learn from their paid property measurements. Test whether adding acquired XRD or another high-dimensional characterization readout improves those choices. The next planning cycle can vary the representation, property model, acquisition rule, search strategy, or where the readout influences a decision. Explain when and why it helps where the evidence allows. [Agent guidance](agent_instructions.md#scope-for-method-design)
+P5 aims to find higher values of one target property in fewer counted evaluations than a strong composition-only policy. Both policies choose unmeasured nominal compositions under the same fixed process and learn from their paid property measurements. Test whether adding acquired XRD or another high-dimensional characterization readout improves those choices. The method can use structure through the representation, property model, acquisition rule, or search strategy. Explain when and why it helps where the evidence allows. [Agent guidance](agent_instructions.md#scope-for-method-design)
 
 Recent experiments identify distinct bottlenecks. The frozen PIMA latent in E125 did not establish a measured benefit. In E127, correctly pairing acquired spectra changed many expected-improvement choices relative to reassignment, while the regret gains remained uncertain. E128 found some high-property neighborhood enrichment in Ba–Cu–S using the archived neighbors' own scans. Its recipe gain missed the prespecified threshold. Future proposals should use this evidence to decide whether to test structural relevance, accessible transfer, learning from small paid histories, or the search policy. [Experiment 125](experiments/0125-p5-frozen-property-free-pima.md) · [Experiment 127](experiments/0127-p5-soft-xrd-covariance.md) · [Experiment 128](experiments/0128-p5-xrd-local-search-screen.md)
 
@@ -10,9 +10,9 @@ The campaign audit found isolated measured wins with no confirmed practical recu
 
 **Frozen PIMA as a replacement for composition coordinates is closed on the available evidence.** The retrospective GPSS validation verified the single-component encoder and found out-of-sample diffraction signal. The frozen embedding increased early regret on the matched GPSS replay. The result is a separate case study in the benchmark write-up. [Validation report](reports/pima-validation/FINDINGS.md) · [Manuscript outline](studies/p5-benchmark-manuscript-evidence/MANUSCRIPT_OUTLINE.md)
 
-## Current priority — Try different methods on older datasets
+## Current method priority — Reproduce published CAMEO
 
-Develop and compare new ways for acquired structure to guide composition-only selection using public precomputed cohorts P5 has already used, such as Castelli and AFLOW. Set aside Li64, the proposed Cantor-alloy subset, other Li–Hattrick-Simpers cohorts, and the newly suggested databases. Pause new dataset sourcing. Use the existing results to choose which representation, surrogate, acquisition, or search-policy mechanism to change. The next proposal should identify the closest prior experiments and explain how its use of structure differs. [Instructions for the proposer, designer, and reviewer](agent_instructions.md#current-priority--change-the-method-on-previously-used-datasets)
+P5's current priority is to reuse and verify the published CAMEO controller before evaluating it as the structure-aware comparator. The Fe–Ga–Pd package is the implementation reference. P5 campaign comparisons use identical counted starting recipes and the same evaluation cap. [Agent instructions](agent_instructions.md#current-priority--reproduce-published-cameo) · [Reproduction plan](studies/p5-cameo-archive-replay/CAMEO-REPRODUCTION-PLAN.md)
 
 ## Current data rule — Public precomputed datasets
 

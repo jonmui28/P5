@@ -4,6 +4,8 @@ P5 aims to find higher values of one target property in fewer evaluations than c
 
 ## Current status
 
+P5's current priority is to reuse and verify the published CAMEO controller before evaluating it as the structure-aware comparator. The Fe–Ga–Pd package is the implementation reference. P5 campaign comparisons use identical counted starting recipes and the same evaluation cap. [Agent instructions](agent_instructions.md#current-priority--reproduce-published-cameo) · [Reproduction plan](studies/p5-cameo-archive-replay/CAMEO-REPRODUCTION-PLAN.md)
+
 Experiment 212 audited 104 matched starts across three measured archives and eight Synthetic D libraries. The no-prior CAMEO adaptation lowered regret against both composition-only controls on Cr–Mn–O at 700 °C (evaluation 40). At least one composition-only comparator had lower regret with simultaneous interval support on Ba–Cu–S at 300 °C (mean evaluations 13–20), Ba–Cu–S at 300 °C (evaluation 40), GPSS at 400 °C (evaluation 40).
 
 The Fe–Ga–Pd implementation audit verified that the E212 adapter reproduces CAMEO phase mapping and the phase-to-property switch on identical measured histories. The property-stage choices diverged. E212 evaluates the P5 adaptation of CAMEO. [Implementation audit](studies/p5-cameo-archive-replay/CAMEO-IMPLEMENTATION-AUDIT.md)

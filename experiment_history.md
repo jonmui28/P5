@@ -1118,3 +1118,6 @@ The Fe–Ga–Pd implementation audit verified that the E212 adapter reproduces 
 
 [Numbered report](experiments/0212-p5-cameo-archive-replay.md)
 
+## Published CAMEO reproduction priority
+
+P5's current priority is to reuse and verify the published CAMEO controller before evaluating it as the structure-aware comparator. The Fe–Ga–Pd package is the implementation reference. P5 campaign comparisons use identical counted starting recipes and the same evaluation cap. [Agent instructions](agent_instructions.md#current-priority--reproduce-published-cameo) · [Reproduction plan](studies/p5-cameo-archive-replay/CAMEO-REPRODUCTION-PLAN.md)

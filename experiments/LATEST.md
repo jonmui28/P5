@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 210: Can acquired XRD choose productive parent pairs for composition recombination?](0210-p5-xrd-parent-recombination.md)
+[Experiment 211: Can acquired topology tell local composition search when to shrink or restart?](0211-p5-structure-triggered-restart.md)
 
 Recorded status: `science_complete`.
 

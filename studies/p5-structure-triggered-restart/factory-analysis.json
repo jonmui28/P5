@@ -1,0 +1,127 @@
+{
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 211 found no practical benefit from using an observed topology change on a paid failed local move to accelerate local search shrinkage or restarts. The registered 20 meV/atom improvement was excluded against every structure-free comparator at both endpoints. This was a completed, audited negative result.",
+        "evidence_ids": [
+          "E211-design",
+          "E211-summary",
+          "E211-audit"
+        ]
+      },
+      {
+        "claim": "The comparison used 24 reserved panels from the fixed archive, selected under seed 13420261217, with the same 12 initial recipes across arms and 28 additional selections per arm. The audit passed across 144 campaigns, 5,760 counted recipes and 4,032 adaptive decisions. Both endpoints qualified for sufficient development headroom before held-out evaluation.",
+        "evidence_ids": [
+          "E211-design",
+          "E211-qualification",
+          "E211-audit"
+        ]
+      },
+      {
+        "claim": "Gains are comparator regret minus intact regret in meV/atom, so positive values favor intact topology. The registered analysis used 30,000 paired whole-panel bootstrap resamples and Bonferroni simultaneous 95% intervals across ten comparisons.",
+        "evidence_ids": [
+          "E211-design",
+          "E211-summary"
+        ]
+      },
+      {
+        "claim": "Early mean regret over counts 13\u201320 was 144.67 for intact topology. Its adjusted gains were +1.65 [\u22120.76, 6.51] against global EI, +2.79 [\u22125.24, 10.44] against global forest, +0.51 [\u22120.06, 2.11] against reward-only regions and \u22120.02 [\u22120.07, 0.00] against rate-matched regions. Every interval excluded both a 20-unit benefit and a 20-unit harm.",
+        "evidence_ids": [
+          "E211-summary",
+          "E211-design"
+        ]
+      },
+      {
+        "claim": "At count 40, intact regret was 111.40. Adjusted gains were \u22121.68 [\u221216.82, 8.43] against global EI, \u22120.06 [\u22121.33, 1.08] against reward-only regions and \u22123.78 [\u221217.03, 0.81] against rate-matched regions. None established an advantage for topology. Intact tied these comparators on 22, 22 and 20 of 24 panels, respectively.",
+        "evidence_ids": [
+          "E211-summary"
+        ]
+      },
+      {
+        "claim": "Global forest was the clear terminal winner against intact topology. Its regret was 70.30 versus 111.40, giving intact a gain of \u221241.09 [\u221267.04, \u221217.84]. Intact won one panel, tied 11 and lost 12. The adjusted interval establishes worse terminal performance for intact, although its upper bound leaves uncertainty about whether the disadvantage exceeds 20 meV/atom. The registered terminal harm safeguard therefore failed.",
+        "evidence_ids": [
+          "E211-summary",
+          "E211-design"
+        ]
+      },
+      {
+        "claim": "Topology pairing influenced decisions on identical paid histories. Reassigning labels changed 13 of 45 eligible early shadow choices (28.9%) across 12 panels and 71 of 196 choices through count 40 (36.2%) across all 24 panels. The audit confirmed 196 refitted shadow choices. These observations establish decision influence independently of subsequent trajectory divergence.",
+        "evidence_ids": [
+          "E211-summary",
+          "E211-audit",
+          "E211-design"
+        ]
+      },
+      {
+        "claim": "Correct pairing did not establish a performance benefit over live reassignment. The early gain was +1.46 [\u22120.04, 3.98], with three wins, 20 ties and one loss. The terminal gain was \u22120.27 [\u22121.08, 0.00], with zero wins, 23 ties and one loss. Neither adjusted lower bound was positive.",
+        "evidence_ids": [
+          "E211-summary",
+          "E211-design"
+        ]
+      },
+      {
+        "claim": "Actual held-out extra-failure rates through count 20 were intact 32/63 (50.8%), rate-matched 24/58 (41.4%), reassigned 25/58 (43.1%) and reward-only 0/52 (0%). Cumulatively through count 40 they were intact 82/196 (41.8%), rate-matched 87/195 (44.6%), reassigned 97/199 (48.7%) and reward-only 0/154 (0%). The denominators are eligible first failures.",
+        "evidence_ids": [
+          "E211-summary"
+        ]
+      },
+      {
+        "claim": "The rate control used frozen development probabilities of 31.0% early and 41.5% late. On held-out counts 21\u201340, the realized extra-failure rates were 50/133 (37.6%) for intact and 63/137 (46.0%) for the rate control. Calibration therefore did not produce identical realized exposure on adaptive held-out paths.",
+        "evidence_ids": [
+          "E211-qualification",
+          "E211-summary",
+          "E211-design"
+        ]
+      },
+      {
+        "claim": "Actual restart rates per local trial through count 20 were intact 18/96 (18.8%), rate-matched 11/96 (11.5%), reassigned 13/96 (13.5%) and reward-only 2/96 (2.1%). Through count 40 they were intact 82/336 (24.4%), rate-matched 80/336 (23.8%), reassigned 85/336 (25.3%) and reward-only 57/336 (17.0%). More frequent early restarts did not yield a demonstrated regret benefit.",
+        "evidence_ids": [
+          "E211-summary"
+        ]
+      },
+      {
+        "claim": "Combined shrink-or-restart rates through count 20 were 45.8% for intact, 42.7% for rate-matched, 45.8% for reassigned and 25.0% for reward-only regions. Through count 40 they were 53.3%, 53.3%, 56.0% and 39.6%, respectively. Intact and rate-matched regions each made 179 such changes in 336 local trials despite different trigger histories.",
+        "evidence_ids": [
+          "E211-summary"
+        ]
+      },
+      {
+        "claim": "All six arms recorded zero archive-optimum hits at count 40. The regret comparisons still distinguish performance, particularly the terminal forest advantage, but no arm demonstrated successful optimum recovery within the budget.",
+        "evidence_ids": [
+          "E211-summary",
+          "E211-design"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The evidence covers 24 reused fixed archive panels and a 40-recipe budget. Generalization to independent materials campaigns, larger budgets or experimental structural measurements remains unresolved.",
+      "The supplied audit confirms execution and the design specifies the common panel seed and seeded rate control. The snapshot does not expose individual random-stream seeds or complete per-panel trajectories for independent verification.",
+      "The summary does not separately enumerate usable reassignment maps, changes in shrink versus restart decisions attributable to pairing, or cancellations by global promotions. Those records would clarify how structural influence propagated into later choices.",
+      "The global forest disadvantage for intact is statistically supported, but the adjusted interval includes disadvantages smaller than the 20 meV/atom practical margin.",
+      "The high frequency of tied final regrets limits conclusions about small pairing effects and which individual restart decisions helped or hurt. The registered practical benefit is nevertheless excluded on these panels."
+    ],
+    "competing_explanations": [
+      "Topology changes may identify structural boundaries that alter search decisions without predicting whether leaving the current region improves the best attainable reward. The shadow-choice changes and nearly identical live pairing outcomes support this explanation.",
+      "Any useful effect may come from accelerating local failure responses generally. The rate control achieved the same cumulative shrink-or-restart frequency and comparable regret without receiving topology labels.",
+      "Different realized trigger frequencies and adaptive trajectories may obscure a small timing-specific effect. Matched-history records linking each induced shrink or restart to subsequent improvements and global cancellations would distinguish this possibility from an uninformative structural signal.",
+      "The global forest advantage may reflect its different scoring model, unrestricted search, or their interaction. The forest comparison changes both the scorer and regional policy, so it cannot establish that topology-triggered restarts alone caused the terminal deficit."
+    ]
+  },
+  "trace": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 3,
+    "provider": "codex",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "c3a2e261b35fd73dd5a4d74c301fcb800d84b6eb319b281c02249575e2ccf5a6",
+    "web_search": "disabled",
+    "input_sha256": "d6485b28d6cd13eda18cd32616f81bdcb7fd72c4bc15e59c61168af1232b99f6",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\"findings\":[{\"claim\":\"Experiment 211 found no practical benefit from using an observed topology change on a paid failed local move to accelerate local search shrinkage or restarts. The registered 20 meV/atom improvement was excluded against every structure-free comparator at both endpoints. This was a completed, audited negative result.\",\"evidence_ids\":[\"E211-design\",\"E211-summary\",\"E211-audit\"]},{\"claim\":\"The comparison used 24 reserved panels from the fixed archive, selected under seed 13420261217, with the same 12 initial recipes across arms and 28 additional selections per arm. The audit passed across 144 campaigns, 5,760 counted recipes and 4,032 adaptive decisions. Both endpoints qualified for sufficient development headroom before held-out evaluation.\",\"evidence_ids\":[\"E211-design\",\"E211-qualification\",\"E211-audit\"]},{\"claim\":\"Gains are comparator regret minus intact regret in meV/atom, so positive values favor intact topology. The registered analysis used 30,000 paired whole-panel bootstrap resamples and Bonferroni simultaneous 95% intervals across ten comparisons.\",\"evidence_ids\":[\"E211-design\",\"E211-summary\"]},{\"claim\":\"Early mean regret over counts 13\u201320 was 144.67 for intact topology. Its adjusted gains were +1.65 [\u22120.76, 6.51] against global EI, +2.79 [\u22125.24, 10.44] against global forest, +0.51 [\u22120.06, 2.11] against reward-only regions and \u22120.02 [\u22120.07, 0.00] against rate-matched regions. Every interval excluded both a 20-unit benefit and a 20-unit harm.\",\"evidence_ids\":[\"E211-summary\",\"E211-design\"]},{\"claim\":\"At count 40, intact regret was 111.40. Adjusted gains were \u22121.68 [\u221216.82, 8.43] against global EI, \u22120.06 [\u22121.33, 1.08] against reward-only regions and \u22123.78 [\u221217.03, 0.81] against rate-matched regions. None established an advantage for topology. Intact tied these comparators on 22, 22 and 20 of 24 panels, respectively.\",\"evidence_ids\":[\"E211-summary\"]},{\"claim\":\"Global forest was the clear terminal winner against intact topology. Its regret was 70.30 versus 111.40, giving intact a gain of \u221241.09 [\u221267.04, \u221217.84]. Intact won one panel, tied 11 and lost 12. The adjusted interval establishes worse terminal performance for intact, although its upper bound leaves uncertainty about whether the disadvantage exceeds 20 meV/atom. The registered terminal harm safeguard therefore failed.\",\"evidence_ids\":[\"E211-summary\",\"E211-design\"]},{\"claim\":\"Topology pairing influenced decisions on identical paid histories. Reassigning labels changed 13 of 45 eligible early shadow choices (28.9%) across 12 panels and 71 of 196 choices through count 40 (36.2%) across all 24 panels. The audit confirmed 196 refitted shadow choices. These observations establish decision influence independently of subsequent trajectory divergence.\",\"evidence_ids\":[\"E211-summary\",\"E211-audit\",\"E211-design\"]},{\"claim\":\"Correct pairing did not establish a performance benefit over live reassignment. The early gain was +1.46 [\u22120.04, 3.98], with three wins, 20 ties and one loss. The terminal gain was \u22120.27 [\u22121.08, 0.00], with zero wins, 23 ties and one loss. Neither adjusted lower bound was positive.\",\"evidence_ids\":[\"E211-summary\",\"E211-design\"]},{\"claim\":\"Actual held-out extra-failure rates through count 20 were intact 32/63 (50.8%), rate-matched 24/58 (41.4%), reassigned 25/58 (43.1%) and reward-only 0/52 (0%). Cumulatively through count 40 they were intact 82/196 (41.8%), rate-matched 87/195 (44.6%), reassigned 97/199 (48.7%) and reward-only 0/154 (0%). The denominators are eligible first failures.\",\"evidence_ids\":[\"E211-summary\"]},{\"claim\":\"The rate control used frozen development probabilities of 31.0% early and 41.5% late. On held-out counts 21\u201340, the realized extra-failure rates were 50/133 (37.6%) for intact and 63/137 (46.0%) for the rate control. Calibration therefore did not produce identical realized exposure on adaptive held-out paths.\",\"evidence_ids\":[\"E211-qualification\",\"E211-summary\",\"E211-design\"]},{\"claim\":\"Actual restart rates per local trial through count 20 were intact 18/96 (18.8%), rate-matched 11/96 (11.5%), reassigned 13/96 (13.5%) and reward-only 2/96 (2.1%). Through count 40 they were intact 82/336 (24.4%), rate-matched 80/336 (23.8%), reassigned 85/336 (25.3%) and reward-only 57/336 (17.0%). More frequent early restarts did not yield a demonstrated regret benefit.\",\"evidence_ids\":[\"E211-summary\"]},{\"claim\":\"Combined shrink-or-restart rates through count 20 were 45.8% for intact, 42.7% for rate-matched, 45.8% for reassigned and 25.0% for reward-only regions. Through count 40 they were 53.3%, 53.3%, 56.0% and 39.6%, respectively. Intact and rate-matched regions each made 179 such changes in 336 local trials despite different trigger histories.\",\"evidence_ids\":[\"E211-summary\"]},{\"claim\":\"All six arms recorded zero archive-optimum hits at count 40. The regret comparisons still distinguish performance, particularly the terminal forest advantage, but no arm demonstrated successful optimum recovery within the budget.\",\"evidence_ids\":[\"E211-summary\",\"E211-design\"]}],\"uncertainties\":[\"The evidence covers 24 reused fixed archive panels and a 40-recipe budget. Generalization to independent materials campaigns, larger budgets or experimental structural measurements remains unresolved.\",\"The supplied audit confirms execution and the design specifies the common panel seed and seeded rate control. The snapshot does not expose individual random-stream seeds or complete per-panel trajectories for independent verification.\",\"The summary does not separately enumerate usable reassignment maps, changes in shrink versus restart decisions attributable to pairing, or cancellations by global promotions. Those records would clarify how structural influence propagated into later choices.\",\"The global forest disadvantage for intact is statistically supported, but the adjusted interval includes disadvantages smaller than the 20 meV/atom practical margin.\",\"The high frequency of tied final regrets limits conclusions about small pairing effects and which individual restart decisions helped or hurt. The registered practical benefit is nevertheless excluded on these panels.\"],\"competing_explanations\":[\"Topology changes may identify structural boundaries that alter search decisions without predicting whether leaving the current region improves the best attainable reward. The shadow-choice changes and nearly identical live pairing outcomes support this explanation.\",\"Any useful effect may come from accelerating local failure responses generally. The rate control achieved the same cumulative shrink-or-restart frequency and comparable regret without receiving topology labels.\",\"Different realized trigger frequencies and adaptive trajectories may obscure a small timing-specific effect. Matched-history records linking each induced shrink or restart to subsequent improvements and global cancellations would distinguish this possibility from an uninformative structural signal.\",\"The global forest advantage may reflect its different scoring model, unrestricted search, or their interaction. The forest comparison changes both the scorer and regional policy, so it cannot establish that topology-triggered restarts alone caused the terminal deficit.\"]}"
+  }
+}

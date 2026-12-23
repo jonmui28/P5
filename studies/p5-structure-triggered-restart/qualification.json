@@ -1,0 +1,57 @@
+{
+  "experiment": 211,
+  "development_only": true,
+  "development_panels": 24,
+  "registration_sha256": "2269c554f3ba11f9d6bc77be7b623defebab2b4535154c440ba19a45895ea198",
+  "ready": true,
+  "headroom_eligible_endpoints": [
+    "early",
+    "terminal"
+  ],
+  "minimum_development_baseline_regret": {
+    "early": 140.5419609375,
+    "terminal": 82.19884166666667
+  },
+  "development_baseline_regret": {
+    "global_ei": {
+      "early": 141.05825208333331,
+      "terminal": 82.52550833333333
+    },
+    "global_forest": {
+      "early": 148.04819375,
+      "terminal": 85.84867083333334
+    },
+    "reward_region": {
+      "early": 140.5419609375,
+      "terminal": 82.739425
+    },
+    "rate_region": {
+      "early": 141.48813697916668,
+      "terminal": 82.19884166666667
+    }
+  },
+  "development_intact_trigger_counts": {
+    "early": {
+      "eligible_first_failures": 58,
+      "extra_failures": 18
+    },
+    "late": {
+      "eligible_first_failures": 130,
+      "extra_failures": 54
+    }
+  },
+  "development_rate_only_trigger_counts": {
+    "early": {
+      "eligible_first_failures": 57,
+      "extra_failures": 21
+    },
+    "late": {
+      "eligible_first_failures": 128,
+      "extra_failures": 49
+    }
+  },
+  "fixed_rate_probabilities": {
+    "early": 0.3103448275862069,
+    "late": 0.4153846153846154
+  }
+}

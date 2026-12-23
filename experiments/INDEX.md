@@ -212,3 +212,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 208 | [Does calibrating GP noise after an oracle XRD correction improve composition optimization?](0208-p5-e206-oracle-noise-calibration.md) | science_complete |
 | 209 | [Does paired entropy search make acquired XRD useful for composition optimization?](0209-p5-paired-entropy.md) | science_complete |
 | 210 | [Can acquired XRD choose productive parent pairs for composition recombination?](0210-p5-xrd-parent-recombination.md) | science_complete |
+| 211 | [Can acquired topology tell local composition search when to shrink or restart?](0211-p5-structure-triggered-restart.md) | science_complete |

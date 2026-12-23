@@ -1,0 +1,35 @@
+{
+  "census": "Uses only frozen nominal geometry and structural labels, with no property-informed anchors; aggregates qualify availability, not an adaptive outcome or observed physical phase boundary.",
+  "experiment": 211,
+  "payload_sha256": {
+    "development.npz": "07c27fe27595b8ba1c049afe6c17f68ef15072f97e76264b9d5b41822e4503ce",
+    "forest_control.py": "c023f8000959118642db38d8f945cbaf2c7151640ceb7ab8fdfbc62306e9bdfb",
+    "registration.json": "19d22fba62e72732460da98accbfa2bcd4ac1c3c3639e82ff35786910789eb4f",
+    "starts.json": "f5a1afd7eec325858d919318822bf20ec28ed97db1813df60a80e1dc1c9db22e",
+    "transition_census.json": "cabd21ba527e92b2ca7d40769fe050151c39cbb1af31647da67c1adaf640e56d",
+    "worker.py": "e53af0e0ec1dc8a410bfec32a1459c1d6d50923ae0ad032c5fb47d892629ee53"
+  },
+  "property": "maximized negative signed decomposition enthalpy in meV/atom",
+  "public_feature_count": 75,
+  "published_archives_sha256": {
+    "p5-experiment-0136-p5-mixed-se-topology-local.zip": "214a01585bee0bd058387a52c9f616a3d6b9a3693dd1a6ed5a2cf93fe6a5883b",
+    "p5-experiment-0202-p5-aflow-paid-volume-interaction-selection.zip": "28ada9e447088e82729fb154306a22ccc46de7539f65faf385e5042445e860c4"
+  },
+  "recipe_count": 3526,
+  "source_doi": "10.1038/s41597-023-02127-w",
+  "source_experiment": 136,
+  "source_pages_verified": 28,
+  "source_records_verified": 3526,
+  "starts": {
+    "counted_initial_per_start": 12,
+    "development": 24,
+    "distinct_membership_all_starts": true,
+    "regenerated_from_nominal_geometry": true,
+    "reserved": 24
+  },
+  "structural_label_counts": {
+    "lost": 1904,
+    "retained": 1622
+  },
+  "topology": "author's binary relaxed corner-sharing network retention flag, lost=0, retained=1"
+}

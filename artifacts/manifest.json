@@ -1087,6 +1087,12 @@
       "bytes": 898541,
       "sha256": "688b753b5f1f5bd35767aede315b8a58b41ec26b00c9ec7c130ecec1fc94dfdc",
       "zip_crc_verified": true
+    },
+    {
+      "path": "artifacts/p5-experiment-0211-p5-structure-triggered-restart.zip",
+      "bytes": 482728,
+      "sha256": "85a3c85f3d092697b75088ff42bd71ab7029a7bc83a0cefc9065a8ef74283b38",
+      "zip_crc_verified": true
     }
   ],
   "readable_snapshots": [
@@ -19494,6 +19500,111 @@
       "path": "studies/p5-xrd-parent-recombination/LOCUST_REPLAY.md",
       "bytes": 2662,
       "sha256": "f2556c5ee4f5d45134f8e25cb59f6ed7d68e06f8446ff513cb30e32cb886f077"
+    },
+    {
+      "path": "experiments/0211-p5-structure-triggered-restart.md",
+      "bytes": 6866,
+      "sha256": "fcf22176fbd7a96bf2b743c44aa74800f42110065fb3128363794d429f09c512"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/FINDINGS.md",
+      "bytes": 6077,
+      "sha256": "6b94bf6dd08fdd33f9467a335bdb956df92ef57a7a92f3fbb6843e3f8054e8fe"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/DESIGN.md",
+      "bytes": 10124,
+      "sha256": "50e7a83d02bb8bd194c8c1e609533b6d915684decb1d7d0ad1c3838a0839af6e"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/SOURCE_QUALIFICATION.md",
+      "bytes": 3436,
+      "sha256": "1efae14a78eb4c6c845414b94b0569dcaa1f9924a9258fe9ffa57d3a827c72b3"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/REPRODUCE.md",
+      "bytes": 1442,
+      "sha256": "4b8cda8cd86f04362b369584c2ff3392d7924315ee009cb348f50c6d9516511a"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/summary.json",
+      "bytes": 6967,
+      "sha256": "ab673a250534788a8909e7085c2b6cf200cd8f60cfaea0ebe1cc11b075b85a6f"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/regret_curves.png",
+      "bytes": 94846,
+      "sha256": "72f92db1a68fd8b8051399915d923b5a672b71a500df67c93dc149e2740e24e0"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/contrasts.csv",
+      "bytes": 868,
+      "sha256": "66b555750b1504e023e43a26ba11e95f91034c44b7cebc20b3b248e17adf092d"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/audit.json",
+      "bytes": 413,
+      "sha256": "c6ea286b47ffcd009a3a5d4cc422b03297215691cf294845d22c3a7769bfc27f"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/execution.json",
+      "bytes": 2640,
+      "sha256": "6d44e3269ebbf0140dcc3c8ce7fa3e77d5528c7822e2e6facd5d7e98cc757d2e"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/registration211.json",
+      "bytes": 9960,
+      "sha256": "2269c554f3ba11f9d6bc77be7b623defebab2b4535154c440ba19a45895ea198"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/qualification.json",
+      "bytes": 1326,
+      "sha256": "9c58eb8dbfdf4db949ae4725b005f6449c27b79ed191f078b87a0a45a7e86719"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/review1.json",
+      "bytes": 2783,
+      "sha256": "85f49efd0e922eacd1df78f03eaf57cc61311846006bf1bc19999a45b906e616"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/review2.json",
+      "bytes": 3103,
+      "sha256": "c67189fc4195f15e3489925f624da24df93f1ba6194a178a2c894014e137fc41"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/delivery.json",
+      "bytes": 251,
+      "sha256": "02f7fa74692eb3d55e3c5441e40f5feafa4b06777d36be0ca6b56df3b4ad4c70"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/staging_receipt.json",
+      "bytes": 1596,
+      "sha256": "deed954df5378ae18e81eedee38f54c03e4576be1c3158e481d7cad3c00348c4"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/worker_environment.json",
+      "bytes": 86,
+      "sha256": "ae1d17777b4bdaae2fc542e120fbf0243a9aa1c7daa25d804725ae5a905c554c"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/sacct211.txt",
+      "bytes": 165,
+      "sha256": "880217e1a54bd02d6be22b2dd5dfb1afaa9439aab0d5439b82e64199d7b788fc"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/factory-analysis.json",
+      "bytes": 16490,
+      "sha256": "a38479e9c251a68062dd6df189e27bb28a53e87c3f4ad36f7c8a4a9e1f73178f"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/source_receipt.json",
+      "bytes": 1736,
+      "sha256": "8b3574c1fb1f99bc7b2608dc7bcec643f5654779992aa7812980d5182b85d701"
+    },
+    {
+      "path": "studies/p5-structure-triggered-restart/transition_census.json",
+      "bytes": 2296,
+      "sha256": "cabd21ba527e92b2ca7d40769fe050151c39cbb1af31647da67c1adaf640e56d"
     }
   ],
   "archive_hash_algorithm": "sha256",

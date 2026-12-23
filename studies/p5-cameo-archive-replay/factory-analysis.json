@@ -1,0 +1,96 @@
+{
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 212 shows no consistent advantage for prior-free CAMEO across archives. Only CrMnO shows lower confirmed regret than both composition-only policies at assay 40. No archive shows an adjusted early advantage over both policies.",
+        "evidence_ids": [
+          "E212-summary",
+          "E212-design"
+        ]
+      },
+      {
+        "claim": "The replay passed its audit of matched starting panels, archive identities, measurement counts, query eligibility, phase switching and reconstructed regret. All three policies used the same 12 counted starting recipes and 28 additional assays per campaign. The replay covered 312 campaigns and 12,480 counted recipes, including 5,824 new adaptive choices. Historical EI trajectories were independently checked.",
+        "evidence_ids": [
+          "E212-audit",
+          "E212-design"
+        ]
+      },
+      {
+        "claim": "The following gains equal comparator regret minus CAMEO regret, so positive values favor CAMEO. Early regret averages assays 13\u201320. Intervals are simultaneous 95% Bonferroni-adjusted intervals across 16 contrasts using 40,000 bootstrap draws. Measured results use archived units and Synthetic D uses target-range-normalized regret. Synthetic resampling preserves all four starts within each of eight libraries.",
+        "evidence_ids": [
+          "E212-design",
+          "E212-summary"
+        ]
+      },
+      {
+        "claim": "CrMnO A 700 (24 starts) showed negligible early gains against UCB of +0.0005 [\u22120.0431, 0.0407] and EI of +0.0009 [\u22120.0237, 0.0259]. At assay 40, CAMEO improved regret against UCB by +0.1083 [0.0372, 0.1714] and EI by +0.0894 [0.0263, 0.1551]. Mean terminal regrets were 0.0542, 0.1625 and 0.1436 for CAMEO, UCB and EI respectively. Exact optimum hits were 18, 5 and 7 of 24.",
+        "evidence_ids": [
+          "E212-summary"
+        ]
+      },
+      {
+        "claim": "BaCuS A 300 (24 starts) showed higher early CAMEO regret against both UCB, \u22120.1153 [\u22120.2198, \u22120.0296], and EI, \u22120.0998 [\u22120.1691, \u22120.0378]. At assay 40 the UCB contrast was unresolved, \u22120.0197 [\u22120.0697, 0.0523], while CAMEO remained worse than EI, \u22120.0946 [\u22120.1332, \u22120.0514], losing 23 of 24 paired comparisons. Mean terminal regrets were 0.1864, 0.1668 and 0.0918 for CAMEO, UCB and EI respectively. Exact optimum hits were 1, 0 and 5 of 24.",
+        "evidence_ids": [
+          "E212-summary"
+        ]
+      },
+      {
+        "claim": "GPSS 400\u00b0C (24 starts) had unresolved early gains against UCB of +0.1050 [\u22120.0047, 0.2193] and EI of \u22120.0885 [\u22120.1958, 0.0409]. At assay 40 the UCB contrast remained unresolved, +0.0093 [\u22120.0934, 0.1191], while CAMEO was worse than EI, \u22120.0392 [\u22120.1171, \u22120.0031]. Mean terminal regrets were 0.0392, 0.0484 and 0 for CAMEO, UCB and EI respectively. Exact optimum hits were 13, 13 and 24 of 24. EI reached the optimum on every start.",
+        "evidence_ids": [
+          "E212-summary"
+        ]
+      },
+      {
+        "claim": "Synthetic D (32 starts across eight libraries) showed no adjusted interval excluding zero. Early gains were +0.0793 [\u22120.0439, 0.1936] against UCB and +0.0561 [\u22120.0827, 0.1904] against EI. Terminal gains were \u22120.0205 [\u22120.0827, 0.0192] against UCB and +0.0325 [\u22120.0494, 0.1833] against EI. Mean terminal regrets were 0.0269, 0.0064 and 0.0594 for CAMEO, UCB and EI respectively. Exact optimum hits were 28, 30 and 25 of 32.",
+        "evidence_ids": [
+          "E212-summary"
+        ]
+      },
+      {
+        "claim": "Every CAMEO campaign switched to property optimization, covering all 104 starts. Reported median pre-switch assay counts and ranges were 5 (5\u20136) for CrMnO, 5 (5\u20135) for BaCuS, 5 (5\u20139) for GPSS and 5.5 (5\u201315) for Synthetic D. The execution recorded 120, 120, 131 and 209 phase queries respectively, plus four component-seeding queries on CrMnO. Switching was universal despite divergent regret outcomes.",
+        "evidence_ids": [
+          "E212-summary",
+          "E212-audit"
+        ]
+      },
+      {
+        "claim": "This was a completed archived replay of the adapted two-stage policy without an external optical or phase prior before the starting observations. CAMEO acquired both target and XRD channels at each paid count. The comparison establishes performance under equal recipe counts, with no direct test of an externally informed CAMEO variant or independent experimental validation.",
+        "evidence_ids": [
+          "E212-design",
+          "E212-audit",
+          "E212-summary"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The audit confirms matched starting panels and archived worlds. The supplied records do not separately document matching of algorithm-internal random seeds across policies.",
+      "The effect of an external optical or phase prior remains unmeasured. A matched prior-enabled comparison would be needed to determine whether it changes the archive-specific conclusions.",
+      "The snapshot provides no phase-prediction calibration diagnostics, phase-map accuracy, property-GP uncertainty calibration or observed fit-fallback rates. The stability threshold establishes when the policy switched but cannot establish that its phase assignments were accurate.",
+      "Intervals containing zero leave both benefit and harm plausible within their bounds. Synthetic inference rests on eight independent library-level resampling units. Optimum-hit counts are descriptive and have no supplied adjusted uncertainty intervals.",
+      "Equal recipe counts do not establish equal cost or elapsed time for obtaining both measurement channels. Generalization beyond these archived libraries and recorded temperatures remains uncertain."
+    ],
+    "competing_explanations": [
+      "CrMnO's terminal advantage could reflect useful phase-region structure, effective boundary targeting or the particular local property search. Matched ablations of phase mapping, regional GP selection and edge weighting would distinguish these mechanisms.",
+      "BaCuS's early disadvantage could reflect assays spent learning a map, inaccurate or poorly calibrated phase predictions, or weak alignment between phase regions and high-property sites. Phase accuracy and calibration measurements alongside a matched composition-only warm-up and alternative switch timings would help separate these explanations.",
+      "GPSS's terminal disadvantage against EI may reflect EI saturation, limitations of the adapted graph or regional search, or both. EI's perfect hit rate leaves no opportunity for positive terminal improvement on these starts. Earlier trajectories and matched graph and acquisition ablations would clarify the mechanism.",
+      "Synthetic D's mixed point estimates may reflect genuine differences between libraries, limited precision from eight libraries, or convergence near the optimum. Per-library paired trajectories and additional independent libraries would distinguish heterogeneous effects from sampling uncertainty."
+    ]
+  },
+  "trace": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 3,
+    "provider": "codex",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "c3a2e261b35fd73dd5a4d74c301fcb800d84b6eb319b281c02249575e2ccf5a6",
+    "web_search": "disabled",
+    "input_sha256": "0b7af3e1740665664e8264cb8ce650a72172b300e4c6759a565b18482a324b0d",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\"findings\":[{\"claim\":\"Experiment 212 shows no consistent advantage for prior-free CAMEO across archives. Only CrMnO shows lower confirmed regret than both composition-only policies at assay 40. No archive shows an adjusted early advantage over both policies.\",\"evidence_ids\":[\"E212-summary\",\"E212-design\"]},{\"claim\":\"The replay passed its audit of matched starting panels, archive identities, measurement counts, query eligibility, phase switching and reconstructed regret. All three policies used the same 12 counted starting recipes and 28 additional assays per campaign. The replay covered 312 campaigns and 12,480 counted recipes, including 5,824 new adaptive choices. Historical EI trajectories were independently checked.\",\"evidence_ids\":[\"E212-audit\",\"E212-design\"]},{\"claim\":\"The following gains equal comparator regret minus CAMEO regret, so positive values favor CAMEO. Early regret averages assays 13\u201320. Intervals are simultaneous 95% Bonferroni-adjusted intervals across 16 contrasts using 40,000 bootstrap draws. Measured results use archived units and Synthetic D uses target-range-normalized regret. Synthetic resampling preserves all four starts within each of eight libraries.\",\"evidence_ids\":[\"E212-design\",\"E212-summary\"]},{\"claim\":\"CrMnO A 700 (24 starts) showed negligible early gains against UCB of +0.0005 [\u22120.0431, 0.0407] and EI of +0.0009 [\u22120.0237, 0.0259]. At assay 40, CAMEO improved regret against UCB by +0.1083 [0.0372, 0.1714] and EI by +0.0894 [0.0263, 0.1551]. Mean terminal regrets were 0.0542, 0.1625 and 0.1436 for CAMEO, UCB and EI respectively. Exact optimum hits were 18, 5 and 7 of 24.\",\"evidence_ids\":[\"E212-summary\"]},{\"claim\":\"BaCuS A 300 (24 starts) showed higher early CAMEO regret against both UCB, \u22120.1153 [\u22120.2198, \u22120.0296], and EI, \u22120.0998 [\u22120.1691, \u22120.0378]. At assay 40 the UCB contrast was unresolved, \u22120.0197 [\u22120.0697, 0.0523], while CAMEO remained worse than EI, \u22120.0946 [\u22120.1332, \u22120.0514], losing 23 of 24 paired comparisons. Mean terminal regrets were 0.1864, 0.1668 and 0.0918 for CAMEO, UCB and EI respectively. Exact optimum hits were 1, 0 and 5 of 24.\",\"evidence_ids\":[\"E212-summary\"]},{\"claim\":\"GPSS 400\u00b0C (24 starts) had unresolved early gains against UCB of +0.1050 [\u22120.0047, 0.2193] and EI of \u22120.0885 [\u22120.1958, 0.0409]. At assay 40 the UCB contrast remained unresolved, +0.0093 [\u22120.0934, 0.1191], while CAMEO was worse than EI, \u22120.0392 [\u22120.1171, \u22120.0031]. Mean terminal regrets were 0.0392, 0.0484 and 0 for CAMEO, UCB and EI respectively. Exact optimum hits were 13, 13 and 24 of 24. EI reached the optimum on every start.\",\"evidence_ids\":[\"E212-summary\"]},{\"claim\":\"Synthetic D (32 starts across eight libraries) showed no adjusted interval excluding zero. Early gains were +0.0793 [\u22120.0439, 0.1936] against UCB and +0.0561 [\u22120.0827, 0.1904] against EI. Terminal gains were \u22120.0205 [\u22120.0827, 0.0192] against UCB and +0.0325 [\u22120.0494, 0.1833] against EI. Mean terminal regrets were 0.0269, 0.0064 and 0.0594 for CAMEO, UCB and EI respectively. Exact optimum hits were 28, 30 and 25 of 32.\",\"evidence_ids\":[\"E212-summary\"]},{\"claim\":\"Every CAMEO campaign switched to property optimization, covering all 104 starts. Reported median pre-switch assay counts and ranges were 5 (5\u20136) for CrMnO, 5 (5\u20135) for BaCuS, 5 (5\u20139) for GPSS and 5.5 (5\u201315) for Synthetic D. The execution recorded 120, 120, 131 and 209 phase queries respectively, plus four component-seeding queries on CrMnO. Switching was universal despite divergent regret outcomes.\",\"evidence_ids\":[\"E212-summary\",\"E212-audit\"]},{\"claim\":\"This was a completed archived replay of the adapted two-stage policy without an external optical or phase prior before the starting observations. CAMEO acquired both target and XRD channels at each paid count. The comparison establishes performance under equal recipe counts, with no direct test of an externally informed CAMEO variant or independent experimental validation.\",\"evidence_ids\":[\"E212-design\",\"E212-audit\",\"E212-summary\"]}],\"uncertainties\":[\"The audit confirms matched starting panels and archived worlds. The supplied records do not separately document matching of algorithm-internal random seeds across policies.\",\"The effect of an external optical or phase prior remains unmeasured. A matched prior-enabled comparison would be needed to determine whether it changes the archive-specific conclusions.\",\"The snapshot provides no phase-prediction calibration diagnostics, phase-map accuracy, property-GP uncertainty calibration or observed fit-fallback rates. The stability threshold establishes when the policy switched but cannot establish that its phase assignments were accurate.\",\"Intervals containing zero leave both benefit and harm plausible within their bounds. Synthetic inference rests on eight independent library-level resampling units. Optimum-hit counts are descriptive and have no supplied adjusted uncertainty intervals.\",\"Equal recipe counts do not establish equal cost or elapsed time for obtaining both measurement channels. Generalization beyond these archived libraries and recorded temperatures remains uncertain.\"],\"competing_explanations\":[\"CrMnO's terminal advantage could reflect useful phase-region structure, effective boundary targeting or the particular local property search. Matched ablations of phase mapping, regional GP selection and edge weighting would distinguish these mechanisms.\",\"BaCuS's early disadvantage could reflect assays spent learning a map, inaccurate or poorly calibrated phase predictions, or weak alignment between phase regions and high-property sites. Phase accuracy and calibration measurements alongside a matched composition-only warm-up and alternative switch timings would help separate these explanations.\",\"GPSS's terminal disadvantage against EI may reflect EI saturation, limitations of the adapted graph or regional search, or both. EI's perfect hit rate leaves no opportunity for positive terminal improvement on these starts. Earlier trajectories and matched graph and acquisition ablations would clarify the mechanism.\",\"Synthetic D's mixed point estimates may reflect genuine differences between libraries, limited precision from eight libraries, or convergence near the optimum. Per-library paired trajectories and additional independent libraries would distinguish heterogeneous effects from sampling uncertainty.\"]}"
+  }
+}

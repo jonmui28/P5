@@ -1,0 +1,30 @@
+{
+  "review": {
+    "verdict": "ready",
+    "findings": [
+      "The revision resolves the previous review. CAMEO ranks a phase region only if it contains an unmeasured candidate and at least two distinct paid composition coordinates. If no region qualifies, global composition UCB selects an unmeasured candidate and the step counts toward the reported fallback rate.",
+      "The CAMEO adaptation and both composition-only controls use the same archived targets, exact 12-recipe starts and 28 further selections. Confirmed regret at count 40 tests final performance, while mean regret over counts 13\u201320 can reveal an early difference even when the arms finish tied.",
+      "The paired comparisons support conclusions about the complete adapted policy on these archives. The draft documents its departures from published CAMEO and limits its claims to that scope."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "baca80cf5a0587b6754d4fc266c8cc1e7a0dafeb782303f5e339953743101101",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The revision resolves the previous review. CAMEO ranks a phase region only if it contains an unmeasured candidate and at least two distinct paid composition coordinates. If no region qualifies, global composition UCB selects an unmeasured candidate and the step counts toward the reported fallback rate.\",\n    \"The CAMEO adaptation and both composition-only controls use the same archived targets, exact 12-recipe starts and 28 further selections. Confirmed regret at count 40 tests final performance, while mean regret over counts 13\u201320 can reveal an early difference even when the arms finish tied.\",\n    \"The paired comparisons support conclusions about the complete adapted policy on these archives. The draft documents its departures from published CAMEO and limits its claims to that scope.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  },
+  "design_sha256": "245e44a68b9aefb1f923ddc02a343a1d3a4cec18db3d79cde354f7f2b9b61546"
+}

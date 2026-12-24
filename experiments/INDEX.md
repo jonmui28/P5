@@ -217,3 +217,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 213 | [Does the published CAMEO controller beat EI or GP-UCB on archived ternary datasets?](0213-p5-direct-cameo-comparison.md) | science_complete |
 | 214 | [Does the released CAMEO controller reproduce the authors’ Fe–Ga–Pd optimization benchmark?](0214-p5-cameo-fegapd-benchmark.md) | science_complete |
 | 215 | [Do measured diffraction boundaries predict when CAMEO helps optimization?](0215-p5-cameo-experimental-boundaries.md) | science_complete |
+| 216 | [Do local XRD contrasts improve the search beyond composition and geometry?](0216-p5-local-xrd-contrasts.md) | science_complete |

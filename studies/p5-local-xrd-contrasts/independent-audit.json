@@ -1,0 +1,177 @@
+{
+  "paths_verified": 288,
+  "committed_adaptive_queries": 9792,
+  "validated_reassignments": 2448,
+  "same_history_gram_checks": 2448,
+  "cross_arm_prefix_checks": 5763,
+  "sampled_full_policy_refits": 952,
+  "sampled_exact_ei_argmax": 952,
+  "largest_ei_score_shortfall": 0.0,
+  "verified_e215_artifact_sha256": "ad2aa7bae82df54942e084d0052ae27f87c0a7a9be379788162de25999664222",
+  "registration_sha256": "173dc4b4b0c648de553e09d940638ae2cc6b6128e7cfc83a523dae2cf3630dd9",
+  "scope": "Public measured targets reconstructed by site ID, blinded GP decisions recomputed from acquired prefixes. Independent dense-solve checks cover counts 6, 19 and 39 plus the first nonzero local strength per trajectory, when present.",
+  "independent_effects": {
+    "kerr": {
+      "composition_minus_structure": {
+        "mean_10_to_20": [
+          -0.00037287878787878797,
+          -0.001307954545454546,
+          0.0
+        ],
+        "mean_13_to_20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_40": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "geometry_minus_structure": {
+        "mean_10_to_20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_13_to_20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_40": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "reassigned_minus_structure": {
+        "mean_10_to_20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_13_to_20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_40": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "coercivity": {
+      "composition_minus_structure": {
+        "mean_10_to_20": [
+          -0.0155462121212121,
+          -0.13147998737373748,
+          0.09667272727272751
+        ],
+        "mean_13_to_20": [
+          -0.02661874999999997,
+          -0.1875899782986112,
+          0.1024114583333336
+        ],
+        "mean_40": [
+          0.032304166666666655,
+          -0.21491678240740764,
+          0.4185292824073688
+        ]
+      },
+      "geometry_minus_structure": {
+        "mean_10_to_20": [
+          -0.08327651515151517,
+          -0.4067886363636363,
+          0.0013636363636363076
+        ],
+        "mean_13_to_20": [
+          -0.11142083333333332,
+          -0.5562499999999999,
+          0.0018749999999999971
+        ],
+        "mean_40": [
+          0.005133333333333286,
+          -0.05754166666666668,
+          0.06504999999999983
+        ]
+      },
+      "reassigned_minus_structure": {
+        "mean_10_to_20": [
+          0.002939015151515123,
+          0.0,
+          0.014237499999999995
+        ],
+        "mean_13_to_20": [
+          0.0040411458333333055,
+          0.0,
+          0.019576562499999995
+        ],
+        "mean_40": [
+          0.20430416666666665,
+          0.0,
+          0.6682307330246778
+        ]
+      }
+    },
+    "photocurrent": {
+      "composition_minus_structure": {
+        "mean_10_to_20": [
+          -0.32598843699679453,
+          -1.5079668758191942,
+          0.0
+        ],
+        "mean_13_to_20": [
+          -0.38515329217049327,
+          -1.7580504107508963,
+          0.0
+        ],
+        "mean_40": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "geometry_minus_structure": {
+        "mean_10_to_20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_13_to_20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_40": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "reassigned_minus_structure": {
+        "mean_10_to_20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_13_to_20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_40": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "verified_summary_sha256": "034958fbd63e56324a0cd25441a49185321a6157a6e8de86db6b1f325b9f7a22",
+  "panels_verified": 72,
+  "status": "verified"
+}

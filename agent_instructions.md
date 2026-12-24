@@ -76,6 +76,12 @@ The retrospective GPSS audit verified the archived encoder and found early optim
 
 Judge feasible plans by their archive, paid information, matched controls, and room for a practical regret gain. A pilot score, coverage diagnostic that the policy can safely handle, forecast score, or next-assay metric cannot veto a feasible campaign. The six-sample rule in E99 missed a measured pool where always using XRD improved regret. Audit false negatives before proposing any diagnostic as a decision rule. Confirmed campaign regret remains the efficacy measure. [Researcher guidance](studies/p5-paid-anchor-portfolio/STEERING.md)
 
+## Experiment 216 closed
+
+Experiment 216 compared local GP-EI using paired XRD against composition EI, uniform local geometry, and locally reassigned diffraction. All 288 paths completed 40 counted recipes. Kerr rotation and photocurrent reached the measured maximum for every policy in all 24 starts by 40. On coercivity, paired XRD reduced terminal regret by 0.0323 mT versus composition [−0.215, 0.419] and 0.0051 mT versus uniform geometry [−0.058, 0.065]. None of the 27 adjusted contrasts established a gain. Of 2,448 adaptive decisions on intact histories, 610 used positive local variance and 32 chose a different recipe from both local controls. These results leave composition GP-EI as the working default for these archives.
+
+[Numbered report](experiments/0216-p5-local-xrd-contrasts.md)
+
 ## Experiment 215 closed
 
 Experiment 215 used the released CAMEO controller on measured spectra and properties from 921 Fe–Co–Ni recipes and 288 recipes on Bi–Cu–V wafer 3928. All 288 policy paths completed through 40 recipes, with 24 matched six-recipe starts per objective and four policy arms. CAMEO had more mean regret than composition GP-EI over measurements 10–20 for Kerr rotation by 0.149 mrad [0.113, 0.181], then tied at 40. The coercivity contrasts were unresolved. On Bi–Cu–V photocurrent, CAMEO had 1.595 µA more mean regret at 40 [0.868, 2.368] and found the measured maximum from 9 of 24 starts versus 21 of 24 for GP-EI. The offline matched-neighbor analysis found no robust increase in the composition-GP's held-out property-difference error across diffraction or phase regimes for any of the three measured properties. The archived measurements were used for this authorized benchmark.

@@ -1,0 +1,233 @@
+{
+  "paths_verified": 288,
+  "committed_adaptive_queries": 9792,
+  "validated_reassignments": 2448,
+  "same_history_gram_checks": 2448,
+  "cross_arm_prefix_checks": 4241,
+  "sampled_full_policy_refits": 967,
+  "sampled_exact_ei_argmax": 967,
+  "largest_ei_score_shortfall": 0.0,
+  "verified_e215_artifact_sha256": "ad2aa7bae82df54942e084d0052ae27f87c0a7a9be379788162de25999664222",
+  "registration_sha256": "58eb3cc8717c68fb24a0c84064de8e0891786c633017c6e781dea9fcac36eab6",
+  "verified_e216_artifact_sha256": "54eaaa5a5dcd696c02789aa55fe9ea50db3406fbf606ef637bd3a26065249f7d",
+  "archived_composition_paths": 72,
+  "new_adaptive_queries": 7344,
+  "new_strength_refits": 7344,
+  "archived_strength_refits": 7344,
+  "scope": "Verified exact single-term score edit and all paid outcomes. Archived composition is reused from E216. Reconstructed variance grids from recorded base fits and sampled dense-GP EI refits on paid prefixes 6, 19 and 39 plus first positive local strength when present.",
+  "independent_effects": {
+    "kerr": {
+      "composition_minus_structure": {
+        "mean_10_to_20": [
+          0.001406893939393939,
+          0.0,
+          0.0057726893939393925
+        ],
+        "mean_13_to_20": [
+          0.00026031250000000013,
+          0.0,
+          0.0013015625000000006
+        ],
+        "mean_40": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "geometry_minus_structure": {
+        "mean_10_to_20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_13_to_20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_40": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "reassigned_minus_structure": {
+        "mean_10_to_20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_13_to_20": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_40": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "penalized_structure_minus_structure": {
+        "mean_10_to_20": [
+          0.001779772727272727,
+          0.0,
+          0.007207689393939391
+        ],
+        "mean_13_to_20": [
+          0.00026031250000000013,
+          0.0,
+          0.0013015625000000006
+        ],
+        "mean_40": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "coercivity": {
+      "composition_minus_structure": {
+        "mean_10_to_20": [
+          0.0551606060606063,
+          -0.17238031644570684,
+          0.39489636942340084
+        ],
+        "mean_13_to_20": [
+          0.04903281250000032,
+          -0.17068956090856457,
+          0.3976097131799765
+        ],
+        "mean_40": [
+          0.09251250000000015,
+          -0.2576053761574073,
+          0.49869403356481384
+        ]
+      },
+      "geometry_minus_structure": {
+        "mean_10_to_20": [
+          -0.21748219696969692,
+          -1.1918472798295454,
+          0.1950568536931806
+        ],
+        "mean_13_to_20": [
+          -0.2613906249999998,
+          -1.3402834071180556,
+          0.17151471209490712
+        ],
+        "mean_40": [
+          -0.022933333333333323,
+          -0.4928437094907408,
+          0.39919846643518453
+        ]
+      },
+      "reassigned_minus_structure": {
+        "mean_10_to_20": [
+          -0.013577272727272785,
+          -0.1247837121212123,
+          0.05877689393939378
+        ],
+        "mean_13_to_20": [
+          -0.018668749999999984,
+          -0.1715776041666667,
+          0.08081822916666663
+        ],
+        "mean_40": [
+          0.02327916666666674,
+          -0.15402699652777768,
+          0.19468426793981197
+        ]
+      },
+      "penalized_structure_minus_structure": {
+        "mean_10_to_20": [
+          0.0707068181818184,
+          -0.1419556818181816,
+          0.399421818181818
+        ],
+        "mean_13_to_20": [
+          0.07565156250000028,
+          -0.11923697916666642,
+          0.4000044827835652
+        ],
+        "mean_40": [
+          0.060208333333333496,
+          -0.5053625462962964,
+          0.5302719357638882
+        ]
+      }
+    },
+    "photocurrent": {
+      "composition_minus_structure": {
+        "mean_10_to_20": [
+          -1.4507332837954694,
+          -3.4226967480347716,
+          -0.12879727751773626
+        ],
+        "mean_13_to_20": [
+          -1.3967394591478095,
+          -3.1855452955779056,
+          -0.09394547051727335
+        ],
+        "mean_40": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "geometry_minus_structure": {
+        "mean_10_to_20": [
+          -1.10980282644824,
+          -3.3462376887873666,
+          0.3486467176168413
+        ],
+        "mean_13_to_20": [
+          -1.1106678540048176,
+          -3.424527593008094,
+          0.42339858642273837
+        ],
+        "mean_40": [
+          0.16771605010157012,
+          0.0,
+          0.8385802505078507
+        ]
+      },
+      "reassigned_minus_structure": {
+        "mean_10_to_20": [
+          -0.6855154112997193,
+          -2.9770190399034533,
+          0.5438761146360777
+        ],
+        "mean_13_to_20": [
+          -0.48425386875102044,
+          -2.0469954644404273,
+          0.7387879934790039
+        ],
+        "mean_40": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "penalized_structure_minus_structure": {
+        "mean_10_to_20": [
+          -1.1247448467986747,
+          -3.160026723417946,
+          0.24555774461044455
+        ],
+        "mean_13_to_20": [
+          -1.011586166977316,
+          -2.685568209382398,
+          0.09483513322652963
+        ],
+        "mean_40": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "verified_summary_sha256": "6b4bba1edb676191ec6b63fe539379adca1540753080e33a0d7e315af6746425",
+  "panels_verified": 72,
+  "status": "verified"
+}

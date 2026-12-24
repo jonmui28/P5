@@ -24,6 +24,12 @@ Use eligible held-out groups to evaluate whether early structural information pr
 
 The repeat-versus-explore optimizer and counted-assay evaluator passed eleven software checks. The fixed-temperature GPSS raw-data audit found one impedance sweep in every one of 167 already-used lots. The audited public calculated sources lacked independent same-specimen repeats. This preflight is archived. Within-composition variation remains an optional modeling assumption for comparing choices of unmeasured compositions. [Preflight and source audit](studies/p5-xrd-repeat-assay-preflight/FINDINGS.md) · [Independent plan review](studies/p5-xrd-repeat-assay-preflight/PLAN_REVIEW.md)
 
+## Experiment 217 closed
+
+Experiment 217 removed the extra local-variance penalty and retained the option of zero weight. While improvement remained possible, the local term activated on 599/1,238 decisions (48.4%) versus 281/1,257 (22.4%) in E216. Correct XRD pairing changed the choice relative to both local controls on 38/1,238 decisions. No registered comparison established a benefit. At 40, coercivity regret averaged 0.858 mT for paired XRD, 0.835 for uniform geometry and 0.950 for composition EI. Paired XRD incurred 1.45 µA more mean photocurrent regret than composition EI over counts 10–20 [0.13, 3.42]. Close this local covariance design and retain composition EI as the reference for these archives.
+
+[Numbered report](experiments/0217-p5-local-xrd-penalty-ablation.md)
+
 ## Experiment 216 closed
 
 Experiment 216 compared local GP-EI using paired XRD against composition EI, uniform local geometry, and locally reassigned diffraction. All 288 paths completed 40 counted recipes. Kerr rotation and photocurrent reached the measured maximum for every policy in all 24 starts by 40. On coercivity, paired XRD reduced terminal regret by 0.0323 mT versus composition [−0.215, 0.419] and 0.0051 mT versus uniform geometry [−0.058, 0.065]. None of the 27 adjusted contrasts established a gain. Of 2,448 adaptive decisions on intact histories, 610 used positive local variance and 32 chose a different recipe from both local controls. These results leave composition GP-EI as the working default for these archives.

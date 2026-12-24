@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 216: Do local XRD contrasts improve the search beyond composition and geometry?](0216-p5-local-xrd-contrasts.md)
+[Experiment 217: Did the extra penalty suppress a useful XRD signal in local optimization?](0217-p5-local-xrd-penalty-ablation.md)
 
 Recorded status: `science_complete`.
 

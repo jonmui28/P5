@@ -1,0 +1,136 @@
+{
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 213 does not establish that no-prior CAMEO beats composition GP-EI or paper-schedule GP-UCB. Synthetic D suggests an uncertain early advantage that largely disappears by measurement 40. On the E56 Fe–Co–Ni family, both composition controls perform substantially better early and modestly better at termination. CAMEO consistently improves terminal regret over random sampling.",
+        "evidence_ids": [
+          "design",
+          "results"
+        ]
+      },
+      {
+        "claim": "The comparison used 64 matched panels. Synthetic D contributed 32 twelve-recipe and 8 one-recipe panels across eight worlds. E56 contributed 18 and 6 panels respectively across three paired seed clusters. Within panels, policies shared starting recipes, target values and a 40-measurement budget including initialization. CAMEO additionally received diffraction patterns at observed sites. GP-EI and published-schedule GP-UCB shared the same composition GP, while random sampling used a separate stream.",
+        "evidence_ids": [
+          "design",
+          "audit",
+          "results"
+        ]
+      },
+      {
+        "claim": "All 288 trajectories completed natively, accounting for 11,520 observations with no recorded native stops, including single-recipe initialization. Completed-pair and all-start estimates therefore coincide. The findings reflect completed scientific comparisons without failure-related carry-forward.",
+        "evidence_ids": [
+          "audit",
+          "results"
+        ]
+      },
+      {
+        "claim": "Regret measures the gap between the best confirmed observation and the optimum, divided by the world's target range. Lower is better. Early regret averages counts 13–20 and terminal regret uses count 40. Paired gain equals control regret minus CAMEO regret, so positive values favor CAMEO. The registered practical threshold is 0.02.",
+        "evidence_ids": [
+          "design",
+          "results"
+        ]
+      },
+      {
+        "claim": "On Synthetic D with 12 initial recipes, early regret was 0.3282 for CAMEO, 0.3801 for EI and 0.4147 for UCB. CAMEO's paired gains exceeded the practical threshold against EI at +0.0518 (simultaneous 95% interval −0.0247 to +0.1612) and UCB at +0.0865 (−0.0276 to +0.1923). Terminal regret was 0.0269, 0.0145 and 0.0220 respectively. Terminal gains reversed to −0.0123 against EI (−0.0770 to +0.0547) and −0.0049 against UCB (−0.0754 to +0.0691). CAMEO won, tied and lost 1/27/4 terminal pairs against EI and 3/25/4 against UCB.",
+        "evidence_ids": [
+          "design",
+          "results"
+        ]
+      },
+      {
+        "claim": "On Synthetic D with one initial recipe, early regret was 0.1115 for CAMEO, 0.1194 for EI and 0.1655 for UCB. Early gains were +0.0079 against EI (−0.1557 to +0.2586) and +0.0540 against UCB (−0.1805 to +0.3084). Terminal regret was 0.0200, 0.0307 and 0.0171 respectively. Terminal gains were +0.0107 against EI (−0.0801 to +0.1229) and −0.0029 against UCB (−0.0801 to +0.0683). Both terminal comparisons had one win, six ties and one loss.",
+        "evidence_ids": [
+          "design",
+          "results"
+        ]
+      },
+      {
+        "claim": "All eight primary Synthetic D simultaneous 95% intervals include zero and extend beyond both practical margins of ±0.02. The world-clustered bootstrap therefore establishes neither superiority nor practical equivalence. None of the four terminal point estimates reaches the practical threshold in either direction.",
+        "evidence_ids": [
+          "design",
+          "results"
+        ]
+      },
+      {
+        "claim": "Synthetic D exact optimum hits at counts 20 and 40 were respectively 10/32 and 28/32 for CAMEO, 9/32 and 31/32 for EI, and 4/32 and 29/32 for UCB with twelve initial recipes. With one initial recipe, the corresponding counts were 6/8 and 7/8, 7/8 and 7/8, and 5/8 and 7/8. Equal terminal hit rates can coexist with different regret magnitudes on missed optima.",
+        "evidence_ids": [
+          "results"
+        ]
+      },
+      {
+        "claim": "Against the strong historical E205 two-scale recipe-EI control, CAMEO had descriptive Synthetic D twelve-recipe gains of +0.0637 early and +0.0325 terminal, both practically favorable. E205 achieved 5/32 exact hits by count 20 and 25/32 by count 40, compared with CAMEO's 10/32 and 28/32. CAMEO won six terminal pairs, tied 23 and lost three. This separately rescored historical GP differs from the primary composition EI control and has no reported uncertainty interval or one-recipe comparison.",
+        "evidence_ids": [
+          "design",
+          "results"
+        ]
+      },
+      {
+        "claim": "On E56 with twelve initial recipes, early regret was 0.1892 for CAMEO, 0.0599 for EI and 0.0750 for UCB. CAMEO's paired gains were −0.1293 and −0.1142, with 16 early losses against each control across 18 panels. Terminal regret narrowed to 0.0157, 0.0008 and 0 respectively. Terminal gains were −0.0149 and −0.0157, both below the practical threshold in magnitude, with zero wins, 13 ties and five losses against each control. Exact hits at counts 20 and 40 were 3/18 and 13/18 for CAMEO, 11/18 and 17/18 for EI, and 10/18 and 18/18 for UCB.",
+        "evidence_ids": [
+          "design",
+          "results"
+        ]
+      },
+      {
+        "claim": "On E56 with one initial recipe, early regret was 0.2162 for CAMEO, 0.0502 for EI and 0.0611 for UCB. Paired gains were −0.1661 and −0.1551. Terminal regret was 0.0202 for CAMEO and 0.0025 for each control, giving gains of −0.0176 against both. Each terminal comparison had one win, four ties and one loss. All three methods hit five of six optima by count 40, although CAMEO had only one hit by count 20 versus three for EI and four for UCB.",
+        "evidence_ids": [
+          "design",
+          "results"
+        ]
+      },
+      {
+        "claim": "The E56 leading-spectral-signal condition did not produce an observed early CAMEO advantage over either composition control under either initialization. With twelve initial recipes, CAMEO's terminal deficit was 0.0213 against both controls in that condition. With one initial recipe all three reached every leading-signal optimum, while CAMEO's mean terminal deficit was 0.0353 against each control without a direct spectral term. These condition-specific differences are descriptive and sensitive to individual paired outcomes.",
+        "evidence_ids": [
+          "design",
+          "results"
+        ]
+      },
+      {
+        "claim": "Uniform random sampling was a substantially weaker terminal comparator. CAMEO's early/terminal gains were +0.1413/+0.1994 and +0.2228/+0.2482 on Synthetic D for twelve- and one-recipe starts respectively, versus −0.0088/+0.1255 and −0.0298/+0.1142 on E56. Random terminal hits were 6/32, 0/8, 1/18 and 0/6 respectively. CAMEO lost no terminal pair to random sampling. These secondary contrasts have no reported confidence intervals.",
+        "evidence_ids": [
+          "design",
+          "results"
+        ]
+      },
+      {
+        "claim": "Both families use calculated outcomes. E56 uses measured-source Fe–Co–Ni geometry with three independent paired seed clusters and two coupled target conditions. Its 18 or six panels cannot be treated as independent experimental validations. Experiment 213 evaluates the no-graph-prior controller on archived libraries and does not reproduce the GST optical-prior experiment or demonstrate experimental performance.",
+        "evidence_ids": [
+          "design",
+          "results"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "Eight Synthetic D worlds provide limited independent replication. Additional independent worlds and matched starts would be needed to distinguish a reproducible early advantage from world-specific variation and to establish terminal superiority or equivalence.",
+      "E56 needs additional independent seed clusters and source geometries before estimating generalizable effects or a reliable interaction between spectral signal and controller performance. The supplied E56 contrasts have no confidence intervals.",
+      "The historical E205 comparison covers only Synthetic D with twelve initial recipes. Its performance under one-recipe initialization and on E56 remains unmeasured. Secondary comparisons lack reported uncertainty intervals.",
+      "The supplied audit summarizes successful coverage and observation counts. The underlying recipe-level paths, random-stream records and first-hit distributions are unavailable in this snapshot for independent verification.",
+      "The evidence does not isolate the causal contribution of diffraction information, phase allocation, regional modeling or acquisition choice. Matched component ablations and phase-specific performance traces would help distinguish those mechanisms.",
+      "Transfer to measured experimental targets, optical-prior settings and real synthesis costs remains unresolved. Equal observation counts do not establish equal acquisition costs."
+    ],
+    "competing_explanations": [
+      "CAMEO's apparent early Synthetic D advantage may reflect useful phase guidance, or a small number of favorable worlds producing large gains. The broad clustered intervals and mixed paired outcomes support both possibilities.",
+      "E56's early deficit may reflect the opportunity cost of phase exploration or a target landscape particularly well suited to global composition GPs. CAMEO's median phase-query counts were seven and fourteen on E56 versus 5.5 and eleven on Synthetic D for twelve- and one-recipe initialization respectively. These counts alone cannot establish causation.",
+      "High terminal optimum-hit rates may compress differences as policies converge, while occasional large misses can still determine mean regret. The equal one-recipe hit rates alongside different terminal regrets illustrate this distinction.",
+      "CAMEO's favorable historical E205 comparison may arise from differences in GP specification or acquisition behavior. Its weaker results against the matched composition GP controls preclude attributing that historical advantage to phase information alone.",
+      "Differences between initialization protocols may reflect the number of adaptive decisions available after initialization, starting-recipe quality or the different sampled panels. The evidence does not independently identify an initialization effect."
+    ]
+  },
+  "trace": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 3,
+    "provider": "codex",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "c3a2e261b35fd73dd5a4d74c301fcb800d84b6eb319b281c02249575e2ccf5a6",
+    "web_search": "disabled",
+    "input_sha256": "4a76e564df768219455814df53119c3630300c754d5a23569b0b9108ad66a002",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\"findings\":[{\"claim\":\"Experiment 213 does not establish that no-prior CAMEO beats composition GP-EI or paper-schedule GP-UCB. Synthetic D suggests an uncertain early advantage that largely disappears by measurement 40. On the E56 Fe–Co–Ni family, both composition controls perform substantially better early and modestly better at termination. CAMEO consistently improves terminal regret over random sampling.\",\"evidence_ids\":[\"design\",\"results\"]},{\"claim\":\"The comparison used 64 matched panels. Synthetic D contributed 32 twelve-recipe and 8 one-recipe panels across eight worlds. E56 contributed 18 and 6 panels respectively across three paired seed clusters. Within panels, policies shared starting recipes, target values and a 40-measurement budget including initialization. CAMEO additionally received diffraction patterns at observed sites. GP-EI and published-schedule GP-UCB shared the same composition GP, while random sampling used a separate stream.\",\"evidence_ids\":[\"design\",\"audit\",\"results\"]},{\"claim\":\"All 288 trajectories completed natively, accounting for 11,520 observations with no recorded native stops, including single-recipe initialization. Completed-pair and all-start estimates therefore coincide. The findings reflect completed scientific comparisons without failure-related carry-forward.\",\"evidence_ids\":[\"audit\",\"results\"]},{\"claim\":\"Regret measures the gap between the best confirmed observation and the optimum, divided by the world's target range. Lower is better. Early regret averages counts 13–20 and terminal regret uses count 40. Paired gain equals control regret minus CAMEO regret, so positive values favor CAMEO. The registered practical threshold is 0.02.\",\"evidence_ids\":[\"design\",\"results\"]},{\"claim\":\"On Synthetic D with 12 initial recipes, early regret was 0.3282 for CAMEO, 0.3801 for EI and 0.4147 for UCB. CAMEO's paired gains exceeded the practical threshold against EI at +0.0518 (simultaneous 95% interval −0.0247 to +0.1612) and UCB at +0.0865 (−0.0276 to +0.1923). Terminal regret was 0.0269, 0.0145 and 0.0220 respectively. Terminal gains reversed to −0.0123 against EI (−0.0770 to +0.0547) and −0.0049 against UCB (−0.0754 to +0.0691). CAMEO won, tied and lost 1/27/4 terminal pairs against EI and 3/25/4 against UCB.\",\"evidence_ids\":[\"design\",\"results\"]},{\"claim\":\"On Synthetic D with one initial recipe, early regret was 0.1115 for CAMEO, 0.1194 for EI and 0.1655 for UCB. Early gains were +0.0079 against EI (−0.1557 to +0.2586) and +0.0540 against UCB (−0.1805 to +0.3084). Terminal regret was 0.0200, 0.0307 and 0.0171 respectively. Terminal gains were +0.0107 against EI (−0.0801 to +0.1229) and −0.0029 against UCB (−0.0801 to +0.0683). Both terminal comparisons had one win, six ties and one loss.\",\"evidence_ids\":[\"design\",\"results\"]},{\"claim\":\"All eight primary Synthetic D simultaneous 95% intervals include zero and extend beyond both practical margins of ±0.02. The world-clustered bootstrap therefore establishes neither superiority nor practical equivalence. None of the four terminal point estimates reaches the practical threshold in either direction.\",\"evidence_ids\":[\"design\",\"results\"]},{\"claim\":\"Synthetic D exact optimum hits at counts 20 and 40 were respectively 10/32 and 28/32 for CAMEO, 9/32 and 31/32 for EI, and 4/32 and 29/32 for UCB with twelve initial recipes. With one initial recipe, the corresponding counts were 6/8 and 7/8, 7/8 and 7/8, and 5/8 and 7/8. Equal terminal hit rates can coexist with different regret magnitudes on missed optima.\",\"evidence_ids\":[\"results\"]},{\"claim\":\"Against the strong historical E205 two-scale recipe-EI control, CAMEO had descriptive Synthetic D twelve-recipe gains of +0.0637 early and +0.0325 terminal, both practically favorable. E205 achieved 5/32 exact hits by count 20 and 25/32 by count 40, compared with CAMEO's 10/32 and 28/32. CAMEO won six terminal pairs, tied 23 and lost three. This separately rescored historical GP differs from the primary composition EI control and has no reported uncertainty interval or one-recipe comparison.\",\"evidence_ids\":[\"design\",\"results\"]},{\"claim\":\"On E56 with twelve initial recipes, early regret was 0.1892 for CAMEO, 0.0599 for EI and 0.0750 for UCB. CAMEO's paired gains were −0.1293 and −0.1142, with 16 early losses against each control across 18 panels. Terminal regret narrowed to 0.0157, 0.0008 and 0 respectively. Terminal gains were −0.0149 and −0.0157, both below the practical threshold in magnitude, with zero wins, 13 ties and five losses against each control. Exact hits at counts 20 and 40 were 3/18 and 13/18 for CAMEO, 11/18 and 17/18 for EI, and 10/18 and 18/18 for UCB.\",\"evidence_ids\":[\"design\",\"results\"]},{\"claim\":\"On E56 with one initial recipe, early regret was 0.2162 for CAMEO, 0.0502 for EI and 0.0611 for UCB. Paired gains were −0.1661 and −0.1551. Terminal regret was 0.0202 for CAMEO and 0.0025 for each control, giving gains of −0.0176 against both. Each terminal comparison had one win, four ties and one loss. All three methods hit five of six optima by count 40, although CAMEO had only one hit by count 20 versus three for EI and four for UCB.\",\"evidence_ids\":[\"design\",\"results\"]},{\"claim\":\"The E56 leading-spectral-signal condition did not produce an observed early CAMEO advantage over either composition control under either initialization. With twelve initial recipes, CAMEO's terminal deficit was 0.0213 against both controls in that condition. With one initial recipe all three reached every leading-signal optimum, while CAMEO's mean terminal deficit was 0.0353 against each control without a direct spectral term. These condition-specific differences are descriptive and sensitive to individual paired outcomes.\",\"evidence_ids\":[\"design\",\"results\"]},{\"claim\":\"Uniform random sampling was a substantially weaker terminal comparator. CAMEO's early/terminal gains were +0.1413/+0.1994 and +0.2228/+0.2482 on Synthetic D for twelve- and one-recipe starts respectively, versus −0.0088/+0.1255 and −0.0298/+0.1142 on E56. Random terminal hits were 6/32, 0/8, 1/18 and 0/6 respectively. CAMEO lost no terminal pair to random sampling. These secondary contrasts have no reported confidence intervals.\",\"evidence_ids\":[\"design\",\"results\"]},{\"claim\":\"Both families use calculated outcomes. E56 uses measured-source Fe–Co–Ni geometry with three independent paired seed clusters and two coupled target conditions. Its 18 or six panels cannot be treated as independent experimental validations. Experiment 213 evaluates the no-graph-prior controller on archived libraries and does not reproduce the GST optical-prior experiment or demonstrate experimental performance.\",\"evidence_ids\":[\"design\",\"results\"]}],\"uncertainties\":[\"Eight Synthetic D worlds provide limited independent replication. Additional independent worlds and matched starts would be needed to distinguish a reproducible early advantage from world-specific variation and to establish terminal superiority or equivalence.\",\"E56 needs additional independent seed clusters and source geometries before estimating generalizable effects or a reliable interaction between spectral signal and controller performance. The supplied E56 contrasts have no confidence intervals.\",\"The historical E205 comparison covers only Synthetic D with twelve initial recipes. Its performance under one-recipe initialization and on E56 remains unmeasured. Secondary comparisons lack reported uncertainty intervals.\",\"The supplied audit summarizes successful coverage and observation counts. The underlying recipe-level paths, random-stream records and first-hit distributions are unavailable in this snapshot for independent verification.\",\"The evidence does not isolate the causal contribution of diffraction information, phase allocation, regional modeling or acquisition choice. Matched component ablations and phase-specific performance traces would help distinguish those mechanisms.\",\"Transfer to measured experimental targets, optical-prior settings and real synthesis costs remains unresolved. Equal observation counts do not establish equal acquisition costs.\"],\"competing_explanations\":[\"CAMEO's apparent early Synthetic D advantage may reflect useful phase guidance, or a small number of favorable worlds producing large gains. The broad clustered intervals and mixed paired outcomes support both possibilities.\",\"E56's early deficit may reflect the opportunity cost of phase exploration or a target landscape particularly well suited to global composition GPs. CAMEO's median phase-query counts were seven and fourteen on E56 versus 5.5 and eleven on Synthetic D for twelve- and one-recipe initialization respectively. These counts alone cannot establish causation.\",\"High terminal optimum-hit rates may compress differences as policies converge, while occasional large misses can still determine mean regret. The equal one-recipe hit rates alongside different terminal regrets illustrate this distinction.\",\"CAMEO's favorable historical E205 comparison may arise from differences in GP specification or acquisition behavior. Its weaker results against the matched composition GP controls preclude attributing that historical advantage to phase information alone.\",\"Differences between initialization protocols may reflect the number of adaptive decisions available after initialization, starting-recipe quality or the different sampled panels. The evidence does not independently identify an initialization effect.\"]}"
+  }
+}

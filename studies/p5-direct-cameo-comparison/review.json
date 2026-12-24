@@ -1,0 +1,31 @@
+{
+  "review": {
+    "verdict": "ready",
+    "findings": [
+      "The revision resolves the prior scoring gap. If CAMEO, EI, or GP-UCB fails after one starting observation, the pair stays in both primary endpoints. The observed incumbent carries forward, and the run records one observation and the native error.",
+      "Matched starting recipes, identical property access, and a common cap of 40 recipes support a comparison of the complete policies. A CAMEO advantage would establish a gain on these panels. Isolating the contribution of spectra would require a separate ablation.",
+      "E212’s reference choices support the identity of the Eq. 9-corrected author controller. The draft correctly identifies GP-UCB as a reconstruction of the published control and leaves its performance on the new panels to the replay.",
+      "The analysis keeps Synthetic D starts grouped by world and reports the two initialization protocols separately. It treats the paired Fe–Co–Ni conditions descriptively, consistent with their shared measured source and precomputed targets and spectra."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "707b0c4f99b73dc13f596d1f678265103ce3ffe06f443f54a91059af206539a8",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The revision resolves the prior scoring gap. If CAMEO, EI, or GP-UCB fails after one starting observation, the pair stays in both primary endpoints. The observed incumbent carries forward, and the run records one observation and the native error.\",\n    \"Matched starting recipes, identical property access, and a common cap of 40 recipes support a comparison of the complete policies. A CAMEO advantage would establish a gain on these panels. Isolating the contribution of spectra would require a separate ablation.\",\n    \"E212’s reference choices support the identity of the Eq. 9-corrected author controller. The draft correctly identifies GP-UCB as a reconstruction of the published control and leaves its performance on the new panels to the replay.\",\n    \"The analysis keeps Synthetic D starts grouped by world and reports the two initialization protocols separately. It treats the paired Fe–Co–Ni conditions descriptively, consistent with their shared measured source and precomputed targets and spectra.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  },
+  "design_sha256": "73a23bebbe65cdcfb0f3167990f8cbd7b230f5484e4ebed8a3d116048adc22b7"
+}

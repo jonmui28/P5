@@ -214,3 +214,4 @@ Experiment numbers identify research records; GitHub issue numbers are separate.
 | 210 | [Can acquired XRD choose productive parent pairs for composition recombination?](0210-p5-xrd-parent-recombination.md) | science_complete |
 | 211 | [Can acquired topology tell local composition search when to shrink or restart?](0211-p5-structure-triggered-restart.md) | science_complete |
 | 212 | [Does prior-free CAMEO improve optimization on P5's existing measured and synthetic archives?](0212-p5-cameo-archive-replay.md) | science_complete |
+| 213 | [Does the published CAMEO controller beat EI or GP-UCB on archived ternary datasets?](0213-p5-direct-cameo-comparison.md) | science_complete |

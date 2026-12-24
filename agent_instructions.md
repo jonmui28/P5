@@ -76,6 +76,12 @@ The retrospective GPSS audit verified the archived encoder and found early optim
 
 Judge feasible plans by their archive, paid information, matched controls, and room for a practical regret gain. A pilot score, coverage diagnostic that the policy can safely handle, forecast score, or next-assay metric cannot veto a feasible campaign. The six-sample rule in E99 missed a measured pool where always using XRD improved regret. Audit false negatives before proposing any diagnostic as a decision rule. Confirmed campaign regret remains the efficacy measure. [Researcher guidance](studies/p5-paid-anchor-portfolio/STEERING.md)
 
+## Experiment 218 closed
+
+**Experiment 218 isolated a loss during CAMEO’s regional property search.** After identical phase mapping, switching to global composition GP-EI reduced mean regret at measurement 40 from 2.145 to 0.149 µA for photocurrent and from 1.106 to 0.537 mT for coercivity. Starting EI immediately gave 0.549 µA and 0.919 mT. The two EI variants remained statistically unresolved. For Kerr rotation, immediate EI reached the exact optimum by 20 from 23 of 24 starts, versus 4 for CAMEO. Correct XRD assignments changed decisions without a supported regret advantage over local swaps. Keep composition EI as the reference on these two libraries. This comparison finds no reliable net gain from CAMEO within 40 measurements.
+
+[Numbered report](experiments/0218-p5-cameo-stage-attribution.md)
+
 ## Experiment 217 closed
 
 Experiment 217 removed the extra local-variance penalty and retained the option of zero weight. While improvement remained possible, the local term activated on 599/1,238 decisions (48.4%) versus 281/1,257 (22.4%) in E216. Correct XRD pairing changed the choice relative to both local controls on 38/1,238 decisions. No registered comparison established a benefit. At 40, coercivity regret averaged 0.858 mT for paired XRD, 0.835 for uniform geometry and 0.950 for composition EI. Paired XRD incurred 1.45 µA more mean photocurrent regret than composition EI over counts 10–20 [0.13, 3.42]. Close this local covariance design and retain composition EI as the reference for these archives.

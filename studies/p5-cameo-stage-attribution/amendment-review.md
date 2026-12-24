@@ -1,0 +1,11 @@
+# E218 independent technical amendment review
+
+**Approved for continuation under AMENDMENT.md.** This decision follows the launch and inspection of the first replay exception. It precedes the amended continuation and is distinct from the original preregistration.
+
+I verified the panel 04 native diagnostic against the reference paid sites. The first 35 choices agree. The two choices at count 36 are 596 in the attempted replay and 721 in E215. Both histories had reached the exact measured optimum by then. This is a completed native history that failed a historical comparison check. The stopped record contains no completed pair for that start.
+
+The released graph-cut implementation initializes its own C random generator from clock time and shuffles the label order for expansion. I inspected the MATLAB caller and the upstream constructor, shuffle and expansion code. The MATLAB Twister state alone cannot synchronize that source of variability. This is a possible explanation for replay differences. The available evidence cannot identify the precise source of any individual disagreement.
+
+I reviewed the amended entry point and continuation checks. They retain the same six starts per path, seeds, measured library, charge accounting, controls, switch, policy logic and estimands. They require the E215 site history through the first property choice and compare the full mapping state within the current pair. They preserve completed records, retain old technical stops and write separately named new diagnostics. Only an archived replay mismatch after a complete 40-recipe native realization that matches the required prefix is eligible for continuation. Any other failure requires review.
+
+Use every first completed pair and publish the number of exact paid-path matches, the earliest discrepancy on each differing path, failed-attempt comparisons and the historical-controller sensitivity. Keep zero-headroom starts and the registered adjustment across all 36 comparisons. Because the native solver has its own random state, first-choice differences alone cannot establish an XRD-specific effect. The aggregate intervention estimates include solver variability. The sensitivity calculation uses the same starts and contributes no independent replication.

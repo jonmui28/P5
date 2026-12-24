@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 217: Did the extra penalty suppress a useful XRD signal in local optimization?](0217-p5-local-xrd-penalty-ablation.md)
+[Experiment 218: Where does CAMEO gain or lose measurements against composition-only search?](0218-p5-cameo-stage-attribution.md)
 
 Recorded status: `science_complete`.
 

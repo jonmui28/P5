@@ -1,0 +1,92 @@
+{
+  "status": "verified",
+  "paths_verified": 96,
+  "panels_verified": 24,
+  "summary_sha256": "1926b933b8371881282d9ba58cd46df8f0d9c79493052a7a21e2b694f3dae00e",
+  "registration_sha256": "6de11398abed98594c8b3e60ad39f954894c00f37fd28b0a65b0a3c221e062f3",
+  "campaign_input_sha256": "42d40f36dbe1a93a8f3d7b0d5df1f4a0b82465a1c64fd429becac6ed872bbce1",
+  "trace_sha256": {
+    "panel-00.json": "83d2a0b2169d4f089941824e13d2632e5fe782365a425285c0d84c1d659f60b2",
+    "panel-01.json": "7d71b90935a4cbef58045752c0848f540b851b011b0c0b7cd95de7679af8fe5e",
+    "panel-02.json": "02f0681619c42ad3f59daab97cc13d311d001743e6be8ec65219e213081cbd04",
+    "panel-03.json": "a5393991e9c2d4cac2f420550773d84680992416647272a2bd176581bcff93da",
+    "panel-04.json": "39d56d2557e7650ae0ea9307660871547a350508382e59ce4ca2b4ad1e6ec5c6",
+    "panel-05.json": "21023b780160e2a6e8b62196079d3a8a81c0b5c7206e297c14106ccd63e1f95a",
+    "panel-06.json": "50eeb6aed30439d59a4c9484edc0a92293c9c1173470de118b9240baf4c65324",
+    "panel-07.json": "fb310d8cb9e69d005515e0896610565c912e6a0c4afcd8494da1d96583d2f4c7",
+    "panel-08.json": "1aa5d072c0fca61c789f3e535a8a10f3174efd0f42707222c0a23521e29c62d4",
+    "panel-09.json": "35e74b84b510d28b4e4964fb0f712019b63bfbea5443ceecc05d096ad2fbd16c",
+    "panel-10.json": "defc875d62ea3a1a0deb2b7e7571a9504266a7492fc4c7b7f6c89a0c08c99465",
+    "panel-11.json": "4790eddc839b277c1b7c3a6bcae74312063b21bd59519ea1620b41649f09e3ab",
+    "panel-12.json": "6d3157755d719723865f92d77564950ccab28bd1eef80db65bf5fd3496739381",
+    "panel-13.json": "4953aac1d3cebf147ac164fac7e90e25958a5d8132482457b48701a612bac2ad",
+    "panel-14.json": "41bc1f9a56b8d825bcd62c224f291444209ce90f7f6d1ad9d8a0f9434ec8a9bd",
+    "panel-15.json": "00b00d14bfa2e838d33c3a4bcb9cb349b6ee1f65705387b6d27cd5a024a080f1",
+    "panel-16.json": "097a2dd558b0f52dd0a6366d4178fb52d1f69a6472c8b4bb47a2ccb322016931",
+    "panel-17.json": "fe2b4fe4fcf249d5ab3990d203e9250a3669c02c344a591f3f151be4dbbf039e",
+    "panel-18.json": "358d95706f1c4d25db3304d70a59aedca7ee7df69e6ec8343dc67b32463cec9f",
+    "panel-19.json": "699f33bfa3f9b85b348e1dbe25312a57ec8705149ddf6b76d412ec5dae6c7087",
+    "panel-20.json": "0e8dd80df34ecccaf129d57ae9af0a15bbfbf186961048ae765bf002667faaa9",
+    "panel-21.json": "80db178c60079fcdf6629adfed1e866f4a068d08fcba8eef56e31506258e4d9f",
+    "panel-22.json": "4fa5db6629a5accc2922895b0b76fc3791e5c39a574dd7980d440d1c99cf3f27",
+    "panel-23.json": "6eb4c1465abad91aaf9a25f21537290e8ab55dd412f2becbbcf949ec49ba6b44"
+  },
+  "native_graph_edges": 807,
+  "matlab_version": "24.2.0.2740171 (R2024b) Update 1",
+  "complete": {
+    "cameo": 24,
+    "ei": 24,
+    "ucb": 24,
+    "uniform": 24
+  },
+  "native_stops": [],
+  "source_spectra_on_plate": 296,
+  "exact_join_usable_rows": 288,
+  "unique_composition_rows": 288,
+  "max_absolute_xrf_fraction_disagreement": 5.007104983234534e-05,
+  "published_selection_of_repeated_scan": {
+    "14060": {
+      "archive_integrated_scan_indices": [
+        67,
+        151
+      ],
+      "published_udi_merged_scan_index": 151
+    }
+  },
+  "spectral_q_support_inverse_nm": [
+    5.68547,
+    43.1762,
+    864
+  ],
+  "first_property_mode_total_recipe_count_for_complete_runs": [
+    16,
+    15,
+    13,
+    15,
+    13,
+    13,
+    12,
+    15,
+    15,
+    18,
+    13,
+    13,
+    13,
+    21,
+    12,
+    17,
+    17,
+    14,
+    12,
+    12,
+    17,
+    14,
+    17,
+    13
+  ],
+  "notes": [
+    "Public MAT held composition and spectral axis only.",
+    "The callback and validated author controller are the same as the Fe\u2013Co\u2013Ni worker.",
+    "Each diffraction vector was checked against both exact public UDI source members."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "status": "experimental_phase_and_photocurrent_mechanism_ready",
+  "allowed_use": "retrospective mechanism evaluation with evaluator-held DRNets phase fractions",
+  "source": "https://data.caltech.edu/records/dekcc-2tb35",
+  "paper": "https://doi.org/10.1038/s41524-022-00747-1",
+  "source_archive_sha256": "ef909fadcd74fc73a97c0612e5774df4f5b2bb8d04c5cddb153d39f49929d365",
+  "source_member_sha256": {
+    "base_plates&samples.pck": "c9c5108ffe14f4a17bdeba0460193b7a94288ae2016966997b1e03996879ddc7",
+    "IilldiffCV3_cathodic.pck": "b5b4ab9c84a87e3b398bcfaad63babc7d035559ecfa66920091e1ce7e3cff75c",
+    "EweInterCV3_cathodic.pck": "c47d84ea9bf57acee7db309220f3caaf4add3322aaecff00530c8bf950be837a"
+  },
+  "observed_target": "experimental cathodic-sweep photocurrent at fixed 1.15 V vs RHE, in microamperes, linearly interpolated from each sample's measured sweep without extrapolation; chosen in the paper's Figure 3c window from potential support alone",
+  "target_potential_v_rhe": 1.15,
+  "overlap_of_measured_sample_potential_ranges_v_rhe": [
+    0.665482,
+    1.1588
+  ],
+  "exact_physical_key": [
+    "plate_id",
+    "sample_no"
+  ],
+  "exact_phase_and_echem_join_rows": 335,
+  "composition_axes": [
+    "Bi.L.AtFrac",
+    "Cu.K.AtFrac",
+    "V.K.AtFrac"
+  ],
+  "phase_concentrations": "all 21 source DRNets columns, cross-checked against the 335 \u00d7 21 packaged NPY (the catalog description says 11)",
+  "target_uses_modeled_predictions": false,
+  "plate_counts": {
+    "3928": 288,
+    "3930": 15,
+    "3932": 13,
+    "3933": 19
+  },
+  "xrd_public_source": "https://github.com/gomes-lab/DRNets-Nature-Machine-Intelligence/blob/0423d71c7e30df498c36424074744e4aff7639d9/Crystal-Structure-Phase-Mapping/solutions/Bi-Cu-V307_inst_Q300.txt",
+  "xrd_public_sha256": "de6e55001dffbec739ae51939e0cea9abb6a30f6453349f60bbcbd4878362e6f",
+  "xrd_public_plate_counts": {
+    "2783": 307
+  },
+  "xrd_public_exact_join_rows": 0,
+  "xrd_public_rejected": "The separate DRNets 307 archive is a different physical plate, so composition-only matches are not paired measurements. The original spectra are qualified independently in campaign_provenance.json.",
+  "pickle_globals_dispatched": 0,
+  "symbolic_pickle_parser_sha256": "f2fd0d5fab4161f71021e9a1117107b6b491d41d63b38d88c49a3089b173c616",
+  "stage_script_sha256": "5c161f3bf5bd7663d0f1c2b2c4302d92071cfd0fc3cdf1209736d902e6b23e46",
+  "mechanism_npz_sha256": "91f53dfd4b2c8d608f5f33847dc756b0aa45cdcbf00a61b9a093f72124dd5b08"
+}

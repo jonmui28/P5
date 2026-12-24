@@ -1,0 +1,33 @@
+{
+  "status": "exact_same_specimen_diffraction_recovered",
+  "previous_drnets_candidate": {
+    "scope": "307 spectra exclusively on physical plate 2783",
+    "exact_overlap": 0,
+    "phasemapy_uses_identical_drnets_instance_git_blob": "cb78bb07df22f637523afecd7d5191c4cab1f0f6",
+    "source": "https://github.com/gomes-lab/DRNets-Nature-Machine-Intelligence/blob/0423d71c7e30df498c36424074744e4aff7639d9/Crystal-Structure-Phase-Mapping/solutions/Bi-Cu-V307_inst_Q300.txt"
+  },
+  "search_route": "The public Caltech MEAD plate index records XRD acquisitions on all four measured plates. Search by ternary plate serial prefix identifies the exact plate record. Search by the diffraction title and Bi, Cu and V subject fields identifies the public XRD analysis. Its parent DOI matches the exact plate record.",
+  "mead_plate_index": "https://data.caltech.edu/records/yrn11-jb916",
+  "plate_3928": {
+    "public_record": "https://data.caltech.edu/records/6yf1f-c2p80",
+    "doi": "10.25989/2xq9-2732",
+    "plate_serial": "00039282",
+    "composition_system": "Bi-Cu-O-V",
+    "anneal_temperature_c": 550,
+    "indexed_xrd_acquisition_runs": 11,
+    "matched_campaign_sites": 288
+  },
+  "original_diffraction": {
+    "public_record": "https://data.caltech.edu/records/qba6n-ses41",
+    "doi": "10.25989/kw4e-an28",
+    "parent_doi_verified": "10.25989/2xq9-2732",
+    "spectrum_archive_bytes": 1506406201,
+    "full_archive_retrieved": false,
+    "member_with_353_spectra": "ana__8_3928_3930_3932_3933.udi",
+    "member_with_296_ternary_spectra": "ana__7_3928.udi",
+    "spectrum_match_key": ["plate_id", "sample_no"],
+    "matched_mechanism_sites": 335,
+    "registered_campaign_sites": 288,
+    "processing": "Measured Bruker two-frame diffraction integrated and deterministically resampled/merged by the source onto 864 common physical Q bins."
+  }
+}

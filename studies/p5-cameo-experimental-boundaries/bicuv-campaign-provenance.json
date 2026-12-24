@@ -1,0 +1,78 @@
+{
+  "status": "exact_same_specimen_xrd_and_photocurrent_join_qualified_pending_graph_check",
+  "caltech_xrd_record": "https://data.caltech.edu/records/qba6n-ses41",
+  "exact_plate_record": "https://data.caltech.edu/records/6yf1f-c2p80",
+  "exact_plate_doi": "10.25989/2xq9-2732",
+  "xrd_record_parent_relation": "https://api.datacite.org/dois/10.25989/kw4e-an28",
+  "public_archive": "20171221.174144.copied-20171221222318533PST.zip",
+  "public_archive_byte_length": 1506406201,
+  "member_reads": {
+    "3928-ana-header": {
+      "archive_path": "20171221.174144.ana",
+      "byte_offset": 0,
+      "compressed_size": 13038,
+      "uncompressed_size": 192071,
+      "zip_crc32": "5b3ba5ae",
+      "content_sha256": "50914d0d1bc309b7eb9e9c315b6326278aeaeb05f7f0f1b95fe57e1b94f681d3"
+    },
+    "3928-udi7": {
+      "archive_path": "ana__7_3928.udi",
+      "byte_offset": 1504230384,
+      "compressed_size": 922225,
+      "uncompressed_size": 3101367,
+      "zip_crc32": "f0780f93",
+      "content_sha256": "b4be10dc5fd77b82c7745ee82232cfac0fd94ab405460f1b5fe93612326ffb58"
+    },
+    "four-plates-udi8": {
+      "archive_path": "ana__8_3928_3930_3932_3933.udi",
+      "byte_offset": 1505161982,
+      "compressed_size": 1097496,
+      "uncompressed_size": 3696531,
+      "zip_crc32": "acaf16c7",
+      "content_sha256": "ce3d74a0d9e42ed540b907b384f44a475a5d2292e658a4fc211f85a7d2e79b94"
+    }
+  },
+  "physical_key": [
+    "plate_id",
+    "sample_no"
+  ],
+  "mechanism_source_sha256": "91f53dfd4b2c8d608f5f33847dc756b0aa45cdcbf00a61b9a093f72124dd5b08",
+  "mechanism_rows": 335,
+  "four_plate_spectrum_rows": 353,
+  "four_plate_spectrum_counts": {
+    "3928": 296,
+    "3933": 19,
+    "3932": 19,
+    "3930": 19
+  },
+  "four_plate_join_rows": 335,
+  "four_plate_join_counts": {
+    "3928": 288,
+    "3930": 15,
+    "3932": 13,
+    "3933": 19
+  },
+  "campaign_plate": 3928,
+  "campaign_plate_spectrum_rows": 296,
+  "campaign_join_rows": 288,
+  "campaign_unique_normalized_recipe_vectors": 288,
+  "campaign_spectrum_axis": "physical Q in reciprocal nm, measured integrated diffraction as published with resampling on a common axis",
+  "campaign_q_bins": 864,
+  "campaign_q_bounds": [
+    5.68547,
+    43.1762
+  ],
+  "campaign_source_analysis_facts": [
+    "analysis_type: xrds",
+    "intensity_key: intensity.counts",
+    "intensity_key: intensity.counts_resampled",
+    "q_key: q.nm",
+    "q_key: q.nm_resampled",
+    "technique: xrds"
+  ],
+  "campaign_scan_repeats": "none by exact physical site; the published single and merged UDI files repeat identical vectors and filenames",
+  "campaign_xrf_match_atol": 5.1e-05,
+  "campaign_current": "fixed photocurrent interpolated at 1.15 V vs RHE, microamperes, from measured sweeps only",
+  "campaign_dataset_sha256": "42d40f36dbe1a93a8f3d7b0d5df1f4a0b82465a1c64fd429becac6ed872bbce1",
+  "stage_campaign_sha256": "f16451c6022a304cca725d2f125440b21ef5ff89a9f72dff5219fcf4725cbb93"
+}

@@ -24,6 +24,12 @@ Use eligible held-out groups to evaluate whether early structural information pr
 
 The repeat-versus-explore optimizer and counted-assay evaluator passed eleven software checks. The fixed-temperature GPSS raw-data audit found one impedance sweep in every one of 167 already-used lots. The audited public calculated sources lacked independent same-specimen repeats. This preflight is archived. Within-composition variation remains an optional modeling assumption for comparing choices of unmeasured compositions. [Preflight and source audit](studies/p5-xrd-repeat-assay-preflight/FINDINGS.md) · [Independent plan review](studies/p5-xrd-repeat-assay-preflight/PLAN_REVIEW.md)
 
+## Experiment 215 closed
+
+Experiment 215 used the released CAMEO controller on measured spectra and properties from 921 Fe–Co–Ni recipes and 288 recipes on Bi–Cu–V wafer 3928. All 288 policy paths completed through 40 recipes, with 24 matched six-recipe starts per objective and four policy arms. CAMEO had more mean regret than composition GP-EI over measurements 10–20 for Kerr rotation by 0.149 mrad [0.113, 0.181], then tied at 40. The coercivity contrasts were unresolved. On Bi–Cu–V photocurrent, CAMEO had 1.595 µA more mean regret at 40 [0.868, 2.368] and found the measured maximum from 9 of 24 starts versus 21 of 24 for GP-EI. The offline matched-neighbor analysis found no robust increase in the composition-GP's held-out property-difference error across diffraction or phase regimes for any of the three measured properties. The archived measurements were used for this authorized benchmark.
+
+[Numbered report](experiments/0215-p5-cameo-experimental-boundaries.md)
+
 ## Experiment 214 closed
 
 Experiment 214 checked the public Fe–Ga–Pd benchmark on 100 matched one-measurement starts. The comparison showed recovery of the early lag, with the later lead unresolved. In the paired CAMEO-minus-GP-UCB contrast, mean percent deviation differed by +8.04 [+2.09, +13.98] percentage points at measurement 5 and by -0.55 [-1.37, +0.26] over measurements 15–20. The original-code fixture matched with and without the AFLOW graph prior.

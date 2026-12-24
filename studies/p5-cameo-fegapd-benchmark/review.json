@@ -1,0 +1,31 @@
+{
+  "review": {
+    "verdict": "ready",
+    "findings": [
+      "The revision gives the lag-then-lead claim a falsifiable test. Full recovery requires higher CAMEO deviation at measurement 5 and lower CAMEO deviation over measurements 15–20. Averaging the late window within each matched start preserves the pairing, and the two 97.5% intervals account for testing both contrasts.",
+      "All arms share 100 starts and a budget of 25 measurements including the start. The draft reports how many pairs reach each window and checks whether carrying the last observed incumbent forward changes the classification. It also accounts for the inset’s ambiguous iteration numbering when interpreting crossover timing.",
+      "The paper-style label depends on verifying the enabled prior’s native edge weights against the released labels and documented 0.5 shift. The fixture check tests whether instrumentation changes recipe choices under either prior setting.",
+      "With new seeds and a reconstructed GP-UCB comparator, the evidence can establish qualitative recovery of aggregate behavior on the authors’ tuning dataset. Exact trajectory replay and cross-dataset performance remain outside that conclusion."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  },
+  "trace": {
+    "role_id": "plan_reviewer",
+    "status": "valid",
+    "id": "plan_reviewer",
+    "version": 4,
+    "provider": "codex",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "high",
+    "input_schema": "design-review-input.v3",
+    "output_schema": "design-review.v2",
+    "role_sha256": "c50c46dd4da57b88e38984fa4f146cb2f289c80dea3d256301943ddf42509508",
+    "web_search": "disabled",
+    "input_sha256": "ca9d18415ec9d3189b463e3efb861138b59f46dbb3f23f064dda9c01198c4ee4",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\n  \"verdict\": \"ready\",\n  \"findings\": [\n    \"The revision gives the lag-then-lead claim a falsifiable test. Full recovery requires higher CAMEO deviation at measurement 5 and lower CAMEO deviation over measurements 15–20. Averaging the late window within each matched start preserves the pairing, and the two 97.5% intervals account for testing both contrasts.\",\n    \"All arms share 100 starts and a budget of 25 measurements including the start. The draft reports how many pairs reach each window and checks whether carrying the last observed incumbent forward changes the classification. It also accounts for the inset’s ambiguous iteration numbering when interpreting crossover timing.\",\n    \"The paper-style label depends on verifying the enabled prior’s native edge weights against the released labels and documented 0.5 shift. The fixture check tests whether instrumentation changes recipe choices under either prior setting.\",\n    \"With new seeds and a reconstructed GP-UCB comparator, the evidence can establish qualitative recovery of aggregate behavior on the authors’ tuning dataset. Exact trajectory replay and cross-dataset performance remain outside that conclusion.\"\n  ],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+  },
+  "design_sha256": "f964084774f7c6b89a5bbc348e49f995f44634e403a3565dccdc578e1676cc78"
+}

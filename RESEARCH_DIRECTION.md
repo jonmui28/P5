@@ -24,6 +24,12 @@ Use eligible held-out groups to evaluate whether early structural information pr
 
 The repeat-versus-explore optimizer and counted-assay evaluator passed eleven software checks. The fixed-temperature GPSS raw-data audit found one impedance sweep in every one of 167 already-used lots. The audited public calculated sources lacked independent same-specimen repeats. This preflight is archived. Within-composition variation remains an optional modeling assumption for comparing choices of unmeasured compositions. [Preflight and source audit](studies/p5-xrd-repeat-assay-preflight/FINDINGS.md) · [Independent plan review](studies/p5-xrd-repeat-assay-preflight/PLAN_REVIEW.md)
 
+## Experiment 214 closed
+
+Experiment 214 checked the public Fe–Ga–Pd benchmark on 100 matched one-measurement starts. The comparison showed recovery of the early lag, with the later lead unresolved. In the paired CAMEO-minus-GP-UCB contrast, mean percent deviation differed by +8.04 [+2.09, +13.98] percentage points at measurement 5 and by -0.55 [-1.37, +0.26] over measurements 15–20. The original-code fixture matched with and without the AFLOW graph prior.
+
+[Numbered report](experiments/0214-p5-cameo-fegapd-benchmark.md)
+
 ## Experiment 213 closed
 
 Experiment 213 ran the verified public CAMEO controller on 64 matched panels from Synthetic D and the Fe–Co–Ni semisynthetic archive, with one or twelve shared starting recipes. All 288 paired and archived trajectories were audited through 40 observations. CAMEO had lower mean regret on Synthetic D over evaluations 13–20, with simultaneous intervals that included zero against both fitted-GP controls. GP-EI and reconstructed paper GP-UCB had lower mean early and terminal regret in the Fe–Co–Ni family under both starting protocols. CAMEO had lower mean terminal regret than uniform random in all four groups. Neither family established a CAMEO advantage over both fitted-GP controls at evaluation 40.

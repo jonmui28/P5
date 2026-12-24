@@ -1,6 +1,6 @@
 # Latest experiment publication
 
-[Experiment 213: Does the published CAMEO controller beat EI or GP-UCB on archived ternary datasets?](0213-p5-direct-cameo-comparison.md)
+[Experiment 214: Does the released CAMEO controller reproduce the authors’ Fe–Ga–Pd optimization benchmark?](0214-p5-cameo-fegapd-benchmark.md)
 
 Recorded status: `science_complete`.
 

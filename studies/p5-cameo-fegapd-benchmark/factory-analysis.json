@@ -1,0 +1,108 @@
+{
+  "analysis": {
+    "findings": [
+      {
+        "claim": "Experiment 214 achieved partial qualitative recovery of the Fe–Ga–Pd benchmark. The released CAMEO workflow reproduced the early disadvantage against reconstructed GP-UCB, but the later advantage remains statistically unresolved. Quantitative reproduction of the published curves was incomplete.",
+        "evidence_ids": [
+          "design",
+          "positive_control",
+          "published_figure"
+        ]
+      },
+      {
+        "claim": "Software decision conformance was strong. Experiment 212 recorded 336 matching decisions on identical histories, including 86 phase and 250 property decisions, and 12 equal continuous paths. Experiment 214 used the same verified production source and matched the standalone author loop across all 25 fixture measurements with both prior settings.",
+        "evidence_ids": [
+          "E212_conformance",
+          "verification_assertions",
+          "positive_control"
+        ]
+      },
+      {
+        "claim": "The published AFLOW-derived prior was implemented correctly on the verified fixture. All graph edges matched the expected weights, with 88 edges weighted 0.5 and 690 weighted 1.5. The unweighted graph also matched. This establishes prior implementation fidelity independently of benchmark performance.",
+        "evidence_ids": [
+          "design",
+          "verification_assertions",
+          "positive_control"
+        ]
+      },
+      {
+        "claim": "The replay compared five arms using 100 matched single-recipe starts, the same 278-site archive and a 25-measurement budget including the start. All arms began at 55.758% mean deviation and completed every checkpoint without recorded stops. The replay used a new starting seed of 214004 because the publication's seeds were unavailable.",
+        "evidence_ids": [
+          "design",
+          "positive_control"
+        ]
+      },
+      {
+        "claim": "For prior-enabled CAMEO minus reconstructed GP-UCB, mean deviation at measurement 5 was 31.26% versus 23.22%. The paired difference was +8.04 percentage points with a 97.5% interval of [2.09, 13.98], satisfying the preregistered early-lag criterion. Across measurements 15–20, the difference was −0.554 points with an interval of [−1.372, 0.264]. The favorable late estimate failed the requirement that the entire interval lie below zero. All 100 complete pairs produced identical results, ruling out incomplete trajectories as the explanation.",
+        "evidence_ids": [
+          "design",
+          "positive_control"
+        ]
+      },
+      {
+        "claim": "Prior-disabled CAMEO received the same partial-recovery classification. Its early difference was +13.27 percentage points [7.43, 19.12] and its late difference was −0.680 [−1.435, 0.075], again with 100 complete pairs. Enabling the prior reduced observed mean deviation at measurements 5 and 10, but did not consistently improve later mean deviation.",
+        "evidence_ids": [
+          "design",
+          "positive_control"
+        ]
+      },
+      {
+        "claim": "The approximate Supplementary Figure 1a readout shows CAMEO versus GP-UCB deviations of 24.82% versus 16.01% at iteration 5, 3.90% versus 3.72% at 10, and 0.84% versus 1.17% at 15. The corresponding prior-enabled replay values were 31.26% versus 23.22%, 9.38% versus 6.78%, and 0.79% versus 1.91%. The broad ordering was recovered, but early absolute deviations were substantially higher in the replay. Uniform sampling also differed, reaching 7.72% versus approximately 5.51% in the figure at 20.",
+        "evidence_ids": [
+          "published_figure",
+          "positive_control"
+        ]
+      },
+      {
+        "claim": "At measurement 20, prior-enabled CAMEO achieved lower mean deviation than reconstructed GP-UCB (0.334% versus 0.578%) and more within-1% hits (96 versus 94), but fewer exact optimum hits (75 versus 88). Prior-disabled CAMEO recorded 0.256%, 98 within-1% hits and 71 exact hits. EI and uniform sampling recorded 2.018% and 7.722% mean deviation respectively. EI was an additional control outside the published comparison.",
+        "evidence_ids": [
+          "design",
+          "positive_control"
+        ]
+      },
+      {
+        "claim": "At measurement 25, prior-enabled CAMEO and reconstructed GP-UCB reached mean deviations of 0.106% and 0.199%, with 88 and 95 exact hits respectively. The paired mean difference of −0.094 percentage points had an interval of [−0.371, 0.184], providing no resolved endpoint advantage.",
+        "evidence_ids": [
+          "positive_control"
+        ]
+      },
+      {
+        "claim": "Experiment 214 concerns the authors’ own tuning dataset. Experiment 213 is identified as the separate prior-free held-out cross-dataset evidence, but its numerical results are absent from this snapshot. Experiment 214 cannot establish general CAMEO superiority.",
+        "evidence_ids": [
+          "design"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The principal publication-detail gap is the original GP-UCB implementation and configuration. The replay used MATLAB's default fitrgp with the specified acquisition reconstruction. Original comparator code, seeds, starting recipes and per-run trajectories are needed to establish direct benchmark equivalence.",
+      "The publication leaves initial-measurement counting implicit. Its figure is an approximate semilog readout clipped below 0.1%, with CAMEO points available only through iteration 18 and GP-UCB through 20. Missing points cannot be treated as observed zeros or used to establish the exact crossover or published late-window contrast.",
+      "The late paired intervals permit both a genuine CAMEO advantage and no advantage or a small disadvantage. Resolving this requires sufficiently precise matched comparisons under a verified publication protocol. The replay completed successfully, so this is statistical uncertainty rather than interrupted execution.",
+      "No paired prior-enabled versus prior-disabled interval is supplied. The observed checkpoint differences do not establish a reliable causal benefit from the prior.",
+      "Assessing general superiority requires the actual prior-free Experiment 213 held-out results and their uncertainty, together with independent evaluation of any claimed benefit from phase priors."
+    ],
+    "competing_explanations": [
+      "The early magnitude discrepancies may reflect different random starts, iteration indexing or undocumented publication procedures. Differences in the uniform control suggest that GP-UCB implementation alone may not explain the mismatch. Original starting-site lists and measurement-indexed trajectories would distinguish these possibilities.",
+      "The late negative estimate may represent a modest genuine CAMEO advantage obscured by variation across starts, or sampling variation around comparable performance. More precise paired estimates under the original comparator would distinguish these explanations.",
+      "The prior may accelerate early exploration without improving late performance. Matched direct comparisons between prior settings would separate this possibility from random variation across trajectories.",
+      "Lower mean deviation alongside fewer exact hits may reflect more consistent near-optimal discovery by CAMEO and more frequent exact discovery by GP-UCB with larger errors on unsuccessful runs. Per-start terminal error distributions would test this explanation.",
+      "Performance on the authors’ tuning archive may reflect dataset-specific tuning or transferable optimization behavior. Independent held-out results are needed to distinguish them."
+    ]
+  },
+  "trace": {
+    "role_id": "results_analyst",
+    "status": "valid",
+    "id": "results_analyst",
+    "version": 3,
+    "provider": "codex",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "input_schema": "research-evidence.v1",
+    "output_schema": "research-analysis.v1",
+    "role_sha256": "c3a2e261b35fd73dd5a4d74c301fcb800d84b6eb319b281c02249575e2ccf5a6",
+    "web_search": "disabled",
+    "input_sha256": "c54154a161f88114ebd5c14db7c9bbbef1cc3016cb789e0a56f11c746dd8d0d7",
+    "timeout_seconds": 300,
+    "exit_code": 0,
+    "raw_response": "{\"findings\":[{\"claim\":\"Experiment 214 achieved partial qualitative recovery of the Fe–Ga–Pd benchmark. The released CAMEO workflow reproduced the early disadvantage against reconstructed GP-UCB, but the later advantage remains statistically unresolved. Quantitative reproduction of the published curves was incomplete.\",\"evidence_ids\":[\"design\",\"positive_control\",\"published_figure\"]},{\"claim\":\"Software decision conformance was strong. Experiment 212 recorded 336 matching decisions on identical histories, including 86 phase and 250 property decisions, and 12 equal continuous paths. Experiment 214 used the same verified production source and matched the standalone author loop across all 25 fixture measurements with both prior settings.\",\"evidence_ids\":[\"E212_conformance\",\"verification_assertions\",\"positive_control\"]},{\"claim\":\"The published AFLOW-derived prior was implemented correctly on the verified fixture. All graph edges matched the expected weights, with 88 edges weighted 0.5 and 690 weighted 1.5. The unweighted graph also matched. This establishes prior implementation fidelity independently of benchmark performance.\",\"evidence_ids\":[\"design\",\"verification_assertions\",\"positive_control\"]},{\"claim\":\"The replay compared five arms using 100 matched single-recipe starts, the same 278-site archive and a 25-measurement budget including the start. All arms began at 55.758% mean deviation and completed every checkpoint without recorded stops. The replay used a new starting seed of 214004 because the publication's seeds were unavailable.\",\"evidence_ids\":[\"design\",\"positive_control\"]},{\"claim\":\"For prior-enabled CAMEO minus reconstructed GP-UCB, mean deviation at measurement 5 was 31.26% versus 23.22%. The paired difference was +8.04 percentage points with a 97.5% interval of [2.09, 13.98], satisfying the preregistered early-lag criterion. Across measurements 15–20, the difference was −0.554 points with an interval of [−1.372, 0.264]. The favorable late estimate failed the requirement that the entire interval lie below zero. All 100 complete pairs produced identical results, ruling out incomplete trajectories as the explanation.\",\"evidence_ids\":[\"design\",\"positive_control\"]},{\"claim\":\"Prior-disabled CAMEO received the same partial-recovery classification. Its early difference was +13.27 percentage points [7.43, 19.12] and its late difference was −0.680 [−1.435, 0.075], again with 100 complete pairs. Enabling the prior reduced observed mean deviation at measurements 5 and 10, but did not consistently improve later mean deviation.\",\"evidence_ids\":[\"design\",\"positive_control\"]},{\"claim\":\"The approximate Supplementary Figure 1a readout shows CAMEO versus GP-UCB deviations of 24.82% versus 16.01% at iteration 5, 3.90% versus 3.72% at 10, and 0.84% versus 1.17% at 15. The corresponding prior-enabled replay values were 31.26% versus 23.22%, 9.38% versus 6.78%, and 0.79% versus 1.91%. The broad ordering was recovered, but early absolute deviations were substantially higher in the replay. Uniform sampling also differed, reaching 7.72% versus approximately 5.51% in the figure at 20.\",\"evidence_ids\":[\"published_figure\",\"positive_control\"]},{\"claim\":\"At measurement 20, prior-enabled CAMEO achieved lower mean deviation than reconstructed GP-UCB (0.334% versus 0.578%) and more within-1% hits (96 versus 94), but fewer exact optimum hits (75 versus 88). Prior-disabled CAMEO recorded 0.256%, 98 within-1% hits and 71 exact hits. EI and uniform sampling recorded 2.018% and 7.722% mean deviation respectively. EI was an additional control outside the published comparison.\",\"evidence_ids\":[\"design\",\"positive_control\"]},{\"claim\":\"At measurement 25, prior-enabled CAMEO and reconstructed GP-UCB reached mean deviations of 0.106% and 0.199%, with 88 and 95 exact hits respectively. The paired mean difference of −0.094 percentage points had an interval of [−0.371, 0.184], providing no resolved endpoint advantage.\",\"evidence_ids\":[\"positive_control\"]},{\"claim\":\"Experiment 214 concerns the authors’ own tuning dataset. Experiment 213 is identified as the separate prior-free held-out cross-dataset evidence, but its numerical results are absent from this snapshot. Experiment 214 cannot establish general CAMEO superiority.\",\"evidence_ids\":[\"design\"]}],\"uncertainties\":[\"The principal publication-detail gap is the original GP-UCB implementation and configuration. The replay used MATLAB's default fitrgp with the specified acquisition reconstruction. Original comparator code, seeds, starting recipes and per-run trajectories are needed to establish direct benchmark equivalence.\",\"The publication leaves initial-measurement counting implicit. Its figure is an approximate semilog readout clipped below 0.1%, with CAMEO points available only through iteration 18 and GP-UCB through 20. Missing points cannot be treated as observed zeros or used to establish the exact crossover or published late-window contrast.\",\"The late paired intervals permit both a genuine CAMEO advantage and no advantage or a small disadvantage. Resolving this requires sufficiently precise matched comparisons under a verified publication protocol. The replay completed successfully, so this is statistical uncertainty rather than interrupted execution.\",\"No paired prior-enabled versus prior-disabled interval is supplied. The observed checkpoint differences do not establish a reliable causal benefit from the prior.\",\"Assessing general superiority requires the actual prior-free Experiment 213 held-out results and their uncertainty, together with independent evaluation of any claimed benefit from phase priors.\"],\"competing_explanations\":[\"The early magnitude discrepancies may reflect different random starts, iteration indexing or undocumented publication procedures. Differences in the uniform control suggest that GP-UCB implementation alone may not explain the mismatch. Original starting-site lists and measurement-indexed trajectories would distinguish these possibilities.\",\"The late negative estimate may represent a modest genuine CAMEO advantage obscured by variation across starts, or sampling variation around comparable performance. More precise paired estimates under the original comparator would distinguish these explanations.\",\"The prior may accelerate early exploration without improving late performance. Matched direct comparisons between prior settings would separate this possibility from random variation across trajectories.\",\"Lower mean deviation alongside fewer exact hits may reflect more consistent near-optimal discovery by CAMEO and more frequent exact discovery by GP-UCB with larger errors on unsuccessful runs. Per-start terminal error distributions would test this explanation.\",\"Performance on the authors’ tuning archive may reflect dataset-specific tuning or transferable optimization behavior. Independent held-out results are needed to distinguish them.\"]}"
+  }
+}
